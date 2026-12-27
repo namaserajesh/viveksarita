@@ -194,7 +194,7 @@ Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split pr
 यावत्सर्वेषु भूतेषु मद्भावो नोपजायते ।  
 तावदेवमुपासीत वाङ्मनःकायवृत्तिभिः ॥11.29.17॥  
 
-EN (ours): Until the sense of me in all beings arises, one should go on worshipping in this way with speech, mind and body.
+EN (ours): Until the sense of me in all beings arises, one should go on worshiping in this way with speech, mind and body.
 
 Status: witness-checked  
 Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split print; corrected यावर् → यावत् (typo; GRETIL supports it).

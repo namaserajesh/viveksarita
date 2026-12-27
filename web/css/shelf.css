@@ -3,6 +3,9 @@
 
 .shelf { display: grid; gap: var(--space-5) var(--grid-gap); margin-top: var(--space-6); }
 .shelf-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+/* The short selections take a row of their own under the full texts, slim covers side by side. As one cell of the
+   row they stood nine high and stretched the full covers beside them into tall empty bands. */
+.shelf-grid > .book-stack { grid-column: 1 / -1; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); column-gap: var(--grid-gap); }
 
 .book {
   /* A book is a small cover: the cover's light type on the pigment's deep tone, in both themes. */
@@ -64,6 +67,8 @@
 .book-stack { display: grid; grid-auto-rows: 1fr; gap: var(--space-4); }
 .book-slim { --pad: var(--space-4); display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; gap: var(--space-1) var(--space-4); padding-inline: 1.25rem; }
 .book-slim .book-name { font-size: var(--text-lg); }
+.book-slim .book-sa { margin-bottom: 0; font-size: min(var(--text-md), max(12cqi, var(--text-sm))); overflow-wrap: anywhere; }   /* a slim card names itself in one line of Devanagari, smaller than a tall cover; on a narrow card (640 wide, or large text) the name is set smaller, down to the small text size, and only past that breaks between letters */
+.book-slim > h3 { container-type: inline-size; }   /* the title measures its own column (a painted slim card gives it only the right part) */
 .book-slim .book-art { container-type: normal; flex: none; width: 7.5rem; height: 1.25rem; min-height: 0; margin: var(--space-2) 0 0; overflow: visible; background: none; }
 .book-slim .art { position: static; width: 100%; height: 100%; }
 
@@ -71,19 +76,19 @@
   .book h3 a:hover .book-name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); }
   .book:has(h3 a:hover) { box-shadow: var(--shadow-lift); }
 }
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .book { transition: translate var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out); }
-  .book:has(h3 a:hover) { translate: 0 -3px; }
-}
+/* How a cover lifts under the pointer or the keyboard's focus is in motion.css. */
 
-/* The home page's bento. Wide: the first text large over two rows, four covers beside it, then two wide
-   covers and the short selections stacked in the third place, so every row is filled. */
+/* The home page's bento. Wide: the first text large over two rows, four covers beside it, then the other
+   full texts three to a row, then the short selections across the page, three slim covers to a row. */
 @media (min-width: 72rem) {
   .shelf-bento { grid-template-columns: repeat(12, minmax(0, 1fr)); }
   .shelf-bento .book-big { grid-column: 1 / span 6; grid-row: span 2; }
   .shelf-bento .book-m { grid-column: span 3; }
   .shelf-bento .book-w { grid-column: span 4; --art-h: 6.25rem; }
-  .shelf-bento .book-stack { grid-column: span 4; }
+  .shelf-bento .book-w.book-w4 { grid-column: span 3; }   /* the last row stays full (pages_text._tail) */
+  .shelf-bento .book-w.book-w2 { grid-column: span 6; }
+  /* Three slim covers to a row at most; with large text they take fewer columns (11rem grows with the text). */
+  .shelf-bento .book-stack { grid-column: 1 / -1; grid-template-columns: repeat(auto-fill, minmax(max(min(100%, 11rem), (100% - 2 * var(--grid-gap)) / 3), 1fr)); column-gap: var(--grid-gap); }
   /* Here a slim cover is wide enough for the thread beside its words. */
   .shelf-bento .book-slim { grid-template-columns: minmax(0, 1fr) auto; }
   .shelf-bento .book-slim .book-art { grid-column: 2; grid-row: 1 / span 2; align-self: center; margin: 0; }
@@ -103,7 +108,8 @@
   .shelf-bento .book-big .book-art { grid-area: 1 / 2 / 6 / 3; margin: calc(-1 * var(--pad)) calc(-1 * var(--pad)) calc(-1 * var(--pad)) 0; min-height: 0; }
   .shelf-bento .book-big .art-radial { --d: min(125cqh, 125cqw); bottom: auto; top: calc(var(--d) * -0.12); right: calc(var(--d) * -0.22); }
   .shelf-bento .book-m, .shelf-bento .book-w { grid-column: span 3; }
-  .shelf-bento .book-stack { grid-column: 1 / -1; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: auto; }
+  .shelf-bento .book-wide-m { grid-column: 1 / -1; }   /* an odd cover out spans the last row (pages_text._tail) */
+  .shelf-bento .book-stack { grid-column: 1 / -1; grid-template-columns: repeat(auto-fill, minmax(max(min(100%, 11rem), (100% - 2 * var(--grid-gap)) / 3), 1fr)); grid-auto-rows: auto; }
 }
 /* Phones: one cover under another, each with its drawing across the top; a slim cover keeps the thread beside its words. */
 @media (max-width: 39.99rem) {
@@ -131,6 +137,9 @@
 .strip .strip-base { fill: var(--s-border-control); }
 .prose { max-width: 42rem; margin-top: var(--space-4); font: 400 var(--text-lg)/1.6 var(--font-read); text-wrap: pretty; }
 .prose + .prose { margin-top: var(--space-3); }
+/* A note that names its sources one a line (the Sources page's witnesses). */
+.prose .note-list { margin: var(--space-1) 0 0; padding-left: 1.1em; list-style: disc; }
+.prose .note-list li + li { margin-top: var(--space-1); }
 @media (min-width: 56rem) {
   .chapter { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
   .chapter-strip { padding-top: 0.6rem; }
@@ -197,3 +206,45 @@
   .has-paint > .book-art { overflow: hidden; }
   .book-paint { -webkit-mask-image: none; mask-image: none; }
 }
+
+/* A text's details at a glance (tools/sitegen/textfacts.py): beside the introduction from 60rem, where it rides with the
+   reader down the prose; above nothing and below the introduction on a phone, so the text's own words come first. */
+.about-grid { display: grid; gap: var(--space-6); align-items: start; }
+.about-prose { min-width: 0; }
+.facts { min-width: 0; margin-top: var(--space-4); padding: var(--space-4) var(--space-5); border-radius: var(--radius-lg); background: var(--s-raised); }
+.facts-alone { max-width: 42rem; }
+.facts-title { font: 600 var(--text-sm)/1.3 var(--font-ui); letter-spacing: 0.04em; text-transform: uppercase; color: var(--s-muted); }
+.facts dl { display: grid; gap: var(--space-3); margin: var(--space-3) 0 0; }
+/* The dl measures itself: where a label and its value no longer fit side by side (a phone at 200% text), the value goes
+   under its label, so the value column never shrinks to nothing. */
+.facts dl { container-type: inline-size; }
+.facts dl > div { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: var(--space-3); padding-top: var(--space-3); border-top: 1px solid var(--s-border); }
+.facts dl > div:first-child { padding-top: 0; border-top: 0; }
+/* (after the rule it overrides: a container query adds no specificity, so it must come later) */
+@container (max-width: 15rem) { .facts dl > div { grid-template-columns: minmax(0, 1fr); gap: var(--space-1); } }
+.facts dt { font: 400 var(--text-sm)/1.5 var(--font-ui); color: var(--s-muted); }
+.facts dd { margin: 0; font: 400 var(--text-sm)/1.5 var(--font-ui); overflow-wrap: anywhere; }
+.facts ul { margin: 0; padding: 0; list-style: none; }
+.facts-voices li { display: flex; justify-content: space-between; gap: var(--space-3); }
+.facts-n { font-variant-numeric: tabular-nums; }
+.facts-checks li { display: grid; grid-template-columns: 4ch minmax(0, 1fr); gap: 0.5em; }
+.facts-checks .facts-n { text-align: end; }
+.facts-small { display: block; margin-top: var(--space-1); font-size: var(--text-xs); color: var(--s-muted); }
+.facts-sa { font-size: 1.15em; }
+@media (min-width: 60rem) {
+  .about-grid { grid-template-columns: minmax(0, 1fr) 20rem; }
+  .facts { position: sticky; top: calc(var(--space-4) + 4rem); }
+}
+@media (forced-colors: active) { .facts { border: 1px solid CanvasText; } }
+/* The panel's topics graph: a bar per topic behind its name, as long as its share of the strongest; the count is
+   written beside it, so the bar only repeats it. Each row is the link to the topic. */
+.facts-bars { display: grid; gap: var(--space-1); }
+.facts-bar { position: relative; display: flex; justify-content: space-between; gap: var(--space-2); min-height: 1.9rem; align-items: center;
+  padding: 0 var(--space-2); border-radius: var(--radius-mark); color: inherit; text-decoration: none; isolation: isolate; }
+.facts-bar::before { content: ""; position: absolute; inset: 0 auto 0 0; width: calc(var(--share) * 100%); z-index: -1;
+  border-radius: var(--radius-mark); background: color-mix(in oklch, var(--pig, var(--s-text)) 22%, transparent); }
+.facts-bar:focus-visible .facts-bar-name { text-decoration: underline; }
+@media (hover: hover) { .facts-bar:hover .facts-bar-name { text-decoration: underline; } }
+@media (pointer: coarse) { .facts-bars { gap: var(--space-2); } .facts-bar { min-height: var(--target); } }
+.facts-bar-name { min-width: 0; overflow-wrap: anywhere; }
+@media (forced-colors: active) { .facts-bar::before { background: Highlight; opacity: 0.35; } }

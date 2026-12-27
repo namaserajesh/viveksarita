@@ -1,7 +1,7 @@
 # The picker's step
 
 Used only when one model chooses the lines and a second writes the answer (the service's `picker+writer`
-mode, its default). Everything below the line is given to the first model word for word, after the guide's
+mode, run only when named; router mode is the default). Everything below the line is given to the first model word for word, after the guide's
 rules and the library pack. The writer then sees the rules and only the lines chosen here. Change it here and
 nowhere else; like the rules, every change is read by a second reader and measured on the question set.
 

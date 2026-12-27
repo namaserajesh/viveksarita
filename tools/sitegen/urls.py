@@ -39,11 +39,23 @@ def theme(lib, theme_id):
     return f"{area(lib.area_by_id[lib.theme_area[theme_id]])}{slug(lib.theme_name[theme_id])}/"
 
 
-def situation(lib, s):
+def situation_anchor(s):
+    """A situation's place on its theme page, from the name a reader sees (design review 2026-12-12: the map's
+    working wording, cut mid-word, was showing in shared links)."""
+    return slug(s['label'])
+
+
+def situation_old_anchor(s):
+    """The anchor a situation had before 2026-12-12, kept on the page so links already shared still land."""
     parts = s['id'].split(':', 2)
     if len(parts) != 3:
         raise BuildError(f'unexpected situation id {s["id"]}')
-    return f"{theme(lib, s['theme'])}#{parts[2]}"
+    return parts[2]
+
+
+def situation(lib, s):
+    situation_old_anchor(s)   # a malformed id still fails the build
+    return f"{theme(lib, s['theme'])}#{situation_anchor(s)}"
 
 
 def topic(lib, topic_id):

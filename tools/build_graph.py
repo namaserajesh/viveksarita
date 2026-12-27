@@ -24,6 +24,7 @@ _spec = importlib.util.spec_from_file_location('check_index', os.path.join(ROOT,
 CI = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(CI)
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from sitegen.tsv import BuildError, tsv_rows  # noqa: E402
+from sitegen import prints  # noqa: E402
 
 TEXT_NAMES = {t['id']: t['name'] for t in CI.RECORDS}  # display names, from docs/texts.json; Vedic verses all belong to one node
 HEADED = {t['id'] for t in CI.RECORDS if t.get('parts')}  # texts whose verses are keyed by their full heading
@@ -157,7 +158,10 @@ def build_chapters():
     """What a chapter page needs beyond its verses, which `verse_blocks()` leaves out on purpose: the
     file's title, the paragraphs before the first verse, section headings, and per verse the speaker
     line, the check note and any note on quoting part of it. Keyed by file, then by the line number of
-    the verse heading (the same `line` a verse node carries). Text is copied as written."""
+    the verse heading (the same `line` a verse node carries). Text is copied as written; a verse whose Check line
+    names an Internet Archive print and its leaf also gets `print_url`, that leaf's address."""
+    found = prints.Prints(ROOT)
+    prints.self_test(ROOT)
     out = {}
     for p, group in chapter_files():
         ch = {'text': group, 'title': '', 'intro': [], 'sections': [], 'verses': {}}
@@ -179,6 +183,9 @@ def build_chapters():
                     ch['intro'].append(' '.join(para)); para = []
             elif line.startswith('Check:'):
                 cur['check'] = line[len('Check:'):].strip()
+                url = found.url(rel(p), cur['check'])   # the leaf of the print it names, when certain (sitegen/prints.py)
+                if url:
+                    cur['print_url'] = url
             elif line.startswith('**Groups:'):
                 cur['part'] = line.replace('**', '').strip()
             elif line.startswith('*') and not line.startswith('**'):

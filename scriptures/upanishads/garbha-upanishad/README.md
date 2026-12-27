@@ -1,0 +1,256 @@
+# Garbha Upanishad: the whole text
+
+The *Garbha Upanishad*: 22 numbered passages, prose with seven verses (1 and 12 to 17), all stored in one file, [`garbha.md`](garbha.md).
+
+**Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
+reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
+made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
+not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+in `docs/texts.json` with `released: false`.
+
+**Name.** Both prints head the text गर्भोपनिषत् (the 1925 print adds ॥ १७ ॥, its number in that book, and closes it
+इति गर्भोपनिषत्समाप्ता ॥ १७ ॥), so the registry's Devanagari title is गर्भोपनिषत्. The 1921 print closes with
+इत्युपनिषत् inside passage 22, where the text calls itself पैप्पलादं मोक्षशास्त्रं, the Paippalada treatise on
+liberation; the name stands again in the commentary's closing line, गर्भोपनिषद्विवरणं, which counts the text as the
+17th.
+
+**Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
+Guide with a `Guide: yes` line.
+
+## Introduction (DRAFT, not yet approved)
+
+> The Garbha Upanishad asks what a body is and follows it into birth. It opens with a verse of headings: made of five,
+> resting on six, with seven bodily elements (1). The five are earth, water, fire, air and space, each with its work
+> (2 to 3). It turns to the organs (4), the six tastes (5), the seven notes (6) and the chain from juice to semen (7).
+> Then it describes growth in the womb month by month (8), gives an old account of how sex, disability and twins arise
+> (9), and has the unborn reflect on Om (10). In the ninth month it remembers its former birth and deeds (11). It
+> laments its many births (12 to 13), says it will turn to Sankhya and Yoga, to the great Lord and to Narayana (14 to
+> 16), and burns alone for its deeds (17). At birth it forgets (18). The close names three fires in the body (19),
+> likens the body to a sacrifice (20), lists its measures (21) and calls itself the Paippalada treatise on liberation
+> (22).
+
+## Numbering
+
+By passage number (`Garbha 8`): the 22 numbers of the base print (Adyar, 1921), which numbers every passage. 6 and 7
+are one printed paragraph. The 1925 Nirnaya Sagar print divides the text into five long sections and numbers only the
+first four: its 1 holds 1 to 6 here, its 2 most of 7, its 3 the end of 7 through 11, its 4 the passages 12 to 18, with
+the verses in another order, and its last section, without a number, 19 to 22. The words ऋतुकाले संप्रयोगतः close
+passage 7 here, but in that print the matching words open section 3 and go with what follows in 8. That print also
+joins the end of 10 (शरीरे) to the opening of 11 (तस्यैव देहिनः).
+
+## Edition and conventions
+
+- **Base:** the text as printed in the 1921 Adyar print (below), the Upanishad's text set in larger type above the
+  commentary, printed pp. 168 to 180. It is chosen as the base because it numbers all 22 passages, while the 1925
+  Nirnaya Sagar print divides the text into five long sections and numbers only four of them.
+- **The scan.** Read from archive.org `wg1243`, leaves n201 to n213 (leaf = printed page plus 33). Both readers opened
+  the title page first.
+- **Two reads.** Every passage was read from the page images twice, independently (2026-12-23), by two readers working
+  separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
+  reads match on every letter and mark of all 22 passages.
+- **No mark is supplied and no letter corrected from the witness.** The stored text is the base print's throughout.
+- **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
+  Check line names every reading that differs in words.
+- **Line breaks** follow the print. A hyphen at a line end is the print's.
+- **Marks:** each passage ends ॥ N ॥ in Devanagari digits, as the library writes them; the print's dandas inside a
+  passage are kept.
+- **Not stored:** the peace chant, given by its first words only (सह नाववतु—इति शान्तिः), the editor's topic headings
+  above the passages, his footnotes of variant readings, and Upanishad Brahmayogin's commentary with its closing line.
+- **शुक्ल for seed:** the base print has शुक्ल, with क्ल, for semen in 7, 9 and 21, the same letters as शुक्लो,
+  "white", at the start of 7. The 1925 print has शुक्र for semen. The base spelling is kept.
+- **Kept as printed:** in 7 पाण्डरः, रसोगुणत्वात्, हृदयेऽभ्यन्तराऽग्निः and प्राजापत्य with no ending; in 11
+  तस्यैवदेहिनोऽथ, where only a footnote figure stands between the two words; in 21 कुडुपं. The question marks after
+  कस्मात् (2, 5, 7, 19) are the print's.
+- **Footnote variants of note:** in 1 द्वि for त्रि in त्रियोनिं; in 3 तेजः प्रकाशने for तेजो रूपदर्शने; in 4 a longer
+  list that gives each sense and organ its own work; in 6 प्रणिधानाद्दशविधा भवन्ति, "tenfold"; in 19 three additions,
+  one of them giving the seeing of forms to दर्शनाग्निः. The 1925 print has the same or a similar reading in each of
+  these places.
+- **One footnote read two ways:** a variant of कुडुपं in 21 was transcribed as कुडुवं by one reader and कुडुबं by the
+  other; ब and व are hard to tell apart at that size. It does not touch the stored text.
+
+## Sources and rights
+
+| Part | Source | Rights and use |
+|---|---|---|
+| Base text | *The Samanya Vedanta Upanishads* with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1921 (edition `adyar-samanya-vedanta-upanishads-1921`), this text on printed pp. 168 to 180, read from the page images of archive.org `wg1243` (leaves n201 to n213) | Public domain (published 1921); the Sanskrit is copied from the page images, never from OCR or an e-text |
+| Witness | *Ishadyashtottarashatopanishadah* (the 108 Upanishads in one volume), ed. Vasudev Laxman Shastri Panshikar, third edition, Nirnaya Sagar Press, Bombay, 1925, archive.org `Ishadi108Upanishads1925INirnaySagarPress`, this text on printed pp. 134 and 135 (leaves n146 and n147; leaf = printed page plus 12), page images read twice independently on 2026-12-23 | Public domain by the library's pre-1930 rule; compared, its readings recorded and never adopted |
+
+No e-text was used for the text, and none was opened by the readers.
+
+## Verification
+
+| Status | Count |
+|---|---|
+| print-checked | 0 (both reads match letter for letter, and the witness does not differ in words) |
+| witness-checked | 22 (the two reads match, and the witness differs in words, with the base kept; the reading is on the Check line) |
+| single-source | 0 |
+| doubtful | 0 |
+
+A difference of spelling, sandhi, avagraha, word division, danda or question mark in the witness does not lower a
+status; a different letter in a word does, a likely misprint in either print included (the stricter reading of the
+rule, as in the Prashna), and so does a compound in one print against separate inflected words in the other. Both
+readers of the witness transcribed it separately; where their two transcriptions differed, the place was looked at
+again on the page image (none in this text). The page or pages named for the witness are those of its own passage that
+holds the words, so two neighboring passages here can name the same page turn.
+
+**Passages where the witness differs in words, the base kept:** 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
+17, 18, 19, 20, 21, 22. Each reading is on that passage's Check line.
+
+## Meanings
+
+Each passage carries one line of our own plain English (`EN (ours)`), written fresh from the Sanskrit on 2026-12-23.
+No translation was opened while writing, and the lines have not yet been compared with a public-domain translation;
+that comparison is listed under Not yet done.
+
+Terms fixed for this text: पञ्चात्मक is "made of five"; धातु is "bodily element"; तेजस् is "fire"; आपः is "water";
+वायु is "air"; रस is "taste (5); juice (7, 10)"; गर्भ is "embryo"; योनि is "womb"; शुक्ल is "semen (white in the list
+of colors in 7)"; रेतस्, बीज is "seed"; बुद्धि is "intellect"; सङ्कल्पयति is "intends"; आनन्द is "joy"; उपस्थ is "the
+generative organ"; उत्सर्ग is "discharge"; शुभाशुभ is "good and evil"; देहिन् is "embodied one"; दुःख is "suffering";
+मुक्ति, मोक्ष is "liberation"; प्रकृति is "nature"; विकार is "modification"; बुद्धीन्द्रिय is "organ of knowledge";
+सम्यज्ज्ञान is "right knowledge"; दक्षिणाग्नि, गार्हपत्य, आहवनीय is "the southern fire, the householder's fire, the
+offering fire". The library's shared choices hold for आत्मन् "self", पुरुष "person". Words in parentheses are
+supplied.
+
+**Words shared with other stored texts.** The last sentence of 2, from यत् कठिनं सा पृथिवी on, stands almost word for
+word in the Shariraka Upanishad, 1, and is translated the same way.
+
+Notes on single lines:
+
+- **1:** The verse is a list of headings, and the prose after it takes up some of them. तम् ("it") has no verb to
+  govern it; "(such is)" is supplied. त्रियोनिम् is "with three wombs"; योनि can also mean a source, and the text
+  never says which three are meant. A variant reads द्वियोनिम्, "two wombs". The three impurities (त्रिमलम्) and the
+  four kinds of food are not listed here; passage 19 names what is eaten, drunk, licked and sucked.
+- **2:** "(is it called)" supplies the sense of इति कस्मात्, and is used the same way in passages 5 and 19. तेजस् is
+  "fire" as one of the five elements; the word also means heat and brightness.
+- **3:** तत्र is "of these". पिण्डीकरण is making into a lump or mass. A variant has fire प्रकाशने, "for giving light".
+- **4:** The first half is clipped in this print and has no verb; the line keeps it as a list. A variant gives a full
+  sentence, with each organ at work in its own field: hearing in sound, skin in touch, sight in form, the tongue in
+  taste, the nose in smell, speech in speaking, the hand in taking, the foot in going, the anus in discharge, the
+  generative organ in joy. चक्षुषी, a dual, is "the two eyes"; चक्षुस् alone is "sight".
+- **5:** रस is "taste" here and "juice" in passages 7 and 10, where it is the fluid from which blood is made; the
+  Sanskrit has one word for both. विन्दते is "finds", that is, gets or experiences.
+- **6:** These are the seven notes of the musical scale. The print sets Panchama before Madhyama, and the line keeps
+  that order. प्रतिविधाः is rare and is taken as "each in its kind". A variant reads प्रणिधानाद्दशविधा भवन्ति, "by
+  close attention they are of ten kinds".
+- **7:** देवदत्त is the stock name for any man at all. परस्पररसोगुणत्वात् is irregular as printed; it is taken as
+  "because they have the quality of juice (रस), one for another". A variant has सौम्य ("mild", "of Soma") in place of
+  रसो. शुक्ल is "white" in the list of colors and "semen" afterward: one Sanskrit word. गर्भ is "embryo". The subject
+  of नयति is not named; it is taken as the embryo, and "(them)" is supplied. वायु is "air", here the bodily wind.
+  प्राजापत्य is taken with ऋतुकाले, "in the fertile season"; a variant reads प्राजापत्यात् क्रमात्, "from the order
+  set by Prajapati". Another variant puts sinews between fat and bones. The six kinds of juice are the six tastes of
+  passage 5: रस is both words.
+- **8:** The Sanskrit names no subject; "it" is the embryo of passage 7. कलिल is something mixed or thick, "a mingled
+  fluid". कुरुते is literally "makes". जीव is "living being".
+- **9:** रेतस् and बीज are both "seed". पुरुष is "man" here because it is set against women. नपुंसक is "one who is
+  neither man nor woman". व्याकुलितमनसः is read as an ablative singular, "from one whose mind is troubled", like the
+  ablatives before it; in form it can also be a nominative plural describing the children. स्त्रियः is in form
+  "women"; it is taken loosely as "of the woman" with योन्याम्, "in the womb", hence the parentheses.
+- **10:** The subject is not named; from the passages around it, it is the embryo. इद्ध is "kindled"; the manuscripts
+  differ at this word. रस is "juice", as in passage 7. अक्षर is "syllable" and also "the imperishable". ज्ञात्वा
+  ("having known") has no subject in its sentence, so the line says "when this is known". The eight natures (प्रकृति)
+  and sixteen modifications (विकार) are not listed here; the Shariraka Upanishad, 17, names the eight.
+- **11:** The first words, "of that same embodied one", belong with "in the body" at the end of 10; "(That is the
+  body)" is supplied to carry them. "It" is the embryo: the adjective is masculine, as in 8. विभाति is "shines out",
+  that is, becomes clear. A variant repeats विभाति for विन्दति, "finds". देहिन् is "embodied one".
+- **12:** Passages 12 to 17 are spoken in the first person. The text does not name the speaker; from passage 11 it is
+  the embodied one in the womb.
+- **13:** एव after both जातस्य and मृतस्य gives stress only. दुःख is "suffering" here and in passage 18.
+- **14:** योन्याम् is a locative, literally "in the womb"; the sense with प्रमुञ्चामि is getting free of it, and the
+  same words open passages 15 and 16. The closing description is singular in the Sanskrit. फलमुक्ति is taken as the
+  fruit that is liberation; it could also be "the fruit and liberation".
+- **15:** महेश्वर, "the great Lord", is a title of Shiva.
+- **16:** भगवन्तम् is "the blessed Lord". A variant names Janardana, another name of Vishnu, in place of these words.
+- **17:** परिजन is one's household and dependents, "my people". कर्म is singular in the Sanskrit.
+- **18:** यन्त्र is a device that holds or squeezes, "the press": the narrow passage of birth. वैष्णव is "of Vishnu".
+  "(or)" is supplied; the Sanskrit sets "birth, death and the rest" and "good and evil deeds" side by side.
+- **19:** The question is about the word शरीर, "body". A variant adds अग्नयोऽत्र श्रियन्ते, "the fires rest here",
+  which gives the word play that answers it. As printed, the seeing of forms falls to the fire of the belly, and
+  "(it)" says so; another variant gives the seeing to दर्शनाग्निः, "the fire of seeing". A third variant adds that the
+  fire of knowledge finds good and evil deeds.
+- **20:** The three fires are दक्षिणाग्नि, गार्हपत्य and आहवनीय. The text does not say who the sacrificer is. दीक्षा
+  is in the nominative and सन्तोषम् in the accusative, so the two do not join cleanly; they are taken as a pair,
+  consecration and contentment. बुद्धीन्द्रिय is "organs of knowledge", the five senses. कपाल is the potsherd on which
+  the offering cake is baked, and also the skull. केश is the hair of the head and रोमन् the hair of the body. दर्भ is
+  "the sacred grass". नवस्नायुशतम् is read as nine hundred; built like अशीतिसन्धिशतम्, "a hundred and eighty joints",
+  it could also be a hundred and nine, which is what the 1925 print has. कोटि is ten million.
+- **21:** Pala, prastha, adhaka and kudupa (elsewhere kudava) are old weights and measures, kept as names. The end is
+  terse: तत् is taken as the amount of urine and feces, which follows from day to day the measure of what is drunk
+  (पानपरिमाणम्).
+- **22:** पैप्पलाद is "of Pippalada", the sage whose name the treatise carries. The closing words are said twice, as
+  is usual at the end of a text.
+
+Places marked as uncertain:
+
+- 1: तम् has no governing verb, and the three wombs, three impurities and six qualities are never explained;
+  translated as a bare list.
+- 4: the first half is clipped and verbless as printed. Kept as a list, with joy beside the generative organ and
+  discharge beside the down-breath.
+- 6: प्रतिविधाः is rare; taken as each in its kind.
+- 7: परस्पररसोगुणत्वात् is irregular and the clause about Devadatta does not close; taken as because they have the
+  quality of juice, one for another. The subject of नयति is taken as the embryo, and प्राजापत्य as a locative with
+  ऋतुकाले.
+- 9: स्त्रियः is nominative plural in form; taken loosely as of the woman with योन्याम्. व्याकुलितमनसः is taken as an
+  ablative singular, from one whose mind is troubled, and could be a nominative plural describing the children.
+- 10: ज्ञात्वा has no subject in its sentence, and पञ्चात्मकसमर्थः is terse; taken as able as one made of five.
+- 11: the genitive तस्यैव देहिनः belongs with शरीरे, the last word of 10, across the passage number; (That is the
+  body) is supplied to carry it.
+- 14: योन्याम् (also in 15 and 16) is a locative where from the womb is expected; taken as get free of the womb.
+- 19: as printed, the seeing of forms falls to the fire of the belly, and the line keeps that; a footnote variant
+  gives it to the fire of seeing.
+- 20: दीक्षा and सन्तोषम् differ in case; taken as a pair. षोडश पार्श्वदन्तपटलानि is unclear; taken as sixteen side
+  rows of teeth. नवस्नायुशतम् is taken as nine hundred sinews and could be a hundred and nine.
+- 21: the last sentence is terse; taken as saying that the daily amount of urine and feces follows what is drunk. The
+  words two prasthas could also be joined to urine and feces.
+
+## Corrections log
+
+- **2026-12-23, ingest.** Two readers transcribed the 22 passages from the page images of the 1921 Adyar print, each
+  without seeing the other's work. The script comparison found no difference in any passage.
+- **2026-12-23, witness.** The 1925 Nirnaya Sagar print was read twice independently from its page images and compared
+  by script: 22 passages differ in words (listed under Verification) and the rest only in spelling, sandhi, word
+  division and dandas. The two transcriptions of the witness agree on every letter of this text.
+- **2026-12-23, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
+  layer.
+- **2026-12-24, fresh review.** A reviewer who had not seen the drafting read every passage and this file against the
+  Sanskrit. English lines changed: 5, 9, 11, 17, 19, 20, 22. Notes changed: 7, 9, 11, 19, 20. Caution leads added:
+  none. Statuses changed: none; the counts stay 0 and 22. Check lines rewritten after a look at the pages of the 1925
+  print, which sets the verses in another order: 1, 2, 13 to 15 and 17 to 21. The terms list and the sentences on
+  words shared with other stored texts were brought up to date. No Sanskrit was changed.
+
+## Not yet done
+
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
+  for whoever writes that list:
+  - **1:** Never quote to someone ashamed of their body or ill in it: it counts impurities as part of what a body is.
+  - **4:** Never quote to a child, or to anyone as a remark on their body: it names the sexual organ and excretion.
+  - **7:** Never quote to someone struggling to conceive, or to anyone as medical fact: it is an old account of
+    conception, bodily fluids and sexual union.
+  - **8:** Never quote to someone who is pregnant, trying to conceive, or grieving a miscarriage, stillbirth or
+    abortion: it counts out the months of growth and says when life joins the body. Never quote it to anyone as
+    medical fact or as an argument about when life begins.
+  - **9:** Never quote to anyone with a disability or their parents, to an intersex, transgender or nonbinary person,
+    to a parent of twins, or to anyone pregnant or infertile: it lays disability and sex to the parents' seed and
+    state of mind, which is false and wounding.
+  - **10:** Never quote to someone who is pregnant, trying to conceive, or grieving a miscarriage, stillbirth or
+    abortion: it speaks of the unborn as aware and thinking.
+  - **11:** Never quote to someone who is pregnant, trying to conceive, or grieving a miscarriage, stillbirth or
+    abortion: it speaks of the unborn as remembering and carrying evil deeds. Never quote it to someone who is ill,
+    disabled or suffering, as if they had earned it before birth.
+  - **12:** Never quote to someone who is pregnant, trying to conceive, or grieving a miscarriage, stillbirth or
+    abortion: these are words given to the unborn. Never quote it to anyone as a remark on a woman's body.
+  - **13:** Never quote to someone in despair, depressed, suicidal or newly bereaved: it is a cry with no way out, and
+    the turn comes only in the verses after it.
+  - **14 to 16:** Never quote to someone who is pregnant or grieving a pregnancy: the womb is spoken of as a place to
+    escape.
+  - **17:** Never quote to a caregiver, to someone estranged from or abandoned by family, or to the bereaved: it says
+    one burns alone for what was done for others.
+  - **18:** Never quote to someone who is pregnant, afraid of childbirth, or who has had a hard birth or lost a child
+    in birth: it dwells on the pain of being born.
+  - **20:** Never quote to anyone as medical fact: the counts of joints, sinews and hairs belong to an old list. Never
+    quote it to a married woman as a description of her place: the wife here is a figure for the intellect.
+  - **21:** Never quote to someone who is ill or anxious about their body or weight, or to anyone as medical fact: it
+    weighs out organs, fat and waste.
+- **Meanings against a public-domain translation**, as was done for the Prashna.
+- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
+  is ours.

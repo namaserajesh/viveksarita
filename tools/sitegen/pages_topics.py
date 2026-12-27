@@ -2,7 +2,7 @@
 import collections
 from html import escape as E
 
-from . import charts, guides, pages_niti, texts, urls
+from . import charts, guides, pages_niti, stories, texts, urls
 from . import components as C
 from .layout import page
 
@@ -39,11 +39,11 @@ def index(site):
     path, depth = 'topics/', 1
     cover = C.cover(site, depth, [(path, 'Topics A to Z')], 'Topics A to Z',
                     f'{len(lib.topics)} topics in everyday words, each with its Sanskrit term and every line that teaches it. '
-                    f'The {len(lib.themes)} themes and {texts.word(len(lib.areas))} areas of Life are listed under their own names too.')
+                    f'The {len(lib.themes)} themes and {texts.word(len(lib.areas))} areas of life are listed under their own names too.')
     top = sorted(lib.topics, key=lambda t: (-lib.topic_lines[t['id']], t['id']))[:POPULAR]
     tiles = ''.join(C.tile(site, depth, urls.topic(lib, t['id']), E(t['label']), E(t['gloss']), sa=t['sa'],
                            counts=[f'<b>{lib.topic_lines[t["id"]]}</b> lines']) for t in top)
-    popular = C.band('Popular', f'<ul class="tiles tiles-4">{tiles}</ul>', ident='popular-title', note=f'The {POPULAR} topics with the most lines.')
+    popular = C.band('Most lines', f'<ul class="tiles tiles-4">{tiles}</ul>', ident='popular-title', note=f'The {POPULAR} topics with the most lines.')
     popular = popular.replace('<section class="band', '<section id="popular" class="band', 1)
     groups = collections.defaultdict(list)
     for label, where, what, n in entries(lib):
@@ -56,7 +56,7 @@ def index(site):
         ('wisdom-map/', 'How ideas connect', 'The same topics on one wheel, with the threads between them'),
         ('niti/topics/', 'Niti topics', 'What Chanakya, Vidura and Krishna each say'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
-    return page(site, path=path, title='Topics A to Z: find a verse by what it is about | Wisdom Library',
+    return page(site, path=path, title='Topics A to Z: find a verse by what it is about | Vivek Sarita',
                 description=f'{len(lib.topics)} topics from anger to wealth, each in everyday words with its Sanskrit term and the verses that teach it, '
                             'plus the themes and areas of the life guide.',
                 body=cover + popular + az + nxt, styles=('cover', 'topics'), section='topics/')
@@ -78,10 +78,21 @@ def topic(site, k):
     # The topic's advice in the one shape advice has everywhere: the reading, the longer answer whole (a topic
     # page holds one answer), then what to do next as the close.
     more = guides.links_line(site, depth, k, 'sit-guide')   # a released guide on this topic, if any
+    more += stories.links_line(site, depth, k, 'sit-guide')   # and a released story, if any
     plain = (C.band('In plain words', f'<div class="advice topic-advice"><p class="answer-lead">{E(node["counsel_parts"][0])}</p>'
                     f'{C.explain(node, "h3")}{C.step(node, "h3")}</div>{more}', ident='plain') if node['counsel'] else '')
     if more and not node['counsel']:
         plain = C.band('Read further', more, ident='plain')
+    # What the topic means across the books (docs/topic-intros.tsv), in our words, with the lines it rests on. A draft
+    # reaches only a preview build, marked as a draft there; the public page has the band once the wording is approved.
+    intro = lib.topic_intro.get(k)
+    across = ''
+    if intro:
+        from .pages_life import rests_on
+        across = C.band('What the books say together', f'<p class="answer-explain">{E(intro["text"])}</p>'
+                        f'<p class="advice-from">{rests_on(site, depth, intro["verses"], "Drawn from")}</p>', ident='across',
+                        note='Draft wording, waiting for approval: shown only in the preview build.' if intro['status'] == 'draft'
+                        else 'What this topic means in the books, in our own words.')
     homes = C.band('Where it lives', charts.topic_homes(site, depth, k), ident='homes',
                    note='Which texts teach this topic, and in which chapters.')
     sections = []
@@ -112,4 +123,4 @@ def topic(site, k):
                 description=[f'{node["label"]} ({gloss}): {total} verses from the Gita, the Niti texts and more, each in Sanskrit with a plain English meaning, grouped by text.',
                              f'{node["label"]} ({gloss}): {total} verses, each in Sanskrit with a plain English meaning.',
                              f'{node["label"]}: {total} verses from the Gita, the Niti texts and more, each in Sanskrit with a plain English meaning.'],
-                body=cover + plain + ''.join(sections) + homes + goes + C.where_next(site, depth, links), styles=('cover', 'verse', 'topics', 'charts'), section='topics/')
+                body=cover + plain + across + ''.join(sections) + homes + goes + C.where_next(site, depth, links), styles=('cover', 'verse', 'topics', 'charts'), section='topics/')

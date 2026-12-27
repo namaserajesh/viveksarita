@@ -3,7 +3,8 @@ on covers, tags and charts. The texts, their order and every fact about them com
 docs/texts.json (tools/registry.py explains each field); adding a text is one record there plus its files.
 
 `sa` is the text's own title in Devanagari, copied from where the repo attests it (never typed from
-memory); a text without an attested title shows its English name alone.
+memory); a text without an attested title shows its English name alone. A collection we named ourselves (Krishna
+Niti) is attested by its own README, which says the name is ours.
 
 `lang` is the language its verses and title are written in, as an HTML language tag: 'sa' (Sanskrit) unless the
 record says otherwise. The Dasbodh is Marathi ('mr'), added 2026-11-20; the site marks its text lang="mr".
@@ -29,6 +30,8 @@ def _row(r):
            'blurb': r['blurb'], 'unit': r['unit'], 'numbering': r['numbering']}
     if r['lang'] != 'sa':
         row['lang'] = r['lang']
+    if r.get('part_of'):
+        row['part_of'] = r['part_of']
     return row
 
 
@@ -36,6 +39,7 @@ ALL = [_row(r) for r in RECORDS]          # every text, released or not, in shel
 BY_ID = {t['id']: t for t in ALL}
 RELEASED = [r['id'] for r in RECORDS if r['released']]
 TEXTS = [t for t in ALL if t['id'] in RELEASED]   # the texts this build shows; select() changes it in place
+PREVIEW = [False]   # whether this is a preview build; select() sets it. Draft wording (docs/topic-intros.tsv) shows only there
 SHELF = {r['id']: r['shelf'] for r in RECORDS}
 # The texts this build shows on each shelf; select() changes them in place with TEXTS.
 NITI = [tid for tid in RELEASED if SHELF[tid] == 'niti']
@@ -97,6 +101,7 @@ def select(preview=False, hold=()):
     preview with them). Call it before the library is loaded: model.Library leaves out the verses of every text
     not shown."""
     TEXTS[:] = [t for t in ALL if preview or (t['id'] in RELEASED and t['id'] not in hold)]
+    PREVIEW[0] = bool(preview)
     for shelf, ids in (('niti', NITI), ('scriptures', SCRIPTURES), ('short', SHORT)):
         ids[:] = [t['id'] for t in TEXTS if SHELF[t['id']] == shelf]
 

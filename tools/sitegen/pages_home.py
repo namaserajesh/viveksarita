@@ -3,6 +3,7 @@ import collections
 import hashlib
 import json
 import os
+import re
 from html import escape as E
 
 from . import components as C
@@ -13,18 +14,16 @@ from .model import BuildError, tsv_rows
 # The starting points shown on the home page, from the "What are you facing?" list in MAP.md.
 # The starting points shown on the home page, by their MAP.md label (a feeling's id is its place in the
 # map's list, which moves when a row is added).
+GLOSS_SKIP = {'help', 'helps', 'helping'}
 STARTS = ['Afraid of failing', 'Grieving someone', 'Unable to decide', 'Unable to settle my mind', 'Burnt out', 'Worried about money']
 TODAY = 'v:Gita 2.47'   # the line the page is built with; the home script puts the day's own line in its place
 DAYS = 366              # at most one line for each day of a year before the round starts again
-# The site is read anywhere, so the line names what works anywhere first: the local emergency number and a
-# directory of free helplines by country. The Indian numbers follow.
-HELPLINES = 'https://findahelpline.com/'
-# India first, as most readers are there: Tele-MANAS 14416 (free, 24x7; PIB, 4 Apr 2025 and 6 Feb 2026) and 112
-# for an emergency (MHA ERSS), then a free helpline anywhere else.
-CRISIS = ('Thinking of harming yourself, or not safe at home? In India, call <a href="tel:14416">Tele-MANAS 14416</a> '
-          '(free, 24 hours), or <a href="tel:112">112</a> in an emergency. Elsewhere, find a free helpline at '
-          f'<a href="{HELPLINES}" rel="noopener">findahelpline.com</a>.')
+# No help line box on the home page (Rajesh Namase, 2026-12-11: "remove this, it's not required", and off the Mind and
+# Life and death area pages too). The helplines stay at the end of an answer to a crisis or abuse question (answer.js
+# helpBlock; Rajesh Namase, 2026-12-02).
 LINES_SHOWN = 12        # the lines the home page's small turner steps through, the first of them shown without JavaScript
+PREVIEW = False         # build_site.py --preview sets it: draft rows of docs/myth-checks.tsv are shown only then
+VERDICT_KEY = {'Not in the text': 'absent', 'In the text, but different': 'different', 'In the text': 'present'}
 
 
 _ui = C.ui
@@ -88,13 +87,15 @@ def wheel_data(lib):
         if target in named:
             mark['named'] = 1   # its topics count as if their own names were typed (web/js/ask-core.js, touchedTopics)
         rows.append({'cues': row['cues'], 'topics': lit, **mark})
-    words = {t['id'][2:]: f"{t['label']} {t['gloss']}" for t in lib.topics}
+    # A topic lights from its name and its gloss; a gloss word that many questions carry for another reason is left out:
+    # "help" opens many questions ("help me decide") and lit Gratitude ("Remembering help received") for all of them.
+    words = {t['id'][2:]: t['label'] + ' ' + ' '.join(w for w in t['gloss'].split() if w.strip('.,;:').lower() not in GLOSS_SKIP) for t in lib.topics}
     # The situations' map labels, which the Ask engine also learns its words from: with them and the cues the
     # page reads a question for a crisis exactly as the engine does, before any data is fetched.
     sits = [s['map_label'] for s in (n for n in lib.nodes.values() if n['type'] == 'situation')]
     out = {'rows': rows, 'words': words, 'sits': sits}
-    # The fixed lines a crisis or abuse reply shows, so the reply the page draws from this check, before any data is
-    # fetched, is the whole reply: the crisis reply's comforting lines (cl), the abuse reply's (acl) and its fixed
+    # The fixed lines a crisis or abuse reply shows, so the help lines the page draws from this check are whole even
+    # when the Ask data cannot be fetched: the crisis reply's comforting lines (cl), the abuse reply's (acl) and its fixed
     # lines (al), from the same loaders and gates as ask.json, and each only once a row is approved and reviewed.
     from . import indexes
     for key, ready in (('cl', indexes.crisis_lines(lib.root)), ('acl', indexes.abuse_comfort_lines(lib.root)), ('al', indexes.abuse_lines(lib.root))):
@@ -244,6 +245,83 @@ def topic_list(site):
             f'<ul class="topic-groups">{"".join(groups)}</ul></details>')
 
 
+def claims(lib):
+    """The rows of docs/myth-checks.tsv this build shows: the approved ones, or every row in a preview build."""
+    return [r for r in lib.myth_checks if PREVIEW or r['status'] == 'approved']
+
+
+def claim_scope(lib, r, counts=None):
+    """What a check of a common claim was set against, in one sentence: every verse of a text held whole, or the
+    verses of a selection. The home page and the social kit's myth-check posts (tools/make_social.py) both say it."""
+    from .model import WHOLE_TEXTS
+    n, name = (counts or texts.stats(lib))[r['text']]['verses'], texts.IN_SENTENCE[r['text']]
+    return (f'Checked against all {n:,} verses of {name}, which the library holds whole.' if r['text'] in WHOLE_TEXTS
+            else f'Checked against the {n:,} verses of {name} the library holds.')
+
+
+def claims_band(site):
+    """Common claims, checked: popular claims about a text the library holds, each a disclosure that opens without
+    script to our check, the text it was checked against and the verses it cites, with our meaning of each. Empty
+    (no band at all) while no row is shown, so a public build never carries a draft's words."""
+    lib = site.lib
+    rows = claims(lib)
+    if not rows:
+        return ''
+    counts = texts.stats(lib)
+    items = []
+    for r in rows:
+        scope = E(claim_scope(lib, r, counts))
+        # A meaning that opens in lower case finishes the verse before it: an ellipsis says so.
+        refs = ''.join(f'<li>{site.link(0, urls.verse(v), E(C.reference(lib, v)))}'
+                       f'<span class="claim-en">{"…" if v["en"][:1].islower() else ""}{E(v["en"])}</span></li>'
+                       for v in (lib.nodes[vid] for vid in r['verses']))
+        items.append(f'<li><details class="claim-fold" id="claim-{r["id"]}"><summary>'
+                     f'<span class="claim-verdict" data-verdict="{VERDICT_KEY[r["verdict"]]}">{E(r["verdict"])}</span>'
+                     f'<h3 class="claim-q">\u201c{E(r["claim"])}\u201d</h3></summary>'   # quoted, so a skimming reader never takes a claim for our own statement
+                     f'<div class="claim-body"><p class="claim-check">{E(r["check"])}</p><p class="claim-scope">{scope}</p>'
+                     f'<ul class="claim-refs" aria-label="Verses cited">{refs}</ul></div></details></li>')
+    draft = any(r['status'] != 'approved' for r in rows)
+    note = ('Draft wording, waiting for approval: preview builds only. ' if draft else '') + \
+        'Lines often credited to these texts, set against the text itself. Open one to see why, and the verses.'
+    return ('<section class="home-band surface-page home-claims" aria-labelledby="claims-title"><div class="wrap">'
+            '<div class="band-head"><h2 class="band-title" id="claims-title">Common claims, checked</h2>'
+            f'<p class="band-note">{note}</p></div><ul class="claims">{"".join(items)}</ul></div></section>')
+
+
+def site_data(site):
+    """The site itself as data for a search engine (WebSite and Organization, the home page only), once the build has
+    a public address. No search action: search engines no longer show a site search box, and no sameAs while the site
+    has no profiles elsewhere (specification.website checklist, Rajesh Namase, 2026-12-12)."""
+    if not site.base:
+        return ''
+    home = site.url('')
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'WebSite', '@id': home + '#website', 'url': home, 'name': 'Vivek Sarita', 'inLanguage': 'en',
+         'description': 'A life guide from the Gita, the Niti texts and other old Indian wisdom.',
+         'publisher': {'@id': home + '#organization'}},
+        {'@type': 'Organization', '@id': home + '#organization', 'name': 'Vivek Sarita', 'url': home,
+         'logo': {'@type': 'ImageObject', 'url': site.url('assets/img/icon-512.png'), 'width': 512, 'height': 512}}]}
+    return '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>'
+
+
+def llms_txt(site, listed):
+    """/llms.txt (llmstxt.org): the site in a few lines for a language model, linking only to pages this build lists in
+    its sitemap (specification.website checklist, Rajesh Namase, 2026-12-12)."""
+    from .layout import ABOUT, MORE, SECTIONS
+    shown = set(listed)
+    row = lambda path, name, note='': f'- [{name}]({site.url(path)})' + (f': {note}' if note else '') + '\n' if path in shown else ''
+    # A heading only over rows: the texts' folders join once docs/release.json releases them.
+    section = lambda name, rows: f'\n## {name}\n\n{rows}' if rows else ''
+    notes = {'life/': 'everyday situations, each with advice in plain words and the verses it comes from',
+             'topics/': 'every topic the verses touch, A to Z', 'wisdom-map/': 'how the ideas and the texts connect'}
+    out = ('# Vivek Sarita\n\n> A life guide from the Gita, the Niti texts and other old Indian wisdom. A reader says what weighs '
+           'on them and gets advice in plain words, then the verses it comes from, each in the original with an English meaning.\n\n'
+           '## Start here\n\n' + ''.join(row(p, n, notes.get(p, '')) for p, n in SECTIONS + MORE[:2]) +
+           section('Texts', ''.join(row(texts.HOME[t['id']] + '/', site.lib.nodes['t:' + t['id']]['label'], t['blurb']) for t in texts.TEXTS)) +
+           section('About', ''.join(row(p, n) for p, n in ABOUT)))
+    return out
+
+
 def build(site):
     lib = site.lib
     counts = lib.meta['nodes']
@@ -275,9 +353,27 @@ def build(site):
         # While an answer is prepared: one bar that moves on as the reply comes in; the answer is drawn once, whole.
         '<div class="ask-progress" id="ask-progress" role="progressbar" aria-label="Preparing your answer" aria-valuemin="0" '
         'aria-valuemax="100" aria-valuenow="0" hidden><span class="ask-progress-bar"></span></div></form>')
+    # The answer is a conversation (task #213): a list of exchanges, each an article headed by its question; the first
+    # is this heading and body, each follow-up adds one (home.js). Under the latest answer, a box asks a follow-up; a
+    # thread written against an earlier library build offers a new conversation instead.
     answer = ('<section class="answer" id="answer" aria-labelledby="answer-title" hidden>'
-              f'<p class="answer-top"><button class="btn btn-quiet ask-again" type="button">{BACK}Ask another question</button></p>'
-              '<h2 id="answer-title" tabindex="-1"></h2><div id="answer-body"></div>'
+              f'<p class="answer-top"><button class="btn btn-quiet ask-again" type="button">{BACK}Start a new conversation</button></p>'
+              '<ol class="answer-thread" id="answer-thread" role="list"><li class="exchange"><article aria-labelledby="answer-title">'
+              '<h2 id="answer-title" tabindex="-1"></h2><div id="answer-body"></div></article></li></ol>'
+              '<div class="answer-follow" id="answer-follow" hidden>'
+              '<form class="ask-follow" id="ask-follow" novalidate hidden>'
+              # The way to a new conversation sits on the label's row, away from the box: under it, a reader who has just
+              # typed reached for it by habit and lost the thread (Rajesh Namase, 2026-12-05). The button under the box
+              # shows only when the box is gone (library updated, or a thread that ended).
+              '<div class="ask-follow-head"><label class="ask-follow-label" for="ask-follow-q">Ask a follow-up</label>'
+              '<button class="ask-again ask-follow-new" type="button">New conversation</button></div>'
+              '<div class="ask-follow-line"><textarea id="ask-follow-q" rows="1" maxlength="500" autocomplete="off" enterkeyhint="send" '
+              'data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" aria-describedby="ask-follow-error"></textarea>'
+              f'<button class="ask-send" type="submit">{UP}<span class="vh" id="ask-follow-name">Ask</span></button></div>'
+              '<p class="ask-follow-stage" id="ask-follow-stage"></p>'
+              '<p class="ask-error" id="ask-follow-error" role="alert"></p></form>'
+              '<p class="answer-stale" id="answer-stale" hidden>The library was updated.</p>'
+              '<p class="answer-again"><button class="btn btn-quiet ask-again" type="button">Start a new conversation</button></p></div>'
               # Says once that a streamed answer is whole; the lines as they arrive are not read out one by one.
               '<p class="vh" id="answer-status" role="status"></p></section>')
     hero = (
@@ -291,10 +387,10 @@ def build(site):
         'start from today’s verse or an area of life below.</p></noscript>'
         f'<div class="starts"><h2 id="starts-title">Not sure how to put it? Start from one of these</h2><ul aria-labelledby="starts-title">{starts}'
         f'<li>{site.link(0, "life/", f"All {feelings} starting points" + ARROW, cls="start-all")}</li></ul></div>'
-        f'<p class="crisis">{CRISIS}</p></div>'
+        '</div>'
         # The dial: the wheel on a disc of night, its hub on the thread that runs across the hero at the height of the
         # box's label ring. Under it, how to read it (the arrow keys named only where a keyboard is likely) and every topic as a link.
-        f'<div class="home-wheel" id="home-wheel"><a class="skip-inline" href="#read-title">Skip the topic dial</a>'
+        f'<div class="home-wheel" id="home-wheel"><a class="skip-inline" href="#texts">Skip the topic dial</a>'
         f'<div class="home-dial wheel-disc surface-cover">{wheel.box(site, 0, dial=True)}</div>'
         '<p class="wheel-note">A thread joins two topics that share lines. Type a question and the topics it touches light up, '
         'tied to the hub.<span class="wheel-keys"> Point at a topic, or tab to the dial and use the arrow keys; Page Up and Page Down move from area to area.</span></p>'
@@ -321,11 +417,15 @@ def build(site):
     note = (f'{counts["verse"]:,} verses in {counts["text"]} texts, {counts["situation"]} everyday situations, '
             f'{counts["concept"]} topics and {sum(1 for y in lib.of_type("saying") if y.get("verified"))} sayings from other traditions.')
     shelf = ('<section class="home-band surface-cover home-texts" aria-labelledby="texts"><div class="wrap">'
-             f'<div class="band-head"><h2 class="band-title" id="texts">The texts</h2><p class="band-note">{note}</p></div>'
+             f'<div class="band-head"><h2 class="band-title" id="texts" tabindex="-1">The texts</h2><p class="band-note">{note}</p></div>'
              f'{pages_text.shelf(site, 0, [t["id"] for t in texts.TEXTS], place=False, bento=True)}</div></section>')
 
-    body = hero + read + areas + shelf + f'<script type="application/json" id="wheel-data">{data}</script>'
-    return page(site, path='', title='Wisdom Library: a life guide from the Gita and Niti texts',
+    from . import paths, stories
+    story_band = stories.home_band(site)
+    body = hero + shelf + read + story_band + paths.home_band(site) + claims_band(site) + areas + f'<script type="application/json" id="wheel-data">{data}</script>' + site_data(site)
+    # Scroll reveal C (web/js/reveal.js): a band's title rises from behind its rule, so its words sit in a clipping span.
+    body = re.sub(r'(<h2 class="band-title"[^>]*>)(.*?)(</h2>)', r'\1<span class="rv-mask"><span>\2</span></span>\3', body)
+    return page(site, path='', title='Vivek Sarita: a life guide from the Gita and Niti texts',
                 description='Say what weighs on you and get advice in plain words, then the verses it comes from: the Bhagavad Gita, '
                             'Vidura, Chanakya, the Ramayana and the Upanishads.',
-                body=body, styles=('wheel', 'verse', 'answer', 'cover', 'shelf', 'home'), scripts=('home',), body_class='home', ask=False)
+                body=body, styles=('wheel', 'verse', 'answer', 'cover', 'shelf', 'home', 'voice') + (('guide',) if story_band else ()), scripts=('home', 'plans', 'voice', 'reveal') if paths.SHOWN else ('home', 'voice', 'reveal'), body_class='home', ask=False)

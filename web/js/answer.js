@@ -1,7 +1,7 @@
 // Writes an answer onto the home page. A person who asks wants an answer about their own situation, so
 // each part opens with what the lines advise in plain words, and the verse it comes from follows as the
-// source. Where a situation has no written counsel yet, the verse stands alone with why it fits. A crisis
-// phrase gets the helplines; no match gets a way to ask again.
+// source. Where a situation has no written counsel yet, the verse stands alone with why it fits. A crisis or
+// abuse question gets the same answer, the helplines at the end of it; no match gets a way to ask again.
 
 import { el, link } from './dom.js';
 
@@ -39,7 +39,7 @@ function leaf(ctx, x) {
     el('p', { class: 'leaf-ref' }, el('span', { class: 'pig', 'data-pig': d.pig[v.p], 'aria-hidden': 'true' }), link(ctx.d, v.u, v.r)),
     sanskrit(v.s, v.l), el('p', { class: 'leaf-en', text: v.e }), gloss(d, v), why, record,
     el('div', { class: 'leaf-actions' }, link(ctx.d, v.u, 'Read it in its chapter', 'btn btn-quiet'),
-      el('button', { class: 'btn btn-quiet copy-quote', type: 'button', 'data-quote': quote, text: 'Copy as a quote' }),
+      el('button', { class: 'btn btn-quiet copy-quote', type: 'button', 'data-quote': quote, 'data-forward': Boolean(v.g), text: 'Copy as a quote' }),
       el('button', { class: 'btn btn-quiet keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Save' }),
       el('span', { class: 'copy-status' })));
 }
@@ -56,7 +56,7 @@ function source(ctx, x, first) {
     el('p', { class: 'advice-en', text: '“' + v.e + '”' }), gloss(d, v),
     sanskrit(v.s, v.l), record,
     el('div', { class: 'leaf-actions' }, link(d, v.u, 'Read it in its chapter', 'btn btn-text'),
-      el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': quote, text: 'Copy as a quote' }),
+      el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': quote, 'data-forward': Boolean(v.g), text: 'Copy as a quote' }),
       el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Save' }),
       el('span', { class: 'copy-status' })));
 }
@@ -71,7 +71,7 @@ function quote(ctx, v, i, plain) {
     el('figcaption', { class: 'quote-by' }, i > 1 && !plain ? 'And ' : '', el('span', { class: 'pig', 'data-pig': d.pig[v.p], 'aria-hidden': 'true' }), link(d, v.u, v.r), plain ? '' : SAYS[Math.min(i, 2)]),
     el('blockquote', { class: 'quote-en', text: '“' + v.e + '”' }), gloss(d, v), sanskrit(v.s, v.l),
     el('div', { class: 'leaf-actions' },
-      el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': copy, text: 'Copy as a quote' }),
+      el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': copy, 'data-forward': Boolean(v.g), text: 'Copy as a quote' }),
       el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Save' }),
       link(d, d.about.checked, d.status[v.t], 'quote-record'), el('span', { class: 'copy-status' })));
 }
@@ -136,7 +136,8 @@ function advice(ctx, xs, first) {
 
 const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
 
-// The crisis reply: for a crisis phrase read on the device, and for one the guide reads. When the fixed comforting
+// The help lines alone: drawn only when a crisis or abuse question cannot be answered at all (the library's data did
+// not load); every answer the page can draw comes first, the same block at its end (appendHelp). When the fixed comforting
 // lines are in the data (docs/ask/crisis-lines.tsv, sent as `cl` only once approved and reviewed),
 // they come first, one paragraph each, so a person in distress is met calmly before any number; the opening
 // sentence is left out then, since the first comforting line says the same. Without comforting lines, or before
@@ -154,29 +155,52 @@ const CALLABLE = /\b(112|181|14490|1098)\b/;
 const callable = (text) => text.split(CALLABLE).map((part, i) => (i % 2 ? el('a', { href: 'tel:' + part, text: part }) : part)).filter((part) => part !== '');
 
 function crisis(body, d, help, lines = d && d.cl) {
+  body.replaceChildren(helpBlock(d, help, lines));
+  return 'Please talk to someone now';
+}
+
+function helpBlock(d, help, lines = d && d.cl, cls = 'answer-crisis') {
   const text = typeof help === 'string' ? help
     : Array.isArray(help) && help.every((x) => typeof x === 'string') ? help.join(' ') : '';
   const abuse = text.replace(/\s+/g, ' ').trim();
   const calm = Array.isArray(lines) ? lines.filter((line) => typeof line === 'string' && line.trim()).slice(0, 3) : [];
-  body.replaceChildren(el('div', { class: 'answer-crisis' },
+  return (el('div', { class: cls },
     ...(calm.length ? calm.map((line) => el('p', { class: 'answer-calm', text: line }))
-      : [el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' })]),
+      : [el('p', { text: 'You deserve support. This page cannot give crisis care or check on you later. Please contact someone you trust, or a service below, if it is safe to do so.' })]),
     ...(abuse ? [el('p', { class: 'answer-abuse' }, ...callable(abuse))] : []),
-    el('p', {}, 'In India, call Tele-MANAS on ', el('a', { href: 'tel:14416', text: '14416' }),
-      '. It is free, open 24 hours, and you can talk in many Indian languages. In an emergency, call ', el('a', { href: 'tel:112', text: '112' }), '.'),
-    el('p', {}, 'Outside India, call your local emergency number, or find a free helpline in your country at ',
+    // 112 is the emergency service, 14416 the mental health line: named apart (review of 2026-12-02).
+    el('p', {}, 'In an emergency in India, call ', el('a', { href: 'tel:112', text: '112' }),
+      '. For mental health support, call Tele-MANAS on ', el('a', { href: 'tel:14416', text: '14416' }), ': free, open 24 hours, in many Indian languages.'),
+    el('p', {}, 'Outside India, call your local emergency number in an emergency, or find a free helpline, including text or chat, at ',
       el('a', { href: 'https://findahelpline.com/', rel: 'noopener', text: 'findahelpline.com' }), '.')));
-  return 'Please talk to someone now';
 }
 
-// The help lines for the answer service's crisis event ({ t: 'crisis', calm, help }): `calm` is the event's comforting
+// The help lines at the end of a crisis or abuse answer (the answer drawn as for any question, then the helpline
+// numbers; the owner's decision of 2026-12-06, recorded in docs/DESIGN.md): placed after the answer and before
+// its "Start a new conversation". `help` is { help, calm } from the service, or { device: true } for the device's own
+// lines: an abuse phrasing the abuse reply's (`al`, `acl`), any other crisis the crisis reply's (`cl`). A block
+// already at the end (a guide's crisis reply draws the device's own) is replaced, so the help lines show once.
+const AFTER = 'answer-crisis-after';
+const classOf = (k) => String(k.className || (k.attributes && k.attributes.class) || '');
+export function appendHelp(ctx, body, help, early) {
+  const d = ctx.d;
+  const block = help && !help.device ? helpBlock(d, help.help, Array.isArray(help.calm) ? help.calm : [], 'answer-crisis ' + AFTER)
+    : early && early.abuse ? helpBlock(d, d && d.al, (d && d.acl) || [], 'answer-crisis ' + AFTER) : helpBlock(d, undefined, d && d.cl, 'answer-crisis ' + AFTER);
+  const kids = [...(body.children || [])].filter((k) => !classOf(k).split(/\s+/).includes(AFTER));
+  const at = kids.findIndex((k) => /\banswer-again\b/.test(classOf(k)));
+  body.replaceChildren(...(at < 0 ? [...kids, block] : [...kids.slice(0, at), block, ...kids.slice(at)]));
+}
+
+// The help lines alone for a crisis event ({ t: 'crisis', calm, help }): `calm` is the event's comforting
 // lines ([] until reviewed, and anything not an array counts as []), drawn first; `help` is the abuse reply's fixed
 // lines. Both are written by code, never by a model; the data's own `cl` is not read here. Returns the heading's text.
+// The page itself now draws the device's answer above the event's help lines (ask-service.js); kept for callers that
+// have no answer to draw.
 export function writeCrisis(ctx, body, help, calm) {
   return crisis(body, ctx.d, help, Array.isArray(calm) ? calm : []);
 }
 
-const again = () => el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Ask another question' }));
+const again = () => el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Start a new conversation' }));
 
 // A DO item without a leading "Today," or "This week:" (any case), its first letter then capitalized. An item that is
 // only the label keeps it, so nothing is drawn empty.
@@ -192,7 +216,6 @@ export function unlabeled(text) {
 // answer worked out on the device should stand in.
 export function writeGuide(ctx, body, question, g) {
   const d = ctx.d;
-  if (g.kind === 'crisis') return crisis(body, d);   // a model's reply never carries the fixed abuse lines
   if (g.kind === 'unclear' && g.ask) { body.replaceChildren(el('p', { class: 'answer-none', text: g.ask }), again()); return 'One question first'; }
   if (g.kind === 'off-topic' && g.say) { body.replaceChildren(el('p', { class: 'answer-none', text: g.say }), again()); return 'This guide answers questions about living'; }
   const parts = [];
@@ -202,7 +225,9 @@ export function writeGuide(ctx, body, question, g) {
     else if (part.v !== undefined && d.v[part.v]) parts.push(quote(ctx, d.v[part.v], 2, true));
     else if (part.s !== undefined && d.y[part.s]) parts.push(saying(d, d.y[part.s]));
   }
-  if (g.kind !== 'answer' || lead) return null;
+  // A reply the guide marked as a crisis is drawn as any answer, the device's help lines at its end (a model's reply
+  // never carries the fixed abuse lines); one with no answer parts lets the device's answer stand in.
+  if ((g.kind !== 'answer' && g.kind !== 'crisis') || lead) return null;
   const said = question.length > 90 ? question.slice(0, 87).trimEnd() + '…' : question;
   const next = g.next.length ? el('div', { class: 'answer-more answer-next' }, el('h3', { text: 'You might ask next' }),
     el('ul', {}, ...g.next.map((q) => el('li', {}, el('button', { class: 'btn btn-quiet ask-next', type: 'button', 'data-q': q, text: q }))))) : null;
@@ -222,8 +247,10 @@ export function writeGuide(ctx, body, question, g) {
       g.reading ? el('p', { class: 'answer-reading', text: g.reading }) : null,
       ...parts, act, help,
     ].filter(Boolean)))),
-    readOn, next, again()].filter(Boolean));
-  return 'For “' + said + '”';
+    readOn, next,
+    g.kind === 'crisis' ? helpBlock(d, undefined, d && d.cl, 'answer-crisis ' + AFTER) : null,
+    again()].filter(Boolean));
+  return '“' + said + '”';
 }
 
 // The fixed lines the home page carries for its own crisis check, before the Ask data is fetched (the wheel data's
@@ -238,6 +265,15 @@ export function writeAnswer(ctx, body, question, result) {
   // Without the abuse comforting lines the abuse reply leads with the opening sentence, never the crisis reply's lines.
   if (result.crisis && result.abuse) return crisis(body, ctx.d, ctx.d && ctx.d.al, (ctx.d && ctx.d.acl) || []);
   if (result.crisis) return crisis(body, ctx.d);
+  // A fixed reply (web/js/fixed-replies.js): its first paragraph, the lines it names, its closing paragraph, the words
+  // in the question's language and the lines drawn as in a guide's answer.
+  if (result.fixed) {
+    const lang = result.lang === 'en' ? null : result.lang;
+    body.replaceChildren(el('ol', { class: 'answer-lines' }, el('li', {}, el('article', { class: 'advice advice-guide' },
+      el('p', { class: 'answer-lead', lang, text: result.lead }), ...result.lines.map((x, i) => quote(ctx, x.v, i, true)),
+      el('p', { class: 'answer-explain', lang, text: result.close })))), again());
+    return '“' + said + '”';
+  }
   const lines = result.lines.slice(0, 3);
   // When a misspelled word was read as a known one, say so: the reader can see why this answer came.
   const read = result.read && result.read.length
@@ -273,5 +309,5 @@ export function writeAnswer(ctx, body, question, result) {
   body.replaceChildren(...[read, list,
     more.length ? el('div', { class: 'answer-more' }, el('h3', { text: 'Not quite it? Try these' }), el('ul', {}, ...more)) : null,
     again()].filter(Boolean));
-  return lines.some(advised) ? 'For “' + said + '”' : COUNT[lines.length] + ' for “' + said + '”';
+  return lines.some(advised) ? '“' + said + '”' : COUNT[lines.length] + ' for “' + said + '”';
 }

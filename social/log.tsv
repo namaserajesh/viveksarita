@@ -1,0 +1,4 @@
+# What the social kit drafted, by ISO week. Written only by `python3 -I -B tools/make_social.py --week <week> --mark-used`
+# after the week's posts are drafted; a preview never writes here. Read by the rotation's no-repeat window
+# (social/mix.tsv). Columns: week, kind, id.
+week	kind	id

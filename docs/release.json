@@ -1,0 +1,4 @@
+{
+  "note": "Which top-level folders search engines may index. A folder not listed here is served with X-Robots-Tag: noindex (tools/sitegen/release.py writes _site/_headers) and is left out of sitemap.xml. \"\" is the home page. Releasing a folder: add it here, merge, promote to live. Decided by Rajesh Namase, 2026-12-02: the whole site goes live, released folder by folder.",
+  "indexed": ["", "about", "life", "topics"]
+}

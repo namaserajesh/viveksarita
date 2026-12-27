@@ -7,8 +7,8 @@ Isha Upanishad as the first complete texts of the Reading Room (decision: two la
 texts and a Guide answering only from curated checked lines, Rajesh Namase, 2026-11-21; the Upanishads next in the
 content order, the same day). No verse of the Kena was stored before.
 
-**Layer and release.** The text is in the `reading` layer of `docs/texts.json`: none of its verses is offered as
-guidance until a verse is chosen for the Guide with a `Guide: yes` line, a separate later step. It is marked
+**Layer and release.** The text is in the `reading` layer of `docs/texts.json`: a verse is offered as
+guidance only with a `Guide: yes` line. Two carry one, 1.7 and 2.3 (Rajesh Namase, 2026-12-22). It is marked
 `released: true` (Rajesh Namase, 2026-11-29: "Do it"), its hand-written introduction approved (plan v2, section 7.2).
 
 ## Introduction (approved by Rajesh Namase, 2026-11-22)
@@ -16,7 +16,8 @@ guidance until a verse is chosen for the Guide with a `Guide: yes` line, a separ
 *Written 2026-11-22 for the text's Reading Room page. It goes live only once approved.*
 
 > The Kena Upanishad takes its name from its first word, "by whom". It belongs to the Talavakara school of the
-> Samaveda and is short: four sections, the first two in verse and the last two in prose, thirty-five verses in all.
+> Samaveda and is short: four sections, the first two in verse and the last two in prose, thirty-four verses in the
+> print followed here (Shankara's text counts thirty-five, splitting one verse in two).
 >
 > It opens with a question anyone can ask: what sets the mind thinking, the breath moving, the tongue speaking, the eye
 > and ear at work? Its answer is that what we are looking for is the ear of the ear and the mind of the mind, the
@@ -96,15 +97,20 @@ No e-text was copied or compared for this text.
 | doubtful | 0 |
 
 34 blocks for 35 verse numbers (the block 1.3-4 holds two). Recorded readings of Shankara's text in the witness,
-with the base kept: 2.1 दभ्रमेवापि for दहरमेवापि and no च before देवेष्वथ; 3.2 व्यजानत for व्यजानन्त; 4.4
-इतीन्न्यमीमिषदा३ for इतीति न्यमीमिषदा ३. Under the status rules (`../../README.md`) a recorded variant of another
+with the base kept: 2.1 दभ्रमेवापि for दहरमेवापि and no च before देवेष्वथ; 3.2 व्यजानत for व्यजानन्त; 3.9 आददीय for
+आददीयं; 4.2 पस्पर्शुः for पस्पृशुः; 4.4 इतीन्न्यमीमिषदा३ for इतीति न्यमीमिषदा ३ (3.9 and 4.2 were added on 2026-12-23,
+after a fresh reading of the witness from a clearer scan on 2026-12-22 showed that their Check lines said "agrees" where
+the witness has another form; the stored text was right and is unchanged). Under the status rules (`../../README.md`) a recorded variant of another
 tradition with the base reading kept does not lower a status. Every other difference from the witness is spelling
 (ꣳ, anusvara for a class nasal), word division, avagraha, or a mark the scan does not show.
 
 ## Index A, Index B and lines not to use in groups
 
-None yet. Choosing lines for the Guide, with their indexes and cautions, is a separate step after this text's
-introduction (plan v2, sections 4 and 7.2).
+No indexes yet. Two verses carry `Guide: yes`, approved by Rajesh Namase on 2026-12-22 for the answer to a doubter asking
+for proof of God: 1.7 (what the eye cannot see, by which one sees the eyes) and 2.3 (known by one who does not claim to
+know it). The second line of 1.7, "not this that people worship here", is never pointed at anyone's worship; quote the
+first line alone to a believer. Choosing further lines, with indexes and cautions, is a separate step (plan v2,
+sections 4 and 7.2).
 
 ## Corrections log
 
@@ -135,7 +141,9 @@ introduction (plan v2, sections 4 and 7.2).
   (plan v2, section 7.2). Release is then a change of `released` to true in `docs/texts.json`, together with a sentence on
   this copy in the `changes` of `basu-upanishads-1911` in `docs/editions.json`, kept out until then because the public
   Sources page prints that field.
-- **Curation for the Guide:** choosing verses for guidance, with Index A or B rows and cautions, as a separate step.
+- **Curation for the Guide:** choosing verses for guidance beyond 1.7 and 2.3, with Index A or B rows and cautions, as a separate step.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
 - **Madhva's readings:** whether दहरमेवापि, the च in 2.1 and इतीति in 4.4 are readings of the Madhva tradition or of
   this edition alone is open, as for the 1911 print's योगक्षेमान् in Katha 1.2.2 (`../../vedic/README.md`).
+
+**Devanagari title.** केनोपनिषत्: cut from the closing colophon of the 1911 Panini Office print, इति सामवेदीयकेनोपनिषत्समाप्ता ॥ (archive.org `isakenakathapran00basu`, leaf 0061, printed p. 45); the print's own heading is in Roman letters only. Page image read twice on 2026-12-04, both reads agreeing. The site shows it on the text's card.

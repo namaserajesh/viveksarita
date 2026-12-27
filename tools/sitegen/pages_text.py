@@ -1,7 +1,8 @@
 """A text's home, the shelf of texts, and the Scriptures section's first page."""
+import re
 from html import escape as E
 
-from . import chapters, charts, covers, textgraph, texts, urls
+from . import chapters, charts, covers, plans, textfacts, textgraph, texts, urls
 from . import components as C
 from .model import BuildError
 from .layout import page
@@ -9,6 +10,23 @@ from .layout import page
 
 # The home page's shelf in its bento, by place among the full texts: the first large, four medium, then wide.
 BENTO = ['book-big', 'book-m', 'book-m', 'book-m', 'book-m']
+
+
+def _tail(at, total):
+    """The classes that keep the bento's last row full (Rajesh Namase, 2026-12-11: a lone cover in the last row left an
+    empty space beside it). Wide, the covers after the first five go three to a row: one left over makes the last
+    four go four to a row (`book-w4`), two left over go half and half (`book-w2`). Medium, the covers after the
+    first go two to a row: an odd one out spans the row (`book-wide-m`)."""
+    rest, i = total - len(BENTO), at - len(BENTO)   # i: place among the covers after the first five
+    out = ''
+    if rest > 0 and i >= 0:
+        if rest % 3 == 1 and rest >= 4 and i >= rest - 4:
+            out += ' book-w4'
+        elif rest % 3 == 2 and i >= rest - 2:
+            out += ' book-w2'
+    if (total - 1) % 2 == 1 and at == total - 1 and at > 0:
+        out += ' book-wide-m'
+    return out
 
 
 def shelf(site, depth, text_ids, place=True, bento=False):
@@ -34,18 +52,19 @@ def shelf(site, depth, text_ids, place=True, bento=False):
         up = site.up(depth)
         art = f'<div class="book-art">{covers.drawing(lib, tid)}</div>'
         if tid in stack:
+            sa = f'<span class="book-sa" lang="{texts.lang(tid)}">{E(t["sa"])}</span>' if t['sa'] else ''   # its own title too, as on the tall covers
             if p and p.get('square'):
                 pic = covers.painting(up, tid, sizes='10rem', square=True)
                 slim.append(f'<div class="book book-slim has-paint" data-pig="{t["pig"]}" style="{covers.wear(tid, square=True)}">'
-                            f'<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", f'<span class="book-name">{E(name)}</span>')}</h3>'
+                            f'<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", sa + f'<span class="book-name">{E(name)}</span>')}</h3>'
                             f'<p class="book-count">{count}</p><div class="book-art">{pic}</div></div>')
                 continue
             slim.append(f'<div class="book book-slim" data-pig="{t["pig"]}">'
-                        f'<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", f'<span class="book-name">{E(name)}</span>')}</h3>'
+                        f'<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", sa + f'<span class="book-name">{E(name)}</span>')}</h3>'
                         f'<p class="book-count">{count}</p>{art}</div>')
             continue
         at = full.index(tid)
-        size = (' ' + (BENTO[at] if at < len(BENTO) else 'book-w')) if bento else ''
+        size = (' ' + (BENTO[at] if at < len(BENTO) else 'book-w') + _tail(at, len(full))) if bento else ''
         long = ' book-sa-long' if len(t['sa'] or '') > 12 else ''   # a long name is set smaller, never broken inside a word
         title = (f'<span class="book-sa{long}" lang="{texts.lang(tid)}">{E(t["sa"])}</span>' if t['sa'] else '') + f'<span class="book-name">{E(name)}</span>'
         # The line under the drawing that says what its marks stand for describes a picture a screen reader skips.
@@ -93,14 +112,18 @@ def home(site, text_id):
     cover = C.cover(site, depth, [(section, section_name), (path, name)], E(name),
                     f'{E(t["blurb"])} {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each with its {language} and a plain English meaning.',
                     display=f'<p class="cover-sa" lang="{lang}">{E(t["sa"])}</p>' if t['sa'] else '', pig=t['pig'], art=plate if plate else covers.drawing(lib, text_id),
-                    extra='<p class="cover-actions">' + site.link(depth, chapters.path(lib, files[0]), 'Start reading', cls='btn') + '</p>')
+                    extra='<p class="cover-actions">' + site.link(depth, chapters.path(lib, files[0]), 'Start reading', cls='btn') + plan_note(site, depth, text_id) + '</p>')
     # The text's introduction, written by hand (plan v2, 7.2: a Reading Room text is released only with one). A draft
     # shows only in preview builds, marked as a draft; a released text whose introduction is still a draft stops the build.
     paras, draft = texts.introduction(text_id)
     if draft and text_id in texts.RELEASED:
         raise BuildError(f'{text_id}: its introduction is still a draft; approve it (drop "(draft ...)" from the heading) before release')
-    about = C.band('About this text', ''.join(f'<p class="prose">{C.inline(p)}</p>' for p in paras), ident='about',
-                   note='Draft introduction, waiting for approval: preview builds only.' if draft else '') if paras else ''
+    # Beside the introduction, the text's details at a glance (textfacts.py); a text with no introduction yet has the
+    # details alone.
+    prose = ''.join(f'<p class="prose">{C.inline(p)}</p>' for p in paras)
+    about = C.band('About this text', f'<div class="about-grid"><div class="about-prose">{prose}</div>{textfacts.facts(site, depth, text_id)}</div>', ident='about',
+                   note='Draft introduction, waiting for approval: preview builds only.' if draft else '') if paras else \
+        C.band('At a glance', textfacts.facts(site, depth, text_id, titled=False), ident='about')
     widest = max(len(lib.by_file[f]) for f in files)
     rows = []
     for f in files:
@@ -111,7 +134,7 @@ def home(site, text_id):
         rows.append(
             f'<li class="chapter"><div class="chapter-head">{site.link(depth, chapters.path(lib, f), E(ti["short"]), cls="chapter-name")}'
             + (f' <span class="chapter-sa" lang="{lang}">{E(ti["sa"])}</span>' if ti['sa'] else '')   # an inline block: a long compound moves to the next line whole
-            + (f'<p class="chapter-place">{E(ti["place"][0].upper() + ti["place"][1:])}</p>' if ti['place'] else '') + '</div>'
+            + (f'<p class="chapter-place">{C.deva_lang(E(_curly(ti["place"][0].upper() + ti["place"][1:])))}</p>' if ti['place'] else '') + '</div>'
             f'<div class="chapter-strip">{charts.strip(lib, verses, widest)}'
             f'<p class="chapter-count">{C.count(len(verses), "verse")}' + (f', {marked} in the map' if marked else '') + '</p></div>'
             + (f'<p class="chapter-context">{C.inline(context.replace("**Context.**", "").strip())}</p>' if context else '') + '</li>')
@@ -131,11 +154,19 @@ def home(site, text_id):
         (urls.TEXT_HOME[others[0]] + '/', lib.nodes['t:' + others[0]]['label'], 'The next text on this shelf'),
         ('topics/', 'Topics A to Z', 'Find lines by what they are about')])
     return page(site, path=path, title=[f'{name}: every verse in {language} and plain English', f'{name}: {language} and plain English'],
-                description=f'{name} in the Wisdom Library: {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each in {language} with a plain English meaning, '
+                description=f'{name} in Vivek Sarita: {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each in {language} with a plain English meaning, '
                             'its topics and how it was checked.',
                 body=cover + about + parts + graph + numbering + used_band + checked + nxt,
                 styles=('cover', 'verse', 'shelf', 'charts') + (('wheel', 'textgraph') if graph else ()),
                 scripts=('textgraph',) if graph else (), section=section)
+
+
+def plan_note(site, depth, text_id):
+    """Beside "Start reading" on a text's home: its reading plan, when it has one (plans.py)."""
+    plan = plans.for_text(text_id)
+    if not plan:
+        return ''
+    return f'<span class="cover-actions-note">{site.link(depth, plans.path(plan), f"Or read it in {len(plan["days"])} days")}, a day at a time</span>'
 
 
 def scriptures(site):
@@ -150,14 +181,14 @@ def scriptures(site):
                    note=f'The {texts.word(len(texts.SCRIPTURES))} here, the {texts.word(len(texts.NITI))} Niti texts, which also have a section of their own, '
                         f'and {texts.word(len(texts.SHORT))} short selections.')
     groups = [(area['name'], sorted(area['topics'], key=lambda k: (-lib.topic_lines[k], k))) for area in lib.areas]
-    big = texts.compared()
+    big = charts.counted(lib, texts.compared())
     lead = charts.leaders(lib, big, [t['id'] for t in lib.topics])
-    says = '; '.join(f'{E(texts.BY_ID[t]["short"])}: {E(charts.leader_names(lib, tied))} ({n}{" each" if len(tied) > 1 else ""})' for t, tied, n in lead)
     heat = charts.heatmap(site, depth, big, groups, topic_path=lambda k: urls.topic(lib, k),
                           caption='Lines on each topic, by text. A deeper cell is a larger share of that text’s lines.')
-    by_text = C.band('Which text teaches what', f'<p class="chart-take">The topic each text says most about. {says}.</p>{heat}', ident='by-text',
+    by_text = C.band('Which text teaches what', f'<p class="chart-take">The topic each text says most about:</p>{charts.leaders_list(lib, lead)}{heat}', ident='by-text',
                      note='Only lines fit for guidance are counted. Shading compares within a text, so a short text is not always pale. '
-                          'The short selections are left out: a few passages are too few to compare.')
+                          'The short selections are left out: a few passages are too few to compare'
+                          + ('; so is a text with no line fit for guidance yet.' if len(big) < len(texts.compared()) else '.'))
     checked = C.band('How the texts were checked', charts.status_bars(site, depth, order), ident='checked', cls='band-raised')
     from .pages_niti import who
     gita = [(urls.TEXT_HOME['Gita'] + '/', 'Bhagavad Gita', 'Eighteen chapters, the best-known text here')] if 'Gita' in texts.SCRIPTURES else []
@@ -166,6 +197,13 @@ def scriptures(site):
         ('wisdom-map/', 'How ideas connect', 'How the texts and topics connect')])
     lead = texts.joined([texts.IN_SENTENCE[t] for t in texts.SCRIPTURES] + [f'{texts.word(len(texts.NITI))} Niti texts', 'more'])
     return page(site, path=path, title=[f'Scriptures: {texts.count_word()} texts with plain English meanings', f'Scriptures: {texts.count_word()} texts in plain English'],
-                description=f'{lead[0].upper()}{lead[1:]}: {total:,} verses, '
-                            'each in its own language with a plain English meaning.',
+                description=[f'{lead[0].upper()}{lead[1:]}: {total:,} verses, '
+                             'each in its own language with a plain English meaning.',
+                             f'{texts.count_word().capitalize()} texts, {total:,} verses, each in its own language with a plain English meaning.'],
                 body=cover + books + by_text + checked + nxt, styles=('cover', 'shelf', 'charts'), section='scriptures/')
+
+
+def _curly(s):
+    """A chapter's English name is quoted in its source heading with straight quotes; the page sets curly ones, as its
+    other quotations are."""
+    return re.sub(r'"([^"]+)"', '\u201c\\1\u201d', s)

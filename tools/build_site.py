@@ -1,4 +1,4 @@
-"""Builds the Wisdom Library site into _site/ from docs/graph.json and docs/areas.tsv.
+"""Builds the Vivek Sarita site into _site/ from docs/graph.json and docs/areas.tsv.
 
     python3 -I -B tools/build_site.py                 write _site/
     python3 -I -B tools/build_site.py --out DIR       write somewhere else
@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import audit, caution, chapters, design, guides, indexes, lastmod, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
+from sitegen import audit, caution, covers, release, chapters, design, guides, indexes, lastmod, layout, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, paths, plans, stories, texts, urls  # noqa: E402 -- imported after the sys.path insert above, which -I needs
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -56,7 +56,7 @@ def fragment(html):
     """A page without its document wrapper, for a host that supplies its own: the title, the font
     and style links, the theme script and the body's contents."""
     head = re.search(r'<head>(.*)</head>', html, re.S).group(1)
-    keep = ''.join(re.findall(r'<title>.*?</title>|<link rel="(?:preconnect|stylesheet)"[^>]*>|<script>.*?</script>', head, re.S))
+    keep = ''.join(re.findall(r'<title>.*?</title>|<link rel="(?:preconnect|stylesheet)"[^>]*>|<script(?: src="[^"]*")?>.*?</script>', head, re.S))
     return keep + re.search(r'<body[^>]*>(.*)</body>', html, re.S).group(1)
 
 
@@ -89,7 +89,8 @@ def main():
     ap.add_argument('--out', default=os.path.join(ROOT, '_site'))
     ap.add_argument('--preview', action='store_true',
                     help='for a private preview host: folder links name index.html, the home page is written without its document wrapper, '
-                         'and texts the registry (docs/texts.json) marks unreleased are built too, as are guides (docs/guides/) marked released: false. Never for publishing')
+                         'and texts the registry (docs/texts.json) marks unreleased are built too, as are guides (docs/guides/) marked released: false '
+                         'and verse headlines (docs/headlines.tsv) marked draft. Never for publishing')
     ap.add_argument('--design', action='store_true',
                     help='for judging open design choices: each page carries the live and the upgraded version of every open choice, '
                          'and a panel that switches between them (tools/sitegen/design.py). Never for publishing')
@@ -108,13 +109,17 @@ def main():
     base = args.site_url.rstrip('/') + '/' if args.site_url else ''
     if base and not (urlsplit(base).scheme in ('http', 'https') and urlsplit(base).netloc):
         sys.exit('build_site: --site-url must be a full address, such as https://example.org/')
+    try:
+        indexed = release.load(ROOT)
+    except (OSError, ValueError, KeyError) as e:
+        sys.exit(f'build_site: {e}')
     unknown = sorted(set(args.hold) - set(texts.BY_ID))
     if unknown:
         sys.exit(f'build_site: --hold names a text the registry does not list: {unknown}')
     # Which texts this build shows: the released ones; a preview build shows every text (docs/texts.json, `released`).
     texts.select(preview=args.preview, hold=args.hold)
     try:
-        lib = Library(ROOT)
+        lib = Library(ROOT, drafts=args.preview)   # a preview build shows the verse headlines still in draft (docs/headlines.tsv)
         texts.check(lib)
         if args.propose_labels:
             path = os.path.join(ROOT, caution.FILE)
@@ -126,6 +131,12 @@ def main():
         caution.load(lib)
         # Guides (docs/guides/): every file is checked; the released ones are built, or all of them in a preview build.
         guides.load(lib, preview=args.preview, hold=args.hold_guide)
+        # Stories (docs/stories/): every file is checked; the released ones are built, or all of them in a preview build.
+        stories.load(lib, preview=args.preview)
+        # Reading plans (docs/plans.tsv): every plan is checked; those whose text this build shows are built.
+        plans.load(lib)
+        # Reading paths (docs/paths.tsv): every path is checked, verse by verse, and built beside the plans.
+        paths.load(lib, {p['id'] for p in plans.read(ROOT)})
         pages = {'': pages_home.build}              # folder address -> builder
         pages['life/'] = pages_life.hub
         for a in lib.areas:
@@ -158,6 +169,8 @@ def main():
                 pages[chapters.path(lib, f)] = lambda s, f=f: pages_reader.chapter(s, f)
                 chapter_files[chapters.path(lib, f)] = f
         pages.update(guides.pages(lib))
+        pages.update(stories.pages(lib))
+        pages.update(plans.pages(lib))
         pages['niti/'] = pages_niti.home
         pages['niti/topics/'] = pages_niti.topics
         pages['niti/shared-lines/'] = pages_niti.shared
@@ -171,6 +184,8 @@ def main():
         for node in pages_map.chains(lib) + pages_map.arcs(lib):
             if pages_map.own_page(node):
                 pages[f'wisdom-map/{node["id"][2:]}/'] = lambda s, n=node['id']: pages_map.passage(s, n)
+        # Common claims, checked (docs/myth-checks.tsv): a draft row is shown only in a preview build.
+        pages_home.PREVIEW = args.preview
         if args.preview:
             pages_home.DAYS = 14   # the preview host takes a limited number of files: two weeks of daily lines is enough to try the page
         site = Site(lib, pages, explicit=args.preview, base=base, design=args.design)
@@ -182,8 +197,9 @@ def main():
             lost.absolute = urlsplit(base).path if base else '/'
         data = {'assets/data/ask.json': indexes.ask(site), 'assets/data/answer-text.json': indexes.answer_text(site),
                 'assets/data/search.json': indexes.search(site),
-                'assets/data/library.json': pages_graph.data(site), '404.html': pages_about.missing(lost)}
+                'assets/data/library.json': pages_graph.data(site), 'assets/data/paint.json': covers.picture_map(lib), '404.html': pages_about.missing(lost)}
         data.update(pages_home.days(site))
+        data.update(stories.days(site))   # empty until the round has its stories (stories.DAILY_MIN)
         data.update(pages_graph.words(site))
         if args.design:
             if base:
@@ -192,7 +208,8 @@ def main():
         if base:
             # Every page search engines may index, each with the date its sources last changed in git (sitegen/lastmod.py).
             # A page marked noindex (the search page, which waits for a word; the reader's own saved lines) stays out.
-            listed = [p for p in sorted(pages) if '<meta name="robots" content="noindex">' not in rendered[p]]
+            # A page in a folder not yet released (docs/release.json) is live but served with noindex (_headers), so it stays out too.
+            listed = [p for p in sorted(pages) if '<meta name="robots" content="noindex">' not in rendered[p] and release.released(p, indexed)]
             known = lastmod.dates(ROOT)
             if not known:
                 print('build_site: no git history to date the pages; sitemap.xml is written without lastmod', file=sys.stderr)
@@ -207,6 +224,11 @@ def main():
             data['sitemap.xml'] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                    + ''.join(f'<url><loc>{X(site.url(p))}</loc>{stamp(p)}</url>\n' for p in listed) + '</urlset>\n')
             data['robots.txt'] = f'User-agent: *\nAllow: /\n\nSitemap: {site.url("sitemap.xml")}\n'
+            data['llms.txt'] = pages_home.llms_txt(site, listed)
+        # What Cloudflare Pages serves with the files: security headers and the noindex of unreleased folders (_headers),
+        # and the one path that runs the answer service (_routes.json), so a page is never a Function call.
+        data['_headers'] = release.headers(urlsplit(base).path if base else '/', pages, indexed)[0]
+        data['_routes.json'] = json.dumps({'version': 1, 'include': ['/api/*'], 'exclude': []}) + '\n'
     except (BuildError, ValueError) as e:
         sys.exit(f'build_site: {e}')
     if os.path.isdir(args.out):
@@ -220,7 +242,7 @@ def main():
         painted = json.load(f)
     hidden = {x['file'] for tid, p in painted.items() if tid not in texts.shown()
               for x in p['files'] + p.get('square', {}).get('files', [])}
-    for folder in ('css', 'js', 'img', 'fonts'):
+    for folder in ('css', 'js', 'img', 'fonts', 'audio'):   # audio: the recorded Gita recitation (web/js/listen.js)
         shutil.copytree(os.path.join(ROOT, 'web', folder), os.path.join(args.out, 'assets', folder),
                         ignore=lambda where, names: [n for n in names if os.path.basename(where) == 'covers' and n in hidden])
     # A stylesheet's comments are notes for whoever edits it (the reason for a rule, who decided it and when).
@@ -232,14 +254,34 @@ def main():
                 text = f.read()
             with open(sheet, 'w', encoding='utf-8') as f:
                 f.write(without_comments(text))
+    # Every import between scripts names the same ?v= as the page's own script tags (layout.asset_version), so a module
+    # is loaded once under one address and a code change reaches browsers that hold the old files.
+    v = layout.asset_version()
+    for name in sorted(os.listdir(os.path.join(args.out, 'assets', 'js'))):
+        if name.endswith('.js'):
+            script = os.path.join(args.out, 'assets', 'js', name)
+            with open(script, encoding='utf-8') as f:
+                text = f.read()
+            versioned = re.sub(r"""(\bfrom\s*|\bimport\s*\(\s*|\bimport\s+)(['"])(\.\.?/[^'"?]+\.js)\2""",
+                               lambda m: f'{m[1]}{m[2]}{m[3]}?v={v}{m[2]}', text)
+            if versioned != text:
+                with open(script, 'w', encoding='utf-8') as f:
+                    f.write(versioned)
     write(args.out, 'assets/mark.svg', MARK_FILE)
     # Feed readers, crawlers and bookmark tools still ask the site's root for /favicon.ico: it gets the 32px mark.
     shutil.copyfile(os.path.join(ROOT, 'web', 'img', 'icon-32.png'), os.path.join(args.out, 'favicon.ico'))
     # What a phone needs to keep the site on its home screen: the name and the mark. Addresses are relative to this file.
+    # It installs as an app of its own window (install as an app, 2026-12-05): `display` standalone, and a stable `id`
+    # (the site's root), which the browser's install button and navigator.install() need. Never change the id: an
+    # installed copy is known by it.
     write(args.out, 'assets/site.webmanifest', json.dumps({
-        'name': 'Wisdom Library', 'short_name': 'Wisdom', 'start_url': '../', 'scope': '../', 'display': 'browser',
+        'id': '/', 'name': 'Vivek Sarita', 'short_name': 'Vivek Sarita', 'lang': 'en',
+        'description': 'A life guide from the Gita, the Niti texts and other old Indian wisdom.',
+        'start_url': '../', 'scope': '../', 'display': 'standalone',
         'background_color': '#f9f2e7', 'theme_color': '#f9f2e7',
-        'icons': [{'src': 'img/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'img/icon-512.png', 'sizes': '512x512', 'type': 'image/png'}]},
+        'icons': [{'src': 'img/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'img/icon-512.png', 'sizes': '512x512', 'type': 'image/png'},
+                  # The same emblem inside the safe zone, for a device that crops icons to its own shape.
+                  {'src': 'img/icon-maskable-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'}]},
         indent=1) + '\n')
     # The answer service's copy of the library. It sits outside the site folder: nothing in it is secret, but the
     # site serves only what a page loads.
@@ -261,7 +303,8 @@ def main():
     try:
         module = indexes.service_module(data['assets/data/ask.json'], pack, read('docs/ask/guide-rules.md'), read('docs/ask/picker-rules.md'),
                                         indexes.sanskrit_words(lib), read('docs/ask/router-rules.md'), read(indexes.POLICY_NOTES),
-                                        indexes.crisis_lines(ROOT), indexes.abuse_lines(ROOT), indexes.abuse_comfort_lines(ROOT))
+                                        indexes.crisis_lines(ROOT), indexes.abuse_lines(ROOT), indexes.abuse_comfort_lines(ROOT),
+                                        deva=indexes.deva_filter(lib), explain=indexes.explain_map(site))
     except (ValueError, BuildError) as e:
         sys.exit(f'build_site: {e}')
     if pack is None:

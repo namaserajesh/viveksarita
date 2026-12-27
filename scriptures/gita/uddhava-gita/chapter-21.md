@@ -324,7 +324,7 @@ Check: GRETIL: agrees.
 इष्ट्वेह देवता यज्ञैर्गत्वा रंस्यामहे दिवि ।  
 तस्यान्त इह भूयास्म महाशाला महाकुलाः ॥11.21.33॥  
 
-EN (ours): "Having worshipped the gods here with sacrifices, we will go and enjoy ourselves in heaven, and when that ends we will be born here into great houses and noble families."
+EN (ours): "Having worshiped the gods here with sacrifices, we will go and enjoy ourselves in heaven, and when that ends we will be born here into great houses and noble families."
 
 Status: witness-checked  
 Check: GRETIL: agrees.

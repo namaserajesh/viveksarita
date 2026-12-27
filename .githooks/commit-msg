@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# The public-repo guard reads the commit message too (maintainer's machine only).
+G="$HOME/.claude/bin/public-repo-guard.py"
+if [ -f "$G" ]; then exec python3 -I "$G" commit-msg "$1"; fi

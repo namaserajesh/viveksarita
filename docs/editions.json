@@ -230,7 +230,7 @@
   },
   {
    "id": "sa-wikisource-yoga-vasistha",
-   "title": "Yoga Vasistha, a selection of 195 verses from books 1 to 6 (vulgate)",
+   "title": "Yoga Vasistha, a selection of 202 verses from books 1 to 6 (vulgate)",
    "host": "Sanskrit Wikisource",
    "url": "https://sa.wikisource.org/",
    "permalink": "https://sa.wikisource.org/w/index.php?oldid={rev}",
@@ -276,6 +276,7 @@
     116709,
     116720,
     116721,
+    116730,
     116749,
     116750,
     116751,
@@ -306,6 +307,7 @@
     119005,
     119053,
     119058,
+    119136,
     119139,
     119141,
     119686,
@@ -347,7 +349,7 @@
    "retrieved": "2026-11-16 and 2026-11-29",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "attribution": "Yoga Vasistha, a selection of 195 verses from books 1 to 6 (vulgate), from Sanskrit Wikisource, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
+   "attribution": "Yoga Vasistha, a selection of 202 verses from books 1 to 6 (vulgate), from Sanskrit Wikisource, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
    "witnesses": [
     "The Yogavasistha of Valmiki, Nirnaya Sagar Press, Part I, 1937 third edition (archive.org dli.ernet.383737), base print for books 1 to 5: every stored verse read from its page image; the print wins where Wikisource differs",
     "The Yogavasistha of Valmiki, Nirnaya Sagar Press, Part II, 1911 (archive.org ksu.q2940.yogavasisthaofva0000wasu_x4h6), base print for book 6: every stored verse read from its page image",
@@ -420,20 +422,41 @@
   {
    "id": "vani-vilas-sankara-works-4-1910",
    "title": "Works of Sri Sankaracharya, vol. 4 (Isha, Kena, Katha and Prasna with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
-   "host": "a scan on the Internet Archive (item wg1059), read from the page images",
+   "host": "two scans of the same print on the Internet Archive (item wg1059 and a clearer second one, dli.ernet.496569), read from the page images",
    "url": "https://archive.org/details/wg1059",
    "permalink": null,
    "revisions": [],
-   "retrieved": "2026-11-21",
+   "retrieved": "2026-11-21 and 2026-12-22",
    "license": "Public domain",
    "license_url": null,
    "attribution": "Works of Sri Sankaracharya, vol. 4 (Vani Vilas Press, Srirangam, 1910); public domain, credited by choice.",
    "witnesses": [
-    "The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org in.ernet.dli.2015.345131), printed pp. 93 to 94",
-    "Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads, ed. B. D. Basu, Panini Office, Allahabad, 1911, printed p. 75 (its variant recorded)"
+    "The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org in.ernet.dli.2015.345131), printed pp. 93 to 94 for Katha 1.2.2, and PDF pp. 166 to 261 for the whole Prashna",
+    "Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads, ed. B. D. Basu, Panini Office, Allahabad, 1911, printed p. 75 for Katha 1.2.2 (its variant recorded), and PDF pp. 161 to 211 for the whole Prashna (archive.org isakenakathapran00basu), Madhva's text, its variants recorded"
    ],
-   "changes": "Katha 1.2.2 re-based on this print on 2026-11-21 (printed p. 153), its page image read in the re-base and again in a deeper check; the first line now joins मनुष्यमेत- / स्तौ across the line break as the print does. The 1911 print's योगक्षेमान् is recorded as a variant. Listed in the corrections log.",
+   "changes": "Katha 1.2.2 re-based on this print on 2026-11-21 (printed p. 153), its page image read in the re-base and again in a deeper check; the first line now joins मनुष्यमेत- / स्तौ across the line break as the print does. The 1911 print's योगक्षेमान् is recorded as a variant. Listed in the corrections log. Since 2026-12-12 the print is also the base of the whole Katha Upanishad (scriptures/upanishads/katha-upanishad/), its 119 mantras read twice from the page images on 2026-12-03; see that text's corrections log. Since 2026-12-14 it is also the base of the whole Prashna Upanishad (scriptures/upanishads/prashna-upanishad/), its 67 passages on printed pp. 238 to 305. The scan first used (wg1059) has lost many dots, so on 2026-12-22 the 67 passages were read again, twice independently, from a clearer second scan of the same print (archive.org dli.ernet.496569, leaves 237 to 304); see that text's corrections log.",
    "log": "scriptures/vedic/README.md#corrections-log",
+   "note": "Printed in 1910; public domain as a work published before 1930."
+  },
+  {
+   "id": "vani-vilas-sankara-works-5-1910",
+   "title": "Works of Sri Sankaracharya, vol. 5 (Mundaka, Mandukya and Aitareya with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
+   "host": "two scans of the same print on the Internet Archive (item wg1060 and a clearer second one), read from the page images",
+   "url": "https://archive.org/details/wg1060",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-14 and 2026-12-22",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Works of Sri Sankaracharya, vol. 5 (Vani Vilas Press, Srirangam, 1910); public domain, credited by choice.",
+   "witnesses": [
+    "The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org in.ernet.dli.2015.345131)",
+    "Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads, ed. B. D. Basu, Panini Office, Allahabad, 1911 (archive.org isakenakathapran00basu), Madhva's text, its variants recorded",
+    "Mundakopanishad with Shankara's commentary, Anandashrama Sanskrit Series 9, Poona, 1935 reprint (archive.org Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series, file ASS_009); compared only, nothing copied (ten verses of the Mundaka)",
+    "Ishadi Ashtottara Shata Upanishad, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Aitareya printed pp. 28 to 31, read once for the Aitareya"
+   ],
+   "changes": "Since 2026-12-14 the base of the whole Mundaka Upanishad (scriptures/upanishads/mundaka-upanishad/), its 64 verses on printed pp. 9 to 80 read twice from the page images and, on 2026-12-22, twice again, independently, from the clearer second scan named below, the new reads matching on every letter; see that text's corrections log. Also the base of the whole Mandukya Upanishad (scriptures/upanishads/mandukya-upanishad/, 12 mantras) and of the Mandukya Karika (scriptures/upanishads/mandukya-karika/, 215 verses), each with its own corrections log. The scan first used (wg1060) has lost many dots and lacks printed pp. 150 and 151, so on 2026-12-22 the 12 mantras were read again, twice independently, from a clearer second scan of the same print (archive.org WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-), and chapters 1 and 2 of the Karika were reread from it, with chapters 3 and 4 checked once. Since 2026-12-22 also the base of the whole Aitareya Upanishad (scriptures/upanishads/aitareya-upanishad/), its 33 passages on printed pp. 249 to 293 read twice from the page images of the same clearer scan; see that text's corrections log.",
+   "log": "scriptures/upanishads/mundaka-upanishad/README.md#corrections-log",
    "note": "Printed in 1910; public domain as a work published before 1930."
   },
   {
@@ -509,6 +532,25 @@
    "changes": "Chapter 1 (the materialist view, 17 verses and 15 prose passages) transcribed from the page images of printed pp. 1 to 7 on 2026-11-22, each page read twice independently. The closing इति of Madhava's prose left off verse 1.6, its visarga restored, as the 1924 print sets it; a gap in the type (देहातिरिक्त), two type slips (निःश्रेयस, शिश्नन्तु), a missing virama, two worn letter groups and the damaged closing line restored from the 1889 print; the editor's footnote mark and footnote left out. Listed in the corrections log.",
    "log": "scriptures/darshana/sarvadarshanasangraha/README.md#corrections-log",
    "note": "Printed in 1858; the Digital Library of India record marks it in the public domain."
+  },
+  {
+   "id": "agashe-yogasutras-1904",
+   "title": "Patanjalayogasutrani, with Vyasa's commentary and Vachaspati's gloss, and with Bhoja's Rajamartanda, ed. Kashinath Shastri Agashe, Anandashrama Sanskrit Series 47, Anandashrama Press, Poona, 1904",
+   "host": "a scan on the Internet Archive (item pys-agase-1904), read from the page images",
+   "url": "https://archive.org/details/pys-agase-1904",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-02",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Patanjalayogasutrani, ed. Kashinath Shastri Agashe (Anandashrama Sanskrit Series 47, Poona, 1904); public domain, credited by choice.",
+   "witnesses": [
+    "Sanskrit Wikisource, योगसूत्रम्/पादः १ to पादः ४, revisions 75719, 31155, 31156 and 31157 (an e-text of unrecorded origin; compared by script, never stored)",
+    "The Yoga Aphorisms of Patanjali, with the commentary of Bhoja Raja, ed. and tr. Rajendralala Mitra, Bibliotheca Indica, Calcutta, issued 1881 to 1883 (archive.org yogaaphorismspa00malwgoog; public domain), read where the base and the e-text differ"
+   ],
+   "changes": "The 195 sutras of the sutra list at the end of the volume (printed pp. 1 to 5, leaves 283 to 287) transcribed from the page images on 2026-12-02, each page read twice independently. The opening om and danda, the pada headings and closing lines left out; two misprints corrected from both witnesses (1.50, 3.24). Listed in the corrections log.",
+   "log": "scriptures/darshana/yoga-sutras/README.md#corrections-log",
+   "note": "Printed in 1904; public domain as a work published before 1930."
   },
   {
    "id": "telang-bhartrihari",
@@ -654,6 +696,191 @@
    "changes": "Transcribed from the page images; no corrections.",
    "log": "scriptures/kavya/malavikagnimitra/README.md#sources-and-verification",
    "note": "Printed in 1908; public domain as a work published before 1930."
+  },
+  {
+   "id": "kosambi-bhartrhari-1948",
+   "title": "The Epigrams Attributed to Bhartrhari, critical edition by D. D. Kosambi (Singhi Jain Series 23), Bharatiya Vidya Bhavan, Bombay, 1948",
+   "host": "a scan on the Internet Archive (item dli.ernet.507472), read from the page images",
+   "url": "https://archive.org/details/dli.ernet.507472",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-02",
+   "license": "In copyright in India until 2027; one line quoted with credit",
+   "license_url": "https://archive.org/details/dli.ernet.507472",
+   "attribution": "Vairagya Shataka 93, line 4: from D. D. Kosambi's critical edition, The Epigrams Attributed to Bhartrhari (Singhi Jain Series 23, Bombay, 1948), verse 345, printed p. 135; scan on the Internet Archive, item dli.ernet.507472.",
+   "witnesses": [],
+   "changes": "One line only: line 4 of Vairagya Shataka 93, read twice independently from the page image (leaf n239), the second read blind. Lines 1 to 3 of that verse and every other verse rest on Telang's 1874 edition.",
+   "log": "scriptures/kavya/vairagya-shataka/README.md",
+   "note": "Kosambi died in 1966, so the edition is in copyright in India until 2027; nothing beyond the one line is copied."
+  },
+  {
+   "id": "varma-shvetashvatara-1916",
+   "title": "Shvetashvatara Upanishad, ed. Siddheshvar Varma Shastri, Panini Office, Allahabad, 1916",
+   "host": "a scan on the Internet Archive (item in.ernet.dli.2015.282382), read from the page images",
+   "url": "https://archive.org/details/in.ernet.dli.2015.282382",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-14",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Shvetashvatara Upanishad, ed. Siddheshvar Varma Shastri (Panini Office, Allahabad, 1916); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadi Ashtottara Shata Upanishad, ed. Panshikar, Nirnaya Sagar Press, 1925, Shvetashvatara printed pp. 121 to 127"
+   ],
+   "changes": "Since 2026-12-14 the base of the whole Shvetashvatara Upanishad (scriptures/upanishads/shvetashvatara-upanishad/), its 113 verses read twice from the page images.",
+   "log": "scriptures/upanishads/shvetashvatara-upanishad/README.md",
+   "note": "Printed in 1916; public domain as a work published before 1930."
+  },
+  {
+   "id": "nirnaya-sagar-108-upanishads-1925",
+   "title": "Ishadyashtottarashatopanishadah (the 108 Upanishads in one volume), ed. Vasudev Laxman Shastri Panshikar, third edition, Nirnaya Sagar Press, Bombay, 1925",
+   "host": "a scan on the Internet Archive (item Ishadi108Upanishads1925INirnaySagarPress), read from the page images",
+   "url": "https://archive.org/details/Ishadi108Upanishads1925INirnaySagarPress",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-23",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Ishadyashtottarashatopanishadah, ed. Vasudev Laxman Shastri Panshikar (Nirnaya Sagar Press, Bombay, 1925); public domain, credited by choice.",
+   "witnesses": [
+    "The Saiva Upanishads with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1925 (archive.org wg1244), Kaivalya printed pp. 46 to 57, read once",
+    "The Yoga Upanishads with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1920 (archive.org wg1249), Amritabindu printed pp. 26 to 34, read once",
+    "The Samanya Vedanta Upanishads with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1921 (archive.org wg1243), Skanda printed pp. 508 to 511, read once",
+    "The Samanya Vedanta Upanishads with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1921 (archive.org wg1243), Kaushitaki printed pp. 111 to 166, read twice"
+   ],
+   "changes": "Since 2026-12-23 the base of the whole Kaivalya, Amritabindu and Skanda Upanishads (scriptures/upanishads/kaivalya-upanishad/, amritabindu-upanishad/ and skanda-upanishad/), their passages read twice from the page images (printed pp. 127 to 129 and 307); see each text's corrections log. The same print is read as a witness for the Taittiriya, Shvetashvatara, Aitareya, Vajrasuchika, Niralamba and Sarvasara. Since 2026-12-24 also the base of the whole Kaushitaki Upanishad (scriptures/upanishads/kaushitaki-upanishad/), read twice from the page images (printed pp. 165 to 175); see its corrections log. Since 2026-12-24 also the witness of the whole Brihadaranyaka Upanishad (printed pp. 75 to 121, read twice) and the base of its 3.1.3 and the end of 3.1.2, where two pages of the 1910 print are missing in every scan found. Since 2026-12-27 also the witness of thirteen Shaiva Upanishads (Akshamalika, Atharvashikha, Atharvashiras, Kalagnirudra, Ganapati, Jabali, Dakshinamurti, Panchabrahma, Rudrahridaya, Rudrakshajabala, Sharabha, Brihajjabala and Bhasmajabala), read twice.",
+   "log": "scriptures/upanishads/kaivalya-upanishad/README.md",
+   "note": "Printed in 1925 (Shaka 1847 on its title page); public domain as a work published before 1930."
+  },
+  {
+   "id": "adyar-samanya-vedanta-upanishads-1921",
+   "title": "The Samanya Vedanta Upanishads with the commentary of Sri Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1921",
+   "host": "a scan on the Internet Archive (item wg1243), read from the page images",
+   "url": "https://archive.org/details/wg1243",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-23",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "The Samanya Vedanta Upanishads, ed. A. Mahadeva Sastri (Adyar Library, Madras, 1921); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Vajrasuchika printed pp. 222 to 223, Niralamba pp. 217 to 218, Sarvasara pp. 215 to 216, read twice",
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Akshi printed pp. 442 to 445, Adhyatma printed pp. 445 to 448, Pranagnihotra printed pp. 512 to 514, Mudgala printed pp. 351 to 353, Paingala printed pp. 362 to 368, Shukarahasya printed pp. 219 to 222, read twice",
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Atma printed pp. 451 to 453, Atmabodha printed pp. 260 to 262, Ekakshara printed pp. 426 to 427, Garbha printed pp. 134 to 135, Mantrika printed p. 214, Shariraka printed pp. 392 to 393, Surya printed pp. 441 to 442, Savitri printed pp. 450 to 451, read twice",
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Muktika printed pp. 556 to 563, Maitrayani printed pp. 159 to 163, Subala printed pp. 205 to 212, read twice",
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Annapurna printed pp. 427 to 441, Maha printed pp. 369 to 392, read twice"
+   ],
+   "changes": "Since 2026-12-23 the base of the whole Vajrasuchika, Niralamba and Sarvasara Upanishads (scriptures/upanishads/vajrasuchika-upanishad/, niralamba-upanishad/ and sarvasara-upanishad/), the Upanishad text only, read twice from the page images (printed pp. 181 to 191, 416 to 420 and 444 to 453); the commentary is not stored. See each text's corrections log. The same print is read as a witness for the Skanda. Since 2026-12-23 also the base of the whole Akshi, Adhyatma, Pranagnihotra, Mudgala, Paingala and Shukarahasya Upanishads (scriptures/upanishads/akshi-upanishad/, scriptures/upanishads/adhyatma-upanishad/, scriptures/upanishads/pranagnihotra-upanishad/, scriptures/upanishads/mudgala-upanishad/, scriptures/upanishads/paingala-upanishad/, scriptures/upanishads/shukarahasya-upanishad/), the Upanishad text only, read twice from the page images (Akshi printed pp. 1 to 10; Adhyatma printed pp. 12 to 25; Pranagnihotra printed pp. 217 to 224; Mudgala printed pp. 378 to 387; Paingala printed pp. 192 to 216; Shukarahasya printed pp. 429 to 443); see each text's corrections log. Since 2026-12-23 also the base of the whole Atma, Atmabodha, Ekakshara, Garbha, Mantrika, Shariraka, Surya and Savitri Upanishads (scriptures/upanishads/atma-upanishad/, scriptures/upanishads/atmabodha-upanishad/, scriptures/upanishads/ekakshara-upanishad/, scriptures/upanishads/garbha-upanishad/, scriptures/upanishads/mantrika-upanishad/, scriptures/upanishads/shariraka-upanishad/, scriptures/upanishads/surya-upanishad/, scriptures/upanishads/savitri-upanishad/), the Upanishad text only, read twice from the page images (Atma printed pp. 90 to 97; Atmabodha printed pp. 98 to 105; Ekakshara printed pp. 106 to 110; Garbha printed pp. 168 to 180; Mantrika printed pp. 225 to 232; Shariraka printed pp. 423 to 428; Surya printed pp. 502 to 507; Savitri printed pp. 455 to 459); see each text's corrections log. Since 2026-12-24 also the base of the whole Muktika, Maitrayani and Subala Upanishads (scriptures/upanishads/muktika-upanishad/, scriptures/upanishads/maitrayani-upanishad/, scriptures/upanishads/subala-upanishad/), the Upanishad text only, read twice from the page images (Muktika printed pp. 345 to 375; Maitrayani printed pp. 388 to 414; Subala printed pp. 460 to 501; printed pp. 366, 367, 472 and 473, which the scan lacks, read in archive.org dli.ernet.326036); see each text's corrections log. Since 2026-12-24 also the base of the whole Annapurna and Maha Upanishads (scriptures/upanishads/annapurna-upanishad/, scriptures/upanishads/maha-upanishad/), the Upanishad text only, read twice from the page images (Annapurna printed pp. 26 to 89; Maha printed pp. 234 to 343), and a witness for the Kaushitaki; see each text's corrections log.",
+   "log": "scriptures/upanishads/niralamba-upanishad/README.md",
+   "note": "Printed in 1921; public domain as a work published before 1930."
+  },
+  {
+   "id": "adyar-saiva-upanishads-1925",
+   "title": "The Saiva Upanishads with the commentary of Sri Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1925",
+   "host": "a scan on the Internet Archive (item dli.ernet.496565), read from the page images",
+   "url": "https://archive.org/details/dli.ernet.496565",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-24",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "The Saiva Upanishads, ed. A. Mahadeva Sastri (Adyar Library, Madras, 1925); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Akshamalika printed pp. 420 to 423, Atharvashikha printed pp. 158 to 159, Atharvashiras printed pp. 154 to 158, Kalagnirudra printed pp. 200 to 201, Ganapati printed pp. 495 to 497, Jabali printed pp. 547 to 548, Dakshinamurti printed pp. 303 to 304, Panchabrahma printed pp. 510 to 511, Rudrahridaya printed pp. 478 to 480, Rudrakshajabala printed pp. 493 to 495, Sharabha printed pp. 305 to 307, Brihajjabala printed pp. 176 to 184, Bhasmajabala printed pp. 487 to 492, read twice"
+   ],
+   "changes": "Since 2026-12-27 the base of the whole Akshamalika, Atharvashikha, Atharvashiras, Kalagnirudra, Ganapati, Jabali, Dakshinamurti, Panchabrahma, Rudrahridaya, Rudrakshajabala, Sharabha, Brihajjabala and Bhasmajabala Upanishads (scriptures/upanishads/), the Upanishad text only, read twice from the page images (Akshamalika printed pp. 1 to 9; Atharvashikha printed pp. 10 to 19; Atharvashiras printed pp. 20 to 37; Kalagnirudra printed pp. 39 to 44; Ganapati printed pp. 58 to 64; Jabali printed pp. 65 to 68; Dakshinamurti printed pp. 70 to 78; Panchabrahma printed pp. 79 to 86; Rudrahridaya printed pp. 148 to 155; Rudrakshajabala printed pp. 156 to 164; Sharabha printed pp. 166 to 174; Brihajjabala printed pp. 87 to 127; Bhasmajabala printed pp. 129 to 146); printed pp. 120 and 121 are missing in this scan and were read in a second scan of the same print, archive.org in.ernet.dli.2015.345350. The commentary is not stored. The same print, in the scan wg1244, was read once as a witness for the Kaivalya. See each text's corrections log.",
+   "log": "scriptures/upanishads/akshamalika-upanishad/README.md",
+   "note": "Printed in 1925 (its title pages carry the year in English and in Sanskrit); public domain as a work published before 1930."
+  },
+  {
+   "id": "vani-vilas-sankara-works-6-1910",
+   "title": "Works of Sri Sankaracharya, vol. 6 (Taittiriya and Chandogya 1 to 3 with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
+   "host": "a scan on the Internet Archive (item dli.ernet.496572), read from the page images",
+   "url": "https://archive.org/details/dli.ernet.496572",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-23",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Works of Sri Sankaracharya, vol. 6 (Vani Vilas Press, Srirangam, 1910); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Chandogya printed pp. 31 to 74, read once"
+   ],
+   "changes": "Since 2026-12-23 the base of adhyayas 1 to 3 of the Chandogya Upanishad (scriptures/upanishads/chandogya-upanishad/), the passages on printed pp. 10 to 199 read twice from the page images; see that text's corrections log.",
+   "log": "scriptures/upanishads/chandogya-upanishad/README.md",
+   "note": "The scan's title leaves show no year; the set was printed in 1910, the year on the title pages of its other volumes. Public domain as a work published before 1930."
+  },
+  {
+   "id": "vani-vilas-sankara-works-7-1910",
+   "title": "Works of Sri Sankaracharya, vol. 7 (Chandogya 4 to 8 with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
+   "host": "a scan on the Internet Archive (item dli.ernet.496573), read from the page images",
+   "url": "https://archive.org/details/dli.ernet.496573",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-23",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Works of Sri Sankaracharya, vol. 7 (Vani Vilas Press, Srirangam, 1910); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Chandogya printed pp. 31 to 74, read once"
+   ],
+   "changes": "Since 2026-12-23 the base of adhyayas 4 to 8 of the Chandogya Upanishad (scriptures/upanishads/chandogya-upanishad/), the passages on printed pp. 203 to 551 read twice from the page images; see that text's corrections log.",
+   "log": "scriptures/upanishads/chandogya-upanishad/README.md",
+   "note": "The scan's title leaves show no year; the set was printed in 1910, the year on the title pages of its other volumes. Public domain as a work published before 1930."
+  },
+  {
+   "id": "vani-vilas-sankara-works-8-1910",
+   "title": "Works of Sri Sankaracharya, vol. 8 (Brihadaranyaka 1 and 2 with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
+   "host": "a scan on the Internet Archive (item dli.ernet.496574), read from the page images",
+   "url": "https://archive.org/details/dli.ernet.496574",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-24",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Works of Sri Sankaracharya, vol. 8 (Vani Vilas Press, Srirangam, 1910); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Brihadaranyaka printed pp. 75 to 121, read twice"
+   ],
+   "changes": "Since 2026-12-24 the base of adhyayas 1 and 2 of the Brihadaranyaka Upanishad (scriptures/upanishads/brihadaranyaka-upanishad/), the passages on printed pp. 8 to 349 read twice from the page images; see that text's corrections log.",
+   "log": "scriptures/upanishads/brihadaranyaka-upanishad/README.md",
+   "note": "The scan's title leaves show no year; the set was printed in 1910, the year on the title pages of its other volumes. Public domain as a work published before 1930."
+  },
+  {
+   "id": "vani-vilas-sankara-works-9-1910",
+   "title": "Works of Sri Sankaracharya, vol. 9 (Brihadaranyaka 3 and 4 with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
+   "host": "a scan on the Internet Archive (item dli.ernet.496575), read from the page images",
+   "url": "https://archive.org/details/dli.ernet.496575",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-24",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Works of Sri Sankaracharya, vol. 9 (Vani Vilas Press, Srirangam, 1910); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Brihadaranyaka printed pp. 75 to 121, read twice"
+   ],
+   "changes": "Since 2026-12-24 the base of adhyayas 3 and 4 of the Brihadaranyaka Upanishad (scriptures/upanishads/brihadaranyaka-upanishad/), the passages on printed pp. 354 to 681 read twice from the page images. Printed pp. 356 and 357 are missing in every scan found, so 3.1.3 and the end of 3.1.2 are stored from the 1925 Nirnaya Sagar print; see that text's corrections log.",
+   "log": "scriptures/upanishads/brihadaranyaka-upanishad/README.md",
+   "note": "The scan's title leaves show no year; the set was printed in 1910, the year on the title pages of its other volumes. Public domain as a work published before 1930."
+  },
+  {
+   "id": "vani-vilas-sankara-works-10-1910",
+   "title": "Works of Sri Sankaracharya, vol. 10 (Brihadaranyaka 5 and 6 with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
+   "host": "a scan on the Internet Archive (item dli.ernet.496568), read from the page images",
+   "url": "https://archive.org/details/dli.ernet.496568",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-24",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Works of Sri Sankaracharya, vol. 10 (Vani Vilas Press, Srirangam, 1910); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Brihadaranyaka printed pp. 75 to 121, read twice"
+   ],
+   "changes": "Since 2026-12-24 the base of adhyayas 5 and 6 of the Brihadaranyaka Upanishad (scriptures/upanishads/brihadaranyaka-upanishad/), the passages on printed pp. 685 to 816 read twice from the page images; see that text's corrections log.",
+   "log": "scriptures/upanishads/brihadaranyaka-upanishad/README.md",
+   "note": "The scan's title leaves show no year; the set was printed in 1910, the year on the title pages of its other volumes. Public domain as a work published before 1930."
   }
  ]
 }

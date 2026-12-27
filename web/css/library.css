@@ -30,7 +30,13 @@ html:not(.js) .lib-app { display: none; }
   position: absolute; left: var(--space-4); top: var(--space-4); right: 4.5rem; margin: 0;
   font: 500 var(--text-sm)/1.35 var(--font-ui); color: var(--s-muted); pointer-events: none;
 }
-.lib-status.is-error { color: var(--s-text); font-weight: 600; }
+.lib-status.is-error { color: var(--s-text); font-weight: 600; pointer-events: auto; }
+.lib-status.is-error::before {
+  content: "!"; display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; margin-right: var(--space-2);
+  font-size: 0.85em; font-weight: 700; border: 2px solid currentColor; border-radius: 50%;
+}
+/* With nothing drawn, the controls over the canvas have nothing to act on, so they step away. */
+.lib-failed .lib-tools, .lib-failed .lib-bar { display: none; }
 .lib-tools { position: absolute; right: var(--space-3); top: var(--space-3); display: grid; gap: var(--space-2); }
 .lib-tools .ui-ic { width: 1.25rem; height: 1.25rem; }
 .lib-ic-play { display: none; }
@@ -163,7 +169,7 @@ html:not(.js) .lib-app { display: none; }
   .lib-find .lib-form { position: relative; margin: 0; }
   .lib-find .lib-field { flex-wrap: nowrap; }
   .lib-find .lib-field input { flex: 1 1 auto; min-width: 0; }
-  .lib-find .lib-say { position: absolute; left: 0; top: calc(100% + var(--space-1)); z-index: var(--z-sticky); padding: var(--space-1) var(--space-3); background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-control); }
+  .lib-find .lib-say { margin-top: var(--space-1); padding: var(--space-1) var(--space-3); background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-control); }   /* in the flow under the field, so it never covers the canvas's status line */
   .lib-menu { position: relative; }
   .lib-menu > .lib-pop {
     position: absolute; z-index: var(--z-sticky); top: calc(100% + var(--space-2)); left: 0; width: min(27rem, 80vw); max-height: min(70svh, 44rem); margin: 0; overflow: auto;

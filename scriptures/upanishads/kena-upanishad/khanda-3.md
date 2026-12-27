@@ -72,7 +72,7 @@ Check: base: the 1911 Panini Office print, printed p. 34 (PDF p. 50), its mantra
 EN (ours): "What power is in you, such as you are?" "I could carry off all this, whatever there is on the earth."
 
 Status: print-checked  
-Check: base: the 1911 Panini Office print, printed p. 35 (PDF p. 51), its mantra 22 (khanda 3, mantra 9), page image read twice independently on 2026-11-22 with matching results; the print writes अपीदꣳ (written ं). Witness: the 1910 Vani Vilas print, printed p. 65 (PDF p. 85), page image read once: agrees, writing तस्मिꣳस्त्वयि.
+Check: base: the 1911 Panini Office print, printed p. 35 (PDF p. 51), its mantra 22 (khanda 3, mantra 9), page image read twice independently on 2026-11-22 with matching results; the print writes अपीदꣳ (written ं). Witness: the 1910 Vani Vilas print, printed p. 65 (PDF p. 85), page image read once: agrees apart from one recorded reading of Shankara's text, आददीय for आददीयं (the same verb with a different ending, "I could take"); the base reading is kept. It writes तस्मिꣳस्त्वयि.
 
 ## 3.10
 तस्मै तृणं निदधावेतदादत्स्वेति तदुपप्रेयाय सर्वजवेन तन्न शशाकादातुं स तत एव निववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति ॥ १० ॥  

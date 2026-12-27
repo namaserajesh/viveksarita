@@ -1,0 +1,12 @@
+# The social kit's weekly mix (tools/make_social.py). Cadence decided by Rajesh Namase, 2026-12-03: four posts a week,
+# two verse cards, one situation thread and one saying; every other week a myth check replaces one verse card. Raise a
+# count here to post more often.
+# Columns: kind (verse, situation, saying, myth); count (posts of this kind in a week it runs); every (1: every week,
+# 2: every other week, counted from the week index); replaces (the kind whose count drops by as many in those weeks,
+# or empty); window (weeks before the same item may be drawn again; keep it below the kind's pool size in weeks, or
+# slots stay empty: a pool is never refilled by relaxing a gate).
+kind	count	every	replaces	window
+verse	2	1		26
+situation	1	1		8
+saying	1	1		12
+myth	1	2	verse	12

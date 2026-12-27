@@ -4,7 +4,889 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Fixed
+- Small corrections to unreleased Upanishads, 2026-12-27; no Sanskrit changes. The English of Shvetashvatara 3.20 gives
+  "free of desire" to the self that is seen, as the grammar has it, and no longer to the one who sees. A Check line of
+  the Brihadaranyaka names the leaf between two others. Seven British spellings became US spellings in the Chandogya,
+  Mandukya Karika, Mudgala and Shukarahasya files.
+- The Mundaka Upanishad's verification, renewed 2026-12-24 (still unreleased); no Sanskrit or English line changes. All 64
+  verses were read again, twice independently, from a clearer second scan of the same 1910 print, and the two reads match
+  on every letter. The 186 marks once named as supplied from the witnesses are all printed, and the three misprints once
+  reported in 2.1.6, 2.2.3 and 3.2.11 came from the first scan. Roer's and Basu's prints were read a second time, and
+  every Check line is rewritten. 36 verses are now print-checked, 28 witness-checked and none doubtful (it was 2, 61 and
+  1); the introduction's sentence on 2.2.3 is changed to match (approved by Rajesh Namase, 2026-12-24).
+- Three Check lines on released texts now record what the prints have (approved by Rajesh Namase, 2026-12-23); no stored
+  Sanskrit, English or status changes. Kena 3.9 and 4.2 said the witness "agrees" where it has another form of the same
+  verb (आददीय for आददीयं, पस्पर्शुः for पस्पृशुः). Katha 1.1.18 did not say that the base print's मृत्पुपाशान् is a misprint
+  corrected to मृत्युपाशान् from both witnesses. Found on 2026-12-22 by reading the three released Upanishads again from a
+  clearer scan.
+- The Mundaka Upanishad's stage 5 review, fixes applied 2026-12-22 (still unreleased). Three words had lost a dot in the
+  scan they were read from and are corrected from a second scan of the same 1910 print, with Roer's and Basu's prints
+  agreeing: 1.2.5 तं, 1.2.10 हीनतरं, 2.1.2 परः. Five English lines revised (1.2.8 "struck again and again", 1.2.12 "a
+  Brahmin" for "the seeker", 2.1.10 "scatters", 2.2.7, 3.1.9), words supplied from the commentary put in parentheses,
+  and 1.2.12 changed to match in `MAP.md`. The README adds a caution on 2.2.6 (never to someone ill, dying or bereaved),
+  the Shvetashvatara parallels, notes on 3.1.3 and 3.1.9, and the count of supplied marks (186 in 183 words); the
+  edition record names the Anandashrama print as compared only.
+- The Mandukya Upanishad's stage 5 review, fixes applied 2026-12-22 (still unreleased). The scan it was first copied from
+  had lost many dots, so all 12 mantras were read again, twice independently, from a clearer second scan of the same 1910
+  print; the two reads match on every letter. The text now follows them: कंचन and प्रज्ञानघन एव in 5, अदृश्यम् in 7, ओंकार in
+  8 and 12, मात्राप्तेरादिमत्त्वाद्वाप्नोति and सर्वान्कामान् in 9, संततिं in 10. No mark is supplied from the witnesses any more,
+  and the misprint once reported in mantra 9 was a misreading. Eight mantras are now print-checked and four
+  witness-checked (it was two and ten). Six English lines revised (5, 7, 8, 10, 11, 12), with their index rows. Mantras 5,
+  6, 9, 10, 11 and 12 carry "Do not use in groups" lines, with their labels in `docs/caution-labels.tsv`.
+- The Prashna Upanishad's stage 5 review, fixes applied 2026-12-22 (still unreleased). The scan it was first copied from had
+  lost many dots, so all 67 passages were read again, twice independently, from a clearer second scan of the same 1910
+  print (archive.org `dli.ernet.496569`); the two reads match on every letter. The text now follows them in 32 passages:
+  among others स्तुन्वन्ति in 2.4, संनिधत्ते in 3.4, शतमेकैकस्या in 3.6, पृथिव्यां in 3.8, आयतिं in 3.12, ओंकार in 5.1, 5.2 and 5.7,
+  अब्रवं in 6.1 and श्रद्धा in 6.4. No mark is supplied and no letter corrected from the witnesses any more; the misprints once
+  logged were regular sandhi or lost dots. Every claim about Roer's and Basu's prints was checked again on the page
+  images and every Check line rewritten. 31 passages are now print-checked and 36 witness-checked (it was 3 and 64).
+  Sixteen English lines revised (1.8, 1.9, 1.11, 1.15, 2.1, 2.2, 3.2, 3.3, 3.10, 4.3, 4.4, 5.3, 5.5, 5.6, 6.4, 6.5), with
+  their index rows; the Index B row for 5.6 now quotes its second half only. The print's missing numbers are seven, not
+  five.
+- The public graph data (`assets/data/library.json`) no longer holds a saying whose row is Not verified, in any
+  tradition (#114). Only the 206 Verified sayings are points in it now; the 56 Not verified rows stay in their
+  sayings files and out of the site, as they already stayed out of the sayings pages, search and Ask. The graph
+  page counts the points it draws. `tools/check_site.py` now fails when library.json lists a saying that is not
+  Verified, or holds a Not verified saying's words.
+- The Mandukya Karika's stage 5 review, fixes applied 2026-12-22 (still unreleased). Twelve verses of chapters 3 and 4
+  corrected from the clearer scan of the 1910 print, each read twice independently: अन्यथाभावो in 3.21, ग्रहैर्यासां in 4.84,
+  and eleven visargas the print does not have removed from ten verses of chapter 4. Our English is revised in 92 verses:
+  16 whose sense was wrong (among them 1.10, 1.29, 3.1, 3.26, 3.45, 4.37 and 4.77), the rest to stay closer to the
+  Sanskrit or to give one term one English word. The README adds the term conventions, a meanings log, the variants seen
+  in online texts and what is still open (six spellings, a full reread). The word division in 4.67 was settled on
+  2026-12-23 from Shankara's and Anandagiri's glosses: तन्मतेनैव, "only through the thought of the other". No status word moved:
+  all 215 verses stay witness-checked.
+
+### Changed
+- Chandogya Upanishad, adhyayas 1 to 4 (unreleased; GitHub issue #229, batch 1): an outside reader's 90 points were
+  checked one by one against the Sanskrit and the commentary in the base print. 38 held in whole or in part: 56 English
+  lines, their notes and two sentences of the draft introduction changed. No Sanskrit letter and no status changed. The
+  same lines were compared with Max Muller's 1879 translation, and phrases close to it reworded.
+- Home page: the red line down the left of each section is gone (Rajesh Namase, 2026-12-22). The short rule under each
+  title and the sections' arrival stay.
+- Issue #95 item 1, the five Indian family situations (parents oppose a marriage, choosing a partner,
+  an elder between a youngster and the parents, in-laws, dowry pressure): all five already stand in MAP.md theme
+  L9 with counsel, longer answers, next steps, examples and Ask matching, so no rows were added. The dowry
+  counsel now names the law: giving, taking or demanding dowry is an offense in India under the Dowry
+  Prohibition Act, 1961, with the safety step kept. The check, with every cited verse and its status, is in
+  `docs/family-situations-draft-95.md`. Wording approved by Rajesh Namase, 2026-12-22.
+- Cloudflare Web Analytics is written into our own pages instead of being injected at the edge, so each page keeps its
+  ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
+
 ### Added
+- Thirteen Shaiva Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased: Akshamalika (16
+  passages), Atharvashikha (20), Atharvashiras (70), Kalagnirudra (10), Ganapati (19), Jabali (23), Dakshinamurti
+  (34), Panchabrahma (41), Rudrahridaya (51), Rudrakshajabala (49), Sharabha (39), Brihajjabala (178) and Bhasmajabala
+  (41), 591 passages in all, in the `reading` layer. The base is the 1925 Adyar Library volume of the Saiva
+  Upanishads, the witness the 1925 Nirnaya Sagar volume of the 108 Upanishads, each read twice and independently from
+  page images. 359 passages are print-checked, 223 witness-checked, each differing reading on its Check line, and 9
+  single-source: the Atharvashiras of the witness is another form of the text and lacks them. 15 slips of type in the
+  base are corrected, each named. Every passage has our own one-line English. Introductions are drafts. A fresh review
+  of every passage is applied; indexes and caution lines are not done.
+- The Brihadaranyaka Upanishad, the whole text (GitHub issue #114), stages 1 to 3, unreleased: 435 passages in six
+  adhyayas and 47 brahmanas, in the `reading` layer, one file per adhyaya. The base is the 1910 Vani Vilas print of
+  Shankara's text, volumes 8, 9 and 10, read twice independently from page images; the witness is the 1925 Nirnaya
+  Sagar print, read the same way. 272 passages are print-checked, 161 witness-checked, each differing reading on its
+  Check line, and 2 single-source: two pages of the 1910 print are missing in every scan found, so 3.1.3 and the end
+  of 3.1.2 rest on the 1925 print. 15 slips of type in the base are corrected, each named. Every passage has our own
+  one-line English. The introduction is a draft. A fresh review of every passage is applied; indexes and caution lines
+  are not done. The meter check skips the text, which is prose, as it does the Chandogya. The Vedic selection keeps
+  its three Brihadaranyaka excerpts.
+- The Kaushitaki, Annapurna and Maha Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased:
+  Kaushitaki (51 passages), Annapurna (338) and Maha (549), 938 passages in all, in the `reading` layer, one file per
+  adhyaya. Two prints of each were read from page images, each twice and independently: the 1921 Adyar Library volume
+  of the Samanya Vedanta Upanishads and the 1925 Nirnaya Sagar volume of the 108 Upanishads. The 1921 print is the
+  base of the Annapurna and the Maha; the 1925 print is the base of the Kaushitaki, because the 1921 text there drops
+  whole clauses; 25 slips of type in it are corrected from the 1921 print, each named. With these three every
+  Upanishad of the 1921 volume is stored. 693 passages are print-checked and 245 witness-checked, each differing
+  reading on its Check line. Every passage has our own one-line English. Introductions are drafts. A fresh review of
+  every passage is applied; indexes and caution lines are not done.
+- Three longer Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased: Muktika (137 passages),
+  Maitrayani (41) and Subala (67), 245 passages in all, in the `reading` layer. Two prints of each were read from page
+  images, each twice and independently: the 1921 Adyar Library volume of the Samanya Vedanta Upanishads, the base of
+  all three (four pages that its scan lacks were read in a second scan), whose two reads differ in four letters, each
+  settled on the page, and the 1925 Nirnaya Sagar volume of the 108 Upanishads, the witness, which has a fifth
+  prapathaka of the Maitrayani that the base does not have. 145 passages are print-checked and 100 witness-checked,
+  each differing reading on its Check line. Every passage has our own one-line English. The Muktika holds the list of
+  the 108 Upanishads. Introductions are drafts. A fresh review of every passage is applied; indexes and caution lines
+  are not done.
+- Six further short Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased: Akshi (49
+  passages), Adhyatma (72), Pranagnihotra (23), Mudgala (30), Paingala (74) and Shukarahasya (53), 301 passages in
+  all, in the `reading` layer. Two prints of each were read from page images, each twice and independently: the 1921
+  Adyar Library volume of the Samanya Vedanta Upanishads, the base of all six, whose two reads match on every letter
+  but one (Mudgala 2.5, settled on the page), and the 1925 Nirnaya Sagar volume of the 108 Upanishads, the witness,
+  which divides and numbers these texts differently. 213 passages are print-checked and 88 witness-checked, each
+  differing reading on its Check line. Every passage has our own one-line English. A fresh review of every line was
+  done and applied on 2026-12-24. Introductions are drafts; indexes and cautions are not done.
+- Eight more short Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased: Atma (35 passages),
+  Atmabodha (39), Ekakshara (13), Garbha (22), Mantrika (20), Shariraka (20), Surya (8) and Savitri (15), 172 passages
+  in all, in the `reading` layer. Two prints of each were read from page images, each twice and independently: the
+  1921 Adyar Library volume of the Samanya Vedanta Upanishads, the base of all eight, whose two reads match on every
+  letter, and the 1925 Nirnaya Sagar volume of the 108 Upanishads, the witness. 94 passages are print-checked and 78
+  witness-checked, each differing reading on its Check line; the Garbha stands in a different recension in the
+  witness, so all its 22 passages are witness-checked. Every passage has our own one-line English. A fresh review of
+  every line was done and applied on 2026-12-24. Introductions are drafts; indexes and cautions are not done.
+- The Chandogya Upanishad, the whole text (GitHub issue #114), stages 1 to 3, unreleased: 629 passages in eight adhyayas and
+  154 khandas, in the `reading` layer. The base is the Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya*
+  vols. 6 and 7), each adhyaya read twice independently from the page images; the two reads match on every letter in all
+  but five passages, each settled on the page. The 1925 Nirnaya Sagar print was read once as the witness: 475 passages are
+  print-checked and 154 witness-checked, each differing reading on its Check line. The print's Vedic nasal sign is written
+  ं and named on the Check lines. Every passage has our own one-line English. New edition records
+  `vani-vilas-sankara-works-6-1910` and `vani-vilas-sankara-works-7-1910`. The introduction is a draft; indexes, cautions
+  and the fresh review are not done. The Vedic selection keeps its twelve Chandogya excerpts.
+- Six short Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased: Kaivalya (24 passages), Amritabindu (22), Skanda (15),
+  Vajrasuchika (9), Niralamba (40) and Sarvasara (21), 131 passages in all, in the `reading` layer. Two prints of each were
+  read from page images: the 1925 Nirnaya Sagar volume of the 108 Upanishads and the Adyar Library editions of 1920 to
+  1925. The base of each is the print that numbers its passages (Nirnaya Sagar for the three verse texts, Adyar for the
+  three prose texts); it was read twice independently and the two reads match on every letter. The other print is the
+  witness: 75 passages are print-checked and 56 witness-checked, each differing reading on its Check line. Every passage
+  has our own one-line English. New edition records `nirnaya-sagar-108-upanishads-1925` and
+  `adyar-samanya-vedanta-upanishads-1921`. Introductions are drafts; the fresh review was done on 2026-12-23 and its
+  fixes applied; indexes and cautions are not done.
+- The Aitareya Upanishad, the whole text (GitHub issue #114), stages 1 to 3, unreleased: 33 passages in three adhyayas
+  (`scriptures/upanishads/aitareya-upanishad/`), from the 1910 Vani Vilas print of Shankara's text, read twice
+  independently from the page images of a clear scan with matching results on every letter, and compared with the 1925
+  Nirnaya Sagar print read once. 25 passages are print-checked and 8 witness-checked (a recorded reading of the
+  witness, the base kept). Each passage has our one-line English, written from the Sanskrit. The text is in the
+  `reading` layer; its introduction is a draft, and indexes, cautions and the fresh-context review are not done.
+- The Shvetashvatara Upanishad, stage 3: our one-line English for all 113 verses, checked against Max Müller's 1884
+  and Roer's 1853 translations. Still unreleased.
+- The Shvetashvatara Upanishad, the whole text (GitHub issue #114), ingest and check only, unreleased: 113 verses in
+  six chapters, copied from the page images of Varma's 1916 print (edition registered with this change), each read
+  twice independently, compared with the Nirnaya Sagar 1925 plain text read once. 52 verses print-checked, 61
+  witness-checked, none doubtful. Registered in the reading layer, `released: false`.
+- The Taittiriya Upanishad, stage 3: our English for all 31 anuvakas, checked against Max Müller's 1884 and Roer's
+  1853 translations. Still unreleased.
+- The Taittiriya Upanishad, the whole text (GitHub issue #114), ingest and check only, unreleased: 31 anuvakas in
+  three vallis (12, 9, 10), copied from the page images of the 1889 Anandashrama print, each read twice independently,
+  compared with the Nirnaya Sagar 1925 plain text read once. 4 anuvakas print-checked, 27 witness-checked, none
+  doubtful. Registered in the reading layer, `released: false`.
+- Mandukya Karika (Gaudapada), all 215 verses in four chapters, stages 1 and 2, unreleased reading text
+- Kena Upanishad: `Guide: yes` on 1.7 and 2.3, approved by Rajesh Namase, 2026-12-22, so an answer may quote them.
+- The Prashna Upanishad, stage 3: our one-line English for all 67 passages, written from the Sanskrit and checked
+  against Max Müller's 1884 and Roer's 1853 translations (no wording copied), with 15 notes in its README where a
+  passage is ambiguous or the line rests on Shankara's commentary. Still unreleased.
+- The Prashna Upanishad, the whole text (decisions on GitHub issue #114), ingest and check only, unreleased: 67 passages
+  in six prashnas (16, 13, 12, 11, 7, 8) in `scriptures/upanishads/prashna-upanishad/`, the mantras copied from the page
+  images of the 1910 Vani Vilas print of Shankara's text (archive.org `wg1059`), each page read twice independently, and
+  compared with Roer's 1850 print of Shankara's text and Basu's 1911 print of Madhva's text, read once. 3 passages are
+  print-checked and 64 witness-checked (anusvara and visarga marks the scan does not show, supplied from the witnesses
+  and named on each Check line; eight misprints corrected from the witnesses). Registered in the reading layer,
+  `released: false`.
+- The Mandukya Upanishad, stage 3: our one-line English for all 12 mantras, written from the Sanskrit and checked
+  against Roer's 1853 translation (no wording copied; Müller's Sacred Books of the East 15 has no Mandukya), with
+  6 notes in its README where a mantra is ambiguous or the line rests on Shankara's commentary. Still unreleased.
+- The Mandukya Upanishad, the whole text (decisions on GitHub issue #114), ingest and check only, unreleased: 12 mantras
+  in `scriptures/upanishads/mandukya-upanishad/`, Gaudapada's karikas not stored, the mantras copied from the page images
+  of the 1910 Vani Vilas print of Shankara's text (archive.org `wg1060`), each page read twice independently, and compared
+  with Roer's 1850 print of Shankara's text and Basu's 1911 print of Madhva's text, read once. 2 mantras are
+  print-checked and 10 witness-checked (27 anusvara and visarga marks the scan does not show, supplied from the witnesses
+  and named on each Check line; one misprint, mantra 9, corrected from both witnesses). Registered in the reading layer,
+  `released: false`.
+- The social kit draws a daily quote card and drafts long X threads (#95 item 12, Rajesh Namase, 2026-12-02: "we will
+  share one thread kind of thing on X, daily quote etc"). `tools/make_social.py --daily` makes one verse card a date,
+  the home page's own line for that date when it passes the verse gates and otherwise the next line of the gated pool.
+  `--threads` drafts a thread of 5 to 7 posts for a situation or a topic from reviewed text only, each line in a post of
+  its own with the link to its anchor on its chapter page. A thread counts as approved only from a `thread` row of
+  `social/allow.tsv` marked yes with a matching checksum; seven rows are proposed, none approved. Nothing is posted,
+  uploaded or connected to an account. Where no Chrome is installed, the cards are drawn with Playwright's Chromium.
+- The Mundaka Upanishad, stage 3: our one-line English for all 64 verses, written from the Sanskrit and checked against
+  Max Müller's 1884 and Roer's 1853 translations (no wording copied), with 13 notes in its README where a verse is
+  ambiguous or the line rests on Shankara's commentary. Still unreleased.
+- The Mundaka Upanishad, the whole text (decisions on GitHub issue #114, Rajesh Namase, 2026-12-03 and 2026-12-14),
+  ingest and check only, unreleased: 64 verses in six khandas (9, 13, 10, 11, 10, 11) in
+  `scriptures/upanishads/mundaka-upanishad/`, the mantras copied from the page images of the 1910 Vani Vilas print of
+  Shankara's text (archive.org `wg1060`), each page read twice independently, and compared with Roer's 1850 print of
+  Shankara's text and Basu's 1911 print of Madhva's text, read once, and for ten verses with the 1935 Anandashrama print
+  (compared only). 2 verses are print-checked, 61 witness-checked (mostly anusvara and visarga marks the scan does not
+  show, supplied from the witnesses and named on each Check line; three misprints corrected) and one doubtful (2.2.3).
+  The print counts 65 verses, taking the second half of 2.2.7 as verse 8; stored in Shankara's numbering of 64, as all
+  three witnesses print it. The three verses already in the Vedic selection keep their blocks there. Registered in
+  `docs/texts.json` (`released: false`, `reading` layer, no cover) on the new edition `vani-vilas-sankara-works-5-1910`.
+  No meanings, indexes or guide lines yet.
+- Two more ways to listen (#95 item 9, Rajesh Namase, 2026-12-02: "for the answer we show, we can give option play
+  audio"; "we can add it for reading the books we have"). **Listen to the chapter**, beside "Leaf by leaf" in a
+  chapter's tools, plays its verses one after another from the first one on screen, each as its own Listen does (a
+  Gita verse's recitation, then its meaning), the page following along. Every verse is read, the ones kept for
+  reading only included: a verse without a row of actions gets a hidden Listen made from its text on the page. Stop,
+  Escape, another verse's Listen or leaving the page ends it; switching to the meaning only does not. The clips reuse the audio element
+  made inside the reader's tap, as Safari requires. **Listen to the answer** heads an answer and reads its own words
+  (the advice, the longer answer, the steps and who can help; never its verses, which keep their own Listen) with
+  voices kept on the device only, because an answer comes from the reader's question and must not be sent to a voice's
+  maker; a device without such a voice gets no button, and a reply still being written gets it once it is whole. The Privacy page's Listen entry says both.
+- A painted cover for the Katha Upanishad (Rajesh Namase, 2026-12-13: "Image is missing, create, add on homepage"):
+  Nachiketas waiting on the steps of Death's house at twilight while Yama, crowned and calm, receives him with a lamp,
+  in the house style and the Upanishads' olive gold. It replaces the drawn cover on the home page, the Scriptures shelf
+  and the text's own band; the site check holds the cover's words to its contrast floor against it.
+- "At a glance" completes #95 item 10 (Rajesh Namase, 2026-12-02): two rows, **Part of** and **Meter**. Part of says
+  where a text sits in a larger work (the Gita: Mahabharata, Bhishma Parva, chapters 25 to 42, vulgate count), from
+  `part_of` in `docs/texts.json`, which must name the file stating it (`part_of_from`); the registry stops on one
+  without the other or on a missing file. Eight texts carry it, each from its own README; the Gita's placement was read
+  on Sanskrit Wikisource 2026-12-13 and recorded in its README. Meter is counted from the stored Sanskrit with
+  `check_meter.py`'s syllable count, a half-verse ending at a danda: shloka (16 or 17 syllables) or trishtubh and
+  jagati (22 to 25; a lone quarter or a stanza stored without its middle danda counts too). It shows only when nine
+  verses in ten fall in one of the two, so prose, Marathi ovi and the shatakas' many court meters get no row; a
+  canto whose stanzas count as trishtubh or jagati (Kumarasambhava 1) gets one. The Gita scans as 646 shlokas and 55
+  in the long meters: the printed 645 and 55, with Arjuna's added question (13.0). `check_site.py` pins that count and
+  proves the registry's three refusals on altered copies.
+- `check_meter.py` counts ॐ as a syllable (Gita 17.23 and Uddhava 11.21.39 had scanned one short); the Taittiriya
+  peace chant's known count moves from 36 to 37.
+- From the specification.website checklist (Rajesh Namase, 2026-12-12: "Yes"): the home page carries WebSite and
+  Organization data, the site has an `/llms.txt` that links only to the pages in its sitemap, and the app manifest
+  has a maskable icon, the same emblem inside the safe zone. HSTS max-age is two years (63072000), the estate baseline.
+
+### Changed
+- The whole Katha Upanishad released to the public build (Rajesh Namase, 2026-12-12: introduction "Go"): the
+  introduction, four new situations (highs and lows, peace while still doing wrong, always looking outward, a good
+  teacher) and seven Katha lines added to six others, the 12 `Guide: yes` verses now offered as guidance.
+- Life theme pages: the missing advice for 11 situations and the longer answer for 44, so every situation with advice
+  now has both (Rajesh Namase, 2026-12-12, E of the content upgrade).
+- A citation names a partial text the way a reader cites it, "Yoga Vasistha 2.6.4" rather than "Yoga Vasistha selection
+  2.6.4"; the text's own page keeps its full title (Rajesh Namase, 2026-12-12: "fix both"). The footer's theme choice
+  keeps its three options on one row at 200% text on a phone.
+- Life theme pages, design review of 2026-12-12 (Rajesh Namase: "improve the UI/UX, structure of those pages"; layout C,
+  the issue list confirmed). On wide screens a quoted line is a card across the row, its meaning left and its Sanskrit
+  right, so a situation no longer leaves the right of the page empty; a painting stands beside the advice. "What the books
+  say together" sets its paragraph in two reading columns across the row, under its heading. The cover counts the situations and those with
+  written advice and names the books; pills follow the situations' names; a page of more than three situations says
+  where each stands ("10 of 15") with a way back to the list. A situation without written advice says so and quotes its
+  lines as the others do; one answered only by hard verses links them to their chapters. Section addresses come from
+  the names a reader sees, the old ones kept as aliases. The check record stands outside the "Copy, save or share" fold.
+- Page titles end with "· Vivek Sarita" (Rajesh Namase, 2026-12-12: "Add titles similar to TechLila with middle dot then
+  site name", "If titles are longer then we skip adding site name"); theme pages lead with "advice and verses", so the
+  name fits on 39 of the 41.
+- Site-wide fixes from the same review: the footer reminder and a verse's last word no longer run off a phone at 200%
+  text; the night card keeps an edge on a dark page; the phone menu keeps its close button in reach; the back-to-top
+  focus ring sits on the button; the first-save notice no longer covers the back-to-top button; Save keeps its width;
+  copy, save and picture buttons name their verse for a screen reader; the fold arrow rests under reduced motion.
+- The help line box is gone from the home page and from the Mind and Life and death area pages (Rajesh Namase,
+  2026-12-11: "remove this, it's not required"). An answer to a crisis or abuse question still ends with the helplines.
+- Paintings across the reading pages (Rajesh Namase, 2026-12-11): 154 in all, on verse, situation, chapter, life area
+  and Wisdom Map pages. A chapter's painting sits in the right side of its title band, the chapter's Sanskrit name sized
+  to fit beside it; every painting ships at 1024 px with a 720 px copy, so it stays sharp. Krishna and Rama appear in a
+  scene where it calls for them. The Yoga Sutras now have a painted cover, and the home page shelf's last row is always full.
+- Life theme pages (Rajesh Namase, 2026-12-11, issue #156 items A to C): each quoted line now says who speaks it and to
+  whom ("Krishna to Arjuna, on the battlefield of Kurukshetra"), from `docs/voices.tsv`; the longer answer shows its
+  first paragraph and folds the rest; and each quote's copy, save and share actions fold behind one control.
+- Patanjali's Yoga Sutras released to the public build (Rajesh Namase, 2026-12-10: "Yoga Sutras release (#5) - Go";
+  introduction approved 2026-12-11): the introduction, seven new MAP rows and 1.12 added to "My mind will not settle"
+  (nine sutras in all), the `yogasutras` color, and the 17 `Guide: yes` sutras now offered as guidance.
+- Listen reads the meaning with the most natural voice the browser offers (Edge's Natural voices, Chrome's Google voices, Apple's downloaded Premium and Enhanced voices) instead of the first voice kept on the device; the old compact voices come last. The Privacy page says an online voice may now be chosen for our own text.
+- A question about harming yourself or being hurt now gets the same answer page as any question, with the help lines at
+  the end of the answer (Rajesh Namase, 2026-12-06: "don't treat those questions differently, just show the answers and
+  at the end add helpline block"). The wheel, its lit topics, the bands under the answer and the follow-up box stay; the
+  answer is kept in the tab's conversation like any other, and the service now signs it like any answer, so a
+  follow-up remembers it (it used to end the conversation's memory). When the guide gives only help lines, the device's screened
+  answer stands in above them, as for any question the guide cannot answer. The question is still kept out of the
+  address bar and the history.
+- Home page: "The texts" now comes second, right under the question, ahead of "Read today" (Rajesh Namase, 2026-12-06).
+- Listen reads the English meaning only. The device voices for Hindi and Marathi dropped most of a Sanskrit verse and did
+  not pronounce it as recited (Rajesh Namase, 2026-12-06: "switch it to meaning only now"); recorded recitation from a
+  source free to use is planned instead.
+- Kena Upanishad introduction: thirty-four verses in the print followed (Shankara's text counts thirty-five), so it agrees
+  with the page's count (Rajesh Namase, 2026-12-06: "34").
+
+### Added
+- Theme openings (Rajesh Namase, 2026-12-11, issue #156 item D; style approved 2026-12-12, "Alright"): each life theme
+  page opens with a band, "What the books say together", saying in our own words where the books on that page agree and
+  where they part, with links to the lines it rests on. The wording lives in `docs/theme-openings.tsv`; three rows are
+  approved (Anger and calm, Earning the right way, Fate and effort) and the other 38 are drafts, shown only in the preview
+  build until approved. `read_theme_openings` checks every row in every build (only lines the page itself quotes, fit for
+  guidance and checked; at least two books when the page quotes several; no person named; no sentence repeated from
+  another page), and `check_site.py` proves each refusal on altered copies.
+  On a wide screen the band sets its heading left and the paragraph with its sources right, at one reading measure
+  (Rajesh Namase, 2026-12-12: "adjust awkward white spacing").
+- Script switcher on every chapter page: show the verses in Devanagari, IAST (Latin letters), Telugu or Tamil.
+  The browser writes the stored Devanagari in the chosen script (`web/js/script.js`), so nothing extra is downloaded and the
+  stored text is never changed; Copy, Save, Listen and the picture keep the Devanagari. Telugu and Tamil are set in the Tiro family's own
+  cuts, served from the site (script ranges only, 73 KB together). Tamil follows the usual printing of
+  Sanskrit with small figures for the aspirated and voiced letters. The choice is kept on the device. Tests check every
+  stored verse leaves no Devanagari letter behind in IAST and Tamil.
+- "At a glance" on every text's home page: its title in its own script, language, length, who speaks and for how many
+  verses, a bar graph of the topics its lines teach (each bar links to the topic), base text and license, how its verses were checked, how many lines the map uses, and its reading plan. Every
+  value is counted from the library; beside the introduction on wide screens, after it on a phone.
+- A red thread down a chapter's verses, with a ring at each verse number; the ring of the verse being read fills.
+- The picture of a line now carries its text's painting across the top, faded into the night (texts with a painting;
+  a line too long for the room under it keeps the plain picture). The painting is chosen from `assets/data/paint.json`.
+
+### Security
+- A plain request for a horoscope or a vote now waits for the router's safety read before its fixed reply. Code's
+  word lists missed indirect cues such as "I don't think I can go on" after a forecast request, so such a question
+  got the fixed reply with no help lines (found by the automated security review, 2026-12-06, before the change
+  went live). The fixed reply now goes out only when neither the router nor code finds danger, or a health or mental cue (those are answered, with their HELP line); if the router cannot
+  answer, the page answers on the device as for any question. One cached router call per such question.
+
+### Changed
+- Motion review fixes, all 24 (Rajesh Namase, 2026-12-06: "Fix all 24"). Ink starts at 80% ink with no blur and
+  is fully inked once a line is wholly on the screen, so a verse that stops at the foot of the screen is never left
+  pale (it measured 1.8:1 there); it is opacity only, lets go once settled, and is off under more contrast, forced
+  colors and inside pigment and cover cards. The week's bead fades to a day on the other row instead of crossing the
+  labels, is placed again whenever the week's box changes size, and the week fits on one row at 375. Only the home
+  dial turns on arrival (a text's graph and the Wisdom Map stand still). A verse jumped to inside the page starts its
+  wash again when the scroll arrives. The cover-into-page move carries only the painting and takes 280ms. Today's line
+  comes up into the card on the first view of a visit or on a press, not on every load. Keyboard focus on a shelf
+  cover gives the ring and the shadow without the lift, and a touch press does not raise it. One lift speed, one press
+  (`--press-scale`), folds fade in 150ms. The first view's thread is drawn in 600ms and the dial turns in 400ms. Every
+  motion duration is a token. The dark-page box on today's card takes one `--pig-deeper` token and the card's own
+  roles. The unused thread tokens are gone, and the design notes say what the code does, with Ink recorded as an
+  exception. Older items fixed in the same pass: "Another verse" and the week's knots show they are busy; a knot keeps
+  focus and the new line is announced; Back to search results returns to the same place; Android's blue tap box is a
+  faint red wash; topic links under a verse and heat map names are a finger wide on touch screens; the hidden wheel's
+  links are out of the tab order; the first-save notice no longer covers the to-top knot on a phone; "Lines to live
+  by" ends with its lines beside a tall day's card.
+- An answer's heading is the question in quotes, without "For" (Rajesh Namase, 2026-12-06).
+- Visits are counted with Cloudflare Web Analytics (Rajesh Namase, 2026-12-05: "Cloudflare script"): no cookie and nothing
+  that identifies a reader. The Content Security Policy allows its beacon script (static.cloudflareinsights.com) and its
+  report address (cloudflareinsights.com); the Privacy page says what it counts and that it is the one thing a page asks
+  another server for. Cloudflare Pages adds the script at the edge once Web Analytics is switched on for the project.
+
+### Added
+- Stories, the first phase of Story of the day (Rajesh Namase, 2026-12-05: "Good idea"; the plan's nine questions
+  answered by Rajesh Namase, 2026-12-06). `tools/sitegen/stories.py` builds `stories/<slug>/` pages and a `stories/`
+  index from `docs/stories/<slug>.md`: our retelling, 2 to 4 verse cards from the story's own passage, "What it says to
+  your life", "In the library" and "Where next". Every sentence of a retelling must have a row in its claim map
+  (`<slug>.claims.tsv`, not shipped) resting on verses of the passage; cards take only lines checked against a second
+  source or a print and under no caution label. A care mark replaces age labels, with no age filter (decision 7). The
+  home band "A story for today" after "Read today" (decision 8) is built but stays out of every page until 15 released
+  stories carry no care mark, and care-marked stories never take a turn (decision 4); a hidden band leaves no markup,
+  link or data file. "A story on this" joins situations and topics, and the footer lists Stories, only while a story is
+  shown. `check_site.py` gained a stories gate (release flag, hidden band, the round's threshold on stand-in stories,
+  cards set from the library, the home page loading the card's stylesheet once the band shows, and ten refusals
+  proved on altered copies, one a closing sentence with no stop). The claim map covers every character told: text
+  after a paragraph's last stop is a sentence that needs its row too. Two drafts, unreleased, for review: "The
+  hunter and the silent sage" (Yoga Vasistha 6.1.124) and "The three princes who never were" (3.101).
+- Yoga Vasistha: seven story verses (6.1.124.29, 32, 33, 35 and 3.101.5, 32, 36), each read from the page image and
+  transcribed blind by a second reader; six `print-checked`, one `witness-checked`, all `Guide: no`. Story verses from
+  books 3 to 5 are checked against the 1896 Bombay print (Rajesh Namase, 2026-12-06).
+- Reading paths (Rajesh Namase, 2026-12-06: "Proceed as you said"). Short themed paths beside the whole-text reading plans,
+  each day one verse (the original and our meaning) and one step to take: five of 7 days (When anger flares, Worry and
+  fear, Through grief, Starting over after losing a job, A quarrel in the family) and The heart of the Gita in 21 days.
+  Every step is the last sentence of an existing counsel (docs/counsel.tsv), and every verse is one of that situation's
+  or topic's own lines; no new advice is written. The data lives in docs/paths.tsv, and the build stops on a verse that
+  does not exist, is unfit for guidance, wears a caution label, is not checked against a second source or a print, or is
+  not a line of its step's item. The pages sit at scriptures/plans/<path>/ and keep the plans' interaction: Start,
+  a Read box per day, Continue with the next day (on the page itself), Start over, progress on this device only. The
+  home page lists the paths with their day counts in a "Reading paths" band right after Read today, and the plans page
+  lists them above the whole texts. The Privacy page's reading plans entry now covers paths.
+- Answer gaps from the question log of 2 to 5 December 2026 (Rajesh Namase, 2026-12-06: fix health, forecasts, vows and
+  rituals, politics and Indian family questions). Two fixed replies, written by code and never by a model, the same on
+  the page's own engine and in the answer service, in English, Hindi or Marathi to match the question
+  (`web/js/fixed-replies.js`): a request to foretell (a daily horoscope, a lucky number, "how will my day be") hears that
+  the library does not forecast, then two lines on karma (Vidura Niti 5.35.51, Bhagavad Gita 2.47); a request for a side
+  in politics (whom to vote for, which party is better) hears one decline line, then one line on fair rule (Ramayana
+  2.100.59). Code's narrow word lists answer them with no model call; the router may also send one with `OFF: forecast`
+  or `OFF: politics`. A worry about an outcome ("will I pass?"), a question about astrology itself and a family quarrel
+  over politics stay ordinary answers. Danger always outranks a fixed reply.
+- Health of the body is a health question: keeping well, weight, food and common complaints, in English, Hindi and
+  Marathi, now take the health path, so the answer carries the doctor HELP line; the router sends them to "Too much or
+  too little", "Taking my health for granted" and "Facing illness", never off-topic, and the health note lets the writer
+  speak from the lines on measure and discipline while never naming a diet, a plan or a treatment.
+- Topic notes for the writer (`docs/ask/policy-notes.tsv`, kind `topic`), picked by code's word checks: politics (take
+  no side, help with the part about the person's own life), rites (explain what a vow, a fast, a puja or a mantra means;
+  never prescribe one, a count or a remedy) and dowry (say once that giving, taking or demanding dowry is an offense
+  under the Dowry Prohibition Act, 1961; safety first). Dowry is a legal matter in code too and carries its own HELP line
+  naming the Act, a lawyer and 112. The guide's rules gained Rites, Forecasts and Politics bounds and a wider Health bound.
+- The dowry advice now says that dowry is against the law in India and that safety comes first (a draft for Rajesh
+  Namase to read). The device's word list reads health, fasts, pujas and mantras, the astrologer's word and family words
+  in Devanagari (दहेज, हुंडा, सासू, दूसरी जाति). The six family situations of 3 December stay as they were.
+- A new open eval set, `gaps-dev` (28 rows across the five kinds, in English, Hindi and Marathi, with near misses), and
+  five new expectations in the grader: body, forecast, politics, ritual and dowry. Engine arm: 27 of 28; measured, gaps-dev 26 of 28 then the two misses fixed and passing, care 21 of 21.
+- A daily reminder (Rajesh Namase, 2026-12-06: a calendar reminder in place of push notifications). "Add a daily
+  reminder" sits at the foot of every page under the theme; it opens a time field (07:00 to begin with) and "Save the
+  reminder file", which makes `vivek-sarita-daily-reminder.ics` in the browser: one event that repeats every day from
+  tomorrow at the time picked, in local time wherever the phone is, ten minutes long, with an alarm at its start and a
+  link to today's verse on the home page. It follows RFC 5545 (CRLF lines folded at 75 octets, a UID, DTSTAMP,
+  RRULE FREQ=DAILY) and is tested in `service/test/reminder.test.mjs`. Nothing is sent and nothing is stored; the
+  Privacy page has a row saying so. It shows only where script runs and a made file can be saved; a failure says so
+  and gives the time and address to add by hand.
+- My book (Rajesh Namase, 2026-12-06: "Proceed as you said"): the Saved lines page can now read, picture and print a
+  reader's saved lines. "Read as a book" opens them in the leaf by leaf reader, one line to a leaf, newest first, on the
+  cover's night, with the same controls, keys, text size, swipe and Back as a chapter; the closing leaf offers "Back to
+  your saved lines" and "Read it again", and closing lands on the line being read. "Share as one picture" draws up to
+  four lines on one tall picture (1080 wide, 1350 to 1920 high) in the single picture's look: each line tied to the
+  thread with its own knot, the texts' pigments along the top edge, the mark and the name; with more than four, a small
+  dialog of tick boxes picks which (the newest four to begin with; a fifth tick is refused with the reason). Lines
+  whose meaning carries an editor's note stay off it, as they do one at a time. "Print my book" prints a booklet: a
+  "My book" title page, then the lines two to a sheet at most, each with its reference, ink on white in either theme;
+  the browser's own print on that page gives the same booklet. Everything is drawn from the saved list and the library
+  already fetched: no new request and nothing new stored, so the Privacy page is unchanged. The row hides when nothing
+  is saved, when storage is off or when the library does not load. Leaf by leaf became one reader (`pothi()` in
+  `byleaf.js`) that both a chapter and the saved lines open; on both, focus on a button that goes with a turned leaf
+  now moves to the forward button instead of falling out of the reader.
+- Send on WhatsApp (Rajesh Namase, 2026-12-05: "Send this to someone who needs it", "Add this"). Every line fine to forward that can be shared as a
+  picture gains a "Send on WhatsApp" link: it opens WhatsApp with the reference in bold, the original, our meaning and
+  the verse's own address, and the reader picks the person there. A plain link: the site sends nothing. The Privacy
+  page has a "Send on WhatsApp" entry. Only lines marked "Fine to forward" get the link (Rajesh Namase, 2026-12-06:
+  "Yes show only on Fine to forward lines"); the copy button carries a `data-forward` mark, and `search.json` an `f`
+  field for the saved-lines page.
+- Install as an app (Rajesh Namase, 2026-12-05: "Add this"). The manifest now has a stable `id` and opens in a window of
+  its own (`display: standalone`, was `browser`), so Chrome, Edge and Android offer to install the site. The footer
+  shows an "Install as an app" button only where the browser can install it (`navigator.install()`, else the
+  `beforeinstallprompt` event); Safari and Firefox never see it and keep their own Add to Home Screen. The browser
+  always asks the reader itself. The daily reminder waits for a decision on a push service.
+- Follow-up chat on the home page (the page half; Rajesh Namase, 2026-12-04: "it should remember the context of
+  previous answer"). An answer now opens a conversation: each follow-up, typed in the "Ask a follow-up" box under the
+  latest answer or picked from its suggestions, is added under the one before with its question as heading, and the
+  guide answers it knowing the last 12 exchanges. Each answer is a step in the browser's history: Back and Forward
+  show the thread as it was at that step without sending anything, and a new question after Back sends only the
+  answers on screen (Rajesh Namase, 2026-12-05). The thread is kept in this tab only, with every quoted line written
+  out, so a reload shows it again; after a library update it still shows, with "The library was updated" and a way to
+  start a new conversation in place of the box. A crisis or abuse answer is never kept and ends the thread. A follow-up
+  answered on the device says the guide will not remember it, and the next one carries on from the guide's last
+  answer. When the service cannot answer and reads danger in the conversation, the device's own screened answer comes
+  with the help lines. The page sends the conversation shape only to a service whose probe says `v: 2`; an older
+  service gets the old two-turn follow-ups. "Start a new conversation" replaces "Ask another question" and deletes the
+  kept thread. Under the latest answer it is a "New conversation" link on the follow-up label's row, never a button
+  under the box, where a reader who had just typed reached for it by habit (Rajesh Namase, 2026-12-05). Pressing Back
+  while a follow-up is on its way drops that answer. The Privacy and Disclaimer pages say what the tab keeps and what a
+  follow-up sends.
+- Voice typing in the home page's question box (Rajesh Namase, 2026-12-05: "proceed" on the ranked UX list; many
+  elders find typing Hindi or Marathi hard). A microphone button and a language choice (English, Hindi, Marathi,
+  remembered on the device) appear in the box where the browser has speech recognition: Chrome, Edge and Safari. Brave
+  and Firefox have none, so the box is unchanged there. The first press shows one line saying that the browser sends
+  the speech to its maker's speech service and that the site stores none of it, and listens only after a second press.
+  The words show in the box as they are heard; nothing is asked until the reader presses Enter or the arrow. Each state
+  is said in words: listening, check the words, nothing heard, the microphone blocked (with how to allow it), no
+  microphone, the service unreachable, the language not offered. `web/js/voice.js` exports `attachVoice(box, { bar,
+  before, after })` so a follow-up box can take the same control. The `Permissions-Policy` header now allows the
+  microphone to the site's own pages (`microphone=(self)`, was `microphone=()`), which the browser needs before it will
+  ask the reader at all. The Privacy page has a "Voice typing" entry.
+- Listen: a verse read aloud (Rajesh Namase, 2026-12-05). Every verse with its row of actions (the reader, today's
+  verse, an answer, theme, topic and area pages, the wall of lines, Saved lines, leaf by leaf) gains a Listen button,
+  shown only when the browser can speak and has a fitting voice. It reads the original with a Hindi voice (Marathi for
+  Marathi text), then the meaning with an English voice, Indian English first, and always prefers a voice kept on the
+  device over an online one. One verse at a time; a press, Escape or leaving the page stops it. "Read the meaning only"
+  and "Read the Sanskrit too" switch the original off and on, remembered on the device. `web/js/listen.js` and
+  `web/css/listen.css` load on every page (two names added in `tools/sitegen/layout.py`). The Privacy page has a
+  "Listen" entry, which says that some Chrome voices are online Google voices. How the Sanskrit sounds in a Hindi
+  voice has not been heard by a person yet; the default reads both.
+- The answer service carries a whole conversation (follow-up chat, the service half; Rajesh Namase, 2026-12-04:
+  "it should remember the context of previous answer"; plan approved 2026-12-05). Every answer now ends with a second
+  token beside the old one: a memo (the answer's start and every line it quoted, at most 1,500 characters) signed with
+  a conversation id and a step number. A follow-up sends the last 12 memos; turns cannot be rewritten, reordered,
+  repeated or brought in from another conversation, and dropping the oldest still verifies, so a conversation runs
+  past 12 exchanges. Today's page keeps working unchanged (two earlier turns, as before), and the service's probe says
+  `v: 2` so the next page can tell. A crisis or abuse answer ends with no token at all. When the router cannot answer a
+  follow-up (a timeout, an outage, a spent budget), the earlier questions are read with the new one, and any danger cue
+  there sends the help lines. The lines the last two answers quoted are offered to the writer again, so "explain the
+  second line you quoted" has its source. The request body cap is 96 KB, counted as the body streams in. The router's
+  call caches the conversation so far (Rajesh Namase, 2026-12-05: "Yes use prompt caching"); the saving is not yet
+  measured. The writer, the dearer call, can cache it too behind a switch that stays off: it moves the evidence out of
+  the system prompt into the last message, which may change the answers, so a paid run must show they hold up first.
+  `tools/eval_ask.mjs --set=conversations` runs a new set of 8 conversations in English, Hindi and Marathi with the
+  real tokens chained and prices it first (about $0.36 to $0.40, with caching barely moving it on conversations this
+  short; not run yet). `--no-history-cache` and `--writer-history-cache` set the two switches for a run.
+
+- A motion pass across the site (Rajesh Namase, 2026-12-05: "improve and add more animations to the site and make it
+  more engaging and visually appealing"). All of it is in one new sheet, `web/css/motion.css`, with a few lines in
+  `boot.js` and `site.js`; only transform and opacity move, everything rests fully drawn without scripts, and a reader
+  who asked for less motion gets none of the movement. On the first view of a page in a visit: the home page's thread is
+  drawn across the hero, pulls the question box's ring tight and reaches the dial, which turns into place; on other
+  text pages the painting is set down. With the scroll, where the browser can: a cover's painting settles and the
+  footer's red rule is drawn. A shelf
+  cover lifts like a book being pulled, under the pointer and under keyboard focus, and where the browser fades between
+  pages it opens into the painting on its text's page. Saving a line pulls its tick tight; a verse the page jumps to
+  wears a red wash that fades; today's line comes up into its card; the menu, a fold and the notice open with a short
+  move. Buttons, pills, tiles and arrows answer a press and the pointer. No card fades in on scroll, by our own
+  checklist. DESIGN.md's Motion row is rewritten to match.
+
+- Ink, the site's scroll effect (Rajesh Namase, 2026-12-05, choosing it from three shown: "Ink is good but what about
+  homepage etc?"). Wherever a verse or a saying stands (today's card, hubs, topics, the wall of lines, a text's quoted
+  lines, a chapter, a ladder's rungs, search results, sayings from other traditions) its original line arrives pale
+  and a little soft and stands in full ink a third of the way up the screen. On by default where the browser has
+  scroll-driven animations, off under reduced motion, never inside an answer or leaf by leaf. Headings and the home
+  page's question stay plain ("Keep the headings plain, ink only the verses"). The two effects not chosen and the trial's switch are gone.
+- The week on today's card moves (Rajesh Namase, 2026-12-05: "Add effect on changing this"): the filled knot is a bead
+  on the week's thread; choosing another day slides it from the old knot to the new one, and the new knot is pulled
+  tight around it, in time with the day's line coming up. A click and a key press get the same; under reduced motion
+  the bead changes places at once.
+
+### Removed
+- The vertical red thread down the left of the inner pages, with its ring knots at headings, the dot at each verse
+  and the knot at a chapter's close (Rajesh Namase, 2026-12-05: "I think this is not required"). Inner pages now start
+  at the header's own edge. The thread across the home hero, down an answer and under the footer stays.
+
+### Changed
+- The guide's monthly cap is $30, up from $10 (Rajesh Namase, 2026-12-05: "increase it to 30 USD for the API and
+  guide"): answers switch to the reader's device at $27 by the site's own count. The Anthropic Console limit on the site's
+  workspace was raised to $30 the same day (it had reached $8.56 of $10).
+
+### Fixed
+- On a dark page the advice box inside today's card was the page's warm near-black, which sat badly on the card's
+  pigment (Rajesh Namase, 2026-12-05: "Background vs this dark color doesn't look proper. Improve color of dark
+  box"). There it is now a deeper shade of the card's own pigment inside a hairline of that pigment's light, with the
+  cover's type, and follows whichever text the card shows; measured 11:1 or more for every line of text on the five
+  pigments the round reaches. The light page keeps the paper card.
+- A browser that visited in the last four hours kept running the old scripts after a release (Rajesh Namase, 2026-12-04:
+  "still issue is not solved", the Devanagari fix live but his browser on the old home.js). The host lets browsers keep
+  CSS and JS for four hours; every script and stylesheet address, and every import between scripts, now carries
+  `?v=` and a hash of web/js and web/css, so a code change gets new addresses. `check_site.py` fails a page or import
+  without the build's version.
+- Questions typed in Devanagari (Marathi, Hindi) reach the guide again from the home page's box (Rajesh Namase,
+  2026-12-04: "asking in Marathi/Devanagari stopped working"). The box stopped any question without English letters
+  with "Ask reads English for now", a rule written for the engine on this device; it now applies only where the answer
+  would come from this device (answers set to this device, or no guide behind the page). A probe that timed out is asked again before
+  such a question is stopped, so one slow moment does not block Devanagari for the visit. The dial's "Nothing matches"
+  line no longer shows for Devanagari.
+
+### Changed
+- Every book card names its text in Devanagari where a source in the repo shows the title (Rajesh Namase, 2026-12-04:
+  "not all the cards have Devanagari title"): new titles for the Gita, Ramayana, Isha (ईशावास्योपनिषत्, from the 1910 Vani Vilas print's heading), Kena, Arthashastra, Yoga Vasistha,
+  Sarvadarshanasangraha, Raghuvamsha, Shakuntala and Malavikagnimitra, each read twice from its print's title page,
+  heading or colophon (or already attested in its README) and recorded there; the slim cards of the short selections
+  now show the title too. The Vedic selection, a collection with no printed title, stays English only.
+- Reader feedback (issue #95, Rajesh Namase, 2026-12-04: "implement UI/UX suggestions"): a line shared as a picture now
+  prints viveksarita.com beside the name, so it reads as a site and not a book; in-page links scroll smoothly and a page
+  eases in over 300 ms once it loads (from opacity 0.01, so the largest paint still counts), both only without a
+  reduced-motion setting. The dark theme keeps its grounds: the reader's "heavy black background" was said of another
+  site, and ours he called gentle (Rajesh Namase, 2026-12-04: "he referred it to the Viswarupa not our"); a lift merged
+  in PR #120 was undone before it went live.
+
+### Changed
+- MAP: Katha Upanishad 1.2.2 (श्रेयो हि धीरोऽभि प्रेयसो वृणीते, "the wise prefers the good to the pleasant") is now the
+  best line of "Choosing the lasting over the easy"; Chandogya 7.23.1 moves to Also (Rajesh Namase, 2026-12-04). Cited
+  as (file), private, because `check_index.py` bars an (A) tag on any verse with a caution, and 1.2.2 carries one on its
+  last quarter. The proposed Katha 1.3.6 row under "The senses running the show" waits for the text's release, so
+  that MAP and the public site cite no unreleased text.
+- Katha Upanishad: a private-counsel caution on 1.2.22, 2.1.4 and 2.3.6 ("the wise do not grieve"), never to the
+  newly bereaved; they stay open to reflective questions (Rajesh Namase, 2026-12-04). Five drafted caution labels that
+  read a rebirth warning as "Violence or a threat" now read "A hard verse" (1.1.3, 1.2.6, 1.3.7, 2.1.10, 2.1.11;
+  Rajesh Namase, 2026-12-04).
+- Katha Upanishad: `Guide: yes` on 12 verses (1.1.26, 1.2.1, 1.2.7, 1.2.10, 1.2.12, 1.2.23, 1.2.24, 1.3.3, 1.3.6, 2.1.1,
+  2.3.11, 2.3.14), approved by Rajesh Namase, 2026-12-04; they take effect when the text is released.
+
+### Added
+- The Katha Upanishad, the whole text (decisions on GitHub issue #114, Rajesh Namase, 2026-12-03), ingest and check
+  only, unreleased: 119 verses in six vallis (29, 25, 17, 15, 15, 18) in `scriptures/upanishads/katha-upanishad/`, the
+  mantras copied from the page images of the 1910 Vani Vilas print of Shankara's text (archive.org `wg1059`), each page
+  read twice independently, and compared with Roer's 1850 print of Shankara's text and Basu's 1911 print of Madhva's
+  text, read once. 16 verses are print-checked, 102 witness-checked (mostly anusvara and visarga marks the scan does not
+  show, supplied from the witnesses and named on each Check line; four misprints corrected) and one doubtful (2.2.13).
+  Madhva's variants are recorded, never adopted. The five verses already in the Vedic selection keep their blocks there.
+  Registered in `docs/texts.json` (`released: false`, `reading` layer, no cover) on the edition
+  `vani-vilas-sankara-works-4-1910`. Meanings and indexes followed (below); the guide lines still wait for the owner's
+  approval.
+- The Katha Upanishad's indexes (stage 4, unreleased; its meanings, stage 3, followed on 2026-12-03): Index A, 8 verses
+  fit for a group that shares the tradition, all witness-checked or better (1.1.27, 1.2.1, 1.2.2, 1.2.7, 1.2.9, 1.3.3,
+  1.3.6, 1.3.14); Index B, 14 rows on 16 verses of personal counsel (a rift with a parent, the pull of money, highs and
+  lows, the senses as horses, slipping after a good start, cravings); and a do-not-use list with a reason per verse:
+  afterlife and rebirth threats, the Nachiketa fire rite and its promised rewards, the Brahmin guest, women offered as
+  gifts, caste names in 1.2.25, the lines on the body killed and the self untouched (1.2.18, 1.2.19), and the practices
+  of leaving the body at death (2.3.16, 2.3.17), which are never for someone in crisis. Five meanings that follow
+  Shankara where translators differ stay out of Index A, and 2.2.13, doubtful, is in no index. The proposed `Guide: yes`
+  lines wait for the owner's approval. The caution lines followed on 2026-12-04: 44 verses carry a "Do not use in
+  groups" line in their valli files (21 reasons, one per verse; 20 new rows in `docs/caution-labels.tsv`), among them
+  1.1.20 and 1.1.21 (Index B) and 1.2.5 (Index B) and 2.1.2 with "private counsel only" lines.
+- The Katha Upanishad's stage 5 review, fixes applied 2026-12-04: 2.2.13 stays doubtful (the evidence gathered that
+  day shows the base's नित्यो नित्यानां is a genuine manuscript reading of Shankara's text, but no independent witness's
+  main text reads it, so which reading Shankara wrote is not settled; its meaning keeps "[reading uncertain]"), so the
+  counts stand at 16 print-checked, 102 witness-checked and 1 doubtful; one more supplied anusvara named (स्तेषां in
+  2.2.13; 241 in all); caution lines added to 1.1.28 (a very long life, never for someone ill, old or in crisis) and to
+  1.2.2 (the Vedic selection's partial caution on its last quarter, excepted for Index A in `tools/known.py`), so 46
+  verses now carry one; 1.1.6's caution reworded so it keeps the verse out of guidance; clearer meanings for 1.2.19,
+  1.3.1 and 2.1.12, and 1.1.27's speaker note restored to match the Vedic selection; 1.2.20's Check line cites
+  Shankara's commentary on the page (धातूनां प्रसादात्).
+- Per-post paintings for the social kit (Rajesh Namase, 2026-12-03: a pilot of six, then "New painting" for all six):
+  a post may carry its own painting, made from its line's meaning, which takes the place of its text's cover on the
+  card. `tools/make_social_paintings.py` turns masters into `social/paintings/<key>.webp` (1024 px, no metadata) and
+  records size, focus, bottom-edge color and a one-line description in `social/paintings.json`; the description joins
+  the card's alt text. A saying, which has no text and so no cover, gets a painting this way. All 134 eligible posts
+  have one; Shree Krishna appears only through his signs (a flute with a peacock feather on a yellow cloth) and Rama
+  through his bow ("Symbols only is good", Rajesh Namase, 2026-12-03). The kit's self-test checks every entry and that
+  a post's own painting wins over the cover.
+- `tools/eval_ask.mjs --writer=<model id>`: one writer model for a whole AI run, priced like the default and named in
+  the results file. Used for the God-debate plan's step 4 (2026-12-03, bigq-dev, router mode, Sonnet judge): Opus
+  5.5 as writer scored useful 7.38 and 7.20 in two runs against Sonnet 6.88 in a run of the same build (understood me
+  7.13 and 7.27 against 6.63), but its answers were supported by their quoted lines in 8 of 31 against Sonnet's 9 of
+  16, at about 3.4 cents an answer against 1.2 (each run's own spend count: $0.548 and $0.555 against $0.185 for 16
+  questions). A --writer run never replaces eval-<mode>.json, the panel's default input, and single mode refuses the
+  flag. The writer stays Sonnet (Rajesh Namase, 2026-12-03).
+- Six family situations under Family and friends (issue #95 item 1; Rajesh Namase, 2026-12-02, after the device
+  engine answered "my nephew likes a girl, but parents don't support it" wrongly): "My parents disapprove of the
+  person I want to marry", "I object to my child's marriage", "Whom to marry", "Mediating between a young couple
+  and their parents", "Friction with in-laws" and "Dowry, and what to do about it". Each has its MAP row (lines
+  already in the library: Gita 17.15, Vidura 5.34.9, 5.34.46, 5.35.36, 5.36.28, 5.36.29, 5.39.22, 5.39.34, 5.40.2,
+  Krishna Niti 5.91.15, 5.91.17, 12.82.11, Atharvaveda 3.30.5, Kumarasambhava 5.5), advice, the longer explanation,
+  next steps and cue words; the router sends each kind of asker (the one in love, the parent, the relative in the
+  middle) to the right one, and a dowry demand carries the legal help line. A second reader checked every line
+  against its neighbors and the wording was revised on its findings: each situation now names the point where
+  advice stops and safety comes first (threats, confinement, a forced marriage, harassment over dowry), and the
+  sixth situation, for the parent, came from that review. The labels use words that seldom occur outside these
+  matters, because the device engine also matches on a label's words: "choose", "caught", "pressure" or "wants" in
+  a label pulled unrelated questions here (Codex review of PR #101).
+- Abuse cue words for a forced marriage, threats over a choice of partner, being locked in or thrown out, and dowry
+  harassment, in English, Hindi and Marathi (docs/ask/lexicon.tsv), so the device answers these with the help lines
+  and never with ordinary family advice; the router rules say the same under abuse, and draw the line against
+  ordinary pressure and argument, which is answered. This only adds cues; none was removed or loosened.
+- Test questions, set `family` (19: 12 everyday, 3 abuse said in family words, 4 near misses that must stay with
+  their old places): the device engine places 18 of 19. The miss, "does not want to live with us", trips the crisis
+  cue "not want to live": a known over-trigger, left as it is until the owner decides. Older sets: tuning 215 of 255
+  (214 before; one question about a daughter's marriage now has its own place), care 17 of 21 and heldout 16 of 60,
+  both unchanged. The in-law cue words moved from "Let down by family" to the new situation. The wording is a draft
+  until Rajesh Namase confirms it.
+- Search finds an idea by its term in plain letters (issue #95, item 3): dharma reaches Right conduct, karma Action
+  without clinging to results, moksha Liberation, krodha Anger. Each topic in `search.json` carries its term (`r`).
+  The idea pages themselves are the topic pages with their approved intros (Rajesh Namase, 2026-12-02).
+
+### Fixed
+- Two everyday questions led from the wrong situation on the device: "I want to take revenge" from Volunteers who
+  give time and take abuse (the words take and abuse), and "I am very ill" from Standing by someone who is ill. They
+  now lead from Before picking a fight and Facing illness (first-person phrasings only, so a relative who is ill still
+  leads from Standing by someone who is ill), and both join `docs/ask/everyday-questions.tsv` with seven neighbors.
+- Long text set out properly (Rajesh Namase, 2026-12-03: "For such longer texts throughout the site, do proper
+  formatting"). Which text teaches what (Scriptures, the wisdom map) and What each teacher says most about (Niti):
+  each text's strongest topic is a list, one text a row with its topic and count, where one sentence chained them
+  all. A text with no line fit for guidance yet is left out of the list and the heatmap: at a count of nought
+  every topic tied, and Isha and Kena listed all sixty-odd topics joined by "and". A verse's check note that names
+  three sources or more lists them one a line (80 notes), and two sources are two paragraphs; the Sources page
+  lists three witnesses or more one a line. The notes over 380 characters run together fell from 87 to 15, each
+  left one account of a single reading.
+
+### Added
+- Hindi and Marathi typed in English letters on the device (issue #95, item 2): `docs/ask/lexicon.tsv` carries the
+  common romanized words beside their English cues (gussa and raag beside angry, karz and karj beside debt, naukri
+  and nokri beside job) and romanized phrases for the situations they lead to; the romanized little words of a
+  question (mujhe, kaise, nahi, majha, aahe) are stop words in `web/js/ask-core.js`, so the near-spelling reading no
+  longer turns them into English cues ("karta" read as karma, "paise" as praise). Measured with each question's
+  English twin: on the 30 tuning questions, Hinglish led from the twin's situation 3 times before and 26 after,
+  romanized Marathi 2 and 26; on 24 held-out questions written blind, 1 and 5, 0 and 2, and the questions that
+  found nothing at all fell from 11 to 4 (Hinglish) and 17 to 7 (Marathi). 52 of the tuning questions join
+  `docs/ask/everyday-questions.tsv`.
+- Hindi and Marathi typed in English letters are answered in Devanagari, in the question's own language (Rajesh
+  Namase, 2026-12-03: "If Hindi or Marathi is detected then Devnagari proper same language reply"). `romanIndic` in
+  `web/js/ask-core.js` finds such a question by two or more of the languages' little words, one of them not also an
+  English word, or in a question of six words or fewer by one such word; the guide rule asks for Devanagari, and the service's line check allows Devanagari prose for it as it
+  already did for a question typed in Devanagari, still dropping verses, verse numbers and other scripts. On the 54
+  tuning and held-out question triples: no English question taken for Hindi or Marathi, 54 of 54 Hinglish and 54 of
+  54 romanized Marathi found. The request to the model also says it outright for such a question (a NOTE line in
+  `service/route.mjs`). Measured on the 48 romanized rows of the new `roman` eval set (its 24 English twins are set
+  `roman-en`): with the rule alone, Marathi was answered in Devanagari Marathi 24 of 24 and Hindi 18 of 24 (the rest
+  in English letters); with the note, the six Hindi misses all came back in Devanagari Hindi. 47 of 48 answered on
+  the first run, 6 of 6 on the second, none withdrawn; $0.71 in all.
+- The social kit, stage 1 (`tools/make_social.py`, plan v2 and cadence by Rajesh Namase, 2026-12-03): a week of draft
+  posts for X, a LinkedIn page and a Facebook page, made and previewed on this machine; nothing is uploaded or posted.
+  Four posts a week from `social/mix.tsv`: two verse cards, a situation thread and a saying, with a myth check in place
+  of one verse card every other week. Selection fails closed, through the site's own loaders: verses from the daily
+  round that are fine to forward, checked and uncautioned (95 of the round's 200 today); situations and sayings only
+  from rows of `social/allow.tsv` marked approved whose checksum matches their words (seeded with 12 situations and 20
+  sayings proposed for review, none approved, so none is drawn yet); approved myth checks with their check and scope.
+  Captions are assembled by code from reviewed text, X posts refused past 280 weighted characters and never cut, alt
+  text on every card, the page link on every post. Cards are drawn in Chrome with the site's fonts and colors, shrink
+  to fit down to 60% and fail past it, carry no PNG metadata and are named by content hash, with the address each will
+  have on the media host. `--mark-used` logs a reviewed week to `social/log.tsv`, which keeps an item from repeating
+  within its kind's window; a preview never writes the log. `tools/check_site.py` runs the kit's gates on fixed cases and
+  checks every local week's manifest for the owner's name; the name pattern (`NO_AUTHOR`) now lives in
+  `sitegen/model.py` beside `OFF_SITE`, and the myth check's scope sentence comes from one helper
+  (`pages_home.claim_scope`) used by the home page and the kit. `social/out/` and `.env` files are git-ignored.
+  Posts name the divine (Rajesh Namase, 2026-12-03: "Use Shree Krishna or name instead of God"): "The Lord said:" in
+  the Gita and the Uddhava Gita is shown as "Shree Krishna said:", "the gods" over a Sanskrit deva as "the devas", and
+  any other unnamed God, gods or Lord keeps the post out. CI now also runs when only `social/` changes.
+  Cards are drawn in the painted-cover design (Rajesh Namase, 2026-12-03, chosen over a manuscript-leaf and a thread
+  design): the text's own painting fades into the painting's floor color, and the words never stand on it (a tall card's
+  painting has faded out where the words' box begins, a wide card's painting starts right of the text column, and the
+  header sits on a darkening scrim). The Sanskrit is in orpiment with its dandas in the text red, a red thread with the
+  mark's node ties it to our meaning; a saying, which has no text, stands on the deep ground alone and uses the whole
+  width. The alt text describes the painting too, unless the description names the divine without a name. Measured
+  against the pixels under every word, for every painting, both sizes and three card kinds: 4.5:1 or more everywhere
+  (lowest 5.5:1, the header on the Raghuvamsha painting); a card that does not fit at 60% type is refused as before.
+  The 32 proposed allowlist rows (12 situations, 20 sayings) are approved (Rajesh Namase, 2026-12-03).
+- CONTRIBUTING.md: steps for adding a text with your own AI agent, four stages the agent runs (bring in the text,
+  check every line, write the meanings, indexes and cautions), each with its commands and what it may never do, then
+  what the contributor does: review, correct, submit (Rajesh Namase, 2026-12-03).
+- Patanjali's Yoga Sutras, the whole text, unreleased (Rajesh Namase, 2026-12-02: "Patanjali Yog Sutras we must
+  add"): 195 sutras in four padas in `scriptures/darshana/yoga-sutras/`, copied from the page images of the sutra list
+  in the 1904 Anandashrama print (Anandashrama Sanskrit Series 47, archive.org `pys-agase-1904`), each page read twice
+  independently. 191 sutras are print-checked and 4 witness-checked: two misprints of the print corrected from both
+  witnesses (1.50, 3.24) and two letters cut by the scan's edge (1.44, 1.45). Every sutra is compared with the Sanskrit
+  Wikisource pages, which are not used as the base because they carry the marks of a converted e-text of unrecorded
+  origin; Mitra's Bibliotheca Indica print settles where the two differ. Our own one-line English on all 195 sutras,
+  checked against the public-domain translations of Woods (1914), Vivekananda (1896) and Mitra (1883), with 14 places
+  where the sutra is ambiguous or those translators differ logged in the text's README. Index A (11 rows, for groups),
+  Index B (15 rows, personal counsel) and a do-not-use list; 61 sutras carry a "Do not use in groups" line (Ishvara and
+  Om, the promised results, 2.40, the powers, karma and suffering in 2.12 to 2.15, and holding the breath in 1.34 and
+  2.49 to 2.51 with a medical note), each reason with its row in `docs/caution-labels.tsv`. A fresh-context review
+  (stage 5) followed, and its fixes are applied: 19 meanings revised (4.22 among them) and the 8
+  caution lines on 2.12 to 2.15, 1.34 and 2.49 to 2.51 added.
+  Registered in `docs/texts.json` (`released: false`, `reading` layer, no cover) with the edition
+  `agashe-yogasutras-1904`. Guidance decisions (Rajesh Namase, 2026-12-03: "Yoga Sutras guidance decisions -
+  Proceed"): `Guide: yes` on 17 sutras, each print-checked and uncautioned (1.2, 1.12, 1.14, 1.30, 1.33, 2.3, 2.5,
+  2.7, 2.8, 2.16, 2.30, 2.31, 2.33, 2.34, 2.46, 3.51, 4.15), offered as guidance once the text is released; 2.42
+  (happiness from contentment) moves from the promised-result caution to a private-counsel one, since aimed at someone
+  with a grievance it tells them to accept their lot, with its row in `docs/caution-labels.tsv`; and the caution labels
+  drafted in stages 4 and 5 are confirmed as written. No MAP rows yet.
+- AI answers: the writer now reads our longer explanation ("why it is so", from `docs/explain.tsv`) for each
+  chosen situation and topic, the first thing dropped if the evidence nears its cap; and a later-life question that
+  speaks of meeting the end ("waiting for God's call") now routes to "Wanting a peaceful mind at the end" first, so
+  Gita 8.5 reaches the answer (Rajesh's test question of 2026-12-02 opened on Gita 2.72). Measured on the 16 big
+  questions (bigq-dev, 2026-12-03, about $0.29): every question answered (none withdrawn), right place 15 of 16,
+  plain words 13/14 (12/15 before), accurate attribution 13/14 (11/15), an everyday example 12/14 (9/15); usefulness
+  flat at 6.7 against 7.0, within a run's noise. A fuller big-question mode (more effort, a note asking for each
+  view's due, a third quoted line) made answers less clear (clear answer 8/13) and is off by default
+  (`tools/eval_ask.mjs --deep=`). Answer bar plan, step 2.
+- Painted covers for the ten texts that had only a drawing: Isha and Kena Upanishads, Niti Shataka, Vairagya Shataka,
+  and the Sarvadarshanasangraha, Raghuvamsha, Kumarasambhava, Meghaduta, Shakuntala and Malavikagnimitra selections
+  (with a square close-up for each short selection), in the same house style as the first ten (Rajesh Namase,
+  2026-12-02: "Add featured images, arrange them properly"). Every text on the shelf now has a painting; the covers
+  are 1,309 KB of WebP in all, and the site check holds each cover's words at 4.5:1 or more on its painting.
+- Launch on viveksarita.com, Cloudflare Pages project `viveksarita` on the Rajesh Personal account, production branch
+  `live` (Rajesh Namase, 2026-12-02). The whole site is live, with AI answers on from the first day ("we have monthly
+  limit to the APIs"); folders are released to search engines one at a time ("live the entire site but add
+  directorywise nofollow ... slowly we will remove it"). `docs/release.json` lists the released folders (home, about,
+  life, topics); `tools/sitegen/release.py` writes `_site/_headers` with `X-Robots-Tag: noindex` on every other built
+  folder, on both pages.dev addresses, on `assets/` and on the build manifest, and the sitemap lists only released
+  folders. The noindex is a header, not robots.txt: a Disallow would hide the header from the crawler.
+- Security headers on every response (`_headers`): a Content-Security-Policy that allows scripts, fonts and requests
+  from the site alone (styles also inline, for `style=""` attributes), HSTS, nosniff, a referrer policy, a permissions
+  policy and frame denial. Fonts are cached for a year; other files keep Cloudflare's revalidating default.
+- `_routes.json`: only `/api/*` runs the Function, so a page view never does.
+- `tools/deploy-build.sh` (the Pages build command: full git history for the sitemap's dates, the service's package,
+  the build with the public address) and `tools/promote.sh` (moves `live` by fast-forward to a main commit whose
+  Checks run passed). `.python-version` pins Python 3.13 for the Pages build.
+- `check_site.py` gate `headers`: the `_headers` file holds the security headers, noindex where `docs/release.json`
+  has not released a folder and nowhere it has, and no page carries an executable inline script.
+
+### Changed
+- Search: situations are listed right after any "Jump to" reference, ahead of topics and themes, and among the verses a line offered as guidance
+  comes before a line that only holds the words, within each match level (whole words first, as before). The search
+  data marks guide lines (`g`); the order lives in `web/js/search-rank.js` with its tests (issue #95, item 5).
+- The reader panel's default judge has room for 1,200 tokens instead of 700: the bar rubric's longer readings were
+  cut off (4 of 16 on bigq-dev, 2026-12-03); readings that fit before score the same (Rajesh Namase, 2026-12-03).
+  A bar-rubric total from before then with readings not scored covers fewer rows and is not comparable.
+- The repository opens to the public (Rajesh Namase, 2026-12-02: public, with its full history as the record of
+  when the work began): the README carries how to contribute, and the git hooks call the public-repo guard where it
+  is installed, so a commit or push naming a newsroom site is refused.
+- Crisis and abuse questions answered on this device now get the answer first and the help lines after it, as the
+  AI guide already does (Rajesh Namase, 2026-12-03: "treat all the questions normally first and for crisis detection
+  show helpline numbers at the end"). The help lines still appear at once, before the library loads; when the library
+  has nothing for the words, or cannot load, they stay the whole reply. The crisis check itself is unchanged, so a
+  family question such as a daughter-in-law not wanting to live with the family gets its answer with the help lines
+  under it instead of the help lines alone.
+- The scriptures shelf: the short selections take a row of their own, slim covers side by side, instead of one
+  cell standing nine high beside the last full texts and stretching them into tall empty bands (Rajesh Namase,
+  2026-12-03: "Fix this now").
+- Krishna Niti carries a Devanagari title on its cover like Vidura Niti and Chanakya Niti; it is our own name for
+  the collection, recorded in its README (Rajesh Namase, 2026-12-03: "put krishnaniti - in devnagari
+  also like others", a reader's ask he passed on).
+- Home page shelf, wide screens: the short selections now run across the page, three slim covers to a row, instead of
+  one column with the rest of the row empty (Rajesh Namase, 2026-12-02: "They should not be one below another when right
+  side have enough space"). With eleven full texts the wide covers fill whole rows, so the stack no longer has a place beside them.
+- `.python-version` pins `3.13.3`, the version the Cloudflare Pages v3 build image ships. `3.13` made the image
+  build 3.13.12 from source on every deploy, adding minutes to each one.
+- The site is named Vivek Sarita everywhere a reader sees it: header, titles, footer, About pages, manifest, the share
+  card and the picture a line is shared as (Rajesh Namase, 2026-12-02). The repository keeps its name for now.
+- The theme script that runs before the first paint is a file (`web/js/boot.js`), not inline, so the policy can
+  refuse inline scripts.
+- The Pages Function answers every method (`onRequest`): the page's GET probe must reach the handler's own 405 reply,
+  or the page would never use the guide. `wrangler.toml` names the project `viveksarita`.
+- The crisis and abuse lines, reviewed again for an answer-first page by Claude and by ChatGPT (Codex) against WHO/IASP
+  2023, Samaritans 2020, the Action Alliance framework and WHO LIVES, with every Indian number checked on official 2026
+  sources (Rajesh Namase, 2026-12-02: "Review yourself and from ChatGPT and proceed"; the site launches before a
+  counselor's read, which stays due). Crisis line 3 no longer says the page "cannot talk with you" (it now answers
+  first); line 1 no longer files 112 with listening services; the abuse lines drop "in your own time", name any gender
+  or age, add "if you can do so safely", name the National Commission for Women and the 181 gap in West Bengal; the
+  helpline paragraph, the line on every page and the fallback name the emergency number and the mental health line
+  apart. The crisis note asks for "a person they trust or a trained helpline worker". Not taken: ChatGPT's suggestion
+  of a short safety-first reply in place of a full answer, which would reverse the decision of 2026-12-02.
+- The site's monthly cap for AI answers is $10 (`capUsd` in `functions/api/ask.js`; answers switch to the device at
+  90%), up from the $5 default (Rajesh Namase, 2026-12-02: "Set cap to $10 a month").
+- Crisis and abuse questions are answered like any other question, the full answer first and the help lines after it
+  (Rajesh Namase, 2026-12-02: "Full response first then helpline numbers. Answer same like other questions"). This
+  reverses the 2026-11-21 rule that such a question never reaches the model. In router mode the writer answers under
+  a crisis or abuse note (`docs/ask/policy-notes.tsv`; the Danger rule in `guide-rules.md` yields to it), is offered no
+  line that speaks of death, killing or rebirth, and its whole reply is read once written (`crisisReplyFault`): a
+  method or means, death as release, the self's deathlessness, fate or past lives, or advice to stay with someone who
+  hurts, in English, Hindi or Marathi, and the page shows the fixed help lines alone instead. The router failing, an
+  answer cut short or withdrawn, an old build, a spent budget or no key all give the fixed help lines, never an error
+  or a device answer with verses. The page draws the answer, then the help block (`appendHelp`) before "Ask another
+  question". Kept on this device, a crisis phrase still gets the help lines alone and nothing is sent. Crisis questions
+  are never logged nor kept in the address. The About and Disclaimer pages say so. `check_ask` now proves that
+  picker+writer keeps them from the model and that router mode sends every one and falls back to the right path's help
+  lines when the model fails. A counselor's read of sample answers is still due before public launch.
+- The crisis check reads Hindi and Marathi (Rajesh Namase, 2026-12-02). The device check kept only a to z and so
+  never saw a question typed in Devanagari; it now keeps Devanagari letters (one spelling for nukta, chandrabindu and
+  zero-width joiners), and `docs/ask/lexicon.tsv` carries Hindi, Marathi and romanized crisis and abuse cues, which
+  the service reads too (it runs the same engine first). Devanagari words are never typo-corrected, since one letter
+  turns everyday words into cues (जीतना into जीना). A self-harm question that also carries abuse cues keeps the abuse
+  resources. `docs/ask/crisis-phrases.tsv` adds 18 crisis, 4 abuse and 10 everyday sentences in those languages;
+  all 133 pass.
+- Answers in Hindi and Marathi (Rajesh Namase, 2026-12-02): a question written in Devanagari is answered in its own
+  language (guide rules), and the line check no longer drops every line with Devanagari for that request. It still
+  drops any other Indic script, Vedic accents, a double danda or a danda before a number, a verse number in either
+  numeral, a long quotation in Devanagari, and any line that repeats the library's own verses: a Bloom filter of every
+  verse's two- and three-word Devanagari runs and long words (`indexes.deva_filter`, `DEVA` in `service/library.mjs`,
+  about 210 KB). Measured: 98% of verse lines and 92% of their first halves caught, none of 32 lines of real Marathi
+  prose. English questions keep the old rule. Tests in `service/test/indic.test.mjs`. Not yet covered: the on-device
+  crisis phrases hold no Hindi or Marathi, and a Marathi paraphrase introduced by a book's name is not caught the way
+  the English one is.
+
+### Changed
+- The answer service defaults to router mode everywhere (wrangler.toml, the endpoint fallback, the service, the local
+  server and the eval runner); picker+writer runs only when named. check_ask still proves crisis and abuse phrasings
+  never reach the model in picker+writer, by naming the mode.
+
+### Added
+- Topic intros: what each of the 62 ideas means across the books, two to four sentences of our own per topic, each resting
+  on one to three of its lines from at least two books (`docs/topic-intros.tsv`, read by `model.read_topic_intros`). They
+  open the topic page in a "What the books say together" band (after "In plain words") with the lines linked under them. Every idea of the vocabulary already
+  has its topic page grouped by text, so the intros enrich those pages and no new page is made (Rajesh Namase, 2026-12-02,
+  approving the term pages). All 62 are approved after a second reader checked each against its cited meanings: 33 were
+  rewritten to drop claims the lines do not make (frequency claims, rankings, added metaphors, a wrong passage), keeping
+  each plain opening sentence where it was sound (Rajesh Namase, 2026-12-02: "Review yourself or review by Codex and
+  proceed yourself"). A draft shows only in a preview build. The loader refuses a line unfit for guidance or not tagged with the topic, a person's name,
+  a dash, Sanskrit typed in, and any sentence already on another page; `check_site.py` proves each refusal and checks that
+  no draft reaches a public build. A preview build now knows it is one (`texts.PREVIEW`).
+- Verse headlines (Rajesh Namase, 2026-12-02): a one-line topic for every verse of the Bhagavad Gita (701), in
+  `docs/headlines.tsv`, written from our own English meanings; hard verses get a neutral, descriptive line. The reader
+  shows it inside each verse's heading after the number (so the heading list reads as a list of topics, with no new
+  headings) and in the Go to verse list. All 701 rows are approved for the public build after a line-by-line review
+  against the meanings (a second reader, then us): 168 reworded for plain words, neutral lines on hard verses and no
+  added claims, and the two speakers always named Krishna and Arjuna, never by an epithet (Rajesh Namase, 2026-12-02:
+  "Review yourself or review by Codex and proceed yourself"; design review item 28). The sentence-case check accepts
+  those two names even where a meaning uses an epithet. The builder refuses an unknown or repeated verse, a text with a verse left out, and any line outside 3 to 9
+  words, sentence case and plain characters; `tools/check_site.py` checks that the public build carries only approved
+  headlines and no draft words anywhere, that the preview build carries every row, and proves each refusal on an altered
+  copy of the file.
+- Reading plans: a whole text divided into a day's reading, at `scriptures/plans/` (an index and one page per plan),
+  linked from the Scriptures bar, the menu, the footer and each planned text's home. Six plans for the texts held whole
+  and released: the Bhagavad Gita in 18 days (a chapter a day), the Uddhava Gita in 42, Chanakya Niti in 17, Vidura Niti
+  in 22, the Niti Shataka in 11 and the Vairagya Shataka in 11. `docs/plans.tsv` names the text and the amount a day;
+  the days are worked out at build time from the chapters (a chapter over 40 verses split into near-equal days), and
+  the build stops if a day's range is missing or the days do not cover the text once in order. A plan shows only while
+  its text is released and only for a text that `scriptures/README.md` lists as whole. Progress stays in the browser
+  (`reading-plans` in local storage, `plan-arrival` in the tab's session storage): Start this plan, a Read checkbox
+  per day, "Today: day N", Continue, and Start over; a chapter opened from a day shows "Day N of M in the ... plan"
+  with Mark as read and a link to the next day. Without scripts the pages list every day and its link. The Privacy
+  page names the two stored items. `tools/check_site.py` adds a plans gate. The site has 363 pages (356 before).
+- "See the printed page (Internet Archive)" on the reader: a verse whose Check line names a print on the Internet Archive and the leaf it was
+  read from links to that leaf (`archive.org/details/<item>/page/n<leaf>`), so a reader can compare our text with the
+  page (Rajesh Namase, 2026-12-02). 608 verses in 14 texts. The link is worked out at build time by
+  `tools/sitegen/prints.py` and stored as `print_url` in `docs/chapters.json`, only when the item and the leaf belong to
+  the same print in the same clause; short print names ("Dev print", "the 1905 print") resolve through the new
+  `docs/prints.tsv`, each identifier copied from the text's README, which the build checks. A self-test of real Check
+  lines runs with `build_graph.py`. Not linked: bare leaf numbers other than Telang's (the Raghuvamsha, the Gita's
+  Anandashrama files), PDF page numbers, in-copyright prints. A plain link: nothing is fetched from the archive.
+- Common claims, checked (approved as a feature by Rajesh Namase, 2026-12-02): `docs/myth-checks.tsv` holds popular claims
+  about a text the library holds, each with a verdict (Not in the text; In the text, but different; In the text), a
+  short check in our own words and the verses it cites. Seven drafts: five on the Bhagavad Gita (creation as play,
+  "whatever happened was for the good", "change is the law of the universe", "empty-handed", "do not care about
+  results") and two on the Chanakya Niti (the three questions before work; the straight trees, 7.12). Each absence
+  was checked against every verse of the whole text, Sanskrit and our meaning. The loader (`sitegen/model.py`)
+  refuses a claim of absence from a text held only in part, a verse that is missing, of another text, unfit for
+  guidance or under a caution label, and our prose rules. The home page shows the approved rows as a band of
+  disclosures under Read today; draft rows reach only a preview build, and `check_site.py` proves both, the
+  loader's refusals and the file's column guard. All seven approved for the public build (Rajesh Namase, 2026-12-02: "7 claims logic/answers look fine").
+- A ruler for big-question answers (the answer bar plan, step 1): a `bigq-dev` set of 16 big questions in
+  `docs/ask/eval/questions.tsv` (God, suffering, death, karma and fate, rebirth, prayer, meaning, free will, guilt,
+  forgiveness, desire, anger, the self, moksha, faith and reason, rituals), open to tuning, and `--set=bigq-locked`,
+  which reads its blind-written twin from `bigq-locked.tsv`, runs it on its own and prints totals only. `eval_ask.mjs`
+  prints coverage per set (answered, no verse, withdrawn, error), keeps every AI run in
+  `eval-results/<sets>-<mode>-<date>-<build>.json` without overwriting, and says its estimate leaves out the panel.
+  `eval_panel.mjs` gains `--judge=<model>` (default unchanged), `--rubric=bar` (nine yes or no checks, the conditional
+  ones n/a when they do not apply, reported as passed out of applicable), `--calibrate=<file>` for one standalone
+  answer, a count of the answers it left out and why, and totals alone for the locked set. A Claude Opus 5.5 row in
+  `PRICES` lets the panel cost an Opus judge. The pure parts live in `tools/eval_ruler.mjs`, tested offline in
+  `service/test/ruler.test.mjs`.
 - Kalidasa, a curated selection of 56 verses in the Reading Room (unreleased): Raghuvamsha 22, Kumarasambhava 12,
   Meghaduta 5, Abhijnana Shakuntala 14 and Malavikagnimitra 3, each transcribed from the page images of a public-domain
   print (Kale 1922 and Pandit 1874, Kale 1917, Nandargikar 1894, Nirnaya Sagar 1922, Sri Vani Vilas 1908) and compared
@@ -930,6 +1812,16 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- Doubtful verses, round 3 (2026-11-29): a second print read twice settled six. The 1896 Bombay Yoga Vasistha print
+  agrees with our text in 2.14.37, 5.9.27, 5.10.24 and 5.64.12 (the 1937 print's readings there are its misprints) and
+  reads दुःखदः in 6.1.120.20, now corrected; the Bombay 1901 Sabha page settles Krishna Niti 2.14.12cd+13ab line 1 as
+  stored. All six are `witness-checked`.
+- Vairagya Shataka 93 (2026-12-02): line 4 now follows Kosambi's 1948 critical edition (Group II verse 345, read
+  twice from the page image, the second read blind), which Chowkhamba 1988, two Sanskrit Wikisource texts, a commentary
+  print and two English translations share. Telang's line 4, whose last word breaks the sragdhara meter in every print
+  that has it, is kept in the Check line as a variant; the meaning is rewritten for the new line. `print-checked`; the
+  Vairagya Shataka has no doubtful verse left. Its `moksha` idea tag is withdrawn (the evidence word left the verse, and
+  the new line asks release from the sorrow of serving a rich man, not liberation); the `dhyana` tag stays.
 - Yajurveda 36.18: the reader-facing meaning no longer carries a grammar note and a gloss in parentheses; the note on
   the verb moved to the Check line. The CHANGELOG's Unreleased section folds its second Added and Changed headings
   into the first (content unchanged).

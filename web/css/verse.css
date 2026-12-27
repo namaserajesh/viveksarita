@@ -20,7 +20,10 @@
 /* ---------------------------------------------------------------- a verse on a leaf (guidance surfaces)
    A leaf is a card on the raised tier, the way the home page sets its lines: the reference, the Sanskrit, our
    meaning, why it is here, the record, and what can be done with it. Leaves stand in a grid of cards. */
-.leaves { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: var(--space-4) var(--grid-gap); margin-top: var(--space-6); align-items: start; }
+.leaves { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: var(--space-4) var(--grid-gap); margin-top: var(--space-6); align-items: stretch; }
+/* Cards in one row end level: each fills its row's height, and its actions sit at its foot. */
+.leaves > .leaf, .leaves > li > .leaf { display: flex; flex-direction: column; height: 100%; }
+.leaves .leaf > .leaf-actions { margin-top: auto; padding-top: var(--space-4); }
 .leaf { max-width: 46rem; padding: 1.25rem 1.375rem 1.125rem; background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg); }
 .leaf-ref, .pair-ref { display: flex; align-items: center; gap: var(--space-2); font: 600 var(--text-md)/1.3 var(--font-ui); color: var(--s-thread); }
 .leaf-ref a, .pair-ref a { text-decoration: none; }
@@ -91,9 +94,14 @@
 .answer-longer .longer-title + .answer-explain { margin-top: var(--space-2); }
 .longer-fold summary {
   display: inline-flex; align-items: center; min-height: var(--target); font: 500 var(--text-md)/1.3 var(--font-ui); cursor: pointer;
-  text-decoration: underline; text-decoration-color: var(--s-border-control); text-underline-offset: var(--underline-offset);
-}
+}   /* one fold look on a page: the chevron and plain words, as "Copy, save or share" beside it */
 .longer-fold > .answer-explain:first-of-type { margin-top: var(--space-2); }
+.answer-longer > .longer-fold { margin-top: var(--space-1); }
+/* An imagined scene under the longer answer (issue #156 item F): set apart by a rule, and labeled as imagined. */
+.for-example { max-width: 42rem; margin-top: var(--space-5); padding-left: var(--space-4); border-left: 2px solid var(--s-border); }
+.for-example-h { font: 600 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); letter-spacing: 0.02em; }
+.for-example .answer-explain { margin-top: var(--space-1); }
+.for-example-note { margin-top: var(--space-2); font: 400 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }   /* the rest of a longer answer, under its first paragraph */
 /* A line quoted inside an answer: a card, its meaning first, the Sanskrit in a quiet box under it. */
 .quote {
   display: block; max-width: 42rem; margin: var(--space-5) 0 0; padding: 1.25rem 1.375rem 1rem;
@@ -102,8 +110,8 @@
 .quote-by { font: 500 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }
 /* A verse reference has one look everywhere: the thread's red at weight 600, as on a leaf (design review 2026-11-21). */
 .quote-by a, .advice-from a { font-weight: 600; color: var(--s-thread); }
-.nw { white-space: nowrap; }   /* a meaning's last word keeps its closing quote mark */
 .quote-by .pig { margin-right: var(--space-1); }
+.quote-who { display: block; margin-top: var(--space-1); font-weight: 400; font-style: italic; }
 .quote-en { max-width: none; margin: var(--space-2) 0 0; font: 400 var(--text-xl)/1.45 var(--font-read); text-wrap: pretty; }
 .quote-own { color: var(--s-sanskrit); }   /* a saying in its own language: the size of a meaning, in the Sanskrit color */
 .quote-means { margin-top: var(--space-1); font: 400 var(--text-lg)/1.5 var(--font-read); }
@@ -129,7 +137,7 @@
   --s-faint: var(--color-cover-faint); --s-border: var(--color-cover-border); --s-thread: var(--color-cover-thread); --s-thread-line: var(--color-cover-thread-line);
   --s-focus: var(--color-cover-focus); --s-selection: var(--color-cover-selection);
   margin-top: var(--space-6); padding: 1.375rem var(--space-5); color: var(--s-text); background: var(--s-bg);
-  border: 0; border-radius: var(--radius-lg); box-shadow: var(--shadow-float);
+  border: 0; border-radius: var(--radius-lg); box-shadow: inset 0 0 0 1px var(--color-cover-edge), var(--shadow-float);   /* the edge shows only on a dark page */
 }
 .answer-step ::selection { background: var(--s-selection); color: var(--s-text); }
 .answer-step .counsel-step { margin-top: 0; font: 400 var(--text-xl)/1.5 var(--font-read); text-wrap: pretty; }
@@ -139,7 +147,7 @@
    runs down the card from ring to ring (a border, so a high-contrast mode keeps it), tying the three into one. */
 .course-title { font: var(--weight-display) var(--text-lg)/1.25 var(--font-ui); letter-spacing: -0.01em; color: var(--s-text); }
 .course { display: grid; gap: var(--space-5); margin-top: var(--space-4); }
-.course > li { position: relative; padding-left: 1.75rem; }
+.course > li { position: relative; min-width: 0; padding-left: 1.75rem; overflow-wrap: anywhere; }
 .course > li::before {
   content: ""; position: absolute; left: 0; top: 0.1875rem; width: 12px; height: 12px; box-sizing: border-box;
   border: 2px solid var(--color-cover-sanskrit); border-radius: 50%;
@@ -158,6 +166,25 @@
   .advice-about a:hover { border-color: var(--s-border-control); }
 }
 @media (pointer: coarse) { .quote-by a, .quote-record { display: inline-flex; align-items: center; min-height: var(--target); } }
+/* Wide screens: a quoted line is a card across the row, its meaning at the left and its Sanskrit beside it, in the
+   Ask answer and in a theme page's situations alike ("One look"; on a theme page since the design review of
+   2026-12-12, layout C, so a situation no longer leaves the right of the row empty). What is read keeps its measure. */
+@media (min-width: 64rem) {
+  .sit .quote:not(.quote-saying) { max-width: none; }
+  :is(.answer, .sit) .quote:not(.quote-saying):has(> .sa) { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: var(--space-7); align-items: start; }
+  :is(.answer, .sit) .quote:not(.quote-saying):has(> .sa) > * { grid-column: 1; }
+  :is(.answer, .sit) .quote:not(.quote-saying):has(> .sa) > .sa { grid-column: 2; grid-row: 1 / span 5; align-self: center; margin-top: 0; }
+}
+/* The record of how a line was checked stands in the open under a quote; the fold holds only what can be done. */
+.quote-rec { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--s-muted); }
+.quote-rec .quote-record { color: var(--s-muted); }
+html:not(.js) .quote-more { display: none; }   /* without the script the fold has nothing to offer */
+/* The narrowest phones: a smaller lead and meaning, and less padding, so a line holds more than three words. */
+@media (max-width: 22.5rem) {
+  .answer-lead, .quote-en { font-size: var(--text-lg); }
+  .quote, .leaf { padding-inline: var(--space-3); }
+  .quote .sa { padding-inline: var(--space-3); }
+}
 @media (max-width: 43.99rem) {
   .answer-lead { font-size: var(--text-xl); line-height: 1.45; }
   .quote, .advice-also, .leaf { padding: 1.125rem 1.125rem 0.75rem; }
@@ -176,18 +203,40 @@
 .pic h2 { font: 400 var(--text-xl)/1.25 var(--font-read); }
 /* The picture never takes more than about half the screen's height, so the buttons under it stay in view at large text. */
 .pic-img { display: block; justify-self: center; width: min(100%, 55dvh); height: auto; aspect-ratio: 1; background: var(--color-cover-bg); }
+/* My book's picture of several lines is taller than it is wide: it keeps its own shape inside the same bounds. */
+.pic-img.pic-img-tall { width: auto; max-width: 100%; max-height: 60dvh; aspect-ratio: auto; }
 .pic-actions { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-3); }
 .pic-actions .btn { min-height: var(--target); text-decoration: none; }
 /* While the picture is being made its button waits; it keeps its own look, since the shared busy fill is for solid buttons. */
 .leaf-pic[aria-busy="true"] { background: var(--s-raised); cursor: progress; }
 .leaf-pic.btn-quiet[aria-busy="true"] { border-color: var(--s-border-control); }
 .leaf-pic.btn-text[aria-busy="true"] { border-color: var(--s-border); }
+/* "Send on WhatsApp" is a link (it opens WhatsApp) dressed as the buttons beside it. */
+.leaf-send { display: inline-flex; align-items: center; text-decoration: none; }
 .pic-status { min-height: 1.4em; font-size: var(--text-sm); color: var(--s-muted); }
 @media (prefers-reduced-motion: no-preference) {
   .pic { transition: opacity var(--duration-fast) var(--ease-out), scale var(--duration-fast) var(--ease-out), overlay var(--duration-fast) allow-discrete, display var(--duration-fast) allow-discrete; }
   .pic:not([open]) { opacity: 0; scale: 0.97; }
   @starting-style { .pic[open] { opacity: 0; scale: 0.97; } }
 }
+
+/* ---------------------------------------------------------------- report a problem
+   The short form a line's "Report a problem" opens (web/js/report.js); it wears the picture dialog's frame. */
+.rp-in { gap: var(--space-3); }
+.rp-line { font-size: var(--text-sm); color: var(--s-muted); }
+.rp-kinds { display: grid; gap: var(--space-2); margin: 0; padding: 0; border: 0; }
+.rp-kinds legend { margin-bottom: var(--space-2); font-weight: 600; }
+.rp-kind { display: flex; align-items: center; gap: var(--space-2); min-height: var(--target); }
+.rp-kind input { accent-color: var(--s-thread-line); width: 1.15em; height: 1.15em; }
+.rp-note-label { font-weight: 600; }
+.rp textarea { width: 100%; resize: vertical; }
+.rp textarea:user-invalid { border-color: var(--s-thread-line); }
+.rp-help { font-size: var(--text-sm); color: var(--s-muted); }
+.rp-trap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.rp-send[aria-busy="true"] { cursor: progress; }
+/* The row's last button is the quiet one: a report is rare, the other actions are the point of the row. */
+.rp-open { color: var(--s-muted); }
+.rp-open:disabled { cursor: default; }
 
 /* Today's card keeps its drawn edges in forced colors in home.css, with the rest of the card. */
 

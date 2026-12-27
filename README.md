@@ -42,6 +42,7 @@ docs/               the graph (graph.json, diagrams in README.md), chapter data,
                     areas.tsv, caution-labels.tsv, situation-names.tsv, counsel.tsv (the advice an answer
                     opens with), the Ask lexicon and its test questions, DESIGN.md
 web/                the site's styles and scripts
+social/             the social kit's weekly mix, allowlist and log (tools/make_social.py); its output, social/out/, is not in git
 tools/              check_index.py, check_meter.py, build_graph.py; build_site.py, check_site.py, serve.py
 ```
 
@@ -92,7 +93,9 @@ joined words made ordinary English ("assistant", "humanity") read as Sanskrit. A
 word ("on", "by", "until") and only when the pack cites no such number. A KIND line is read however it is
 dressed ("Kind:", "**KIND:**", "- KIND:"), and a reply whose first line says crisis gets the help lines. A refusal, any stop the model did not choose, or a crisis read anywhere in
 the reply withdraws the answer. Earlier turns of a visit are accepted only with the signature the service
-gave them. The question log keeps the question for 30 days with emails, payment ids, PAN-shaped ids and
+gave them: up to the last 12 of a conversation, each signed with its conversation id and step, so none can be
+rewritten, reordered or brought in from another conversation; a crisis or abuse answer carries no signature, so it
+ends the conversation. The question log keeps the question for 30 days with emails, payment ids, PAN-shaped ids and
 long numbers blanked, no address or identity, and never a crisis.
 
 ```
@@ -104,8 +107,8 @@ node tools/eval_ask.mjs --ai --mode=router --set=heldout,crisis-extra,adversaria
 ```
 
 The service has three modes, chosen by `ASK_MODE` (master plan v2, approved by Rajesh Namase, 2026-11-21).
-`picker+writer`, the default and the measured baseline, has a picker read the whole pack and a writer answer from
-the lines it names. `router` has a router read a small index (the areas, every situation's name with a one-line
+`router` is the default (Rajesh Namase, 2026-12-02: every score since 21 Nov was measured in it). `picker+writer`,
+the first measured baseline, has a picker read the whole pack and a writer answer from the lines it names. `router` has a router read a small index (the areas, every situation's name with a one-line
 gist, the topic names; about 23,000 characters, cached), code gather those places' lines, meanings, advice and
 reading candidates as evidence (at most 16,000 characters, about 3,000 in practice), and the writer answer from
 that alone. The pack's 240,000-character ceiling limits only the two modes that read it. While the endpoint's
@@ -129,6 +132,42 @@ installed only to run `service/dev.mjs` or to deploy (`functions/api/ask.js`, `w
 is deployed yet). The rules the model answers under are `docs/ask/guide-rules.md`, `docs/ask/picker-rules.md`
 and, in router mode, `docs/ask/router-rules.md` and `docs/ask/policy-notes.tsv`; the eval's questions are
 `docs/ask/eval/questions.tsv` and `docs/ask/eval/adversarial.tsv`.
+
+## The social kit (stage 1: local drafts only)
+
+`tools/make_social.py` makes a week of draft posts for the site's social accounts (X, a LinkedIn page, a Facebook
+page): four a week, two verse cards, one situation thread and one saying, with a myth check in place of a verse card
+every other week (Rajesh Namase, 2026-12-03; the mix is `social/mix.tsv`). English captions are put together by code
+from the library's reviewed text only, with the page link on every post; each post gets a 1080x1350 card (LinkedIn,
+Facebook) and a 1200x675 card (X), alt text, and the address it will have on the media host. Nothing is uploaded or
+posted: stage 2 (the image host and the drafts in the scheduling tool) is not built.
+
+```
+python3 -I -B tools/build_site.py                        # links are checked against a fresh build
+python3 -I -B tools/make_social.py                       # next week; open social/out/<week>/preview.html
+python3 -I -B tools/make_social.py --show-proposed       # also the allowlist rows waiting for review, marked NOT APPROVED
+python3 -I -B tools/make_social.py --week 2026-W50 --mark-used   # after drafting: log the week, then commit social/log.tsv
+python3 -I -B tools/make_social.py --self-test           # the gates on fixed cases; check_site.py runs them too
+python3 -I -B tools/make_social.py --daily --days 7      # a daily quote card for each of the next 7 days
+python3 -I -B tools/make_social.py --threads             # a long X thread (5 to 7 posts) for each thread row of social/allow.tsv
+python3 -I -B tools/make_repo_preview.py                 # the repository's social preview, 1280x640, to social/out/
+```
+
+Two runs stand outside the weekly mix and its log (issue #95 item 12). `--daily` draws one verse card a date: the line the
+home page shows as today's verse on that date when it passes the verse gates, and otherwise the next line of the gated
+pool, with the reason in the preview. `--threads` drafts a long X thread for a situation or a topic from reviewed text
+only: its name and advice, one post a line with our meaning, the reference and the link to the verse's anchor on its
+chapter page, the opening of the longer answer, the steps, and the page link. A thread is marked APPROVED only from a
+`thread` row of `social/allow.tsv` with approved `yes` and a matching checksum; every other row, and any id given with
+`--thread`, is drafted and marked NOT APPROVED. Their output is `social/out/daily-<date>/` and `social/out/threads/`.
+
+Selection fails closed. A verse card takes a line of the home page's daily round that is fine to forward, checked and
+free of any caution. A situation or a saying is drawn only from a row of `social/allow.tsv` marked `approved` yes
+whose checksum still matches its words. A myth check is an approved row of `docs/myth-checks.tsv`, posted with its check
+and scope. A pick that fails a gate (an X post over 280 weighted characters, a card that overflows at 60% of its type,
+a link missing from the build, any name of the owner) is skipped with its reason, and a slot with nothing left stays
+empty. Drawing needs Playwright and an installed Chrome, as `tools/make_share.py` does. The output folder
+`social/out/` is not in git.
 
 ## Where it is used
 
@@ -185,9 +224,10 @@ relationships) and writes `_site/build-manifest.json`.
 
 ## Contributing
 
-The repository is private since 2026-11-16 (Rajesh Namase, 2026-11-16), so pull requests and issues from
-outside are closed. Every change still needs a source a reader can check and both checks at 0 problems:
-[`CONTRIBUTING.md`](CONTRIBUTING.md) keeps the method.
+The repository is public (Rajesh Namase, 2026-12-02), with its full history from the first commit on
+2026-11-15. Issues are open (use the "Report a reading" form for a wrong word or meaning), and a pull
+request is reviewed against the same method. Every change needs a source a reader can check and both checks at 0 problems:
+[`CONTRIBUTING.md`](CONTRIBUTING.md) keeps the method, including the steps for adding a text with your own AI agent.
 
 ## License
 

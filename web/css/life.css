@@ -4,13 +4,44 @@
 .sit { scroll-margin-top: 1rem; }
 .sit-sub { margin-top: var(--space-7); font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
 .sit .band-title + .leaf { margin-top: var(--space-5); }
+/* "What the books say together" on a theme page: the heading and its note, then the paragraph, then the lines it
+   rests on. On a wide screen the paragraph is set in two reading columns across the row, so the band is filled
+   whatever the paragraph's length: a heading beside it left an empty block under the heading (Rajesh Namase,
+   2026-12-12: "Improve UI so that there will not be such empty awkard space"). */
+.band-across > .thread-in { padding-bottom: var(--space-7); }
+.band-across .answer-explain { margin-top: var(--space-5); }
+.band-across .advice-from { max-width: 42rem; margin-top: var(--space-3); }
+@media (min-width: 64rem) {
+  .band-across .answer-explain { max-width: none; columns: 2; column-gap: calc(var(--grid-gap) * 2); orphans: 3; widows: 3; }
+  .band-across .advice-from { max-width: none; margin-top: var(--space-4); }
+}
+/* "Drawn from" is a sentence: its links stay inline on a touch screen (WCAG 2.5.8 exempts a link in a sentence),
+   with the lines spaced for a thumb, instead of one 44px row per link. */
+@media (pointer: coarse) { .advice-from.drawn a { display: inline; min-height: 0; } .advice-from.drawn { line-height: 2.25; } }
+
+/* A situation: where it stands on a long page, and the way back to the list. */
+.sit-where { margin-top: var(--space-2); font: 400 var(--text-sm)/1.5 var(--font-ui); color: var(--s-muted); }
+.sit-where a { font-weight: 600; color: var(--s-text); }
+@media (pointer: coarse) { .sit-where a { display: inline-flex; align-items: center; min-height: var(--target); } }
+.sit .advice > .sit-none:first-child { margin-top: var(--space-4); }
+.sit-alias { position: absolute; }
+/* A painting stands beside the advice on wide screens, on the last four columns, so the advice starts under the
+   heading; the quoted lines, wide cards, start below it. */
+.sit > .thread-in { display: flow-root; }
+@media (min-width: 64rem) {
+  .sit-paint { float: right; width: calc((100% - 11 * var(--grid-gap)) / 12 * 4 + 3 * var(--grid-gap)); max-width: none; margin: var(--space-3) 0 var(--space-5) var(--grid-gap); }
+  .sit-paint ~ .advice > :not(.answer-lead, .sit-none) { clear: right; }
+}
+/* Phones: the knot and the thread already mark a new situation, so less blank paper between two. */
+@media (max-width: 43.99rem) { .sit > .thread-in { padding-block: var(--space-6); } }
 .saying { max-width: 40rem; margin-top: var(--space-3); }
 .saying blockquote { margin: 0; font: italic 400 var(--text-xl)/1.45 var(--font-read); text-wrap: pretty; }
 .saying figcaption { margin-top: var(--space-2); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
 
 
 /* The Life hub: every starting point, grouped by area, a card per area holding its pills. */
-.hub-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4) var(--grid-gap); margin-top: var(--space-6); }
+.hub-groups { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));   /* eight areas: two full rows of four, never a row with a hole */
+  gap: var(--space-4) var(--grid-gap); margin-top: var(--space-6); }
 .hub-group { display: grid; align-content: start; gap: var(--space-4); padding: var(--space-5); background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-xl); }
 .hub-group h3 { font: 600 var(--text-lg)/1.2 var(--font-ui); letter-spacing: -0.02em; }
 .hub-group h3 a { display: flex; align-items: center; gap: var(--space-3); min-height: var(--target); text-decoration: none; }
@@ -82,6 +113,51 @@ html:not(.js) .wall-tools { display: none; }
 /* A button with a sentence on it may take two lines on a very narrow screen; it never runs off it. */
 .wall-more .btn, .wall-none .btn, .kept-clear .btn { max-width: 100%; white-space: normal; padding-block: var(--space-2); line-height: 1.3; text-align: center; }
 
+/* My book: the saved lines read leaf by leaf, drawn on one picture, or printed (Read as a book is the page's one
+   main action; the other two are quiet). The row is shown by the script once there is a line to read. */
+.kept-book { margin-top: var(--space-5); }
+.kept-book-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.kept-book .btn { min-height: var(--target); max-width: 100%; white-space: normal; padding-block: var(--space-2); line-height: 1.3; text-align: center; }
+.kept-book .copy-status { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--s-muted); }
+.kept-book .copy-status:empty { display: none; }
+#book-picture[aria-busy="true"] { background: var(--s-raised); cursor: progress; }
+
+/* Choosing four lines for the one picture: tick boxes, each with its reference and the start of its meaning. */
+.book-pick-lines { min-width: 0; margin: 0; padding: 0; border: 0; }
+.book-pick-lines legend { padding: 0; font-size: var(--text-md); line-height: 1.5; color: var(--s-muted); }
+.book-pick-list { display: grid; gap: var(--space-1); margin-top: var(--space-3); }
+.book-pick-line { display: flex; align-items: flex-start; gap: var(--space-3); }
+.book-pick-line input { flex: none; margin-top: 0.7rem; }
+.book-pick-line label { display: grid; gap: 2px; min-width: 0; min-height: var(--target); padding-block: var(--space-2); cursor: pointer; }
+.book-pick-ref { font: 600 var(--text-sm)/1.3 var(--font-ui); color: var(--s-thread); }
+.book-pick-en { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font: 400 var(--text-md)/1.45 var(--font-read); color: var(--s-text); }
+.book-pick-note, .book-pick-count { font-size: var(--text-sm); color: var(--s-muted); }
+.book-pick-count:empty { display: none; }
+
+/* The booklet My book prints: never on screen. On paper it is the whole page: a title page, then the lines, one
+   or two to a sheet, each kept whole, ink on white whatever the screen's theme. */
+.my-book { display: none; }
+@media print {
+  body:has(.my-book > *) main > :not(.my-book) { display: none !important; }
+  .my-book {
+    display: block; page: my-book; color: #000; background: #fff;
+    --s-text: #000; --s-muted: #444; --s-sanskrit: #000; --s-thread: var(--lt-thread-text); --s-thread-line: var(--lt-thread);
+  }
+  .my-book-title { display: flex; flex-direction: column; justify-content: center; min-height: 85vh; padding-left: 2.5rem; border-left: 2px solid var(--s-thread-line); break-after: page; }
+  .my-book-mark { position: relative; display: block; width: 3.5rem; height: 2px; margin-bottom: var(--space-6); background: var(--s-thread-line); }
+  .my-book-mark::after { content: ""; position: absolute; left: 50%; top: 50%; width: 1.1rem; height: 1.1rem; translate: -50% -50%; background: #fff; border: 2px solid #000; border-radius: 50%; }
+  .my-book-title h2 { font: var(--weight-display) 3.25rem/1.05 var(--font-ui); letter-spacing: var(--tracking-display); }
+  .my-book-sub { margin-top: var(--space-4); font: 400 1.25rem/1.4 var(--font-read); }
+  .my-book-site { margin-top: var(--space-2); font: 500 var(--text-md)/1.4 var(--font-ui); color: var(--s-muted); }
+  .my-book-line { padding: var(--space-6) 0 var(--space-6) 2.5rem; border-left: 2px solid var(--s-thread-line); break-inside: avoid; }
+  .my-book-line + .my-book-line { margin-top: var(--space-6); }
+  .my-book-line:nth-of-type(2n+1):not(:first-of-type) { break-before: page; margin-top: 0; }   /* at most two lines to a sheet */
+  .my-book .leaf-ref { font-size: 1.1rem; }
+  .my-book .sa { margin-top: var(--space-3); font-size: 2rem; line-height: 1.55; }
+  .my-book-en { max-width: 38rem; margin-top: var(--space-4); font: 400 1.35rem/1.55 var(--font-read); }
+}
+@page my-book { margin: 20mm 18mm; }
+
 /* Saved lines with nothing saved: one line offered to keep first. */
 .kept-start { max-width: 44rem; margin-top: var(--space-6); }
 .kept-start .sit-sub { margin-top: 0; margin-bottom: var(--space-3); }
@@ -94,8 +170,8 @@ html:not(.js) .wall-tools { display: none; }
 
 /* ---------------------------------------------------------------- an area hub for a first-time visitor
    Design review of 2026-11-21, every finding fixed (Rajesh Namase, 2026-11-21: "fix all"). The opening band leads
-   with starting points in the visitor's own words and a way to ask in their own; a quiet help line where an area
-   can hide a crisis; then the page's own contents as pills. The book-by-book reading opens on a tap. */
+   with starting points in the visitor's own words and a way to ask in their own, then the page's own contents as
+   pills (the help line box was removed, Rajesh Namase, 2026-12-11). The book-by-book reading opens on a tap. */
 .cover-hint { max-width: 36rem; margin-top: var(--space-2); font-size: var(--text-md); line-height: 1.5; color: var(--s-muted); text-wrap: pretty; }
 .more-starts { margin-top: var(--space-3); }
 .more-starts > summary {
@@ -106,11 +182,6 @@ html:not(.js) .wall-tools { display: none; }
 .cover-own { margin-top: var(--space-4); font: 500 var(--text-md)/1.3 var(--font-ui); }
 .cover-own a { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--s-text); }
 .cover-own .ui-ic { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 1.8; }
-.crisis-hub {
-  max-width: 40rem; margin-top: var(--space-5); padding: var(--space-3) 1.125rem; font-size: var(--text-sm); line-height: 1.55; color: var(--s-muted);
-  text-wrap: pretty; background: color-mix(in oklab, var(--s-raised) 60%, transparent); border: 1px solid var(--s-border); border-radius: var(--radius-md);
-}
-.crisis-hub a { color: var(--s-text); white-space: nowrap; }
 .cover-onpage .pill { font-size: var(--text-sm); }
 
 /* A question, a key idea, a book: a heading a newcomer scans for, larger than the reading under it. */
@@ -132,6 +203,11 @@ html:not(.js) .wall-tools { display: none; }
 .book-fold > .answer-longer .answer-explain { margin-top: 0; }
 .book-fold > .quote { margin-bottom: var(--space-5); }
 @media (prefers-reduced-motion: no-preference) { .book-fold > summary::after { transition: transform var(--duration-fast) var(--ease-out); } }
+@media (hover: hover) {
+  .book-fold > summary:hover { text-decoration: none; }
+  .book-fold > summary:hover .hub-h { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); }
+  .book-fold > summary:hover::after { border-color: var(--s-text); }
+}
 
 /* A quote's actions folded behind one control in a reading band. */
 .quote-more { margin-top: var(--space-3); }
@@ -164,7 +240,6 @@ html:not(.js) .wall-tools { display: none; }
 }
 @media (forced-colors: active) {
   .rank-bar > span { background: CanvasText; }
-  .crisis-hub { border: 1px solid CanvasText; }
 }
 @media print {
   .cover-starts, .cover-onpage, .quote-more { display: none; }

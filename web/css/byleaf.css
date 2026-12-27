@@ -10,7 +10,7 @@
 
 /* The cloth. The thread on it is a lighter red than on paper, so it keeps 3:1 on the lightest deep pigment (Vidura's green). */
 .byleaf {
-  --s-thread-line: oklch(74% 0.14 40);
+  --s-thread-line: var(--leaf-thread-line);
   --cloth: var(--pig-deep, var(--color-cover-bg));
   position: fixed; inset: 0; width: 100%; max-width: none; height: 100%; max-height: none; margin: 0; padding: 0;
   overflow: hidden; color: var(--s-text); border: 0;
@@ -28,7 +28,7 @@
 .byleaf { --leaf-user: 0.8; }
 .byleaf-size { display: flex; gap: var(--space-1); }
 .byleaf-size .icon-btn { width: auto; min-width: var(--target); padding-inline: var(--space-2); font: 600 var(--text-sm)/1 var(--font-ui); }
-.byleaf-size .icon-btn:disabled { opacity: 0.4; cursor: default; }
+.byleaf-size .icon-btn:disabled { color: var(--s-faint); background: transparent; border-style: dashed; cursor: default; }   /* as .byleaf-turn:disabled: a dashed edge says it, the words stay legible */
 .byleaf-where { flex: 1; min-width: 0; overflow: hidden; font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); text-overflow: ellipsis; white-space: nowrap; }
 .byleaf-count { font: 500 var(--text-sm)/1 var(--font-ui); font-variant-numeric: tabular-nums; color: var(--s-muted); white-space: nowrap; }
 
@@ -49,8 +49,8 @@
 
 /* A leaf. Its own surface: ink and red on paper, whatever the page around it is. */
 .byleaf {
-  --leaf-paper: oklch(94.5% 0.03 84);
-  --leaf-paper-under: oklch(88% 0.034 80);
+  --leaf-paper: var(--leaf-paper-lit);
+  --leaf-paper-under: var(--leaf-paper-under-lit);
   --leaf-thread-text: var(--lt-thread-text);   /* red as text on the paper: 5.3:1 */
   --leaf-faint: var(--lt-ink-3);
   --leaf-radius: 3px;
@@ -75,7 +75,7 @@
   color: var(--s-text);
   /* The paper: darker toward the edges, and a faint grain of fibers along its length, as in a handmade leaf. */
   background:
-    radial-gradient(130% 110% at 50% 35%, transparent 62%, color-mix(in oklab, var(--leaf-paper) 86%, oklch(52% 0.07 70)) 100%),
+    radial-gradient(130% 110% at 50% 35%, transparent 62%, color-mix(in oklab, var(--leaf-paper) 86%, var(--leaf-paper-edge)) 100%),
     repeating-linear-gradient(0.6deg, oklch(45% 0.05 70 / 0.035) 0 1px, transparent 1px 5px),
     repeating-linear-gradient(-0.4deg, oklch(100% 0 0 / 0.16) 0 1px, transparent 1px 9px),
     var(--leaf-paper);
@@ -90,7 +90,7 @@
 }
 /* The turn. The leaf going away is pinned in place for the length of the turn; ::after is the shadow a lifted leaf
    casts and takes, driven by the script. Only transform and opacity move, so the turn stays smooth. */
-.byleaf-leaf::after { content: ""; position: absolute; inset: 0; z-index: 4; border-radius: inherit; background: oklch(22% 0.03 60); opacity: 0; pointer-events: none; }
+.byleaf-leaf::after { content: ""; position: absolute; inset: 0; z-index: 4; border-radius: inherit; background: var(--leaf-turn-shade); opacity: 0; pointer-events: none; }
 .byleaf-gone { position: absolute; inset: 0 0 auto; z-index: 2; pointer-events: none; }
 .byleaf-gone.byleaf-under { z-index: 1; }
 .byleaf-over { z-index: 3; }
@@ -188,13 +188,13 @@
    both keep 4.5:1 on the dimmer paper. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .byleaf {
-    --leaf-paper: oklch(86% 0.03 82); --leaf-paper-under: oklch(76% 0.032 78);
-    --leaf-thread-text: oklch(44% 0.17 30); --leaf-faint: var(--lt-ink-2);
+    --leaf-paper: var(--leaf-paper-dim); --leaf-paper-under: var(--leaf-paper-under-dim);
+    --leaf-thread-text: var(--leaf-thread-text-dim); --leaf-faint: var(--lt-ink-2);
   }
 }
 :root[data-theme="dark"] .byleaf {
-  --leaf-paper: oklch(86% 0.03 82); --leaf-paper-under: oklch(76% 0.032 78);
-  --leaf-thread-text: oklch(44% 0.17 30); --leaf-faint: var(--lt-ink-2);
+  --leaf-paper: var(--leaf-paper-dim); --leaf-paper-under: var(--leaf-paper-under-dim);
+  --leaf-thread-text: var(--leaf-thread-text-dim); --leaf-faint: var(--lt-ink-2);
 }
 
 @media (forced-colors: active) {

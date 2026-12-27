@@ -13,6 +13,7 @@ import hashlib
 import json
 import os
 import re
+import unicodedata
 
 from . import components as C
 from . import texts, urls
@@ -144,6 +145,12 @@ def ask(site):
     return json.dumps(data, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 
 
+def explain_map(site):
+    """{id: paragraphs}: the longer answer of every situation and topic that has one, for the answer service's GUIDE."""
+    return {n['id']: list(n['explain']) for n in site.lib.nodes.values()
+            if n['type'] in ('situation', 'concept') and n['counsel'] and n['explain']}
+
+
 def answer_text(site):
     """`answer-text.json`: the longer answer (`x`, its paragraphs) and the two steps after today's (`n`) of every
     situation and topic that has them, by id. The page fetches it beside ask.json and adds them to the items.
@@ -169,12 +176,18 @@ def build_id(data):
 # pessimistic three characters a token this is 80,000, which leaves room for the rules and the question.
 PACK_LIMIT = 240_000
 # The ceiling the pack's own limit exists for: the longest prompt the service can send (the rules, the pack, the
-# picker's rules, two earlier turns and the question) must stay under 100,000 tokens, counted at three
-# characters a token. The variable part uses service/ask.mjs's own caps (MAX_QUESTION 600, MAX_REPLY 3000,
-# MAX_TURNS 2); change both or neither. service/test/ask.test.mjs holds SERVICE_CAPS to the service's own.
+# picker's rules, the earlier turns and the question) must stay under 100,000 tokens, counted at three
+# characters a token. The variable part uses service/ask.mjs's own caps: the larger of a legacy (v1) history,
+# MAX_TURNS whole answers of at most MAX_REPLY, and a conversation (v2), MAX_CONV_TURNS memos of at most MAX_MEMO
+# (follow-up chat, task #213, Rajesh Namase, 2026-12-05); change both or neither. service/test/ask.test.mjs holds
+# SERVICE_CAPS to the service's own. Three characters a token likely undercounts Devanagari, and a twelve-turn
+# Marathi history is not yet counted with the real tokenizer (that needs the token counting endpoint and the key),
+# so for the two modes that read the whole pack this check is a floor, not a proof. Router
+# mode, the one the site runs, reads the index and the evidence instead of the pack and stays far below the line.
 PROMPT_TOKENS, CHARS_PER_TOKEN = 100_000, 3
-SERVICE_CAPS = {'MAX_QUESTION': 600, 'MAX_REPLY': 3000, 'MAX_TURNS': 2}
-ASKED_MAX = SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_TURNS'] * (SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_REPLY'])
+SERVICE_CAPS = {'MAX_QUESTION': 600, 'MAX_REPLY': 3000, 'MAX_TURNS': 2, 'MAX_CONV_TURNS': 12, 'MAX_MEMO': 1500}
+ASKED_MAX = SERVICE_CAPS['MAX_QUESTION'] + max(SERVICE_CAPS['MAX_TURNS'] * (SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_REPLY']),
+                                               SERVICE_CAPS['MAX_CONV_TURNS'] * (SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_MEMO']))
 
 
 def check_prompt(rules, picker, pack_text):
@@ -287,32 +300,38 @@ def router_index(ask_json):
     return text
 
 
-def guide_data(ask_json):
+def guide_data(ask_json, explain=None):
     """Everything the answer service's evidence step reads, with no ceiling on size: every situation (name, area,
     theme, lines best first, saying, advice), every topic (name, all its lines, advice), every line fit for guidance
     (reference, meaning, and a caution word when its text rests on one source or its reading is doubtful) and every
     saying with a meaning. Line numbers are places in ask.json, as in the pack, so a mark means the same line in
-    both. No Sanskrit: the model is to see none it could copy."""
+    both. No Sanskrit: the model is to see none it could copy. EXPLAIN is {id: paragraphs} from docs/explain.tsv: a
+    situation or topic that has the longer answer carries it as `x`, so the writer can tell why the lines hold (it is
+    kept out of ask.json, so the build id does not move when it is edited)."""
     d = json.loads(ask_json)
     one = lambda text: ' '.join(str(text).split())
     caution = {'single-source': 'one source only', 'doubtful': 'reading doubtful'}
     said = [one(y['m'] or ('' if y.get('g') else y['q'])) for y in d['y']]
     lines = [{'r': v['r'], 'e': one(v['e']), **({'w': caution[v['t']]} if v['t'] in caution else {})} for v in d['v']]
     situations = [{'i': s['i'], 'n': one(s['d']), 'a': s['a'], 't': d['th'][s['th']]['l'], 'l': s['b'] + s['o'],
-                   **({'y': s['y']} if 'y' in s and said[s['y']] else {}), **({'c': one(' '.join(s['c']))} if 'c' in s else {})}
+                   **({'y': s['y']} if 'y' in s and said[s['y']] else {}), **({'c': one(' '.join(s['c']))} if 'c' in s else {}),
+                   **({'x': one(' '.join(explain[s['i']]))} if explain and explain.get(s['i']) else {})}
                   for s in d['s']]
-    topics = [{'i': k['i'], 'n': one(k['l']), 'l': k['v'], **({'c': one(' '.join(k['c']))} if 'c' in k else {})} for k in d['k']]
+    topics = [{'i': k['i'], 'n': one(k['l']), 'l': k['v'], **({'c': one(' '.join(k['c']))} if 'c' in k else {}),
+               **({'x': one(' '.join(explain[k['i']]))} if explain and explain.get(k['i']) else {})} for k in d['k']]
     sayings = [{'w': one(y['w']), 'm': said[n]} if said[n] else None for n, y in enumerate(d['y'])]
     return {'s': situations, 'k': topics, 'v': lines, 'y': sayings, 'none': d['none']}
 
 
 POLICY_NOTES = os.path.join('docs', 'ask', 'policy-notes.tsv')
-POLICY_KEYS = {'policy': ('health', 'legal', 'money', 'ordinary'), 'intent': ('practical', 'emotional', 'spiritual', 'factual')}
+POLICY_KEYS = {'policy': ('crisis', 'abuse', 'health', 'legal', 'money', 'ordinary'), 'intent': ('practical', 'emotional', 'spiritual', 'factual'),
+               'topic': ('politics', 'ritual', 'dowry')}
 
 
 def policy_notes(text):
     """docs/ask/policy-notes.tsv as {kind: {name: note}}: the one-line notes the writer reads in router mode for
-    the answer's policy class and the router's intent. Every class and intent the service can send must have its
+    the answer's policy class, the router's intent and the topics code's own word checks find (service/route.mjs
+    topicsOf). Every class and intent the service can send must have its
     row, so a missing one fails the build instead of reaching the writer as nothing."""
     rows = [r for r in text.split('\n') if r.strip() and not r.startswith('#')]
     if not rows or rows[0].split('\t') != ['kind', 'name', 'note']:
@@ -321,7 +340,7 @@ def policy_notes(text):
     for n, row in enumerate(rows[1:], 1):
         cells = row.split('\t')
         if len(cells) != 3 or cells[0] not in POLICY_KEYS or cells[1] not in POLICY_KEYS[cells[0]] or not cells[2].strip():
-            raise ValueError(f'{POLICY_NOTES}: line {n} under the header needs kind (policy or intent), a known name and a note')
+            raise ValueError(f'{POLICY_NOTES}: line {n} under the header needs kind (policy, intent or topic), a known name and a note')
         out[cells[0]][cells[1]] = ' '.join(cells[2].split())
     missing = [f'{k} {n}' for k, names in POLICY_KEYS.items() for n in names if n not in out[k]]
     if missing:
@@ -386,7 +405,51 @@ def sanskrit_words(lib):
     return sorted({f for v in lib.verses for w in plain_roman(v['sa']).split() if len(f := fold_roman(w)) >= 5})
 
 
-def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_doc='', policy_tsv='', calm=(), abuse=(), abuse_calm=()):
+# The library's verses in Devanagari, as runs of two and three words and long words alone, held in a Bloom filter: a reply in Hindi or
+# Marathi may use Devanagari, but a line that repeats such a run is a verse typed out and is dropped (service/ask.mjs,
+# verseLike). The service hashes the same way, step for step; change both or neither.
+DEVA_WORD = re.compile(r'[\u0900-\u0963\u0970-\u097F]+')
+DEVA_FALSE_RATE = 0.001
+
+
+def _fnv(s):
+    h = 0x811c9dc5
+    for b in s.encode('utf-8'):
+        h = ((h ^ b) * 0x01000193) & 0xffffffff
+    return h
+
+
+DEVA_LONG = 7   # letters and signs in a word long enough to count alone (Sanskrit joins words into long compounds)
+
+
+def deva_runs(text):
+    """The two- and three-word runs of a text's Devanagari words, each tagged with its length, and its long words
+    alone (tag 1)."""
+    w = DEVA_WORD.findall(unicodedata.normalize('NFC', text))
+    runs = {f'{n}|' + ' '.join(w[i:i + n]) for n in (2, 3) for i in range(len(w) - n + 1)}
+    return runs | {'1|' + x for x in w if len(x) >= DEVA_LONG}
+
+
+def deva_filter(lib):
+    """{m, k, bits}: a Bloom filter (bits as base64) over every verse's Devanagari runs."""
+    import base64
+    import math
+    runs = set()
+    for v in lib.verses:
+        runs |= deva_runs(v['sa'])
+    n = max(len(runs), 1)
+    m = int(math.ceil(-n * math.log(DEVA_FALSE_RATE) / (math.log(2) ** 2) / 8)) * 8
+    k = max(1, round(m / n * math.log(2)))
+    bits = bytearray(m // 8)
+    for r in sorted(runs):
+        h1, h2 = _fnv(r), _fnv(r + '#') | 1
+        for i in range(k):
+            j = (h1 + i * h2) % m
+            bits[j >> 3] |= 1 << (j & 7)
+    return {'m': m, 'k': k, 'bits': base64.b64encode(bytes(bits)).decode('ascii')}
+
+
+def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_doc='', policy_tsv='', calm=(), abuse=(), abuse_calm=(), deva=None, explain=None):
     """`service/library.mjs`: what the answer service reads, as one plain JavaScript module, so the local
     server, the tests and the Cloudflare function all import it the same way. The crisis check is given the
     very lexicon and situation names the page's engine reads, so both read a question alike.
@@ -394,7 +457,8 @@ def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_
     `pack_text` is None when the library has outgrown the pack's ceiling: the module then carries a pack of its
     build line alone, the service refuses the two modes that read the pack, and router mode, which reads INDEX and
     GUIDE instead, is unaffected. CALM is the crisis reply's comforting lines, ABUSE the abuse reply's fixed lines and
-    ABUSE_CALM its comforting lines, each approved and reviewed (`crisis_lines`, `abuse_lines`, `abuse_comfort_lines`)."""
+    ABUSE_CALM its comforting lines, each approved and reviewed (`crisis_lines`, `abuse_lines`, `abuse_comfort_lines`).
+    EXPLAIN is {id: paragraphs}, the longer answers (`explain_map`), carried into GUIDE."""
     d = json.loads(ask_json)
     lex = {'lex': d['lex'], 's': [{'i': s['i'], 'l': s['l'], 'th': s['th'], 'life': s['life'], 'b': [], 'o': []} for s in d['s']],
            'k': [{'i': k['i'], 'l': k['l'], 'v': []} for k in d['k']], 'th': {}, 'v': []}
@@ -412,26 +476,41 @@ def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_
             f'export const SANSKRIT = {js(' '.join(sanskrit))};\n'
             f'export const ROUTER = {js(model_text(router_doc) if router_doc else "")};\n'
             f'export const INDEX = {js(router_index(ask_json))};\n'
-            f'export const GUIDE = {js(guide_data(ask_json))};\n'
+            f'export const GUIDE = {js(guide_data(ask_json, explain))};\n'
             f'export const POLICY = {js(policy_notes(policy_tsv) if policy_tsv else {})};\n'
             f'export const CALM = {js(list(calm))};\n'
             f'export const ABUSE = {js(list(abuse))};\n'
-            f'export const ABUSE_CALM = {js(list(abuse_calm))};\n')
+            f'export const ABUSE_CALM = {js(list(abuse_calm))};\n'
+            f'export const DEVA = {js(deva or {})};\n')
 
 
 def search(site):
     """`search.json`: every verse, situation, topic, theme and verified saying, for the search page.
-    A hard verse is included, since finding is not guidance, and is marked so the result can say so."""
+    A hard verse is included, since finding is not guidance, and is marked so the result can say so.
+    A line offered as guidance carries `g`, so the page can list it before lines that only hold the words; a line
+    fine to forward carries `f`."""
     from . import pages_life
     from .pages_reader import hard
     lib = site.lib
     verses = [{'r': C.reference(lib, v), 'n': v['ref'], 'x': v['text'], 's': v['sa'], 'e': v['en'], 'u': urls.verse(v), 'c': int(hard(v)),
+               **({'g': 1} if v.get('guide_ok') else {}),
+               **({'f': 1} if v.get('group_ok') else {}),   # fine to forward: the saved-lines page offers WhatsApp only for these
                **({'l': texts.lang(v['text'])} if texts.lang(v['text']) != 'sa' else {})}   # a language tag only when it is not Sanskrit
               for v in lib.verses]
     situations = [{'l': s['label'], 'u': urls.situation(lib, s), 'a': lib.area_by_id[lib.theme_area[s['theme']]]['name']}
                   for s in lib.of_type('situation')]
-    topics = [{'l': t['label'], 'sa': t['sa'], 'g': t['gloss'], 'u': urls.topic(lib, t['id']), 'n': lib.topic_lines[t['id']]} for t in lib.topics]
+    # 'r': the idea's term in plain letters (dharma, karma, moksha), the word most people type for it (issue #95, item 3)
+    topics = [{'l': t['label'], 'sa': t['sa'], 'r': t['id'].removeprefix('k:'), 'g': t['gloss'], 'u': urls.topic(lib, t['id']),
+               'n': lib.topic_lines[t['id']]} for t in lib.topics]
     themes = [{'l': lib.theme_name[t], 'u': urls.theme(lib, t), 'a': lib.area_by_id[lib.theme_area[t]]['name']} for t in sorted(lib.themes)]
+    # The Ask lexicon's one-word cues (docs/ask/lexicon.tsv) as each topic's, theme's and situation's other words, so
+    # search finds what Ask already understands: "gussa" or "krodh" for Anger, "parenting" for the family theme.
+    cue_words = {}
+    for row in lib.meta['ask_lexicon']:
+        cue_words.setdefault(row['target'], set()).update(c for c in row['cues'] if ' ' not in c.strip())
+    for item, key in [*((x, f'k:{x["r"]}') for x in topics), *zip(themes, sorted(lib.themes)), *zip(situations, (s['id'] for s in lib.of_type('situation')))]:
+        if cue_words.get(key):
+            item['w'] = ' '.join(sorted(cue_words[key]))
     sayings = [{'l': y['label'], 'm': y['meaning'], 't': y['tradition'], 'u': f'life/sayings/{slug}/'}
                for slug, group in sorted(pages_life.traditions(lib).items()) for y in group]
     # Names a reader may type before a verse number, longest first so "bhagavad gita" wins over "gita".
@@ -440,5 +519,6 @@ def search(site):
     data = {'v': verses, 's': situations, 'k': topics, 'th': themes, 'y': sayings, 'alias': alias, 'built': sorted(site.paths),
             'pig': {t['id']: t['pig'] for t in texts.TEXTS},
             'label': {t['id']: texts.IN_SENTENCE[t['id']] for t in texts.TEXTS},   # how a sentence names each text
+            'home': {t['id']: urls.TEXT_HOME[t['id']] + '/' for t in texts.TEXTS if t['id'] in urls.TEXT_HOME},   # a text's own page, for "open the text"
             'own': {tid: c for tid, c in texts.OWN_CHAPTERS.items() if tid in texts.shown()}}   # Vidura 1.5 is Mahabharata 5.33.5
     return json.dumps(data, ensure_ascii=False, separators=(',', ':'), sort_keys=True)

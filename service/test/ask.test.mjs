@@ -8,7 +8,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { makeAsk, redact, handleRequest, trimReply, MAX_QUESTION, MAX_REPLY, MAX_TURNS } from '../ask.mjs';
+import { makeAsk, redact, handleRequest, trimReply, MAX_QUESTION, MAX_REPLY, MAX_TURNS, MAX_CONV_TURNS, MAX_MEMO } from '../ask.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const graphText = fs.readFileSync(path.join(root, 'docs/graph.json'), 'utf8');
@@ -486,9 +486,14 @@ test('the build counts the prompt with the caps of the service itself (tools/sit
   const caps = /^SERVICE_CAPS = \{([^}]*)\}$/m.exec(py);
   assert.ok(caps, 'indexes.py has one SERVICE_CAPS line');
   const got = Object.fromEntries([...caps[1].matchAll(/'(\w+)':\s*(\d+)/g)].map(([, k, v]) => [k, Number(v)]));
-  assert.deepEqual(got, { MAX_QUESTION, MAX_REPLY, MAX_TURNS });
-  assert.match(py, /^ASKED_MAX = SERVICE_CAPS\['MAX_QUESTION'\] \+ SERVICE_CAPS\['MAX_TURNS'\] \* \(SERVICE_CAPS\['MAX_QUESTION'\] \+ SERVICE_CAPS\['MAX_REPLY'\]\)$/m,
-    'ASKED_MAX is built from SERVICE_CAPS, never typed as a number');
+  assert.deepEqual(got, { MAX_QUESTION, MAX_REPLY, MAX_TURNS, MAX_CONV_TURNS, MAX_MEMO });
+  // The longer of the two histories counts: a legacy one (whole answers) or a conversation (memos).
+  const asked = /^ASKED_MAX = ([^\n]+\n[^\n]+)$/m.exec(py);
+  assert.ok(asked, 'indexes.py has one ASKED_MAX line');
+  assert.equal(asked[1].replace(/\s+/g, ' '), "SERVICE_CAPS['MAX_QUESTION'] + max(SERVICE_CAPS['MAX_TURNS'] * (SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_REPLY']),"
+    + " SERVICE_CAPS['MAX_CONV_TURNS'] * (SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_MEMO']))", 'ASKED_MAX is built from SERVICE_CAPS, never typed as a number');
+  assert.equal(MAX_QUESTION + Math.max(MAX_TURNS * (MAX_QUESTION + MAX_REPLY), MAX_CONV_TURNS * (MAX_QUESTION + MAX_MEMO)), 25_800,
+    'the conversation is the longer history today');
 });
 
 test('trimReply: a short answer is untouched; a long one keeps its start and its marks within the limit', () => {
@@ -604,6 +609,9 @@ test('over HTTP: one JSON object a line, and refusals as JSON with their status'
   assert.equal((await handleRequest(ask, post('{not json'))).status, 400);
   assert.equal((await handleRequest(ask, post(body('x'), { 'content-length': '999999' }))).status, 413);
   assert.equal((await handleRequest(ask, new Request('http://x/api/ask'))).status, 405);
+  const probe = await handleRequest(ask, new Request('http://x/api/ask?probe=1'));   // the page's quiet probe: 200, nothing logged as failed
+  assert.equal(probe.status, 200);
+  assert.deepEqual(await probe.json(), { service: 'ask', v: 2 });
   assert.deepEqual(await (await handleRequest(ask, post({ q: 'hi', build: 'nope00000000' }))).json(), { error: 'build' });
 });
 
@@ -615,9 +623,11 @@ test('a bad body is refused', async () => {
 });
 
 test('the handler refuses to start on a mismatched library or an unpriced model', () => {
-  assert.throws(() => makeAsk({ library: { ...library, BUILD: 'other0000000' }, turnKey: 'k' }), /pack is build/);
-  assert.throws(() => makeAsk({ library, turnKey: 'k', models: { writer: 'claude-unknown' } }), /no price/);
-  assert.throws(() => makeAsk({ library }), /turn key/);
+  // This fixture library is built for the pack-reading modes, so the mode is named (the default is router).
+  const mode = 'picker+writer';
+  assert.throws(() => makeAsk({ library: { ...library, BUILD: 'other0000000' }, turnKey: 'k', mode }), /pack is build/);
+  assert.throws(() => makeAsk({ library, turnKey: 'k', mode, models: { writer: 'claude-unknown' } }), /no price/);
+  assert.throws(() => makeAsk({ library, mode }), /turn key/);
 });
 
 // ---------------------------------------------------------------------------------------------------------

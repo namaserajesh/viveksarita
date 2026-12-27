@@ -1,0 +1,31 @@
+# The prints a Check line names by a short name, and the Internet Archive item each one is (read by
+# tools/sitegen/prints.py for tools/build_graph.py, which gives a verse a "See the print" link).
+# text     the text's folder under scriptures/, or * for every text
+# files    the chapter files the row covers, as space-separated name patterns (* for all)
+# name     the words a Check line names the print by, as written there (case ignored); empty for a row that only
+#          sets how an item's leaves are counted
+# archive  the item's Internet Archive identifier, copied from the source file named in the last column (the build
+#          stops when that file does not contain it)
+# leaves   n: only a leaf written "leaf n123" is linked, as archive.org page n123; n bare: a bare "scan leaf 50" is
+#          the same index (Telang: printed p. 1 is scan leaf 50 and p. 62 is leaf n111, both "leaf minus 49");
+#          none: never linked (an item of many files, where a leaf names no page of the item)
+# source   the repository file that states the identifier
+# An identifier a Check line gives itself (archive.org `id`) needs no row; one with a row follows its leaves column.
+text	files	name	archive	leaves	source
+darshana/sarvadarshanasangraha	*	1858 print	in.ernet.dli.2015.553869	n	scriptures/darshana/sarvadarshanasangraha/README.md
+darshana/sarvadarshanasangraha	*	1889 print	pwqf_sarvadarsanasangraha-jivananda-vidyasagara-1889-jivananda-vidyasagar-calcutta	n	scriptures/darshana/sarvadarshanasangraha/README.md
+kavya/kumarasambhava	*	Kale 1917	in.ernet.dli.2015.53790	n	scriptures/kavya/kumarasambhava/README.md
+kavya/malavikagnimitra	*	1908 Sri Vani Vilas print	Malavikagnimitra	n	scriptures/kavya/malavikagnimitra/README.md
+kavya/meghaduta	*	Nandargikar 1894	ksu.p2448.meghadutaofkalid0000gopa	n	scriptures/kavya/meghaduta/README.md
+kavya/shakuntala	*	1922 Nirnaya Sagar print	ksu.o2185.abhijnanasakunta0000nara	n	scriptures/kavya/shakuntala/README.md
+kavya/vairagya-shataka	*	Telang	dli.granth.78136_202305	n bare	scriptures/niti/niti-shataka/README.md
+marathi-saints/dasbodh	*	Dev print	ksu.k1776.shrimatdasbodhap0000unse	n	scriptures/marathi-saints/dasbodh/README.md
+marathi-saints/dasbodh	*	1915 print	Shri.Dasbodh.of.Shri.Samartha.Ramdas.Marathi	n	scriptures/marathi-saints/dasbodh/README.md
+niti/arthashastra	*	Shama Sastri 1909	kautaliyaarthasastravisnuguptashamasastrir.universityofmysore371909	n	scriptures/niti/arthashastra/README.md
+niti/chanakya-niti	*	1905 print	ChanakyaNeetiDarpan1905KhemrajPublishers	n	scriptures/niti/chanakya-niti/README.md
+niti/niti-shataka	*	Telang	dli.granth.78136_202305	n bare	scriptures/niti/niti-shataka/README.md
+ramayana	ayodhya-* bala-*	1873 Nirnaya Sagar print	india.history.resource.78196	n	scriptures/ramayana/README.md
+ramayana	aranya-* kishkindha-* sundara-*	1873 Nirnaya Sagar print	india.history.resource.78207	n	scriptures/ramayana/README.md
+ramayana	yuddha-*	1886 Gopal Narayan print	ramayanawithvyakhyauddhavacharyaainapurekrishnasastripitregopalnarayanco.1886yuddhakanda	n	scriptures/ramayana/README.md
+vedanta/yoga-vasistha	vairagya-* mumukshu-* utpatti-* sthiti-* upasama-*	Base print	dli.ernet.383737	n	scriptures/vedanta/yoga-vasistha/README.md
+*	*		Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series	none	scriptures/gita/bhagavad-gita/README.md

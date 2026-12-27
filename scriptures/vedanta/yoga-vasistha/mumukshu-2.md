@@ -353,8 +353,8 @@ Check: Base print, Nirnaya Sagar 1937 (archive.org `dli.ernet.383737`), printed 
 
 EN (ours): "Who am I, and whose is this world?" Even in trouble, a sensible person should ponder this earnestly within, along with its remedy.
 
-Status: doubtful  
-Check: Base print, Nirnaya Sagar 1937 (archive.org `dli.ernet.383737`), printed p. 108, leaf n122, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १४ (rev. 114408): agrees. Meaning compared with Vihari Lala Mitra, 1891, Book 2, chapter 14, verse 37. Second read (2026-11-29): a separate blind reader read श्चिन्तनीयं at the start of the second line, and a third look at the page image shows the same श्च ligature as in 2.14.27, after the line-ending धीमता ।, where it cannot stand. चिन्तनीयं (Wikisource) is kept; doubtful until another print settles it.
+Status: witness-checked  
+Check: Base print, Nirnaya Sagar 1937 (archive.org `dli.ernet.383737`), printed p. 108, leaf n122, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १४ (rev. 114408): agrees. Meaning compared with Vihari Lala Mitra, 1891, Book 2, chapter 14, verse 37. Second read (2026-11-29): a separate blind reader read श्चिन्तनीयं at the start of the second line, and a third look at the page image shows the same श्च ligature as in 2.14.27, after the line-ending धीमता ।, where it cannot stand. चिन्तनीयं (Wikisource) is kept; doubtful until another print settles it. Second print, 2026-11-29: the 1896 Bombay print with the Tatparyaprakasha (Gopal Narayan and Co., archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`, leaf n142), page image read twice independently on 2026-11-29 (this worker, then a fresh-context reader given only the crops): both read कोहंकस्यचसंसारइत्यापद्यपिधीमता ॥ चिंतनीयंप्रयत्नेनसप्रतीकारमात्मना ३७, with no श्च before चिं (anusvara for न्, the print's spelling convention). The second print agrees with our चिन्तनीयं, so the 1937 print's श्च is its misprint; status raised from doubtful to witness-checked.
 
 ## 2.14.53
 विचाराज्ज्ञायते तत्त्वं तत्त्वाद्विश्रान्तिरात्मनि ।  

@@ -415,7 +415,7 @@ Check: GRETIL: agrees.
 तैरहं पूजितः सम्यक्संस्तुतः परमर्षिभिः ।  
 प्रत्येयाय स्वकं धाम पश्यतः परमेष्ठिनः ॥11.13.42॥  
 
-EN (ours): Worshipped and well praised by those great sages, I went back to my own abode as Brahma looked on.
+EN (ours): Worshiped and well praised by those great sages, I went back to my own abode as Brahma looked on.
 
 Status: witness-checked  
 Check: GRETIL: agrees apart from a slip in GRETIL (saṃyak for samyak); base reading kept; word-boundary sandhi joined from the base page's split print.

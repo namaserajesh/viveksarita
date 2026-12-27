@@ -63,7 +63,7 @@ Check: GRETIL: agrees.
 ज्ञानविज्ञानयज्ञेन मामिष्ट्वात्मानमात्मनि ।  
 सर्वयज्ञपतिं मां वै संसिद्धिं मुनयोऽगमन् ॥11.19.6॥  
 
-EN (ours): Worshipping me, the self within the self, with the sacrifice of knowledge and realization, sages reached perfection in me, the lord of all sacrifices.
+EN (ours): Worshiping me, the self within the self, with the sacrifice of knowledge and realization, sages reached perfection in me, the lord of all sacrifices.
 
 Status: witness-checked  
 Check: GRETIL: agrees.
@@ -212,7 +212,7 @@ Check: GRETIL: agrees.
 आदरः परिचर्यायां सर्वाङ्गैरभिवन्दनम् ।  
 मद्भक्तपूजाभ्यधिका सर्वभूतेषु मन्मतिः ॥11.19.21॥  
 
-EN (ours): respect for serving me, bowing down with the whole body, worshipping my devotees even more, seeing me in all beings,
+EN (ours): respect for serving me, bowing down with the whole body, worshiping my devotees even more, seeing me in all beings,
 
 Status: witness-checked  
 Check: GRETIL: agrees.

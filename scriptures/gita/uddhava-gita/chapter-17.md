@@ -114,7 +114,7 @@ Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split pr
 वेदः प्रणव एवाग्रे धर्मोऽहं वृषरूपधृक् ।  
 उपासते तपोनिष्ठा हंसं मां मुक्तकिल्बिषाः ॥11.17.11॥  
 
-EN (ours): At first the Veda was only Om, and I was dharma in the form of a bull; sinless people devoted to austerity worshipped me as Hamsa.
+EN (ours): At first the Veda was only Om, and I was dharma in the form of a bull; sinless people devoted to austerity worshiped me as Hamsa.
 
 Status: witness-checked  
 Check: GRETIL: agrees.
@@ -584,7 +584,7 @@ Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split pr
 कर्मभिर्गृहमेधीयैरिष्ट्वा मामेव भक्तिमान् ।  
 तिष्ठेद्वनं वोपविशेत्प्रजावान्वा परिव्रजेत् ॥11.17.55॥  
 
-EN (ours): Having worshipped me with household duties and full of devotion, one may stay at home, or retire to the forest, or, having had children, renounce.
+EN (ours): Having worshiped me with household duties and full of devotion, one may stay at home, or retire to the forest, or, having had children, renounce.
 
 Status: witness-checked  
 Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split print.

@@ -57,18 +57,36 @@ def heatmap(site, depth, text_ids, groups, *, caption, topic_path):
             f'<caption>{E(caption)}</caption><thead><tr><th scope="col">Topic</th>{head}</tr></thead>{"".join(body)}</table></div>{legend()}')
 
 
+def counted(lib, text_ids):
+    """The texts with at least one guidance line on a topic: a text with none has nothing to compare, and its row in a
+    chart of shares would be empty."""
+    have = {t for (_, t), n in topic_counts(lib).items() if n}
+    return [t for t in text_ids if t in have]
+
+
 def leaders(lib, text_ids, topics):
-    """For the sentence above a heatmap: each text's strongest topic by count, and any topic tied with it."""
+    """For the list above a heatmap: each text's strongest topic by count, and any topic tied with it. A text with no
+    line on any of the topics is left out: at a count of nought every topic would tie."""
     counts = topic_counts(lib)
     out = []
     for t in text_ids:
         top = max(counts[(k, t)] for k in topics)
-        out.append((t, sorted((k for k in topics if counts[(k, t)] == top), key=lambda k: lib.nodes[k]['label']), top))
+        if top:
+            out.append((t, sorted((k for k in topics if counts[(k, t)] == top), key=lambda k: lib.nodes[k]['label']), top))
     return out
 
 
 def leader_names(lib, tied):
-    return ' and '.join(lib.nodes[k]['label'].lower() for k in tied)
+    return texts.joined(lib.nodes[k]['label'].lower() for k in tied)
+
+
+def leaders_list(lib, lead):
+    """Each text's strongest topic as a list, one text a row: its name, the topic (or the tied topics) and the count.
+    A sentence chaining every text ran past a dozen lines (Rajesh Namase, 2026-12-03: "For such longer texts throughout
+    the site, do proper formatting")."""
+    rows = ''.join(f'<li><b>{E(texts.BY_ID[t]["short"])}</b><span>{E(leader_names(lib, tied))}</span>'
+                   f'<span class="cl-n">{C.count(n, "line")}{" each" if len(tied) > 1 else ""}</span></li>' for t, tied, n in lead)
+    return f'<ul class="chart-leaders">{rows}</ul>'
 
 
 ORDER = [('witness-checked', 'Checked against a second source'), ('single-source', 'One source only'), ('doubtful', 'Reading in doubt')]

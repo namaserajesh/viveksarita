@@ -42,7 +42,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 विप्रयोर्विप्रवह्न्योश्च दम्पत्योः स्वामिभृत्ययोः ।  
 अन्तरेण न गन्तव्यं हलस्य वृषभस्य च ॥7.5॥  
 
-EN (ours): Do not walk between two brahmins, between a brahmin and a sacred fire, between husband and wife, between master and servant, or between a plough and its ox.
+EN (ours): Do not walk between two brahmins, between a brahmin and a sacred fire, between husband and wife, between master and servant, or between a plow and its ox.
 
 Status: print-checked  
 Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 37, leaf n40; two independent reads agree with this text).

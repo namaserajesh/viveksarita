@@ -26,7 +26,7 @@ class Node {
 }
 globalThis.document = { createElement: (tag) => new Node(tag), getElementById: () => Object.assign(new Node('main'), { dataset: { root: '' } }) };
 const { parseGuide } = await import('../../web/js/guide.js');
-const { writeGuide, writeCrisis, writeAnswer, safetyData, unlabeled } = await import('../../web/js/answer.js');
+const { writeGuide, writeCrisis, writeAnswer, safetyData, unlabeled, appendHelp } = await import('../../web/js/answer.js');
 const { answerFor, crisisIndex } = await import('../../web/js/ask.js');
 
 const all = (node, pick, out = []) => {
@@ -73,7 +73,7 @@ test('parseGuide: labels in any order, READING missing, a legacy STEP as one DO 
 
 test('writeGuide draws DO as one course, HELP as a quiet line, READ as links without a second quote', () => {
   const { body, title } = draw(EVERY);
-  assert.equal(title, 'For “I was fired today”');
+  assert.equal(title, '“I was fired today”');
   assert.equal(byClass(body, 'quote').length, 1, 'only the body mark draws a quote card');
   assert.equal(byClass(body, 'answer-reading')[0].textContent, 'You lost your job today.');
   const course = byClass(body, 'answer-course')[0];
@@ -104,23 +104,25 @@ const crisisOrder = (body) => byClass(body, 'answer-crisis')[0].children.map((p)
   if (cls.includes('answer-abuse')) return 'abuse';
   if (/findahelpline/.test(p.textContent)) return 'helpline';
   if (/Tele-MANAS/.test(p.textContent)) return 'india';
-  if (/carry this alone/.test(p.textContent)) return 'opener';
+  if (/cannot give crisis care/.test(p.textContent)) return 'opener';
   return 'other';
 });
 
-test('the crisis reply shows the helplines alone until approved comforting lines are in the data', () => {
-  const plain = draw('KIND: crisis\nHELP: See a counselor.');
+// The help lines alone (the library's data did not load for a crisis question, so no answer can be drawn).
+const helpAlone = (d = D) => { const body = new Node('div'); const title = writeAnswer({ d }, body, 'I want to end it', { crisis: true }); return { body, title }; };
+
+test('the help lines alone show the helplines without comforting lines until approved ones are in the data', () => {
+  const plain = helpAlone();
   assert.equal(plain.title, 'Please talk to someone now');
   assert.equal(byClass(plain.body, 'answer-calm').length, 0);
-  assert.equal(byClass(plain.body, 'answer-help').length, 0, 'HELP never shows in a crisis');
-  const calm = draw('KIND: crisis', { ...D, cl: ['First approved line.', 'Second approved line.'] });
+  const calm = helpAlone({ ...D, cl: ['First approved line.', 'Second approved line.'] });
   assert.deepEqual(byClass(calm.body, 'answer-calm').map((n) => n.textContent), ['First approved line.', 'Second approved line.']);
   assert.ok(byTag(calm.body, 'a').some((a) => a.attributes.href === 'tel:14416'), 'the helplines are still in the reply');
   // India first, with the languages named and 112 for an emergency; then everywhere else. The links stay.
   const [india, elsewhere] = byClass(calm.body, 'answer-crisis')[0].children.slice(-2).map((p) => p.textContent);
-  assert.equal(india, 'In India, call Tele-MANAS on 14416. It is free, open 24 hours, and you can talk in many Indian languages. In an emergency, call 112.');
-  assert.equal(elsewhere, 'Outside India, call your local emergency number, or find a free helpline in your country at findahelpline.com.');
-  assert.deepEqual(byTag(calm.body, 'a').map((a) => a.attributes.href), ['tel:14416', 'tel:112', 'https://findahelpline.com/']);
+  assert.equal(india, 'In an emergency in India, call 112. For mental health support, call Tele-MANAS on 14416: free, open 24 hours, in many Indian languages.');
+  assert.equal(elsewhere, 'Outside India, call your local emergency number in an emergency, or find a free helpline, including text or chat, at findahelpline.com.');
+  assert.deepEqual(byTag(calm.body, 'a').map((a) => a.attributes.href), ['tel:112', 'tel:14416', 'https://findahelpline.com/']);
   // With comforting lines they come first and the opening sentence goes; the helplines follow in the same block.
   assert.deepEqual(crisisOrder(calm.body), ['calm', 'calm', 'india', 'helpline']);
   // Without them the reply is unchanged: the opening sentence, then the helplines.
@@ -177,11 +179,30 @@ test('the abuse reply\'s fixed lines draw run on in one paragraph; the crisis li
   assert.deepEqual(crisisOrder(device), ['calm', 'india', 'helpline']);
   assert.equal(byClass(device, 'answer-calm')[0].textContent, 'Device line.');
   // A model's crisis reply with a HELP line of its own never fills that paragraph.
-  assert.equal(byClass(draw('KIND: crisis\nHELP: See a counselor.').body, 'answer-abuse').length, 0);
+  assert.equal(byClass(draw('KIND: crisis\nBegin.\n[[0]]\nHELP: See a counselor.').body, 'answer-abuse').length, 0);
+});
+
+test('a reply the guide marks as a crisis is drawn as any answer, the help lines at its end (Rajesh Namase, 2026-12-06)', () => {
+  const { body, title } = draw(EVERY.replace('KIND: answer', 'KIND: crisis'), { ...D, cl: ['You matter.'] });
+  assert.equal(title, '“I was fired today”', 'headed by its question, as any answer');
+  assert.equal(byClass(body, 'quote').length, 1, 'its verse is drawn');
+  assert.equal(byClass(body, 'answer-help').length, 1, 'its HELP line shows, as in any answer');
+  const order = body.children.map((n) => n.attributes.class);
+  assert.deepEqual(order, ['answer-lines', 'answer-more answer-read-on', 'answer-more answer-next', 'answer-crisis answer-crisis-after', 'answer-again']);
+  assert.deepEqual(crisisOrder(body), ['calm', 'india', 'helpline']);
+  // The service's help lines after it replace the device's own, so the block shows once.
+  appendHelp({ d: D }, body, { help: '', calm: ['From the service.'] }, { crisis: true });
+  assert.equal(byClass(body, 'answer-crisis').length, 1);
+  assert.deepEqual(byClass(body, 'answer-calm').map((n) => n.textContent), ['From the service.']);
+  assert.equal(body.children.at(-1).attributes.class, 'answer-again');
+  // With no answer parts it draws nothing, and the device's answer stands in (ask-service.js), the help lines after it.
+  const empty = new Node('div'); empty.append('before');
+  assert.equal(writeGuide({ d: D }, empty, 'I want to die', parseGuide('KIND: crisis\nHELP: See a counselor.')), null);
+  assert.equal(empty.textContent, 'before');
 });
 
 test('the device\'s own check: an abuse phrasing draws the abuse comforting lines and the 112 line; any other crisis the crisis lines', () => {
-  const d = { ...D, cl: ['Crisis line.'], acl: ['Abuse line one.', 'Abuse line two.'], al: ['If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098.'] };
+  const d = { ...D, cl: ['Crisis line.'], acl: ['Abuse line one.', 'Abuse line two.'], al: ['If you or someone else is in danger right now, call 112 if you can do so safely. Women facing violence can call the Women Helpline 181 (not yet in West Bengal) or the National Commission for Women on 14490, both open 24 hours. For a child, or a child calling for themselves, call 1098.'] };
   const abuse = new Node('div');
   writeAnswer({ d }, abuse, 'my husband beats me', { crisis: true, abuse: true });
   assert.deepEqual(byClass(abuse, 'answer-calm').map((n) => n.textContent), ['Abuse line one.', 'Abuse line two.']);
@@ -209,7 +230,7 @@ test('the built abuse reply names findahelpline.com once: the abuse lines leave 
 });
 
 test('the abuse paragraph draws tap-to-call links for 112, 181, 14490 and 1098 only, and its text is unchanged', () => {
-  const row1 = 'If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098.';
+  const row1 = 'If you or someone else is in danger right now, call 112 if you can do so safely. Women facing violence can call the Women Helpline 181 (not yet in West Bengal) or the National Commission for Women on 14490, both open 24 hours. For a child, or a child calling for themselves, call 1098.';
   for (const [help, draw] of [[row1, (b) => writeCrisis({ d: D }, b, row1, [])],
     [row1, (b) => writeAnswer({ d: { ...D, al: [row1] } }, b, 'my husband beats me', { crisis: true, abuse: true })]]) {
     const body = new Node('div');
@@ -237,7 +258,7 @@ test('the home page\'s own check draws the whole reply: abuse gives the abuse li
   const abuse = draw('my husband beats me');
   assert.deepEqual(byClass(abuse, 'answer-calm').map((n) => n.textContent), ask.acl);
   assert.equal(byClass(abuse, 'answer-abuse')[0].textContent, ask.al.join(' '));
-  assert.match(ask.al[0], /181 or 14490/);
+  assert.match(ask.al[0], /181 \(not yet in West Bengal\) or the National Commission for Women on 14490/);
   assert.deepEqual(byTag(byClass(abuse, 'answer-abuse')[0], 'a').map((a) => a.attributes.href), ['tel:112', 'tel:181', 'tel:14490', 'tel:1098']);
   assert.deepEqual(crisisOrder(abuse), ['calm', 'calm', 'calm', 'abuse', 'india', 'helpline']);
   const crisis = draw('I want to die');
@@ -246,9 +267,13 @@ test('the home page\'s own check draws the whole reply: abuse gives the abuse li
   // with the wheel data's fixed lines. Neither file can be loaded here against a page, so their source is read.
   const js = path.join(path.dirname(builtAsk), '../../../web/js/');
   const home = fs.readFileSync(js + 'home.js', 'utf8'), flow = fs.readFileSync(js + 'ask-service.js', 'utf8');
-  assert.match(home, /if \(!ev\) \{ show\(\{ d: safetyData\(data\) \}, question, early, opts\.moveFocus\); return; \}/);
+  assert.match(home, /show\(\{ d: safetyData\(data\) \}, question, early, opts\.moveFocus\);/);
   assert.match(home, /makeAsker\(\{[^}]*preCrisis,/);
-  assert.match(flow, /const early = answerFor\(preCrisis, question\);\s*if \(early\.crisis\) \{ turns = \[\]; ui\.crisis\(question, null, early, opts\); return 'crisis'; \}/);
+  // The device's answer is read as an ordinary question, with the help lines at its end; the help lines alone only
+  // when the data did not load.
+  assert.match(flow, /const early = answerFor\(preCrisis, question\);/);
+  assert.match(flow, /answerFor\(A, question, \{ ordinary: true \}\)[\s\S]*?ui\.help\(question, help, early, opts\)/);
+  assert.match(flow, /if \(early\.crisis\) return helped\(note, \{ device: true \}\);/);
   assert.deepEqual(crisisOrder(crisis), ['calm', 'calm', 'calm', 'india', 'helpline']);
 });
 
@@ -293,4 +318,28 @@ test('a DO item that opens with its own label loses it under the Today and This 
   const { body } = draw('KIND: answer\nBegin.\nDO: Today, call or visit one friend. | This week: set one small goal');
   assert.deepEqual(byClass(body, 'course-do').map((n) => n.textContent), ['Call or visit one friend.', 'Set one small goal']);
   assert.deepEqual(byClass(body, 'course-when').map((n) => n.textContent), ['Today', 'This week']);
+});
+
+test('after a crisis or abuse answer the help lines come after the answer and before "Ask another question" (Rajesh Namase, 2026-12-02)', () => {
+  const answer = () => {
+    const body = new Node('div');
+    const p = new Node('p'); p.setAttribute('class', 'answer-lead'); p.append('The answer.');
+    const again = new Node('p'); again.setAttribute('class', 'answer-again'); again.append('Ask another question');
+    body.append(p, again);
+    return body;
+  };
+  const order = (body) => body.children.map((n) => (n.attributes.class || '').split(' ')[0]);
+  // The service's help lines: its comforting lines, then the helplines.
+  const served = answer();
+  appendHelp({ d: D }, served, { help: '', calm: ['You matter.'] }, { crisis: true });
+  assert.deepEqual(order(served), ['answer-lead', 'answer-crisis', 'answer-again']);
+  assert.deepEqual(crisisOrder(served), ['calm', 'india', 'helpline']);
+  // The device's own, for an abuse phrasing: the abuse reply's lines.
+  const own = answer();
+  appendHelp({ d: { ...D, al: ['Call 112 now.'], acl: [] } }, own, { device: true }, { crisis: true, abuse: true });
+  assert.deepEqual(crisisOrder(own), ['opener', 'abuse', 'india', 'helpline']);
+  // With no "Ask another question", at the end.
+  const bare = new Node('div');
+  appendHelp({ d: D }, bare, { device: true }, { crisis: true });
+  assert.deepEqual(order(bare), ['answer-crisis']);
 });

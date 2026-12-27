@@ -53,12 +53,21 @@ def sanskrit_inline(text):
     return re.sub(r'( ?(?:॥|।))', r'<span class="danda">\1</span>', E(' '.join(text.split('\n'))))
 
 
+def cite_name(lib, text_id):
+    """A text's name in a citation: its title without "selection" ("Yoga Vasistha", not "Yoga Vasistha selection").
+    The one place this is decided: reference(), the pictures' paintings (covers.picture_map) and the Wisdom Map
+    (pages_graph, graph.js) all cite through it, so a picture's painting still finds its line."""
+    return lib.nodes['t:' + text_id]['label'].removesuffix(' selection')
+
+
 def reference(lib, verse):
-    """The citation as a reader would say it: the text's full name and the verse number."""
+    """The citation as a reader would say it: the text's name and the verse number. A text the library holds only in
+    part keeps "selection" in its title (its own page, "At a glance"), never in a citation: "Yoga Vasistha 2.6.4", as a
+    reader would cite it (design review 2026-12-12, fixed on Rajesh Namase's word the same day: "fix both")."""
     from . import texts
     if verse['text'] in texts.HEADED:   # a line keyed by its full heading already names its text
         return verse['label']
-    return f"{lib.nodes['t:' + verse['text']]['label']} {verse['ref']}"
+    return f"{cite_name(lib, verse['text'])} {verse['ref']}"
 
 
 def quote_text(lib, verse):
@@ -190,7 +199,9 @@ def record(site, depth, v):
 def copy_button(lib, v, cls='btn btn-quiet'):
     from . import urls
     # "Save" lists the line on the reader's own device (the Saved lines page); the site script fills in its state.
-    return (f'<button class="{cls} copy-quote" type="button" data-quote="{E(quote_text(lib, v))}">Copy as a quote</button>'
+    # data-forward marks a line fine to forward to a group: only such a line is offered to send on WhatsApp.
+    forward = ' data-forward' if v.get('group_ok') else ''
+    return (f'<button class="{cls} copy-quote" type="button" data-quote="{E(quote_text(lib, v))}"{forward}>Copy as a quote</button>'
             f'<button class="{cls} keep-line" type="button" data-u="{E(urls.verse(v))}" aria-pressed="false">Save</button>'
             '<span class="copy-status"></span>')
 
@@ -219,23 +230,25 @@ SAYS = (' puts it this way:', ' adds:', ':')
 
 
 def tail(text):
-    """A meaning closed by its quote mark, the last word and the mark held together, so the mark never wraps
-    alone onto a line of its own (large text on a phone)."""
-    head, _, last = text.rpartition(' ')
-    return (E(head) + ' ' if head else '') + f'<span class="nw">{E(last)}”</span>'
+    """A meaning closed by its quote mark, the last word and the mark joined by a word joiner (U+2060), so the mark
+    never wraps alone onto a line of its own, while a long last word can still break at 200% text on a phone
+    (a nowrap span ran it off the screen: design review 2026-12-12)."""
+    return E(text) + '\u2060”'
 
 
 def quote(site, depth, v, i=0, quiet=False):
     """A line quoted inside an answer, the same shape the Ask answer builds in the browser: who says it,
     its meaning in plain words, the Sanskrit beside it, and what can be done with it. `i` is its place
     among the quotes, which sets the words that lead it in. Never called for a line unfit for guidance."""
-    from . import texts, urls
+    from . import texts, urls, voices
     lib = site.lib
     if not v.get('guide_ok'):
         raise ValueError(f'{v["id"]} is not fit for guidance and cannot be quoted in an answer')
     t = texts.BY_ID[v['text']]
+    said = voices.who(lib, v)   # who says it, and to whom (docs/voices.tsv); '' for a text with no speakers
+    said = f'<span class="quote-who">{E(said)}</span>' if said else ''
     return (f'<figure class="quote"><figcaption class="quote-by">{"And " if i > 1 else ""}<span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>'
-            f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}{SAYS[min(i, 2)]}</figcaption>'
+            f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}{SAYS[min(i, 2)]}{said}</figcaption>'
             f'<blockquote class="quote-en">“{tail(v["en"])}</blockquote>{gloss(lib, v)}{verse_text(v)}'
             # the record sits in the row of actions, ahead of the place where "Copied" is announced
             + actions(site, depth, v, quiet) + '</figure>')
@@ -244,10 +257,15 @@ def quote(site, depth, v, i=0, quiet=False):
 def actions(site, depth, v, quiet=False):
     """A quoted line's record and its two actions. `quiet` (a reading band that quotes many lines) folds the
     actions behind one small control, so they do not break the prose at every quote (design review Q3)."""
-    row = ('<div class="leaf-actions">' + copy_button(site.lib, v, 'btn btn-text').replace(
-        '<span class="copy-status">', site.link(depth, 'about/how-lines-are-checked/', E(STATUS[v['status']]), cls='quote-record') + '<span class="copy-status">')
-        + '</div>')
-    return f'<details class="quote-more"><summary>Copy, save or share</summary>{row}</details>' if quiet else row
+    record = site.link(depth, 'about/how-lines-are-checked/', E(STATUS[v['status']]), cls='quote-record')
+    if quiet:
+        # The record is how the line was checked, not something to do with it: it stands in the open under the
+        # quote, and the fold holds only the actions (design review 2026-12-12). Without the script the fold has
+        # nothing to offer, so base.css hides it.
+        return (f'<p class="quote-rec">{record}</p><details class="quote-more"><summary>Copy, save or share</summary>'
+                f'<div class="leaf-actions">{copy_button(site.lib, v, "btn btn-text")}</div></details>')
+    return ('<div class="leaf-actions">' + copy_button(site.lib, v, 'btn btn-text').replace(
+        '<span class="copy-status">', record + '<span class="copy-status">') + '</div>')
 
 
 # The course of action an answer closes on (Rajesh Namase, 2026-11-20): the step the advice ends on, then the
@@ -279,12 +297,26 @@ def explain(node, heading='h3'):
 
 
 def explain_fold(node):
-    """The longer answer behind a disclosure, closed by default, where a page holds many answers (a theme
-    page), so the page stays one that can be scanned. A real details element: it opens without script."""
+    """The longer answer where a page holds many answers (a theme page): its first paragraph in place, so the
+    reason behind the advice is read without a click (issue #156 item A, Rajesh Namase, 2026-12-11), and the rest
+    behind a disclosure, closed by default, so the page stays one that can be scanned. A real details element:
+    it opens without script."""
     if not node['explain']:
         return ''
-    return ('<details class="longer-fold"><summary>Read the longer answer</summary>'
-            + ''.join(f'<p class="answer-explain">{E(p)}</p>' for p in node['explain']) + '</details>')
+    first, *rest = node['explain']
+    more = ('<details class="longer-fold"><summary>Read the rest of the answer</summary>'
+            + ''.join(f'<p class="answer-explain">{E(p)}</p>' for p in rest) + '</details>') if rest else ''
+    return f'<div class="answer-longer"><p class="answer-explain">{E(first)}</p>{more}</div>'
+
+
+def example(node):
+    """The situation's imagined scene (docs/examples.tsv, issue #156 item F), labeled as imagined so no reader takes
+    it for a real person or a report."""
+    if not node.get('example'):
+        return ''
+    return ('<div class="for-example" role="note" aria-label="For example, an imagined scene"><p class="for-example-h">For example</p>'
+            f'<p class="answer-explain">{E(node["example"])}</p>'
+            '<p class="for-example-note">An imagined scene, to show the idea; the people in it are not real.</p></div>')
 
 
 def source(site, depth, v, first=True):
@@ -315,8 +347,8 @@ def leaf(site, depth, v, *, why='', small=False, meaning_first=False):
             f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}</p>'
             # `meaning_first` (an area hub, read by newcomers): our meaning leads and the original follows in the
             # quiet box, as an answer quotes a line (design review Q2); elsewhere the original leads, as on a leaf.
-            + (f'<p class="leaf-en">{E(v["en"])}</p>{gloss(lib, v)}{verse_text(v, "sa sa-quiet")}' if meaning_first
-               else f'{verse_text(v)}<p class="leaf-en">{E(v["en"])}</p>{gloss(lib, v)}')
+            + (f'<p class="leaf-en">{deva_lang(E(v["en"]), texts.lang(v["text"]))}</p>{gloss(lib, v)}{verse_text(v, "sa sa-quiet")}' if meaning_first
+               else f'{verse_text(v)}<p class="leaf-en">{deva_lang(E(v["en"]), texts.lang(v["text"]))}</p>{gloss(lib, v)}')
             + (f'<p class="leaf-why">{why}</p>' if why else '') +
             f'<p class="leaf-record">{record(site, depth, v)}</p>'
             f'<div class="leaf-actions">'
@@ -337,6 +369,46 @@ def source_note(site, depth, text):
     return s.replace('GRETIL', 'GRETIL (the Göttingen archive of Sanskrit e-texts)', 1)
 
 
+# A verse's check note names its sources one after another: the base print, a second print, the witnesses, where
+# the meaning was compared. Run together they made a block of up to 2,000 characters; each source now starts its own
+# item (Rajesh Namase, 2026-12-03: "For such longer texts throughout the site, do proper formatting").
+NOTE_LABEL = re.compile(r"(?:[A-Z]|\d{4}\b)[^:;()]{0,48}?: ")   # "Second print: ", "1905 print: "; never a page number
+NOTE_SOURCE = re.compile(r"(?:[A-Z]|\d{4}\b)")
+NOTE_ABBREV = re.compile(r"(?:\b(?:p|pp|vol|vols|ed|eds|no|nos|cf|ca|c|vs|rev|ser|fol|ff)|\b[A-Z])$")   # "p. 269", "B. D. Basu"
+NOTE_LONG = 380   # characters past which a '; ' before a capital or a year also starts a new source
+
+
+def note_parts(text):
+    """A check note cut into its sources, never inside brackets: at '; ' or '. ' where the next part opens with a short
+    label and a colon, and, in a long note, also at '; ' where it opens with a capital or a year (the readings a
+    source lists are joined by '; ' too, but open with a small letter or Devanagari)."""
+    parts, depth, start, i = [], 0, 0, 0
+    while i < len(text):
+        ch = text[i]
+        if ch in '([':
+            depth += 1
+        elif ch in ')]':
+            depth = max(0, depth - 1)
+        elif depth == 0 and text.startswith(('; ', '. '), i):
+            label = NOTE_LABEL.match(text, i + 2) and not (ch == '.' and NOTE_ABBREV.search(text[start:i]))
+            if label or (ch == ';' and len(text) > NOTE_LONG and NOTE_SOURCE.match(text, i + 2)):
+                parts.append(text[start:i + (1 if ch == '.' else 0)].strip())
+                start = i = i + 2
+                continue
+        i += 1
+    parts.append(text[start:].strip())
+    return [x for x in parts if x]
+
+
+def note_html(text, lang='sa'):
+    """A check note for the page: one paragraph, two paragraphs, or a list when it names three sources or more.
+    `lang` is the language of the text the note is about, so its Devanagari words are marked as that language."""
+    parts = [deva_lang(inline(x[0].upper() + x[1:]), lang) for x in note_parts(text)]   # a note is English; its Devanagari is marked
+    if len(parts) >= 3:
+        return '<ul class="note-list">' + ''.join(f'<li>{x}</li>' for x in parts) + '</ul>'
+    return ''.join(f'<p>{x}</p>' for x in parts)
+
+
 def inline(text):
     """A source paragraph for the page: escaped, with the files' own `code` and **bold** marks turned
     into plain emphasis. Nothing else in the text is touched."""
@@ -344,3 +416,13 @@ def inline(text):
     s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
     s = re.sub(r'(?<!\*)\*([^*]+)\*(?!\*)', r'<i>\1</i>', s)
     return re.sub(r'`([^`]+)`', r'\1', s)
+
+
+DEVA_RUN = re.compile('[\u0900-\u097F\u1CD0-\u1CFF\uA8E0-\uA8FF]+(?:[ \u200C\u200D]+[\u0900-\u097F\u1CD0-\u1CFF\uA8E0-\uA8FF]+)*')
+
+
+def deva_lang(html, lang='sa'):
+    """Devanagari words inside English text, each run wrapped in a span that names its language, so a screen reader
+    reads them with a voice for that script and not the English one (WCAG 3.1.2). Only text between tags is touched."""
+    return ''.join(part if part.startswith('<') else DEVA_RUN.sub(lambda m: f'<span lang="{lang}">{m.group(0)}</span>', part)
+                   for part in re.split(r'(<[^>]+>)', html))

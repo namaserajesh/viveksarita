@@ -1,0 +1,193 @@
+# Surya Upanishad: the whole text
+
+The *Surya Upanishad*: 8 numbered passages, mostly prose, with the Gayatri at 2 and prayers in verse in 6, all stored in one file, [`surya.md`](surya.md).
+
+**Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
+reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
+made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
+not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+in `docs/texts.json` with `released: false`.
+
+**Name.** Both prints head the text सूर्योपनिषत् (the 1925 print adds ॥ ७४ ॥, its number in that book, and closes it
+इति सूर्योपनिषत्समाप्ता), so the registry's Devanagari title is सूर्योपनिषत्. The 1921 print closes with इत्युपनिषत्
+inside passage 8; the name stands again in the commentary's closing line, सूर्योपनिषद्विवरणं, which counts the text as
+the 71st.
+
+**Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
+Guide with a `Guide: yes` line.
+
+## Introduction (DRAFT, not yet approved)
+
+> The Surya Upanishad gives a mantra of the sun and the praise that goes with it. It first names the parts of the
+> mantra, its seer, meter, deity, seed and use, and pictures Surya Narayana in a red lotus with a chariot of seven
+> horses (1). The Gayatri verse follows (2). Surya is called the self of all that moves and stands still, the one from
+> whom beings are born (3). A hymn greets Aditya as visibly Brahma, Vishnu, Rudra and the Vedas (4). Then the
+> elements, the gods and the Vedas are said to be born from Aditya, who is also Brahman, the mind, the breaths, the
+> senses and their objects (5). Prayers ask for protection from death, for sight and for long life, and one line says:
+> the one who is Surya, that very one am I (6). The mantra of eight syllables is then counted out (7). The last
+> passage lists the rewards promised to one who repeats it, such as freedom from the fear of disease, purification and
+> good fortune (8).
+
+## Numbering
+
+By passage number (`Surya 4`): the 8 numbers of the base print (Adyar, 1921), which numbers every passage. The 1925
+Nirnaya Sagar print runs the whole text on as one piece with no numbers and no paragraph breaks, so it has nothing to
+cite by.
+
+## Edition and conventions
+
+- **Base:** the text as printed in the 1921 Adyar print (below), the Upanishad's text set in larger type above the
+  commentary, printed pp. 502 to 507. It is chosen as the base because it numbers its eight passages, while the 1925
+  Nirnaya Sagar print runs the whole text on as one piece without numbers.
+- **The scan.** Read from archive.org `wg1243`, leaves n531 to n536 (leaf = printed page plus 29). Both readers opened
+  the title page first.
+- **Two reads.** Every passage was read from the page images twice, independently (2026-12-23), by two readers working
+  separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
+  reads match on every letter and mark of all 8 passages.
+- **No mark is supplied and no letter corrected from the witness.** The stored text is the base print's throughout.
+- **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
+  Check line names every reading that differs in words.
+- **Line breaks** follow the print. A hyphen at a line end is the print's.
+- **Marks:** each passage ends ॥ N ॥ in Devanagari digits, as the library writes them; the print's dandas inside a
+  passage are kept.
+- **Not stored:** the peace chant, given by its first words only (भद्रं कर्णेभिः—इति शान्तिः), the correction the
+  print suggests in square brackets in 8, the editor's topic headings above the passages, his footnotes of variant
+  readings, and Upanishad Brahmayogin's commentary with its closing line.
+- **Square brackets:** in 8 the print has विद्यां[द्या]न किंचिदपि, with no space before न: the brackets are its own
+  and suggest विद्या for विद्यां. The suggestion is not stored, and a word space is stored where the bracket stood.
+  The 1925 print has सैषां सावित्रीं विद्यां न.
+- **Kept as printed:** in 5 विज्ञानमयो विज्ञानमय, the same word twice (the footnote gives ज्ञा for the first विज्ञा
+  from four copies, and the 1925 print has ज्ञानमयो विज्ञानमय), and वचनादानागमन with a long आ, as in the 1925 print
+  too; in 8 सद्योत्पन्न.
+- **The scan:** the thin stroke of the vowel sign े is lost in several words of 8, such as जायते and लभते; the
+  cross-stroke of ष is worn in षट्स्वर and षडङ्गम् (1); the joined letter in आदित्याद्व्योम (5) is crowded. The two
+  transcriptions agree in each place.
+
+## Sources and rights
+
+| Part | Source | Rights and use |
+|---|---|---|
+| Base text | *The Samanya Vedanta Upanishads* with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1921 (edition `adyar-samanya-vedanta-upanishads-1921`), this text on printed pp. 502 to 507, read from the page images of archive.org `wg1243` (leaves n531 to n536) | Public domain (published 1921); the Sanskrit is copied from the page images, never from OCR or an e-text |
+| Witness | *Ishadyashtottarashatopanishadah* (the 108 Upanishads in one volume), ed. Vasudev Laxman Shastri Panshikar, third edition, Nirnaya Sagar Press, Bombay, 1925, archive.org `Ishadi108Upanishads1925INirnaySagarPress`, this text on printed pp. 441 and 442 (leaves n453 and n454; leaf = printed page plus 12), page images read twice independently on 2026-12-23 | Public domain by the library's pre-1930 rule; compared, its readings recorded and never adopted |
+
+No e-text was used for the text, and none was opened by the readers.
+
+## Verification
+
+| Status | Count |
+|---|---|
+| print-checked | 4 (both reads match letter for letter, and the witness does not differ in words) |
+| witness-checked | 4 (the two reads match, and the witness differs in words, with the base kept; the reading is on the Check line) |
+| single-source | 0 |
+| doubtful | 0 |
+
+A difference of spelling, sandhi, avagraha, word division, danda or question mark in the witness does not lower a
+status; a different letter in a word does, a likely misprint in either print included (the stricter reading of the
+rule, as in the Prashna), and so does a compound in one print against separate inflected words in the other. Both
+readers of the witness transcribed it separately; where their two transcriptions differed, the place was looked at
+again on the page image (two places in this text; see the Corrections log). The page or pages named for the witness
+are those of its own passage that holds the words, so two neighboring passages here can name the same page turn.
+
+**Passages where the witness differs in words, the base kept:** 1, 5, 6, 8. Each reading is on that passage's Check
+line.
+
+## Meanings
+
+Each passage carries one line of our own plain English (`EN (ours)`), written fresh from the Sanskrit on 2026-12-23.
+No translation was opened while writing, and the lines have not yet been compared with a public-domain translation;
+that comparison is listed under Not yet done.
+
+Terms fixed for this text: सूर्य; आदित्य is "Surya; Aditya"; सवितृ; सावित्री is "Savitar; Savitri"; वरेण्य; भर्गस्;
+धीमहि; प्रचोदयात् is "worthy of choice; splendor; let us meditate; may urge forward"; ऋषि; छन्दस्; बीज; शक्ति; कीलक;
+विनियोग; षडङ्ग is "seer; meter; seed; power; pin; use; six limbs"; चतुर्विधपुरुषार्थ is "the fourfold aims of a
+person"; जप्; पठ् is "repeat, repetition; recite"; प्रत्यक्षम् is "visibly"; त्वमेव is "you alone"; वियत्, व्योमन् is
+"sky"; वायु; ज्योतिस् is "air; light"; अन्तःकरण; बुद्धि; चित्त; अहंकार is "inner instrument; intellect; thought; ego";
+आनन्द; विज्ञान is "bliss; understanding"; लय is "dissolution"; मनु is "mantra"; क्रतु is "rite"; इत्युपनिषत् is "This
+is the Upanishad". The library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman", प्राण "breath". Words in
+parentheses are supplied.
+
+**Words shared with other stored texts.** The Gayatri verse of 2 is taken apart foot by foot in the Savitri Upanishad,
+10 to 12, and its words stand again inside the mantra of 14 there; the English words are the same in both texts. The
+opening words of that verse, तत्सवितुर्वरेण्यं, are also in the Shvetashvatara Upanishad, 4.18, read there as "the
+choiceworthy light of the sun". त्वमेव प्रत्यक्षं ब्रह्मासि in 4 is said to Vayu in the Taittiriya Upanishad, 1.1 and
+1.12, and is read there as "You are Brahman seen face to face"; the note on 4 gives the reason for "Brahma" here. The
+list of the organs of action in 5 (वाक्पाणिपादपायूपस्थ) is also in the Shariraka Upanishad, 3, in the same English; in
+the list of their works the Shariraka has गमन, "going", for आगमन, "coming", and आनन्द is "bliss" here and "joy" there.
+
+Notes on single lines:
+
+- **1:** हंसः सोऽहम् is kept as sounds; as words it is "the swan (Hamsa), I am that". Seed (बीज), power (शक्ति) and
+  pin (कीलक) are the fixed parts of a mantra; the heart-line (हृल्लेखा) is a name for the syllable hrim. अथर्वाङ्गिरस
+  is the lore of the Atharvaveda; "(teaching)" is supplied. The long description is the object of "knows" and has been
+  made a sentence of its own. "(showing)" stands for the two hand signs. वियत् is "the sky", first of the elements.
+- **2:** This is the Gayatri or Savitri verse with its three opening calls, which name earth, the space between and
+  heaven and are kept as sounds. "Who" is Savitar. सविता is "Savitar", so as to stay apart from सावित्री, the name of
+  the verse in 8.
+- **3:** सूर्य is the sun as a god, and is kept as the name throughout this text. पर्जन्य is "rain" here, between
+  sacrifice and food; as a god's name in the Ekakshara it is "Parjanya". "(come)" is supplied.
+- **4:** प्रत्यक्षम्, "before the eyes", is "visibly". ब्रह्माऽसि is read as ब्रह्मा, "Brahma", beside Vishnu and
+  Rudra; the print sets its avagraha after a long vowel in कर्ताऽसि and अथर्वाऽसि, and leaves it out in सामासि. The
+  words could also be ब्रह्म, "Brahman". Rig, Yajus, Saman and Atharvan are the four Vedas. The same sentence is said
+  to Vayu in the Taittiriya, 1.1 and 1.12, where it is read as ब्रह्म, "Brahman", and प्रत्यक्षम् is "seen face to
+  face". Here Vishnu and Rudra follow, so "Brahma" is chosen.
+- **5:** The six lists are the inner instrument with its parts, the breaths, the powers of sense, the powers of
+  action, the objects of sense, and the works of the powers of action. रसन, the power of tasting, and रस, what is
+  tasted, are both "taste". विज्ञानमय, "made of understanding", is printed twice; four manuscripts have ज्ञानमय, "made
+  of knowledge", for the first. आगमन is "coming", the work of the feet. आनन्द is "bliss" in the last list, where the
+  Shariraka, 3, has "joy", because आनन्दमय, "made of bliss", follows.
+- **6:** "(is)" is supplied twice; the first two clauses can also be prayers that borrow "may ... give" from the
+  third. तन्नः is read as "us ... to that". पुरस्तात् and the other three words can also be the quarters: east, west,
+  north and south. सर्वताति is "wholeness", having everything. धाता is "the maker", as in the Ekakshara.
+- **7:** The count 1, 2, 2 and 3 makes eight, with सूर्य as two syllables and आदित्य as three. घृणि, "glowing heat",
+  is part of the mantra and is kept as a sound. मनु is "mantra" here.
+- **8:** "Going to one who must not be gone to" (अगम्यागमन) is forbidden sexual union. The "fallen" (पतित) are those
+  put out of their community for a great sin. विद्यां न is translated as it stands; the bracket [द्या] suggests विद्या
+  न, "This is that knowledge, Savitri; one should not praise it, not anything (of it), to anyone." असत् is "the bad";
+  it can also be the untrue. The three times are dawn, midday and dusk. हस्त is one of the moon's star groups.
+
+Places marked as uncertain:
+
+- 1: the long description of Surya Narayana is the object of "knows"; it was made a sentence of its own so that the
+  line can be read. हंसः सोऽहम् is kept as sounds.
+- 4: ब्रह्माऽसि may be ब्रह्मा or ब्रह्म; "Brahma" chosen from the print's use of the avagraha and from the neighbors
+  Vishnu and Rudra.
+- 5: एतन्मण्डलं तपति is "heats this disk" as it stands; the variant एतस्मिन्मण्डले gives "shines in this disk".
+- 6: चक्षुर्नो देवः सविता has no verb; "(is)" supplied. The four direction words are read as in front, behind, above
+  and below.
+- 8: सैषा सावित्री विद्यां न किंचिदपि न कस्मैचित् प्रशंसयेत् does not construe smoothly as printed; translated as it
+  stands, with the bracket's reading in the note.
+- 8: हस्तादित्ये is read as "when Aditya is in Hasta"; it may also mean a Sunday that falls under the star Hasta.
+
+## Corrections log
+
+- **2026-12-23, ingest.** Two readers transcribed the 8 passages from the page images of the 1921 Adyar print, each
+  without seeing the other's work. The script comparison found no difference in any passage.
+- **2026-12-23, witness.** The 1925 Nirnaya Sagar print was read twice independently from its page images and compared
+  by script: 4 passages differ in words (listed under Verification) and the rest only in spelling, sandhi, word
+  division and dandas. The two transcriptions of the witness differed at two letters in 1 and 5, each looked at again
+  on the page image: the print has षट्स्वर and मण्डलं, as the base has.
+- **2026-12-23, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
+  layer.
+- **2026-12-24, fresh review.** A reviewer who had not seen the drafting read every passage and this file against the
+  Sanskrit. English lines changed: 5, 6, 8, and the introduction. Notes changed: 4, 5. Caution leads added: 5. Status
+  changed: 7 is now print-checked, because its one recorded difference (मित्येकाक्षरं for इत्येकाक्षरं after ॐ) is
+  sandhi; the counts are 4 and 4. Check lines corrected: 6 (one change of order), 8 (इत्युपनिषत् does stand in the
+  1925 print; a sandhi difference taken out). The terms list and the sentences on words shared with other stored texts
+  were brought up to date. No Sanskrit was changed.
+
+## Not yet done
+
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
+  for whoever writes that list:
+  - **1:** Never quote to anyone to rank people by caste or to question who is a Brahmin.
+  - **5:** Never quote to a child, or to anyone as a remark on their body: it names excretion and the sexual organ.
+  - **6:** Never quote to someone who is dying or gravely ill, or to the bereaved, or to someone who is blind or
+    losing their sight: it prays for protection from death, for sight and for long life.
+  - **8:** Never quote to someone who is ill or caring for the ill: it promises freedom from fear of disease and from
+    death through repeating a mantra. Never quote it to a survivor of incest or sexual abuse, or to excuse an
+    offender: it says a wrong union and great sins are wiped away. Never quote it to rank people by caste, food or
+    company. Never quote it to someone who is poor or in trouble, as if misfortune came from not repeating a mantra.
+- **Meanings against a public-domain translation**, as was done for the Prashna.
+- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
+  is ours.

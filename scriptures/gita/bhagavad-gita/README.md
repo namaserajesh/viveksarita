@@ -4,6 +4,10 @@ All 18 chapters, 700 shlokas, one file per chapter (`chapter-01.md` to `chapter-
 2026-11-09 to support points made in discussions and writing (Rajesh Namase, 2026-11-09: "add a
 reference to proper shloka whenever possible to make our points stronger").
 
+**Where it sits.** The Gita is chapters 25 to 42 of the Mahabharata's Bhishma Parva in the vulgate numbering: on
+Sanskrit Wikisource, `महाभारतम्-06-भीष्मपर्व-025` opens with धर्मक्षेत्रे कुरुक्षेत्रे (1.1) and `महाभारतम्-06-भीष्मपर्व-042`
+holds यत्र योगेश्वरः कृष्णो (18.78), read 2026-12-13 (the source of the shelf's "Part of" line, `docs/texts.json`).
+
 ## Reference edition: Gita Press, Gorakhpur
 
 **Gita Press (Gorakhpur) is a valid source and our reference edition** (Rajesh Namase, 2026-11-09). Verse
@@ -193,3 +197,5 @@ differ, the stored form follows Gita Press, under the rule that the Gita Press r
 `sa_bhagavadgItA-4comm` (data entry: Gaudiya Grantha Mandira), are distributed under CC BY-NC-SA 4.0. We
 used them only to compare readings and store none of their text, so the license does not attach to our
 files; any shipped use of their text would need attribution and the non-commercial terms.
+
+**Devanagari title.** श्रीमद्भगवद्गीता: printed as the title on the title page of the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, archive.org item `Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series`, file ASS_034, leaf 0001). Page image read twice on 2026-12-04, both reads agreeing. The site shows it on the text's card.

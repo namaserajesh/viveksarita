@@ -38,10 +38,9 @@ def topics_chart(site, depth):
     lib = site.lib
     topics = niti_topics(lib)
     lead = charts.leaders(lib, texts.NITI, topics)
-    says = '; '.join(f'{E(texts.BY_ID[t]["short"])} says most about {E(charts.leader_names(lib, tied))} ({C.count(n, "line")}{" each" if len(tied) > 1 else ""})' for t, tied, n in lead)
     heat = charts.heatmap(site, depth, texts.NITI, [('', topics)], topic_path=lambda k: topic_path(lib, k),
                           caption='Lines on each topic, by teacher. A deeper cell is a larger share of that teacher’s lines.')
-    return topics, f'<p class="chart-take">{says}.</p>{heat}'
+    return topics, f'{charts.leaders_list(lib, lead)}{heat}'
 
 
 def home(site):
@@ -65,7 +64,7 @@ def home(site):
     nxt = C.where_next(site, depth, first + [
         ('niti/shared-lines/', 'Shared lines', 'Where two teachers give the same line'),
         ('life/leadership/', 'Leadership', 'The area of life the Niti texts speak to most')])
-    return page(site, path=path, title=f'Niti: {who()} on living among people | Wisdom Library',
+    return page(site, path=path, title=(f'Niti: {who()} on living among people', 'Niti: wisdom for living among people'),
                 description=f'{texts.joined(texts.IN_SENTENCE[t] for t in texts.NITI)}: {total:,} verses in Sanskrit and plain English, '
                             'with topics side by side.',
                 body=cover + books + line + chart + checked + nxt, styles=('cover', 'verse', 'shelf', 'charts'), section='niti/')
@@ -88,7 +87,7 @@ def topics(site):
         (topic_path(lib, found[0]), lib.nodes[found[0]]['label'], f'The topic the {how_many()} say most about'),
         ('topics/', 'Topics A to Z', f'Every topic, across all {texts.count_word()} texts'),
         ('niti/shared-lines/', 'Shared lines', 'Where two teachers give the same line')])
-    return page(site, path=path, title=f'Niti topics: {who()} side by side | Wisdom Library',
+    return page(site, path=path, title=(f'Niti topics: {who()} side by side', 'Niti topics: the texts side by side'),
                 description=f'{len(found)} topics of practical conduct, each with what {who()} say about it, in Sanskrit and plain English.',
                 body=cover + body + nxt, styles=('cover', 'charts'), section='niti/')
 
@@ -140,6 +139,6 @@ def shared(site):
         ('niti/topics/', 'Niti topics', 'What each teacher says on the same subject'),
         ('wisdom-map/', 'How ideas connect', f'Shared lines across all {texts.count_word()} texts'),
         ('niti/', 'Niti', f'Back to the {how_many()} teachers')])
-    return page(site, path=path, title='Shared lines in the Niti texts | Wisdom Library',
+    return page(site, path=path, title='Shared lines in the Niti texts | Vivek Sarita',
                 description=f'{len(pairs)} pairs of Niti verses that give the same line, side by side in Sanskrit and plain English: {len(cross)} between two teachers, the rest inside one text.',
                 body=cover + grid + between + within + nxt, styles=('cover', 'verse', 'charts'), section='niti/')

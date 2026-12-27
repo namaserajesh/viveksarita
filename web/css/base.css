@@ -6,8 +6,15 @@
 @media (prefers-reduced-motion: no-preference) {
   @view-transition { navigation: auto; }
   ::view-transition-group(root) { animation-duration: var(--duration-fast); }
+  /* An in-page link glides to its place, and a page eases in once it loads. The fade starts just above zero so
+     the largest paint still counts at once (a fully transparent element is not a candidate for it). */
+  html { scroll-behavior: smooth; }
+  html:not(.vt-in) main { animation: page-in var(--duration-page) var(--ease-out); }
 }
+@keyframes page-in { from { opacity: 0.01; } }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 5rem; }
+/* Android draws a blue box on a tapped link; the site's own press and focus states answer instead, with a faint wash of the thread's red. */
+html { -webkit-tap-highlight-color: color-mix(in oklab, var(--color-thread) 14%, transparent); }
 body {
   margin: 0;
   background: var(--color-bg);   /* the header is paper, so overscroll above it shows the same paper */
@@ -18,6 +25,9 @@ body {
   overflow-x: clip;
 }
 h1, h2, h3, p, ul, ol, figure { margin: 0; }
+/* A long word in a heading that cannot fit its line (a phone at large text) is hyphenated at a syllable before it is
+   ever cut anywhere; only words of ten letters or more, so ordinary headings wrap as they always did. */
+h1, h2, h3, .menu-area-name { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 10 5 5; }
 ul, ol { padding: 0; list-style: none; }
 img, svg { max-width: 100%; }
 button, input, select, textarea { font: inherit; color: inherit; }
@@ -62,7 +72,9 @@ a { color: inherit; text-decoration-line: underline; text-decoration-thickness: 
 @supports (appearance: base-select) {
   @media (pointer: fine) {
     select, select::picker(select) { appearance: base-select; }
-    select { display: inline-flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding-right: var(--space-3); background-image: none; }
+    select { display: inline-flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding-right: var(--space-3); background-image: none; white-space: nowrap; }
+    /* The chosen entry stays on one line and ends in an ellipsis, so at large text it never spills over its label. */
+    select > button, select selectedcontent { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
     /* The caret is the site's own chevron (the same one a fold shows), drawn from two edges. */
     select::picker-icon { content: ""; flex: none; width: 0.4375rem; height: 0.4375rem; margin: -0.1875rem 0.125rem 0; color: var(--s-muted); border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; rotate: 45deg; transition: rotate var(--duration-fast) var(--ease-out), margin var(--duration-fast) var(--ease-out); }
     select:open::picker-icon { margin-top: 0.1875rem; rotate: 225deg; }
@@ -73,7 +85,7 @@ a { color: inherit; text-decoration-line: underline; text-decoration-thickness: 
       scrollbar-width: thin; scrollbar-color: var(--s-border-control) transparent;
     }
     select option {
-      display: flex; align-items: center; gap: var(--space-2); min-height: 2.25rem; padding: 0 var(--space-3); border-radius: 8px;
+      display: flex; align-items: center; gap: var(--space-2); min-height: 2.25rem; padding: 0 var(--space-3); border-radius: var(--radius-xs);
       font-variant-numeric: tabular-nums; cursor: pointer; outline-offset: -2px;
     }
     select option::checkmark { order: 1; margin-left: auto; color: var(--s-text); }
@@ -85,7 +97,7 @@ a { color: inherit; text-decoration-line: underline; text-decoration-thickness: 
 /* A tick box: the field's edge, an ink fill when ticked, the tick in the paper color. */
 :where(input[type="checkbox"]) {
   -webkit-appearance: none; appearance: none; flex: none; display: inline-grid; place-content: center; width: 1.25rem; height: 1.25rem; margin: 0;
-  background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: 6px; cursor: pointer;
+  background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-xs); cursor: pointer;
 }
 :where(input[type="checkbox"])::before {
   content: ""; width: 0.75rem; height: 0.75rem; background: var(--s-action-text); scale: 0;
@@ -105,9 +117,11 @@ summary::-webkit-details-marker { display: none; }
 :where(summary)::before {
   content: ""; display: inline-block; flex: none; width: 0.4375rem; height: 0.4375rem; margin-right: 0.625rem; vertical-align: 0.1em;
   border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; rotate: -45deg;
-  transition: rotate var(--duration-fast) var(--ease-out);
 }
+@media (prefers-reduced-motion: no-preference) { :where(summary)::before { transition: rotate var(--duration-fast) var(--ease-out); } }
 :where(details[open] > summary)::before { rotate: 45deg; }
+/* A summary is a control: on a pointer it underlines in the thread's line, like a link (Rajesh Namase, 2026-12-02). */
+@media (hover: hover) { :where(summary):hover { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); } }
 /* A key, a marked word, a rule, a dialog, a scroll bar. */
 :where(kbd) { padding: 0.0625rem 0.375rem; font: 500 var(--text-2xs)/1.4 var(--font-ui); color: var(--s-muted); background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: 6px; }
 :where(mark) { color: inherit; background: var(--s-selection, var(--color-selection)); }
@@ -133,7 +147,7 @@ textarea, input { caret-color: var(--s-text, currentColor); }
   border: 1px solid var(--s-action-bg); border-radius: var(--radius-pill); cursor: pointer;
   transition: background-color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out);
 }
-.btn:active, .start:active, .start-all:active, .pill:active { transform: scale(0.97); box-shadow: none; }
+.btn:active, .start:active, .start-all:active, .pill:active { transform: scale(var(--press-scale)); box-shadow: none; }
 .btn[aria-busy="true"] { cursor: progress; background: var(--s-muted); border-color: var(--s-muted); }
 .btn-quiet { background: var(--s-raised); color: var(--s-text); border-color: var(--s-border-control); font-weight: 500; }
 .icon-btn {
@@ -151,8 +165,10 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 .mark-node { fill: var(--s-bg); stroke: var(--s-text); stroke-width: 2; }
 
 /* Sanskrit, wherever it appears. Dandas are rubricated, as a scribe sets them. */
-[lang="sa"] { font-family: var(--font-read); }
-[lang="mr"] { font-family: var(--font-read-mr); }
+[lang|="sa"] { font-family: var(--font-read); }   /* |= also takes sa-Latn, sa-Telu and sa-Taml (web/js/script.js) */
+[lang|="mr"] { font-family: var(--font-read-mr); }
+[lang$="-Telu"] { font-family: "Tiro Telugu", var(--font-read); }   /* a verse shown in Telugu or Tamil letters: the Tiro cut for that script */
+[lang$="-Taml"] { font-family: "Tiro Tamil", var(--font-read); }
 .danda { color: var(--s-thread); white-space: nowrap; }
 
 /* A starting point: a pill that asks its question; and any other pill that opens a page (a topic, a place on the
@@ -160,7 +176,8 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 .start, .start-all, .pill {
   display: inline-flex; align-items: center; min-height: var(--target); padding: var(--space-2) var(--space-4); text-align: left;
   font: 500 var(--text-md)/1.2 var(--font-ui); color: var(--s-text); text-decoration: none; cursor: pointer;
-  background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-pill);
+  background: var(--s-raised); border: 1px solid var(--s-border);
+  border-radius: calc(var(--target) / 2);   /* a pill on one line; a pill that wraps to more lines becomes a rounded box, never an oval that cuts its words */
   transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
 }
 .start { border-color: var(--s-border-control); }   /* a starting point asks a question: its edge is the control edge on every page */
@@ -171,25 +188,18 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 /* Without the site script, copying and saving cannot work, so their buttons are not shown. */
 html:not(.js) :is(.copy-quote, .keep-line) { display: none; }
 /* A status line that reports a failure reads as one: a mark and bold text, as the Ask error does. */
-.copy-status[data-error] { font-weight: 600; color: var(--s-text); }
-.copy-status[data-error]::before {
+.copy-status[data-error], .remind-status[data-error] { font-weight: 600; color: var(--s-text); }
+.copy-status[data-error]::before, .remind-status[data-error]::before {
   content: "!"; display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; margin-right: var(--space-2);
   font-size: 0.85em; font-weight: 700; border: 2px solid currentColor; border-radius: 50%;
 }
 .btn-text[aria-busy="true"] { cursor: progress; color: var(--s-muted); }
 .start-all { color: var(--s-muted); background: transparent; border-style: dashed; border-color: var(--s-border-control); }
 
-/* The thread: one red line down the left of a page, and a knot where each part begins. */
-.thread-in { position: relative; padding-left: calc(var(--gutter) + var(--thread-pad)); }
-.thread-in::before {
-  content: ""; position: absolute; left: calc(var(--gutter) + var(--thread-pad) - var(--thread-off) + 5px); top: 0; bottom: 0; width: 2px;
-  background: var(--s-thread-line);
-}
-.knot { position: relative; }
-.knot::before {
-  content: ""; position: absolute; left: calc(-1 * var(--thread-off)); top: 0.42em; top: calc(0.5lh - 6px); width: 12px; height: 12px;
-  border: 2px solid var(--s-text); border-radius: 50%; background: var(--s-bg);
-}
+/* The vertical thread down the left of an inner page, and the ring knots on it, were removed (Rajesh Namase,
+   2026-12-05: "I think this is not required"). The class names stay on the markup: .thread-in is the page's inner
+   box, and .knot marks a heading that once carried a knot. The room the thread took is given back. */
+.thread-in { position: relative; padding-left: var(--gutter); }
 
 /* A text's pigment beside its name. The name is always written; the color only repeats it. */
 .pig { display: inline-block; flex: none; width: 0.625rem; height: 0.625rem; border-radius: 1px; background: var(--pig); }
@@ -222,7 +232,7 @@ html:not(.js) :is(.copy-quote, .keep-line) { display: none; }
 @media (pointer: coarse) {
   .btn-text, .leaf-actions .btn-quiet { min-height: var(--target); }
   /* A headline that is a link, and a fold's own line, are at least a finger tall; a short link is a finger wide. */
-  .advice-about a, .ladder-name a, a.search-name, a.search-jump { display: inline-flex; align-items: center; min-height: var(--target); }
+  .advice-about a, .ladder-name a, a.search-name, a.search-jump, .facts dd > a:only-child { display: inline-flex; align-items: center; min-height: var(--target); }
   .glossary summary, .twin summary, .cover-sources summary { min-height: var(--target); display: flex; align-items: center; }
   .rv-num a, .section-bar a, .crumbs a, .brand { min-width: var(--target); }
   select { font-size: max(1rem, 16px); }   /* under 16px a phone zooms the page when the list is opened, and leaves it zoomed */
@@ -286,8 +296,8 @@ html:not(.js) :is(.copy-quote, .keep-line) { display: none; }
 @media print {
   :root { --color-bg: #fff; --color-raised: #fff; --color-wash: #fff; }
   .site-header, .section-bar, .site-menu, .site-footer, .skip, .notice, .band-next, .reader-tools, .rail, .to-tools, .pager,
-  .copy-quote, .keep-line, .kept-remove, .leaf-pic, .copy-status, .today-head button, .cover-pills, .cover-find, .cover-actions, .ask, .home-wheel,
-  .starts, .crisis, .today-week, .today-more, .verse-actions, .leaf-actions, .wall-tools, .wall-more, .jump, .ask-again, .answer-starts, .to-top, .book-foot, .card-foot, .pager-count { display: none !important; }
+  .copy-quote, .keep-line, .kept-remove, .leaf-pic, .leaf-send, .copy-status, .today-head button, .cover-pills, .cover-find, .cover-actions, .ask, .home-wheel,
+  .starts, .today-week, .today-more, .verse-actions, .leaf-actions, .rv-actions, .wall-tools, .wall-more, .jump, .ask-again, .answer-starts, .to-top, .book-foot, .card-foot, .pager-count { display: none !important; }
   .book, .answer-step, .today-card, .cover-card, .cover-book { color: #000; background: #fff !important; box-shadow: none; border: 1px solid #bbb; }
   .book-art, .cover-art { display: none; }
   .surface-cover, .surface-pig, .book, .answer-step { --s-bg: #fff; --s-raised: #fff; --s-text: #000; --s-muted: #444; --s-faint: #555; --s-sanskrit: #000; --s-border: #bbb; --s-thread: var(--lt-thread-text); --s-thread-line: var(--lt-thread); color: #000; background: #fff; }
@@ -313,5 +323,23 @@ body { overflow-wrap: break-word; }
 .tile h3 a > svg, .tile h2 a > svg, .hub-group h3 a > svg { flex: none; }
 .pager { flex-wrap: wrap; max-width: 100%; }
 @media (max-width: 30rem) { .text-tag { white-space: normal; } }
-/* On a narrow screen the theme control's legend takes its own line, so the three choices keep one row at large text. */
+/* On a narrow screen the theme control's legend takes its own line, so the three choices keep one row at large text;
+   at 200% text on a phone (under 16rem of layout) the footer's theme choice tightens its padding, so "Dark" no longer
+   drops to a line of its own (design review 2026-12-12). Only the theme choice: the reader's controls keep wrapping,
+   since their longer labels would clip. */
 @media (max-width: 30rem) { .seg legend { float: none; margin-bottom: var(--space-1); } }
+@media (max-width: 16rem) { .foot-theme .seg-in span { min-width: 0; padding-inline: var(--space-1); } }
+
+/* Paintings in reading pages (tools/sitegen/paintings.py): a landscape band cut around a painted scene, beside its
+   verse, at the head of a chapter, a Wisdom Map story or a life area, and above a situation. Its own width and height
+   are set in the markup, so nothing moves when it arrives; the dark ground shows while it loads. */
+.paint { margin: var(--space-5) 0; max-width: 36rem; }
+.paint img { display: block; width: 100%; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-float); background: oklch(24% 0.02 250); }
+.paint-lead { max-width: 48rem; margin-block: var(--space-6); }
+.rv-paint { max-width: 28rem; margin-block: var(--space-4); }
+.sit-paint { max-width: 32rem; margin-block: var(--space-3) var(--space-5); }
+.band-paint { padding-block: var(--space-6) 0; }
+.band-paint .paint-lead { margin-block: 0; }
+
+/* Save keeps the width of its pressed label, "Saved", so the button beside it does not jump (design review 2026-12-12). */
+.keep-line { min-width: 6rem; justify-content: center; }

@@ -23,6 +23,11 @@
 @font-face { font-family: "Tiro Devanagari Sanskrit"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/tiro-devanagari-sanskrit-regular-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 @font-face { font-family: "Tiro Devanagari Sanskrit"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/tiro-devanagari-sanskrit-regular-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 
+/* The script switcher's Telugu and Tamil (web/js/script.js): the Tiro family's own cuts, so a verse keeps the same hand in
+   every script; only the script's own range is held, the Latin around it comes from the faces above. */
+@font-face { font-family: "Tiro Telugu"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/tiro-telugu-regular-telugu.woff2") format("woff2"); unicode-range: U+0951-0952, U+0964-0965, U+0B83, U+0C00-0C7F, U+1CD5-1CD6, U+1CD8, U+1CDA, U+1CF2, U+200C-200D, U+25CC; }
+@font-face { font-family: "Tiro Tamil"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/tiro-tamil-regular-tamil.woff2") format("woff2"); unicode-range: U+0964-0965, U+0B82-0BFA, U+200C-200D, U+20B9, U+25CC; }
+
 /* Stand-in faces. Until the two web fonts arrive, text is set in a font already on the device. Each
    stand-in is that local font given the web font's own measure (its width, and how far it rises and
    falls), so lines break in the same places and keep the same height, and the page does not move when
@@ -161,6 +166,7 @@
   --text-input-sm: 1.25rem;       /* the question box on a phone */
   /* Display roles: each large title has one size, named here, so no page sets a private one. */
   --text-title-home: clamp(2.6rem, 1.1rem + 5vw, 5.25rem);        /* the home page's question */
+  --text-title-home-wide: clamp(3rem, 1.4rem + 3.2vw, 4.25rem);   /* the same title beside the dial, from 64rem */
   --text-title-hub: clamp(2.75rem, 1.3rem + 5.4vw, 5.25rem);      /* a hub's opening title */
   --text-title-band: clamp(1.75rem, 1.3rem + 1.4vw, 2.5rem);      /* a band's heading */
   --text-title-answer: clamp(1.625rem, 1.2rem + 1.4vw, 2.25rem);  /* an answer's heading */
@@ -179,6 +185,13 @@
   --space-10: 8rem;
 
   /* Radius: one small scale, and a full pill for buttons, pills and round icon buttons. */
+  --radius-xs: 6px;               /* a tick box, a key cap, a row in an open list */
+  /* Leaf by leaf (byleaf.css): an always-light paper leaf on a dark stage, in either theme, so it keeps its own colors;
+     the dim set is the leaf at night. Texture strokes (white and black at a few percent) stay in byleaf.css. */
+  --leaf-paper-lit: oklch(94.5% 0.03 84);       --leaf-paper-under-lit: oklch(88% 0.034 80);
+  --leaf-paper-dim: oklch(86% 0.03 82);         --leaf-paper-under-dim: oklch(76% 0.032 78);
+  --leaf-thread-line: oklch(74% 0.14 40);       --leaf-thread-text-dim: oklch(44% 0.17 30);
+  --leaf-paper-edge: oklch(52% 0.07 70);        --leaf-turn-shade: oklch(22% 0.03 60);
   --radius-sm: 12px;              /* a field, a select, a small panel */
   --radius-md: 16px;              /* a card inside a card */
   --radius-lg: 22px;              /* a card, a dialog */
@@ -190,15 +203,34 @@
   --wrap: 77rem;
   --gutter: clamp(1.25rem, 3.4vw, 2.75rem);
   --grid-gap: 2rem;               /* the one gutter between columns: every row of columns sits on the same 12 lines */
-  --thread-pad: 2rem;             /* room the content gives up on its left for the red thread */
-  --thread-off: 2rem;             /* how far left of the content the thread runs */
   --thread-ring-y: 1.5rem;        /* the home page's question box: from its top edge to the middle of its label ring, where
                                      the thread runs across the hero at rest and the dial's hub sits */
   --duration-fast: 150ms;
   --duration-thread: 700ms;
   --duration-tie: 220ms;          /* one answer line tying on to the thread */
+  --duration-page: 300ms;         /* a page easing in once it loads */
   --delay-step: 80ms;             /* the gap between one answer line and the next */
   --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  /* The motion system (web/css/motion.css; Rajesh Namase, 2026-12-05: "add more animations to the site and make it
+     more engaging"). A press is the shortest, a lift a little longer, a thing arriving once longer still. */
+  --duration-press: 120ms;        /* a control answering a press */
+  --duration-move: 240ms;         /* a cover lifting, a menu opening, a mark answering the pointer */
+  --duration-settle: 500ms;       /* something arriving once: the dial, a plate, today's line */
+  --duration-draw: 600ms;         /* the thread drawn once across the home page's first view */
+  --duration-turn: 400ms;         /* the home dial turning its last degrees into place on that first view */
+  --duration-knot: 360ms;         /* a loop pulled tight to a knot: the question box's ring, a kept line's tick */
+  --duration-travel: 280ms;       /* a thing moving from one place to another: a cover into its page, the week's bead */
+  --press-scale: 0.97;            /* the one press of a control: it goes down to this size and comes back */
+  --duration-mark: 2000ms;        /* the wash on a verse the page has jumped to, fading out */
+  /* Scroll reveal C on the home page (Rajesh Namase, 2026-12-13: "C looks better"): slower and softer than the rest,
+     because a band arriving under the reader's eye is read as it comes, not waited on. */
+  --duration-reveal: 1400ms;        /* a home band's block fading up, its title rising, a verse line being inked */
+  --duration-reveal-rise: 1600ms;   /* the same block's rise, a little longer than its fade */
+  --duration-reveal-rule: 900ms;    /* the rule under a band's title */
+  --duration-reveal-fan: 1200ms;    /* a shelf cover turning straight from the fan: 1600 was too slow, 800 too fast (Rajesh Namase, 2026-12-14) */
+  --reveal-step: 180ms;             /* between the blocks of one arrival */
+  --ease-reveal: cubic-bezier(0.22, 0.61, 0.36, 1);   /* the reveal's slow, soft ease-out */
+  --ease-in-out: cubic-bezier(0.45, 0, 0.25, 1);   /* a move from one place to another (a cover opening into its page) */
   --z-header: 20;
   --z-menu: 30;
   --z-sticky: 2;                  /* tools that stay in view over the page they belong to */
@@ -207,11 +239,6 @@
   --underline-offset: 0.2em;
   --underline-offset-btn: 0.3em;  /* a text button, a starting point, the verse reached: the line sits lower */
   --underline-offset-nav: 0.5em;  /* the current-page line under a navigation word */
-}
-
-/* On a phone the thread runs inside the page's own side gutter, so the content keeps its full width. */
-@media (max-width: 43.99rem) {
-  :root { --thread-pad: 0rem; --thread-off: 1rem; }
 }
 
 /* Dark mode re-points the semantic roles at the dark primitives: pages, header and footer, and covers (a shade
@@ -300,6 +327,7 @@
    card in a hub's opening band, and the opening band of a text's own pages. The cover's light type on the deep
    tone; the thread and the dandas take the paper color, since red does not carry on every pigment. */
 .surface-pig {
+  --pig-deeper: color-mix(in oklab, var(--pig-deep, var(--color-cover-bg)) 58%, black);   /* a box inside the card on the dark page (home.css) */
   --s-bg: var(--pig-deep, var(--color-cover-bg));
   --s-raised: var(--pig-deep, var(--color-cover-bg));
   --s-wash: var(--pig-deep, var(--color-cover-bg));
@@ -327,8 +355,8 @@
 [data-pig="gita"] { --pig: var(--pig-gita); --pig-deep: var(--pig-gita-deep); --pig-soft: var(--pig-gita-soft); --pig-glow: var(--p-gita-lt); }
 [data-pig="uddhava"] { --pig: var(--pig-uddhava); --pig-deep: var(--pig-uddhava-deep); --pig-soft: var(--pig-uddhava-soft); --pig-glow: var(--p-uddhava-lt); }
 [data-pig="ramayana"] { --pig: var(--pig-ramayana); --pig-deep: var(--pig-ramayana-deep); --pig-soft: var(--pig-ramayana-soft); --pig-glow: var(--p-ramayana-lt); }
-[data-pig="vedic"], [data-pig="isha"], [data-pig="kena"] { --pig: var(--pig-vedic); --pig-deep: var(--pig-vedic-deep); --pig-soft: var(--pig-vedic-soft); --pig-glow: var(--p-vedic-lt); }
+[data-pig="vedic"], [data-pig="isha"], [data-pig="kena"], [data-pig="katha"], [data-pig="mundaka"], [data-pig="mandukya"], [data-pig="mandukya-karika"], [data-pig="prashna"], [data-pig="taittiriya"], [data-pig="shvetashvatara"], [data-pig="aitareya"], [data-pig="kaivalya"], [data-pig="amritabindu"], [data-pig="skanda"], [data-pig="vajrasuchika"], [data-pig="niralamba"], [data-pig="sarvasara"], [data-pig="chandogya"], [data-pig="akshi"], [data-pig="adhyatma"], [data-pig="pranagnihotra"], [data-pig="mudgala"], [data-pig="paingala"], [data-pig="shukarahasya"], [data-pig="atma"], [data-pig="atmabodha"], [data-pig="ekakshara"], [data-pig="garbha"], [data-pig="mantrika"], [data-pig="shariraka"], [data-pig="surya"], [data-pig="savitri"], [data-pig="muktika"], [data-pig="maitrayani"], [data-pig="subala"], [data-pig="annapurna"], [data-pig="maha"], [data-pig="kaushitaki"], [data-pig="brihadaranyaka"], [data-pig="akshamalika"], [data-pig="atharvashikha"], [data-pig="atharvashiras"], [data-pig="kalagnirudra"], [data-pig="ganapati"], [data-pig="jabali"], [data-pig="dakshinamurti"], [data-pig="panchabrahma"], [data-pig="rudrahridaya"], [data-pig="rudrakshajabala"], [data-pig="sharabha"], [data-pig="brihajjabala"], [data-pig="bhasmajabala"] { --pig: var(--pig-vedic); --pig-deep: var(--pig-vedic-deep); --pig-soft: var(--pig-vedic-soft); --pig-glow: var(--p-vedic-lt); }
 [data-pig="chanakya"] { --pig: var(--pig-chanakya); --pig-deep: var(--pig-chanakya-deep); --pig-soft: var(--pig-chanakya-soft); --pig-glow: var(--p-chanakya-lt); }
 [data-pig="vidura"] { --pig: var(--pig-vidura); --pig-deep: var(--pig-vidura-deep); --pig-soft: var(--pig-vidura-soft); --pig-glow: var(--p-vidura-lt); }
 [data-pig="krishna"] { --pig: var(--pig-krishna); --pig-deep: var(--pig-krishna-deep); --pig-soft: var(--pig-krishna-soft); --pig-glow: var(--p-krishna-lt); }
-[data-pig="arthashastra"], [data-pig="vasistha"], [data-pig="dasbodh"], [data-pig="sarvadarshana"], [data-pig="nitishataka"], [data-pig="vairagya"], [data-pig="raghuvamsha"], [data-pig="kumarasambhava"], [data-pig="meghaduta"], [data-pig="shakuntala"], [data-pig="malavikagnimitra"] { --pig: var(--pig-slate); --pig-deep: var(--pig-slate-deep); --pig-soft: var(--pig-slate-soft); --pig-glow: var(--p-slate-lt); }
+[data-pig="arthashastra"], [data-pig="vasistha"], [data-pig="dasbodh"], [data-pig="sarvadarshana"], [data-pig="yogasutras"], [data-pig="nitishataka"], [data-pig="vairagya"], [data-pig="raghuvamsha"], [data-pig="kumarasambhava"], [data-pig="meghaduta"], [data-pig="shakuntala"], [data-pig="malavikagnimitra"] { --pig: var(--pig-slate); --pig-deep: var(--pig-slate-deep); --pig-soft: var(--pig-slate-soft); --pig-glow: var(--p-slate-lt); }

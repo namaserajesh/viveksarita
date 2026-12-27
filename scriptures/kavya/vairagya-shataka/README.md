@@ -45,7 +45,7 @@ Verse numbers follow our base print, Telang's edition, which numbers the Vairagy
 order, so **always paste the Sanskrit line with the number**. The 1899 Nirnaya Sagar print, our second witness, arranges
 the verses in ten sections and numbers them differently; each verse's Check line gives its number beside ours where it has
 the verse. Telang's further "Miscellaneous" stanzas (printed pp. 68 onward) are not part of his text and are not stored.
-Kosambi's 1948 critical edition was not consulted, so no Kosambi numbers are given.
+Kosambi's 1948 critical edition was consulted only for line 4 of verse 93 (its verse 345), so no other Kosambi numbers are given.
 
 Telang prints headings between the early verses. They are kept in the files as section headings (in Devanagari, with
 our English gloss).
@@ -137,11 +137,14 @@ devotion verses (32, 42, 43, 49, 72, 75, 91, 93, 97, 99, 100, 113: religion-spec
 | Base text | K. T. Telang, *The Nitisataka and Vairagyasataka of Bhartrihari*, Bombay Sanskrit Series 11, Bombay, 1874; archive.org item `dli.granth.78136_202305` (Public Domain Mark), PDF pages 85 to 117 (printed pp. 35 to 67) | Read twice independently from the page images (the scan's OCR cannot read Devanagari); the reads compared verse by verse |
 | Second witness | *Nitishringaravairagyashatakas* with Hari Prasad's commentary, Nirnaya Sagar Press, Bombay, 1899; archive.org item `PLQL_niti-shringar-vairagya-shatakam-with-tika-by-hari-prasad-1899-nirnaya-sagar-press` (CC0), PDF pages 128 to 200 | Compared verse by verse from the page images; it numbers its 111 verses its own way and lacks Telang 1, 18, 31 and 44 |
 | English | Our own one-line meanings (2026-11-22) | Not taken from any published translation |
+| Line 4 of verse 93 | D. D. Kosambi, *The Epigrams Attributed to Bhartrhari*, Singhi Jain Series 23, Bharatiya Vidya Bhavan, Bombay, 1948; archive.org item `dli.ernet.507472`, leaf n239 (printed p. 135, verse 345) | One line cited from the critical edition's main text, read twice from the page image, the second read blind (2026-12-02); its apparatus on our line read once |
 
-Not used: Kosambi's 1948 critical edition (its copyright status is unclear), Sanskrit Wikisource and GRETIL.
+Kosambi's edition is otherwise not used (Kosambi died in 1966, so it is in copyright in India until 2027); only the one
+line of verse 93 is quoted, with credit. Sanskrit Wikisource and GRETIL (Chowkhamba 1988) served as witnesses for that
+line only.
 
-**Result (2026-11-22, after the stage-5 review):** 113 verses; print-checked 99, witness-checked 13, doubtful 1 (93). Against the 1899 print, 67
-verses agree and 42 carry a recorded variant, the base reading kept (listed in each verse's Check line). `tools/check_meter.py`
+**Result (2026-11-22, after the stage-5 review):** 113 verses; print-checked 100, witness-checked 13, doubtful 0 (93 settled 2026-12-02, see the log). Against the 1899 print, 66
+verses agree, 42 carry a recorded variant with the base reading kept, and 93 follows Kosambi in line 4 (2026-12-02) (listed in each verse's Check line). `tools/check_meter.py`
 finds no line with a syllable count outside the common meters; it counts syllables only and does not check light and
 heavy syllables, so the meter points in the log below were checked by hand.
 
@@ -165,7 +168,7 @@ heavy syllables, so the meter points in the log below were checked by hand.
 | 98 | मृदमिव | मृदामिव | the scan may show मृदामिव, which breaks the harini meter; the 1899 print reads मृदमिव, stored so | witness-checked |
 | 51 | विमृशा-न्न | विमृश-न्न | after review, the upright stroke is श's own stem: the print reads विमृश-न्न; Telang's footnote LI(c) gives his text as विमृशन् and manuscript A's as विमृश्यन्नविरतम्, and the 1899 print reads विमृशन्; stored विमृश-न्न (reader A corrected) | witness-checked |
 | 55 | द्विजहुतहुत | द्विजहूतहुत[?] | the stage-5 reviewer reads द्विजहुतहुत, and the sragdhara meter needs a light 10th syllable, which rules out हूत; the 1899 print's द्विजमुखहुत is recorded as a variant | print-checked |
-| 93 | प्रभः | प्रश्नः[?] | the 1899 print also looks like प्रश्नः[?]; stored प्रश्नः, but the sragdhara meter rules it out (syllable 19, क, must be light, and प्र after it makes it heavy); the stage-5 reviewer reads मग्नः (absorbed) uncertainly in the text and footnote XCIII; rechecked 2026-11-29 with two independent reads of Telang p. 62 (text and footnote lemma) and the 1899 print p. 179: both prints read प्रश्नः, neither shows मग्नः; the meter still rules the word out, so it stays unsettled, and our meaning says so | doubtful |
+| 93 | प्रभः | प्रश्नः[?] | the 1899 print also looks like प्रश्नः[?]; stored प्रश्नः, but the sragdhara meter rules it out (syllable 19, क, must be light, and प्र after it makes it heavy); the stage-5 reviewer reads मग्नः (absorbed) uncertainly in the text and footnote XCIII; rechecked 2026-11-29 with two independent reads of Telang p. 62 (text and footnote lemma) and the 1899 print p. 179: both prints read प्रश्नः, neither shows मग्नः; the meter still rules the word out, so it stays unsettled, and our meaning says so; settled 2026-12-02 by a recension change (Rajesh Namase, 2026-12-02): line 4 now follows Kosambi 1948, verse 345 (read twice, the second blind), shared by Chowkhamba 1988, two Wikisource texts, a commentary print and two English translations; Telang's line is kept in the Check line as a variant | print-checked |
 | 95 | हरशिर, दुःखासिका | हराशिर, दुःस्वासिका | the sragdhara meter needs a light 12th syllable, so हरा is impossible; in this type ख looks like स्व, and दुःस्वासिका is not a word; the 1899 print reads हरशिर and दुःखासिका | witness-checked |
 
 - **Witness readings worth a second look** although both reads agree on Telang: 59 (1899: वित्तव्याध्य, "the disease of

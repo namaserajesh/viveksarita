@@ -27,6 +27,7 @@ Check: base: the 1911 Panini Office print, printed p. 27 (PDF p. 43), its mantra
 EN (ours): It is known by one who does not claim to know it; one who claims to know it does not know it. Those who think they understand it do not, and those who do not think so understand it.
 
 Status: print-checked  
+Guide: yes  
 Check: base: the 1911 Panini Office print, printed p. 28 (PDF p. 44), its mantra 11 (khanda 2, mantra 3), page image read twice independently on 2026-11-22 with matching results; the print's number marks are slipped (॥ ११ ३ । ॥), written ॥ ३ ॥. Witness: the 1910 Vani Vilas print, printed pp. 54 to 55 (PDF pp. 74 to 75), page images read once: agrees.
 
 ## 2.4

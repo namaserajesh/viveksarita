@@ -104,3 +104,5 @@ misprint, or a mark the two reads took differently that a third look at the page
 - **5.7:** the print's पादापस्तीव्रमुष्णं breaks the meter; corrected to पादपस्तीव्रमुष्णं from the 1891 page image, the commentary (पादपो वृक्षः) and the witness; logged on the Check line.
 - **2.7:** the print reads तपोवनेषु, the witness tapodhaneṣu; the 1891 page agrees with the print, though Raghavabhatta's gloss explains tapodhana. Kept; the blind second read of the page agrees with तपोवनेषु.
 - **4.5, 5.2, 5.6:** the witness differs (कथं नु; पर्युत्सुको भवति; वृत्तिरेव, यथा श्रमाय); the 1891 print sides with the base each time.
+
+**Devanagari title.** अभिज्ञानशाकुन्तलम्: printed as the title on the Devanagari title page of the 1922 Nirnaya Sagar print (archive.org `ksu.o2185.abhijnanasakunta0000nara`, leaf 0007). Page image read twice on 2026-12-04, both reads agreeing. The site shows it on the text's card.

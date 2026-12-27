@@ -15,6 +15,7 @@ import path from 'node:path';
 import { randomBytes } from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { MAX_BODY, makeAsk, handleRequest } from './ask.mjs';
+import { handleReport } from './report.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const site = path.join(here, '..', '_site');
@@ -41,7 +42,7 @@ const names = fs.existsSync(namesFile)
 let spent = 0;
 const log = [];
 const ask = makeAsk({
-  library, client, names, mode: process.env.ASK_MODE || 'picker+writer',
+  library, client, names, mode: process.env.ASK_MODE || 'router',
   turnKey: randomBytes(32).toString('hex'),   // a fresh key each start: earlier turns do not outlive the process
   budget: { spent: async () => spent, add: async (usd) => { spent += usd; } },
   log: { put: async (entry) => { log.push(entry); } },
@@ -60,7 +61,22 @@ function serveFile(req, res) {
   res.writeHead(found ? 200 : 404, { 'content-type': TYPES[path.extname(file)] || 'application/octet-stream' }).end(body);
 }
 
+// Reports (service/report.mjs) are kept in memory here and printed, so a report sent from a page can be seen.
+const reports = new Map();
+const reportStore = { get: async (k) => reports.get(k) ?? null, put: async (k, v) => { reports.set(k, v); if (k.startsWith('report:')) console.log('report', v); } };
+
 http.createServer(async (req, res) => {
+  if (req.url.startsWith('/api/report')) {
+    const chunks = [];
+    for await (const chunk of req) chunks.push(chunk);
+    const request = new Request(`http://${req.headers.host}${req.url}`, {
+      method: req.method, headers: { origin: req.headers.origin || '', 'content-type': req.headers['content-type'] || '' },
+      body: req.method === 'POST' ? Buffer.concat(chunks) : undefined,
+    });
+    const response = await handleReport(request, reportStore);
+    res.writeHead(response.status, Object.fromEntries(response.headers)).end(await response.text());
+    return;
+  }
   if (!req.url.startsWith('/api/ask')) { serveFile(req, res); return; }
   const chunks = [];
   let size = 0;

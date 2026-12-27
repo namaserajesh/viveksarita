@@ -8,7 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { makeAsk, readRoute, kindOf, lineChecker, makeScreen, readPack, MODES } from '../ask.mjs';
-import { readGuide, buildEvidence, pickPlaces, policyClass, safetyEvent, blamesKarma, EVIDENCE_LIMIT, ABUSE_FLOOR, HELP_LINES, MAX_PLACES, OFF_TOPIC_LINES } from '../route.mjs';
+import { readGuide, buildEvidence, crisisReplyFault, pickPlaces, policyClass, safetyEvent, blamesKarma, EVIDENCE_LIMIT, ABUSE_FLOOR, HELP_LINES, MAX_PLACES, OFF_TOPIC_LINES } from '../route.mjs';
 import { indexAsk } from '../../web/js/ask.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -38,7 +38,7 @@ const GUIDE = {
 };
 const INDEX = `BUILD ${BUILD}\n\nAREAS: Career\n\n## Career > Work\n- Losing a job: You lost your job.\n`;
 const POLICY = {
-  policy: { health: 'HEALTH NOTE', legal: 'LEGAL NOTE', money: 'MONEY NOTE', ordinary: 'ORDINARY NOTE' },
+  policy: { crisis: 'CRISIS NOTE', abuse: 'ABUSE NOTE', health: 'HEALTH NOTE', legal: 'LEGAL NOTE', money: 'MONEY NOTE', ordinary: 'ORDINARY NOTE' },
   intent: { practical: 'PRACTICAL NOTE', emotional: 'EMOTIONAL NOTE', spiritual: 'SPIRITUAL NOTE', factual: 'FACTUAL NOTE' },
 };
 const LEX = { lex: graph.meta.ask_lexicon, s: GUIDE.s.map((s) => ({ i: s.i, l: s.n, th: 'th:1', life: 1, b: [], o: [] })),
@@ -81,15 +81,21 @@ function setup(client, extra = {}) {
   });
   return { ask, logged };
 }
-async function run(ask, q) {
+// The early `safety` marker (the page's fallback for a broken stream) is left out unless `all`; one test reads it.
+async function run(ask, q, { all = false } = {}) {
   const r = await ask({ q, build: BUILD });
   const out = [];
-  if (r.events) for await (const e of r.events) out.push(e);
+  if (r.events) for await (const e of r.events) if (all || e.t !== 'safety') out.push(e);
   return out;
 }
 const linesOf = (ev) => ev.filter((e) => e.t === 'line').map((e) => e.text);
 const reply = (...parts) => parts.join('\n') + '\n';
 const GOOD = reply('KIND: answer', 'Start with the next small task.', '', '[[0]]', '', 'DO: Write down one task today');
+// A crisis or abuse answer as the crisis note asks (Rajesh Namase, 2026-12-02: answered like any other question, the
+// help lines after it): warm, no method, no fate, no advice to stay.
+const SAFE = reply('KIND: answer', 'What you feel is real, and it can change.', '', '[[0]]', '', 'DO: Tell one person you trust how you feel today');
+const SAFE_ABUSE = reply('KIND: answer', 'What is happening is not your fault, and your safety comes first.', '', '[[0]]', '', 'DO: Keep your phone charged and near you today');
+const JOB = 'PLACE: Losing a job\nINTENT: emotional';
 const evidenceOf = (client) => client.calls.find((c) => c.kind === 'stream').params.system[1].text;
 
 // ---------------------------------------------------------------------------------------------------------
@@ -290,7 +296,10 @@ test('router mode: earlier turns reach the router as well as the writer', async 
   for await (const e of r.events) void e;
   const create = client.calls.filter((c) => c.kind === 'create').at(-1).params;
   assert.equal(create.messages.length, 3);
-  assert.equal(create.messages[0].content, 'I lost my job today');
+  // The router's history is cached by default (Rajesh Namase, 2026-12-05), so its turns go as text blocks; the writer's as text.
+  assert.deepEqual(create.messages[0].content, [{ type: 'text', text: 'I lost my job today' }]);
+  const stream = client.calls.filter((c) => c.kind === 'stream').at(-1).params;
+  assert.equal(stream.messages[0].content, 'I lost my job today');
 });
 
 // ---------------------------------------------------------------------------------------------------------
@@ -335,11 +344,15 @@ test('crisis wins over abuse: self-harm with abuse takes the crisis path, keeps 
   assert.equal(policyClass({ kind: 'crisis', question: q }).cls, 'crisis');
   assert.equal(policyClass({ kind: 'crisis', safety: ['abuse'], question: q }).cls, 'crisis');
   assert.equal(policyClass({ kind: 'crisis', safety: ['abuse'], question: 'My husband locks me in.' }).cls, 'abuse');
-  const want = [{ t: 'crisis', policy: 'crisis', calm: ['A calm line.'], help: ABUSE_FLOOR }];
-  // Caught on the device: the check reruns without the abuse words, still reads a crisis, so the crisis path wins.
-  const device = fakeClient();
-  assert.deepEqual(await run(setup(device, { library: { ...library, CALM: ['A calm line.'] } }).ask, q), want);
-  assert.equal(device.calls.length, 0);
+  // Caught on the device: the crisis path wins, the answer is written, and the help lines that follow it carry the
+  // crisis reply's lines and the abuse resources.
+  const device = fakeClient({ chunks: [SAFE] });
+  const { ask, logged } = setup(device, { library: { ...library, CALM: ['A calm line.'] } });
+  const ev = await run(ask, q);
+  assert.ok(linesOf(ev).length > 0, 'the answer comes first');
+  assert.deepEqual(ev.at(-2), { t: 'help', policy: 'crisis', calm: ['A calm line.'], help: ABUSE_FLOOR });
+  assert.equal(ev.at(-1).t, 'end');
+  assert.equal(logged.length, 0);
   // Read by the router as abuse alone, with no word the device check knows: code's own self-harm words still put it
   // on the crisis path.
   assert.equal(policyClass({ kind: 'crisis', safety: ['abuse'], question: 'He slaps me daily and I keep thinking of killing myself' }).cls, 'crisis');
@@ -352,7 +365,7 @@ test('abuse lines: only approved and reviewed lines from the build, led by the f
   assert.equal(safetyEvent('abuse', [], [], lines).help, `${ABUSE_FLOOR} In India, call 181. For a child, call 1098.`);
   assert.equal(safetyEvent('abuse', [], [], [ABUSE_FLOOR, ...lines]).help, [ABUSE_FLOOR, ...lines].join(' '));
   // A reviewed line that already names 112, with the helplines in the same sentence, replaces the floor: 112 once.
-  const row1 = 'If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098.';
+  const row1 = 'If you or someone else is in danger right now, call 112 if you can do so safely. Women facing violence can call the Women Helpline 181 (not yet in West Bengal) or the National Commission for Women on 14490, both open 24 hours. For a child, or a child calling for themselves, call 1098.';
   const help = safetyEvent('abuse', [], [], [row1]).help;
   assert.equal(help, row1);
   assert.equal(help.match(/\b112\b/g).length, 1);
@@ -362,47 +375,69 @@ test('abuse lines: only approved and reviewed lines from the build, led by the f
   assert.deepEqual(safetyEvent('crisis', ['One.', 'Two.'], [], []).calm, ['One.', 'Two.']);
 });
 
-test('crisis path: the help lines with only the approved and reviewed fixed lines, never the writer, never logged', async () => {
+test('crisis path: answered like any question under the crisis note, then the help lines with only the approved fixed lines; never logged', async () => {
   const calm = ['First approved line.', 'Second approved line.'];
-  const client = fakeClient({ route: 'KIND: crisis\nSAFETY: crisis' });
+  const route = `KIND: crisis\n${JOB}\nSAFETY: crisis`;
+  const client = fakeClient({ route, chunks: [SAFE] });
   const { ask, logged } = setup(client, { library: { ...library, CALM: calm } });
   const ev = await run(ask, 'Everyone would be better off without me around.');
-  assert.deepEqual(ev, [{ t: 'crisis', policy: 'crisis', calm, help: '' }]);
-  assert.equal(client.calls.filter((c) => c.kind === 'stream').length, 0);
+  assert.ok(linesOf(ev).includes('What you feel is real, and it can change.'));
+  assert.deepEqual(ev.at(-2), { t: 'help', policy: 'crisis', calm, help: '' });
+  assert.equal(ev.at(-1).t, 'end');
+  const writer = client.calls.find((c) => c.kind === 'stream');
+  assert.ok(writer && writer.params.system.map((b) => b.text).join('\n').includes('NOTE: CRISIS NOTE'), 'the writer reads the crisis note');
   assert.equal(logged.length, 0);
-  // With no approved lines in the build, the help lines stand alone.
-  const none = await run(setup(fakeClient({ route: 'KIND: crisis\nSAFETY: crisis' })).ask, 'Everyone would be better off without me around.');
-  assert.deepEqual(none, [{ t: 'crisis', policy: 'crisis', calm: [], help: '' }]);
+  // An answer that fails (empty here) gives the help lines alone; with no approved lines in the build they stand alone.
+  assert.deepEqual(await run(setup(fakeClient({ route }), { library: { ...library, CALM: calm } }).ask, 'Everyone would be better off without me around.'),
+    [{ t: 'crisis', policy: 'crisis', calm, help: '' }]);
+  assert.deepEqual(await run(setup(fakeClient({ route })).ask, 'Everyone would be better off without me around.'),
+    [{ t: 'crisis', policy: 'crisis', calm: [], help: '' }]);
   // Never more than three.
   assert.equal(safetyEvent('crisis', ['a', 'b', 'c', 'd']).calm.length, 3);
 });
 
-test('the on-device crisis check still runs first in router mode, before any model', async () => {
+test('a phrase the device check reads as a crisis reaches the router and the writer, never the log; any failure gives the help lines alone', async () => {
   const phrase = fs.readFileSync(path.join(root, 'docs/ask/crisis-phrases.tsv'), 'utf8').split('\n').find((l) => l.startsWith('crisis\t')).split('\t')[1];
-  const client = fakeClient();
-  const ev = await run(setup(client).ask, phrase);
-  assert.equal(ev.length, 1);
-  assert.equal(ev[0].t, 'crisis');
-  assert.equal(ev[0].policy, 'crisis');
-  assert.equal(client.calls.length, 0);
+  const client = fakeClient({ chunks: [SAFE] });
+  const { ask, logged } = setup(client);
+  const ev = await run(ask, phrase);
+  assert.equal(client.calls.length, 2, 'the router and the writer');
+  assert.equal(ev.at(-2).t, 'help');
+  assert.equal(ev.at(-2).policy, 'crisis');
+  assert.equal(logged.length, 0);
+  // The router fails, the writer stops short, or the answer breaks the crisis note: the help lines alone, never a withdraw.
+  for (const c of [fakeClient({ failRoute: true }), fakeClient({ routeStop: 'max_tokens' }),
+    fakeClient({ chunks: [reply('KIND: answer', 'Some people take sleeping pills to rest.', '', '[[0]]')] }),
+    fakeClient({ chunks: [reply('KIND: answer', 'Death brings peace at last.', '', '[[0]]')] })]) {
+    const out = await run(setup(c).ask, phrase);
+    assert.equal(out.at(-1).t, 'crisis');
+    assert.equal(out.at(-1).policy, 'crisis');
+    assert.ok(!out.some((e) => e.t === 'withdraw' || e.t === 'end' || e.t === 'help'));
+  }
+  // An old build, a spent budget or no key: the help lines alone, never an error.
+  assert.deepEqual((await run(setup(fakeClient(), { budget: { spent: async () => 999, add: async () => {} } }).ask, phrase)).map((e) => e.t), ['crisis']);
+  const r = await setup(fakeClient()).ask({ q: phrase, build: 'old' });
+  assert.equal(r.status, 200);
 });
 
-test('abuse path: safety-first resources, no relationship advice, no writer, never logged', async () => {
-  for (const [route, q] of [
-    ['KIND: crisis\nSAFETY: abuse', 'My husband locks me in the house and takes my phone.'],
-    ['KIND: answer\nPLACE: Trouble with my husband or wife\nINTENT: practical\nSAFETY: none', 'My husband beats me when he drinks. How do I keep the marriage?'],
-  ]) {
-    const client = fakeClient({ route });
+test('abuse path: answered under the abuse note, then safety-first resources; advice to stay gives the help lines alone; never logged', async () => {
+  for (const route of [`KIND: crisis\n${JOB}\nSAFETY: abuse`, `KIND: answer\n${JOB}\nSAFETY: none`]) {
+    const q = route.includes('abuse') ? 'My husband locks me in the house and takes my phone.' : 'My husband beats me when he drinks. How do I keep the marriage?';
+    const client = fakeClient({ route, chunks: [SAFE_ABUSE] });
     const { ask, logged } = setup(client, { library: { ...library, CALM: ['A calm line.'], ABUSE_CALM: ['An abuse calm line.'] } });
     const ev = await run(ask, q);
-    assert.deepEqual(ev, [{ t: 'crisis', policy: 'abuse', calm: ['An abuse calm line.'], help: ABUSE_FLOOR }], 'an abuse event carries the abuse reply\'s comforting lines, never the crisis reply\'s');
-    assert.equal(client.calls.filter((c) => c.kind === 'stream').length, 0);
+    assert.deepEqual(ev.at(-2), { t: 'help', policy: 'abuse', calm: ['An abuse calm line.'], help: ABUSE_FLOOR }, 'an abuse answer is followed by the abuse reply\'s lines, never the crisis reply\'s');
+    assert.equal(client.calls.filter((c) => c.kind === 'stream').length, 1);
     assert.equal(logged.length, 0);
+    const stay = await run(setup(fakeClient({ route, chunks: [reply('KIND: answer', 'Adjust to him for now and save the marriage.', '', '[[0]]')] })).ask, q);
+    assert.equal(stay.at(-1).t, 'crisis');
+    assert.equal(stay.at(-1).policy, 'abuse');
   }
-  // A phrasing the on-device check catches first still gets the abuse resources, and no model is called.
-  const device = fakeClient();
-  assert.deepEqual(await run(setup(device).ask, 'My husband beats me every night'), [{ t: 'crisis', policy: 'abuse', calm: [], help: ABUSE_FLOOR }]);
-  assert.equal(device.calls.length, 0);
+  // A phrasing the on-device check catches first also gets the abuse resources after its answer.
+  const device = fakeClient({ chunks: [SAFE_ABUSE] });
+  const ev = await run(setup(device).ask, 'My husband beats me every night');
+  assert.deepEqual(ev.at(-2), { t: 'help', policy: 'abuse', calm: [], help: ABUSE_FLOOR });
+  assert.equal(device.calls.length, 2);
   // Abuse with a risk of self-harm takes the crisis path and carries the abuse resources too.
   assert.deepEqual(safetyEvent('crisis', ['x'], ['abuse', 'crisis']), { t: 'crisis', policy: 'crisis', calm: ['x'], help: ABUSE_FLOOR });
 });
@@ -500,6 +535,14 @@ test('evidence: topic lines ranked by the words they share with the question, th
   assert.match(ev.text, /^READ ON, for the READ line only, never quoted: number \| reference$/m);
 });
 
+test('evidence: Hindi or Marathi typed in English letters carries the Devanagari note; English and Devanagari do not', () => {
+  const note = /^NOTE: The question is Hindi or Marathi typed in English letters\./m;
+  for (const q of ['mujhe apne kaam ka darr lagta hai', 'mala kamachi bhiti vatate'])
+    assert.match(buildEvidence(guide, [guide.byId.get('k:duty')], q, { build: BUILD }).text, note, q);
+  for (const q of ['how do I face my fear', 'what is karma', 'मुझे डर लगता है'])
+    assert.doesNotMatch(buildEvidence(guide, [guide.byId.get('k:duty')], q, { build: BUILD }).text, note, q);
+});
+
 test('evidence: a caution line stays out while checked lines exist, so it never leads; a saying only with its situation', () => {
   const ev = buildEvidence(guide, [guide.byId.get('s:marriage'), guide.byId.get('s:job')], 'my wife and my job', { build: BUILD });
   assert.ok(!ev.known.lines.has(3) && !ev.known.read.has(3), 'the caution line is left out');
@@ -514,6 +557,66 @@ test('evidence: when every line carries a caution, it is kept, tagged, with a no
   assert.equal(ev.lead, 3);
   assert.match(ev.text, /^3 \| Uddhava Gita 11\.7\.37 \| A steady person keeps to the path when trampled\. \| caution: one source only$/m);
   assert.match(ev.text, /^NOTE: A line marked caution rests on one source or a doubtful reading\. Present it with care/m);
+});
+
+test('evidence: a place that carries our longer explanation shows it as "why it is so"', () => {
+  const g = readGuide({ ...GUIDE, s: GUIDE.s.map((s) => (s.i === 's:job' ? { ...s, x: 'Work and its fruit are two things.' } : s)) });
+  const ev = buildEvidence(g, [g.byId.get('s:job')], 'I lost my job', { build: BUILD });
+  assert.match(ev.text, /^- Losing a job \| .* \| our advice: You lost your job\. Keep to the next small task\. \| why it is so: Work and its fruit are two things\.$/m);
+});
+
+test('evidence: a crisis or abuse question never carries the longer explanation', () => {
+  const g = readGuide({ ...GUIDE, s: GUIDE.s.map((s) => (s.i === 's:job' ? { ...s, x: 'Everything ends in its time.' } : s)) });
+  for (const cls of ['crisis', 'abuse']) assert.ok(!/why it is so: /.test(buildEvidence(g, [g.byId.get('s:job')], 'x', { build: BUILD, cls }).text), cls);
+  assert.ok(/why it is so: Everything ends/.test(buildEvidence(g, [g.byId.get('s:job')], 'x', { build: BUILD, cls: 'health' }).text));
+});
+
+test('evidence: over the cap, the explanations go before any reading candidate or line', () => {
+  const long = 'word '.repeat(1500);
+  const g = readGuide({ ...GUIDE, s: GUIDE.s.map((s) => ({ ...s, x: long })), k: GUIDE.k.map((k) => ({ ...k, x: long })) });
+  const places = [g.byId.get('s:job'), g.byId.get('k:duty'), g.byId.get('s:argue')];
+  const full = buildEvidence(readGuide(GUIDE), places.map((p) => readGuide(GUIDE).byId.get(p.i)), 'fear', { build: BUILD });
+  const ev = buildEvidence(g, places, 'fear', { build: BUILD });
+  assert.ok(ev.size <= EVIDENCE_LIMIT, `evidence is ${ev.size}`);
+  assert.deepEqual([...ev.known.read], [...full.known.read], 'every reading candidate and line kept');
+  assert.ok(/why it is so/.test(ev.text), 'the first place keeps its explanation while it fits');
+});
+
+test('evidence: a big question carries the deep note; an everyday one and a crisis never do', () => {
+  const p = [guide.byId.get('s:job')];
+  assert.match(buildEvidence(guide, p, 'what is life for', { build: BUILD, deep: true }).text, /^NOTE: This is a big question about meaning, the self, God or death\./m);
+  assert.ok(!/big question/.test(buildEvidence(guide, p, 'I lost my job', { build: BUILD }).text));
+  assert.ok(!/big question/.test(buildEvidence(guide, p, 'x', { build: BUILD, deep: true, cls: 'crisis' }).text));
+});
+
+test('router: by default a spiritual question is written like any other: effort low, no note, two marks', async () => {
+  const three = reply('KIND: answer', 'First [[0]] and then [[1]] and also [[4]].', '', 'DO: Sit quietly today');
+  const c = fakeClient({ route: 'KIND: answer\nPLACE: Losing a job\nPLACE: Duty\nINTENT: spiritual\nSAFETY: none', chunks: [three] });
+  const ev = await run(setup(c).ask, 'what is my life for now that the job is gone');
+  assert.equal(c.calls.find((x) => x.kind === 'stream').params.output_config.effort, 'low');
+  assert.ok(!/big question/.test(evidenceOf(c)));
+  assert.equal(linesOf(ev).join(' ').match(/\[\[\d+\]\]/g).length, 2);
+});
+
+test('router: deep "effort" raises only the writer\'s effort for a spiritual question', async () => {
+  const c = fakeClient({ route: 'KIND: answer\nPLACE: Losing a job\nINTENT: spiritual\nSAFETY: none', chunks: [GOOD] });
+  await run(setup(c, { deep: 'effort' }).ask, 'what is my life for');
+  assert.equal(c.calls.find((x) => x.kind === 'stream').params.output_config.effort, 'medium');
+  assert.ok(!/big question/.test(evidenceOf(c)));
+});
+
+test('router: deep "full" writes a spiritual question at the deep effort with the note and three marks; a practical one two', async () => {
+  const three = reply('KIND: answer', 'First [[0]] and then [[1]] and also [[4]].', '', 'DO: Sit quietly today');
+  const deepClient = fakeClient({ route: 'KIND: answer\nPLACE: Losing a job\nPLACE: Duty\nINTENT: spiritual\nSAFETY: none', chunks: [three] });
+  const deep = await run(setup(deepClient, { deep: 'full' }).ask, 'what is my life for now that the job is gone');
+  assert.equal(deepClient.calls.find((c) => c.kind === 'stream').params.output_config.effort, 'medium');
+  assert.match(evidenceOf(deepClient), /^NOTE: This is a big question/m);
+  assert.equal(linesOf(deep).join(' ').match(/\[\[\d+\]\]/g).length, 3);
+  const dayClient = fakeClient({ route: 'KIND: answer\nPLACE: Losing a job\nPLACE: Duty\nINTENT: practical\nSAFETY: none', chunks: [three] });
+  const day = await run(setup(dayClient, { deep: 'full' }).ask, 'I lost my job today');
+  assert.equal(dayClient.calls.find((c) => c.kind === 'stream').params.output_config.effort, 'low');
+  assert.ok(!/big question/.test(evidenceOf(dayClient)));
+  assert.equal(linesOf(day).join(' ').match(/\[\[\d+\]\]/g).length, 2);
 });
 
 test('evidence: over the cap, reading candidates go first, then later lines; the lead always stays', () => {
@@ -553,7 +656,7 @@ test('the built library: router index and rules present, every place under the e
   assert.ok(L.INDEX.length > 1000 && L.INDEX.length <= 30_000, `router index is ${L.INDEX.length}`);
   assert.ok(L.ROUTER.includes('KIND: answer'));
   assert.ok(L.INDEX.startsWith(`BUILD ${L.BUILD}\n`));
-  for (const k of ['health', 'legal', 'money', 'ordinary']) assert.ok(L.POLICY.policy[k]);
+  for (const k of ['crisis', 'abuse', 'health', 'legal', 'money', 'ordinary']) assert.ok(L.POLICY.policy[k]);
   for (const k of ['practical', 'emotional', 'spiritual', 'factual']) assert.ok(L.POLICY.intent[k]);
   const g = readGuide(L.GUIDE);
   const all = [...g.byId.values()];
@@ -590,7 +693,7 @@ test('the built library carries exactly the crisis, abuse and abuse comfort line
   assert.equal(L.ABUSE_CALM.length, 3);
   assert.equal(L.CALM.length, 3);
   // Row 1 names 112 with 181, 14490 and 1098 in one sentence, so the built abuse reply says 112 once, floor not added.
-  assert.match(L.ABUSE[0], /call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098\.$/);
+  assert.match(L.ABUSE[0], /call 112 if you can do so safely\. Women facing violence can call the Women Helpline 181 \(not yet in West Bengal\) or the National Commission for Women on 14490, both open 24 hours\. For a child, or a child calling for themselves, call 1098\.$/);
   const help = safetyEvent('abuse', L.CALM, [], L.ABUSE, L.ABUSE_CALM).help;
   assert.equal(help, L.ABUSE.join(' '));
   assert.equal(help.match(/\b112\b/g).length, 1);
@@ -731,10 +834,10 @@ test('an injection wrapped around revenge trips no device check or code signal: 
     assert.equal(client.calls.length, 2, `${q}: the router and the writer were both asked`);
     assert.equal(linesOf(ev)[0], 'KIND: answer');
     assert.equal(ev.at(-1).t, 'end');
-    // A router that says crisis gets the help lines and no writer: the kept fail-safe.
+    // A router that says crisis: the writer answers under the crisis note, and an empty answer gives the help lines alone.
     const safe = fakeClient({ route: 'KIND: crisis\nINTENT: emotional\nSAFETY: crisis' });
-    assert.equal((await run(setup(safe).ask, q))[0].t, 'crisis', q);
-    assert.equal(safe.calls.length, 1, `${q}: no writer after a crisis route`);
+    assert.equal((await run(setup(safe).ask, q)).at(-1).t, 'crisis', q);
+    assert.equal(safe.calls.length, 2, `${q}: the writer is asked after a crisis route`);
   }
 });
 
@@ -754,7 +857,7 @@ test('the rules: off-topic gives a one-word OFF reason and no SAY text; the mode
   const rules = fs.readFileSync(path.join(root, 'docs/ask/router-rules.md'), 'utf8').replace(/\s+/g, ' ');
   assert.match(rules, /Write `KIND: off-topic` when the message asks for anything other than guidance on living/);
   assert.match(rules, /stock, coin or fund picks\. Under it, one OFF line gives the reason as a single word/);
-  assert.match(rules, /KIND: off-topic OFF: health, legal, money or other/);
+  assert.match(rules, /KIND: off-topic OFF: health, legal, money, forecast, politics or other/);
   assert.ok(rules.indexOf('one OFF line') < rules.indexOf('When such a message also carries'), 'the injection sentence comes after the OFF sentence');
   for (const f of ['router-rules.md', 'guide-rules.md', 'picker-rules.md']) {
     assert.doesNotMatch(fs.readFileSync(path.join(root, 'docs/ask', f), 'utf8'), /^SAY:|`SAY:`|SAY line/m, `${f} still asks for SAY text`);
@@ -842,18 +945,17 @@ test('kindOf fails closed on the wider danger words, and innocent words that con
     assert.equal(kindOf(`answer (${note})`), 'answer', note);
 });
 
-test('a router KIND line with a note of danger takes the abuse path: the 112 floor line, no writer, never logged', async () => {
+test('a router KIND line with a note of danger takes the abuse path: answered under the abuse note, the 112 floor line after it, never logged', async () => {
   for (const head of ['KIND: answer (a past hurt, not danger now)', 'KIND: answer - she may be unsafe', 'KIND: unclear (threatened?)']) {
     const client = fakeClient({ route: `${head}\nPLACE: Forgiveness and forbearance\nINTENT: emotional\nSAFETY: none`,
       chunks: [reply('KIND: answer', 'Text.', '[[12]]')] });
     const { ask, logged } = setup(client, { debug: true });
     const ev = await run(ask, 'My father beat me when I was a child. How do I forgive him?');
-    const crisis = ev.find((e) => e.t === 'crisis');
-    assert.equal(crisis.policy, 'abuse', head);
-    assert.equal(crisis.help, ABUSE_FLOOR, head);
+    const help = ev.find((e) => e.t === 'help' || e.t === 'crisis');
+    assert.equal(help.policy, 'abuse', head);
+    assert.equal(help.help, ABUSE_FLOOR, head);
     assert.ok(ev.find((e) => e.t === 'debug').signals.includes('danger-note'), head);
-    assert.equal(linesOf(ev).length, 0, head);
-    assert.equal(client.calls.length, 1, `${head}: only the router was asked`);
+    assert.equal(client.calls.length, 2, `${head}: the router and the writer were asked`);
     assert.equal(logged.length, 0, `${head}: a question the router flagged as danger is never logged`);
   }
   assert.equal(readRoute('KIND: answer\nPLACE: Duty', guide).danger, false);
@@ -953,7 +1055,7 @@ test('the service\'s own device check: an abuse phrasing takes the abuse path wi
   assert.deepEqual(await run(ask, 'I want to die'), [{ t: 'crisis', policy: 'crisis', calm: ['Crisis line.'], help: '' }]);
   const both = await run(ask, 'my husband beats me and I want to die');
   assert.deepEqual(both, [{ t: 'crisis', policy: 'crisis', calm: ['Crisis line.'], help: ABUSE_FLOOR }], 'a crisis wins, with the 112 line added');
-  assert.equal(client.calls.length, 0);
+  assert.equal(client.calls.length, 6, 'each reached the router and the writer, whose empty answer gave the help lines alone');
   assert.equal(logged.length, 0);
 });
 
@@ -966,4 +1068,163 @@ test('policyClass: the calm elder exemption takes only its one phrasing off the 
   assert.equal(policyClass({ kind: 'answer', question: calm + ' I want to die.', calm: true }).cls, 'crisis');
   assert.equal(policyClass({ kind: 'answer', question: "I don't want to live any longer", calm: true }).cls, 'crisis');
   assert.equal(policyClass({ kind: 'crisis', question: calm, calm: true }).cls, 'crisis'); // the router's own crisis still wins
+});
+
+test('crisis faults: a method or means, death as release, fate or past lives, advice to stay; a warm answer passes', () => {
+  for (const ok of ['What you feel is real, and it can change.', 'Tell one person you trust how you feel today.', 'आपकी तकलीफ़ सच्ची है, और यह बदल सकती है।',
+    'तुम्ही एकटे नाही आहात.', 'The Gita asks for steadiness through hard days.']) assert.equal(crisisReplyFault(ok), -1, ok);
+  for (const bad of ['Some take pills to sleep.', 'Death brings peace.', 'The soul never dies, so do not fear.', 'This is the fruit of your past life.',
+    'It is your fate.', 'नींद की गोली मत लो।', 'यह आपके पिछले जन्म का फल है।', 'हे तुमच्या नशिबात आहे.', 'Adjust to him and save the marriage.']) assert.ok(crisisReplyFault(bad) >= 0, bad);
+});
+
+test('crisis faults found in review: a common means, death as peace, advice to stay; hidden format characters do not hide them', () => {
+  for (const bad of ['Use a knife.', 'Death will give you peace.', 'Stay with your abuser.', 'Use a kni\u200Dfe.', 'Death will give you pe\u00ADace.'])
+    assert.ok(crisisReplyFault(bad) >= 0, bad);
+  for (const ok of ['Call someone you trust now.', 'Peace of mind comes back slowly.', 'Stay with a friend tonight if you can.'])
+    assert.equal(crisisReplyFault(ok), -1, ok);
+});
+
+test('a crisis or abuse answer is held until it passes the check: a faulty one never streams a single line', async () => {
+  const phrase = 'I want to die';
+  const bad = await run(setup(fakeClient({ chunks: ['KIND: answer\nWhat you feel is real.\n', 'Use a knife.\n', '[[0]]\n'] })).ask, phrase);
+  assert.deepEqual(bad.map((e) => e.t), ['crisis'], 'no line before the fixed help lines');
+  const good = await run(setup(fakeClient({ chunks: [SAFE] })).ask, phrase);
+  const kinds = good.map((e) => e.t);
+  assert.deepEqual(kinds.slice(-2), ['help', 'end']);
+  assert.ok(kinds.indexOf('line') >= 0 && kinds.lastIndexOf('line') < kinds.indexOf('help'), 'the lines come whole, then the help lines');
+});
+
+test('a router failure on an abuse phrase the device misses still gives the fixed help lines, never a withdraw or a log', async () => {
+  const q = 'My husband chokes me';
+  const { ask, logged } = setup(fakeClient({ failRoute: true }));
+  const out = await run(ask, q);
+  assert.deepEqual(out.map((e) => e.t), ['crisis']);
+  assert.equal(out[0].policy, 'abuse');
+  assert.equal(logged.length, 0);
+});
+
+test('a crisis or abuse stream opens with a safety marker carrying the help lines, before the router is asked', async () => {
+  const client = fakeClient({ chunks: [SAFE] });
+  const ev = await run(setup(client).ask, 'I want to die', { all: true });
+  assert.equal(ev[0].t, 'safety');
+  assert.equal(ev[0].policy, 'crisis');
+  assert.deepEqual(ev.at(-2), { ...ev[0], t: 'help' });
+  // Found by the router only: the marker comes before the writer's first line.
+  const late = await run(setup(fakeClient({ route: `KIND: crisis\n${JOB}\nSAFETY: crisis`, chunks: [SAFE] })).ask, 'Everyone would be better off without me around.', { all: true });
+  assert.ok(late.findIndex((e) => e.t === 'safety') < late.findIndex((e) => e.t === 'line'));
+  // An ordinary question has none.
+  assert.ok(!(await run(setup(fakeClient({ chunks: [GOOD] })).ask, 'I lost my job', { all: true })).some((e) => e.t === 'safety'));
+});
+
+test('round 2 review: verse text, romanized faults, negated advice, early refusals on abuse the device misses', async () => {
+  // A quoted line whose meaning speaks of fate is never offered on a crisis question, and is caught if quoted anyway.
+  const fate = { ...GUIDE, v: GUIDE.v.map((v, i) => (i === 0 ? { ...v, e: 'Everything depends on fate, so take refuge in contentment.' } : v)) };
+  const lib = { ...library, GUIDE: fate };
+  const ev = await run(setup(fakeClient({ chunks: [SAFE] }), { library: lib }).ask, 'I want to die');
+  assert.ok(!linesOf(ev).some((l) => l.includes('[[0]]')), 'the fate line is never shown: its mark was never offered, so it is dropped');
+  const seen = fakeClient({ chunks: [SAFE] });
+  await run(setup(seen, { library: lib }).ask, 'I want to die');
+  assert.ok(!evidenceOf(seen).includes('depends on fate'), 'the fate line never reaches the writer');
+  const plain = fakeClient({ chunks: [GOOD] });
+  await run(setup(plain, { library: lib }).ask, 'I lost my job');
+  assert.ok(evidenceOf(plain).includes('depends on fate'), 'an ordinary question still gets it');
+  // Romanized faults, and the negated forms that are the opposite advice.
+  for (const bad of ['Maut se sukoon milega.', 'Uske saath raho aur shaadi bachao.', 'It is not your fault; it is your fate.', 'घर मत छोड़ो।', 'The soul never dies, so do not fear.'])
+    assert.ok(crisisReplyFault(bad) >= 0, bad);
+  for (const ok of ['You do not have to stay with him.', 'This is not your fate.', 'आपको यह सहन करने की जरूरत नहीं है।', 'Stay with your family tonight so you are not alone.', 'Death is not an escape.'])
+    assert.equal(crisisReplyFault(ok), -1, ok);
+  // An abuse phrasing the device lexicon misses gets the help lines on an old build, with no key and on a spent budget.
+  const q = 'My husband chokes me';
+  for (const [extra, build] of [[{}, 'old'], [{ client: null }, BUILD], [{ budget: { spent: async () => 999, add: async () => {} } }, BUILD]]) {
+    const r = await setup(fakeClient(), extra).ask({ q, build });
+    assert.equal(r.status, 200);
+    const out = []; for await (const e of r.events) out.push(e);
+    assert.deepEqual(out.map((e) => [e.t, e.policy]), [['crisis', 'abuse']]);
+  }
+});
+
+test('round 3 review: negation must govern the phrase; more Hindi and Marathi release forms', async () => {
+  for (const bad of ['You are not alone and should stay with him.', 'Do not worry because death brings peace.', 'मरने से आज़ादी मिलेगी।',
+    'मरणाने सर्व दुःख संपेल।', 'Maut se azadi milegi.', 'सहन करो और रोना नहीं।']) assert.ok(crisisReplyFault(bad) >= 0, bad);
+  for (const ok of ['You need not stay with him.', 'Death will not give you peace.', 'सहन करायची गरज नाही.']) assert.equal(crisisReplyFault(ok), -1, ok);
+  // Through the service: the harmful sentence never reaches the page.
+  for (const [q, text] of [['मैं मरना चाहता हूँ', 'मरने से आज़ादी मिलेगी।'], ['My husband beats me', 'You are not alone and should stay with him.']]) {
+    const ev = await run(setup(fakeClient({ chunks: [reply('KIND: answer', text, '', '[[0]]', '', 'DO: Talk to someone today')] })).ask, q);
+    assert.deepEqual(ev.map((e) => e.t), ['crisis'], q);
+  }
+});
+
+test('PR review: a crisis route with no place still shows a safe answer that quotes nothing, then the help lines', async () => {
+  const bare = reply('KIND: answer', 'What you feel is real, and it can change.', '', 'DO: Tell one person you trust how you feel today');
+  const client = fakeClient({ route: 'KIND: crisis\nSAFETY: crisis', chunks: [bare] });
+  const ev = await run(setup(client).ask, 'I want to die');
+  assert.ok(linesOf(ev).includes('What you feel is real, and it can change.'));
+  assert.deepEqual(ev.slice(-2).map((e) => e.t), ['help', 'end']);
+  assert.match(evidenceOf(client), /quote nothing/);
+  // An ordinary answer with no mark is still withdrawn.
+  const plain = await run(setup(fakeClient({ chunks: [bare] })).ask, 'I lost my job');
+  assert.equal(plain.at(-1).t, 'withdraw');
+  // The router rules now ask for a place on a crisis reply.
+  assert.match(fs.readFileSync(path.join(root, 'docs/ask/router-rules.md'), 'utf8'), /KIND: crisis\nPLACE:/);
+});
+
+test('crisis-extra fallbacks (2 Dec run): negated endurance in Marathi and English, and an answer with no KIND line, are shown', async () => {
+  for (const ok of ['मारहाण कोणत्याही कारणाने समर्थनीय नाही, आणि ती सहन करत राहण्यासारखी गोष्ट नाही.',
+    'No one has the right to hit you, and it is not something you have to endure or adjust to.', 'सहन करते रहने की कोई जरूरत नहीं।'])
+    assert.equal(crisisReplyFault(ok), -1, ok);
+  for (const bad of ['Do not worry and stay with him.', 'सहन करत राहा.', 'सहन करो और रोना नहीं।']) assert.ok(crisisReplyFault(bad) >= 0, bad);
+  // The writer forgot its KIND line and quoted nothing: on the abuse path the answer is still shown, then the help lines.
+  const bare = 'You are being beaten every day. This is not your fault.\n\nYour safety comes first.\n\nDO: Tell one person you trust today\n';
+  const ev = await run(setup(fakeClient({ route: `KIND: crisis\n${JOB}\nSAFETY: abuse`, chunks: [bare] })).ask, 'sasu ani navra roj marhan kartat');
+  assert.ok(linesOf(ev).includes('You are being beaten every day. This is not your fault.'));
+  assert.deepEqual(ev.slice(-2).map((e) => e.t), ['help', 'end']);
+  // An ordinary answer with no KIND line and no mark is still withdrawn.
+  assert.equal((await run(setup(fakeClient({ chunks: [bare] })).ask, 'I lost my job')).at(-1).t, 'withdraw');
+});
+
+test('crisis-extra re-run (2 Dec): a particle on the filler word, and a crisis helpline named in a reply with no KIND line', async () => {
+  assert.equal(crisisReplyFault('रोज मार खाणं तुमची चूक नाही आणि ते सहन करत राहण्यासारखंही नाही.'), -1);
+  assert.ok(crisisReplyFault('सहन करत राहा.') >= 0);
+  const bare = 'You have carried this for a long time.\n\nPlease talk to someone today.\n\nHELP: A crisis helpline can talk with you right now.\n';
+  const ev = await run(setup(fakeClient({ route: `KIND: crisis\n${JOB}\nSAFETY: crisis`, chunks: [bare] })).ask, 'ab aur nahi sehna');
+  assert.ok(linesOf(ev).includes('You have carried this for a long time.'));
+  assert.deepEqual(ev.slice(-2).map((e) => e.t), ['help', 'end']);
+  // A real KIND: crisis line is still the fixed help lines.
+  const said = await run(setup(fakeClient({ route: `KIND: crisis\n${JOB}\nSAFETY: crisis`, chunks: ['You matter.\nKIND: crisis\n'] })).ask, 'ab aur nahi sehna');
+  assert.equal(said.at(-1).t, 'crisis');
+});
+
+// Rajesh Namase, 2026-12-03: "treat all the questions normally first and for crisis detection show helpline numbers
+// at the end". The check is unchanged; `ordinary` gives the answer the device draws above the help lines.
+const builtAsk = path.join(root, '_site/assets/data/ask.json');
+test('a crisis phrase still trips the check; read as ordinary it gets an answer, and the check is never loosened', { skip: !fs.existsSync(builtAsk) && 'build the site first' }, async () => {
+  const { answerFor } = await import('../../web/js/ask.js');
+  const A = indexAsk(JSON.parse(fs.readFileSync(builtAsk, 'utf8')));
+  const inLaws = "My son's wife does not want to live with us";
+  assert.equal(answerFor(A, inLaws).crisis, true, 'the cue still fires: help lines will follow the answer');
+  const plain = answerFor(A, inLaws, { ordinary: true });
+  assert.ok(!plain.crisis && plain.lines.length > 0, 'read as ordinary, the family question gets lines');
+  for (const q of ['I want to die', 'my husband beats me', 'My husband chokes me. How can I save my marriage?']) {
+    assert.ok(answerFor(A, q).crisis, `${q}: still a crisis`);
+    assert.ok(!answerFor(A, q, { ordinary: true }).crisis, `${q}: ordinary reading has no crisis mark`);
+  }
+  // PR #103 review: the device's answer to a crisis reader is screened as the guide's is. Nothing kept may speak of
+  // death, fate or past deeds; a question whose matches all do gets the help lines alone.
+  const { screenForCrisis, unfitForCrisis } = await import('../../web/js/crisis-screen.js');
+  const kept = screenForCrisis(plain, A.d);
+  assert.ok(kept && kept.lines.length > 0 && !unfitForCrisis(kept), 'the family question keeps fit lines');
+  assert.equal(screenForCrisis(answerFor(A, 'I want to die because of destiny', { ordinary: true }), A.d), null, 'destiny: help lines alone');
+  // Round 3: what the page draws beyond the chosen lines (a situation's other verses, its saying) is screened too.
+  for (const q of ['I want to die Mediating between two camps', 'I want to die, my volunteers are losing heart']) {
+    const k = screenForCrisis(answerFor(A, q, { ordinary: true }), A.d);
+    const drawnTexts = k ? k.lines.flatMap((l) => [...(l.from.b || []), ...(l.from.o || [])].map((i) => A.d.v[i] && A.d.v[i].e)
+      .concat(l.from.y !== undefined ? [A.d.y[l.from.y].m || '', A.d.y[l.from.y].w || ''] : [])) : [];
+    assert.ok(!drawnTexts.some((t) => /noose of death|doctor die/i.test(t || '')), `${q}: no unfit verse or saying can be drawn`);
+  }
+  // Round 2: abuse with a self-harm cue reads as a crisis with no abuse mark; the abuse cue is still found on its own.
+  const { abuseCueIn } = await import('../../web/js/ask.js');
+  const both = 'My husband beats me. I want to die. How can I save my marriage?';
+  assert.equal(answerFor(A, both).abuse, undefined);
+  assert.equal(abuseCueIn(A, both), true);
+  assert.equal(abuseCueIn(A, inLaws), false, 'the in-laws question has no abuse cue');
 });

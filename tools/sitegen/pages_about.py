@@ -19,7 +19,8 @@ MEANS = [
 
 
 def prose(*paragraphs):
-    return ''.join(f'<p class="prose">{p}</p>' for p in paragraphs)
+    """Each paragraph in its own <p>; a block that is already a list (edition_notes' witnesses) keeps its own box."""
+    return ''.join(p if p.startswith('<div class="prose') else f'<p class="prose">{p}</p>' for p in paragraphs)
 
 
 def about(site):
@@ -27,7 +28,7 @@ def about(site):
     path, depth = 'about/', 1
     n = lib.meta['nodes']
     cover = C.cover(site, depth, [(path, 'About')], 'About',
-                    f'Wisdom Library is a life guide built from {n["verse"]:,} verses in {n["text"]} texts in {texts.languages()}. '
+                    f'Vivek Sarita is a life guide built from {n["verse"]:,} verses in {n["text"]} texts in {texts.languages()}. '
                     'You say what weighs on you; it brings back lines that have answered that for a very long time.')
     what = C.band('What it is', prose(
         f'Every verse here is given in its own language ({texts.languages()}) as its source has it, with one plain English sentence of our own. {n["situation"]} situations people '
@@ -47,7 +48,7 @@ def about(site):
         '<a href="https://findahelpline.com/" rel="noopener">findahelpline.com</a>.',
         'When you ask, an AI guide writes an answer for your situation from the library’s checked lines, unless you keep every answer on this device; '
         'the verses it shows are the library’s own. '
-        'A question about harming yourself or being hurt that your device recognizes is answered there with the help lines above, and never sent. '
+        'A question about harming yourself or being hurt is answered like any other, and the help lines above come at the end of the answer, whether the guide or your device answers it. '
         f'The {site.link(depth, "about/disclaimer/", "Disclaimer")} says how answers are written and what is sent, and lets you keep every answer on this device.'),
         ident='limits', cls='band-raised')
     eds = texts.registry.editions()
@@ -68,8 +69,8 @@ def about(site):
         ('about/sources/', 'Sources', 'The editions behind each text'),
         ('about/disclaimer/', 'Disclaimer', 'How answers are written, and what they are not'),
         ('about/privacy/', 'Privacy', 'What this site keeps, and where')])
-    return page(site, path=path, title='About the Wisdom Library | Wisdom Library',
-                description=f'What the Wisdom Library is: a life guide built from {n["verse"]:,} verses in {texts.count_word()} texts in {texts.languages()}, how it is made, and what it is not.',
+    return page(site, path=path, title='About Vivek Sarita | Vivek Sarita',
+                description=f'What Vivek Sarita is: a life guide built from {n["verse"]:,} verses in {texts.count_word()} texts in {texts.languages()}, how it is made, and what it is not.',
                 body=cover + what + limits + made + nxt, styles=('cover', 'shelf'))
 
 
@@ -107,8 +108,8 @@ def checked(site):
         ('about/sources/', 'Sources', 'The editions behind each text'),
         ('life/quoting-a-line/', 'Quoting a line to others', 'How lines are marked for sharing'),
         ('scriptures/', 'Scriptures', f'The {texts.count_word()} texts')])
-    return page(site, path=path, title='How lines are checked | Wisdom Library',
-                description='What each check status in the Wisdom Library means, how many verses of each text carry it, and how meanings, topics and shared lines are established.',
+    return page(site, path=path, title='How lines are checked | Vivek Sarita',
+                description='What each check status in Vivek Sarita means, how many verses of each text carry it, and how meanings, topics and shared lines are established.',
                 body=cover + what + bars + known + rest + nxt, styles=('cover', 'life', 'shelf', 'charts'))
 
 
@@ -125,7 +126,10 @@ def edition_notes(ed):
     out = [f'<b>Base text.</b> {credit}', f'<b>Changes made.</b> {changes}']
     if ed.get('note'):
         out.append(E(ed['note']))
-    if ed['witnesses']:
+    if len(ed['witnesses']) >= 3:   # one witness a line: run together they made the page's longest paragraphs
+        out.append('<div class="prose"><b>Checked against.</b><ul class="note-list">'
+                   + ''.join(f'<li>{E(w)}</li>' for w in ed['witnesses']) + '</ul></div>')
+    elif ed['witnesses']:
         out.append('<b>Checked against.</b> ' + '; '.join(E(w) for w in ed['witnesses']) + '.')
     if ed['revisions']:
         links = ', '.join(f'<a href="{E(ed["permalink"].format(rev=r))}">{r}</a>' for r in ed['revisions'])
@@ -154,6 +158,13 @@ def sources(site):
     for ed, name in used:
         by_license.setdefault(ed['license'], (ed, []))[1].append(name)
     held = '; '.join(f'{license_link(ed)}: {E(", ".join(names))}' for ed, names in by_license.values())
+    # The recorded Gita recitation that Listen plays (web/js/listen.js): credited by the name its makers use.
+    recitation = C.band('Recitation', prose(
+        '“Listen” under a Bhagavad Gita verse first plays the verse as recited in the parayana of Samskrita Samvadah '
+        '(<span lang="sa">संस्कृतसंवादः</span>), led by one voice with the group repeating each half-verse. We cut their recording into one clip a verse; '
+        'chapter 16 is taken from their full recitation of the Gita, because the separate file for that chapter repeats chapter 15. '
+        'The recording is on the <a href="https://archive.org/details/geeta_parayanam">Internet Archive</a>, where its makers marked it with the '
+        '<a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark</a>. Our thanks to them.'), ident='recitation')
     licence = C.band('License', prose(
         f'The texts and our English meanings: <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Each text’s base edition and the credit it asks for are listed above. '
         f'The base texts’ own terms: {held}.',
@@ -165,9 +176,9 @@ def sources(site):
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means'),
         ('scriptures/', 'Scriptures', f'The {texts.count_word()} texts'),
         ('about/', 'About', 'What this guide is')])
-    return page(site, path=path, title='Sources and editions | Wisdom Library',
-                description='The editions behind each text of the Wisdom Library: where its text comes from, what it was checked against, and how verses are numbered.',
-                body=cover + ''.join(bands) + licence + nxt, styles=('cover', 'shelf', 'charts'))
+    return page(site, path=path, title='Sources and editions | Vivek Sarita',
+                description='The editions behind each text of Vivek Sarita: where its text comes from, what it was checked against, and how verses are numbered.',
+                body=cover + ''.join(bands) + recitation + licence + nxt, styles=('cover', 'shelf', 'charts'))
 
 
 def disclaimer(site):
@@ -195,19 +206,26 @@ def disclaimer(site):
         f'It is not a religious authority and does not tell you what to believe. {site.link(depth, "about/", "About")} says what this library is and how it handles hard verses.'),
         ident='not', cls='band-raised')
     sent = C.band('What is sent to write an answer', prose(
-        'Your question is sent to Anthropic, whose Claude model writes the answer from the library’s checked lines. A follow-up you pick under an answer '
-        'also sends up to two earlier questions with the answers they got, so the guide knows what came before. With them goes only the version of the '
-        'library your page holds: no name, account or cookie, and the answer service is given the question alone, never your address.',
+        'Your question is sent to Anthropic, whose Claude model writes the answer from the library’s checked lines. A follow-up, typed in the box under '
+        'an answer or picked from its suggestions, also sends the earlier questions of the conversation with a shortened copy of each answer they got '
+        '(its opening and the verses it quoted), the last 12 at most, so the guide knows what came before. An answer worked out on your device is not '
+        'among them, and the guide does not remember it. With them goes only the version of the library your page holds: no name, account or cookie, and '
+        'the answer service is given the questions alone, never your address.',
         'Anthropic handles what is sent under its <a href="https://www.anthropic.com/legal/commercial-terms" rel="noopener">Commercial Terms</a>, which say '
         'it may not train its models on what you send. Its <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data" '
         'rel="noopener">page on how long it keeps data</a> says it deletes questions and answers within 30 days. It keeps them for up to two years if its '
         'automated safety checks flag them as breaking its Usage Policy, and for longer where the law requires it.',
-        'Our own log of questions, to see where answers go wrong, is to keep each one for no more than 30 days, with nothing attached that identifies you. '
+        'Our own log of questions, to see where answers go wrong, keeps only the question being answered, never the earlier ones a follow-up carries, '
+        'for no more than 30 days, with nothing attached that identifies you. '
         'Email addresses and long numbers (phone, account and id numbers) are blanked out before it is kept, but anything else you type, such as a name or a '
         'place, stays in it, so leave out what you would not want kept.',
-        'A question about harming yourself or being hurt that your device recognizes is answered there with help lines and never sent; one it misses is '
-        'answered by the service with the same help lines and not kept. Going Back or Forward, or opening a link someone shared, never sends a question by '
-        'itself: an answer already given in this visit is shown again, or your device answers and offers the full answer on a press.'), ident='sent')
+        'A question about harming yourself or being hurt is sent like any other and answered by the guide, with the help lines at the end of the answer; it is '
+        'never kept in the log or in the page address. The conversation goes on as for any question, and this tab keeps it like any other answer, '
+        'and a follow-up sends it to the guide as it sends any earlier answer. '
+        'If you keep every answer on this device, your device answers it, the help lines at the end, and sends nothing; if the guide cannot answer, '
+        'your device’s answer stands in, the help lines at the end. Going Back or '
+        'Forward, reloading the page, or opening a link someone shared never sends a question by itself: the conversation this tab keeps is shown again, '
+        'or an answer already given in this visit, or your device answers and offers the full answer on a press.'), ident='sent')
     device = C.band('Answer on this device', prose(
         'To keep your questions to yourself, keep every answer on this device. Questions are then matched in your browser to the verses and the advice '
         'written in advance, and never leave it. The setting is remembered in this browser only.')
@@ -221,8 +239,9 @@ def disclaimer(site):
         ('', 'Ask', 'Say what weighs on you in your own words'),
         ('about/privacy/', 'Privacy', 'What this site keeps, and where'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'How far each line can be trusted')])
-    return page(site, path=path, title='Disclaimer | Wisdom Library',
-                description='How a Wisdom Library answer is written: verses from the library’s checked texts, with counsel written by an AI guide; what it is not, what is sent, and how to keep answers on this device.',
+    return page(site, path=path, title='Disclaimer | Vivek Sarita',
+                description=['How a Vivek Sarita answer is written: verses from the library’s checked texts, with counsel written by an AI guide; what it is not, what is sent, and how to keep answers on this device.',
+                             'How an answer is written from checked verses by an AI guide, what is sent, and how to keep every answer on this device.'],
                 body=cover + written + nots + sent + device + nxt, styles=('cover', 'shelf'))
 
 
@@ -251,7 +270,9 @@ def editorial(site):
         ident='chosen', cls='band-raised')
     copied = C.band('How texts are copied', prose(
         'A text from an online edition is copied by script, and the page revisions we copied are recorded, so anyone can see the text as we found it. '
-        'A text from a scanned print is read from the page twice, separately. Where the two reads differ, the verse keeps a lower status until another print settles it. No verse is typed from memory.',
+        'A text from a scanned print is read from the page twice, separately. Where the two reads differ, the verse keeps a lower status until another print settles it. No verse is typed from memory. '
+        'Where a verse’s check note names a print on the Internet Archive and the leaf it was read from, the verse links to that leaf '
+        '("See the printed page"), so you can compare our text with the page.',
         'An AI model’s reading of a word, a meaning or a match is treated as a lead and never as a fact. It counts only once an edition or a '
         'print shows it.'), ident='copied')
     statuses = ''.join(f'<div><dt>{E(C.STATUS[key])}</dt><dd>{E(text)}</dd></div>' for key, text in MEANS)
@@ -294,8 +315,8 @@ def editorial(site):
         ('about/corrections/', 'Corrections', 'How a mistake is put right and recorded'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'The count of each status, text by text'),
         ('about/sources/', 'Sources', 'The editions behind each text')])
-    return page(site, path=path, title='Editorial standards | Wisdom Library',
-                description='How the Wisdom Library’s editors choose openly licensed texts, copy and check them, write plain meanings, choose lines for guidance and handle hard verses.',
+    return page(site, path=path, title='Editorial standards | Vivek Sarita',
+                description='How Vivek Sarita’s editors choose openly licensed texts, copy and check them, write plain meanings, choose lines for guidance and handle hard verses.',
                 body=cover + who + chosen + copied + checked + meant + curated + hard + nxt, styles=('cover', 'life', 'shelf'))
 
 
@@ -335,8 +356,8 @@ def corrections(site):
         ('about/editorial-standards/', 'Editorial standards', 'How texts are chosen, checked and given meanings'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each status means, with the counts'),
         ('about/sources/', 'Sources', 'The editions behind each text')])
-    return page(site, path=path, title='Corrections | Wisdom Library',
-                description='How the Wisdom Library corrects a mistake in a verse, a number or a meaning: the evidence a change needs, and where every correction is recorded.',
+    return page(site, path=path, title='Corrections | Vivek Sarita',
+                description='How Vivek Sarita corrects a mistake in a verse, a number or a meaning: the evidence a change needs, and where every correction is recorded.',
                 body=cover + what + found + made + kept + nxt, styles=('cover', 'life'))
 
 
@@ -350,22 +371,53 @@ def privacy(site):
         f'{site.link(depth, "about/disclaimer/#sent", "Disclaimer")} says exactly what is sent and to whom, how long Anthropic and our own log keep it, and how to keep '
         'every answer on this device instead.</dd></div>'
         '<div><dt>Your question</dt><dd>On this device, it is matched to verses inside your browser. Either way, it is kept in the part of the address after the # sign, '
-        'which browsers do not send to any server, so a page with an answer can be bookmarked. Because the question is part of the address, a link you copy from an answer carries the question with it: copy a verse with “Copy as a quote” instead if you want to share only the verse. Only the last question is kept.</dd></div>'
+        'which browsers do not send to any server, so a page with an answer can be bookmarked. Because the question is part of the address, a link you copy from an answer carries the question with it: copy a verse with “Copy as a quote” instead if you want to share only the verse.</dd></div>'
+        '<div id="conversation"><dt>Your conversation</dt><dd>This tab keeps the conversation, your questions and the answers as they were shown, until you close the tab or '
+        'start a new conversation, so Back, Forward and a reload show it again; no other tab or visit can read it. A follow-up sends the earlier questions and '
+        f'shortened answers to the AI guide and its model provider, Anthropic ({site.link(depth, "about/disclaimer/#sent", "what is sent")}). Our log of questions '
+        'keeps only the question being answered, with email addresses and long numbers blanked out. A question about harming yourself or being hurt is never kept in the tab.</dd></div>'
         '<div><dt>Your search</dt><dd>The same: worked out in your browser, kept after the # sign.</dd></div>'
         '<div><dt>Theme and reading choices</dt><dd>Light or dark, the reader’s text size, whether it shows the original, English or both, and how your questions are answered, are remembered on this device only.</dd></div>'
         '<div><dt>Saved lines</dt><dd>When you press Save under a verse, its address is stored in this browser so the Saved lines page can list it. '
         'It stays on this device; remove one line or all of them on that page.</dd></div>'
         '<div><dt>Your place in a text</dt><dd>The reader notes the chapter and verse you last read, on this device only, so the shelf of texts can offer '
         '“Continue reading”. Only the last place is kept.</dd></div>'
-        '<div><dt>Accounts, cookies, analytics</dt><dd>None. There is nothing to sign in to, no cookie is set and no visit is counted.</dd></div>'
+        '<div><dt>Reading plans and paths</dt><dd>When you start a reading plan or a reading path, this browser stores which one and the days you marked read, on this device only. '
+        'Following a plan day’s link also notes that day for the open tab, so the chapter can offer to mark it; the note goes when the tab closes. '
+        '“Start over” on the plan’s or path’s page clears it.</dd></div>'
+        # Send on WhatsApp (web/js/site.js): a link to WhatsApp's own message address; the site sends nothing.
+        '<div id="whatsapp"><dt>Send on WhatsApp</dt><dd>“Send on WhatsApp” under a verse marked fine to forward opens WhatsApp with the verse, its meaning and a link back to it '
+        'already written. This site sends nothing: you choose the person in WhatsApp and press send there, and WhatsApp handles the message as it handles any other.</dd></div>'
+        # A daily reminder (web/js/ics.js, site.js): a calendar file made in the browser; the site sends and keeps nothing.
+        '<div id="reminder"><dt>Daily reminder</dt><dd>“Add a daily reminder” at the foot of each page makes a calendar file on your device, '
+        'with the time you pick and a link to today’s verse. Nothing is sent and nothing is stored: your calendar keeps the event once you open the file, '
+        'and you change or delete it there.</dd></div>'
+        # Voice typing and Listen: two rows of their own (web/js/voice.js, web/js/listen.js). The browser, not the site, talks to a speech service.
+        '<div id="voice"><dt>Voice typing</dt><dd>The microphone in the question box uses your browser’s own speech recognition. While it listens, your browser sends what you say '
+        'to the speech service of the company that makes it (Google in Chrome, Apple in Safari, Microsoft in Edge), which turns it into text and puts it in the box; '
+        'the first press says so before the microphone opens. This site never receives the sound and stores none of it. The words stay in the box until you press Enter, '
+        'and then they are a question like any typed one. Only the language you chose, and that you have seen that first line, are remembered on this device.</dd></div>'
+        '<div id="listen"><dt>Listen</dt><dd>“Listen” under a verse reads its English meaning aloud with the most natural voice your browser offers. '
+        'For a Bhagavad Gita verse it first plays a recording of the verse recited. The meaning is a recording too, made with a computer voice and served from audio.viveksarita.com, '
+        'our own address for sound; where a meaning has no recording yet, your browser reads it instead. A voice kept on the device sends nothing anywhere. '
+        'Where the most natural voice is an online one (the Google voices in Chrome, the Natural voices in Edge), the browser sends the words of the verse to that voice’s maker to be spoken; '
+        'the verse is public text and says nothing about you. '
+        '“Listen to the chapter” plays a chapter’s verses one after another in the same way. “Listen to the answer” reads an answer’s own words with a voice kept on your device only, '
+        'because an answer comes from your own question: those words are never sent anywhere, and on a device with no such voice the button does not appear.</dd></div>'
+        '<div><dt>Accounts and cookies</dt><dd>None. There is nothing to sign in to and no cookie is set.</dd></div>'
+        '<div><dt>Visit counts</dt><dd>Cloudflare Web Analytics counts visits to each page, so we can see which pages help. Its small script comes '
+        'from Cloudflare, the company that serves this site. Cloudflare says it sets no cookie, does not fingerprint you and does not track you '
+        'across sites. Your browser sends it the page address (without anything after ? or #), the page that linked here, how long the page took '
+        'to load and, as with any request, your browser and device type and the country your connection comes from.</dd></div>'
         '<div><dt>Fonts and pictures</dt><dd>Every file a page uses, its typefaces and pictures included, comes from this site. '
-        'No page asks another company’s server for anything.</dd></div></dl>'), ident='keeps')
+        'The visit counter above is the one thing a page asks another server for.</dd></div></dl>'), ident='keeps')
     nxt = C.where_next(site, depth, [
         ('about/', 'About', 'What this guide is'),
         ('', 'Ask', 'Say what weighs on you in your own words'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'How far each line can be trusted')])
-    return page(site, path=path, title='Privacy | Wisdom Library',
-                description='What the Wisdom Library keeps: your search stays in your browser, a question you ask goes to the AI guide that writes the answer, and there are no accounts, cookies or analytics.',
+    return page(site, path=path, title='Privacy | Vivek Sarita',
+                description=['What Vivek Sarita keeps: your search stays in your browser, a question you ask goes to the AI guide that writes the answer, and there are no accounts or cookies; visits are counted without either.',
+                             'What the site keeps: search stays in your browser, a question goes to the AI guide, and there are no accounts or cookies.'],
                 body=cover + body + nxt, styles=('cover', 'life'))
 
 
@@ -389,7 +441,7 @@ def search(site):
         ('topics/', 'Topics A to Z', 'Browse every topic'),
         ('scriptures/', 'Scriptures', f'Browse the {texts.count_word()} texts'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
-    return page(site, path=path, title='Search the Wisdom Library | Wisdom Library',
+    return page(site, path=path, title='Search Vivek Sarita | Vivek Sarita',
                 description=f'Search {site.lib.meta["nodes"]["verse"]:,} verses by word, Sanskrit word, topic or reference, and jump straight to a verse such as Gita 2.47.',
                 body=cover + body + nxt, styles=('cover', 'verse', 'search'), scripts=('search',), ask=False, search=False, listed=False)
 
@@ -413,5 +465,5 @@ def missing(site):
         ('', 'Ask', 'Say what weighs on you in your own words'),
         ('search/', 'Search', 'Find a word or a verse number'),
         ('topics/', 'Topics A to Z', 'Browse every topic')])
-    return page(site, path='', title='Page not found | Wisdom Library', description='There is no page at this address. Ask a question, search, or browse the topics.',
+    return page(site, path='', title='Page not found | Vivek Sarita', description='There is no page at this address. Ask a question, search, or browse the topics.',
                 body=body + nxt, styles=('cover',), listed=False)

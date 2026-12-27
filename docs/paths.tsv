@@ -1,0 +1,84 @@
+# Reading paths: a theme a day at a time, one verse and one step a day (tools/sitegen/paths.py builds the pages).
+# The plans section lists them beside the whole-text plans (docs/plans.tsv), and the home page lists them under Read today.
+# path: the path's address (scriptures/plans/<path>/) and its key in the reader's browser storage; never rename one.
+#   It may not be the id of a plan in docs/plans.tsv: plans and paths share the address and the storage.
+# day: "name" for the path's name (10 to 48 characters), "about" for its one line in our own words (40 to 150 characters,
+#   no day count: the build counts the days), then 1, 2, 3 ... in order. A path has 7 or 21 days.
+# verse: a day's verse, as the library cites it (Gita 2.47). It must exist, be fit for guidance, wear no caution label,
+#   be checked against a second source or a print, and belong to a text this build shows; the build stops otherwise.
+# step: the situation or topic (docs/counsel.tsv) whose last sentence, "A step to take", is the day's step. The verse
+#   must be one of that item's own lines, so the step always stands on its verse. No path repeats a verse or a step.
+#   No new advice is written here: every step is the counsel's own words.
+# words: on a "name" or "about" row, the name or the line (those rows leave verse and step empty, so they end in two
+#   tabs); on a day, an optional sentence that leads into the verse (20 to 160 characters), else empty.
+#   Plain US English, no dash glyphs, no "not X but Y".
+# First paths: Rajesh Namase, 2026-12-06 ("Proceed as you said"): five 7-day paths and one of 21 days through the Gita.
+path	day	words	verse	step
+anger	name	When anger flares		
+anger	about	Catch anger early: where it starts, what it costs, and how to meet a hard word without making it worse.		
+anger	1		Gita 2.62	k:krodha
+anger	2		Gita 2.63	s:1:a-hot-temper
+anger	3		Vidura 5.34.73	s:2:the-hardest-restraint-is-the-tongue
+anger	4		Vidura 5.36.5	s:1:someone-abuses-you-do-not-abuse-back
+anger	5		Vidura 5.36.66	s:1:before-posting-in-anger-say-it-of-yourself
+anger	6		Dasbodh 12.10.7	k:daya
+anger	7		Gita 2.56	s:1:staying-calm-under-provocation
+worry-and-fear	name	Worry and fear		
+worry-and-fear	about	For a mind that keeps running ahead: name the fear, come back to today, and take one small step anyway.		
+worry-and-fear	1		Vidura 5.36.50	k:bhaya
+worry-and-fear	2		Uddhava 11.21.18	s:L4:brooding-the-mind-keeps-going-back-to-it
+worry-and-fear	3		Chanakya 13.2	s:10:this-too-will-pass
+worry-and-fear	4		Chanakya 13.5	s:L2:fear-that-comes-from-clinging
+worry-and-fear	5		Vidura 5.33.88	s:L26:everything-is-going-wrong-at-once
+worry-and-fear	6		Vidura 5.36.41	s:L26:the-load-feels-too-heavy-to-carry
+worry-and-fear	7		Gita 2.40	s:L2:afraid-to-start-in-case-i-fail
+grief	name	Through grief		
+grief	about	Gentle days after a loss, with one verse and one small act for each. Nothing here asks you to stop missing anyone.		
+grief	1		Chanakya 3.1	s:L3:everything-passes
+grief	2		Chanakya 1.12	s:L3:grieving-someone-i-lost
+grief	3		Chanakya 10.15	k:shoka
+grief	4		Gita 2.14	s:10:this-too-will-pass
+grief	5		Vidura 5.39.44	s:L26:the-load-feels-too-heavy-to-carry
+grief	6		Brihadaranyaka Upanishad 1.3.28	s:L11:afraid-of-death
+grief	7		Isha Upanishad 2	s:L11:living-fully-while-there-is-time
+after-losing-a-job	name	Starting over after losing a job		
+after-losing-a-job	about	For the weeks after a lost job: steady the mind, count what you still have, and get back to work on the next one.		
+after-losing-a-job	1		Vidura 5.33.23	s:L3:lost-money-a-job-or-a-home
+after-losing-a-job	2		Vidura 5.39.44	s:L2:losing-heart-after-setbacks
+after-losing-a-job	3		Gita 6.5	s:L6:doubting-myself
+after-losing-a-job	4		Vidura 5.37.37	s:L10:worried-about-money
+after-losing-a-job	5		Vidura 5.36.41	s:L26:the-load-feels-too-heavy-to-carry
+after-losing-a-job	6		Aitareya Brahmana 7.15, verse 3	k:udyama
+after-losing-a-job	7		Krishna Niti 5.91.6	s:L2:failed-despite-trying-my-best
+family-quarrel	name	A quarrel in the family		
+family-quarrel	about	For a rift at home: let the small things go, drop the score, and be the first to reach out.		
+family-quarrel	1		Vidura 5.33.90	s:7:a-quarrel-over-a-trifle
+family-quarrel	2		Uddhava 11.8.44	s:L9:let-down-by-family
+family-quarrel	3		Krishna Niti 5.93.28	s:8:no-one-wins-a-fight-between-neighbors
+family-quarrel	4		Gita 17.15	k:vak
+family-quarrel	5		Gita 6.32	k:daya
+family-quarrel	6		Vidura 5.39.22	s:L9:friction-with-in-laws
+family-quarrel	7		Atharvaveda 3.30.3	s:L9:a-rift-with-a-brother-or-sister
+gita-core	name	The heart of the Gita		
+gita-core	about	Core lines of the Gita in their order, from a mind too confused to act to steady, kind work, each with one step to take.		
+gita-core	1		Gita 2.7	s:L1:so-confused-i-cannot-see-what-is-right
+gita-core	2		Gita 2.14	k:dhairya
+gita-core	3		Gita 2.20	s:L15:atman
+gita-core	4		Gita 2.47	k:karma
+gita-core	5		Gita 2.48	k:samatva
+gita-core	6		Gita 2.50	s:L5:doing-the-job-well
+gita-core	7		Gita 2.56	k:sthitaprajna
+gita-core	8		Gita 2.58	s:L12:the-senses-running-the-show
+gita-core	9		Gita 2.62	s:L4:brooding-the-mind-keeps-going-back-to-it
+gita-core	10		Gita 2.63	k:krodha
+gita-core	11		Gita 2.70	s:L7:peace-from-wanting-less
+gita-core	12		Gita 3.8	s:L5:steady-work-day-after-day
+gita-core	13		Gita 3.21	k:netritva
+gita-core	14		Gita 6.5	k:atmoddhara
+gita-core	15		Gita 6.17	s:L5:burnt-out
+gita-core	16		Gita 6.32	s:6:would-you-accept-it-yourself
+gita-core	17		Gita 6.35	s:L4:my-mind-will-not-settle
+gita-core	18		Gita 6.40	s:L13:too-late-to-change
+gita-core	19		Gita 12.13	k:kshama
+gita-core	20		Gita 17.15	k:vak
+gita-core	21		Gita 17.20	k:dana

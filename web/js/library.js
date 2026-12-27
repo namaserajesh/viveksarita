@@ -475,7 +475,7 @@ async function panel(i, from) {
       wordsBox.prepend(el('p', { class: 'lib-en', text: w.en }),
         el('p', { class: 'lib-sa', lang }, ...w.sa.split('\n').map((line) => el('span', { class: 'sa-line', text: line }))));
     } catch (err) {
-      console.error('Wisdom Library: the verse did not load', err);
+      console.error('Vivek Sarita: the verse did not load', err);
       wordsBox.prepend(el('p', { class: 'lib-small', text: 'The verse’s words did not load. Its chapter has them.' }));
     }
   }
@@ -575,9 +575,12 @@ function fromHash() {
 
 async function start() {
   try { g = await loadGraph(); } catch (err) {
-    console.error('Wisdom Library: the graph did not load', err);
-    status.textContent = 'The library did not load. Check your connection, then reload this page.';
+    console.error('Vivek Sarita: the graph did not load', err);
+    const reload = el('button', { class: 'btn-text', type: 'button', text: 'Reload' });
+    reload.addEventListener('click', () => location.reload());
+    status.replaceChildren('The library did not load. Check your connection, then ', reload, '.');
     status.classList.add('is-error');
+    document.querySelector('main')?.classList.add('lib-failed');
     return;
   }
   sx = new Float32Array(g.n); sy = new Float32Array(g.n); sd = new Float32Array(g.n); ss = new Float32Array(g.n);

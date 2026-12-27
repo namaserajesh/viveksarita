@@ -1,0 +1,713 @@
+# A one-line topic for each verse, so a chapter can be skimmed (Rajesh Namase, 2026-12-02; idea seen on heritage.iitk.ac.in,
+# where each verse card carries a short description). The site shows it in the verse's heading, after the number, and in
+# the chapter's Go to verse list. Written by hand from OUR English meaning of the verse (the EN (ours) line), never from
+# a published translation or commentary, and adding no doctrine the meaning does not state. 3 to 9 words, sentence case
+# (a later capital only where the meaning writes it so), no full stop, quotation mark, apostrophe, question or
+# exclamation mark, no dash. A hard verse gets a neutral headline that describes it and never prescribes it.
+# status: draft (shown only by build_site.py --preview) or approved (every build). A text with one headline needs one on
+# every verse; tools/sitegen/model.py (Library._load_headlines) refuses the build otherwise. Pilot: the Bhagavad Gita,
+# drafted 2026-12-02; reviewed line by line against the meanings (a second reader, Codex, then us: 168 rows reworded,
+# speakers named Krishna and Arjuna, never by epithet) and approved (Rajesh Namase, 2026-12-02: "Review yourself or review
+# by Codex and proceed yourself").
+id	headline	status
+v:Gita 1.1	Dhritarashtra asks Sanjaya what the armies did	approved
+v:Gita 1.2	Seeing the Pandava army, Duryodhana approaches his teacher	approved
+v:Gita 1.3	An army arranged by the son of Drupada	approved
+v:Gita 1.4	Heroes equal to Bhima and Arjuna in battle	approved
+v:Gita 1.5	The list of warriors continues	approved
+v:Gita 1.6	The son of Subhadra and sons of Draupadi	approved
+v:Gita 1.7	Now hear the leaders of my own army	approved
+v:Gita 1.8	Bhishma, Karna, Kripa and other champions	approved
+v:Gita 1.9	Many heroes ready to die for my sake	approved
+v:Gita 1.10	Our army and theirs: a line read two ways	approved
+v:Gita 1.11	Everyone is ordered to guard Bhishma	approved
+v:Gita 1.12	Bhishma roars like a lion and blows his conch	approved
+v:Gita 1.13	Conchs and drums sound all at once	approved
+v:Gita 1.14	Krishna and Arjuna blow their divine conchs	approved
+v:Gita 1.15	Panchajanya, Devadatta and Paundra are sounded	approved
+v:Gita 1.16	Yudhishthira, Nakula and Sahadeva sound their conchs	approved
+v:Gita 1.17	Sanjaya lists more who sounded conchs	approved
+v:Gita 1.18	The listed warriors each blow a conch	approved
+v:Gita 1.19	The uproar shakes the sons of Dhritarashtra	approved
+v:Gita 1.20	Arjuna raises his bow before battle begins	approved
+v:Gita 1.21	Arjuna asks for his chariot between the armies	approved
+v:Gita 1.22	To see whom I must fight	approved
+v:Gita 1.23	I want to see who has come to fight	approved
+v:Gita 1.24	The chariot is set between the two armies	approved
+v:Gita 1.25	Arjuna is told to see the gathered Kurus	approved
+v:Gita 1.26	Arjuna sees elders, teachers, relatives and friends	approved
+v:Gita 1.27	Relatives and friends stand on both sides	approved
+v:Gita 1.28	Pity overwhelms Arjuna at the sight of his people	approved
+v:Gita 1.29	His limbs fail and his body trembles	approved
+v:Gita 1.30	The bow slips and the mind reels	approved
+v:Gita 1.31	Arjuna sees no good in killing his relatives	approved
+v:Gita 1.32	No wish for victory, kingdom or pleasure	approved
+v:Gita 1.33	The people we wanted a kingdom for stand here	approved
+v:Gita 1.34	Teachers, fathers, sons and other relatives	approved
+v:Gita 1.35	Arjuna rejects killing even to rule three worlds	approved
+v:Gita 1.36	Arjuna says killing them would bring only sin	approved
+v:Gita 1.37	Arjuna doubts happiness after killing his relatives	approved
+v:Gita 1.38	Greed blinds them to the wrong of it	approved
+v:Gita 1.39	Arjuna urges turning away from destroying the family	approved
+v:Gita 1.40	Family ruin said to bring lawlessness	approved
+v:Gita 1.41	The claim that lawlessness corrupts women and mixes classes	approved
+v:Gita 1.42	The claim that mixing classes leads to hell	approved
+v:Gita 1.43	The fear that caste duties are uprooted	approved
+v:Gita 1.44	A reported belief about ruined families and hell	approved
+v:Gita 1.45	Arjuna calls killing his own people a sin	approved
+v:Gita 1.46	Arjuna would rather die unarmed than fight	approved
+v:Gita 1.47	Arjuna casts aside his bow and sits in grief	approved
+v:Gita 2.1	Krishna speaks to Arjuna in his despair	approved
+v:Gita 2.2	Krishna questions Arjuna about weakness in danger	approved
+v:Gita 2.3	Arjuna is urged to shake off weakness	approved
+v:Gita 2.4	Arjuna cannot bring himself to fight Bhishma and Drona	approved
+v:Gita 2.5	Arjuna prefers begging to killing his respected elders	approved
+v:Gita 2.6	We do not know which outcome is better	approved
+v:Gita 2.7	Confused about right, he asks to be taught	approved
+v:Gita 2.8	No kingdom could drive away this grief	approved
+v:Gita 2.9	Arjuna says he will not fight	approved
+v:Gita 2.10	Krishna, as if smiling, begins to speak	approved
+v:Gita 2.11	The learned grieve for no one	approved
+v:Gita 2.12	We always were and always will be	approved
+v:Gita 2.13	As the body ages, the self passes on	approved
+v:Gita 2.14	Pleasure and pain come and go: endure them	approved
+v:Gita 2.15	Undisturbed by pain or pleasure, fit for immortality	approved
+v:Gita 2.16	The unreal never is, the real never ceases	approved
+v:Gita 2.17	What is present everywhere cannot be destroyed	approved
+v:Gita 2.18	Krishna urges battle, saying bodies end but selves endure	approved
+v:Gita 2.19	The self neither kills nor is killed	approved
+v:Gita 2.20	Never born, never dying, the self endures	approved
+v:Gita 2.21	A question about killing and the undying self	approved
+v:Gita 2.22	Like worn clothes, worn bodies are cast off	approved
+v:Gita 2.23	The self cannot be cut, burned, wet or dried	approved
+v:Gita 2.24	Eternal, everywhere, stable and unmoving	approved
+v:Gita 2.25	The unchanging self is no cause for grief	approved
+v:Gita 2.26	Even if born and dying again, no grief	approved
+v:Gita 2.27	What is born must die, so do not grieve	approved
+v:Gita 2.28	Beings appear between an unseen beginning and end	approved
+v:Gita 2.29	The self inspires wonder, yet remains unknown	approved
+v:Gita 2.30	The self in every body can never be slain	approved
+v:Gita 2.31	Warrior duty cited as a reason to fight	approved
+v:Gita 2.32	Such a war described as a door to heaven	approved
+v:Gita 2.33	Refusing to fight is said to bring sin	approved
+v:Gita 2.34	Disgrace held to be worse than death	approved
+v:Gita 2.35	Warriors would think he withdrew out of fear	approved
+v:Gita 2.36	Enemies would mock his strength	approved
+v:Gita 2.37	Krishna promises heaven in death or earth in victory	approved
+v:Gita 2.38	Krishna describes fighting without sin through an even mind	approved
+v:Gita 2.39	Understanding that frees one from the bonds of action	approved
+v:Gita 2.40	No effort on this path is ever wasted	approved
+v:Gita 2.41	Firm understanding is focused; uncertain thoughts branch without end	approved
+v:Gita 2.42	A critique of flowery talk about the Vedas	approved
+v:Gita 2.43	Words aimed at heaven, pleasure and power	approved
+v:Gita 2.44	Attachment to pleasure and power prevents a settled understanding	approved
+v:Gita 2.45	Arjuna is urged to give up getting and keeping	approved
+v:Gita 2.46	The Vedas likened to a well in a flood	approved
+v:Gita 2.47	Your right is to work, never its results	approved
+v:Gita 2.48	Evenness in success and failure is yoga	approved
+v:Gita 2.49	Those seeking only results are described as deserving pity	approved
+v:Gita 2.50	Yoga is skill in action	approved
+v:Gita 2.51	The wise give up results and escape rebirth	approved
+v:Gita 2.52	Beyond delusion, indifferent to all you have heard	approved
+v:Gita 2.53	When understanding stands firm, yoga is reached	approved
+v:Gita 2.54	Arjuna asks how a steady person speaks and moves	approved
+v:Gita 2.55	Content in the self, free of every desire	approved
+v:Gita 2.56	Untroubled in sorrow, free of fear and anger	approved
+v:Gita 2.57	Neither rejoicing nor resenting good or bad	approved
+v:Gita 2.58	Draw in the senses like a tortoise	approved
+v:Gita 2.59	The taste for pleasure fades on seeing the Supreme	approved
+v:Gita 2.60	The senses can sweep away even a wise mind	approved
+v:Gita 2.61	Senses controlled, wisdom firmly set	approved
+v:Gita 2.62	Dwelling on objects breeds attachment, desire and anger	approved
+v:Gita 2.63	From anger to delusion to ruin	approved
+v:Gita 2.64	Moving among objects without attraction or aversion	approved
+v:Gita 2.65	In serenity all sorrows end	approved
+v:Gita 2.66	No peace without meditation, no happiness without peace	approved
+v:Gita 2.67	Following wandering senses sweeps wisdom away like a boat	approved
+v:Gita 2.68	Senses held back on every side	approved
+v:Gita 2.69	The sage wakes where others sleep	approved
+v:Gita 2.70	Like the ocean, unmoved as desires flow in	approved
+v:Gita 2.71	Giving up desire and ego brings peace	approved
+v:Gita 2.72	The state of Brahman and its lasting peace	approved
+v:Gita 3.1	Arjuna asks why he is urged to act	approved
+v:Gita 3.2	Mixed words confuse me: tell me one thing	approved
+v:Gita 3.3	Two paths: knowledge for some, action for others	approved
+v:Gita 3.4	Freedom does not come from refraining from action	approved
+v:Gita 3.5	No one can stay without acting even a moment	approved
+v:Gita 3.6	Restraining the body while brooding is hypocrisy	approved
+v:Gita 3.7	Senses reined in, act without attachment	approved
+v:Gita 3.8	Action is better than inaction	approved
+v:Gita 3.9	Work done as sacrifice does not bind	approved
+v:Gita 3.10	Prajapati created beings together with sacrifice	approved
+v:Gita 3.11	Gods and people nourish one another	approved
+v:Gita 3.12	Enjoying the gifts of gods without offering is theft	approved
+v:Gita 3.13	Cooking only for oneself is described as eating sin	approved
+v:Gita 3.14	Food, rain, sacrifice and action form a chain	approved
+v:Gita 3.15	Action arises from Brahman, rooted in the Imperishable	approved
+v:Gita 3.16	Ignoring the cycle is described as living in vain	approved
+v:Gita 3.17	Content in the self, no work remains	approved
+v:Gita 3.18	Such a person depends on no being	approved
+v:Gita 3.19	Work without attachment reaches the Supreme	approved
+v:Gita 3.20	Janaka reached perfection through action	approved
+v:Gita 3.21	Others follow the standard the best person sets	approved
+v:Gita 3.22	With nothing to gain, I still keep acting	approved
+v:Gita 3.23	If I stopped, people would follow my path	approved
+v:Gita 3.24	If I did not act, the worlds would fall	approved
+v:Gita 3.25	The wise act unattached, to hold the world together	approved
+v:Gita 3.26	Do not unsettle those who cling to their work	approved
+v:Gita 3.27	Nature acts through its qualities; ego claims the doing	approved
+v:Gita 3.28	Knowing how the qualities act prevents attachment	approved
+v:Gita 3.29	People confused by the qualities cling to their actions	approved
+v:Gita 3.30	Krishna urges surrendering actions and fighting without distress	approved
+v:Gita 3.31	Following this teaching with faith frees from bondage	approved
+v:Gita 3.32	Those who reject the teaching are called lost	approved
+v:Gita 3.33	Beings follow their nature; suppression achieves little	approved
+v:Gita 3.34	Attraction and aversion are enemies on the road	approved
+v:Gita 3.35	Own duty preferred, even at the cost of death	approved
+v:Gita 3.36	Arjuna asks what drives a person to sin	approved
+v:Gita 3.37	Desire and anger arise from passion as enemies	approved
+v:Gita 3.38	As smoke covers fire, desire covers the world	approved
+v:Gita 3.39	Desire is a fire never satisfied	approved
+v:Gita 3.40	Desire lodges in senses, mind and understanding	approved
+v:Gita 3.41	Control the senses to overcome desire that destroys knowledge	approved
+v:Gita 3.42	Senses, mind, understanding, and the self above all	approved
+v:Gita 3.43	Steady yourself through the self to overcome desire	approved
+v:Gita 4.1	The yoga passed from Vivasvan to Manu to Ikshvaku	approved
+v:Gita 4.2	Handed down by royal sages, then lost	approved
+v:Gita 4.3	This ancient yoga, taught to a friend	approved
+v:Gita 4.4	Arjuna asks how one born later taught first	approved
+v:Gita 4.5	Many births have passed, and I know them all	approved
+v:Gita 4.6	Unborn, yet appearing through my own power	approved
+v:Gita 4.7	The promise to appear when right conduct declines	approved
+v:Gita 4.8	A stated purpose of protecting good and destroying evildoers	approved
+v:Gita 4.9	Knowing this divine birth ends rebirth	approved
+v:Gita 4.10	Purified by knowledge, many reached my state	approved
+v:Gita 4.11	As people approach me, so I receive them	approved
+v:Gita 4.12	Those seeking success worship the gods	approved
+v:Gita 4.13	Origin claimed for the four classes	approved
+v:Gita 4.14	Actions do not stain me	approved
+v:Gita 4.15	Seekers of old acted, so act too	approved
+v:Gita 4.16	Even sages are confused about action	approved
+v:Gita 4.17	The way of action is hard to fathom	approved
+v:Gita 4.18	Inaction in action, action in inaction	approved
+v:Gita 4.19	Actions burned in the fire of knowledge	approved
+v:Gita 4.20	Engaged in action, yet doing nothing at all	approved
+v:Gita 4.21	Free of expectation, he incurs no fault	approved
+v:Gita 4.22	Content with what comes, not bound by acting	approved
+v:Gita 4.23	Action done as sacrifice melts away	approved
+v:Gita 4.24	The offering is Brahman, the fire is Brahman	approved
+v:Gita 4.25	Some offer sacrifice to the gods	approved
+v:Gita 4.26	Senses offered into the fire of restraint	approved
+v:Gita 4.27	Actions of senses and breath offered through self-control	approved
+v:Gita 4.28	Wealth, discipline, yoga and study as offerings	approved
+v:Gita 4.29	Breath control as a kind of sacrifice	approved
+v:Gita 4.30	These practices of sacrifice are said to remove impurities	approved
+v:Gita 4.31	No world promised to one who offers no sacrifice	approved
+v:Gita 4.32	All sacrifices are born of action	approved
+v:Gita 4.33	Knowledge offered in sacrifice is better than material gifts	approved
+v:Gita 4.34	Learn by bowing, asking and serving	approved
+v:Gita 4.35	Seeing every being in yourself and in me	approved
+v:Gita 4.36	The raft of knowledge carries past all wrong	approved
+v:Gita 4.37	The fire of knowledge burns action to ash	approved
+v:Gita 4.38	Nothing purifies like knowledge	approved
+v:Gita 4.39	Faith and restraint lead to knowledge and peace	approved
+v:Gita 4.40	A warning that the faithless doubter perishes	approved
+v:Gita 4.41	Doubt cut by knowledge, action does not bind	approved
+v:Gita 4.42	Cut doubt with the sword of knowledge	approved
+v:Gita 5.1	Arjuna asks which is better: renouncing or acting	approved
+v:Gita 5.2	Both paths lead to good; disciplined action is preferred	approved
+v:Gita 5.3	One who truly lets go neither hates nor craves	approved
+v:Gita 5.4	Two paths are said to give the same results	approved
+v:Gita 5.5	Those who see both paths as one see truly	approved
+v:Gita 5.6	Giving up action is hard without yoga	approved
+v:Gita 5.7	Joined in yoga, not stained even in acting	approved
+v:Gita 5.8	One who knows thinks, I do nothing at all	approved
+v:Gita 5.9	Only the senses move among their objects	approved
+v:Gita 5.10	Unstained by sin, like a lotus leaf by water	approved
+v:Gita 5.11	Yogis work unattached to purify the self	approved
+v:Gita 5.12	Giving up results brings lasting peace	approved
+v:Gita 5.13	At ease in the city of nine gates	approved
+v:Gita 5.14	Their own nature sets action going	approved
+v:Gita 5.15	Ignorance covers knowledge, and creatures are deluded	approved
+v:Gita 5.16	Knowledge of the self lights up the Supreme	approved
+v:Gita 5.17	Fixed on That, they never return	approved
+v:Gita 5.18	The wise see the same in every being	approved
+v:Gita 5.19	Equal minds have conquered birth in this life	approved
+v:Gita 5.20	Unmoved by what is liked or disliked	approved
+v:Gita 5.21	Unattached to outer contacts, happiness never ends	approved
+v:Gita 5.22	Pleasures of contact are sources of pain	approved
+v:Gita 5.23	Withstand the surge of desire and anger	approved
+v:Gita 5.24	Happiness and light within: the peace of Brahman	approved
+v:Gita 5.25	Seers who delight in the welfare of all	approved
+v:Gita 5.26	Free of desire and anger, peace is near	approved
+v:Gita 5.27	Shut out contacts and even out the breath	approved
+v:Gita 5.28	Free of desire, fear and anger, free forever	approved
+v:Gita 5.29	Knowing me as friend of all, one finds peace	approved
+v:Gita 6.1	True letting go means doing duty without expecting results	approved
+v:Gita 6.2	Giving up selfish intent is necessary for yoga	approved
+v:Gita 6.3	Action to climb to yoga, calm once there	approved
+v:Gita 6.4	Clinging to neither objects nor actions	approved
+v:Gita 6.5	Lift yourself by yourself; the self is its friend	approved
+v:Gita 6.6	An unconquered self acts like an enemy	approved
+v:Gita 6.7	Steady through heat and cold, honor and dishonor	approved
+v:Gita 6.8	Earth, stone and gold seen as equal	approved
+v:Gita 6.9	Equal regard for friend, foe and stranger	approved
+v:Gita 6.10	The yogi practices alone in a quiet place	approved
+v:Gita 6.11	A firm seat, neither too high nor too low	approved
+v:Gita 6.12	Seated with the mind focused on one point	approved
+v:Gita 6.13	Body, head and neck erect and still	approved
+v:Gita 6.14	Calm and fearless, the mind intent on me	approved
+v:Gita 6.15	Steady practice leads to peace in me	approved
+v:Gita 6.16	Yoga excludes overeating, fasting, oversleeping and staying awake excessively	approved
+v:Gita 6.17	With balanced habits, yoga destroys sorrow	approved
+v:Gita 6.18	The mind at rest in the self alone	approved
+v:Gita 6.19	A lamp sheltered from the wind does not flicker	approved
+v:Gita 6.20	Seeing the self by the self, one is content	approved
+v:Gita 6.21	A boundless happiness beyond the senses	approved
+v:Gita 6.22	No gain greater, no sorrow that shakes	approved
+v:Gita 6.23	Yoga is release from contact with sorrow	approved
+v:Gita 6.24	Restrain the senses with the mind alone	approved
+v:Gita 6.25	Settling little by little, thinking of nothing	approved
+v:Gita 6.26	Rein in the wandering mind and bring it back	approved
+v:Gita 6.27	Supreme happiness comes to the peaceful mind	approved
+v:Gita 6.28	The boundless happiness of contact with Brahman	approved
+v:Gita 6.29	Seeing the self in every being	approved
+v:Gita 6.30	Seeing me in all, one is never lost	approved
+v:Gita 6.31	Worshiping me in all beings, one abides in me	approved
+v:Gita 6.32	Seeing pleasure and pain in all as in yourself	approved
+v:Gita 6.33	Arjuna questions steady practice with a restless mind	approved
+v:Gita 6.34	The mind is hard to hold, like wind	approved
+v:Gita 6.35	Practice and detachment help bring the mind under control	approved
+v:Gita 6.36	Without self-control, yoga is hard to attain	approved
+v:Gita 6.37	Arjuna asks about the seeker who falls short	approved
+v:Gita 6.38	Arjuna fears the failed seeker may be lost	approved
+v:Gita 6.39	Only you can remove this doubt	approved
+v:Gita 6.40	Whoever does good never meets a bad end	approved
+v:Gita 6.41	The fallen seeker is reborn among the pure	approved
+v:Gita 6.42	Or born in a family of wise yogis	approved
+v:Gita 6.43	The earlier understanding returns, and striving resumes	approved
+v:Gita 6.44	Earlier practice carries one forward on its own	approved
+v:Gita 6.45	Perfected through many births, the yogi reaches the goal	approved
+v:Gita 6.46	Greater than ascetics and scholars: be a yogi	approved
+v:Gita 6.47	The yogi absorbed in me is the most disciplined	approved
+v:Gita 7.1	How to know me fully and without doubt	approved
+v:Gita 7.2	Knowledge in full, with its realization	approved
+v:Gita 7.3	Among thousands, hardly one knows me truly	approved
+v:Gita 7.4	The eight parts of my nature	approved
+v:Gita 7.5	A higher nature that upholds the world	approved
+v:Gita 7.6	Source and dissolution of the whole world	approved
+v:Gita 7.7	All threaded on me like gems on a cord	approved
+v:Gita 7.8	Taste in water, light in moon and sun	approved
+v:Gita 7.9	Fragrance in earth, life in all beings	approved
+v:Gita 7.10	Timeless seed of every being	approved
+v:Gita 7.11	Strength without desire, and desire consistent with right conduct	approved
+v:Gita 7.12	Goodness, passion and darkness all come from me	approved
+v:Gita 7.13	Three qualities of the world hide recognition of me	approved
+v:Gita 7.14	Krishna describes a barrier overcome by taking refuge	approved
+v:Gita 7.15	A verse that calls some people lowest of men	approved
+v:Gita 7.16	Four kinds of people who worship me	approved
+v:Gita 7.17	The person of knowledge is dear to me	approved
+v:Gita 7.18	All are noble; the knower is my very self	approved
+v:Gita 7.19	After many births, one knows Krishna is all	approved
+v:Gita 7.20	Some turn to other gods, driven by desire	approved
+v:Gita 7.21	Whatever form is worshiped, the faith is made firm	approved
+v:Gita 7.22	Desires gained through another form, granted by me	approved
+v:Gita 7.23	Such worship is said to bring limited results	approved
+v:Gita 7.24	The unwise misunderstand my form and higher nature	approved
+v:Gita 7.25	Hidden from a world that fails to recognize me	approved
+v:Gita 7.26	Knowing all beings, yet known by none	approved
+v:Gita 7.27	Desire and aversion delude beings from birth	approved
+v:Gita 7.28	Freed from the opposites, the virtuous worship firmly	approved
+v:Gita 7.29	Striving for freedom from old age and death	approved
+v:Gita 7.30	Knowing me in all aspects even at death	approved
+v:Gita 8.1	Arjuna asks what Brahman and action are	approved
+v:Gita 8.2	How the self-controlled know you at death	approved
+v:Gita 8.3	Brahman, the inner self and action defined	approved
+v:Gita 8.4	Perishable being, the Person, and the lord within	approved
+v:Gita 8.5	Remembering me at death, one comes to me	approved
+v:Gita 8.6	What one remembers at the end, one becomes	approved
+v:Gita 8.7	Krishna calls for constant remembrance while fighting	approved
+v:Gita 8.8	A disciplined mind reaches the supreme Person	approved
+v:Gita 8.9	Meditate on the ancient seer beyond darkness	approved
+v:Gita 8.10	Breath between the brows at the hour of death	approved
+v:Gita 8.11	A promised account of the state beyond decay	approved
+v:Gita 8.12	Closing the gates of the body	approved
+v:Gita 8.13	Uttering Om and remembering me at departure	approved
+v:Gita 8.14	Easily reached by one who always remembers me	approved
+v:Gita 8.15	Great souls are not born into sorrow again	approved
+v:Gita 8.16	All worlds return, except for one who reaches me	approved
+v:Gita 8.17	A day of Brahma lasts a thousand ages	approved
+v:Gita 8.18	By day all comes forth, by night dissolves	approved
+v:Gita 8.19	Beings arise and dissolve again and again	approved
+v:Gita 8.20	An eternal unmanifest beyond the unmanifest	approved
+v:Gita 8.21	The Imperishable, the supreme abode of no return	approved
+v:Gita 8.22	The supreme Person reached by single-minded devotion	approved
+v:Gita 8.23	Times of departure with and without return	approved
+v:Gita 8.24	The bright path of fire, light and day	approved
+v:Gita 8.25	The dark path of smoke and night	approved
+v:Gita 8.26	Two eternal paths, the bright and the dark	approved
+v:Gita 8.27	Knowing the two paths, be steadfast in yoga	approved
+v:Gita 8.28	Beyond the merit of rites and study	approved
+v:Gita 9.1	Secret knowledge shared with one who does not criticize	approved
+v:Gita 9.2	King of sciences, easy to practice	approved
+v:Gita 9.3	Lack of faith said to bring death and rebirth	approved
+v:Gita 9.4	All beings rest in me, not I in them	approved
+v:Gita 9.5	Sustaining beings without dwelling in them	approved
+v:Gita 9.6	Like wind resting in space, beings rest in me	approved
+v:Gita 9.7	When a cycle ends, beings pass into my nature	approved
+v:Gita 9.8	Sending forth beings again and again	approved
+v:Gita 9.9	Sitting indifferent, I am not bound by actions	approved
+v:Gita 9.10	Under my watch, nature gives birth to all	approved
+v:Gita 9.11	Krishna describes being overlooked while in human form	approved
+v:Gita 9.12	Those said to cling to a demonic nature	approved
+v:Gita 9.13	Great souls worship me as the source of beings	approved
+v:Gita 9.14	Always singing praise, firm in their vows	approved
+v:Gita 9.15	Worship through the sacrifice of knowledge	approved
+v:Gita 9.16	I am the ritual, the offering and the fire	approved
+v:Gita 9.17	Father, mother and sustainer of this world	approved
+v:Gita 9.18	Goal, refuge, friend and imperishable seed	approved
+v:Gita 9.19	Deathlessness and death, what is and what is not	approved
+v:Gita 9.20	Seekers of heaven enjoy divine pleasures	approved
+v:Gita 9.21	Merit spent, they return to the mortal world	approved
+v:Gita 9.22	Bringing what they lack, keeping what they have	approved
+v:Gita 9.23	Worship of other gods said to reach me improperly	approved
+v:Gita 9.24	Those who do not know me said to fall	approved
+v:Gita 9.25	Each worshiper reaches what he worships	approved
+v:Gita 9.26	A leaf, a flower, a fruit or water	approved
+v:Gita 9.27	Make all you do an offering to me	approved
+v:Gita 9.28	Freedom from the bonds of good and bad results	approved
+v:Gita 9.29	I hate none and favor none	approved
+v:Gita 9.30	Even wrongdoers with undivided devotion are called good	approved
+v:Gita 9.31	My devotee never perishes	approved
+v:Gita 9.32	A verse on social groups reaching the highest goal	approved
+v:Gita 9.33	A call for worship in a brief, joyless world	approved
+v:Gita 9.34	Keep your mind on me and come to me	approved
+v:Gita 10.1	Hear once more my supreme word	approved
+v:Gita 10.2	Neither gods nor seers know my origin	approved
+v:Gita 10.3	Knowing me as unborn frees one from delusion	approved
+v:Gita 10.4	Understanding, truth and calm; pleasure and pain	approved
+v:Gita 10.5	All states of beings arise from me alone	approved
+v:Gita 10.6	The great sages and Manus born from my mind	approved
+v:Gita 10.7	Knowing this glory unites one with me	approved
+v:Gita 10.8	I am the source of everything	approved
+v:Gita 10.9	Speaking of me to one another, they rejoice	approved
+v:Gita 10.10	I grant the yoga of understanding to the devoted	approved
+v:Gita 10.11	The lamp of knowledge destroys the darkness	approved
+v:Gita 10.12	Arjuna praises him as the highest Brahman	approved
+v:Gita 10.13	Narada, Asita, Devala and Vyasa say so too	approved
+v:Gita 10.14	I take as true all that you tell me	approved
+v:Gita 10.15	You alone know yourself through yourself	approved
+v:Gita 10.16	Describe in full your divine glories	approved
+v:Gita 10.17	Asking in what forms to think of him	approved
+v:Gita 10.18	I never tire of hearing your words	approved
+v:Gita 10.19	Only the chief glories, for there is no end	approved
+v:Gita 10.20	The Self in the heart of every creature	approved
+v:Gita 10.21	Vishnu among the Adityas, the moon among stars	approved
+v:Gita 10.22	Among the senses, the mind; in beings, consciousness	approved
+v:Gita 10.23	Shankara among the Rudras, Meru among peaks	approved
+v:Gita 10.24	Among waters I am the ocean	approved
+v:Gita 10.25	Among sacrifices, the silent repetition	approved
+v:Gita 10.26	Krishna names a tree and several honored figures	approved
+v:Gita 10.27	Among men, the king	approved
+v:Gita 10.28	Krishna names the god of love and a serpent	approved
+v:Gita 10.29	Among those who keep order, Yama	approved
+v:Gita 10.30	Among those who count, time; among beasts, the lion	approved
+v:Gita 10.31	Among purifiers the wind, among rivers the Ganga	approved
+v:Gita 10.32	Among sciences, knowledge of the Self	approved
+v:Gita 10.33	Among letters, A; and endless time	approved
+v:Gita 10.34	Death that takes all, and every coming birth	approved
+v:Gita 10.35	Among seasons, the flowering spring	approved
+v:Gita 10.36	Victory, resolve and the goodness in the good	approved
+v:Gita 10.37	Krishna, Arjuna and Vyasa among the named examples	approved
+v:Gita 10.38	Of secret things silence, of the wise wisdom	approved
+v:Gita 10.39	Nothing could exist apart from me	approved
+v:Gita 10.40	What is told is only a sample	approved
+v:Gita 10.41	Every glory springs from a fraction of my splendor	approved
+v:Gita 10.42	One portion supports the entire universe	approved
+v:Gita 11.1	Arjuna says his delusion is dispelled	approved
+v:Gita 11.2	He has heard of beings arising and passing	approved
+v:Gita 11.3	A longing to see the sovereign form	approved
+v:Gita 11.4	If I am able, show me your Self	approved
+v:Gita 11.5	Behold my forms by the hundreds and thousands	approved
+v:Gita 11.6	Wonders no one has seen before	approved
+v:Gita 11.7	The whole universe gathered in one body	approved
+v:Gita 11.8	Divine sight is granted to see the form	approved
+v:Gita 11.9	Krishna reveals his highest form	approved
+v:Gita 11.10	Many mouths, eyes and divine weapons	approved
+v:Gita 11.11	The infinite god facing every direction	approved
+v:Gita 11.12	A radiance compared with a thousand suns	approved
+v:Gita 11.13	The whole universe seen in one place	approved
+v:Gita 11.14	Filled with wonder, Arjuna bows	approved
+v:Gita 11.15	All gods and beings within the body	approved
+v:Gita 11.16	No end, no middle and no beginning	approved
+v:Gita 11.17	A mass of radiance, hard to look at	approved
+v:Gita 11.18	The undying guardian of lasting right conduct	approved
+v:Gita 11.19	Moon and sun for eyes, a mouth of fire	approved
+v:Gita 11.20	Seeing the terrible form, the worlds tremble	approved
+v:Gita 11.21	Gods enter and sages praise with hymns	approved
+v:Gita 11.22	All the hosts gaze in amazement	approved
+v:Gita 11.23	The vast form makes the worlds tremble, and me	approved
+v:Gita 11.24	My inmost self trembles and finds no peace	approved
+v:Gita 11.25	Mouths like the fire at the end of time	approved
+v:Gita 11.26	The warriors of both sides	approved
+v:Gita 11.27	Rushing into the fearful mouths	approved
+v:Gita 11.28	Like rivers racing toward the ocean	approved
+v:Gita 11.29	Like moths rushing into a flame	approved
+v:Gita 11.30	Devouring the worlds with flaming mouths	approved
+v:Gita 11.31	Arjuna asks who this fierce form is	approved
+v:Gita 11.32	Krishna describes himself as Time, destroyer of worlds	approved
+v:Gita 11.33	Told to rise and be only the instrument	approved
+v:Gita 11.34	The warriors said to be already slain	approved
+v:Gita 11.35	Trembling, Arjuna bows and speaks	approved
+v:Gita 11.36	Rightly does the world delight in praising you	approved
+v:Gita 11.37	Being, non-being, and what lies beyond	approved
+v:Gita 11.38	The ancient Person who pervades this universe	approved
+v:Gita 11.39	Bowing a thousand times, again and again	approved
+v:Gita 11.40	Bowing on every side to boundless power	approved
+v:Gita 11.41	Whatever I said rashly, thinking you a friend	approved
+v:Gita 11.42	Asking forgiveness for disrespect shown while joking	approved
+v:Gita 11.43	No one in the three worlds equals you	approved
+v:Gita 11.44	Bear with me as a father with a son	approved
+v:Gita 11.45	Joy and fear: show me your other form	approved
+v:Gita 11.46	Take again the four-armed form	approved
+v:Gita 11.47	A form no one but you has seen	approved
+v:Gita 11.48	This form unseen through study, gifts or strict discipline	approved
+v:Gita 11.49	Do not fear; see my familiar form again	approved
+v:Gita 11.50	Krishna returns to his gentle form	approved
+v:Gita 11.51	Seeing the human form, Arjuna is composed	approved
+v:Gita 11.52	Even the gods long to see this form	approved
+v:Gita 11.53	Not seen through scripture, strict discipline, gifts or sacrifice	approved
+v:Gita 11.54	Known and seen by undivided devotion alone	approved
+v:Gita 11.55	Devoted and without hatred, one comes to me	approved
+v:Gita 12.1	Arjuna asks which devotees know yoga better	approved
+v:Gita 12.2	Those fixed on me with faith are most perfect	approved
+v:Gita 12.3	Worshiping what is unchanging and present everywhere	approved
+v:Gita 12.4	Devoted to the welfare of all, they reach me	approved
+v:Gita 12.5	The difficulty of worshiping what has no visible form	approved
+v:Gita 12.6	Surrendering all actions, meditating on me	approved
+v:Gita 12.7	Lifted out of the ocean of death and rebirth	approved
+v:Gita 12.8	Fix your mind on me alone	approved
+v:Gita 12.9	If not, reach me through practice	approved
+v:Gita 12.10	If practice is too hard, work for me	approved
+v:Gita 12.11	If unable to do more, give up the results	approved
+v:Gita 12.12	Giving up the results of action brings peace	approved
+v:Gita 12.13	Friendly and kind, bearing ill will toward none	approved
+v:Gita 12.14	Content, self-restrained, a devotee dear to me	approved
+v:Gita 12.15	Causing no distress, distressed by none	approved
+v:Gita 12.16	Wanting nothing, pure and untroubled	approved
+v:Gita 12.17	Neither rejoicing nor hating, grieving nor craving	approved
+v:Gita 12.18	The same toward foe and friend	approved
+v:Gita 12.19	Unmoved by blame or praise, sparing of speech	approved
+v:Gita 12.20	Those who live this teaching are most dear	approved
+v:Gita 13.0	Arjuna asks about the field and its knower	approved
+v:Gita 13.1	The body is the field	approved
+v:Gita 13.2	Knowing the field and its knower is knowledge	approved
+v:Gita 13.3	What the field is and who knows it	approved
+v:Gita 13.4	Sung by sages in many hymns	approved
+v:Gita 13.5	Elements, senses and mind make up the field	approved
+v:Gita 13.6	Desire, pain and consciousness: the field and its changes	approved
+v:Gita 13.7	Modesty, patience and serving the teacher	approved
+v:Gita 13.8	Seeing the evils of birth, age and sickness	approved
+v:Gita 13.9	Evenness in things wanted and unwanted	approved
+v:Gita 13.10	A liking for solitude and no taste for crowds	approved
+v:Gita 13.11	This is knowledge; the contrary is ignorance	approved
+v:Gita 13.12	Brahman described as neither existing nor not existing	approved
+v:Gita 13.13	Hands, eyes and ears everywhere	approved
+v:Gita 13.14	Free of the senses, yet shining through them	approved
+v:Gita 13.15	Far away and also near	approved
+v:Gita 13.16	Undivided, though it seems divided	approved
+v:Gita 13.17	The light of all lights, set in every heart	approved
+v:Gita 13.18	The field and knowledge told in brief	approved
+v:Gita 13.19	Nature and the Person have no beginning	approved
+v:Gita 13.20	Nature produces, the Person experiences	approved
+v:Gita 13.21	Clinging to qualities brings birth	approved
+v:Gita 13.22	The onlooker within the body	approved
+v:Gita 13.23	Knowing the Person and nature ends rebirth	approved
+v:Gita 13.24	Meditation, knowledge and action as paths to the Self	approved
+v:Gita 13.25	Those who worship after hearing can pass beyond death	approved
+v:Gita 13.26	All arises from the field joined to its knower	approved
+v:Gita 13.27	The undying within the dying	approved
+v:Gita 13.28	Seeing the Lord everywhere, he harms not the Self	approved
+v:Gita 13.29	Nature acts; the Self is no doer	approved
+v:Gita 13.30	All beings rest in the One	approved
+v:Gita 13.31	Dwelling in the body, untainted and not acting	approved
+v:Gita 13.32	The self stays untouched like space within the body	approved
+v:Gita 13.33	Like the sun, the knower lights up the field	approved
+v:Gita 13.34	The eye of wisdom sees field and knower apart	approved
+v:Gita 14.1	Again, the highest of all knowledge	approved
+v:Gita 14.2	Untroubled at creation and dissolution	approved
+v:Gita 14.3	Great Brahman is the womb, I give the seed	approved
+v:Gita 14.4	Father of every form in every womb	approved
+v:Gita 14.5	Three qualities bind the embodied one	approved
+v:Gita 14.6	Goodness binds through happiness and knowledge	approved
+v:Gita 14.7	Passion binds through attachment to action	approved
+v:Gita 14.8	Darkness binds through carelessness and sleep	approved
+v:Gita 14.9	What each quality attaches one to	approved
+v:Gita 14.10	Each quality prevails by overpowering the others	approved
+v:Gita 14.11	Light in every gate: goodness has grown	approved
+v:Gita 14.12	Greed and restlessness: passion has grown	approved
+v:Gita 14.13	Laziness and confusion arise as darkness grows	approved
+v:Gita 14.14	Dying in goodness leads to worlds free of impurity	approved
+v:Gita 14.15	Where passion and darkness lead at death	approved
+v:Gita 14.16	Fruits of goodness, passion and darkness	approved
+v:Gita 14.17	Knowledge, greed and delusion from the three	approved
+v:Gita 14.18	Upward, middle and downward paths	approved
+v:Gita 14.19	Seeing only the qualities as doers	approved
+v:Gita 14.20	Beyond the three, free of birth and death	approved
+v:Gita 14.21	Arjuna asks the marks of one beyond the qualities	approved
+v:Gita 14.22	Not hating what arises, not longing when it ends	approved
+v:Gita 14.23	Unshaken, knowing only the qualities are at work	approved
+v:Gita 14.24	Alike in pain and pleasure, praise and blame	approved
+v:Gita 14.25	Alike toward friend and foe, honor and dishonor	approved
+v:Gita 14.26	Unwavering devotion rises above the qualities	approved
+v:Gita 14.27	The foundation of lasting order and complete happiness	approved
+v:Gita 15.1	A tree with roots above and branches below	approved
+v:Gita 15.2	Branches nourished by the qualities, roots binding to action	approved
+v:Gita 15.3	Cut the tree with the axe of detachment	approved
+v:Gita 15.4	Seek the place of no return	approved
+v:Gita 15.5	The undying place reached without pride, confusion or attachment	approved
+v:Gita 15.6	Lit by neither sun nor moon nor fire	approved
+v:Gita 15.7	An eternal fragment of myself in living beings	approved
+v:Gita 15.8	Carrying the senses as the wind carries scents	approved
+v:Gita 15.9	Through the senses, he experiences their objects	approved
+v:Gita 15.10	Only the eye of knowledge sees him	approved
+v:Gita 15.11	Striving yogis see him within themselves	approved
+v:Gita 15.12	Light of sun, moon and fire is mine	approved
+v:Gita 15.13	Sustaining beings, nourishing all plants	approved
+v:Gita 15.14	As the fire of digestion in living bodies	approved
+v:Gita 15.15	Dwelling in all hearts, source of memory and knowledge	approved
+v:Gita 15.16	Two persons: the perishable and the imperishable	approved
+v:Gita 15.17	Another, higher: the supreme Self	approved
+v:Gita 15.18	Above both, celebrated as the supreme Person	approved
+v:Gita 15.19	Knowing me thus, one knows all	approved
+v:Gita 15.20	This most secret teaching makes one wise	approved
+v:Gita 16.1	Fearlessness, purity, giving and self-control	approved
+v:Gita 16.2	Truthfulness, compassion, gentleness and modesty	approved
+v:Gita 16.3	Forgiveness and strength are listed as divine qualities	approved
+v:Gita 16.4	Traits described as demonic qualities	approved
+v:Gita 16.5	Divine traits said to free, demonic to bind	approved
+v:Gita 16.6	Two kinds of beings, divine and demonic	approved
+v:Gita 16.7	A portrait of people without purity or truth	approved
+v:Gita 16.8	The view that the world has no foundation	approved
+v:Gita 16.9	Holders of this view said to harm the world	approved
+v:Gita 16.10	Endless desire, false ideas and impure aims described	approved
+v:Gita 16.11	Gratifying desire as the highest aim	approved
+v:Gita 16.12	Amassing wealth by unjust means	approved
+v:Gita 16.13	The boast: this is mine and more will be	approved
+v:Gita 16.14	The boast of killing enemies and being master	approved
+v:Gita 16.15	Boasting of wealth and noble birth	approved
+v:Gita 16.16	Caught in delusion, said to fall into hell	approved
+v:Gita 16.17	Sacrifices made only for show	approved
+v:Gita 16.18	Envious people described as hating Krishna within living bodies	approved
+v:Gita 16.19	A verse of punishment through demonic rebirth	approved
+v:Gita 16.20	Said to sink lower birth after birth	approved
+v:Gita 16.21	Desire, anger and greed described as gates to hell	approved
+v:Gita 16.22	Free of the three doors, one reaches the goal	approved
+v:Gita 16.23	Ignoring scripture for desire brings neither happiness nor perfection	approved
+v:Gita 16.24	Let scripture guide what should be done	approved
+v:Gita 17.1	Arjuna asks about faith outside the rules	approved
+v:Gita 17.2	Faith is of three kinds	approved
+v:Gita 17.3	As your faith is, so are you	approved
+v:Gita 17.4	Whom each kind of person is said to worship	approved
+v:Gita 17.5	Harsh practices driven by pride, desire and false appearances	approved
+v:Gita 17.6	Bodily torment described as a sign of demonic intent	approved
+v:Gita 17.7	Food, sacrifice and giving are of three kinds	approved
+v:Gita 17.8	Foods that bring life, strength and cheer	approved
+v:Gita 17.9	Strong, hot foods are said to bring pain	approved
+v:Gita 17.10	Stale and impure food	approved
+v:Gita 17.11	Sacrifice offered simply because it ought to be	approved
+v:Gita 17.12	Sacrifice for reward or show	approved
+v:Gita 17.13	Sacrifice without rules or faith	approved
+v:Gita 17.14	Worship, purity and harmlessness as discipline of the body	approved
+v:Gita 17.15	Speech that is truthful, pleasant and beneficial	approved
+v:Gita 17.16	Calm, silence and self-control as discipline of the mind	approved
+v:Gita 17.17	Discipline practiced with faith and no wish for reward	approved
+v:Gita 17.18	Discipline done for respect is described as short-lived	approved
+v:Gita 17.19	Harmful discipline is described as rooted in darkness	approved
+v:Gita 17.20	Giving to one who cannot repay	approved
+v:Gita 17.21	Giving for a reward or with reluctance	approved
+v:Gita 17.22	Giving with contempt at the wrong time	approved
+v:Gita 17.23	Brahman given a name of three words	approved
+v:Gita 17.24	Ritual acts begin by speaking a sacred syllable	approved
+v:Gita 17.25	Ritual acts done without seeking a reward	approved
+v:Gita 17.26	A word used for reality, goodness and good deeds	approved
+v:Gita 17.27	A word applied to steady sacrifice, discipline and giving	approved
+v:Gita 17.28	Acts done without faith count for nothing	approved
+v:Gita 18.1	Arjuna asks about two ways of giving up	approved
+v:Gita 18.2	Giving up actions driven by desire or their results	approved
+v:Gita 18.3	Thinkers differ on giving up action	approved
+v:Gita 18.4	Three ways of giving up the results of action	approved
+v:Gita 18.5	Sacrifice, giving and discipline purify the wise	approved
+v:Gita 18.6	Do even these without attachment	approved
+v:Gita 18.7	Giving up a duty from confusion is called dark	approved
+v:Gita 18.8	Giving up work for fear of hardship	approved
+v:Gita 18.9	Doing what ought to be done, unattached	approved
+v:Gita 18.10	Neither disliking unpleasant work nor clinging to pleasant work	approved
+v:Gita 18.11	Those who give up results truly let go	approved
+v:Gita 18.12	Three kinds of results after death without letting go	approved
+v:Gita 18.13	Five factors behind every action	approved
+v:Gita 18.14	Body, doer, instruments, effort and the divine	approved
+v:Gita 18.15	These five cause every act, right or wrong	approved
+v:Gita 18.16	Mistakenly seeing oneself as the only cause of action	approved
+v:Gita 18.17	A claim about killing without being bound by action	approved
+v:Gita 18.18	What leads to action and what makes it up	approved
+v:Gita 18.19	Knowledge, action and doer by the qualities	approved
+v:Gita 18.20	Seeing one reality in all beings	approved
+v:Gita 18.21	Knowledge that sees beings as separate and different	approved
+v:Gita 18.22	Petty knowledge that takes a part for the whole	approved
+v:Gita 18.23	Action done without attachment or hatred	approved
+v:Gita 18.24	Action done with strain for desires	approved
+v:Gita 18.25	Action blind to consequences and harm	approved
+v:Gita 18.26	A steady, eager worker, unchanged by success or failure	approved
+v:Gita 18.27	A greedy doer swayed by joy and sorrow	approved
+v:Gita 18.28	A worker described as lazy, stubborn and always delaying	approved
+v:Gita 18.29	Three kinds of understanding and steadiness	approved
+v:Gita 18.30	Understanding that knows what binds and what frees	approved
+v:Gita 18.31	Understanding that confuses right and wrong	approved
+v:Gita 18.32	Understanding that takes wrong for right	approved
+v:Gita 18.33	Steadiness that holds mind, breath and senses	approved
+v:Gita 18.34	Steadiness that clings to pleasure and wealth	approved
+v:Gita 18.35	Clinging to sleep, fear and grief	approved
+v:Gita 18.36	Three kinds of happiness	approved
+v:Gita 18.37	Poison at first, nectar in the end	approved
+v:Gita 18.38	Nectar at first, poison in the end	approved
+v:Gita 18.39	Happiness from sleep, laziness and carelessness	approved
+v:Gita 18.40	No being is free of the three qualities	approved
+v:Gita 18.41	Duties of the four classes said to follow nature	approved
+v:Gita 18.42	Calm, self-control and knowledge among the duties listed	approved
+v:Gita 18.43	Heroism, skill and leadership among the duties listed	approved
+v:Gita 18.44	Farming, trade and service assigned to different social groups	approved
+v:Gita 18.45	Perfection said to come through delight in work	approved
+v:Gita 18.46	Worship offered through the work one does	approved
+v:Gita 18.47	Own duty preferred to another done well	approved
+v:Gita 18.48	Natural work not to be given up despite faults	approved
+v:Gita 18.49	Unattached understanding reaches freedom from action	approved
+v:Gita 18.50	The way from perfection to Brahman	approved
+v:Gita 18.51	Purified understanding, attraction and aversion discarded	approved
+v:Gita 18.52	Solitude, little food, restrained speech	approved
+v:Gita 18.53	Free of ego, desire and possessions, at peace	approved
+v:Gita 18.54	Serene, alike toward all, devoted to me	approved
+v:Gita 18.55	Knowing me truly through devotion	approved
+v:Gita 18.56	Reaching the eternal abode by grace	approved
+v:Gita 18.57	Keep your mind always on me	approved
+v:Gita 18.58	A promise of grace joined to a warning	approved
+v:Gita 18.59	Krishna says his own nature will compel Arjuna	approved
+v:Gita 18.60	Bound by your nature, you will act anyway	approved
+v:Gita 18.61	All beings turned as if mounted on a machine	approved
+v:Gita 18.62	Take refuge in him and find peace	approved
+v:Gita 18.63	Reflect on it fully, then do as you choose	approved
+v:Gita 18.64	The most secret word, out of love	approved
+v:Gita 18.65	Keep your mind on me: a promise	approved
+v:Gita 18.66	The call to give up all duties for refuge	approved
+v:Gita 18.67	Not to be told to the unwilling	approved
+v:Gita 18.68	Teaching this secret brings one to me	approved
+v:Gita 18.69	None serves me more dearly	approved
+v:Gita 18.70	Studying this dialogue is worship	approved
+v:Gita 18.71	Listening with faith and without criticism brings freedom	approved
+v:Gita 18.72	Asked whether his delusion is dispelled	approved
+v:Gita 18.73	Arjuna: my delusion is gone, I will act	approved
+v:Gita 18.74	Sanjaya thrills at the wondrous dialogue	approved
+v:Gita 18.75	By the grace of Vyasa, heard from Krishna	approved
+v:Gita 18.76	Recalling the dialogue, joy again and again	approved
+v:Gita 18.77	Recalling the form of Krishna brings wonder	approved
+v:Gita 18.78	Victory and prosperity where Krishna and Arjuna stand	approved

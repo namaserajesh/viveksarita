@@ -16,7 +16,7 @@ Check: base: the 1911 Panini Office print, printed p. 38 (PDF p. 54), its mantra
 EN (ours): That is why these gods, Agni, Vayu and Indra, stand far above the other gods: they came nearest to it and touched it, and they were the first to know it as Brahman.
 
 Status: print-checked  
-Check: base: the 1911 Panini Office print, printed p. 38 (PDF p. 54), its mantra 27 (khanda 4, mantra 2), page image read twice independently on 2026-11-22 with matching results; the print sets its numbers without spaces (॥२७॥२॥). Witness: the 1910 Vani Vilas print, printed p. 68 (PDF p. 88), page image read once: agrees, writing ह्येनन्नेदिष्ठं where the base has ह्येनं नेदिष्ठं (the same words).
+Check: base: the 1911 Panini Office print, printed p. 38 (PDF p. 54), its mantra 27 (khanda 4, mantra 2), page image read twice independently on 2026-11-22 with matching results; the print sets its numbers without spaces (॥२७॥२॥). Witness: the 1910 Vani Vilas print, printed p. 68 (PDF p. 88), page image read once: agrees apart from one recorded reading of Shankara's text, पस्पर्शुः for पस्पृशुः (another form of the same verb, "they touched"); the base reading is kept. It writes ह्येनन्नेदिष्ठं where the base has ह्येनं नेदिष्ठं (the same words).
 
 ## 4.3
 तस्माद्वा इन्द्रोऽतितरामिवान्यान्देवान्स ह्येनन्नेदिष्ठं पस्पर्श स ह्येनत्प्रथमो विदांचकार ब्रह्मेति ॥ ३ ॥  

@@ -59,9 +59,27 @@ def reading(lib):
     return out
 
 
+def shown(lib, nid):
+    """Whether a point reaches the public graph data. A saying reaches it only when its row is Verified:
+    a Not verified saying, in any tradition, is never shown on the site (issue #114), so its words, meaning
+    and place stay out of library.json, as they already stay out of the sayings pages, search and Ask."""
+    n = lib.nodes[nid]
+    return n['type'] != 'saying' or bool(n.get('verified'))
+
+
 def node_order(lib):
-    rest = sorted((n for n in lib.nodes.values() if n['type'] != 'verse'), key=lambda n: (ORDER.index(n['type']), n['id']))
+    rest = sorted((n for n in lib.nodes.values() if n['type'] != 'verse' and shown(lib, n['id'])),
+                  key=lambda n: (ORDER.index(n['type']), n['id']))
     return [n['id'] for n in rest] + [v['id'] for v in reading(lib)]
+
+
+def point_counts(lib):
+    """How many points of each kind the public graph holds, so the page counts what it draws."""
+    counts = {}
+    for nid in node_order(lib):
+        kind = lib.nodes[nid]['type']
+        counts[kind] = counts.get(kind, 0) + 1
+    return counts
 
 
 def point_name(lib, nid):
@@ -79,7 +97,7 @@ def point_name(lib, nid):
 
 
 def point_path(lib, nid):
-    """The site page a point opens, or '' when the site has none (a saying not yet verified)."""
+    """The site page a point opens, or '' when the site has none. Only a Verified saying reaches here."""
     n = lib.nodes[nid]
     kind = n['type']
     if kind == 'verse':
@@ -120,7 +138,7 @@ def point_area(lib, nid):
 
 
 def edges_of(lib):
-    return ties.all_edges(lib)
+    return [(s, t, typ) for s, t, typ in ties.all_edges(lib) if shown(lib, s) and shown(lib, t)]
 
 
 def check_presets(lib):
@@ -138,8 +156,9 @@ def check_presets(lib):
 
 
 def data(site):
-    """`library.json`: every point (kind, name, place) and every tie (by type, as pairs of point numbers),
-    with the tie table, the areas and texts, and the presets. A verse's words are fetched apart (`words`)."""
+    """`library.json`: every public point (kind, name, place) and every tie between public points (by type,
+    as pairs of point numbers), with the tie table, the areas and texts, and the presets. A saying is a
+    public point only when Verified (see `shown`). A verse's words are fetched apart (`words`)."""
     lib = site.lib
     ties.check(lib)
     pos = layout(lib)['pos']
@@ -196,7 +215,7 @@ def data(site):
         # search names), and the texts cited by their own chapter count: graph.js keeps no list of texts.
         'alias': {a: t['id'].lower() for t in texts.TEXTS for a in texts.ALIASES[t['id']] if ' ' not in a},
         'own': {tid: c for tid, c in texts.OWN_CHAPTERS.items() if tid in texts.shown()},
-        'texts': [{'id': t['id'], 'name': lib.nodes['t:' + t['id']]['label'], 'short': t['short'], 'pig': t['pig'],
+        'texts': [{'id': t['id'], 'name': lib.nodes['t:' + t['id']]['label'], 'cite': C.cite_name(lib, t['id']), 'short': t['short'], 'pig': t['pig'],
                    'lang': texts.lang(t['id']), **({'headed': 1} if t['id'] in texts.HEADED else {})} for t in texts.TEXTS],
         'areas': [a['name'] for a in lib.areas],
         'areap': [urls.area(a) for a in lib.areas],
@@ -227,7 +246,7 @@ def words(site):
 # ------------------------------------------------------------------ the page
 
 def _kind_rows(lib):
-    counts = lib.meta['nodes']
+    counts = point_counts(lib)
     rows = []
     for t, name, _ in ties.KINDS:
         if t in ('chain', 'arc'):
@@ -259,7 +278,7 @@ def _group_rows(lib):
 def library(site):
     lib = site.lib
     path, depth = 'wisdom-map/library/', 2
-    counts = lib.meta['nodes']
+    counts = point_counts(lib)
     total = sum(counts.values())
     hops = check_presets(lib)
     cover = C.cover(site, depth, [('wisdom-map/', 'How ideas connect'), (path, 'The whole library')], 'The whole library',
@@ -342,7 +361,7 @@ def library(site):
         ('wisdom-map/connections/', 'Connection map', 'One point in the middle, its ties around it as cards'),
         ('wisdom-map/', 'How ideas connect', 'All graphs, with their tables'),
         ('topics/', 'Topics A to Z', 'Every topic, with its lines')])
-    return page(site, path=path, title=('The whole library as one graph | Wisdom Library', 'The whole library as one graph'),
+    return page(site, path=path, title=('The whole library as one graph | Vivek Sarita', 'The whole library as one graph'),
                 description=f'All {counts["verse"]:,} verses, {counts["concept"]} topics and {counts["situation"]} situations on one graph you can turn: '
                             'choose a point to see its ties, or find the path between two.',
                 body=body + nxt, styles=('cover', 'verse', 'charts', 'library'), scripts=('library',), section='wisdom-map/')
@@ -396,10 +415,19 @@ def still(site, depth):
     for t in texts.TEXTS:
         x, y, _ = pts['t:' + t['id']]
         rings.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="20"/>')
-    names = []
+    # A text's name stands above its ring; where it would run into a name already placed, it stands below the ring
+    # instead (the names are 50 units tall, map.css; a letter is taken as 0.56 of that wide, a little over the face's
+    # average, so the test errs toward moving a name).
+    names, placed = [], []
     for t in texts.TEXTS:
         x, y, _ = pts['t:' + t['id']]
-        names.append(f'<text x="{x:.0f}" y="{y - 40:.0f}" text-anchor="middle">{E(t["short"])}</text>')
+        w = len(t['short']) * 50 * 0.56
+        for ty in (y - 40, y + 78):
+            rect = (x - w / 2 - 8, ty - 42, x + w / 2 + 8, ty + 10)
+            if not any(rect[0] < b[2] and b[0] < rect[2] and rect[1] < b[3] and b[1] < rect[3] for b in placed):
+                break
+        placed.append(rect)
+        names.append(f'<text x="{x:.0f}" y="{ty:.0f}" text-anchor="middle">{E(t["short"])}</text>')
     return (f'<svg class="still" viewBox="{box[0]:.0f} {box[1]:.0f} {box[2]:.0f} {box[3]:.0f}" aria-hidden="true" focusable="false">'
             f'<g class="still-fields">{"".join(fields)}</g><g class="still-ties">{"".join(lines)}</g><g class="still-topics">{topics}</g>'
             f'<g class="still-texts">{"".join(rings)}</g><g class="still-names">{"".join(names)}</g></svg>')

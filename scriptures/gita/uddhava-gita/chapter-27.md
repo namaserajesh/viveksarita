@@ -143,7 +143,7 @@ Check: GRETIL: agrees.
 चलाचलेति द्विविधा प्रतिष्ठा जीवमन्दिरम् ।  
 उद्वासावाहने न स्तः स्थिरायामुद्धवार्चने ॥11.27.13॥  
 
-EN (ours): The image, the living lord's dwelling, is of two kinds, movable and fixed; in worshipping a fixed image, Uddhava, there is no inviting and sending off.
+EN (ours): The image, the living lord's dwelling, is of two kinds, movable and fixed; in worshiping a fixed image, Uddhava, there is no inviting and sending off.
 
 Status: witness-checked  
 Check: GRETIL: agrees.
@@ -242,7 +242,7 @@ Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split pr
 पाद्यार्घ्याचमनीयार्थं त्रीणि पात्राणि दैशिकः ।  
 हृदा शीर्ष्णाथ शिखया गायत्र्या चाभिमन्त्रयेत् ॥11.27.22॥  
 
-EN (ours): The worshipper should consecrate the three vessels, for washing the feet, for the welcome offering and for sipping, with the heart, head and topknot mantras and the Gayatri.
+EN (ours): The worshiper should consecrate the three vessels, for washing the feet, for the welcome offering and for sipping, with the heart, head and topknot mantras and the Gayatri.
 
 Status: witness-checked  
 Check: GRETIL: variant: GRETIL reads deśikaḥ; base reading kept.
@@ -363,7 +363,7 @@ Check: GRETIL: agrees.
 पाद्यमाचमनीयं च गन्धं सुमनसोऽक्षतान् ।  
 धूपदीपोपहार्याणि दद्यान्मे श्रद्धयार्चकः ॥11.27.33॥  
 
-EN (ours): The worshipper should offer me with faith water for the feet and for sipping, perfume, flowers, unbroken rice, incense, a lamp and other offerings.
+EN (ours): The worshiper should offer me with faith water for the feet and for sipping, perfume, flowers, unbroken rice, incense, a lamp and other offerings.
 
 Status: witness-checked  
 Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split print.
@@ -440,7 +440,7 @@ Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split pr
 ध्यायन्नभ्यर्च्य दारूणि हविषाभिघृतानि च ।  
 प्रास्याज्यभागावाघारौ दत्त्वा चाज्यप्लुतं हविः ॥11.27.40॥  
 
-EN (ours): Meditating thus and worshipping, he should offer fuel sticks soaked in ghee, pour the two portions of ghee and the two libations, and then offer the oblation soaked in ghee.
+EN (ours): Meditating thus and worshiping, he should offer fuel sticks soaked in ghee, pour the two portions of ghee and the two libations, and then offer the oblation soaked in ghee.
 
 Status: witness-checked  
 Check: GRETIL: GRETIL groups the lines of this passage differently (see the numbering table in README); base page numbers this verse 41 (giving two verses 41 and none 40); renumbered 40.
@@ -451,7 +451,7 @@ Check: GRETIL: GRETIL groups the lines of this passage differently (see the numb
 जुहुयान्मूलमन्त्रेण षोडशर्चावदानतः ।  
 धर्मादिभ्यो यथान्यायं मन्त्रैः स्विष्टिकृतं बुधः ॥11.27.41॥  
 
-EN (ours): The wise worshipper should offer oblations with the root mantra and with the sixteen verses, one portion for each, then to Dharma and the others with their mantras as is proper, and finally the closing oblation.
+EN (ours): The wise worshiper should offer oblations with the root mantra and with the sixteen verses, one portion for each, then to Dharma and the others with their mantras as is proper, and finally the closing oblation.
 
 Status: witness-checked  
 Check: GRETIL: GRETIL groups the lines of this passage differently (see the numbering table in README).
@@ -462,7 +462,7 @@ Check: GRETIL: GRETIL groups the lines of this passage differently (see the numb
 अभ्यर्च्याथ नमस्कृत्य पार्षदेभ्यो बलिं हरेत् ।  
 मूलमन्त्रं जपेद्ब्रह्म स्मरन्नारायणात्मकम् ॥11.27.42॥  
 
-EN (ours): Then, having worshipped and bowed, he should give offerings to my attendants and chant the root mantra, remembering Brahman as Narayana.
+EN (ours): Then, having worshiped and bowed, he should give offerings to my attendants and chant the root mantra, remembering Brahman as Narayana.
 
 Status: witness-checked  
 Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split print.

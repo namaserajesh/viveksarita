@@ -96,7 +96,7 @@ Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split pr
 स्वधर्मस्थो यजन्यज्ञैरनाशीःकाम उद्धव ।  
 न याति स्वर्गनरकौ यद्यन्यन्न समाचरेत् ॥11.20.10॥  
 
-EN (ours): Firm in his own duty and worshipping with sacrifices without desire for rewards, Uddhava, one goes neither to heaven nor to hell, provided he does nothing else.
+EN (ours): Firm in his own duty and worshiping with sacrifices without desire for rewards, Uddhava, one goes neither to heaven nor to hell, provided he does nothing else.
 
 Status: witness-checked  
 Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split print.

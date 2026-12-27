@@ -4,10 +4,9 @@ import re
 from html import escape as E
 from urllib.parse import quote
 
-from . import charts, guides, icons, texts, urls
+from . import charts, guides, icons, paintings, stories, texts, urls, wheel
 from . import components as C
 from .layout import page
-from .pages_home import CRISIS
 
 # A cause-and-effect ladder is shown on the area it belongs to.
 AREA_LADDERS = {'mind': ['c:the-anger-ladder', 'c:the-way-back-down'], 'money': ['c:greed-to-enmity'],
@@ -57,9 +56,6 @@ def core_line(site, depth, v):
             f'{site.link(depth, urls.verse(v), E(reference(site.lib, v)))}: “{E(v["en"])}”')
 
 
-# Areas whose situations can hide a crisis (fear, a mind that will not settle, grief, illness and death) carry the
-# home page's quiet help line under their starting points, as the home page and every answer do.
-CRISIS_AREAS = {'mind', 'life-and-death'}
 STARTS_SHOWN = 4   # starting points shown at once; the rest open from "more" (a choice of more than four slows a newcomer)
 
 
@@ -105,7 +101,6 @@ def area(site, area_id):
               + (f'<details class="more-starts"><summary>{C.count(len(more), "more starting point")}</summary><ul>{"".join(pill(f) for f in more)}</ul></details>' if more else '')
               + f'<p class="cover-own">{site.link(depth, "#ask", "Or say it in your own words" + C.ARROW)}</p></nav>') if feelings else (
               f'<p class="cover-own">{site.link(depth, "#ask", "Ask in your own words" + C.ARROW)}</p>')   # an area with no starting point yet
-    crisis = f'<p class="crisis crisis-hub">{CRISIS}</p>' if area_id in CRISIS_AREAS else ''
 
     # The bands, in the order a newcomer needs them: plain questions and the themes first, then the topics, then
     # the reading book by book, the ladders, a few lines, and where to read.
@@ -210,9 +205,12 @@ def area(site, area_id):
     onpage = (f'<nav class="cover-pills cover-onpage" aria-labelledby="onpage-title"><h2 id="onpage-title">On this page</h2><ul>'
               + ''.join(f'<li><a class="pill" href="#{ident}">{E(label)}</a></li>' for ident, label in marks) + '</ul></nav>')
 
+    # The area's painting, under its opening band, when it has one (tools/sitegen/paintings.py).
+    fig = paintings.figure(depth, 'life-' + area_id, 'paint-lead')
+    lead = f'<section class="band surface-page band-paint"><div class="wrap thread-in">{fig}</div></section>' if fig else ''
     cover = C.cover(site, depth, [('life/', 'Life areas'), (path, a['name'])], E(a['name']),
                     f'{E(prose_blurb(a["blurb"]))}: answers {"from " + E(books) + ", " if books else ""}in plain words, each with the verse it comes from.',
-                    extra=starts + crisis + onpage, display=icons.area(a['id'], 'ic-area ic-cover'), verse=hero)
+                    extra=starts + onpage, display=icons.area(a['id'], 'ic-area ic-cover'), verse=hero)
 
     # Where next: the theme with the most situations first (the likeliest fit for someone who just arrived).
     first = max(a['themes'], key=lambda t: (len(lib.out(t, 'has')), -a['themes'].index(t)))
@@ -226,7 +224,7 @@ def area(site, area_id):
                 description=[f'What {books} say about {listed}, in plain words, each answer with its verse.',
                              f'What {area_books(site, area_id, 1)} say about {listed}, in plain words, each answer with its verse.',
                              f'{a["name"]}: {blurb}, answered in plain words from old Indian texts, each answer with its verse.'],
-                body=cover + questions + themes + ideas + opening + ladders + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
+                body=cover + lead + questions + themes + ideas + opening + ladders + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
 
 
 SAYING_LANG = {'marathi-proverbs.md': 'mr', 'marathi-saints.md': 'mr', 'hindi-proverbs.md': 'hi', 'sanskrit-one-liners.md': 'sa'}
@@ -289,40 +287,71 @@ def theme(site, theme_id):
     a = lib.area_by_id[lib.theme_area[theme_id]]
     name = lib.theme_name[theme_id]
     path, depth = urls.theme(lib, theme_id), 3
-    sits = [lib.nodes[s] for s in lib.out(theme_id, 'has')]
-    jump = ''.join(f'<li><a class="pill" href="#{E(urls.situation(lib, s).split("#")[1])}">{E(s["label"])}</a></li>' for s in sits)
+    # In the order of their names, as the reader sees them (the map's own order followed hidden ids and read as
+    # random: design review 2026-12-12).
+    sits = sorted((lib.nodes[s] for s in lib.out(theme_id, 'has')), key=lambda s: s['label'].lower())
+    n = len(sits)
+    advised = sum(1 for s in sits if s['counsel'] and (lib.guidance(s['id'], 'best') or lib.guidance(s['id'], 'also')))
+    jump = ''.join(f'<li><a class="pill" href="#{E(urls.situation_anchor(s))}">{E(s["label"])}</a></li>' for s in sits)
+    # The cover says what the page holds, counted, and which books its lines come from: a visitor from search has
+    # not seen the home page (design review 2026-12-12, checks 5.1 and 5.5).
+    books = {}
+    for s in sits:
+        for v in lib.guidance(s['id'], 'best') + lib.guidance(s['id'], 'also'):
+            books[v['text']] = books.get(v['text'], 0) + 1
+    named = [texts.IN_SENTENCE[t].replace(' selection', '') for t, _ in sorted(books.items(), key=lambda kv: (-kv[1], kv[0]))[:3]]
+    named = named[0] if len(named) == 1 else ', '.join(named[:-1]) + ' and ' + named[-1] if named else ''
+    count = f'{texts.word(n).capitalize()} situation{"s" if n != 1 else ""}'
+    said = ('each answered in plain words, with the verse behind the advice' if advised == n
+            else f'{texts.word(advised)} answered in plain words, every one with the verses behind it')
     cover = C.cover(site, depth, [('life/', 'Life areas'), (urls.area(a), a['name']), (path, name)], E(name),
-                    f'{len(sits)} situations. Each has the line that answers it best, more lines beside it, and a saying from another tradition where one fits.',
+                    f'{count}, {said}' + (f', from {E(named)}.' if named else '.'),
                     extra=f'<nav class="cover-pills" aria-labelledby="jump-title"><h2 id="jump-title">On this page</h2><ul>{jump}</ul></nav>',
                     # the cover's line: the best line of the theme's first situation that has one
                     verse=C.emblem([v for s in sits[1:] + sits[:1] for v in lib.guidance(s['id'], 'best')]))   # not the line the page opens with one screen lower
+    # Where the page's books agree and where they part (docs/theme-openings.tsv), in our words, with the lines it rests
+    # on (issue #156 item D). A draft reaches only a preview build, marked as a draft there.
+    o = lib.theme_opening.get(theme_id)
+    across = C.band('What the books say together', f'<p class="answer-explain">{E(o["text"])}</p>'
+                    f'<p class="advice-from drawn">{rests_on(site, depth, o["verses"], "Drawn from")}</p>', ident='across', cls='band-across',
+                    note='Draft wording, waiting for approval: shown only in the preview build.' if o['status'] == 'draft'
+                    else 'How the books on this page see it, in our own words.') if o else ''
     sections = []
-    for s in sits:
-        ident = urls.situation(lib, s).split('#')[1]
+    for i, s in enumerate(sits, 1):
+        ident, old = urls.situation_anchor(s), urls.situation_old_anchor(s)
+        alias = f'<span class="sit-alias" id="{E(old)}"></span>' if old != ident else ''   # links shared before 2026-12-12 still land
         best, also = lib.guidance(s['id'], 'best'), lib.guidance(s['id'], 'also')
         said = [y for y in lib.out(s['id'], 'mixed') if lib.nodes[y].get('verified')]
         lines = best + also
-        note = f'<p class="sit-note">If you quote it to others: {E(s["note"])}.</p>' if s['note'] else ''
+        # Where the reader is on a long page, and the way back to the list (design review 2026-12-12, check 4.1).
+        where = (f'<p class="sit-where">{E(name)} · {i} of {n} · <a href="#jump-title">All situations</a></p>' if n > 3 else '')
+        note = f'<p class="sit-note">If you quote it to others: {E(s["note"])}.</p>' if s['note'] and lines else ''
         if not lines:
-            body = ('<p class="sit-none">The lines the map keeps for this situation are hard verses. They can be read in their chapters, '
-                    'under a caution label, and are not offered here as guidance.</p>')
+            # Only hard verses answer it: named and linked to their chapters, where each stands under its caution
+            # label, and the reader is offered a way on (a dead end before: design review 2026-12-12).
+            hard = [lib.nodes[v] for v in lib.out(s['id'], 'best') + lib.out(s['id'], 'also')]
+            refs = [site.link(depth, urls.verse(v), E(C.reference(lib, v))) for v in hard]
+            refs = refs[0] if len(refs) == 1 else ', '.join(refs[:-1]) + ' and ' + refs[-1] if refs else ''
+            body = ('<p class="sit-none">The verses on this are hard ones, so they are not offered here as advice.'
+                    + (f' You can read them in their chapters, each under its caution label: {refs}.' if refs else '') + '</p>'
+                    + f'<p class="sit-guide">Or {site.link(depth, "", "ask in your own words")}.</p>')
         elif s['counsel']:
-            # The same shape an answer has: the advice, the first line quoted, the longer answer (folded here,
-            # where a page holds many answers), the other lines, a saying from another tradition, and what to do
+            # The same shape an answer has: the advice, the first line quoted, the longer answer (its first paragraph
+            # shown and the rest folded here, where a page holds many answers), the other lines, a saying from another tradition, and what to do
             # next as the close.
-            quotes = [C.quote(site, depth, v, i) for i, v in enumerate(lines)]
+            quotes = [C.quote(site, depth, v, i, quiet=True) for i, v in enumerate(lines)]   # many answers on a page: the actions fold (issue #156 item C)
             body = (f'<div class="advice"><p class="answer-lead">{E(s["counsel_parts"][0])}</p>{quotes[0]}'
-                    + C.explain_fold(s) + ''.join(quotes[1:])
+                    + C.explain_fold(s) + C.example(s) + ''.join(quotes[1:])
                     + ''.join(saying_quote(site, depth, y) for y in said) + C.step(s, 'h3') + '</div>')
-        else:   # no advice written yet: the lines stand whole
-            body = ''.join(C.leaf(site, depth, v) for v in lines[:1])
-            if lines[1:]:
-                body += f'<h3 class="sit-sub">More lines</h3><div class="leaves leaves-small">{"".join(C.leaf(site, depth, v, small=True) for v in lines[1:])}</div>'
-            if said:
-                body += f'<h3 class="sit-sub">From another tradition</h3>{"".join(saying(lib, y) for y in said)}'
+        else:   # no advice written yet: the lines stand as an answer quotes them, and say so (design review 2026-12-12)
+            body = ('<div class="advice"><p class="sit-none">No advice in plain words yet for this one: here are the lines themselves.</p>'
+                    + ''.join(C.quote(site, depth, v, i, quiet=True) for i, v in enumerate(lines))
+                    + ''.join(saying_quote(site, depth, y) for y in said)
+                    + f'<p class="sit-guide">Or {site.link(depth, "", "ask about it in your own words")}.</p></div>')
         more = guides.links_line(site, depth, s['id'], 'sit-guide')   # a released guide on this situation, if any
-        sections.append(f'<section class="band surface-page sit" id="{E(ident)}" aria-labelledby="{E(ident)}-t"><div class="wrap thread-in">'
-                        f'<h2 class="band-title knot" id="{E(ident)}-t">{E(s["label"])}</h2>{body}{note}{more}</div></section>')
+        more += stories.links_line(site, depth, s['id'], 'sit-guide')   # and a released story, if any
+        sections.append(f'<section class="band surface-page sit" id="{E(ident)}" aria-labelledby="{E(ident)}-t"><div class="wrap thread-in">{alias}'
+                        f'<h2 class="band-title knot" id="{E(ident)}-t">{E(s["label"])}</h2>{where}{paintings.figure(depth, paintings.key(s["id"]), "sit-paint")}{body}{note}{more}</div></section>')
     others = [t for t in a['themes'] if t != theme_id]
     nxt = C.where_next(site, depth, [
         # An area with a single theme has no next theme: its place is taken by the way back to all the areas.
@@ -330,12 +359,17 @@ def theme(site, theme_id):
         else ('life/', 'Life areas', 'The other areas of life'),
         (urls.area(a), a['name'], 'All themes, topics and starting points of this area'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
-    some = lambda n: ', '.join(x['label'][0].lower() + x['label'][1:] for x in sits[:n])
-    tail = 'each answered in plain words, then with the verse behind the advice.'
-    return page(site, path=path, title=[f'{name}: advice and verses for {len(sits)} situations', f'{name}: {len(sits)} situations', name],
+    # A label with its own colon ("Brooding: the mind ...") gives only its head in a description, so a search result
+    # does not read "A restless mind: brooding: the mind ..." (design review 2026-12-12).
+    some = lambda k: ', '.join((x['label'].split(':')[0])[0].lower() + x['label'].split(':')[0][1:] for x in sits[:k])
+    tail = ('each answered in plain words, then with the verse behind the advice.' if advised == n
+            else 'with the verses behind them, and advice in plain words for most.')
+    # The site's name closes the title while it fits (Rajesh Namase, 2026-12-12: "Add titles similar to TechLila with
+    # middle dot then site name", "If titles are longer then we skip adding site name"): the shorter wording leads.
+    return page(site, path=path, title=[f'{name}: advice and verses', f'{name}: advice and verses for {n} situations', name],
                 description=[f'{name}: {some(3)} and more, {tail}', f'{name}: {some(2)} and more, {tail}',
-                             f'{name}: {some(1)} and more, {tail}', f'{name}: {len(sits)} situations, {tail}'],
-                body=cover + ''.join(sections) + nxt, styles=('cover', 'verse', 'life'), section='life/')
+                             f'{name}: {some(1)} and more, {tail}', f'{name}: {n} situations, {tail}'],
+                body=cover + across + ''.join(sections) + nxt, styles=('cover', 'verse', 'life'), section='life/')
 
 
 def hub(site):
@@ -354,16 +388,26 @@ def hub(site):
                     note=f'{len(feelings)} starting points. Each one asks its question on the home page and brings back up to three verses.')
     areas = C.band(f'The {texts.word(len(lib.areas))} areas', area_tiles(site, depth), ident='areas', cls='band-raised',
                    note='Each area gathers its themes, its topics and its lines.')
+    # The same topics circle as the home page and the Wisdom Map, here with the areas: its rim is grouped by area, so it
+    # shows how the areas listed above share their topics (Rajesh Namase, 2026-12-12: "Similar to the homepage map
+    # (circle)"). map.js answers the pointer and the arrow keys, as on the Wisdom Map.
+    circle = C.band('How the areas connect',
+                    f'<div class="map-wheel-box wheel-disc surface-cover">{wheel.box(site, depth)}</div>{charts.wheel_table(site, depth)}'
+                    f'<p class="ladders-more">{site.link(depth, "wisdom-map/", "Open the Wisdom Map" + C.ARROW)}</p>',
+                    ident='circle',
+                    note='The rim holds every topic, gathered by area of life. A thread joins two topics that share three or more '
+                         'lines; a topic with no such tie keeps its strongest one. Point at a topic to see what it is tied to; '
+                         'the table under the circle lists the same ties.')
     where = C.band('Where each area’s lines come from', charts.area_bars(site, depth, [a['id'] for a in lib.areas]), ident='where',
                    note='A line counts once in each area where it answers a situation.')
     nxt = C.where_next(site, depth, [
         ('life/lines/', 'Lines to live by', 'Every line the map uses, filtered by area, topic and text'),
         ('life/sayings/', 'Sayings', 'Proverbs and philosophers’ lines from other traditions'),
         ('topics/', 'Topics A to Z', 'Find a line by what it is about')])
-    return page(site, path=path, title=f'Life: {texts.word(len(lib.areas))} areas, from {lib.areas[0]["name"]} to {lib.areas[-1]["name"]} | Wisdom Library',
+    return page(site, path=path, title=f'Life: {texts.word(len(lib.areas))} areas, from {lib.areas[0]["name"]} to {lib.areas[-1]["name"]} | Vivek Sarita',
                 description=f'{len(feelings)} starting points and {len(lib.themes)} themes across {texts.word(len(lib.areas))} areas of life, '
                             'each answered in plain words, then with the verse behind the advice.',
-                body=cover + starts + areas + where + nxt, styles=('cover', 'life', 'charts'), section='life/')
+                body=cover + starts + areas + circle + where + nxt, styles=('cover', 'life', 'charts', 'wheel', 'map'), scripts=('map',), section='life/')
 
 
 def wall_order(lib):
@@ -441,7 +485,7 @@ def lines(site):
         ('life/quoting-a-line/', 'Quoting a line to others', 'Five checks before you post one'),
         ('life/sayings/', 'Sayings', 'Proverbs and philosophers’ lines from other traditions'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
-    return page(site, path=path, title='Lines to live by: the verses the guide leans on | Wisdom Library',
+    return page(site, path=path, title='Lines to live by: the verses the guide leans on | Vivek Sarita',
                 description=f'{len(ids)} verses that answer real situations, from the Gita, the Niti texts, the Ramayana and the Upanishads, '
                             'with Sanskrit and plain English.',
                 body=cover + chosen + wall + nxt, styles=('cover', 'verse', 'life'), scripts=('lines',), section='life/')
@@ -459,6 +503,13 @@ def kept(site):
                     'The lines you pressed Save on. They are stored in this browser, on this device only: no account, nothing sent anywhere.')
     body = ('<section class="band surface-page" aria-labelledby="kept-title"><div class="wrap thread-in"><h2 class="vh" id="kept-title">Your saved lines</h2>'
             '<p class="kept-status" id="kept-status" role="status">Looking for your saved lines.</p>'
+            # My book: the saved lines read leaf by leaf, drawn on one picture, or printed as a small booklet
+            # (web/js/kept.js). The script shows the row once there is a line to read.
+            '<div class="kept-book" id="kept-book" hidden><p class="kept-book-actions">'
+            '<button class="btn" type="button" id="book-read">Read as a book</button>'
+            '<button class="btn btn-quiet" type="button" id="book-picture">Share as one picture</button>'
+            '<button class="btn btn-quiet" type="button" id="book-print">Print my book</button></p>'
+            '<p class="copy-status" id="book-status"></p></div>'
             f'<div class="kept-start" id="kept-start" hidden><h3 class="sit-sub">A line to keep first</h3>'
             f'{C.leaf(site, depth, site.lib.nodes[KEPT_FIRST], small=True)}</div>'
             '<ol class="leaves leaves-small kept" id="kept"></ol>'
@@ -467,14 +518,17 @@ def kept(site):
             '<button class="btn btn-quiet" type="button" id="kept-clear-yes">Yes, remove all</button> '
             '<button class="btn btn-quiet" type="button" id="kept-clear-no">No, keep them</button></span></p>'
             '<noscript><p class="prose">Saved lines need JavaScript, because they are stored in your browser and nowhere else.</p></noscript>'
-            '</div></section>')
+            '</div></section>'
+            # The booklet the page prints: a title page, then the saved lines. Empty until the script fills it, and
+            # never shown on screen.
+            '<section class="my-book" id="my-book" aria-label="My book, as it prints"></section>')
     nxt = C.where_next(site, depth, [
         ('life/lines/', 'Lines to live by', 'The lines the guide leans on, to keep from'),
         ('', 'Ask', 'Say what weighs on you in your own words'),
         ('about/privacy/', 'Privacy', 'Everything the site keeps, and where')])
-    return page(site, path=path, title='Saved lines | Wisdom Library',
+    return page(site, path=path, title='Saved lines | Vivek Sarita',
                 description='The verses you kept, stored in your own browser on this device only.',
-                body=cover + body + nxt, styles=('cover', 'verse', 'life'), scripts=('kept',), section='life/', listed=False)
+                body=cover + body + nxt, styles=('cover', 'verse', 'life', 'byleaf'), scripts=('kept',), section='life/', listed=False)
 
 
 def tradition_slug(y):
@@ -496,10 +550,11 @@ def traditions(lib):
 
 # The sayings traditions as the sayings page names them in its opening, in one sentence.
 TRADITIONS_SAID = ('marathi-proverbs', 'hindi-proverbs', 'english-proverbs', 'sanskrit-one-liners', 'marathi-saints',
-                   'india-across-communities', 'buddhist', 'chinese', 'greek-and-western', 'stoics', 'modern-essayists')
+                   'india-across-communities', 'buddhist', 'chinese', 'greek-and-western', 'stoics', 'modern-essayists',
+                   'vivekananda', 'ramakrishna')
 TRADITIONS_SAID_TEXT = ('Marathi, Hindi and English proverbs; Sanskrit one-liners; the Marathi saints; lines revered across India’s '
                         'communities, such as the Thirukkural and the couplets of the Hindi saint poets; the Buddhist canon; Chinese teachers; Greek and other '
-                        'Western writers; the Stoics; and modern essayists')
+                        'Western writers; the Stoics; modern essayists; Swami Vivekananda; and Ramakrishna')
 
 
 
@@ -543,7 +598,7 @@ def sayings(site):
         ('life/lines/', 'Lines to live by', 'The verses the map uses as answers'),
         ('life/quoting-a-line/', 'Quoting a line to others', 'Five checks before you post one'),
         ('life/', 'Life areas', f'The {texts.word(len(lib.areas))} areas and every starting point')])
-    return page(site, path=path, title='Sayings: proverbs and philosophers’ lines by tradition | Wisdom Library',
+    return page(site, path=path, title='Sayings: proverbs and philosophers’ lines by tradition | Vivek Sarita',
                 description=f'{total} verified sayings from {len(groups)} traditions, from Marathi and Hindi proverbs to the Stoics, each with its meaning and the situation it fits.',
                 body=cover + body + nxt, styles=('cover', 'verse', 'life'), section='life/')   # verse.css sets the opening's reading paragraphs
 
@@ -621,7 +676,7 @@ def quoting(site):
         ('life/lines/', 'Lines to live by', 'Turn on “Fine to forward” to see only the lines for a group that shares their tradition'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means'),
         ('life/sayings/', 'Sayings', 'Lines from other traditions, for a mixed audience')])
-    return page(site, path=path, title='Quoting a line to others: five checks first | Wisdom Library',
+    return page(site, path=path, title='Quoting a line to others: five checks first | Vivek Sarita',
                 description='Five checks before you quote a verse to someone else, and how lines are marked: fine to forward, '
                             'for your own reading, or never offered as guidance.',
                 body=cover + five + marks + nxt, styles=('cover', 'life', 'charts'), section='life/')

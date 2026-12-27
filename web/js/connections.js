@@ -165,7 +165,7 @@ async function centerCard(i) {
       if (w) name.after(el('p', { class: 'sa conn-center-sa', lang: textOf(g, i).lang || 'sa' }, ...w.sa.split('\n').map((line) => el('span', { class: 'sa-line', text: line }))),
         el('p', { class: 'conn-center-en', text: w.en }));
     } catch (err) {
-      console.error('Wisdom Library: the verse did not load', err);
+      console.error('Vivek Sarita: the verse did not load', err);
       name.after(el('p', { class: 'conn-small', text: 'The verse’s words did not load. Its chapter has them.' }));
     }
   }
@@ -250,7 +250,7 @@ function byReference(typed) {
 
 async function start() {
   try { g = await loadGraph(); } catch (err) {
-    console.error('Wisdom Library: the connection data did not load', err);
+    console.error('Vivek Sarita: the connection data did not load', err);
     title.textContent = 'The map did not load';
     note.classList.add('is-error');
     note.textContent = 'The library did not load. Check your connection, then reload this page.';

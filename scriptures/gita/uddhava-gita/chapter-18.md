@@ -132,7 +132,7 @@ Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split pr
 इष्ट्वा यथोपदेशं मां दत्त्वा सर्वस्वमृत्विजे ।  
 अग्नीन्स्वप्राण आवेश्य निरपेक्षः परिव्रजेत् ॥11.18.13॥  
 
-EN (ours): Having worshipped me as taught and given everything he owns to the priest, he should place the fires in his own breath and go forth, expecting nothing.
+EN (ours): Having worshiped me as taught and given everything he owns to the priest, he should place the fires in his own breath and go forth, expecting nothing.
 
 Status: witness-checked  
 Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split print.

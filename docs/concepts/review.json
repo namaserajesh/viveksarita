@@ -389,6 +389,17 @@
     "row": "v:Chanakya 10.15\tanitya\tप्रातर्दश दिशो यान्ति का तत्र परिदेवना\taccepted\tPartings are natural; do not grieve.\tBirds disperse at dawn; why grieve.\n",
     "to_sha256": "bbc7fffc53948b042b33561ddd51cec96d86361d0af4c86a00e2ab3ef878f375",
     "verse": "v:Chanakya 10.15"
+   },
+   {
+    "concept": "moksha",
+    "evidence": "दुःखान्मोक्ष्ये",
+    "from_sha256": "bbc7fffc53948b042b33561ddd51cec96d86361d0af4c86a00e2ab3ef878f375",
+    "kind": "withdraw",
+    "line": 2640,
+    "reason": "Line 4 now follows Kosambi 1948 (verse 345): it asks release from the sorrow of serving a rich man, not liberation; the old evidence word left the verse",
+    "row": "v:Vairagya Shataka 93\tmoksha\tदुःखान्मोक्ष्ये\taccepted\tHe asks when he will be freed from sorrow.\tThe verse longs to be freed from sorrow, the aim of liberation.\n",
+    "to_sha256": "f9db18ac8951a63fa9922d813dd1d82bfe715c9d0d9912e2c58ef9c145df0405",
+    "verse": "v:Vairagya Shataka 93"
    }
   ],
   "samples": {
@@ -481,7 +492,7 @@
     "unjudged": 0
    }
   },
-  "tags_sha256": "bbc7fffc53948b042b33561ddd51cec96d86361d0af4c86a00e2ab3ef878f375",
+  "tags_sha256": "f9db18ac8951a63fa9922d813dd1d82bfe715c9d0d9912e2c58ef9c145df0405",
   "threshold": 0.9
  },
  "baseline": {
