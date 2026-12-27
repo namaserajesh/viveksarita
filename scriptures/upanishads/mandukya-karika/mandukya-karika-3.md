@@ -247,7 +247,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 163, read 2026-12-15 and chec
 संभूतेरपवादाच्च संभवः प्रतिषिध्यते ।  
 को न्वेनं जनयेदिति कारणं प्रतिषिध्यते ॥ २५ ॥  
 
-EN (ours): From the censure of (worshipping) origination, arising is refuted, and by "who would produce him?" a cause is refuted.
+EN (ours): From the censure of (worshiping) origination, arising is refuted, and by "who would produce him?" a cause is refuted.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 164, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README.
