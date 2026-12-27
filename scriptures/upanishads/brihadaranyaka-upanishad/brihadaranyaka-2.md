@@ -140,7 +140,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 224, page image read 
 आयुरेति नैनं पुरा कालात्प्राणो ज-  
 हाति ॥ १० ॥  
 
-EN (ours): Gargya said: The very sound that rises up behind one who is walking, this very one I meditate on as Brahman. Ajatashatru said: Do not, do not discuss this one (with me). I indeed meditate on this one as life. Whoever meditates on this one in this way reaches the full span of life in this world; breath does not leave that person before the time.
+EN (ours): Gargya said: The very sound that rises up behind one who is walking, this very one I meditate on as Brahman. Ajatashatru said: Do not, do not discuss this one (with me). I indeed meditate on this one as the breath of life. Whoever meditates on this one in this way reaches the full span of life in this world; breath does not leave that person before the time.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 224 and 225, page image read twice independently on 2026-12-24 (leaves n243 and n244; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सर्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 84, page image read twice independently on 2026-12-24: agrees in words.
@@ -222,7 +222,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 228 and 229, page im
 भूत्कुत एतदागादिति तदु ह न मेने  
 गार्ग्यः ॥ १६ ॥  
 
-EN (ours): Ajatashatru said: When this one was asleep like this, this person who is made of understanding, where was it then, and from where has it come back like this? And of this Gargya had no idea.
+EN (ours): Ajatashatru said: When this one was asleep like this, this person who is made of understanding, where was it then, and from where has it come like this? And this Gargya did not know.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 236, page image read twice independently on 2026-12-24 (leaf n255; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 85, page image read twice independently on 2026-12-24: agrees in words.
@@ -309,7 +309,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 272 and 273, page im
 न्या पृथिव्यन्वायत्ता द्यौरुत्तरया नास्या-  
 न्नं क्षीयते य एवं वेद ॥ २ ॥  
 
-EN (ours): These seven that never run out stand by it. By these red streaks that are in the eye, Rudra is joined to it; by the water that is in the eye, Parjanya; by the pupil, Aditya; by the black, Agni; by the white, Indra; by the lower lashes the earth is joined to it, by the upper the sky. Whoever knows this, that person's food does not run out.
+EN (ours): These seven that never run out stand by it. By these red streaks that are in the eye, Rudra is attached to it; by the water that is in the eye, Parjanya; by the pupil, Aditya; by the black, Agni; by the white, Indra; by the lower lashes the earth is attached to it, by the upper the sky. Whoever knows this, that person's food does not run out.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 275, page image read twice independently on 2026-12-24 (leaf n294; see README.md), the two reads agreeing on every letter. The print writes ꣳ in राजयस्ताभिरेनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 85, page image read twice independently on 2026-12-24: agrees in words.
@@ -592,7 +592,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 308, page image read 
 मध्वनां पादावेकायनमेवं सर्वेषां वेदा-  
 नां वागेकायनम् ॥ ११ ॥  
 
-EN (ours): As the ocean is the one meeting place of all waters, so the skin is the one meeting place of all touches, so the two nostrils are the one meeting place of all smells, so the tongue is the one meeting place of all tastes, so sight is the one meeting place of all forms, so hearing is the one meeting place of all sounds, so the mind is the one meeting place of all intentions, so the heart is the one meeting place of all knowledge, so the two hands are the one meeting place of all deeds, so the organ of generation is the one meeting place of all bliss, so the organ of excretion is the one meeting place of all that is let go, so the two feet are the one meeting place of all roads, so speech is the one meeting place of all the Vedas.
+EN (ours): As the sea is the one meeting place of all waters, so the skin is the one meeting place of all touches, so the two nostrils are the one meeting place of all smells, so the tongue is the one meeting place of all tastes, so sight is the one meeting place of all forms, so hearing is the one meeting place of all sounds, so the mind is the one meeting place of all intentions, so the heart is the one meeting place of all knowledge, so the two hands are the one meeting place of all deeds, so the organ of generation is the one meeting place of all bliss, so the organ of excretion is the one meeting place of all that is let go, so the two feet are the one meeting place of all roads, so speech is the one meeting place of all the Vedas.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 310 and 311, page image read twice independently on 2026-12-24 (leaves n329 and n330; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सर्वासामपाꣳ, एकायनमेवꣳ, सर्वेषाꣳ, त्वगेकायनमेवꣳ, जिह्वैकायनमेवꣳ, चक्षुरेकायनमेवꣳ, शब्दानाꣳ, श्रोत्रमेकायनमेवꣳ, विद्यानाꣳ, हृदयमेकायनमेवꣳ, कर्मणाꣳ, हस्तावेकायनमेवꣳ, पायुरेकायनमेवꣳ, पादावेकायनमेवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 87, page image read twice independently on 2026-12-24: agrees in words.
@@ -874,7 +874,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 338, page image read 
 प्रत्यैरयतम् । स वां मधु प्रवोचदृताय-  
 न्त्वाष्ट्रं यद्दस्रावपि कक्ष्यं वामिति ॥ १७ ॥  
 
-EN (ours): This, indeed, is that honey which Dadhyach Atharvana told the two Ashvins. Seeing this, a seer said: You two Ashvins set the head of a horse on Dadhyach Atharvana. He, keeping true (to his word), told you the honey of Tvashtri, and also, you two workers of wonders, the one that is to be your secret.
+EN (ours): This, indeed, is that honey which Dadhyach Atharvana told the two Ashvins. Seeing this, a seer said: You two Ashvins set the head of a horse on Dadhyach Atharvana. He, keeping true (to his word), told you the honey of Tvashtri, and also, you two workers of wonders, the one that is your secret.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 341, page image read twice independently on 2026-12-24 (leaf n360; see README.md), the two reads agreeing on every letter. The print writes ꣳ in दधीचेऽश्व्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 89, page image read twice independently on 2026-12-24: differs in words, reading पश्यन्नवोचदाथर्वणायाश्विनादधीचेश्व्यꣳ for पश्यन्नवोचत् आथर्वणायाश्विनौ दधीचेऽश्व्यꣳ.

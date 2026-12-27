@@ -72,7 +72,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 697, page image read
 एवं वेद यमित्येकमक्षरमेति स्वर्गं लोकं  
 य एवं वेद ॥ १ ॥  
 
-EN (ours): This is Prajapati: the heart. This is Brahman, this is all. It has three syllables: hri, da, yam (hridayam, the heart). Hri is one syllable. To whoever knows this, one's own people and others bring (gifts). Da is one syllable. To whoever knows this, one's own people and others give. Yam is one syllable. Whoever knows this goes to the world of heaven.
+EN (ours): This is Prajapati: the heart. This is Brahman, this is all. It has three syllables, hridayam (the heart). Hri is one syllable. To whoever knows this, one's own people and others bring (gifts). Da is one syllable. To whoever knows this, one's own people and others give. Yam is one syllable. Whoever knows this goes to the world of heaven.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -103,7 +103,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 703, page image read
 भयतः सत्येन परिगृहीतं सत्यभूयमेव  
 भवति नैवं विद्वांसमनृतं हिनस्ति ॥ १ ॥  
 
-EN (ours): In the beginning this (world) was water alone. That water brought forth truth. Truth is Brahman. Brahman (brought forth) Prajapati, Prajapati the gods. Those gods meditate on truth alone. It has three syllables, satyam (truth): sa is one syllable, ti is one syllable, yam is one syllable. The first and the last syllables are truth; in the middle is untruth. This untruth is held on both sides by truth: it comes to be truth itself. Untruth does not harm one who knows this.
+EN (ours): In the beginning this (world) was water alone. That water created truth. Truth is Brahman. Brahman (created) Prajapati, Prajapati the gods. Those gods meditate on truth alone. It has three syllables, satyam (truth): sa is one syllable, ti is one syllable, yam is one syllable. The first and the last syllables are truth; in the middle is untruth. This untruth is held on both sides by truth: it comes to be truth itself. Untruth does not harm one who knows this.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -119,7 +119,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 705, page image read
 तन्मण्डलं पश्यति नैनमेते रश्मयः प्र-  
 त्यायन्ति ॥ २ ॥  
 
-EN (ours): What that truth is, that is the sun yonder. The person who is in that orb, and the person who is here in the right eye: these two are founded on each other. That one is founded on this one by the rays, this one on that one by the breaths. When one is about to depart, one sees that orb quite clear. Those rays do not come back to one.
+EN (ours): What that truth is, that is the sun yonder. The person who is in that disk, and the person who is here in the right eye: these two are founded on each other. That one is founded on this one by the rays, this one on that one by the breaths. When one is about to depart, one sees that disk quite clear. Those rays do not come back to one.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -134,7 +134,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 707, page image read
 निषदहरिति हन्ति पाप्मानं जहाति च  
 य एवं वेद ॥ ३ ॥  
 
-EN (ours): Of the person who is in that orb, bhuh is the head: the head is one, and this syllable is one. Bhuvah is the arms: the arms are two, and these syllables are two. Svah is the feet: the feet are two, and these syllables are two. The hidden teaching of that person is: day (ahar). Whoever knows this destroys evil and leaves it behind.
+EN (ours): Of the person who is in that disk, bhuh is the head: the head is one, and this syllable is one. Bhuvah is the arms: the arms are two, and these syllables are two. Svah is the feet: the feet are two, and these syllables are two. The hidden teaching of that person is: day (ahar). Whoever knows this destroys evil and leaves it behind.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -162,7 +162,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 710, page image read
 सर्वस्येशानः सर्वस्याधिपतिः सर्वमिदं प्र-  
 शास्ति यदिदं किं च ॥ १ ॥  
 
-EN (ours): This person, made of mind, whose truth is light, is within the heart, (small) as a grain of rice or of barley. This one is the Lord of all, the overlord of all. This one governs all this, whatever there is.
+EN (ours): This person, made of mind, whose truth is light, is there within the heart, (small) as a grain of rice or of barley. This one is the Lord of all, the overlord of all. This one rules all this, whatever there is.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -240,7 +240,7 @@ EN (ours): This is indeed the highest discipline: what one suffers when one is i
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
-Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 717, page image read twice independently on 2026-12-24 (leaf n46; see README.md), the two reads agreeing on every letter. The print numbers this passage ११; it is numbered 5.11.1 by its place. The print writes ꣳ in परमꣳ, प्रेतमरण्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: differs in words: it lacks य between जयति and एवं, both times.
+Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 717, page image read twice independently on 2026-12-24 (leaf n46; see README.md), the two reads agreeing on every letter. The print numbers this passage ११; it is numbered 5.11.1 by its place. The print writes ꣳ in परमꣳ, प्रेतमरण्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: differs in words: it lacks य between जयति and एवं, the first and second times.
 
 ## 5.12.1
 
@@ -259,7 +259,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 717, page image read
 ह वा अस्मिन्भूतानि विशन्ति सर्वा-  
 णि भूतानि रमन्ते य एवं वेद ॥ १ ॥  
 
-EN (ours): Food is Brahman, some say. It is not so, for food goes bad without breath. Breath is Brahman, some say. It is not so, for breath dries up without food. But when these two deities have become one, they reach the highest state. About this Pratrida said to his father: What good could I do to one who knows this? What harm could I do to such a one? (His father), with (a wave of) the hand, said: No, Pratrida. Who reaches the highest state by becoming one with these two? And he told him this: Vi. Food is vi, for in food all these beings have entered (vishtani). (And he said:) Ram. Breath is ram, for in breath all these beings delight (ramante). All beings enter into, all beings delight in, whoever knows this.
+EN (ours): Food is Brahman, some say. It is not so, for food goes bad without breath. Breath is Brahman, some say. It is not so, for breath dries up without food. But when these two deities have become one, they reach the highest state. About this Pratrida said to his father: What good could I do to one who knows this? What harm could I do to such a one? (His father), with (a wave of) the hand, said: No, Pratrida. But who reaches the highest state by becoming one with these two? And he told him this: Vi. Food is vi, for in food all these beings have entered (vishtani). (And he said:) Ram. Breath is ram, for in breath all these beings delight (ramante). All beings enter into, all beings delight in, whoever knows this.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  

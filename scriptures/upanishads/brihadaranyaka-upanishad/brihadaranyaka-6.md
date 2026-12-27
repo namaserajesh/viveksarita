@@ -34,7 +34,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 742, page image read
 हि समे च दुर्गे च प्रतितिष्ठति प्रतिति-  
 ष्ठति समे प्रतितिष्ठति दुर्गे य एवं वेद ॥ ३ ॥  
 
-EN (ours): Whoever knows the foundation stands firm: on level ground that person stands firm, on rough ground that person stands firm. Sight is indeed the foundation, for by sight one stands firm both on level ground and on rough ground. Whoever knows this stands firm on level ground, stands firm on rough ground.
+EN (ours): Whoever knows the foundation stands firm on level ground, stands firm on rough ground. Sight is indeed the foundation, for by sight one stands firm both on level ground and on rough ground. Whoever knows this stands firm on level ground, stands firm on rough ground.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -160,8 +160,8 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 748, page image read
 गत्योवाच कथमशकत मदृते जीवितु-  
 मिति ते होचुर्यथा क्लीबा अप्रजायमाना  
 रेतसा प्राणन्तः प्राणेन वदन्तो वाचा  
-पश्यन्तश्चक्षुषा शृण्वन्तः श्रोत्रेण विद्वा-  
-ंसो मनसैवमजीविष्मेति प्रविवेश ह  
+पश्यन्तश्चक्षुषा शृण्वन्तः श्रोत्रेण विद्वां-  
+सो मनसैवमजीविष्मेति प्रविवेश ह  
 रेतः ॥ १२ ॥  
 
 EN (ours): Seed departed. Having stayed away a year, it came back and said: How have you been able to live without me? They said: Like the impotent, not begetting with seed, breathing with the breath, speaking with speech, seeing with sight, hearing with hearing, knowing with the mind: so we lived. Seed went in.
@@ -273,7 +273,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 762, page image read
 यांचकाराथ हास्मा अर्घ्यं चकार तं हो-  
 वाच वरं भगवते गौतमाय दद्म इति ॥ ४ ॥  
 
-EN (ours): (The father) said: You should know us, my son, to be such that whatever I know, I have told you all of it. But come, let us go there and live the student's life of chastity. (The son said:) Go yourself, sir. So Gautama came to where Pravahana Jaivali was. (The king) had a seat brought for him and had water fetched, and then paid him the honor due to a guest. He said to him: We give a boon to the revered Gautama.
+EN (ours): (The father) said: You should know us, my son, to be such that whatever I know, I have told you all of it. But come, let us go there and live the student's life of chastity. (The son said:) Go yourself, sir. So Gautama came to where Pravahana Jaivali was. (The king) brought him a seat and had water fetched, and then paid him the honor due to a guest. He said to him: We give a boon to the revered Gautama.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -521,7 +521,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 788, page image read
 वनयति प्रजापतये स्वाहेत्यग्नौ हुत्वा  
 मन्थे संस्रवमवनयति ॥ ३ ॥  
 
-EN (ours): With the words: svaha to fire, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to Soma, one makes an offering in the fire and lets the remains drip into the mash. With the words: bhuh, svaha, one makes an offering in the fire and lets the remains drip into the mash. With the words: bhuvah, svaha, one makes an offering in the fire and lets the remains drip into the mash. With the words: svah, svaha, one makes an offering in the fire and lets the remains drip into the mash. With the words: bhuh, bhuvah, svah, svaha, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to the sacred power, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to the ruling power, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to what has been, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to what will be, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to everything, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to all, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to Prajapati, one makes an offering in the fire and lets the remains drip into the mash.
+EN (ours): With the words: svaha to Agni, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to Soma, one makes an offering in the fire and lets the remains drip into the mash. With the words: bhuh, svaha, one makes an offering in the fire and lets the remains drip into the mash. With the words: bhuvah, svaha, one makes an offering in the fire and lets the remains drip into the mash. With the words: svah, svaha, one makes an offering in the fire and lets the remains drip into the mash. With the words: bhuh, bhuvah, svah, svaha, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to the sacred power, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to the ruling power, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to what has been, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to what will be, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to everything, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to all, one makes an offering in the fire and lets the remains drip into the mash. With the words: svaha to Prajapati, one makes an offering in the fire and lets the remains drip into the mash.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -712,7 +712,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 797, page image read
 सुकृतं वृङ्क्तेऽथ य इदमविद्वानधोपहासं  
 चरत्यास्य स्त्रियः सुकृतं वृञ्जते ॥ ३ ॥  
 
-EN (ours): Her organ of generation is the altar, the hairs are the sacred grass, the skin is the Soma press. The (fire) lit in the middle, the two lips are (the pressing boards). As great as the world is of one who sacrifices with the Vajapeya, so great is the world of one who, knowing this, practices union: he takes for himself the good deeds of these women. But one who practices union without knowing this, women take his good deeds for themselves.
+EN (ours): Her organ of generation is the altar, the hairs are the sacred grass, the skin is the Soma press. In the middle is the lit (fire); the two lips are (the pressing boards). As great as the world is of one who sacrifices with the Vajapeya, so great is the world of one who, knowing this, practices union: he takes for himself the good deeds of these women. But one who practices union without knowing this, women take his good deeds for themselves.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -729,7 +729,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 797, page image read
 वा इदं सुप्तस्य वा जाग्रतो वा रेतः स्क-  
 न्दति ॥ ४ ॥  
 
-EN (ours): This is indeed what Uddalaka Aruni, who knew it, used to say; this is indeed what Naka Maudgalya, who knew it, used to say; this is indeed what Kumaraharita, who knew it, used to say: Many mortals, Brahmins by descent (only), depart from this world without vigor, without good deeds, those who practice union without knowing this. If this seed is spilled, much (or little), by one asleep or awake,
+EN (ours): This is indeed what Uddalaka Aruni, who knew it, used to say; this is indeed what Naka Maudgalya, who knew it, used to say; this is indeed what Kumaraharita, who knew it, used to say: Many mortals, Brahmins by descent (only), depart from this world without vigor, without good deeds, those who practice union without knowing this. (If) this seed is spilled, much (or little), by one asleep or awake,
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -859,7 +859,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 803, page image read
 वृषल्युपहन्यात्त्रिरात्रान्त आप्लुत्य व्री-  
 हीनवघातयेत् ॥ १३ ॥  
 
-EN (ours): Now if the monthly course comes to a man's wife, for three days she should drink from a metal goblet and wear clothes that have not been washed. No low-caste man and no low-caste woman should touch her. At the end of the three nights she should bathe, and he should have her thresh rice.
+EN (ours): Now if the monthly course comes to a man's wife, for three days she should drink from a goblet and wear new, unwashed clothes. No low-caste man and no low-caste woman should touch her. At the end of the three nights she should bathe, and he should have her thresh rice.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -872,7 +872,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 804, page image read
 दनं पाचयित्वा सर्पिष्मन्तमश्नीयातामी-  
 श्वरौ जनयितवै ॥ १४ ॥  
 
-EN (ours): If one wishes: May a fair son be born to me, may he recite one Veda, may he reach the full span of life, the two should have rice cooked with milk and eat it with ghee. They are then able to beget (him).
+EN (ours): If one wishes: May a fair son be born to me, may he recite (one) Veda, may he reach the full span of life, the two should have rice cooked with milk and eat it with ghee. They are then able to beget (him).
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -943,7 +943,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 807, page image read
 त्युत्तिष्ठातो विश्वावसोऽन्यामिच्छ प्रपू-  
 र्व्यां सं जायां पत्या सहेति ॥ १९ ॥  
 
-EN (ours): Then, toward morning, he prepares the ghee by the rule for food cooked in the pot, and offers of the food cooked in the pot, portion by portion, (saying): Svaha to fire. Svaha to Anumati. Svaha to the god Savitar, whose prompting is true. Having offered, he takes up (what is left) and eats. Having eaten, he gives (some) to the other (his wife). He washes both hands, fills a water vessel and sprinkles her with it three times, (saying): Rise up from here, Vishvavasu; seek another, a young woman; (leave) the wife together with her husband.
+EN (ours): Then, toward morning, he prepares the ghee by the rule for food cooked in the pot, and offers of the food cooked in the pot, portion by portion, (saying): Svaha to Agni. Svaha to Anumati. Svaha to the god Savitar, whose prompting is true. Having offered, he takes up (what is left) and eats. Having eaten, he gives (some) to the other (his wife). He washes both hands, fills a water vessel and sprinkles her with it three times, (saying): Rise up from here, Vishvavasu; seek another, a young woman; (leave) the wife together with her husband.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -951,8 +951,8 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 807, page image read
 
 ## 6.4.20
 
-अथैनामभिपद्यतेऽमोऽहमस्मि सा त्व-  
-ं सा त्वमस्यमोऽहं सामाहमस्मि ऋ-  
+अथैनामभिपद्यतेऽमोऽहमस्मि सा त्वं  
+सा त्वमस्यमोऽहं सामाहमस्मि ऋ-  
 क्त्वं द्यौरहं पृथिवी त्वं तावेहि संर-  
 भावहै सह रेतो दधावहै पुंसे पुत्राय  
 वित्तय इति ॥ २० ॥  
@@ -1002,7 +1002,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 809, page image read
 स्यायं व्रजः कृतः सार्गलः सपरिश्रयः ।  
 तमिन्द्र निर्जहि गर्भेण सावरां सहेति ॥ २३ ॥  
 
-EN (ours): When she is about to give birth, he sprinkles her with water, (saying): As the wind stirs a lotus pond on every side, so may your embryo stir and come out together with the afterbirth. This is Indra's pen, made with a bolt, with a fence around it. Indra, drive it out, the afterbirth together with the embryo.
+EN (ours): When she is about to give birth, he sprinkles her with water, (saying): As the wind stirs a lotus pond on every side, so may your embryo stir and come out together with the membrane. This is Indra's pen, made with a bolt, with a fence around it. Indra, drive it out, the afterbirth together with the embryo.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -1010,8 +1010,8 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 810, page image read
 
 ## 6.4.24
 
-जातेऽग्निमुपसमाधायाङ्क आधाय क-  
-ंसे पृषदाज्यं संनीय पृषदाज्यस्योप-  
+जातेऽग्निमुपसमाधायाङ्क आधाय कं-  
+से पृषदाज्यं संनीय पृषदाज्यस्योप-  
 घातं जुहोत्यस्मिन्सहस्रं पुष्यासमेधमानः  
 स्वे गृहे । अस्योपसन्द्यां मा च्छैत्सीत्प्र-  
 जया च पशुभिश्च स्वाहा । मयि प्राणां-  
@@ -1138,8 +1138,8 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 814, page image read
 त्कश्यपाद्धरितः कश्यपः शिल्पात्कश्य-  
 पाच्छिल्पः कश्यपः कश्यपान्नैध्रुवेः क-  
 श्यपो नैध्रुविर्वाचो वागम्भिण्या अम्भि-  
-ण्यादित्यादादित्यानीमानि शुक्लानि यजू-  
-ंषि वाजसनेयेन याज्ञवल्क्येनाख्या-  
+ण्यादित्यादादित्यानीमानि शुक्लानि यजूं-  
+षि वाजसनेयेन याज्ञवल्क्येनाख्या-  
 यन्ते ॥ ३ ॥  
 
 EN (ours): (learned it) from Yajnavalkya, Yajnavalkya from Uddalaka, Uddalaka from Aruna, Aruna from Upaveshi, Upaveshi from Kushri, Kushri from Vajashravas, Vajashravas from Jihvavat Badhyoga, Jihvavat Badhyoga from Asita Varshagana, Asita Varshagana from Harita Kashyapa, Harita Kashyapa from Shilpa Kashyapa, Shilpa Kashyapa from Kashyapa Naidhruvi, Kashyapa Naidhruvi from Speech, Speech from Ambhini, Ambhini from the sun. These white Yajus formulas, which come from the sun, are told by Vajasaneya Yajnavalkya.
@@ -1160,7 +1160,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 815, page image read
 कावषेयः प्रजापतेः प्रजापतिर्ब्रह्मणो ब्रह्म  
 स्वयंभु ब्रह्मणे नमः ॥ ४ ॥  
 
-EN (ours): (The line is) the same down to the son of Samjivi. The son of Samjivi (learned it) from Mandukayani, Mandukayani from Mandavya, Mandavya from Kautsa, Kautsa from Mahitthi, Mahitthi from Vamakakshayana, Vamakakshayana from Shandilya, Shandilya from Vatsya, Vatsya from Kushri, Kushri from Yajnavachas Rajastambayana, Yajnavachas Rajastambayana from Tura Kavasheya, Tura Kavasheya from Prajapati, Prajapati from Brahman. Brahman is self-born. Homage to Brahman.
+EN (ours): (The line is) the same down to the son of Samjivi. The son of Samjivi (learned it) from Mandukayani, Mandukayani from Mandavya, Mandavya from Kautsa, Kautsa from Mahitthi, Mahitthi from Vamakakshayana, Vamakakshayana from Shandilya, Shandilya from Vatsya, Vatsya from Kushri, Kushri from Yajnavachas Rajastambayana, Yajnavachas Rajastambayana from Tura Kavasheya, Tura Kavasheya from Prajapati, Prajapati from Brahman. Brahman is self-existent. Homage to Brahman.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  

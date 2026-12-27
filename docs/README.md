@@ -809,7 +809,7 @@ flowchart TD
 | [Brihadaranyaka 6.1.11](../scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-6.md#L141) | [Chandogya 5.1.9](../scriptures/upanishads/chandogya-upanishad/chandogya-5.md#L100) | near, 0.61 |
 | [Brihadaranyaka 6.1.12](../scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-6.md#L157) | [Chandogya 5.1.10](../scriptures/upanishads/chandogya-upanishad/chandogya-5.md#L114) | near, 0.658 |
 | [Brihadaranyaka 6.1.12](../scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-6.md#L157) | [Chandogya 5.1.11](../scriptures/upanishads/chandogya-upanishad/chandogya-5.md#L128) | near, 0.703 |
-| [Brihadaranyaka 6.1.12](../scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-6.md#L157) | [Chandogya 5.1.8](../scriptures/upanishads/chandogya-upanishad/chandogya-5.md#L86) | near, 0.756 |
+| [Brihadaranyaka 6.1.12](../scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-6.md#L157) | [Chandogya 5.1.8](../scriptures/upanishads/chandogya-upanishad/chandogya-5.md#L86) | near, 0.738 |
 | [Brihadaranyaka 6.1.14](../scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-6.md#L187) | [Chandogya 5.1.14](../scriptures/upanishads/chandogya-upanishad/chandogya-5.md#L167) | near, 0.607 |
 | [Brihadaranyaka 6.1.4](../scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-6.md#L43) | [Chandogya 5.1.4](../scriptures/upanishads/chandogya-upanishad/chandogya-5.md#L40) | near, 0.621 |
 | [Brihadaranyaka 6.1.5](../scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-6.md#L56) | [Chandogya 5.1.5](../scriptures/upanishads/chandogya-upanishad/chandogya-5.md#L51) | near, 0.636 |

@@ -35,7 +35,7 @@ EN (ours): He said to them: Brahmins, sirs, let the one among you who is foremos
 
 Status: single-source  
 Edition: vani-vilas-sankara-works-9-1910  
-Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 355, 356 and 358, page image read twice independently on 2026-12-24 (leaves n24 and n25; see README.md), the two reads agreeing on every letter. The print writes ꣳ in वयꣳ, तꣳ (written ं). The end of the passage, from स होवाच नमो वयं on, stood on printed p. 356, which is missing in every scan of the print that was found; it is stored from the witness, on which both of its reads agree. Witness: the 1925 Nirnaya Sagar print, printed p. 90, page image read twice independently on 2026-12-24: agrees in words.
+Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 355, page image read twice independently on 2026-12-24 (leaf n24; see README.md), the two reads agreeing on every letter. The end of the passage, from वाच of स होवाच on, stood on printed p. 356, which is missing in every scan of the print that was found; it is stored from the witness, on which both of its reads agree. The 1925 print writes ꣳ in वयꣳ, तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 90, page image read twice independently on 2026-12-24: agrees in words in the part that the 1910 print has.
 
 ## 3.1.3
 
@@ -343,7 +343,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 380 and 381, page im
 पारिक्षिता अभवन्स त्वा पृच्छामि या-  
 ज्ञवल्क्य क्व पारिक्षिता अभवन्निति ॥ १ ॥  
 
-EN (ours): Then Bhujyu Lahyayani questioned him. Yajnavalkya, he said, we were traveling around among the Madras as wandering students. We came to the house of Patanchala Kapya. He had a daughter who was seized by a gandharva. We asked him: Who are you? He said: Sudhanvan, of the line of Angiras. When we asked him about the ends of the worlds, we said to him: Where did the Parikshitas come to be? Where did the Parikshitas come to be? I ask you this, Yajnavalkya: Where did the Parikshitas come to be?
+EN (ours): Then Bhujyu Lahyayani questioned him. Yajnavalkya, he said, we were traveling around among the Madras as wandering students. We came to the house of Patanjala Kapya. He had a daughter who was seized by a gandharva. We asked him: Who are you? He said: Sudhanvan, of the line of Angiras. When we asked him about the ends of the worlds, we said to him: Where did the Parikshitas come to be? Where did the Parikshitas come to be? I ask you this, Yajnavalkya: Where did the Parikshitas come to be?
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -366,7 +366,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 394 and 395, page im
 र्मृत्युं जयति य एवं वेद ततो ह भुज्यु-  
 र्लाह्यायनिरुपरराम ॥ २ ॥  
 
-EN (ours): He said: That one surely told you: They went where those who offer the Ashvamedha go. And where do those who offer the Ashvamedha go? This world measures thirty-two days' journeys of the god's chariot. The earth surrounds it on every side, twice as large. The ocean surrounds that earth on every side, twice as large. Then, as wide as the edge of a razor, or as the wing of a fly, so wide is the space in between. Indra became a bird and handed them over to Vayu. Vayu placed them in himself and brought them to where those who offer the Ashvamedha had come to be. In some such way, indeed, he praised Vayu alone. Therefore Vayu alone is the single things, and Vayu is the whole together. Whoever knows this overcomes dying again. At that, Bhujyu Lahyayani stopped (asking).
+EN (ours): He said: That one surely told you: They went where those who offer the Ashvamedha go. And where do those who offer the Ashvamedha go? This world measures thirty-two days' journeys of the god's chariot. The earth surrounds it on every side, twice as large. The sea surrounds that earth on every side, twice as large. Then, as wide as the edge of a razor, or as the wing of a fly, so wide is the space in between. Indra became an eagle and handed them (the Parikshitas) over to Vayu. Vayu placed them in himself and brought them to where those who offer the Ashvamedha had come to be. In some such way, indeed, he praised Vayu alone. Therefore Vayu alone is the single things, and Vayu is the whole together. Whoever knows this overcomes dying again. At that, Bhujyu Lahyayani stopped (asking).
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -499,7 +499,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 422 and 423, page im
 ति यो वा इदं कश्चिद्ब्रूयाद्वेद वेदेति  
 यथा वेत्थ तथा ब्रूहीति ॥ १ ॥  
 
-EN (ours): Then Uddalaka Aruni questioned him. Yajnavalkya, he said, we were living among the Madras, in the house of Patanchala Kapya, studying the sacrifice. He had a wife who was seized by a gandharva. We asked him: Who are you? He said: Kabandha Atharvana. He said to Patanchala Kapya and to the students of the sacrifice: Do you know, Kapya, the thread by which this world and the other world and all beings are strung together? Patanchala Kapya said: I do not know it, sir. He said to Patanchala Kapya and to the students of the sacrifice: Do you know, Kapya, the inner controller that controls this world and the other world and all beings from inside? Patanchala Kapya said: I do not know it, sir. He said to Patanchala Kapya and to the students of the sacrifice: Whoever knows that thread, Kapya, and that inner controller, knows Brahman, knows the worlds, knows the gods, knows the Vedas, knows the beings, knows the self, knows everything. So he told them, and I know it. If you, Yajnavalkya, drive away the cows of Brahman without knowing that thread and that inner controller, your head will fall off. (Yajnavalkya said:) I do know that thread, Gautama, and that inner controller. (Uddalaka said:) Anyone at all might say this: I know, I know. Say it the way you know it.
+EN (ours): Then Uddalaka Aruni questioned him. Yajnavalkya, he said, we were living among the Madras, in the house of Patanjala Kapya, studying the sacrifice. He had a wife who was seized by a gandharva. We asked him: Who are you? He said: Kabandha Atharvana. He said to Patanjala Kapya and to the students of the sacrifice: Do you know, Kapya, the thread by which this world and the other world and all beings are strung together? Patanjala Kapya said: I do not know it, sir. He said to Patanjala Kapya and to the students of the sacrifice: Do you know, Kapya, the inner controller that controls this world and the other world and all beings from inside? Patanjala Kapya said: I do not know it, sir. He said to Patanjala Kapya and to the students of the sacrifice: Whoever knows that thread, Kapya, and that inner controller, knows Brahman, knows the worlds, knows the gods, knows the Vedas, knows the beings, knows the self, knows everything. So he told them, and I know it. If you, Yajnavalkya, drive away the cows of Brahman without knowing that thread and that inner controller, your head will fall off. (Yajnavalkya said:) I do know that thread, Gautama, and that inner controller. (Uddalaka said:) Anyone at all might say this: I know, I know. Say it the way you know it.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -680,7 +680,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 434, page image read 
 णि भूतान्यन्तरो यमयत्येष त आत्मा-  
 न्तर्याम्यमृत इत्यधिभूतमथाध्यात्मम् ॥ १५ ॥  
 
-EN (ours): It stands in all beings and is inside all beings; all beings do not know it; all beings are its body; it controls all beings from inside: this is your self, the inner controller, the deathless. So much with regard to beings. Now with regard to the self.
+EN (ours): It stands in all beings and is inside all beings; none of all these beings knows it; all beings are its body; it controls all beings from inside: this is your self, the inner controller, the deathless. So much with regard to beings. Now with regard to the self.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -812,7 +812,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 439, page image read 
 त्वा द्वाभ्यां प्रश्नाभ्यामुपोदस्थां तौ मे  
 ब्रूहीति पृच्छ गार्गीति ॥ २ ॥  
 
-EN (ours): She said: Yajnavalkya, as a man of Kashi or a man of Videha, a warrior's son, might string his unstrung bow, take in his hand two pointed arrows that pierce the enemy through, and stand up close (to his foe), just so have I stood up close to you with two questions. Answer me these. (Yajnavalkya said:) Ask, Gargi.
+EN (ours): She said: Yajnavalkya, as a man of Kashi or a man of Videha, a warrior's son, might string his unstrung bow, take in his hand two pointed arrows that pierce rivals through, and stand up close (to his foe), just so have I stood up close to you with two questions. Answer me these. (Yajnavalkya said:) Ask, Gargi.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -850,7 +850,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 441, page image read 
 यो म एतं व्यवोचोऽपरस्मै धारयस्वेति  
 पृच्छ गार्गीति ॥ ५ ॥  
 
-EN (ours): She said: I bow to you, Yajnavalkya, who have settled this one for me. Make yourself ready for the other. (Yajnavalkya said:) Ask, Gargi.
+EN (ours): She said: Homage to you, Yajnavalkya, who have explained this one to me. Make yourself ready for the other. (Yajnavalkya said:) Ask, Gargi.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -981,7 +981,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 452, page image read 
 त्रयश्च त्री च शता त्रयश्च त्री च सह-  
 स्रेति ॥ १ ॥  
 
-EN (ours): Then Vidagdha Shakalya questioned him. How many gods are there, Yajnavalkya? He answered by this very nivid: As many as are named in the nivid of the (hymn to the) All-Gods: three and three hundred, and three and three thousand. Yes, he said. Just how many gods are there, Yajnavalkya? Thirty-three. Yes, he said. Just how many gods are there, Yajnavalkya? Six. Yes, he said. Just how many gods are there, Yajnavalkya? Three. Yes, he said. Just how many gods are there, Yajnavalkya? Two. Yes, he said. Just how many gods are there, Yajnavalkya? One and a half. Yes, he said. Just how many gods are there, Yajnavalkya? One. Yes, he said. Which are those three and three hundred, and three and three thousand?
+EN (ours): Then Vidagdha Shakalya questioned him. How many gods are there, Yajnavalkya? He answered by this very nivid: As many as are named in the nivid of the (recitation to the) All-Gods: three and three hundred, and three and three thousand. Yes, he said. Just how many gods are there, Yajnavalkya? Thirty-three. Yes, he said. Just how many gods are there, Yajnavalkya? Six. Yes, he said. Just how many gods are there, Yajnavalkya? Three. Yes, he said. Just how many gods are there, Yajnavalkya? Two. Yes, he said. Just how many gods are there, Yajnavalkya? One and a half. Yes, he said. Just how many gods are there, Yajnavalkya? One. Yes, he said. Which are those three and three hundred, and three and three thousand?
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -990,8 +990,8 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 455 and 456, page im
 ## 3.9.2
 
 स होवाच महिमान एवैषामेते त्रय-  
-स्त्रिंशत्त्वेव देवा इति कतमे ते त्रयस्त्रि-  
-ंशदित्यष्टौ वसव एकादश रुद्रा द्वाद-  
+स्त्रिंशत्त्वेव देवा इति कतमे ते त्रयस्त्रिं-  
+शदित्यष्टौ वसव एकादश रुद्रा द्वाद-  
 शादित्यास्त एकत्रिंशदिन्द्रश्चैव प्रजाप-  
 तिश्च त्रयस्त्रिंशाविति ॥ २ ॥  
 
@@ -1378,7 +1378,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 477 and 478, page im
 सर्वान्वा वः पृच्छामीति ते ह ब्राह्मणा  
 न दधृषुः ॥ २७ ॥  
 
-EN (ours): Then he said: Brahmins, sirs, whoever among you wishes, let that one question me, or all of you question me. Or whoever among you wishes, that one of you I will question, or I will question all of you. Those Brahmins did not dare.
+EN (ours): Then he said: Brahmins, sirs, whoever among you wishes, let that one question me, or all of you question me. Whoever among you wishes, that one of you I will question, or I will question all of you. Those Brahmins did not dare.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  

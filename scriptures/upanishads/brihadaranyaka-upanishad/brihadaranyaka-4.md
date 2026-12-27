@@ -41,7 +41,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 493 and 494, page im
 च याज्ञवल्क्यः पिता मेऽमन्यत नाननु-  
 शिष्य हरेतेति ॥ २ ॥  
 
-EN (ours): (Yajnavalkya said:) Let us hear what anyone has told you. (Janaka said:) Jitvan Shailini told me: Speech is Brahman. (Yajnavalkya said:) As one who has a mother, a father and a teacher would say it, so did Shailini say this: Speech is Brahman. For what could there be for one who does not speak? But did he tell you its dwelling and its foundation? (Janaka said:) He did not tell me. (Yajnavalkya said:) Then this (Brahman) has only one foot, Your Majesty. (Janaka said:) Then tell us yourself, Yajnavalkya. (Yajnavalkya said:) Speech itself is the dwelling, space is the foundation. One should meditate on it as knowing. (Janaka said:) What makes it knowing, Yajnavalkya? Speech itself, Your Majesty, he said. By speech, Your Majesty, a kinsman is known; the Rigveda, the Yajurveda, the Samaveda, the (verses of) Atharvan and Angiras, history, ancient lore, the branches of knowledge, the hidden teachings, the verses, the sutras, the further explanations, the explanations, what is sacrificed, what is offered, what is given to eat, what is given to drink, this world and the other world and all beings are known by speech alone, Your Majesty. Speech, Your Majesty, is the highest Brahman. Speech does not leave the person who, knowing this, meditates on it; all beings flow toward that person, who, having become a god, goes to the gods. I give (you) a thousand (cows) with a bull like an elephant, said Janaka of Videha. Yajnavalkya said: My father held that one should not take (a gift) without having taught.
+EN (ours): (Yajnavalkya said:) Let us hear what anyone has told you. (Janaka said:) Jitvan Shailini told me: Speech is Brahman. (Yajnavalkya said:) As one who has a mother, a father and a teacher would say it, so did Shailini say this: Speech is Brahman. For what could there be for one who does not speak? But did he tell you its dwelling and its foundation? (Janaka said:) He did not tell me. (Yajnavalkya said:) Then this (Brahman) has only one foot, Your Majesty. (Janaka said:) Then tell us yourself, Yajnavalkya. (Yajnavalkya said:) Speech itself is the dwelling, space is the foundation. One should meditate on it as knowing. (Janaka said:) What is its knowingness, Yajnavalkya? Speech itself, Your Majesty, he said. By speech, Your Majesty, a kinsman is known; the Rigveda, the Yajurveda, the Samaveda, the (verses of) Atharvan and Angiras, history, ancient lore, the branches of knowledge, the hidden teachings, the verses, the sutras, the further explanations, the explanations, what is sacrificed, what is offered, what is given to eat, what is given to drink, this world and the other world and all beings are known by speech alone, Your Majesty. Speech, Your Majesty, is the highest Brahman. Speech does not leave the person who, knowing this, meditates on it; all beings flow toward that person, who, having become a god, goes to the gods. I give (you) a thousand (cows) with a bull like an elephant, said Janaka of Videha. Yajnavalkya said: My father held that one should not take (a gift) without having taught.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -282,7 +282,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 513, page image read 
 त्येनैवायं ज्योतिषास्ते पल्ययते कर्म कु-  
 रुते विपल्येतीत्येवमेवैतद्याज्ञवल्क्य ॥ २ ॥  
 
-EN (ours): (Janaka said:) Yajnavalkya, what light does this person have? The light of the sun, Your Majesty, he said. By the sun itself as light this (person) sits, goes about, does work and comes back. (Janaka said:) Just so it is, Yajnavalkya.
+EN (ours): (Janaka said:) Yajnavalkya, what light does this person have? The light of the sun, Your Majesty, he said. By the sun itself as light this (person) sits, goes about, does work and comes back. (Janaka said:) That is just so, Yajnavalkya.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -296,7 +296,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 514, page image read 
 षास्ते पल्ययते कर्म कुरुते विपल्येतीत्ये-  
 वमेवैतद्याज्ञवल्क्य ॥ ३ ॥  
 
-EN (ours): (Janaka said:) When the sun has set, Yajnavalkya, what light does this person have? (Yajnavalkya said:) The moon itself is this person's light. By the moon itself as light this (person) sits, goes about, does work and comes back. (Janaka said:) Just so it is, Yajnavalkya.
+EN (ours): (Janaka said:) When the sun has set, Yajnavalkya, what light does this person have? (Yajnavalkya said:) The moon itself is this person's light. By the moon itself as light this (person) sits, goes about, does work and comes back. (Janaka said:) That is just so, Yajnavalkya.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -310,7 +310,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 516, page image read 
 तिषास्ते पल्ययते कर्म कुरुते विपल्येती-  
 त्येवमेवैतद्याज्ञवल्क्य ॥ ४ ॥  
 
-EN (ours): (Janaka said:) When the sun has set, Yajnavalkya, and the moon has set, what light does this person have? (Yajnavalkya said:) Fire itself is this person's light. By fire itself as light this (person) sits, goes about, does work and comes back. (Janaka said:) Just so it is, Yajnavalkya.
+EN (ours): (Janaka said:) When the sun has set, Yajnavalkya, and the moon has set, what light does this person have? (Yajnavalkya said:) Fire itself is this person's light. By fire itself as light this (person) sits, goes about, does work and comes back. (Janaka said:) That is just so, Yajnavalkya.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -326,7 +326,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 517, page image read 
 स्वः पाणिर्न विनिर्ज्ञायतेऽथ यत्र वागुच्चर-  
 त्युपैव तत्र न्येतीत्येवमेवैतद्याज्ञवल्क्य ॥ ५ ॥  
 
-EN (ours): (Janaka said:) When the sun has set, Yajnavalkya, and the moon has set, and the fire has gone out, what light does this person have? (Yajnavalkya said:) Speech itself is this person's light. By speech itself as light this (person) sits, goes about, does work and comes back. Therefore, Your Majesty, even where one's own hand cannot be made out, when speech is raised somewhere, one goes toward it. (Janaka said:) Just so it is, Yajnavalkya.
+EN (ours): (Janaka said:) When the sun has set, Yajnavalkya, and the moon has set, and the fire has gone out, what light does this person have? (Yajnavalkya said:) Speech itself is this person's light. By speech itself as light this (person) sits, goes about, does work and comes back. Therefore, Your Majesty, even where one's own hand cannot be made out, when speech is raised somewhere, one goes toward it. (Janaka said:) That is just so, Yajnavalkya.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -471,7 +471,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 551, page image read 
 सोऽहं भगवते सहस्रं ददाम्यत ऊर्ध्वं  
 विमोक्षायैव ब्रूहीति ॥ १५ ॥  
 
-EN (ours): Having delighted in this serenity, having roamed, having only seen good and evil, it runs back again, the way it went, to the place it came from, to dream itself. Whatever it sees there does not follow it, for this person is unattached. (Janaka said:) Just so it is, Yajnavalkya. I give you, sir, a thousand (cows). Beyond this, speak for (my) liberation itself.
+EN (ours): Having delighted in this serenity, having roamed, having only seen good and evil, it runs back again, the way it went, to the place it came from, to dream itself. Whatever it sees there does not follow it, for this person is unattached. (Janaka said:) That is just so, Yajnavalkya. I give you, sir, a thousand (cows). Beyond this, speak for (my) liberation itself.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -487,7 +487,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 554 and 555, page im
 भगवते सहस्रं ददाम्यत ऊर्ध्वं विमो-  
 क्षायैव ब्रूहीति ॥ १६ ॥  
 
-EN (ours): Having delighted in this dream, having roamed, having only seen good and evil, it runs back again, the way it went, to the place it came from, to the waking state itself. Whatever it sees there does not follow it, for this person is unattached. (Janaka said:) Just so it is, Yajnavalkya. I give you, sir, a thousand (cows). Beyond this, speak for (my) liberation itself.
+EN (ours): Having delighted in this dream, having roamed, having only seen good and evil, it runs back again, the way it went, to the place it came from, to the waking state itself. Whatever it sees there does not follow it, for this person is unattached. (Janaka said:) That is just so, Yajnavalkya. I give you, sir, a thousand (cows). Beyond this, speak for (my) liberation itself.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -576,7 +576,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 568, page image read 
 तं पुण्येनानन्वागतं पापेन तीर्णो हि  
 तदा सर्वाञ्छोकान्हृदयस्य भवति ॥ २२ ॥  
 
-EN (ours): Here a father is no father, a mother no mother, the worlds no worlds, the gods no gods, the Vedas no Vedas. Here a thief is no thief, a killer of an unborn child no killer of an unborn child, a Chandala no Chandala, a Paulkasa no Paulkasa, a wanderer no wanderer, an ascetic no ascetic. (This form) is not followed by good, not followed by evil, for then one has crossed over all the sorrows of the heart.
+EN (ours): Here a father is no father, a mother no mother, the worlds no worlds, the gods no gods, the Vedas no Vedas. Here a thief is no thief, a killer of an unborn child no killer of an unborn child, a Chandala no Chandala, a Paulkasa no Paulkasa, a renouncer no renouncer, an ascetic no ascetic. (This form) is not followed by good, not followed by evil, for then one has crossed over all the sorrows of the heart.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -894,7 +894,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 610, page image read 
 र्भवति यत्क्रतुर्भवति तत्कर्म कुरुते य-  
 त्कर्म कुरुते तदभिसंपद्यते ॥ ५ ॥  
 
-EN (ours): This self is indeed Brahman, made of understanding, made of mind, made of breath, made of sight, made of hearing, made of earth, made of water, made of air, made of space, made of heat and of what is not heat, made of desire and of what is not desire, made of anger and of what is not anger, made of dharma and of what is not dharma, made of everything. This is what is meant by: it is made of this, it is made of that. As one acts, as one conducts oneself, so one becomes. One who does good becomes good; one who does evil becomes evil. One becomes good by good work, evil by evil (work). Now others say: This person is made of desire alone. As one's desire is, so is one's resolve; as one's resolve is, so is the work one does; as is the work one does, so is what one attains.
+EN (ours): This self is indeed Brahman, made of understanding, made of mind, made of breath, made of sight, made of hearing, made of earth, made of water, made of air, made of space, made of heat and of what is not heat, made of desire and of what is not desire, made of anger and of what is not anger, made of dharma and of what is not dharma, made of everything. This is what is meant by: it is made of this, it is made of that. As one acts, as one conducts oneself, so one becomes. One who does good becomes good; one who does evil becomes evil. One becomes good by a good deed, evil by an evil (one). Now others say: This person is made of desire alone. As one's desire is, so is one's resolve; as one's resolve is, so is the deed one does; as is the deed one does, so is what one attains.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -1013,7 +1013,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 633, page image read 
 दिर्महती विनष्टिः । ये तद्विदुरमृतास्ते  
 भवन्त्यथेतरे दुःखमेवापियन्ति ॥ १४ ॥  
 
-EN (ours): Being right here, we come to know it. If not, I am without knowledge, (and) the loss is great. Those who know it become immortal, and others go to sorrow indeed.
+EN (ours): Being right here, we come to know it. If not, (I am) without knowledge, (and) the loss is great. Those who know it become immortal, and others go to sorrow indeed.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -1239,7 +1239,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 661, page image read 
 वत्येतद्व्याख्यास्यामि ते व्याचक्षाणस्य तु  
 मे निदिध्यासस्वेति ॥ ५ ॥  
 
-EN (ours): Yajnavalkya said: You were indeed dear to me already, lady, and you have made what is dear grow. Come, then, lady, I will explain this to you; but while I explain, meditate deeply (on it).
+EN (ours): Yajnavalkya said: You were indeed dear to me (already), lady, and you have made what is dear grow. Come, then, lady, I will explain this to you; but while I explain, meditate deeply (on it).
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -1373,7 +1373,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 665, page image read 
 मध्वनां पादावेकायनमेवं सर्वेषां वेदा-  
 नां वागेकायनम् ॥ १२ ॥  
 
-EN (ours): As the ocean is the one meeting place of all waters, so the skin is the one meeting place of all touches, so the two nostrils are the one meeting place of all smells, so the tongue is the one meeting place of all tastes, so sight is the one meeting place of all forms, so hearing is the one meeting place of all sounds, so the mind is the one meeting place of all intentions, so the heart is the one meeting place of all knowledge, so the two hands are the one meeting place of all deeds, so the organ of generation is the one meeting place of all bliss, so the organ of excretion is the one meeting place of all that is let go, so the two feet are the one meeting place of all roads, so speech is the one meeting place of all the Vedas.
+EN (ours): As the sea is the one meeting place of all waters, so the skin is the one meeting place of all touches, so the two nostrils are the one meeting place of all smells, so the tongue is the one meeting place of all tastes, so sight is the one meeting place of all forms, so hearing is the one meeting place of all sounds, so the mind is the one meeting place of all intentions, so the heart is the one meeting place of all knowledge, so the two hands are the one meeting place of all deeds, so the organ of generation is the one meeting place of all bliss, so the organ of excretion is the one meeting place of all that is let go, so the two feet are the one meeting place of all roads, so speech is the one meeting place of all the Vedas.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -1428,7 +1428,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 667, page image read 
 सि मैत्रेय्येतावदरे खल्वमृतत्वमिति हो-  
 क्त्वा याज्ञवल्क्यो विजहार ॥ १५ ॥  
 
-EN (ours): For where there is duality, as it were, there one sees another, there one smells another, there one tastes another, there one speaks to another, there one hears another, there one thinks of another, there one touches another, there one understands another. But where all has become one's very self, then whom would one see, and with what? Then whom would one smell, and with what? Then whom would one taste, and with what? Then whom would one speak to, and with what? Then whom would one hear, and with what? Then whom would one think of, and with what? Then whom would one touch, and with what? Then whom would one understand, and with what? That by which one understands all this, with what would one understand it? This self is not this, not this. It cannot be grasped, for it is not grasped; it cannot be broken, for it does not break; it is unattached, for it does not cling; it is unbound, it does not waver, it is not harmed. With what, my dear, would one understand the one who understands? So you have been given the instruction, Maitreyi. This much indeed, my dear, is deathlessness. Having said this, Yajnavalkya went away.
+EN (ours): For where there is duality, as it were, there one sees another, there one smells another, there one tastes another, there one speaks to another, there one hears another, there one thinks of another, there one touches another, there one understands another. But where all has become one's very self, then whom would one see, and with what? Then whom would one smell, and with what? Then whom would one taste, and with what? Then whom would one speak to, and with what? Then whom would one hear, and with what? Then whom would one think of, and with what? Then whom would one touch, and with what? Then whom would one understand, and with what? That by which one understands all this, with what would one understand it? This self is not this, not this. It cannot be grasped, (for) it is not grasped; it cannot be broken, for it does not break; it is unattached, for it does not cling; it is unbound, it does not waver, it is not harmed. With what, my dear, would one understand the one who understands? So you have been given the instruction, Maitreyi. This much indeed, my dear, is deathlessness. Having said this, Yajnavalkya went away.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -1446,7 +1446,7 @@ EN (ours): Now the line (of teachers): Pautimashya (learned it) from Gaupavana; 
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
-Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 679, page image read twice independently on 2026-12-24 (leaf n345; see README.md), the two reads agreeing on every letter. The print writes ꣳ in वꣳशः (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 109, page image read twice independently on 2026-12-24: differs in words, reading पौतिमाष्यात्पौतिमाष्यो गौपवनाद्गौपवनः for पौतिमाष्यो गौपवनाद्गौपवनः.
+Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 679, page image read twice independently on 2026-12-24 (leaf n345; see README.md), the two reads agreeing on every letter. The print writes ꣳ in वꣳशः (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 109, page image read twice independently on 2026-12-24: differs in words: it adds पौतिमाष्यात् after वंशः.
 
 ## 4.6.2
 
@@ -1495,4 +1495,4 @@ EN (ours): (Kaushikayani learned it) from Ghritakaushika; Ghritakaushika from Pa
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
-Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 680 and 681, page image read twice independently on 2026-12-24 (leaves n346 and n347; see README.md), the two reads agreeing on every letter. The print writes ꣳ in प्राध्वꣳसनान्मृत्युः, प्राध्वꣳसनः, प्रध्वꣳसनात्प्रध्वꣳसन (written ं). The print has र्दैवादथर्वा, a slip of type; दैवादथर्वा is stored, with 2.6.3, where the same line stands; a stray reph. Witness: the 1925 Nirnaya Sagar print, printed pp. 109 and 110, page image read twice independently on 2026-12-24: differs in words, reading णिरौपजङ्घनेरौपजङ्घनिरासुरे for णिरौपजन्धनेरौपजन्धनिरासुरे (inside a long compound); आथर्वणाद्दध्यङ्ङाथर्वणो दैवादथर्वाद्दैवो for आथर्वणाद्दध्यङ्ङाथर्वणोऽथर्वणो दैवादथर्वा दैवो.
+Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 680 and 681, page image read twice independently on 2026-12-24 (leaves n346 and n347; see README.md), the two reads agreeing on every letter. The print writes ꣳ in प्राध्वꣳसनान्मृत्युः, प्राध्वꣳसनः, प्रध्वꣳसनात्प्रध्वꣳसन (written ं). The print has र्दैवादथर्वा, a slip of type; दैवादथर्वा is stored, with 2.6.3, where the same line stands; a stray reph. Witness: the 1925 Nirnaya Sagar print, printed pp. 109 and 110, page image read twice independently on 2026-12-24: differs in words, reading औपजङ्घनेरौपजङ्घनिः for औपजन्धनेरौपजन्धनिः; आथर्वणाद्दध्यङ्ङाथर्वणो दैवादथर्वाद्दैवो for आथर्वणाद्दध्यङ्ङाथर्वणोऽथर्वणो दैवादथर्वा दैवो.

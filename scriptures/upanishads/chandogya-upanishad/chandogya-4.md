@@ -1015,8 +1015,8 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 255, page image read twice
 ## 4.17.10
 
 मानवो ब्रह्मैवैक ऋत्विक्कुरूनश्वाभिर-  
-क्षत्येवंविद्ध वै ब्रह्मा यज्ञं यजमानं सर्वा-  
-ंश्चर्त्विजोऽभिरक्षति तस्मादेवंविदमेव  
+क्षत्येवंविद्ध वै ब्रह्मा यज्ञं यजमानं सर्वां-  
+श्चर्त्विजोऽभिरक्षति तस्मादेवंविदमेव  
 ब्रह्माणं कुर्वीत नानेवंविदं नानेवंविदम् ॥ १० ॥  
 
 EN (ours): The thoughtful Brahma priest, alone among the priests, protects the Kurus as a mare (protects her riders). The Brahma priest who knows this protects the sacrifice, the sacrificer and all the priests. Therefore one should make only a person who knows this the Brahma priest, not one who does not know this, not one who does not know this.

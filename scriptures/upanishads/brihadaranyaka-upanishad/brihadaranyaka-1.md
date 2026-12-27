@@ -18,7 +18,7 @@ The 80 passages of adhyaya 1 of the Brihadaranyaka Upanishad, in six brahmanas, 
 त्स्तनयति यन्मेहति तद्वर्षति वागेवास्य  
 वाक् ॥ १ ॥  
 
-EN (ours): Om. Dawn is indeed the head of the horse fit for sacrifice. The sun is its eye, the air its breath, the fire Vaishvanara its open mouth, the year the body of the horse fit for sacrifice. The sky is its back, the space between its belly, the earth the place of its hooves, the quarters its two sides, the quarters between its ribs, the seasons its limbs, the months and half-months its joints, days and nights its feet, the stars its bones, the clouds its flesh. The food (half digested) in its stomach is sand, its guts are the rivers, its liver and lungs are the mountains, the hair (of its coat) is the plants and the trees. The rising (sun) is its front half, the setting (sun) its back half. When it yawns, there is lightning; when it shakes itself, there is thunder; when it makes water, there is rain. Speech itself is its speech.
+EN (ours): Om. Dawn is indeed the head of the horse fit for sacrifice. The sun is its eye, the air its breath, the fire Vaishvanara its open mouth, the year the body of the horse fit for sacrifice. The sky is its back, the space between its belly, the earth the place of its hooves, the directions are its two sides and the directions between are its ribs, the seasons its limbs, the months and half-months its joints, days and nights its feet, the stars its bones, the clouds its flesh. The food (half digested) in its stomach is sand, its guts are the rivers, its liver and lungs are the mountains, the hair (of its coat) is the plants and the trees. The rising (sun) is its front half, the setting (sun) its back half. When it yawns, there is lightning; when it shakes itself, there is thunder; when it makes water, there is rain. Speech itself is its speech.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 8, page image read twice independently on 2026-12-24 (leaf n28; see README.md), the two reads agreeing on every letter. The print writes ꣳ in माꣳसानि, ऊवध्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 75, page image read twice independently on 2026-12-24: differs in words, reading तद्विजृम्भते for यद्विजृम्भते; यद्विद्योतते for तद्विद्योतते.
@@ -63,7 +63,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 13, page image read t
 EN (ours): Water indeed is arka. What was the froth of the water was made solid, and that became the earth. On it he toiled. From him, when he had toiled and grown hot, the essence that is heat came forth: fire.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 22, page image read twice independently on 2026-12-24 (leaf n42; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अर्कस्तद्यदपाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 75, page image read twice independently on 2026-12-24: differs in words, reading आसीत्समहन्यत for आसीत्तत्समहन्यत.
+Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 22, page image read twice independently on 2026-12-24 (leaf n42; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अर्कस्तद्यदपाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 75, page image read twice independently on 2026-12-24: differs in words: it lacks तत् after आसीत्.
 
 ## 1.2.3
 
@@ -76,10 +76,10 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 22, page image read t
 एषोऽप्सु प्रतिष्ठितो यत्र क्वचैति तदेव  
 प्रतितिष्ठत्येवं विद्वान् ॥ ३ ॥  
 
-EN (ours): He divided himself in three: the sun a third, the air a third (and fire a third). This breath is set out in three. Its head is the eastern quarter, and its forelegs are that one and that one (the northeast and the southeast). Its tail is the western quarter, and its thighs are that one and that one (the northwest and the southwest). The southern and the northern are its sides, the sky is its back, the space between its belly, this (earth) its chest. This one stands firm in water. Whoever knows this stands firm wherever they go.
+EN (ours): He divided himself in three: the sun a third, the air a third (and fire a third). This breath is set out in three. Its head is the eastern direction, and its forelegs are that one and that one (the northeast and the southeast). Its tail is the western direction, and its thighs are that one and that one (the northwest and the southwest). The southern and the northern are its sides, the sky is its back, the space between its belly, this (earth) its chest. This one stands firm in water. Knowing this, one stands firm wherever one goes.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 23, page image read twice independently on 2026-12-24 (leaf n43; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तृतीयꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 75, page image read twice independently on 2026-12-24: differs in words, reading चेमौ for चेर्मौ; दिक् पुच्छमसौ for दिक्पुच्छमसौ चासौ.
+Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 23, page image read twice independently on 2026-12-24 (leaf n43; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तृतीयꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 75, page image read twice independently on 2026-12-24: differs in words: it reads चेमौ for चेर्मौ; it lacks चासौ after पुच्छमसौ.
 
 ## 1.2.4
 
@@ -286,7 +286,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 52, page image read t
 न्यदधात्तस्मान्न जनमियान्नान्तमियान्नेत्पा-  
 प्मानं मृत्युमन्ववायानीति ॥ १० ॥  
 
-EN (ours): This deity indeed struck evil, which is death, away from these deities, and sent it to where the end of these quarters is. There it set down their evils. So one should not go to (such) people, one should not go to the end, (fearing): Let me not fall in with evil, with death.
+EN (ours): This deity indeed struck evil, which is death, away from these deities, and sent it to where the end of these directions is. There it set down their evils. So one should not go to (such) people, one should not go to the end, (fearing): Let me not fall in with evil, with death.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 54, page image read twice independently on 2026-12-24 (leaf n74; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: agrees in words.
@@ -342,7 +342,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 57, page image read t
 त्यमुच्यत ता दिशोऽभवंस्ता इमा दि-  
 शः परेण मृत्युमतिक्रान्ताः ॥ १५ ॥  
 
-EN (ours): Then it carried hearing beyond. When hearing was freed from death, it became the quarters. These quarters, having gone past death, are beyond it.
+EN (ours): Then it carried hearing beyond. When hearing was freed from death, it became the directions. These directions, having gone past death, are beyond it.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 58, page image read twice independently on 2026-12-24 (leaf n78; see README.md), the two reads agreeing on every letter. The print writes ꣳ in दिशोऽभवꣳस्ता (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: agrees in words.
@@ -384,7 +384,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 58, page image read t
 एवैतमनु भवति यो वैतमनु भार्यान्बुभू-  
 र्षति स हैवालं भार्येभ्यो भवति ॥ १८ ॥  
 
-EN (ours): The gods said: All this, whatever food there is, is only so much, and you have won it for yourself by singing. Give us a share in this food after (you). (It said:) Then come in around me. So be it, (they said), and they settled in around it on every side. So whatever food one eats by this (breath), by that these (deities) are satisfied. In this way indeed their own people come in around whoever knows this; that person becomes the supporter of their own people, the best, the one who goes in front, an eater of food, a ruler. And whoever among (that person's) own people wishes to stand as a rival against one who knows this is indeed not able to support their dependents. But whoever follows this (knower), and whoever, following this (knower), wishes to support their dependents, is indeed able to support their dependents.
+EN (ours): The gods said: All this, whatever food there is, is only so much, and you have won it for yourself by singing. Give us a share in this food after (you). (It said:) Then come in around me. So be it, (they said), and they settled in around it on every side. So whatever food one eats by this (breath), by that these (deities) are satisfied. In this way indeed their own people come in around whoever knows this; that person becomes the supporter of their own people, the best, the one who goes in front, an eater of food, an overlord. And whoever among (that person's) own people wishes to stand as a rival against one who knows this is indeed not able to support their dependents. But whoever follows this (knower), and whoever, following this (knower), wishes to support their dependents, is indeed able to support their dependents.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 59 and 60, page image read twice independently on 2026-12-24 (leaves n79 and n80; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इदꣳ, तꣳ, तेनैतास्तृप्यन्त्येवꣳ, एनꣳ, स्वानाꣳ, हैवंविदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: differs in words, reading प्रतिपत्तिर्बुभूषति for प्रति प्रतिर्बुभूषति; वै तमनुभार्यान् बुभूषति for वैतमनु भार्यान्बुभूर्षति.
@@ -494,7 +494,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 71, page image read t
 वाचि हि खल्वेष एतत्प्राणः प्रतिष्ठितो  
 गीयतेऽन्न इत्यु हैक आहुः ॥ २७ ॥  
 
-EN (ours): Whoever knows the foundation of this Saman stands firm. Its foundation is indeed speech itself, for it is founded in speech that this breath is sung in this way. Some say: (It is founded) in food.
+EN (ours): Whoever knows the foundation of this Saman stands firm. Its foundation is indeed speech itself, for this breath, founded in speech, is sung in this way. Some say: (It is founded) in food.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 71, page image read twice independently on 2026-12-24 (leaf n91; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 78, page image read twice independently on 2026-12-24: agrees in words.
@@ -519,7 +519,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 71, page image read t
 द्धैतल्लोकजिदेव न हैवालोक्यताया आ-  
 शास्ति य एवमेतत्साम वेद ॥ २८ ॥  
 
-EN (ours): Now, then, the ascent of the Pavamana (chants) alone. The Prastotri priest indeed sings the prastava of the Saman. When he sings the prastava, one should repeat these (words) softly: Lead me from the unreal to the real; lead me from darkness to light; lead me from death to the deathless. When it says, Lead me from the unreal to the real, the unreal is indeed death and the real is the deathless: lead me from death to the deathless, make me deathless, that is just what it says. (When it says), Lead me from darkness to light, darkness is indeed death and light is the deathless: lead me from death to the deathless, make me deathless, that is just what it says. (In the words), Lead me from death to the deathless, nothing is hidden, as it were. Now as for the other hymns of praise, in them (the Udgatri priest) should win food to eat for himself by singing. So while they are sung (the sacrificer) should choose a boon, whatever desire he may desire. This Udgatri priest who knows this wins by singing whatever desire he desires, for himself or for the sacrificer. This indeed is a winner of worlds. There is indeed no prospect of being unfit for a world for whoever knows this Saman in this way.
+EN (ours): Now, then, the ascent of the Pavamana (chants) alone. The Prastotri priest indeed sings the prastava of the Saman. When he sings the prastava, one should recite these (words) softly: Lead me from the unreal to the real; lead me from darkness to light; lead me from death to the deathless. When it says, Lead me from the unreal to the real, the unreal is indeed death and the real is the deathless: lead me from death to the deathless, make me deathless, that is just what it says. (When it says), Lead me from darkness to light, darkness is indeed death and light is the deathless: lead me from death to the deathless, make me deathless, that is just what it says. (In the words), Lead me from death to the deathless, nothing is hidden, as it were. Now as for the other hymns of praise, in them (the Udgatri priest) should win food to eat for himself by singing. So in them, (while they are sung), (the sacrificer) should choose a boon, whatever desire he may desire. This Udgatri priest who knows this wins by singing whatever desire he desires, for himself or for the sacrificer. This indeed is a winner of worlds. There is indeed no prospect of being unfit for a world for whoever knows this Saman in this way.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 72 and 73, page image read twice independently on 2026-12-24 (leaves n92 and n93; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 78, page image read twice independently on 2026-12-24: differs in words, reading ज्योतिर्गमय मृत्योर्मामृत् for ज्योतिर्गमय मृत्योर्मामृतं; कामयेत for कामयते.
@@ -584,7 +584,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 84 and 85, page imag
 EN (ours): She considered: How is it that he joins with me after begetting me from himself? Come, let me hide. She became a cow, the other a bull, and he did join with her; from that cows were born. One became a mare, the other a stallion; one a she-ass, the other a he-ass, and he did join with her; from that the one-hoofed (animals) were born. One became a she-goat, the other a he-goat; one a ewe, the other a ram, and he did join with her; from that goats and sheep were born. Just so, whatever pairs there are, down to the ants, all that he created.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 87, page image read twice independently on 2026-12-24 (leaf n107; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इतरस्ताꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 78 and 79, page image read twice independently on 2026-12-24: differs in words, reading साहेयमीक्षांचक्रे for सो हेयमीक्षांचक्रे; मात्मान for मात्मन; एकशफमजायताऽजेतराभवद्वस्त for एकशफमजायताजेतराभवद्बस्त.
+Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 87, page image read twice independently on 2026-12-24 (leaf n107; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इतरस्ताꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 78 and 79, page image read twice independently on 2026-12-24: differs in words, reading साहेयमीक्षांचक्रे for सो हेयमीक्षांचक्रे; मात्मान for मात्मन.
 
 ## 1.4.5
 
@@ -639,7 +639,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 89, page image read t
 EN (ours): This (world) was then not made distinct. It was made distinct by name and form alone, (so that one says): This one has that name, this one has this form. Even now this is made distinct by name and form alone: This one has that name, this one has this form. This (self) has entered here, to the very tips of the nails, just as a razor would be placed in a razor case, or the bearer of all in the nest of the bearer of all. People do not see it, for (as they see it) it is not whole. When it breathes, it is named breath; when it speaks, speech; when it sees, sight; when it hears, hearing; when it thinks, mind. These are only the names of its deeds. Whoever meditates on one or another of these does not know, for in one or another of these it is not whole. One should meditate on it as the self alone, for there all these become one. This, out of all this, is what is to be traced: this self; for by it one knows all this. Just as one would indeed find (a lost animal) by its footprint, so whoever knows this finds fame and praise.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 94 and 95, page image read twice independently on 2026-12-24 (leaves n114 and n115; see README.md), the two reads agreeing on every letter. The print writes ꣳ in व्याक्रियतासौनामायमिदꣳरूप, व्याक्रियतेऽसौनामायमिदꣳरूप, वदन्वाक्पश्यꣳश्चक्षुः, कीर्तिꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 79, page image read twice independently on 2026-12-24: differs in words, reading व्याक्रियतेꣳसौ नामायमिदꣳरूप for व्याक्रियतासौनामायमिदꣳरूप.
+Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 94 and 95, page image read twice independently on 2026-12-24 (leaves n114 and n115; see README.md), the two reads agreeing on every letter. The print writes ꣳ in व्याक्रियतासौनामायमिदꣳरूप, व्याक्रियतेऽसौनामायमिदꣳरूप, वदन्वाक्पश्यꣳश्चक्षुः, कीर्तिꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 79, page image read twice independently on 2026-12-24: differs in words, reading व्याक्रियतेꣳसौ नामायमिदꣳरूप for व्याक्रियतासौनामायमिदꣳरूप in the first place.
 
 ## 1.4.8
 
@@ -650,7 +650,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 94 and 95, page imag
 मेव प्रियमुपासीत स य आत्मानमेव प्रि-  
 यमुपास्ते न हास्य प्रियं प्रमायुकं भवति ॥ ८ ॥  
 
-EN (ours): This is dearer than a son, dearer than wealth, dearer than everything else, (being) more inward: this self. If someone were to say of one who speaks of something other than the self as dear, What is dear (to you) will perish, that person has the power, and just so it would be. One should meditate on the self alone as dear. Whoever meditates on the self alone as dear, what is dear to that person does not perish.
+EN (ours): This is dearer than a son, dearer than wealth, dearer than everything else, (being) more inward: this self. If someone were to say to one who speaks of something other than the self as dear, What is dear (to you) will perish, that person has the power, and just so it would be. One should meditate on the self alone as dear. Whoever meditates on the self alone as dear, what is dear to that person does not perish.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 117, page image read twice independently on 2026-12-24 (leaf n137; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in ब्रूयात्प्रियꣳ (written ं). The print has योऽन्यमात्मानः, a slip of type; योऽन्यमात्मनः is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 79, page image read twice independently on 2026-12-24: agrees in words.
@@ -705,10 +705,10 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 121, page image read 
 स योनिमृच्छति स पापीयान्भवति  
 यथा श्रेयां सं हिंसित्वा ॥ ११ ॥  
 
-EN (ours): In the beginning this (world) was indeed Brahman, the sacred power, one alone. Being one, it was not strong enough. It created beyond (itself) a better form, the ruling power: those who are the ruling powers among the gods, Indra, Varuna, Soma, Rudra, Parjanya, Yama, Death, the Lord (Ishana). So nothing is higher than the ruling power. So at the Rajasuya the Brahmin does reverence to the Kshatriya from a lower seat; to the ruling power alone he gives that glory. This, the sacred power, is the source of the ruling power. So even if the king reaches the highest place, in the end he comes to rest on the sacred power, his own source. And whoever harms it strikes at his own source. He becomes worse, as one does by harming someone better.
+EN (ours): In the beginning this (world) was indeed Brahman (the sacred power), one alone. Being one, it was not strong enough. It created beyond (itself) a better form, the ruling power: those who are the ruling powers among the gods, Indra, Varuna, Soma, Rudra, Parjanya, Yama, Death, the Lord (Ishana). So nothing is higher than the ruling power. So at the Rajasuya the Brahmin does reverence to the Kshatriya from a lower seat; to the ruling power alone he gives that glory. This, the sacred power, is the source of the ruling power. So even if the king reaches the highest place, in the end he comes to rest on the sacred power, his own source. And whoever harms him (the Brahmin) strikes at his own source. He becomes worse, as one does by harming someone better.
 
 Status: print-checked  
-Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 143 and 144, page image read twice independently on 2026-12-24 (leaves n163 and n164; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तदेकꣳ, एनꣳ, स्वाꣳ, श्रेयाꣳ, सꣳ, हिꣳसित्वा (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 79 and 80, page image read twice independently on 2026-12-24: agrees in words.
+Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 143 and 144, page image read twice independently on 2026-12-24 (leaves n163 and n164; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तदेकꣳ, एनꣳ, स्वाꣳ, श्रेयाꣳसꣳ, हिꣳसित्वा (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 79 and 80, page image read twice independently on 2026-12-24: agrees in words.
 
 ## 1.4.12
 
@@ -764,7 +764,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 147, page image read 
 कमुपास्ते न हास्य कर्म क्षीयते । अस्मा-  
 द्ध्येवात्मनो यद्यत्कामयते तत्तत्सृजते ॥ १५ ॥  
 
-EN (ours): So there are this sacred power, the ruling power, the people and the Shudra. By fire alone it became the sacred power among the gods, (and it became) the Brahmin among human beings; by the Kshatriya (it became) a Kshatriya, by the Vaishya a Vaishya, by the Shudra a Shudra. So people wish for a world among the gods in fire alone, among human beings in the Brahmin, for in these two forms it was the sacred power. Now if someone departs from this world without having seen their own world, that (world), not known, does not support them, just as the Veda not recited, or some other work not done, (does not support them). Even if one who does not know this does a great good work here, in the end it does waste away for that person. One should meditate on the self alone as the world. Whoever meditates on the self alone as the world, that person's work does not waste away, for out of this very self that person creates whatever they desire.
+EN (ours): So there are this sacred power, the ruling power, the people and the Shudra. By fire alone it became the sacred power among the gods, (and it became) the Brahmin among human beings; by the Kshatriya (it became) a Kshatriya, by the Vaishya a Vaishya, by the Shudra a Shudra. So people wish for a world among the gods in fire alone, among human beings in the Brahmin, for by these two forms it became the sacred power. Now if someone departs from this world without having seen their own world, that (world), not known, does not support them, just as the Veda not recited, or some other work not done, (does not support them). Even if one who does not know this does a great good work here, in the end it does waste away for that person. One should meditate on the self alone as the world. Whoever meditates on the self alone as the world, that person's work does not waste away, for out of this very self that person creates whatever they desire.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 149, page image read twice independently on 2026-12-24 (leaf n169; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in मनुष्येष्वेताभ्याꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 80, page image read twice independently on 2026-12-24: agrees in words.
@@ -824,7 +824,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 158 and 159, page im
 वेद सोऽन्नमत्ति प्रतीकेन । स देवानपि-  
 गच्छति स ऊर्जमुपजीवतीति श्लोकाः ॥ १ ॥  
 
-EN (ours): The seven foods that the father produced by intellect and by discipline: one of them was common to all, two he apportioned to the gods, three he made for himself, one he gave to the animals. On this everything rests, what breathes and what does not. Why do they not run out, though they are being eaten always? Whoever knows this not running out eats food with the face; that person goes to the gods, that person lives on nourishment. These are the verses.
+EN (ours): The seven foods that the father produced by intellect and by discipline: one of them was common to all, two he apportioned to the gods, three he made for himself, one he gave to the animals. On this everything is founded, what breathes and what does not. Why do they not run out, though they are being eaten always? Whoever knows this not running out eats food with the face; that person goes to the gods, that person lives on nourishment. These are the verses.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 164, page image read twice independently on 2026-12-24 (leaf n184; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed pp. 80 and 81, page image read twice independently on 2026-12-24: differs in words, reading देवानपि यच्छति for देवानपिगच्छति.
@@ -859,7 +859,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 164, page image read 
 प्रतीकं मुखेनेत्येतत् । स देवानपिगच्छ-  
 ति स ऊर्जमुपजीवतीति प्रशंसा ॥ २ ॥  
 
-EN (ours): The seven foods that the father produced by intellect and by discipline: for it was by intellect and by discipline that the father produced (them). One of them was common to all: this common food of theirs is just this that is eaten. Whoever meditates on this does not turn away from evil, for it is mixed. Two he apportioned to the gods: the offering in the fire and the offering given after it. So people offer to the gods in the fire and give offerings after it. But some say: (These two are) the new moon and full moon sacrifices. So one should not be given to sacrificing for wishes. One he gave to the animals: that is milk. For at first both human beings and animals live on milk alone. So people first have a newborn child lick ghee, or put it to the breast. And of a newborn calf they say: It does not eat grass. On this everything rests, what breathes and what does not: for on milk all this rests, what breathes and what does not. As for what people say, By offering with milk for a year one overcomes dying again, one should not understand it so. On the very day one offers, on that day one overcomes dying again, if one knows this, for that person gives all food to eat to the gods. Why do they not run out, though they are being eaten always? The person is indeed the not running out, for the person produces this food again and again. Whoever knows this not running out: the person is indeed the not running out, for the person produces this food by thought upon thought and by works. If the person did not do this, it would indeed run out. Eats food with the face: the face is the mouth; with the mouth, that is what it says. That person goes to the gods, that person lives on nourishment: that is praise.
+EN (ours): The seven foods that the father produced by intellect and by discipline: for it was by intellect and by discipline that the father produced (them). One of them was common to all: this common food of theirs is just this that is eaten. Whoever meditates on this does not turn away from evil, for it is mixed. Two he apportioned to the gods: the offering in the fire and the offering given after it. So people offer to the gods in the fire and give offerings after it. But people also say: (These two are) the new moon and full moon sacrifices. So one should not be given to sacrificing for wishes. One he gave to the animals: that is milk. For at first both human beings and animals live on milk alone. So people first have a newborn child lick ghee, or put it to the breast. And of a newborn calf they say: It does not eat grass. On this everything is founded, what breathes and what does not: for on milk all this is founded, what breathes and what does not. As for what people say, By offering with milk for a year one overcomes dying again, one should not understand it so. On the very day one offers, on that day one overcomes dying again, if one knows this, for that person gives all food to eat to the gods. Why do they not run out, though they are being eaten always? The person is indeed the not running out, for the person produces this food again and again. Whoever knows this not running out: the person is indeed the not running out, for the person produces this food by thought upon thought and by works. If the person did not do this, it would indeed run out. Eats food with the face: the face is the mouth; with the mouth, that is what it says. That person goes to the gods, that person lives on nourishment: that is praise.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 165 to 167, page image read twice independently on 2026-12-24 (leaves n185 to n187; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मिश्रꣳ, हीदꣳ, विद्वान्सर्वꣳ, प्रशꣳसा (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 81, page image read twice independently on 2026-12-24: differs in words, reading यदिदमद्येत for यदिदमद्यते; ह्येतद्वै for ह्येतत् द्वे; च क्षीयन्तेऽद्यमानानि for न क्षीयन्तेऽद्यमानानि.
@@ -990,7 +990,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 183, page image read 
 हैताननन्तानुपास्तेऽनन्तं स लोकं ज-  
 यति ॥ १३ ॥  
 
-EN (ours): Now of this breath water is the body, and its form of light is that moon. So as far as breath reaches, so far reaches water, so far that moon. These are all equal, all without end. Whoever meditates on them as having an end wins a world that has an end; but whoever meditates on them as without end wins a world without end.
+EN (ours): Now of this breath water is the body, and its form of light is that moon. So as far as breath reaches, so far reaches water, so far that moon. These are all equal, all endless. Whoever meditates on them as having an end wins a world that has an end; but whoever meditates on them as endless wins an endless world.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 184 and 185, page image read twice independently on 2026-12-24 (leaves n204 and n205; see README.md), the two reads agreeing on every letter. The print writes ꣳ in उपास्तेऽन्तवन्तꣳ, हैताननन्तानुपास्तेऽनन्तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 82, page image read twice independently on 2026-12-24: agrees in words.
@@ -1093,7 +1093,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 197 and 198, page im
 श्चासंचरंश्च न व्यथतेऽथो न रिष्यति  
 स एवंवित्सर्वेषां भूतानामात्मा भवति  
 यथैषा देवतैवं स यथैतां देवतां स-  
-र्वाणि भूतान्यवन्त्यैवं हैवंविदं सर्वा-  
+र्वाणि भूतान्यवन्त्येवं हैवंविदं सर्वा-  
 णि भूतान्यवन्ति । यदु किंचेमाः प्रजाः  
 शोचन्त्यमैवासां तद्भवति पुण्यमेवामुं ग-  
 च्छति न ह वै देवान्पापं गच्छति ॥ २० ॥  
@@ -1101,7 +1101,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 197 and 198, page im
 EN (ours): From water and from the moon divine breath enters into him. That indeed is divine breath which, moving and not moving, does not waver and is not harmed. Whoever knows this becomes the self of all beings. As this deity is, so is that person. As all beings protect this deity, so indeed all beings protect one who knows this. Whatever these creatures grieve over, that stays with them alone. Only good goes to that one. Evil indeed does not go to the gods.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 198, page image read twice independently on 2026-12-24 (leaf n218; see README.md), the two reads agreeing on every letter. The print writes ꣳ in संचरꣳश्चासंचरꣳश्च, देवतैवꣳ, देवताꣳ, भूतान्यवन्त्यैवꣳ, हैवंविदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 82, page image read twice independently on 2026-12-24: differs in words, reading भूतान्यवन्त्येवꣳहैवंविदꣳ for भूतान्यवन्त्यैवꣳ हैवंविदꣳ.
+Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 198, page image read twice independently on 2026-12-24 (leaf n218; see README.md), the two reads agreeing on every letter. The print writes ꣳ in संचरꣳश्चासंचरꣳश्च, देवतैवꣳ, देवताꣳ, भूतान्यवन्त्येवꣳ, हैवंविदꣳ (written ं). The print has भूतान्यवन्त्यैवꣳ, a slip of type; भूतान्यवन्त्येवꣳ is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 82, page image read twice independently on 2026-12-24: agrees in words.
 
 ## 1.5.21
 
@@ -1148,15 +1148,15 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 204, page image read 
 
 अथैष श्लोको भवति यतश्चोदेति सू-  
 र्योऽस्तं यत्र च गच्छतीति प्राणाद्वा एष  
-उदेति प्राणेऽस्तमेति तं देवाश्चक्रिरे धर्म-  
-ं स एवाद्य स उ श्व इति यद्वा एतेऽमुर्ह्य-  
+उदेति प्राणेऽस्तमेति तं देवाश्चक्रिरे धर्मं  
+स एवाद्य स उ श्व इति यद्वा एतेऽमुर्ह्य-  
 ध्रियन्त तदेवाप्यद्य कुर्वन्ति । तस्मादेक-  
 मेव व्रतं चरेत्प्राण्याच्चैवापान्याच्च नेन्मा  
 पाप्मा मृत्युराप्नुवदिति यद्यु चरेत्समा-  
 पिपयिषेत्तेनो एतस्यै देवतायै सायुज्यं  
 सलोकतां जयति ॥ २३ ॥  
 
-EN (ours): Now there is this verse: That from which the sun rises and in which it sets. It is indeed from breath that it rises, in breath that it sets. That the gods made their dharma; that alone is today, that also is tomorrow. What these (gods) indeed resolved at that time, that very thing they do even today. So one should keep one vow alone: one should breathe out and breathe in, (fearing): Let not evil, death, reach me. And if one takes it up, one should wish to complete it. By that one wins union with this deity and the same world (as this deity).
+EN (ours): Now there is this verse: That from which the sun rises and into which it sets. It is indeed from breath that it rises, into breath that it sets. That the gods made their dharma; that alone is today, that also is tomorrow. What these (gods) indeed resolved at that time, that very thing they do even today. So one should keep one vow alone: one should breathe out and breathe in, (fearing): Let not evil, death, reach me. And if one takes it up, one should wish to complete it. By that one wins union with this deity and the same world (as this deity).
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 205, page image read twice independently on 2026-12-24 (leaf n225; see README.md), the two reads agreeing on every letter. The print writes ꣳ in धर्मꣳ, सायुज्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 83, page image read twice independently on 2026-12-24: differs in words, reading पद्युचरेत्समापिपयिषेत्तेनो for यद्यु चरेत्समापिपयिषेत्तेनो.

@@ -72,10 +72,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   Shankara's text, volumes 8, 9 and 10, read twice independently from page images; the witness is the 1925 Nirnaya
   Sagar print, read the same way. 272 passages are print-checked, 161 witness-checked, each differing reading on its
   Check line, and 2 single-source: two pages of the 1910 print are missing in every scan found, so 3.1.3 and the end
-  of 3.1.2 rest on the 1925 print. 14 slips of type in the base are corrected, each named. Every passage has our own
-  one-line English. The introduction is a draft; indexes, cautions and the fresh review are not done. The meter check
-  skips the text, which is prose, as it does the Chandogya. The Vedic selection keeps its three Brihadaranyaka
-  excerpts.
+  of 3.1.2 rest on the 1925 print. 15 slips of type in the base are corrected, each named. Every passage has our own
+  one-line English. The introduction is a draft. A fresh review of every passage is applied; indexes and caution lines
+  are not done. The meter check skips the text, which is prose, as it does the Chandogya. The Vedic selection keeps
+  its three Brihadaranyaka excerpts.
 - The Kaushitaki, Annapurna and Maha Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased:
   Kaushitaki (51 passages), Annapurna (338) and Maha (549), 938 passages in all, in the `reading` layer, one file per
   adhyaya. Two prints of each were read from page images, each twice and independently: the 1921 Adyar Library volume
