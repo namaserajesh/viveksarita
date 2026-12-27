@@ -144,7 +144,7 @@ Notes on single lines:
   सर्वप्राणिजीवान् is an accusative with no verb to govern it; "(for)" is supplied. जीव is "living being".
 - **2.6:** जीवात्मनोः is dual, "of the living being and the self"; योग is "union".
 - **3.1:** अजायमानः is literally "not being born".
-- **3.2:** "Joins" (युनक्ति) explains the name Yajus. The Yajus has no worshipper of its own; it is taken with the
+- **3.2:** "Joins" (युनक्ति) explains the name Yajus. The Yajus has no worshiper of its own; it is taken with the
   Adhvaryus, the priests of the Yajurveda, who are named just before. ऊर्ज् is "nourishment". The fathers are the dead
   forebears, and svadha is the call with which offerings are made to them. Gandharvas and Apsarases are heavenly
   musicians and dancers.
@@ -182,7 +182,7 @@ Places marked as uncertain:
 - 2.4: हासीते is irregular (ह with a form of आस्); chose "stayed".
 - 2.5: the subject of न जज्ञिवान् is unnamed (Brahma supplied); कलेवरो is masculine beside कलेवरं; स्वकार्यान्
   सर्वप्राणिजीवान् cannot be construed as it stands, and "(for)" is a makeshift.
-- 3.2: no worshipper is named for the Yajus; it is taken with the Adhvaryus, who are named just before.
+- 3.2: no worshiper is named for the Yajus; it is taken with the Adhvaryus, who are named just before.
 - 4.2: how the three groups of three belong to the three burnings is not stated.
 - 4.9: नान्यः can be taken two ways; the English keeps it open.
 - 4.10: वेदोजन्महानात् is an odd form; taken as loss of the birth given by the Veda. उग्र may name a class of people.

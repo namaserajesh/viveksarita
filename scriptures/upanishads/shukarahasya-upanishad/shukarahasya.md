@@ -17,7 +17,7 @@ Check: base: the 1921 Adyar print, printed p. 429, page image read twice indepen
 ब्रह्माणं संपूज्य प्रणिपत्य पप्रच्छुर्भगवन्नस्माकं रहस्योपनिषदं  
 ब्रूहीति ॥ २ ॥  
 
-EN (ours): The divine seers worshipped Brahma, bowed down and asked: Blessed one, tell us the secret Upanishad.
+EN (ours): The divine seers worshiped Brahma, bowed down and asked: Blessed one, tell us the secret Upanishad.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 429, page image read twice independently on 2026-12-23 (leaf n460; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 219, page image read twice independently on 2026-12-23: agrees in words.

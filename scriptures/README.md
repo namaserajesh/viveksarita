@@ -64,6 +64,19 @@ never to use in a group.
 | Upanishads | [Kaushitaki Upanishad](upanishads/kaushitaki-upanishad/README.md) | 51 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.passage (`Kaushitaki 3.2`) |
 | Upanishads | [Annapurna Upanishad](upanishads/annapurna-upanishad/README.md) | 338 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.verse, with one prose passage a level deeper (`Annapurna 2.10`, `Annapurna 1.15.1`) |
 | Upanishads | [Maha Upanishad](upanishads/maha-upanishad/README.md) | 549 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.verse, with one prose passage a level deeper (`Maha 4.12`, `Maha 4.25.1`) |
+| Upanishads | [Akshamalika Upanishad](upanishads/akshamalika-upanishad/README.md) | 16 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Akshamalika 9`) |
+| Upanishads | [Atharvashikha Upanishad](upanishads/atharvashikha-upanishad/README.md) | 20 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | khanda.passage (`Atharvashikha 2.1`) |
+| Upanishads | [Atharvashiras Upanishad](upanishads/atharvashiras-upanishad/README.md) | 70 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Atharvashiras 36`) |
+| Upanishads | [Kalagnirudra Upanishad](upanishads/kalagnirudra-upanishad/README.md) | 10 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Kalagnirudra 6`) |
+| Upanishads | [Ganapati Upanishad](upanishads/ganapati-upanishad/README.md) | 19 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Ganapati 10`) |
+| Upanishads | [Jabali Upanishad](upanishads/jabali-upanishad/README.md) | 23 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Jabali 12`) |
+| Upanishads | [Dakshinamurti Upanishad](upanishads/dakshinamurti-upanishad/README.md) | 34 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Dakshinamurti 18`) |
+| Upanishads | [Panchabrahma Upanishad](upanishads/panchabrahma-upanishad/README.md) | 41 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Panchabrahma 21`) |
+| Upanishads | [Rudrahridaya Upanishad](upanishads/rudrahridaya-upanishad/README.md) | 51 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Rudrahridaya 26`) |
+| Upanishads | [Rudrakshajabala Upanishad](upanishads/rudrakshajabala-upanishad/README.md) | 49 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Rudrakshajabala 25`) |
+| Upanishads | [Sharabha Upanishad](upanishads/sharabha-upanishad/README.md) | 39 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Sharabha 20`) |
+| Upanishads | [Brihajjabala Upanishad](upanishads/brihajjabala-upanishad/README.md) | 178 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | brahmana.passage (`Brihajjabala 4.18`) |
+| Upanishads | [Bhasmajabala Upanishad](upanishads/bhasmajabala-upanishad/README.md) | 41 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.passage (`Bhasmajabala 2.10`) |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and
@@ -140,6 +153,7 @@ The whole Atma, Atmabodha, Ekakshara, Garbha, Mantrika, Shariraka, Surya and Sav
 The whole Akshi, Adhyatma, Pranagnihotra, Mudgala, Paingala and Shukarahasya Upanishads (2026-12-23, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Muktika, Maitrayani and Subala Upanishads (2026-12-24, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Kaushitaki, Annapurna and Maha Upanishads (2026-12-24, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
+Thirteen Shaiva Upanishads, each the whole text (Akshamalika, Atharvashikha, Atharvashiras, Kalagnirudra, Ganapati, Jabali, Dakshinamurti, Panchabrahma, Rudrahridaya, Rudrakshajabala, Sharabha, Brihajjabala and Bhasmajabala; 2026-12-27, unreleased), are in the `reading` layer, with no `Guide: yes` lines yet.
 Every other text keeps the default rule.
 
 ## Edition lines
@@ -202,6 +216,19 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Kaushitaki Upanishad (whole text, 2026-12-24; the 1925 Nirnaya Sagar print read twice, the 1921 Adyar print twice, unreleased) | 44 (a recorded witness variant with the base kept) | 0 | 0 | 7 (both reads match) |
 | Annapurna Upanishad (whole text, 2026-12-24; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 64 (a recorded witness variant with the base kept) | 0 | 0 | 274 (both reads match) |
 | Maha Upanishad (whole text, 2026-12-24; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 137 (a recorded witness variant with the base kept) | 0 | 0 | 412 (both reads match) |
+| Akshamalika Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 8 (a recorded witness variant with the base kept) | 0 | 0 | 8 (both reads match) |
+| Atharvashikha Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 13 (a recorded witness variant with the base kept) | 0 | 0 | 7 (both reads match) |
+| Atharvashiras Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 39 (a recorded witness variant with the base kept) | 9 (not in the witness) | 0 | 22 (both reads match) |
+| Kalagnirudra Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 9 (a recorded witness variant with the base kept) | 0 | 0 | 1 (both reads match) |
+| Ganapati Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 11 (a recorded witness variant with the base kept) | 0 | 0 | 8 (both reads match) |
+| Jabali Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 4 (a recorded witness variant with the base kept) | 0 | 0 | 19 (both reads match) |
+| Dakshinamurti Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 15 (a recorded witness variant with the base kept) | 0 | 0 | 19 (both reads match) |
+| Panchabrahma Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 7 (a recorded witness variant with the base kept) | 0 | 0 | 34 (both reads match) |
+| Rudrahridaya Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 10 (a recorded witness variant with the base kept) | 0 | 0 | 41 (both reads match) |
+| Rudrakshajabala Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 17 (a recorded witness variant with the base kept) | 0 | 0 | 32 (both reads match) |
+| Sharabha Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 14 (a recorded witness variant with the base kept) | 0 | 0 | 25 (both reads match) |
+| Brihajjabala Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 61 (a recorded witness variant with the base kept) | 0 | 0 | 117 (both reads match) |
+| Bhasmajabala Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 15 (a recorded witness variant with the base kept) | 0 | 0 | 26 (both reads match) |
 | Niti Shataka (2026-11-22; Telang's 1874 print read twice, the 1922 Nirnaya Sagar print compared) | 3 (4, 71, 100: a misprint corrected, confirmed by the 1922 print) | 0 | 0 | 107 (both reads of the whole verse agree with the 1874 print) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Sarvadarshanasangraha, chapter 1 (2026-11-22) | 11 (a worn letter or a type slip settled by a third look and the 1889 print; 1.6, 1.p9 and 1.p10 settled 2026-11-29 by the Anandashrama print and its manuscript notes) | 0 | 0 | 22 (both reads of the 1858 page match and the 1889 print agrees; 1.p7 added 2026-11-29) |

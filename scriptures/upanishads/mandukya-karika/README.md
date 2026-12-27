@@ -162,7 +162,7 @@ a small letter. Where one Sanskrit word has two English words, or the Upanishad'
   2.25, with अधर्म, "right".
 - **भाव** is "thing", but "being" in 3.20 and 3.22, whose argument chapter 4 repeats with धर्म (4.6 and 4.8).
 - **अजाति** is "no birth" as a noun and "without birth" where it describes something (3.2, 3.38); अज is "unborn".
-- **संभव** is "arising", but "birth" in 3.9, where it stands against death. In 3.25 संभूति is "origination", and "(worshipping)"
+- **संभव** is "arising", but "birth" in 3.9, where it stands against death. In 3.25 संभूति is "origination", and "(worshiping)"
   is supplied.
 - **लय** is "absorption" in 3.42 to 3.46, a state to rouse the mind from; "merging in" in 1.21, which explains the Upanishad's
   mantra 11; and "dissolution" in 2.28, against creation. **समाधि** in 3.37 is kept as "samadhi", so that it is not taken for लय.

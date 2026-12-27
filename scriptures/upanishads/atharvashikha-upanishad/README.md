@@ -1,0 +1,235 @@
+# Atharvashikha Upanishad: the whole text
+
+The *Atharvashikha Upanishad*: 20 numbered passages of prose in three khandas of ten, five and five, in one file,
+[`atharvashikha.md`](atharvashikha.md):
+
+| Khanda | Passages | Print-checked | Witness-checked |
+|---|---|---|---|
+| 1 | 10 | 2 | 8 |
+| 2 | 5 | 3 | 2 |
+| 3 | 5 | 2 | 3 |
+
+**Build status.** Stages 1 and 2 (ingest and check) done 2026-12-27 from page images read on 2026-12-24, on the
+instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
+the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
+rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is a draft.
+The text is registered in `docs/texts.json` with `released: false`.
+
+**Name.** Both prints head the text अथर्वशिखोपनिषत्, so that is the registry's Devanagari title. The 1925 Nirnaya
+Sagar print adds ॥ २४ ॥, its number in that book, and closes the text इत्यथर्वशिखोपनिषत्समाप्ता. The base print closes
+only its last khanda (इति तृतीयः खण्डः) and has no line that names the whole; the closing line of its commentary has a
+longer spelling, अथर्वणशिखोपनिषद्विवरणं, and counts the text as the 23rd of the 108. The text names itself अथर्वशिखा
+in 3.5. The Atharvashiras, which stands next to it in both books, is another Upanishad.
+
+**Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
+Guide with a `Guide: yes` line.
+
+## Introduction (DRAFT, not yet approved)
+
+> Paippalada, Angiras and Sanatkumara ask Atharvan what meditation comes first, who meditates and on whom (1.1). He
+> answers: the syllable Om, the highest Brahman, whose quarters are the four Vedas (1.2). Its three measures and the
+> half measure at its end are matched with worlds, letters, Vedas, gods, meters and fires (1.3 to 1.6) and with colors
+> and deities (1.7). Its form and use are described (1.8, 1.9) and its names explained (1.10 to 2.5). The measures are
+> waking, dream, deep sleep and the fourth (3.1), and Brahman is the fourth (3.2). The meditation is Vishnu, the one
+> who meditates Rudra, the one meditated on Ishana (3.3). Shiva alone is to be meditated on (3.4). Study of the text
+> is said to free the twice-born from the womb (3.5).
+
+## Numbering
+
+By khanda and passage (`Atharvashikha 2.5`). The base print (Adyar, 1925) starts its numbers again in each of its
+three khandas, which have 10, 5 and 5 passages, and no number is missing or doubled. It sets a heading over each
+khanda (प्रथमः खण्डः and so on) and a closing line after it (इति प्रथमः खण्डः and so on). The 1925 Nirnaya Sagar print
+has the same three parts without a heading and gives each of them a single number, so its 1, 2 and 3 are the whole of
+our first, second and third khandas; in its first part a double danda without a number stands after our 1.8. In its
+third part the sentence runs on without a stop where the base print begins 3.2, 3.4 and 3.5. The opening of 2.1,
+देवाश्चेति ("And the gods"), takes up the last sentence of 1.10.
+
+## Edition and conventions
+
+- **Base:** the text as printed in the 1925 Adyar print (below), the Upanishad's text set in larger type above the
+  commentary, printed pp. 10 to 19. It is chosen as the base because it heads the three khandas and numbers every
+  passage in them, 20 in all, while the 1925 Nirnaya Sagar print gives each khanda one number, and because its text is
+  whole and the two reads of it agree on every letter. The Nirnaya Sagar print has the simpler text in 1.8 and 3.3;
+  its readings are on the Check lines.
+- **The scan.** Read from archive.org `dli.ernet.496565`, leaves n27 to n36 (leaf = printed page plus 17). Both
+  readers opened the title page first.
+- **Two reads.** Every passage was read from the page images twice, independently (2026-12-24), by two readers working
+  separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
+  reads match on every letter of all 20 passages.
+- **No mark is supplied and no letter corrected.** The stored text is the base print's throughout.
+- **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
+  Check line names every reading that differs in words.
+- **Line breaks** follow the print. A hyphen at a line end is the print's.
+- **Marks:** each passage ends ॥ N ॥ in Devanagari digits, as the library writes them; the print's dandas inside a
+  passage are kept.
+- **Not stored:** the peace chant, given by its first words only (भद्रं कर्णेभिः, closed by इति शान्तिः), the headings
+  and closing lines of the three khandas (प्रथमः खण्डः, इति प्रथमः खण्डः and so on), the editor's topic headings above
+  the passages (the first is आदिप्रयुक्तध्यानजिज्ञासा), the footnotes of variant readings, Upanishad Brahmayogin's
+  commentary with its closing line (इति श्रीमदीशाद्यष्टोत्तरशतोपनिषच्छास्त्रविवरणे and so on) and, from the 1925
+  Nirnaya Sagar print, the verse between its heading and its chant (ओंकारार्थतया भातं and so on), the ॐ before the
+  text, the peace chant before and after it (ॐ भद्रं कर्णेभिरिति शान्तिः) and its closing line
+  (इत्यथर्वशिखोपनिषत्समाप्ता).
+- **Places where the two prints part in sense:** in 1.8 the 1925 Nirnaya Sagar print has
+  चतुष्पादश्चतुःशिरश्चतुर्थमात्रः, "of four quarters, of four heads, of the fourth measure", where the base print has
+  चतुश्चतुष्पादश्चतुःशिरश्चतुश्चतुर्धा मात्रा. In 1.10 it has प्रणानयति for प्रणामयति, "makes bow down". In 2.3 the
+  name explained is ब्रह्मा, the god, there and ब्रह्म here. In 2.5 it has प्रतीयाद्दिशं दिशं for प्रतीयां दिशं. In
+  3.5 it has समस्ताथर्वशिखैतामधीत्य, on the study of the whole Atharvashikha, where the base print says that the
+  Atharvashikha is finished (समाप्ताऽथर्वशिखा). The stored text has the words of the base print.
+- **What only one print has:** both prints have every passage. The base print alone has स before ऋग्भिर् in 1.3; the
+  Nirnaya Sagar print alone has स एष before ऊर्ध्वम् in 1.10 and इति after प्लुत in 1.8. In 3.3 the word मनसि stands
+  in the first and second sentences there, and twice in the second sentence here.
+- **Odd forms, kept as printed:** विद्युमती in 1.7, twice, with one म and no nasal, in both prints; मात्रा मात्राः
+  with the singular verb जयति in 3.2, in both prints; करणैः मनसि in 3.3, with the visarga left standing; प्रतीयां दिशं
+  in 2.5; and the special nasal sign in इत्योꣳ in 3.5, in both prints. In सर्वांल्लोकान् in 2.5 the print has a plain
+  dot.
+- **Footnote readings of the base print that matter:** in 1.1 three sources (अ, अ २, मु) have थर्व for थर्वा, as in
+  the Nirnaya Sagar print; in 1.2 four (उ, मु, अ १, अ २) have the plural थर्वाः; in 1.5 three (अ २, क, उ) have
+  रुद्रादि; in 1.10 three (अ १, अ २, क) have प्रणवः for प्रलयः; in 2.1 one (क) has भवेभ्यः for भयेभ्यः; in 2.4 the
+  same one has ध्यायिभ्यः for ध्येयेभ्यः; in 2.5 one (अ) has प्रतीचीं दि, "the western direction", and one (क)
+  प्रतीयादि; and in 3.4 two differ at ध्याता (धाताध्या in क, ध्याता ध्या in अ १).
+- **A word space that cannot be seen:** in 2.4 footnote figures stand between स्थानेभ्यो and ध्येयेभ्यः, so the print
+  does not show whether a space was meant; both readers wrote two words, and so does the stored text.
+- **Worn type:** the sign े has lost most of its thin stroke in ऋग्वेदो (1.3), सामवेदो (1.5) and याऽवसानेऽस्य (1.6);
+  one reader notes it, and both read े in each.
+
+## Sources and rights
+
+| Part | Source | Rights and use |
+|---|---|---|
+| Base text | *The Saiva Upanishads* with the commentary of Sri Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1925 (edition `adyar-saiva-upanishads-1925`), this text on printed pp. 10 to 19, read from the page images of archive.org `dli.ernet.496565` (leaves n27 to n36) | Public domain (published 1925); the Sanskrit is copied from the page images, never from OCR or an e-text |
+| Witness | *Ishadyashtottarashatopanishadah* (the 108 Upanishads in one volume), ed. Vasudev Laxman Shastri Panshikar, third edition, Nirnaya Sagar Press, Bombay, 1925, archive.org `Ishadi108Upanishads1925INirnaySagarPress`, this text on printed pp. 158 and 159 (leaves n170 and n171; leaf = printed page plus 12), page images read twice independently on 2026-12-24 | Public domain by the library's pre-1930 rule; compared, its readings recorded and never adopted |
+
+No e-text was used for the text, and none was opened by the readers.
+
+## Verification
+
+| Status | Count |
+|---|---|
+| print-checked | 7 (both reads match letter for letter, and the witness does not differ in words) |
+| witness-checked | 13 (the witness differs in words, with the base kept and the reading on the Check line) |
+| single-source | 0 |
+| doubtful | 0 |
+
+A difference of spelling, sandhi, avagraha, word division, danda or question mark in the witness does not lower a
+status; a different letter in a word does, a likely misprint in either print included (the stricter reading of the
+rule, as in the Prashna), and so does a compound in one print against separate inflected words in the other. Both
+readers of the witness transcribed it separately. Their two transcriptions agree on every letter of this text but for
+ब and व, which that print does not keep apart in every place. The page or pages named for the witness are those of its
+own passage that holds the words, so two neighboring passages here can name the same page turn.
+
+**Passages where the witness differs in words, the base kept:** 1.1, 1.3, 1.4, 1.5, 1.6, 1.8, 1.9, 1.10, 2.3, 2.5,
+3.3, 3.4, 3.5. Each reading is on that passage's Check line.
+
+## Meanings
+
+Each passage carries one line of our own plain English (`EN (ours)`), written fresh from the Sanskrit on 2026-12-27.
+No translation was opened while writing, and the lines have not yet been compared with a public-domain translation;
+that comparison is listed under Not yet done.
+
+Terms fixed for this text: पाद is "quarter"; अर्धमात्रा is "half measure"; परं ब्रह्म is "the highest Brahman";
+अन्तरिक्ष is "the space between"; ऋच्, यजुस्, सामन् is "Rig verse, Yajus formula, Saman"; दैवत्या is "its deity is";
+ह्रस्व, दीर्घ, प्लुत is "short, long, prolonged"; शान्त is "peaceful"; प्रलय is "dissolution"; दुःख is "suffering";
+करण is "instrument"; स्वयंप्रकाश is "self-shining"; नादान्त is "the end of the resonance"; संप्रतिष्ठाप्य is "having
+firmly set"; क्रतु is "rite"; सर्वेश्वर is "the Lord of all"; सिद्धिकर is "gives accomplishment"; द्विज is
+"twice-born". The library's shared choices hold for आत्मन् "self", प्राण "breath", पुरुष "person". Words in
+parentheses are supplied.
+
+**Words shared with other stored texts.** The words ओमित्येतदक्षरम्, with which the answer in 1.2 begins, also open
+Mandukya 1, with the same English ("Om, this syllable"), and Chandogya 1.1.1 and 1.4.1, where the English is "this
+syllable, Om". The words अथ हैनं पैप्पलादो, which open 1.1, also open Sharabha 1, where Paippalada asks Brahma. The
+closing words सत्यमित्युपनिषत् in 3.5 also close Atharvashiras 70, Kalagnirudra 10, Jabali 23, Rudrakshajabala 49,
+Brihajjabala 8.10, Muktika 2.2.77 and Paingala 4.32, with the same English. The word गर्भवासाद्विमुक्तो, twice in 3.5,
+also stands in Sharabha 39; the English is the same, "fully freed".
+
+Notes on single lines:
+
+- **1.1:** The verb उवाच is singular though three ask. ध्यान is "meditation" and, in the first question, that by which
+  one meditates. ध्येयः is masculine, so "who".
+- **1.2:** अक्षर is "syllable"; the word also means "the imperishable", and both senses are at play where it is called
+  Brahman. पाद is "quarter", as in Mandukya 2; it also means "foot".
+- **1.3:** मात्रा is "measure". ब्रह्मा is the god Brahma, beside Vishnu in 1.4 and Rudra in 1.5. "(it is)" and
+  "(meter)" are supplied.
+- **1.4:** अन्तरिक्ष is "the space between" earth and heaven.
+- **1.6:** अर्धमात्रा, "the half measure", is what sounds on after the letter m. संवर्तक is the fire that burns up the
+  world at its end. विराज् is also the name of a meter, which fits the row in 1.3 to 1.5. एकर्षि is "the one seer", a
+  name of a fire, as in Mundaka 3.2.10. भास्वती is "the shining one".
+- **1.7:** महद्ब्रह्मदैवत्या can also be "its deity is the great Brahman"; Brahma is the god of this measure in 1.3,
+  and the commentary takes the word so. शुभाशुभा is "both good and bad", as the library has it elsewhere; the
+  commentary takes it apart from the color, which is white. वर्ण is "color" here. पुरुष is "person".
+- **1.8:** The four syllables are the sounds a, u, m and the half measure. The text is uneven here: चतुश्चतुर्धा
+  मात्रा is taken as "its measure is fourfold four times", while the other print has "of four quarters, of four heads,
+  of the fourth measure". ह्रस्व, दीर्घ, प्लुत are the three lengths of a vowel: short, long, prolonged. स्थूल is
+  "gross", what can be heard. The commentary takes the fours as the divisions of the syllable, and in its second
+  reading gross, short, long and prolonged as four lengths, each finer than the one before.
+- **1.9:** प्लुत is "prolonged". सकृदावर्तते is hard: आवर्तते is "turns, comes round, is repeated", and सकृत् is
+  "once" or "once for all". The commentary explains: unveiled, it shines always. प्रयुक्तम् is taken with आत्मज्योतिः.
+- **1.10:** The names of the syllable are explained by verbs of like sound: ओंकार from उन्नामयति, "raises"; प्रलय,
+  "dissolution", from प्रलीयते; प्रणव from प्रणामयति, "makes bow down". प्रलीयते has an object and is taken as
+  "dissolves (them)". The other print has प्रणानयति for प्रणामयति. "(one)" is supplied. वाच्य is "that can be named".
+  The commentary takes it of the sound, which itself rises, and the "fourfold" as the names ओंकार, प्रलय, प्रणव and
+  the fourth.
+- **2.1:** देवाश्चेति संधत्तां takes up "the womb of all the gods and Vedas" in 1.10. संधत्तां is a singular verb with
+  the plural देवाः; the commentary takes it as plural, "agree, hold this in common", and adds the Vedas from च, "and".
+  तार is explained from तारण, "carrying across".
+- **2.2:** विष्णु is explained from संविशन्ति, "enter into". "It" is the syllable Om, not said in the Sanskrit; so in
+  2.3 to 2.5.
+- **2.3:** ब्रह्म is explained from बृंहयति, "makes grow great".
+- **2.4:** प्रकाश, "light", is explained from प्रकाशयति. The endings can also mean "from all the places within"; the
+  commentary takes ध्येयेभ्यः as "distinct from" the things lit.
+- **2.5:** सदोमित्यन्तः is divided सदा ओम् इति अन्तः. प्रतीयां दिशम् is an odd form, taken as "the direction that it
+  faces"; the other print has प्रतीयाद्दिशं, which would give "one should know it to be like lightning; having broken
+  through the direction". व्यापी is "the pervader". The commentary explains the direction as the covering called maya,
+  which it breaks through as lightning breaks through cloud.
+- **3.1:** तुरीय is "the fourth", the state beyond the three, as in Mandukya 7.
+- **3.2:** मात्रा मात्राः प्रतिमात्रागताः is taken with the commentary: each measure is absorbed into the one after
+  it, and the subject of जयति is the one who knows. स्वयंप्रकाश is "self-shining". करण, "instrument", is the senses
+  and the mind, as in Paingala. This answers the first question of 1.1.
+- **3.3:** मनसि, "in the mind", stands twice in the second sentence; the other print has it once there and once in the
+  first sentence. नादान्त is "the end of the resonance", where the sound of Om dies away. ईशान is kept as the name of
+  the god. The three sentences answer the last three questions of 1.1: the meditation, the one who meditates, the one
+  to be meditated on. The commentary construes मनसि once in the second sentence, and in the third sets the breath in
+  the mind and the mind in the end of the resonance.
+- **3.4:** The passage is loosely joined, and the line follows the commentary. ध्रुवम्, "the constant one", is the
+  object of स्तब्ध्वा, "having held still", and the space is that of one's own heart. चतुःसप्तत्या is added to the
+  hundred. ओंकारो वेद is "one who knows the syllable Om", who gains that fruit; पर ईशः is "the highest Lord", and वा
+  is not carried. न is taken with the one who meditates (ध्याता); the commentary takes it with the senses and
+  elements, which are not the cause, and ध्याता as the highest Lord. शिवंकर is "the maker of what is gracious", with a
+  play on the name Shiva.
+- **3.5:** द्विज, "twice-born", is one of the three classes given the rite of initiation. "Dwelling in the womb"
+  stands for being born again. मुच्यते is "is freed", विमुच्यते "is fully freed"; the commentary takes the two as
+  freedom while living and freedom at the fall of the body.
+
+Places marked as uncertain:
+
+- 1.8: चतुश्चतुष्पादः and चतुश्चतुर्धा मात्रा, translated as they stand; the other print has a simpler text.
+- 3.3: मनसि stands twice in one sentence; kept.
+- 3.4: loosely joined; the commentary is followed for ध्रुवं स्तब्ध्वा, for the number of the rites and for ओंकारो
+  वेद.
+
+## Corrections log
+
+- **2026-12-24, ingest.** Two readers transcribed the 20 passages from the page images of the 1925 Adyar print, each
+  without seeing the other's work. The script comparison found no difference in any passage.
+- **2026-12-27, witness.** The 1925 Nirnaya Sagar print was read twice independently from its page images on
+  2026-12-24 and compared by script: 13 passages differ in words (listed under Verification) and the rest only in
+  spelling, sandhi, word division and dandas.
+- **2026-12-27, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
+  layer.
+- **2026-12-27, fresh review.** A reviewer who had not worked on the text read every passage, the statuses and the
+  commentary printed with the base text. English changed in 1.2, 1.9, 2.1, 2.5, 3.2, 3.4 and 3.5, for the most part
+  after the commentary printed with the text: the number in 3.4 is a hundred and seventy-four rites, and वेद there is
+  "knows", not a command.
+
+## Not yet done
+
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
+  for whoever writes that list:
+  - **3.4:** Never quote to someone as a measured promise that one moment of meditation earns the reward of a hundred
+    rites, nor to a person of another devotion as a reason to give up their god. Nor to someone thinking of leaving
+    family or duties: it says that all else is given up.
+  - **3.5:** Never quote to someone who is pregnant or has lost a pregnancy, since it speaks of the womb as something
+    to be freed from; nor to anyone shut out by class, since it names only the twice-born.
+- **Meanings against a public-domain translation**, as was done for the Prashna.
+- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
+  is ours.
