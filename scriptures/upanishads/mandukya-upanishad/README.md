@@ -169,37 +169,21 @@ pronoun is masculine but refers to anyone (mantras 9 to 12), the line says "who 
 
 ## Index A: for groups (each mantra witness-checked or better; meanings are ours)
 
-| Situation in a thread | Mantra | Line to quote | Our meaning | |---|---|---|---| | A study group opening the
-Mandukya: what Om is said to cover | **1** | ओमित्येतदक्षरमिदं सर्वं | Om, this syllable, is all this. Its
-explanation: what has been, what is and what will be, all is Om alone; and whatever else is beyond the three times,
-that too is Om alone. Quote the opening words only, and read the whole mantra with the group | | Opening a study of
-the four quarters of the self | **2** | सर्वं ह्येतद्ब्रह्मायमात्मा ब्रह्म | All this is Brahman. This self is
-Brahman. This self has four quarters. Quote the first two sentences; the third sentence sets up mantras 3 to 7 | | A
-study group reaching the fourth, described by what it is not | **7** | शान्तं शिवमद्वैतं चतुर्थं मन्यन्ते | They hold
-the fourth to be not knowing turned inward, not knowing turned outward, not knowing turned both ways, not a mass of
-knowing, not knowing, not unknowing: not to be seen, beyond all dealings, ungraspable, without mark, unthinkable,
-unnameable, its essence the certainty of the one self, the stilling of the spread-out world, peaceful, good, without a
-second. That is the self; that is to be known. Quote the closing description only, with the whole mantra read first;
-the long list of negations does not stand alone |
+| Situation in a thread | Mantra | Line to quote | Our meaning |
+|---|---|---|---|
+| A study group opening the Mandukya: what Om is said to cover | **1** | ओमित्येतदक्षरमिदं सर्वं | Om, this syllable, is all this. Its explanation: what has been, what is and what will be, all is Om alone; and whatever else is beyond the three times, that too is Om alone. Quote the opening words only, and read the whole mantra with the group |
+| Opening a study of the four quarters of the self | **2** | सर्वं ह्येतद्ब्रह्मायमात्मा ब्रह्म | All this is Brahman. This self is Brahman. This self has four quarters. Quote the first two sentences; the third sentence sets up mantras 3 to 7 |
+| A study group reaching the fourth, described by what it is not | **7** | शान्तं शिवमद्वैतं चतुर्थं मन्यन्ते | They hold the fourth to be not knowing turned inward, not knowing turned outward, not knowing turned both ways, not a mass of knowing, not knowing, not unknowing: not to be seen, beyond all dealings, ungraspable, without mark, unthinkable, unnameable, its essence the certainty of the one self, the stilling of the spread-out world, peaceful, good, without a second. That is the self; that is to be known. Quote the closing description only, with the whole mantra read first; the long list of negations does not stand alone |
 | How the quarters map onto the sounds a, u and m (a class on Om) | **8** | पादा मात्रा मात्राश्च पादा अकार उकारो मकार इति | This self, as to the syllable, is Om; as to the measures, the quarters are the measures and the measures are the quarters: the sounds a, u and m. Quote from "the quarters" on; it is the map that mantras 9 to 12 then walk through |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
-| Situation | Mantra | Line | Our meaning | |---|---|---|---| | Noticing where my knowing is turned, outward in waking
-and inward in dream | **3**, **4** | बहिःप्रज्ञः सप्ताङ्ग एकोनविंशतिमुखः स्थूलभुग्वैश्वानरः | Vaishvanara is the first
-quarter: its place is waking, its knowing turned outward, seven-limbed, nineteen-mouthed, enjoying gross things; 4:
-Taijasa is the second quarter: its place is dream, its knowing turned inward, seven-limbed, nineteen-mouthed, enjoying
-subtle things. The line quoted is from 3. The seven limbs and nineteen mouths are not listed in the mantras; Shankara
-lists them (see Meanings) | | Rest, and what deep sleep is like from inside | **5** | यत्र सुप्तो न कंचन कामं कामयते न
-कंचन स्वप्नं पश्यति तत्सुषुप्तम् | Where the sleeper wants no desire and sees no dream, that is deep sleep. Prajna is
-the third quarter, whose place is deep sleep: become one, only a mass of knowing, made of bliss, enjoying bliss, its
-mouth knowing. For one's own reading only; it is not sleep or health advice | | Feeling alone, and asking what holds
-everything | **6** | एष सर्वेश्वर एष सर्वज्ञ | This is the lord of all, the knower of all, the inner ruler, the womb
-of all; from it beings arise and into it they return. A statement of the tradition's belief, for one's own reading;
-never a verdict in a debate about belief | | What lies beyond measure, when the spread-out world is stilled | **12** |
-अमात्रश्चतुर्थोऽव्यवहार्यः प्रपञ्चोपशमः शिवोऽद्वैत | Without measure is the fourth: beyond all dealings, the stilling
-of the spread-out world, good, without a second. Thus Om is the self itself. Who knows this enters the self by the
-self. Quote the opening words only; the closing words are never practice advice |
+| Situation | Mantra | Line | Our meaning |
+|---|---|---|---|
+| Noticing where my knowing is turned, outward in waking and inward in dream | **3**, **4** | बहिःप्रज्ञः सप्ताङ्ग एकोनविंशतिमुखः स्थूलभुग्वैश्वानरः | Vaishvanara is the first quarter: its place is waking, its knowing turned outward, seven-limbed, nineteen-mouthed, enjoying gross things; 4: Taijasa is the second quarter: its place is dream, its knowing turned inward, seven-limbed, nineteen-mouthed, enjoying subtle things. The line quoted is from 3. The seven limbs and nineteen mouths are not listed in the mantras; Shankara lists them (see Meanings) |
+| Rest, and what deep sleep is like from inside | **5** | यत्र सुप्तो न कंचन कामं कामयते न कंचन स्वप्नं पश्यति तत्सुषुप्तम् | Where the sleeper wants no desire and sees no dream, that is deep sleep. Prajna is the third quarter, whose place is deep sleep: become one, only a mass of knowing, made of bliss, enjoying bliss, its mouth knowing. For one's own reading only; it is not sleep or health advice |
+| Feeling alone, and asking what holds everything | **6** | एष सर्वेश्वर एष सर्वज्ञ | This is the lord of all, the knower of all, the inner ruler, the womb of all; from it beings arise and into it they return. A statement of the tradition's belief, for one's own reading; never a verdict in a debate about belief |
+| What lies beyond measure, when the spread-out world is stilled | **12** | अमात्रश्चतुर्थोऽव्यवहार्यः प्रपञ्चोपशमः शिवोऽद्वैत | Without measure is the fourth: beyond all dealings, the stilling of the spread-out world, good, without a second. Thus Om is the self itself. Who knows this enters the self by the self. Quote the opening words only; the closing words are never practice advice |
 
 ## Do not use in groups
 
