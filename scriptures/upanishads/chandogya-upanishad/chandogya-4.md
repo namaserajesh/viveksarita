@@ -74,7 +74,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 206 and 207, page image r
 प्रजाः साधु कुर्वन्ति यस्तद्वेद यत्स वेद स  
 मयैतदुक्त इति ॥ ६ ॥  
 
-EN (ours): (He answered:) Just as the lower throws go together to the Krita throw when it has won, so whatever good the people do all goes to that man. Whoever knows what he knows, of that person (too) I have said this.
+EN (ours): (Janashruti answered:) Just as the lower throws go together to the Krita throw when it has won, so whatever good the people do all goes to that man. Whoever knows what he knows, of that person (too) I have said this.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -86,7 +86,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 207, page image read twice
 याय तं होवाच यत्रारे ब्राह्मणस्यान्वेष-  
 णा तदेनमर्च्छेति ॥ ७ ॥  
 
-EN (ours): The attendant searched, and came back (saying): I did not find him. (Janashruti) said to him: My man, go to him where one searches for a Brahmin.
+EN (ours): The attendant searched, and came back (saying): I did not find him. (Janashruti) said to him: My man, go to him where one searches for a Brahmin (one who knows Brahman).
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -137,7 +137,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 209, page image read twice
 ष्कमश्वतरीरथं दुहितरं तदादाय प्रतिच-  
 क्रमे ॥ ३ ॥  
 
-EN (ours): The other answered him: Let the necklace and the carriage stay yours, Shudra, along with the cows! Then Janashruti Pautrayana went to him once again, taking a thousand cows, a gold necklace, a chariot drawn by she-mules and his daughter.
+EN (ours): The other answered him: Let the necklace and the carriage stay yours alone, Shudra, along with the cows! Then Janashruti Pautrayana went to him once again, taking a thousand cows, a gold necklace, a chariot drawn by she-mules and his daughter.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -236,7 +236,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 215, page image read twice
 वसन्तं यस्मै वा एतदन्नं तस्मा एतन्न द-  
 त्तमिति ॥ ६ ॥  
 
-EN (ours): He said: One god has swallowed four great ones. Who is he, the guardian of the world? Mortals do not see him, Kapeya, though he dwells in many forms, Abhipratarin. The very one this food is for, to him it has not been given.
+EN (ours): He said: One god has swallowed four great ones. Who is he, the guardian of the world? Mortals do not see him, Kapeya, though he dwells in many ways, Abhipratarin. The very one this food is for, to him it has not been given.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -251,7 +251,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 215, page image read twice
 त्तीति वै वयं ब्रह्मचारिन्नेदमुपास्महे द-  
 त्तास्मै भिक्षामिति ॥ ७ ॥  
 
-EN (ours): Then Shaunaka Kapeya, turning this over in his mind, came up to him (and said): The self of the gods, the begetter of creatures, golden-toothed, the devourer, by no means unwise: great, they say, is his greatness, for he, uneaten, eats what is not food. This, student, is what we meditate on. Give him alms!
+EN (ours): Then Shaunaka Kapeya, turning this over in his mind, came up to him (and said): The self of the gods, the begetter of creatures, golden-tusked, the devourer, by no means unwise: great, they say, is his greatness, for he, uneaten, eats what is not food. This, student, is what we meditate on. (To the servants:) Give him alms!
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -337,7 +337,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 220 and 221, page image r
 वाच नासहस्रेणावर्तेयेति स ह वर्षगणं  
 प्रोवास ता यदा सहस्रं संपेदुः ॥ ५ ॥  
 
-EN (ours): He said to him: One who is not a Brahmin could not speak this out so. Bring the fuel stick, my dear. I will take you as my student. You did not depart from the truth. When he had taken him as his student, he set apart four hundred cows, lean and weak, and said: Go after these, my dear. Driving them off, he said: I will not come back without a thousand. He lived away for a number of years. When they had come to be a thousand,
+EN (ours): He said to him: One who is not a Brahmin could not speak this out. Bring the fuel stick, my dear. I will take you as my student. You did not depart from the truth. When he had taken him as his student, he set apart four hundred cows, lean and weak, and said: Go after these, my dear. Driving them off, he said: I will not come back without a thousand. He lived away for a number of years. When they had come to be a thousand,
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -588,7 +588,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 232, page image read twice
 न्यानन्तेवासिनः समावर्तयंस्तं ह स्मै-  
 व न समावर्तयति ॥ १ ॥  
 
-EN (ours): Upakosala Kamalayana lived the student's life of chastity with Satyakama Jabala. For twelve years he tended that man's fires. (The teacher) let his other resident students go home, but him alone he did not let go home.
+EN (ours): Upakosala Kamalayana lived the student's life of chastity with Satyakama Jabala. For twelve years he tended that man's fires. (The teacher) sent his other resident students home (when their study was done), but him alone he did not send home.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -601,7 +601,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 233, page image read twice
 चन्प्रब्रूह्यस्मा इति तस्मै हाप्रोच्यैव प्रवा-  
 सांचक्रे ॥ २ ॥  
 
-EN (ours): (The teacher's) wife said to him: The student is worn with discipline, and he has tended the fires well. Do not let the fires speak against you. Teach him. But he went away on a journey without telling (the student) anything at all.
+EN (ours): (The teacher's) wife said to him: The student is worn with discipline, and he has tended the fires well. May the fires not speak against you: teach him. But he went away on a journey without telling (the student) anything at all.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -830,7 +830,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 246, page image read twice
 प्रतिपद्यमाना इमं मानवमावर्तं नावर्त-  
 न्ते नावर्तन्ते ॥ ५ ॥  
 
-EN (ours): Now, whether people perform the funeral rites for such a person or not, they go into the flame; from the flame into the day, from the day into the fortnight of the waxing moon, from the fortnight of the waxing moon into the six months when (the sun) goes north, from the months into the year, from the year into the sun, from the sun into the moon, from the moon into the lightning. There a person who is not human leads them to Brahman. This is the path of the gods, the path of Brahman. Those who go by it do not return to this human whirl, do not return.
+EN (ours): Now, whether people perform the funeral rites for such a person or not, (those who know this) go into the flame; from the flame into the day, from the day into the fortnight of the waxing moon, from the fortnight of the waxing moon into the six months when (the sun) goes north, from the months into the year, from the year into the sun, from the sun into the moon, from the moon into the lightning. There a person who is not human leads them to Brahman. This is the path of the gods, the path of Brahman. Those who go by it do not return to this human whirl, do not return.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -870,7 +870,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 250, page image read twice
 रिष्यति यज्ञं रिष्यन्तं यजमानोऽनुरि-  
 ष्यति स इष्ट्वा पापीयान्भवति ॥ ३ ॥  
 
-EN (ours): he makes ready only the one track, and the other is lost. Just as a one-footed person walking, or a chariot moving on one wheel, comes to harm, in the same way the sacrifice of this (sacrificer) comes to harm. When the sacrifice comes to harm, the sacrificer comes to harm after it. Having sacrificed, that person becomes worse off.
+EN (ours): he makes ready only the one track (of speech), and the other (of mind) is lost. Just as a one-footed person walking, or a chariot moving on one wheel, comes to harm, in the same way the sacrifice of this (sacrificer) comes to harm. When the sacrifice comes to harm, the sacrificer comes to harm after it. Having sacrificed, that person becomes worse off.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -943,7 +943,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 252 and 253, page image r
 जुहुयादृचामेव तद्रसेनर्चां वीर्येणर्चां य-  
 ज्ञस्य विरिष्टं संदधाति ॥ ४ ॥  
 
-EN (ours): So if harm comes from the Rig verses, one should make an offering in the Garhapatya fire (with the words): bhuh, svaha! By the very essence of the Rig verses, by the strength of the Rig verses, one so mends the harm done to the sacrifice through the Rig verses.
+EN (ours): So if (the sacrifice) comes to harm through the Rig verses, one should make an offering in the Garhapatya fire (with the words): bhuh, svaha! By the very essence of the Rig verses, by the strength of the Rig verses, one so mends the harm done to the sacrifice through the Rig verses.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -956,7 +956,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 253, page image read twice
 जुषां वीर्येण यजुषां यज्ञस्य विरिष्टं सं-  
 दधाति ॥ ५ ॥  
 
-EN (ours): If harm comes from the Yajus formulas, one should make an offering in the southern fire (with the words): bhuvah, svaha! By the very essence of the Yajus formulas, by the strength of the Yajus formulas, one so mends the harm done to the sacrifice through the Yajus formulas.
+EN (ours): If (the sacrifice) comes to harm through the Yajus formulas, one should make an offering in the southern fire (with the words): bhuvah, svaha! By the very essence of the Yajus formulas, by the strength of the Yajus formulas, one so mends the harm done to the sacrifice through the Yajus formulas.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -969,7 +969,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 253, page image read twice
 साम्नां वीर्येण साम्नां यज्ञस्य विरिष्टं  
 संदधाति ॥ ६ ॥  
 
-EN (ours): And if harm comes from the Samans, one should make an offering in the Ahavaniya fire (with the words): svah, svaha! By the very essence of the Samans, by the strength of the Samans, one so mends the harm done to the sacrifice through the Samans.
+EN (ours): And if (the sacrifice) comes to harm through the Samans, one should make an offering in the Ahavaniya fire (with the words): svah, svaha! By the very essence of the Samans, by the strength of the Samans, one so mends the harm done to the sacrifice through the Samans.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -994,7 +994,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 254, page image read twice
 ष्टं संदधाति भेषजकृतो ह वा एष  
 यज्ञो यत्रैवंविद्ब्रह्मा भवति ॥ ८ ॥  
 
-EN (ours): So, by the strength of these worlds, of these deities, of this threefold knowledge, one mends the harm done to the sacrifice. Healed as by medicine is the sacrifice in which there is a Brahma priest who knows this.
+EN (ours): So, by the strength of these worlds, of these deities, of this threefold knowledge, one mends the harm done to the sacrifice. Healed (as) by medicine is the sacrifice in which there is a Brahma priest who knows this.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -1019,7 +1019,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 255, page image read twice
 श्चर्त्विजोऽभिरक्षति तस्मादेवंविदमेव  
 ब्रह्माणं कुर्वीत नानेवंविदं नानेवंविदम् ॥ १० ॥  
 
-EN (ours): The thoughtful Brahma priest, alone among the priests, protects the Kurus as a mare (protects her riders). The Brahma priest who knows this protects the sacrifice, the sacrificer and all the priests. Therefore one should make only a person who knows this the Brahma priest, not one who does not know this, not one who does not know this.
+EN (ours): The thoughtful Brahma priest, alone among the priests, protects the Kurus, (as) a mare (protects her riders). The Brahma priest who knows this protects the sacrifice, the sacrificer and all the priests. Therefore one should make only a person who knows this the Brahma priest, not one who does not know this, not one who does not know this.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  

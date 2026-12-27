@@ -55,6 +55,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   all 215 verses stay witness-checked.
 
 ### Changed
+- Chandogya Upanishad, adhyayas 1 to 4 (unreleased; GitHub issue #229, batch 1): an outside reader's 90 points were
+  checked one by one against the Sanskrit and the commentary in the base print. 38 held in whole or in part: 56 English
+  lines, their notes and two sentences of the draft introduction changed. No Sanskrit letter and no status changed. The
+  same lines were compared with Max Muller's 1879 translation, and phrases close to it reworded.
 - Home page: the red line down the left of each section is gone (Rajesh Namase, 2026-12-22). The short rule under each
   title and the sections' arrival stay.
 - Issue #95 item 1, the five Indian family situations (parents oppose a marriage, choosing a partner,
