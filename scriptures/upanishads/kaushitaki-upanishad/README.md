@@ -37,8 +37,8 @@ Guide with a `Guide: yes` line.
 > (2.11), breath as the highest good (2.12 to 2.14) and a father's handing over to his son (2.15). Indra tells
 > Pratardana to understand him as breath, the self of knowing (3.1, 3.2). Breath and knowing are one, as dreamless
 > sleep and dying show (3.3, 3.4), and each organ is a limb of knowing (3.5 to 3.7), so one should know the knower
-> (3.8, 3.9). Balaki names sixteen things he meditates on; Ajatashatru answers each (4.2 to 4.17) and, beside a
-> sleeper, teaches the self that has entered the body (4.18 to 4.20).
+> (3.8, 3.9). Balaki names sixteen things he meditates on; Ajatashatru sets each aside with his own name for it (4.2
+> to 4.17) and, beside a sleeper, teaches the self that has entered the body (4.18 to 4.20).
 
 ## Numbering
 
@@ -193,9 +193,11 @@ words प्राणो ब्रह्मेति, which open 2.1 and 2.2 ("B
 Notes on single lines:
 
 - **1.1:** Gautama is the family name of Aruni. The Sanskrit does not mark Chitra's words as questions; they are taken
-  so because the text says he asked. अन्यमहो बद्ध्वा is hard: अहो is taken as "or", and अन्यम् with "me". स्वाध्याय is
-  "our own portion (of the Veda)", as in Chandogya 8.15.1; सदसि, "in the assembly", is the gathering of students
-  around the teacher in the commentary of the 1921 print. Fuel in hand is the sign of one who comes as a student.
+  so because the text says he asked. अन्यमहो बद्ध्वा is hard: अहो is taken as "or", and अन्यम्, "another", as what is
+  bound, since the clause has no "me"; तस्य, "of that one", points back to it. "Binding (me) as another" is also
+  possible. स्वाध्याय is "our own portion (of the Veda)", as in Chandogya 8.15.1; सदसि, "in the assembly", is the
+  gathering of students around the teacher in the commentary of the 1921 print. Fuel in hand is the sign of one who
+  comes as a student.
 - **1.2:** The first fortnight is that of the waxing moon, the second that of the waning moon. The print has the same
   verb, प्रत्याह, "answers", in both sentences on the door (यत्, "if", in the first, यः, "the one who", in the
   second); the second, on those who come back as rain, would be expected to say "does not answer". The 1921 print
@@ -233,9 +235,10 @@ Notes on single lines:
   अयाचमानाः, of the deities; in 2.2 and in the 1921 print the word goes with the breath. उपनिषद् is "hidden teaching",
   as in the Chandogya. बलिं हरन्ति is "bring tribute", as in Chandogya 2.21.4. भिक्षित्वा लब्ध्वा is divided
   भिक्षित्वा अलब्ध्वा, "having gotten nothing", which the letters allow; as the print spaces it, it would be "having
-  gotten". याचतः, "of one who asks", is translated as printed; the print leaves out the avagraha in 1.6 (सोहम्) and
-  2.9 (विशोत्सि), so the words can also be read धर्मोऽयाचतः, "the dharma of one who does not ask". अनन्तरः, "the next
-  one", is singular beside a plural verb. "At all" carries एव.
+  gotten". धर्मो याचतः is read धर्मोऽयाचतः, "the dharma of one who does not ask": the print leaves out the avagraha in
+  1.6 (सोहम्) and 2.9 (विशोत्सि) too, the teaching just given is न याचेत्, "one should not ask", and the commentary of
+  the 1921 print has the offer made to one who has not asked. Read as printed, the words would be "of one who asks".
+  अनन्तरः, "the next one", is singular beside a plural verb. "At all" carries एव.
 - **2.2:** आरुन्धे is "encloses": each power stands behind the one before it, and the breath behind them all. The rest
   repeats 2.1, but here "without asking" goes with the breath (अयाचमानाय), and एव is missing in the sentence on all
   beings.
@@ -407,8 +410,9 @@ Notes on single lines:
 
 Places marked as uncertain:
 
-- 1.1: अन्यमहो बद्ध्वा तस्य लोके धास्यसि. अहो was taken as "or" and अन्यम् with "me". Whether the words are a question
-  is not marked; they were taken as two questions.
+- 1.1: अन्यमहो बद्ध्वा तस्य लोके धास्यसि. अहो was taken as "or" and अन्यम् as the object of बद्ध्वा, "binding
+  another"; it could also go with a "me" that is not said. Whether the words are a question is not marked; they were
+  taken as two questions.
 - 1.2, the door: यत्प्रत्याह तमतिसृजते and य एनं प्रत्याह तमिह ... वर्षति use the same verb of those who are let go
   and of those who come back. A न seems to be missing before the second प्रत्याह; neither print has it, so it was not
   supplied. न प्रजनयति is negative in both prints and was kept.
@@ -430,8 +434,9 @@ Places marked as uncertain:
   1921 print lacks the verse. आपो वै खलु मे ह्यसौ: taken as "the waters are that (world) of mine".
 - 2.1: चक्षुर्गात्रम् ("limb") against गोप्तृ ("guard") in the next sentence: surely a slip, but the 1921 print has no
   word here, so "limb" was kept and the note explains it. अयाचमानाः of the deities makes sense and was kept.
-- 2.1 and 2.2: याचतः, "of one who asks", where "of one who does not ask" (अयाचतः) would fit the teaching and the
-  letters allow it; and अनन्तरः, "the next one". "Having gotten nothing" rests on the division भिक्षित्वा अलब्ध्वा.
+- 2.1 and 2.2: याचतः is read as अयाचतः, "of one who does not ask", with the avagraha that the print often leaves out;
+  as printed it would be "of one who asks", against the teaching. Also अनन्तरः, "the next one". "Having gotten
+  nothing" rests on the division भिक्षित्वा अलब्ध्वा.
 - 2.4: दैवस्मरः, taken as "the longing that belongs to the gods"; बुभूषे for a third person; and एषां वैतेषाम्,
   divided एषां वा एतेषाम्.
 - 2.5: सायमन्नम्, "evening food", hardly fits the inner Agnihotra, but both prints have it. भासते, "shines", stands
@@ -480,6 +485,11 @@ Places marked as uncertain:
   as they stand (2.5, 3.2 twice, 3.3, 3.6 and 4.3), and the English of those passages follows the print; 25
   corrections remain. English lines were corrected in 1.2, 1.5, 1.7, 2.1, 2.2, 2.9, 2.14, 3.1, 3.3, 4.4, 4.5, 4.17 and
   4.18, and three cautions were added or widened. No status changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  witness text. The sense changed in 2.1 and 2.2 (the dharma of one who does not ask; the line had the reverse) and in
+  1.1. The draft introduction now says that Ajatashatru sets each answer aside with his own name for it. Three caution
+  leads were added (1.5, 2.6, 4.16 and 4.17). No Sanskrit letter and no status changed.
 
 ## Not yet done
 
@@ -493,6 +503,7 @@ Places marked as uncertain:
   - **1.4:** Never quote to the family of someone who has died, or to anyone in a family quarrel: it says that the
     dead person's good deeds pass to the kin who were dear and the bad deeds to those who were not. Never quote as a
     promise of heavenly women or rewards to anyone who speaks of wanting to die.
+  - **1.5:** Never quote to someone who is dying or bereaved as a promise of what comes after death.
   - **1.6:** Never quote its words on the seed for a wife to someone who is pregnant, trying for a child, or grieving
     a pregnancy, nor to a child.
   - **1.7:** Never quote to a child, or to someone in distress over sex or childlessness, the words on the organ of
@@ -504,6 +515,7 @@ Places marked as uncertain:
   - **2.4:** Never quote to someone in love, rejected, or separated from a partner, nor to anyone who is following or
     pressing another person: it is a rite for making another person long for one, and it speaks of seeking touch.
     Affection and touch need the other's free consent.
+  - **2.6:** Never quote as a promise of rank or fame, or to say that one person stands above others.
   - **2.7:** Never quote to someone who has done harm to another person, as if a rite could clear it without making
     amends.
   - **2.8:** Never quote to a parent who has lost a child or fears for one, or to someone without children or without
@@ -562,6 +574,8 @@ Places marked as uncertain:
     so.
   - **4.15:** Never quote to someone who is afraid of dying in their sleep, or whose loved one died so: it calls the
     self that moves in dream King Yama, who is Death.
+  - **4.16 and 4.17:** Never quote to support a teacher who claims to stand above other people, or to someone in mania
+    or with delusions of greatness.
   - **4.18:** Never quote to or about anyone by caste: "against the grain" is said of a Kshatriya teaching a Brahmin.
     Never quote to someone who has been beaten, least of all by a teacher: the sleeping man is struck with a stick as
     part of the lesson.
