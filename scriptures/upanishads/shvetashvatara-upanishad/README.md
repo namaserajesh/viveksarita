@@ -67,6 +67,8 @@ without softening; which lines suit which audience is stage 4.
   (printed pp. 5, 49, 78, 106): all four agree letter for letter with the stored text.
 - **2026-12-27, English of 3.20.** अक्रतुम्, "free of desire", is accusative and belongs to the self that is seen; the
   line gave it to the one who sees. Found in the review of the Sharabha, whose 21 has the same words.
+- **2026-12-27, English of 4.8.** समासते is "sit together" and इमे "these"; "in peace" had nothing behind it and is
+  gone. Changed together with Brihajjabala 6.17, which has the same verse.
 
 ## Not yet done
 

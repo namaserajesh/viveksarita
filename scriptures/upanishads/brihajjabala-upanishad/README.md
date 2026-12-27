@@ -370,8 +370,8 @@ Notes on single lines:
   prints; one might expect उरस्, "chest", and 4.6 has the heart. The same list comes again in 4.3.
 - **3.34:** सर्वाङ्ग is "the whole body", all the limbs. पादान् is plural here and dual in 4.3. The sentence runs on
   into 3.35.
-- **3.35:** आचम्य is "having sipped water", the small rite of cleansing. The second sentence speaks to Bhusunda
-  directly.
+- **3.35:** आचम्य is "having sipped water", the small rite of cleansing. अर्हसि with the infinitive is "should", as
+  the commentary has it (कर्तव्यम्, "is to be done"). The second sentence speaks to Bhusunda directly.
 - **3.36:** कल्प is "rule", the way of making. The names are kept: anukalpa is "the rule that follows", upakalpa "the
   lesser rule", upopakalpa "the rule below the lesser", akalpa "without a rule".
 - **3.37:** The Agnihotra is the daily fire offering. The Viraja fire is the fire of the rite that makes one "free of
@@ -388,7 +388,8 @@ Notes on single lines:
 - **4.4:** संहितामन्त्र is "the Samhita mantras", the mantras taken together, probably the five Brahman mantras. "(one
   dusts)" is supplied.
 - **4.5:** ईशाने is a locative; the commentary explains it as "with the Ishana mantra". The numbers in 4.5 to 4.7
-  (five, eight, thirteen, eight) are probably those of the parts of each mantra.
+  (five, eight, thirteen, eight) are probably those of the parts of each mantra. कर्तव्यम् is taken with the bath for
+  impurity of 4.4, which has no verb of its own; it could also go with विधिस्नानम्, "the bath by the rule".
 - **4.6:** "The fourth face" (चतुर्थवक्त्र) is Tatpurusha, as the commentary says. त्रिदश is taken as "thirteen", in a
   row with five, eight and eight; it can also mean "thirty", and its usual sense is "the gods", which is how the
   commentary takes it: by the places of the gods present in each limb. Here Aghora goes to the heart, in 3.33 and 4.3
@@ -412,12 +413,14 @@ Notes on single lines:
 - **4.14:** The three lines stand for the three gods. "The three middle fingers" are the first, middle and ring
   fingers. The root mantra is the chief mantra of the god.
 - **4.15:** विप्र is "Brahmin" here, since it is set beside the Kshatriya. तच्छिरोदितम् is an irregular joining, taken
-  as "that is told of the head". The print has अङ्गुष्टैः, a slip of type for अङ्गुष्ठैः.
+  as "what is told of the head"; "should dust" is carried on to the Kshatriya, who in 4.7 too leaves out the face. The
+  print has अङ्गुष्टैः, a slip of type for अङ्गुष्ठैः.
 - **4.16:** The four sets of places are listed in 4.17 to 4.19, 4.22 to 4.28, 4.29, and 4.30 to 4.31. The print has
   द्वात्रिशत्, a slip of type for द्वात्रिंशत्.
 - **4.17:** उत्तमाङ्ग, "the highest limb", is the head. The list of the thirty-two places runs on to 4.19.
 - **4.18:** गुह्यद्वय, "the two secret parts", are the sexual organ and the anus. Elbow and wrist are singular in the
-  Sanskrit, but both sides are meant.
+  Sanskrit, but both sides are meant. So counted, the places of 4.17 to 4.19 come to thirty-one, one short of the
+  thirty-two; the text does not explain it.
 - **4.19:** "(One names)" is supplied: the deities stand as objects without a verb, and 4.21 speaks of the mantra of
   their names. Four groups of eight make thirty-two. The commentary takes the eight forms as Shikhandin, Shrikantha
   and the rest, and the Lords of knowledge as Shivottama and the rest, known from the Shaiva books; the better known
@@ -445,7 +448,7 @@ Notes on single lines:
 - **4.32:** "The root of the arm" is the shoulder or armpit. The places are given with their words of homage in 4.33.
 - **4.33:** नमः is "homage". ब्रह्मणे could also be "to Brahman". The bearer of the oblation is Agni. Prabhanjana,
   "the breaker", is the wind god. "The middle" is the middle of the arm (4.32). ककुद्, "the hump", is the top of the
-  back below the neck.
+  back below the neck; it is not in the list of 4.32, and the root of the arm, which is, has no homage here.
 - **4.34:** "(one wears)" is supplied. "The three" are probably Brahma, Vishnu and Rudra, or the three worlds. प्रभु
   is "master", kept apart from ईश्वर "the Lord".
 - **4.35:** पितृभ्याम् is "to the two parents". The duals probably mean Shiva and Uma. "(homage)" and "(one wears)"
@@ -471,7 +474,7 @@ Notes on single lines:
   Kshatriyas plural; तथा is "alike".
 - **5.3:** त्रैवर्णिक: Brahmins, Kshatriyas and Vaishyas. विरजानल is the fire of the viraja offering, named also in
   3.37. गृहस्थानाम् is taken with the viraja ash, as the commentary takes it; "This is the chief (ash) for
-  householders" is also possible.
+  householders" is also possible. भवेत् is "should be": the commentary has धार्यम्, "is to be worn".
 - **5.4:** औपासन is the household fire of daily worship (aupasana).
 - **5.5:** समिदग्नि: the fire a student feeds with fuel sticks. श्रोत्रिय is "one learned in the Veda".
 - **5.6:** अतिवर्णाश्रम: those who have gone beyond every class and stage of life. विरक्ति is "dispassion".
@@ -521,9 +524,10 @@ Notes on single lines:
 - **6.12:** प्रतिबिम्बसमद्युतिः goes with Vasudeva in 6.13: bright as an image in a mirror. तत्र is "then", literally
   "there".
 - **6.13:** शुक्लाभ is "having a white glow". प्रसन्नवान् is "was serene", also "was pleased".
-- **6.14:** The verb after शक्यम् is missing; "(told)" is supplied. ज्ञानप्रभाव is one compound here; the other print
-  has two words, "the knowledge, the power". The speaker is not named; Vasudeva is speaking to Shambhu (6.15). The
-  commentary supplies "known": the power of the knowledge of your ash cannot be known even by you; how then by me?
+- **6.14:** The verb after शक्यम् is missing; "(known, even by you)" and "(by me)" are supplied from the commentary.
+  ते, "your", goes with the ash, since the word cannot open a clause. ज्ञानप्रभाव is one compound here; the other
+  print has two words, "the knowledge, the power". The speaker is not named; Vasudeva is speaking to Shambhu (6.15).
+  The commentary supplies "known": the power of the knowledge of your ash cannot be known even by you; how then by me?
 - **6.15:** The change of speaker in the second half is not marked in the text; the commentary gives the words to
   Shambhu.
 - **6.16:** भूति is well-being, and a name of ash. पुरस्तात् and पश्चात्, "on the east" and "on the west", are also
@@ -593,7 +597,7 @@ Places marked as uncertain:
 - 3.37: "what comes from the Agnihotra" and "born of the Viraja fire" may be one kind or two; they stand side by side.
 - 4.6: त्रिदश was taken as thirteen; the commentary takes it as "the gods". 4.7: साध्येन is loose; the commentary is
   followed.
-- 4.15: तच्छिरोदितम् was taken as "that is told of the head".
+- 4.15: तच्छिरोदितम् was taken as "what is told of the head".
 - 4.23: शिवशक्तिम् is singular but was taken as two deities, to make sixteen.
 - 4.35, 4.36: the duals (parents, Ishanas, Lords, clear ones) are not explained; Shiva and Uma are probably meant.
 - 4.38: कर्णरोगादिकृतपातकम् is literally sin made by disease; the sense may be the reverse.
@@ -606,7 +610,7 @@ Places marked as uncertain:
   supplied.
 - 6.10: the subject of the first sentence is not named and the clause with उक्त्वा changes subject; translated as a
   passive. The other print's हरः makes it plain.
-- 6.14: no verb after शक्यम्; "(told)" supplied.
+- 6.14: no verb after शक्यम्; "(known, even by you)" and "(by me)" supplied from the commentary.
 - 7.8: एतच्छब्दस्य रूपं यस्यां तस्याम् cannot be fully construed; the feminine pronouns have no noun. "(body)"
   supplied.
 - 7.14: तच्छब्दगोचरः, "within the reach of that word": which word is meant is not said.
@@ -627,6 +631,12 @@ Places marked as uncertain:
   commentary printed with the base text. English changed in twenty passages of the first four brahmanas and in seven
   of the others, for the most part after the commentary printed with the text, and many notes with them. 4.34 and 5.12
   became print-checked, the differences recorded there being of sandhi only.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  reported 28 points. A fresh reader checked each against the Sanskrit and the commentary printed with the base text.
+  English changed in 2.9, 3.35, 3.37, 4.15, 5.2, 5.3, 5.17, 6.4, 6.14, 6.17, 7.6 and 7.17; the sense changed in 4.15
+  (what the Kshatriya dusts), 5.3 (should, where the line had may also), 6.14 (the power of your ash, which even you
+  cannot know) and 7.6 (freed through the wearing). Notes were added at 4.5, 4.19 and 4.33. No Sanskrit letter and no
+  status changed.
 
 ## Not yet done
 

@@ -152,7 +152,7 @@ Check: base: the 1925 Adyar print, printed p. 107, page image read twice indepen
 अनामामध्यमाङ्गुष्ठैरथवा स्यात्त्रिपुण्ड्रकम् ।  
 उद्धूलयेन्मुखं विप्रः क्षत्रियस्तच्छिरोदितम् ॥ १५ ॥  
 
-EN (ours): Or else the tripundra would be (made) with the ring finger, the middle finger and the thumb. The Brahmin should dust the face; for the Kshatriya that is told of the head.
+EN (ours): Or else the tripundra would be (made) with the ring finger, the middle finger and the thumb. The Brahmin should dust the face; the Kshatriya, what is told of the head.
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 107, page image read twice independently on 2026-12-24 (leaf n124; see README.md), the two reads agreeing on every letter. The print has मध्यमाङ्गुष्टै, a slip of type; मध्यमाङ्गुष्ठै is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: differs in words, reading क्षत्रियस्तच्छिरोदिनम् for क्षत्रियस्तच्छिरोदितम्.

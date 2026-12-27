@@ -123,7 +123,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 26 and 27, page imag
 त्क्रान्तेषु शरीरं श्वयितुमध्रियत तस्य  
 शरीर एव मन आसीत् ॥ ६ ॥  
 
-EN (ours): He desired: Let me sacrifice again, with a greater sacrifice. He toiled, he practiced discipline. From him, when he had toiled and grown hot, glory and strength went out. The breaths indeed are glory and strength. So when the breaths had gone out, the body began to swell. His mind was still in the body.
+EN (ours): He desired: Let me sacrifice again, with a greater sacrifice. He toiled, he practiced discipline. From him, when he had toiled and grown hot, glory and strength went out. The breaths indeed are glory and strength. So when the breaths had gone out, the body began to swell. His mind was (still) in that very body.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 28 and 29, page image read twice independently on 2026-12-24 (leaves n48 and n49; see README.md), the two reads agreeing on every letter. The print writes ꣳ in शरीरꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 75 and 76, page image read twice independently on 2026-12-24: agrees in words.
@@ -173,7 +173,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 34 and 35, page imag
 स पाप्मा यदेवेदमप्रतिरूपं वदति स एव  
 स पाप्मा ॥ २ ॥  
 
-EN (ours): They said to speech: Sing aloud for us. So be it, (it said), and speech sang aloud for them. The enjoyment that is in speech it won for the gods by singing; the good that one speaks, (it won) for itself. (The demons) knew: By this Udgatri priest they will indeed go past us. They ran up to it and pierced it with evil. What that evil is: the unfitting thing that one speaks, that alone is that evil.
+EN (ours): They said to speech: Sing aloud for us. So be it, (it said), and speech sang aloud for them. The enjoyment that is in speech it won for the gods by singing; the good that it speaks, (it won) for itself. (The demons) knew: By this Udgatri priest they will indeed go past us. They ran up to it and pierced it with evil. What that evil is: the unfitting thing that one speaks, that alone is that evil.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 44, page image read twice independently on 2026-12-24 (leaf n64; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 76, page image read twice independently on 2026-12-24: agrees in words.
@@ -188,7 +188,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 44, page image read t
 ध्यन्स यः स पाप्मा यदेवेदमप्रतिरूपं  
 जिघ्रति स एव स पाप्मा ॥ ३ ॥  
 
-EN (ours): Then they said to the breath (in the nose): Sing aloud for us. So be it, (it said), and the breath sang aloud for them. The enjoyment that is in the breath it won for the gods by singing; the good that one smells, (it won) for itself. (The demons) knew: By this Udgatri priest they will indeed go past us. They ran up to it and pierced it with evil. What that evil is: the unfitting thing that one smells, that alone is that evil.
+EN (ours): Then they said to the breath (in the nose): Sing aloud for us. So be it, (it said), and the breath sang aloud for them. The enjoyment that is in the breath it won for the gods by singing; the good that it smells, (it won) for itself. (The demons) knew: By this Udgatri priest they will indeed go past us. They ran up to it and pierced it with evil. What that evil is: the unfitting thing that one smells, that alone is that evil.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 46, page image read twice independently on 2026-12-24 (leaf n66; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 76, page image read twice independently on 2026-12-24: differs in words, reading प्राणभोगस्तं for प्राणे भोगस्तं.
@@ -203,7 +203,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 46, page image read t
 न्स यः स पाप्मा यदेवेदमप्रतिरूपं पश्य-  
 ति स एव स पाप्मा ॥ ४ ॥  
 
-EN (ours): Then they said to sight: Sing aloud for us. So be it, (it said), and sight sang aloud for them. The enjoyment that is in sight it won for the gods by singing; the good that one sees, (it won) for itself. (The demons) knew: By this Udgatri priest they will indeed go past us. They ran up to it and pierced it with evil. What that evil is: the unfitting thing that one sees, that alone is that evil.
+EN (ours): Then they said to sight: Sing aloud for us. So be it, (it said), and sight sang aloud for them. The enjoyment that is in sight it won for the gods by singing; the good that it sees, (it won) for itself. (The demons) knew: By this Udgatri priest they will indeed go past us. They ran up to it and pierced it with evil. What that evil is: the unfitting thing that one sees, that alone is that evil.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 46 and 47, page image read twice independently on 2026-12-24 (leaves n66 and n67; see README.md), the two reads agreeing on every letter. The print has यश्चभुषि, a slip of type; यश्चक्षुषि is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 76, page image read twice independently on 2026-12-24: agrees in words.
@@ -218,7 +218,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 46 and 47, page imag
 नाविध्यन्स यः स पाप्मा यदेवेदमप्र-  
 तिरूपं शृणोति स एव स पाप्मा ॥ ५ ॥  
 
-EN (ours): Then they said to hearing: Sing aloud for us. So be it, (it said), and hearing sang aloud for them. The enjoyment that is in hearing it won for the gods by singing; the good that one hears, (it won) for itself. (The demons) knew: By this Udgatri priest they will indeed go past us. They ran up to it and pierced it with evil. What that evil is: the unfitting thing that one hears, that alone is that evil.
+EN (ours): Then they said to hearing: Sing aloud for us. So be it, (it said), and hearing sang aloud for them. The enjoyment that is in hearing it won for the gods by singing; the good that it hears, (it won) for itself. (The demons) knew: By this Udgatri priest they will indeed go past us. They ran up to it and pierced it with evil. What that evil is: the unfitting thing that one hears, that alone is that evil.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 47, page image read twice independently on 2026-12-24 (leaf n67; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in आगायद्यत्कल्याणꣳ, यदेवेदमप्रतिरूपꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 76, page image read twice independently on 2026-12-24: agrees in words.
@@ -235,7 +235,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 47, page image read t
 खल्वेता देवताः पाप्मभिरुपासृजन्नेवमे-  
 नाः पाप्मनाविध्यन् ॥ ६ ॥  
 
-EN (ours): Then they said to the mind: Sing aloud for us. So be it, (it said), and the mind sang aloud for them. The enjoyment that is in the mind it won for the gods by singing; the good that one intends, (it won) for itself. (The demons) knew: By this Udgatri priest they will indeed go past us. They ran up to it and pierced it with evil. What that evil is: the unfitting thing that one intends, that alone is that evil. In this way indeed they touched these deities with evils, in this way they pierced them with evil.
+EN (ours): Then they said to the mind: Sing aloud for us. So be it, (it said), and the mind sang aloud for them. The enjoyment that is in the mind it won for the gods by singing; the good that it intends, (it won) for itself. (The demons) knew: By this Udgatri priest they will indeed go past us. They ran up to it and pierced it with evil. What that evil is: the unfitting thing that one intends, that alone is that evil. In this way indeed they touched these deities with evils, in this way they pierced them with evil.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 47 and 48, page image read twice independently on 2026-12-24 (leaves n67 and n68; see README.md), the two reads agreeing on every letter. The print writes ꣳ in आगायद्यत्कल्याणꣳ, यदेवेदमप्रतिरूपꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 76, page image read twice independently on 2026-12-24: differs in words, reading पाप्मभिरुपासृजन्नेवमनाः for पाप्मभिरुपासृजन्नेवमेनाः.
@@ -384,7 +384,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 58, page image read t
 एवैतमनु भवति यो वैतमनु भार्यान्बुभू-  
 र्षति स हैवालं भार्येभ्यो भवति ॥ १८ ॥  
 
-EN (ours): The gods said: All this, whatever food there is, is only so much, and you have won it for yourself by singing. Give us a share in this food after (you). (It said:) Then come in around me. So be it, (they said), and they settled in around it on every side. So whatever food one eats by this (breath), by that these (deities) are satisfied. In this way indeed their own people come in around whoever knows this; that person becomes the supporter of their own people, the best, the one who goes in front, an eater of food, an overlord. And whoever among (that person's) own people wishes to stand as a rival against one who knows this is indeed not able to support their dependents. But whoever follows this (knower), and whoever, following this (knower), wishes to support their dependents, is indeed able to support their dependents.
+EN (ours): The gods said: All this, whatever food there is, is only so much, and you have won it for yourself by singing. Give us a share in this food after (you). (It said:) Then come in around me. So be it, (they said), and they settled in around it on every side. So whatever food one eats by this (breath), by that these (deities) are satisfied. In this way indeed their own people come in around whoever knows this; that person becomes the supporter of their own people, the best, the one who goes in front, an eater of food, an overlord. And whoever among (that person's) own people wishes to stand as a rival against one who knows this is indeed not able to support their dependents. But whoever follows this (knower), or whoever, following this (knower), wishes to support their dependents, is indeed able to support their dependents.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 59 and 60, page image read twice independently on 2026-12-24 (leaves n79 and n80; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इदꣳ, तꣳ, तेनैतास्तृप्यन्त्येवꣳ, एनꣳ, स्वानाꣳ, हैवंविदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: differs in words, reading प्रतिपत्तिर्बुभूषति for प्रति प्रतिर्बुभूषति; वै तमनुभार्यान् बुभूषति for वैतमनु भार्यान्बुभूर्षति.

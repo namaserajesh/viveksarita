@@ -217,7 +217,8 @@ Notes on single lines:
   each piece. Soma can also be heard as स + उमा, "the one with Uma". पवन is "purifier", also a word for the wind. The
   syllables bhuh, bhuvah, svah are the three worlds.
 - **2.6:** विश्वाधिको रुद्रो महर्षिः is close to words of Shvetashvatara 3.4 and 4.12. विश्वाधिक is "greater than
-  all", here and in 2.7. The grammar leaves the first list open; "(that)" gathers it.
+  all", here and in 2.7, and is said of the speaker, as the commentary takes it: though the cause of all, I am beyond
+  all. The grammar leaves the first list open; "(that)" gathers it.
 - **2.7:** "(am I)" is supplied for एवमेव, "just so". The second sentence quotes a Rudra verse of the Yajurveda
   (Taittiriya Samhita 5.5.9), close also to Shvetashvatara 2.17. यस्मात् is taken as "since".
 - **2.8:** The name Rudra is explained by sound from रुजं द्रावयति, "drives away the pain". तरति शोकम् is also in
@@ -269,18 +270,19 @@ Notes on single lines:
 - **2.24:** Ardra (आर्द्रा) is the lunar mansion sacred to Rudra. व्यतीपात, vyatipata, is a conjunction held to be of
   great power. संक्रान्ति is the sun's passage into a new sign. गन्धसार is taken as "sandalwood". कापिलेन, "of a tawny
   cow", stands apart from the compound with "ghee" and is taken with it. प्रयत is "pure in mind", as in Katha 1.3.17.
-- **2.25:** माष is black gram, a bean. चतुर्जालं ब्रह्मकोशम्, "the sheath of Brahman with its four nets", is what one
-  passes beyond. It comes again in 2.29. The commentary takes the sheath of Brahman as the pranava, and its four nets
-  as the gross, the subtle, the seed and the half measure. अवपश्यति is "look down on", "look upon".
+- **2.25:** शतैः is a plural, "with hundreds", as in 2.23. माष is black gram, a bean. चतुर्जालं ब्रह्मकोशम्, "the
+  sheath of Brahman with its four nets", is what one passes beyond. It comes again in 2.29. The commentary takes the
+  sheath of Brahman as the pranava, and its four nets as the gross, the subtle, the seed and the half measure.
+  अवपश्यति is "look down on", "look upon".
 - **2.26:** The limbs (अङ्ग) of the Veda are its six fields of study, grammar and the rest. एव after प्रयतैः is
   "only". मयि सर्वं प्रतिष्ठितम् is also in 2.11 and Kaivalya 19.
 - **2.27:** अभिध्यायन्ति and उपास्ते are both "meditate on"; उपास्ते also means "wait on, attend". अग्निकायम् is taken
   with "me". The last clause is read apart from Uma's, since its verb is plural. The 1925 Nirnaya Sagar print has "the
   Vedas, who bear four forms", and the commentary explains the four forms of the gods as Brahma, Vishnu, Rudra and
   Indra.
-- **2.28:** मुक्तिमण्डप is "the Pavilion of Liberation". भसित is a name of ash. तत ओंकाररूपम् has no verb; "(comes)"
-  is supplied, and it could also be "that has the form of the syllable Om". नान्येषाम् can also be joined to what
-  follows: "not for others is this knowledge of Brahman".
+- **2.28:** मुक्तिमण्डप is "the Pavilion of Liberation". वेदिका is a raised platform, on which the god sits. भसित is a
+  name of ash. तत ओंकाररूपम् has no verb; "(comes)" is supplied, and it could also be "that has the form of the
+  syllable Om". नान्येषाम् can also be joined to what follows: "not for others is this knowledge of Brahman".
 - **2.29:** विड्भावम् is taken as the commentary takes it, विराड्भावम्, the state of Viraj, the gross form of the
   world; विष् can also mean filth. भूति, bhuti, means well-being and is a name of ash. चन्द्रकोटि is "ten million
   moons". किल्बिष is "fault". हैमम्, "golden", is taken with Shiva; it could also describe the sheath.
@@ -328,6 +330,10 @@ Places marked as uncertain:
 - **2026-12-27, fresh review.** A reviewer who had not worked on the text read every passage, the statuses and the
   commentary printed with the base text. English changed in 1.1, 1.3, 1.11, 2.2 to 2.4, 2.14, 2.15, 2.18, 2.23, 2.25,
   2.26 and 2.29, for the most part after the commentary printed with the text.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  reported 30 points. A fresh reader checked each against the Sanskrit and the commentary printed with the base text.
+  English changed in 1.6, 2.2, 2.5, 2.6, 2.25 and 2.28; the sense changed in 1.6 (the ash is drunk in the water), 2.6
+  (greater than all is said of the speaker) and 2.25 (hundreds of prasthas). No Sanskrit letter and no status changed.
 
 ## Not yet done
 

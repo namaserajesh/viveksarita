@@ -47,7 +47,7 @@ Check: base: the 1925 Adyar print, printed p. 115, page image read twice indepen
 भस्मैव जीवयामास काश्यां पञ्च तथाऽभवन् ।  
 देवानपि तथाभूतान् मामप्येतादृशं पुरा ॥ ४ ॥  
 
-EN (ours): Ash itself brought (him) to life. In Kashi five came to be so too. (It brought to life) even gods who were in that state, and me too, (who was) like this, long ago.
+EN (ours): (Arundhati said:) Ash itself brought (him) to life. In Kashi five came to be so too. (It brought to life) even gods who were in that state, and me too, (who was) like this, long ago.
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 115, page image read twice independently on 2026-12-24 (leaf n132; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: differs in words, reading तदाभवन् for तथाऽभवन्.
@@ -154,7 +154,7 @@ Check: base: the 1925 Adyar print, printed p. 117, page image read twice indepen
 न शक्यं भस्मनो ज्ञानप्रभावं ते कुतो विभो ।  
 नमस्तेऽस्तु नमस्तेऽस्तु त्वामहं शरणं गतः ॥ १४ ॥  
 
-EN (ours): (Vasudeva said:) The power of the knowledge of ash cannot be (told). How then could yours be, all-pervading one? Homage be to you, homage be to you. I have gone to you for refuge.
+EN (ours): (Vasudeva said:) The power of the knowledge of your ash cannot be (known, even by you). How then (by me), all-pervading one? Homage be to you, homage be to you. I have gone to you for refuge.
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 117, page image read twice independently on 2026-12-24 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: differs in words, reading ज्ञानं प्रभावं for ज्ञानप्रभावं.
@@ -186,7 +186,7 @@ Check: base: the 1925 Adyar print, printed p. 118, page image read twice indepen
 ऋचो अक्षरे परमे व्योमन् यस्मिन् देवा अधि विश्वे निषेदुः ।  
 यस्तन्न वेद किमृचा करिष्यति य इत्तद्विदुस्त इमे समासते ॥ १७ ॥  
 
-EN (ours): This is said in a verse: The verses of the Rig rest in the highest imperishable space, where all the gods have taken their seat; what will one who does not know that do with a Rig verse? Those who know it sit together in peace.
+EN (ours): This is said in a verse: The verses of the Rig rest in the highest imperishable space, where all the gods have taken their seat; what will one who does not know that do with a Rig verse? Those who know it sit here together.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 118, page image read twice independently on 2026-12-24 (leaf n135; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: agrees in words.

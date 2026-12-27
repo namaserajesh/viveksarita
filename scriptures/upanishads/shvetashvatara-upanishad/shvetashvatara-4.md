@@ -78,7 +78,7 @@ Check: base: Varma 1916, printed p. 67, page image read twice independently on 2
 ऋचोऽक्षरे परमे व्योमन्यस्मिन्देवा अधिविश्वे निषेदुः ।  
 यस्तन्न वेद किमृचा करिष्यति य इत्तद्विदुस्त इमे समासते ॥ ८ ॥  
 
-EN (ours): The verses of the Rig rest in the highest imperishable space, where all the gods have taken their seat; what will one who does not know that do with a Rig verse? Those who know it sit together in peace.
+EN (ours): The verses of the Rig rest in the highest imperishable space, where all the gods have taken their seat; what will one who does not know that do with a Rig verse? Those who know it sit here together.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 68, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words.

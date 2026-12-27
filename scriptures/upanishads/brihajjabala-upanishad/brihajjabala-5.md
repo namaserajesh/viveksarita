@@ -17,7 +17,7 @@ Check: base: the 1925 Adyar print, printed p. 111, page image read twice indepen
 त्रियायुषाणि कुरुते ललाटे च भुजद्वये ।  
 नाभौ शिरसि हृत्पार्श्वे ब्राह्मणाः क्षत्रियास्तथा ॥ २ ॥  
 
-EN (ours): One makes (the marks of) The threefold life on the forehead and on the two arms, on the navel, on the head, on the heart and the sides, Brahmins and Kshatriyas alike.
+EN (ours): Brahmins and Kshatriyas alike make (the marks of) The threefold life on the forehead and on the two arms, on the navel, on the head, on the heart and the side.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 111, page image read twice independently on 2026-12-24 (leaf n128; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 180, page image read twice independently on 2026-12-24: agrees in words.
@@ -27,7 +27,7 @@ Check: base: the 1925 Adyar print, printed p. 111, page image read twice indepen
 त्रैवर्णिकानां सर्वेषामग्निहोत्रसमुद्भवम् ।  
 इदं मुख्यं गृहस्थानां विरजानलजं भवेत् ॥ ३ ॥  
 
-EN (ours): For all of the three (upper) classes (the ash is) that arising from the Agnihotra. This is the chief (ash). For householders it may (also) be that born of the viraja fire.
+EN (ours): For all of the three (upper) classes (the ash is) that arising from the Agnihotra. This is the chief (ash). For householders it should be that born of the viraja fire.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 111, page image read twice independently on 2026-12-24 (leaf n128; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 180 and 181, page image read twice independently on 2026-12-24: agrees in words.
@@ -169,7 +169,7 @@ Check: base: the 1925 Adyar print, printed p. 113, page image read twice indepen
 धिग्भस्मरहितं फालं धिग्ग्राममशिवालयम् ।  
 धिगनीशार्चनं जन्म धिग्विद्यामशिवात्मिकाम् ॥ १७ ॥  
 
-EN (ours): Shame on a forehead without ash. Shame on a village without a temple of Shiva. Shame on a birth without worship of the Lord. Shame on knowledge that does not have Shiva as its self.
+EN (ours): Shame on a forehead without ash. Shame on a village without a temple of Shiva. Shame on a birth without worship of the Lord. Shame on knowledge whose nature is not Shiva.
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 113, page image read twice independently on 2026-12-24 (leaf n130; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: differs in words, reading भालं for फालं; धिग्विद्यामशिवाश्रयाम् for धिग्विद्यामशिवात्मिकाम्.

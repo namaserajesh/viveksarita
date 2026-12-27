@@ -80,7 +80,7 @@ Check: base: the 1925 Adyar print, printed p. 157, page image read twice indepen
 तज्जपाल्लभते पुण्यं नरो रुद्राक्षधारणात् ।  
 धात्रीफलप्रमाणं यच्छ्रेष्ठमेतदुदाहृतम् ॥ ८ ॥  
 
-EN (ours): of merit a person gains from murmuring with it, through wearing the rudraksha. One the size of a dhatri fruit is declared to be the best.
+EN (ours): of merit a person gains from murmuring with it, through wearing the rudraksha. One the size of an amalaka fruit is declared to be the best.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 158, page image read twice independently on 2026-12-24 (leaf n173; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 493, page image read twice independently on 2026-12-24: agrees in words.
@@ -90,7 +90,7 @@ Check: base: the 1925 Adyar print, printed p. 158, page image read twice indepen
 बदरीफलमात्रं तु मध्यमं प्रोच्यते बुधैः ।  
 अधमं चणमात्रं स्यात् प्रक्रियैषा मयोच्यते ॥ ९ ॥  
 
-EN (ours): One the size of a badari fruit is called middling by the wise. One the size of a chickpea would be the lowest. This procedure is told by me.
+EN (ours): One the size of a jujube fruit is called middling by the wise. One the size of a chickpea would be the lowest. This procedure is told by me.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 158, page image read twice independently on 2026-12-24 (leaf n173; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 493, page image read twice independently on 2026-12-24: agrees in words.
@@ -250,7 +250,7 @@ Check: base: the 1925 Adyar print, printed p. 160, page image read twice indepen
 पञ्च ब्रह्मभिरङ्गैश्च त्रिमाला पञ्च सप्त च ।  
 ग्रथित्वा मूलमन्त्रेण सर्वाण्यक्षाणि धारयेत् ॥ २५ ॥  
 
-EN (ours): With the five Brahmans and with the limb (mantras), three garlands, five and seven: having strung them with the root mantra, one should wear all the beads.
+EN (ours): With the five Brahman (mantras) and with the limb (mantras), three garlands, five and seven: having strung them with the root mantra, one should wear all the beads.
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 160, page image read twice independently on 2026-12-24 (leaf n175; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: differs in words, reading धरयेत् for धारयेत्.
@@ -382,7 +382,7 @@ Check: base: the 1925 Adyar print, printed p. 162, page image read twice indepen
 दशवक्त्रं तु रुद्राक्षं यमदैवमुदाहृतम् ।  
 दर्शात् प्रशान्तिजनकं धारणान्नात्र संशयः ॥ ३८ ॥  
 
-EN (ours): The ten-faced rudraksha is declared to have Yama as its deity. From being seen it brings about calm, (and) from being worn. Of this there is no doubt.
+EN (ours): The ten-faced rudraksha is declared to have Yama as its deity. From being seen (and) from being worn, it brings about calm. Of this there is no doubt.
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 162, page image read twice independently on 2026-12-24 (leaf n177; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: differs in words, reading यमदैवत्यमीरितम् for यमदैवमुदाहृतम्; दशाप्रशान्तिजनकं for दर्शात् प्रशान्तिजनकं.

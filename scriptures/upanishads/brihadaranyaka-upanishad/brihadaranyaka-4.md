@@ -1373,7 +1373,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 665, page image read 
 मध्वनां पादावेकायनमेवं सर्वेषां वेदा-  
 नां वागेकायनम् ॥ १२ ॥  
 
-EN (ours): As the sea is the one meeting place of all waters, so the skin is the one meeting place of all touches, so the two nostrils are the one meeting place of all smells, so the tongue is the one meeting place of all tastes, so sight is the one meeting place of all forms, so hearing is the one meeting place of all sounds, so the mind is the one meeting place of all intentions, so the heart is the one meeting place of all knowledge, so the two hands are the one meeting place of all deeds, so the organ of generation is the one meeting place of all bliss, so the organ of excretion is the one meeting place of all that is let go, so the two feet are the one meeting place of all roads, so speech is the one meeting place of all the Vedas.
+EN (ours): As the sea is the one meeting place of all waters, so the skin is the one meeting place of all touches, so the two nostrils are the one meeting place of all smells, so the tongue is the one meeting place of all tastes, so sight is the one meeting place of all forms, so hearing is the one meeting place of all sounds, so the mind is the one meeting place of all intentions, so the heart is the one meeting place of all kinds of knowledge, so the two hands are the one meeting place of all deeds, so the organ of generation is the one meeting place of all kinds of bliss, so the organ of excretion is the one meeting place of all that is let go, so the two feet are the one meeting place of all roads, so speech is the one meeting place of all the Vedas.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  

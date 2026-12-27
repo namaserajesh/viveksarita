@@ -58,7 +58,7 @@ Check: base: the 1921 Adyar print, printed p. 417, page image read twice indepen
 ज्ञानप्रतिपादिता ऋषयो बहवः सन्ति । तस्मान्न जातिर्ब्राह्मण  
 इति ॥ ५ ॥  
 
-EN (ours): Then if it is said that birth is the Brahmin, that is not so. For here many births arise among creatures of other births. There are many great seers: Rishyashringa (was born) from a doe, Kaushika from kusha grass, Jambuka from a jackal, Valmiki from an anthill, Vyasa of a fisherman's daughter, Gautama from the back of a hare, Vasishtha of Urvashi, Agastya in a jar: so it has been heard. Among these there are many who, even without (Brahmin) birth, stand at the front as seers established by knowledge. Therefore birth is not the Brahmin.
+EN (ours): Then if it is said that birth is the Brahmin, that is not so. For here many births arise among creatures of other births. There are many great seers: Rishyashringa (was born) from a doe, Kaushika from kusha grass, Jambuka from a jackal, Valmiki from an anthill, Vyasa of a fisherman's daughter, Gautama from the back of a hare, Vasistha of Urvashi, Agastya in a jar: so it has been heard. Among these there are many who, even without (Brahmin) birth, stand at the front as seers established by knowledge. Therefore birth is not the Brahmin.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 418, page image read twice independently on 2026-12-23 (leaf n449; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 222, page image read twice independently on 2026-12-23: differs in words, reading जातिब्राह्मण for जातिर्ब्राह्मण; जात्यन्तरजन्तुष्वनेकजातिसंभवा for जात्यन्तरजन्तुष्वनेकजातिसंभवात्.

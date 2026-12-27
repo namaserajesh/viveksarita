@@ -161,10 +161,11 @@ Notes on single lines:
   अं, with the nasal dot, and ah is अः, with the breathing; ng is ङ and ny is ञ; the "hard" letters are those said
   with the tongue turned back, ट ठ ड ढ ण ष ळ; sh is श. शूहक, in the ninth bead, is a rare word, kept in its Sanskrit
   form; the commentary explains it as "one who reckons (ऊह्) all that is other than the self as empty (शून्य)"; the
-  other print has मोहक, "deluding". The print has no Om before ढंकार. भूत is "spirits"; the word also means beings.
-  कृत्या, "witchcraft", is a harmful power raised by a rite. गरुड is the great bird, the enemy of snakes.
-  पुष्टिदाक्षोभकर is divided as पुष्टिद-अक्षोभकर, "who makes unshaken". सार्ववर्णिक can also mean "belonging to every
-  class". अणिमादि: the eight powers that begin with becoming minute.
+  other print has मोहक, "deluding". In the calls every letter but ah carries the nasal dot (अं, कं and so on), which
+  the English gives only for am; so the first and the fifteenth calls both open ओमंकार. The print has no Om before
+  ढंकार. भूत is "spirits"; the word also means beings. कृत्या, "witchcraft", is a harmful power raised by a rite. गरुड
+  is the great bird, the enemy of snakes. पुष्टिदाक्षोभकर is divided as पुष्टिद-अक्षोभकर, "who makes unshaken".
+  सार्ववर्णिक can also mean "belonging to every class". अणिमादि: the eight powers that begin with becoming minute.
 - **6:** The speaker is not named; the passages from 6 to 13 are the calls spoken over the string. शोभायै is "for
   beauty". पितरः, "the fathers", are the ancestors. The same sentence stands in 7 and 8.
 - **7:** अन्तरिक्ष is "the space between" earth and heaven. This passage has Om before नमः; 6 and 8 do not.
@@ -220,6 +221,10 @@ Places marked as uncertain:
 - **2026-12-27, fresh review.** A reviewer who had not worked on the text read every passage, the statuses and the
   commentary printed with the base text. English changed in 2 and 4 after the commentary printed with the text; notes
   5, 9 and 13 to 15 now give its readings, and one leaf missing from the Check line of 5 is named.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  reported 22 points. A fresh reader checked each against the Sanskrit and the commentary printed with the base text.
+  No English line changed; the note on 5 now says that nearly every letter carries the nasal dot in the calls. No
+  Sanskrit letter and no status changed.
 
 ## Not yet done
 
