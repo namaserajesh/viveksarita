@@ -101,7 +101,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 745, page image read
 त्रेण विद्वांसो मनसा प्रजायमाना रेत-  
 सैवमजीविष्मेति प्रविवेश ह वाक् ॥ ८ ॥  
 
-EN (ours): Speech departed. Having stayed away a year, it came back and said: How have you been able to live without me? They said: Like the mute, not speaking with speech, breathing with the breath, seeing with sight, hearing with hearing, knowing with the mind, begetting with seed: so we lived. Speech went in.
+EN (ours): Speech departed. Having stayed away a year, it came back and said: How were you able to live without me? They said: Like the mute, not speaking with speech, breathing with the breath, seeing with sight, hearing with hearing, knowing with the mind, begetting with seed: so we lived. Speech went in.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -116,7 +116,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 746, page image read
 श्रोत्रेण विद्वांसो मनसा प्रजायमाना  
 रेतसैवमजीविष्मेति प्रविवेश ह चक्षुः ॥ ९ ॥  
 
-EN (ours): Sight departed. Having stayed away a year, it came back and said: How have you been able to live without me? They said: Like the blind, not seeing with sight, breathing with the breath, speaking with speech, hearing with hearing, knowing with the mind, begetting with seed: so we lived. Sight went in.
+EN (ours): Sight departed. Having stayed away a year, it came back and said: How were you able to live without me? They said: Like the blind, not seeing with sight, breathing with the breath, speaking with speech, hearing with hearing, knowing with the mind, begetting with seed: so we lived. Sight went in.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -132,7 +132,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 747, page image read
 माना रेतसैवमजीविष्मेति प्रविवेश ह  
 श्रोत्रम् ॥ १० ॥  
 
-EN (ours): Hearing departed. Having stayed away a year, it came back and said: How have you been able to live without me? They said: Like the deaf, not hearing with hearing, breathing with the breath, speaking with speech, seeing with sight, knowing with the mind, begetting with seed: so we lived. Hearing went in.
+EN (ours): Hearing departed. Having stayed away a year, it came back and said: How were you able to live without me? They said: Like the deaf, not hearing with hearing, breathing with the breath, speaking with speech, seeing with sight, knowing with the mind, begetting with seed: so we lived. Hearing went in.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -148,7 +148,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 748, page image read
 यमाना रेतसैवमजीविष्मेति प्रविवेश ह  
 मनः ॥ ११ ॥  
 
-EN (ours): The mind departed. Having stayed away a year, it came back and said: How have you been able to live without me? They said: Like the simple, not knowing with the mind, breathing with the breath, speaking with speech, seeing with sight, hearing with hearing, begetting with seed: so we lived. The mind went in.
+EN (ours): The mind departed. Having stayed away a year, it came back and said: How were you able to live without me? They said: Like the simple, not knowing with the mind, breathing with the breath, speaking with speech, seeing with sight, hearing with hearing, begetting with seed: so we lived. The mind went in.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -164,7 +164,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 748, page image read
 सो मनसैवमजीविष्मेति प्रविवेश ह  
 रेतः ॥ १२ ॥  
 
-EN (ours): Seed departed. Having stayed away a year, it came back and said: How have you been able to live without me? They said: Like the impotent, not begetting with seed, breathing with the breath, speaking with speech, seeing with sight, hearing with hearing, knowing with the mind: so we lived. Seed went in.
+EN (ours): Seed departed. Having stayed away a year, it came back and said: How were you able to live without me? They said: Like the impotent, not begetting with seed, breathing with the breath, speaking with speech, seeing with sight, hearing with hearing, knowing with the mind: so we lived. Seed went in.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  

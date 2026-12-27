@@ -37,7 +37,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 473, page image read twice
 स्येहास्ति यच्च नास्ति सर्वं तदस्मिन्समा-  
 हितमिति ॥ ३ ॥  
 
-EN (ours): As great as this space (around us) is, so great is this space within the heart. Both sky and earth are gathered right within it, both fire and air, both sun and moon, lightning and the stars; whatever one has here and whatever one does not have, all that is gathered in it.
+EN (ours): As great as this space (around us) is, so great is this space within the heart. Sky and earth are both gathered right within it; so are both fire and air, so are both sun and moon, and lightning and the stars; whatever one has here and whatever one does not have, all that is gathered in it.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -50,7 +50,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 474, page image read twice
 कामा यदैतज्जरा वाप्नोति प्रध्वंसते  
 वा किं ततोऽतिशिष्यत इति ॥ ४ ॥  
 
-EN (ours): If they should say to (the teacher): If all this is gathered in this city of Brahman, and all beings and all desires, then when old age reaches it, or when it falls to pieces, what is left over from it?
+EN (ours): If they should say to (the teacher): If all this is gathered in this city of Brahman, and all beings and all desires, then when old age reaches it, or when it crumbles away, what is left over from it?
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -235,7 +235,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 484, page image read twice
 न्त्य एतं ब्रह्मलोकं न विन्दन्त्यनृतेन हि  
 प्रत्यूढाः ॥ २ ॥  
 
-EN (ours): But those of one's own who are alive here, and those who have departed, and whatever else one wishes for and does not get, all that one finds by going there (within), for there these true desires of one's own are, covered by untruth. Just as those who do not know the field might walk over and over a buried treasure of gold and not find it, just so all these creatures go day after day to this world of Brahman and do not find it, for they are carried away by untruth.
+EN (ours): But those of one's own who are alive here, and those who have departed, and whatever else one wishes for and does not get, all that one finds by going there (within), for there these true desires of one's own are, covered by untruth. Just as those who do not know the field might walk over and over a buried treasure of gold and not find it, just so all these creatures go day after day to this world of Brahman and do not find it, for they are drawn away by untruth.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -328,7 +328,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 492, page image read twice
 ऽथ यदिष्टमित्याचक्षते ब्रह्मचर्यमेव तद्ब्र-  
 ह्मचर्येण ह्येवेष्ट्वात्मानमनुविन्दते ॥ १ ॥  
 
-EN (ours): Now what people call the sacrifice is really chastity, for only by chastity does one who is a knower find that (world). And what people call the offering is really chastity, for only by having made offering with chastity does one find the self.
+EN (ours): Now what people call the sacrifice is chastity itself, for only by chastity does one who is a knower find that (world). And what people call the offering is chastity itself, for only by having made offering with chastity does one find the self.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -342,7 +342,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 493, page image read twice
 मेव तद्ब्रह्मचर्येण ह्येवात्मानमनुविद्य  
 मनुते ॥ २ ॥  
 
-EN (ours): And what people call the long sacrificial session is really chastity, for only by chastity does one find, from being, protection of the self. And what people call the vow of silence is really chastity, for only by chastity does one, having found the self, think (on it).
+EN (ours): And what people call the long sacrificial session is chastity itself, for only by chastity does one find, from being, protection of the self. And what people call silence is chastity itself, for only by chastity does one, having found the self, think (on it).
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -359,7 +359,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 494, page image read twice
 स्तदपराजिता पूर्ब्रह्मणः प्रभुविमितं  
 हिरण्मयम् ॥ ३ ॥  
 
-EN (ours): And what people call the course of fasting is really chastity, for this self, which one finds by chastity, does not perish. And what people call the life in the forest is really chastity. Ara and Nya are two seas in the world of Brahman, in the sky that is third from here. There is the lake Airam Madiyam, there the fig tree Somasavana, there Aparajita, the city of Brahman, and there the golden (hall) built by the lord.
+EN (ours): And what people call the course of fasting is chastity itself, for this self, which one finds by chastity, does not perish. And what people call the life in the forest is chastity itself. Ara and Nya are two seas in the world of Brahman, in the sky that is third from here. There is the lake Airam Madiyam, there the fig tree Somasavana, there Aparajita, the city of Brahman, and there the golden (hall) built by the lord.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -401,7 +401,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 500, page image read twice
 डीषु सृप्ता आभ्यो नाडीभ्यः प्रतायन्ते  
 तेऽमुष्मिन्नादित्ये सृप्ताः ॥ २ ॥  
 
-EN (ours): Just as a long highway goes to both villages, this one and that one, just so these rays of the sun go to both worlds, this one and that one. They stretch out from that sun yonder and have slipped into these channels; they stretch out from these channels and have slipped into that sun yonder.
+EN (ours): Just as a great road stretches out and goes to both villages, this one and that one, just so these rays of the sun go to both worlds, this one and that one. They stretch out from that sun yonder and have slipped into these channels; they stretch out from these channels and have slipped into that sun yonder.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -534,7 +534,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 510, page image read twice
 वां भगव आत्मानं पश्याव आ लोमभ्य  
 आ नखेभ्यः प्रतिरूपमिति ॥ १ ॥  
 
-EN (ours): (Prajapati said:) Look at your self in a dish of water, and whatever you do not understand of the self, tell me that. The two looked into a dish of water. Prajapati said to them: What do you see? They said: Sir, we see the whole of this self of ours, a likeness to the very hairs, to the very nails.
+EN (ours): (Prajapati said:) Look at your self in a dish of water, and tell me whatever of the self you do not understand. The two looked into a dish of water. Prajapati said to them: What do you see? They said: Sir, we see the whole of this self of ours, a likeness to the very hairs, to the very nails.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  

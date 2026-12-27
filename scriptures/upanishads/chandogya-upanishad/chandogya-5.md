@@ -91,7 +91,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 262, page image read twice
 पश्यन्तश्चक्षुषा शृण्वन्तः श्रोत्रेण ध्या-  
 यन्तो मनसैवमिति प्रविवेश ह वाक् ॥ ८ ॥  
 
-EN (ours): Speech departed. Having stayed away a year, it came back and said: How have you been able to live without me? (They said:) Like the mute, not speaking, breathing with the breath, seeing with sight, hearing with hearing, thinking with the mind: so (we lived). Speech went in.
+EN (ours): Speech departed. Having stayed away a year, it came back and said: How were you able to live without me? (They said:) Like the mute, not speaking, breathing with the breath, seeing with sight, hearing with hearing, thinking with the mind: so (we lived). Speech went in.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -105,7 +105,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 262 and 263, page image r
 न्तो वाचा शृण्वन्तः श्रोत्रेण ध्यायन्तो  
 मनसैवमिति प्रविवेश ह चक्षुः ॥ ९ ॥  
 
-EN (ours): Sight departed. Having stayed away a year, it came back and said: How have you been able to live without me? (They said:) Like the blind, not seeing, breathing with the breath, speaking with speech, hearing with hearing, thinking with the mind: so (we lived). Sight went in.
+EN (ours): Sight departed. Having stayed away a year, it came back and said: How were you able to live without me? (They said:) Like the blind, not seeing, breathing with the breath, speaking with speech, hearing with hearing, thinking with the mind: so (we lived). Sight went in.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -119,7 +119,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 263, page image read twice
 वदन्तो वाचा पश्यन्तश्चक्षुषा ध्यायन्तो  
 मनसैवमिति प्रविवेश ह श्रोत्रम् ॥ १० ॥  
 
-EN (ours): Hearing departed. Having stayed away a year, it came back and said: How have you been able to live without me? (They said:) Like the deaf, not hearing, breathing with the breath, speaking with speech, seeing with sight, thinking with the mind: so (we lived). Hearing went in.
+EN (ours): Hearing departed. Having stayed away a year, it came back and said: How were you able to live without me? (They said:) Like the deaf, not hearing, breathing with the breath, speaking with speech, seeing with sight, thinking with the mind: so (we lived). Hearing went in.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -133,7 +133,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 263, page image read twice
 वदन्तो वाचा पश्यन्तश्चक्षुषा शृण्वन्तः  
 श्रोत्रेणैवमिति प्रविवेश ह मनः ॥ ११ ॥  
 
-EN (ours): The mind departed. Having stayed away a year, it came back and said: How have you been able to live without me? (They said:) Like children, without mind, breathing with the breath, speaking with speech, seeing with sight, hearing with hearing: so (we lived). The mind went in.
+EN (ours): The mind departed. Having stayed away a year, it came back and said: How were you able to live without me? (They said:) Like children, without mind, breathing with the breath, speaking with speech, seeing with sight, hearing with hearing: so (we lived). The mind went in.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -209,7 +209,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 268, page image read twice
 पुरस्ताच्चोपरिष्टाच्चाद्भिः परिदधति लम्भु-  
 को ह वासो भवत्यनग्नो ह भवति ॥ २ ॥  
 
-EN (ours): It said: What will be my clothing? They said: Water. That is indeed why people about to eat wrap it with water before and after (the meal). (One who knows this) comes to have clothing and does not go naked.
+EN (ours): It said: What will be my clothing? They said: Water. That is indeed why people about to eat wrap (the breath) with water before and after (the meal). (One who knows this) comes to have clothing and does not go naked.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -282,7 +282,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 272 and 273, page image r
 वाचंयमोऽप्रसाहः स यदि स्त्रियं पश्ये-  
 त्समृद्धं कर्मेति विद्यात् ॥ ७ ॥  
 
-EN (ours): Then one sips with this Rig verse, quarter by quarter. That of Savitar we choose: one sips. We, the food of the god: one sips. The best, the most sustaining of all: one sips. Swiftly may we meditate on (the form) of Bhaga: one drinks it all, washing out the goblet or the cup. One lies down to the west of the fire, on a skin or on the bare ground, holding back speech, not overcome. If one sees a woman (in a dream), one should know: The rite has succeeded.
+EN (ours): Then one sips with this Rig verse, quarter by quarter. That of Savitar we choose: one sips. We (choose) the food of the god: one sips. The best, the most sustaining of all: one sips. Swiftly may we meditate on (the form) of Bhaga: one drinks it all, washing out the goblet or the cup. One lies down to the west of the fire, on a hide or on the bare earth, holding back speech, not overcome. If one sees a woman (in a dream), one should know: The rite has succeeded.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -348,7 +348,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 277, page image read twice
 वाचाननुशिष्य वाव किल मा भगवान्ब्र-  
 वीदनु त्वाशिषमिति ॥ ४ ॥  
 
-EN (ours): Then why did you say you had been taught? How could one who does not know these things say: I have been taught? Distressed, he went to his father's place and said to him: Without having taught me at all, it seems, sir, you told me: I have taught you.
+EN (ours): Why then did you say: I have been taught? How could one who does not know these things say: I have been taught? Distressed, he went to his father's place and said to him: Without having taught me at all, it seems, sir, you told me: I have taught you.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -613,7 +613,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 299, page image read twice
 दुर्निष्प्रपतरं यो यो ह्यन्नमत्ति यो रेतः  
 सिञ्चति तद्भूय एव भवति ॥ ६ ॥  
 
-EN (ours): having become a cloud, one becomes a rain cloud; having become a rain cloud, one rains down. They are born here as rice and barley, plants and trees, sesame and beans. From there it is indeed very hard to get out. For whoever eats food, whoever pours out seed, one becomes that one over again.
+EN (ours): having become a cloud, one becomes a rain cloud; having become a rain cloud, one rains down. They are born here as rice and barley, plants and trees, sesame and beans. From there it is indeed very hard to get out. For whoever eats food, whoever pours out seed, (the one who returns) becomes that one over again.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -667,7 +667,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 309, page image read twice
 पूतः पुण्यलोको भवति य एवं वेद य  
 एवं वेद ॥ १० ॥  
 
-EN (ours): But whoever knows these five fires in this way is not stained by evil, even while keeping company with them. Pure, clean, having a world of merit, is the one who knows this, who knows this.
+EN (ours): But whoever knows these five fires in this way is not stained by evil, even while keeping company with those (who fall). Pure, clean, having a world of merit, is the one who knows this, who knows this.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -707,7 +707,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 312, page image read twice
 सर्वमिव प्रतिपत्स्ये हन्ताहमन्यमभ्यनु-  
 शासानीति ॥ ३ ॥  
 
-EN (ours): He settled (on a course): These great householders, greatly learned in the Veda, will question me. I shall not be able to tell them quite everything. Come, let me direct (them) to another.
+EN (ours): He settled (on a course): These great householders, greatly learned in the Veda, will question me. I cannot tell them quite everything. Come, let me direct (them) to another.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -759,7 +759,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 314 and 315, page image r
 ह समित्पाणयः पूर्वाह्णे प्रतिचक्रमिरे ता-  
 न्हानुपनीयैवैतदुवाच ॥ ७ ॥  
 
-EN (ours): He said to them: In the morning I will answer you. In the forenoon they came back to him with fuel in hand. Without even taking them as students, he said this to them:
+EN (ours): He said to them: Tomorrow morning I will answer you. In the forenoon they came back to him with fuel in hand. Without even taking them as students, he said this to them:
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -787,7 +787,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 316, page image read twice
 आत्मन इति होवाच मूर्धा ते व्यपति-  
 ष्यद्यन्मां नागमिष्य इति ॥ २ ॥  
 
-EN (ours): You eat food, you see what is dear. Whoever meditates on this Vaishvanara self in this way eats food, sees what is dear, and has the radiance of sacred learning in the family. But this is the head of the self, he said. Your head would have fallen off if you had not come to me.
+EN (ours): You eat food, you see what is dear. Whoever meditates on this Vaishvanara self in this way eats food, sees what is dear, and has the radiance of sacred learning in the family. But this is the head of the self, he said. Your head would have fallen off had you not come to me.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -815,7 +815,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 318, page image read twice
 श्वानरमुपास्ते चक्षुष्ट्वेतदात्मन इति होवा-  
 चान्धोऽभविष्यो यन्मां नागमिष्य इति ॥ २ ॥  
 
-EN (ours): A chariot drawn by she-mules has come (to you), female slaves and a gold necklace. You eat food, you see what is dear. Whoever meditates on this Vaishvanara self in this way eats food, sees what is dear, and has the radiance of sacred learning in the family. But this is the sight of the self, he said. You would have become blind if you had not come to me.
+EN (ours): A chariot drawn by she-mules has come (to you), female slaves and a gold necklace. You eat food, you see what is dear. Whoever meditates on this Vaishvanara self in this way eats food, sees what is dear, and has the radiance of sacred learning in the family. But this is the sight of the self, he said. You would have become blind had you not come to me.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -844,7 +844,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 319, page image read twice
 आत्मन इति होवाच प्राणस्त उदक्रमि-  
 ष्यद्यन्मां नागमिष्य इति ॥ २ ॥  
 
-EN (ours): You eat food, you see what is dear. Whoever meditates on this Vaishvanara self in this way eats food, sees what is dear, and has the radiance of sacred learning in the family. But this is the breath of the self, he said. Your breath would have departed if you had not come to me.
+EN (ours): You eat food, you see what is dear. Whoever meditates on this Vaishvanara self in this way eats food, sees what is dear, and has the radiance of sacred learning in the family. But this is the breath of the self, he said. Your breath would have departed had you not come to me.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -872,7 +872,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 320, page image read twice
 आत्मन इति होवाच संदेहस्ते व्यशीर्य-  
 द्यन्मां नागमिष्य इति ॥ २ ॥  
 
-EN (ours): You eat food, you see what is dear. Whoever meditates on this Vaishvanara self in this way eats food, sees what is dear, and has the radiance of sacred learning in the family. But this is the trunk of the self, he said. Your trunk would have fallen apart if you had not come to me.
+EN (ours): You eat food, you see what is dear. Whoever meditates on this Vaishvanara self in this way eats food, sees what is dear, and has the radiance of sacred learning in the family. But this is the trunk of the self, he said. Your trunk would have fallen apart had you not come to me.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -900,7 +900,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 321, page image read twice
 आत्मन इति होवाच बस्तिस्ते व्यभेत्स्य-  
 द्यन्मां नागमिष्य इति ॥ २ ॥  
 
-EN (ours): You eat food, you see what is dear. Whoever meditates on this Vaishvanara self in this way eats food, sees what is dear, and has the radiance of sacred learning in the family. But this is the bladder of the self, he said. Your bladder would have burst if you had not come to me.
+EN (ours): You eat food, you see what is dear. Whoever meditates on this Vaishvanara self in this way eats food, sees what is dear, and has the radiance of sacred learning in the family. But this is the bladder of the self, he said. Your bladder would have burst had you not come to me.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -928,7 +928,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 322, page image read twice
 त्वेतावात्मन इति होवाच पादौ ते व्य-  
 म्लास्येतां यन्मां नागमिष्य इति ॥ २ ॥  
 
-EN (ours): You eat food, you see what is dear. Whoever meditates on this Vaishvanara self in this way eats food, sees what is dear, and has the radiance of sacred learning in the family. But these are the feet of the self, he said. Your feet would have withered if you had not come to me.
+EN (ours): You eat food, you see what is dear. Whoever meditates on this Vaishvanara self in this way eats food, sees what is dear, and has the radiance of sacred learning in the family. But these are the feet of the self, he said. Your feet would have withered had you not come to me.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -1136,7 +1136,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 331, page image read twice
 ष्टं प्रयच्छेदात्मनि हैवास्य तद्वैश्वानरे हु-  
 तं स्यादिति तदेष श्लोकः ॥ ४ ॥  
 
-EN (ours): Therefore, even if one who knows this should give leftovers to a Chandala, that would indeed be offered in the giver's own self, in Vaishvanara. On this there is this verse:
+EN (ours): Therefore, even if one who knows this should give leftovers to a Chandala, that would indeed be offered in that person's self, in Vaishvanara (dwelling in the Chandala's body). On this there is this verse:
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
