@@ -667,7 +667,7 @@ Check: base: the 1921 Adyar print, printed p. 339, page image read twice indepen
 अन्तः संत्यक्तसर्वाशो वीतरागो विवासनः ।  
 बहिः सर्वसमाचारो लोके विहर विज्वरः ॥ ६७ ॥  
 
-EN (ours): Inside, with every hope given up entirely, with passion gone, without latent impression; outside, with all (due) conduct: move through the world free of fever.
+EN (ours): Inside, with every hope given up entirely, with passion gone, without latent impression; outside, with all customary conduct: move through the world free of fever.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 340, page image read twice independently on 2026-12-24 (leaf n373; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 391, page image read twice independently on 2026-12-24: agrees in words.
@@ -697,7 +697,7 @@ Check: base: the 1921 Adyar print, printed p. 340, page image read twice indepen
 उदारः पेशलाचारः सर्वाचारानुवृत्तिमान् ।  
 अन्तः सङ्गपरित्यागी बहिः संसारवानिव ॥ ७० ॥  
 
-EN (ours): Noble, kindly in conduct, keeping to all (good) conduct, inside giving up attachment, outside as if belonging to the round of birth and death,
+EN (ours): Noble, kindly in conduct, keeping to all the conduct (of those before), inside giving up attachment, outside as if belonging to the round of birth and death,
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 340, page image read twice independently on 2026-12-24 (leaf n373; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints स[पू]र्वाचारानुवृत्तिमान्. Witness: the 1925 Nirnaya Sagar print, printed p. 391, page image read twice independently on 2026-12-24: differs in words, reading बहिःसंभारवानिव for बहिः संसारवानिव.
