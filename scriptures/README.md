@@ -36,9 +36,9 @@ never to use in a group.
 | Upanishads | [Taittiriya Upanishad](upanishads/taittiriya-upanishad/README.md) | 31 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | valli.anuvaka (`Taittiriya 2.1`) |
 | Upanishads | [Shvetashvatara Upanishad](upanishads/shvetashvatara-upanishad/README.md) | 113 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | chapter.verse (`Shvetashvatara 4.3`) |
 | Upanishads | [Aitareya Upanishad](upanishads/aitareya-upanishad/README.md) | 33 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.khanda.passage (`Aitareya 3.1.3`) |
-| Upanishads | [Kaivalya Upanishad](upanishads/kaivalya-upanishad/README.md) | 24 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Kaivalya 16`) |
+| Upanishads | [Kaivalya Upanishad](upanishads/kaivalya-upanishad/README.md) | 24 (the whole text; unreleased: Sanskrit and our English, with indexes) | passage number (`Kaivalya 16`) |
 | Upanishads | [Amritabindu Upanishad](upanishads/amritabindu-upanishad/README.md) | 22 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Amritabindu 12`) |
-| Upanishads | [Skanda Upanishad](upanishads/skanda-upanishad/README.md) | 15 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Skanda 6`) |
+| Upanishads | [Skanda Upanishad](upanishads/skanda-upanishad/README.md) | 15 (the whole text; unreleased: Sanskrit and our English, with indexes) | passage number (`Skanda 6`) |
 | Upanishads | [Vajrasuchika Upanishad](upanishads/vajrasuchika-upanishad/README.md) | 9 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Vajrasuchika 9`) |
 | Upanishads | [Niralamba Upanishad](upanishads/niralamba-upanishad/README.md) | 40 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Niralamba 16`) |
 | Upanishads | [Sarvasara Upanishad](upanishads/sarvasara-upanishad/README.md) | 21 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Sarvasara 8`) |

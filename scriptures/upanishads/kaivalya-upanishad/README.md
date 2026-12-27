@@ -186,7 +186,7 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
 ## How to use a line
 
 0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Kaivalya is a teaching on
-   Brahman, the self and release, spoken in the names of Shiva, and it rests on the Upanishads' own belief; in a
+   Brahman, the self and release, which describes the Lord as Shiva, and it rests on the Upanishads' own belief; in a
    mixed-faith thread, use the references in `../../../sayings/` instead.
 1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`kaivalya.md`](kaivalya.md),
    copy the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
@@ -195,7 +195,7 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
 3. Hard lines apply: a line supports the point and never labels a person. Two passages say there is no other way (9,
    and the second half of 10); never point either at someone who follows another path.
 4. **From 17 to 23 the voice is "I", and it means the one self.** Never hand 16 ("that is you indeed") or any of 17 to
-   22 to someone in mania or psychosis or who believes they are God, and never use them to deny a loss or excuse a
+   23 to someone in mania or psychosis or who believes they are God, and never use them to deny a loss or excuse a
    wrong. Never hand any passage on death, rebirth, dream or release to someone who is grieving, ill or in crisis as
    if their pain did not matter. The passages that read worst that way are in the do-not-use list below.
 
@@ -203,8 +203,8 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| A talk on where to begin: faith, devotion and meditation taken together | **2** | श्रद्धाभक्तिध्यानयोगादवैहि | And the Grandfather said to him: Know (it) through the yoga of faith, devotion and meditation. Quote these words only; the Grandfather says them to Ashvalayana, who has asked for the knowledge of Brahman |
-| One Lord under many names (a group that shares the tradition, where members pray to different gods) | **8** | स ब्रह्मा स शिवः सेन्द्रः सोऽक्षरः परमः स्वराट् । स एव विष्णुः स प्राणः स कालोऽग्निः स चन्द्रमाः | He is Brahma, he is Shiva, he is Indra, he is the imperishable, the highest, the self-ruler. He himself is Vishnu, he is breath, he is time (and) fire, he is the moon. The whole passage. "He" is the Lord of passage 7, the companion of Uma, so never quote it to rank Shiva over Vishnu; Skanda 8 names the two as equals |
+| A talk on the way to the knowledge of Brahman: faith, devotion and meditation taken together | **2** | श्रद्धाभक्तिध्यानयोगादवैहि | And the Grandfather said to him: Know (it) through the yoga of faith, devotion and meditation. Quote these words only; the Grandfather says them to Ashvalayana, who has asked for the knowledge of Brahman |
+| One Lord under many names (a group that shares the tradition, where members pray to different gods) | **8** | स ब्रह्मा स शिवः सेन्द्रः सोऽक्षरः परमः स्वराट् । स एव विष्णुः स प्राणः स कालोऽग्निः स चन्द्रमाः | He is Brahma, he is Shiva, he is Indra, he is the imperishable, the highest, the self-ruler. He himself is Vishnu, he is breath, he is time (and) fire, he is the moon. The whole passage. "He" is the Lord of passage 7, the companion of Uma, so never quote it to rank Shiva over Vishnu; Skanda 8 calls each of the two the heart of the other |
 | Seeing oneself in others, and others in oneself | **10** | सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि | Seeing clearly the self that stands in all beings, and all beings in the self, one goes to the highest Brahman, by no other means. Quote the first half only; the second half says "by no other means", which can sound like a verdict on another path |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
@@ -212,8 +212,8 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
 | Making a place and a posture for meditation | **5** | विविक्तदेशे च सुखासनस्थः शुचिः समग्रीवशिरःशरीरः | And in a lonely place, seated at ease, clean, with neck, head and body in line, in the last stage of life (the renouncer's), (the sage) holds back all the senses and bows with devotion to the sage's own teacher. Quote the first half only; the second half speaks of the renouncer's stage of life and of holding back all the senses. It is a description of a sage's seat, not health advice |
-| Keeping up a practice that seems to give nothing yet | **11** | ज्ञाननिर्मथनाभ्यासात्पापं दहति पण्डितः | Making the self the (lower) fire stick and the syllable Om the upper fire stick, the wise person burns up evil by practice of the churning of knowledge. Quote the second half; the first half names the two fire sticks, which give fire only after long churning. It speaks of knowledge of the self, and never means that a practice clears a wrong done to someone |
-| Caught up in what I enjoy, and asking what in me only watches | **18** | तेभ्यो विलक्षणः साक्षी | Whatever in the three abodes is the enjoyed, the enjoyer and the enjoyment, I am different from these: the witness, consciousness alone, always Shiva. Quote these words only: "I am different from these: the witness". The passage goes on to "always Shiva", said of the one self |
+| Keeping up a practice that seems to give nothing yet | **11** | ज्ञाननिर्मथनाभ्यासात्पापं दहति पण्डितः | Making the self the (lower) fire stick and the syllable Om the upper fire stick, the wise person burns up evil by practice of the churning of knowledge. Quote the second half; the first half names the two fire sticks, which are churned together to make fire. अभ्यास is practice, done again and again; the text does not say how long it takes. It speaks of knowledge of the self, and never means that a practice clears a wrong done to someone |
+| Caught up in what I enjoy, and asking what in me only watches | **18** | तेभ्यो विलक्षणः साक्षी | Whatever in the three abodes is the enjoyed, the enjoyer and the enjoyment, I am different from these: the witness, consciousness alone, always Shiva. Quote these words only: "different from these, the witness". "I" (अहम्) stands in the words that follow, "consciousness alone, always Shiva", which are said of the one self |
 
 ## Do not use in groups
 
@@ -265,6 +265,9 @@ meditation on the Lord, 15 the birth of the elements, and 23 runs on into 24, so
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   witness. English changed in 11 ("steady" had nothing behind it) and 14 (the living being dreams or is awake). Notes
   changed at 2, 6, 8, 14, 17, 20 and 24. No Sanskrit letter and no status changed.
+- **2026-12-27, fresh review of stage 4.** A reviewer who had no part in the work construed every passage again and
+  read the indexes, the caution lines and the approved introduction against it. No English line changed. Reworded:
+  rules 0 and 4 under How to use a line, and the index rows for 2, 8, 11 and 18.
 
 ## Not yet done
 

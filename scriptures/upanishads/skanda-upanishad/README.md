@@ -181,7 +181,7 @@ not listed as a reason here.
 |---|---|
 | 1, 5 | "I am Achyuta", "I am Shiva", "I am that Brahman, there is no doubt", said of the one self: to someone in mania or psychosis, or who believes they are God, they can feed the delusion. Never guidance |
 | 2 | "The destruction of the inner organ" (the mind and its powers): to someone who is suicidal or mentally ill it can be heard as a call to harm the mind or oneself. Never guidance |
-| 3 | All that is apart from awareness "perishes like a dream": said to someone bereaved or seriously ill it makes light of the person or the life they are losing. Never guidance |
+| 3 | All that is apart from awareness "perishes like a dream": said to someone bereaved or seriously ill it makes light of the person or the life they are losing. "I am the unborn" carries the same risk as 1 and 5. Never guidance |
 | 7 | The living being bound by a noose and then freed from it: to someone who is suicidal, or who has lost a person to hanging, the image wounds and can harm. Never guidance |
 | 10 | "The body is declared to be the house of a god" honors the body; aimed at someone's body, illness or what was done to them it can shame them. The thought "I am he" carries the same risk as 1 and 5. In Index B for three words, as private counsel only |
 | 11 | "The dirt of the mind" and "cleanness" are inward here; aimed at someone with obsessive thoughts about dirt, at a woman over her monthly cycle or at anyone over caste they can wound. In Index B for its second half, as private counsel only |
@@ -210,13 +210,16 @@ place of Vishnu, so these five are in no index.
   Upanishads; it was "So (ends) the Upanishad." No Sanskrit was changed.
 - **2026-12-27, stage 4.** Added: How to use a line, Index A (2 passages), Index B (2), the do-not-use list, and a
   caution line in the block of 8 passages (1, 2, 3, 5, 7, 10, 11, 12), with their rows in `docs/caution-labels.tsv`.
-  Three leads were looked at and given no caution line: 4 (it does not say "I"), 13 (a greeting to the highest abode,
-  which promises no one a long life) and 15 (the caste sense of विप्र is a later one; rule 3 under How to use a line
-  covers it). No Sanskrit, English line or status was changed.
+  Three leads were looked at and given no caution line: 4 (it does not say "I"), 13 (a greeting to the one of the
+  highest abode, which promises no one a long life) and 15 (the caste sense of विप्र is a later one; rule 3 under How
+  to use a line covers it). No Sanskrit, English line or status was changed.
 - **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   witness. English changed in 13 ("the one of the glorious highest abode", and "nature" for "self" twice). Notes
   changed at 1, 10 and 13. No Sanskrit letter and no status changed.
+- **2026-12-27, fresh review of stage 4.** A reviewer who had no part in the work construed every passage again and
+  read the indexes, the caution lines and the approved introduction against it. No English line changed. The caution
+  on 3 now also covers its "I am the unborn".
 
 ## Not yet done
 

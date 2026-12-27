@@ -36,7 +36,7 @@ EN (ours): And I stand as awareness alone; I am the unborn. What is beyond this?
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 508, page image read once on 2026-12-23: agrees in words.
 
-**Do not use in groups:** says that all that is apart from awareness is inert and "perishes like a dream": said to someone bereaved or seriously ill it makes light of the person or the life they are losing. Readable, never guidance.
+**Do not use in groups:** says that all that is apart from awareness is inert and "perishes like a dream": said to someone bereaved or seriously ill it makes light of the person or the life they are losing. "I am the unborn" is said of the one self, and to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
 
 ## 4
 
