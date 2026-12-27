@@ -27,7 +27,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 268, page image read twice in
 न्दयते न विसृजते नेयायते स्वपितीत्या-  
 चक्षते ॥ २ ॥  
 
-EN (ours): He said to him: Gargya, as the rays of the setting sun all become one in that circle of light, and spread out again and again as it rises, so all this becomes one in the highest god, the mind. Then this person does not hear, see, smell, taste or touch, does not speak, take, enjoy, let go or move; they say, it sleeps.
+EN (ours): He said to him: Gargya, as the rays of the setting sun all become one in that circle of light, and spread out again and again as it rises, so all this becomes one in the highest god, the mind. Then this person does not hear, see, smell, taste or touch, does not speak, take, enjoy, let go or move; they say, this person sleeps.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 270, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 269), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 288), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: सर्वा एतस्मिंस्, without visarga, for सर्वाः एतस्मिंस्. The other marks supplied from the witnesses on 2026-12-14 are printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 206-207: agrees in words, including सर्वा एतस्मिंस् and उदयतः. Basu PDF 191: reads तेजोमण्डले for तेजोमण्डल and उदतः for उदयतः (its gloss has उदयतः), and has no नाभिवदते (its gloss has it); its closing number is misprinted ॥२३; otherwise agrees in words.
@@ -51,7 +51,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 271, page image read twice in
 यजमान इष्टफलमेवोदानः स एनं यज-  
 मानमहरहर्ब्रह्म गमयति ॥ ४ ॥  
 
-EN (ours): The even breath is so called because it makes even the two offerings, the in-breath and the out-breath. The mind is the sacrificer, and the up-breath is the fruit of the sacrifice; it leads the sacrificer day by day to Brahman.
+EN (ours): The even breath is so called because it carries evenly the two offerings, the out-breath and the in-breath. The mind is the sacrificer, and the up-breath is the fruit of the sacrifice; it leads the sacrificer day by day to Brahman.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 272, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 271), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 290), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 208-210: agrees in words, निश्वास without visarga. Basu PDF 193: agrees in words.
@@ -65,7 +65,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 272, page image read twice in
 चाश्रुतं चानुभूतं चाननुभूतं च सच्चासच्च  
 सर्वं पश्यति सर्वः पश्यति ॥ ५ ॥  
 
-EN (ours): Here this god enjoys its greatness in dream. What was seen, it sees again; what was heard, it hears again as the same thing; what was experienced in other places and directions, it experiences again and again. Seen and unseen, heard and unheard, experienced and not experienced, real and unreal, it sees all; it, being all, sees.
+EN (ours): Here this god enjoys its greatness in dream. What was seen, it sees again; what was heard, that very thing it hears again; what was experienced in other places and directions, it experiences again and again. Seen and unseen, heard and unheard, experienced and not experienced, real and unreal, it sees all; it, being all, sees.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 273, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 272), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 291), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: अर्थमनु-/शृणोति, with the print's hyphen, for अर्थमनु / शृणोति. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 211-214: omits सच्चासच्च; otherwise agrees in words, including सर्वं पश्यति सर्वः पश्यति. Basu PDF 193: has सर्वं पश्यति once only, with no second phrase (its gloss, PDF 194, has सर्वः पश्यति); otherwise agrees in words.
@@ -118,7 +118,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 277-278, page image read twic
 यिता मन्ता बोद्धा कर्ता विज्ञानात्मा  
 पुरुषः । स परेऽक्षर आत्मनि संप्रतिष्ठते ॥ ९ ॥  
 
-EN (ours): For this is the seer, toucher, hearer, smeller, taster, thinker, understander, doer, the person whose self is knowing. It rests in the highest, imperishable self.
+EN (ours): For this is the seer, toucher, hearer, smeller, taster, thinker, understander, doer, the self that knows, the person. It rests in the highest, imperishable self.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 279, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 278), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 297), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: परेऽक्षर आत्मनि, the regular sandhi, for परेऽक्षरे आत्मनि; and संप्रतिष्ठते for सम्प्रतिष्ठते. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no number here; numbered 4.9 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 220-221: agrees in words, printing परेऽक्षरे आत्मनि without the sandhi, and numbers the passage ९. Basu PDF 197: agrees in words, printing परेऽक्षरे आत्मनि without the sandhi, and numbers the passage ९, but sets स परेऽक्षरे आत्मनि संप्रतिष्ठते in square brackets, its gloss saying the words are not in Madhva's text.

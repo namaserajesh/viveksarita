@@ -18,7 +18,7 @@ Check: base: Varma 1916, printed p. 1, page image read twice independently on 20
 कालस्वभावो नियतिर्यदृच्छा भूतानि योनिः पुरुष इति चिन्त्या ।  
 संयोग एषां नत्वात्मभावादात्माप्यनीशः सुखदुःखहेतोः ॥ २ ॥  
 
-EN (ours): Should time, or the nature of things, or necessity, or chance, or the elements, or the womb, or the person be thought of as the cause? Not their union, for the self remains; and the self too is not master, since there is a cause of pleasure and pain.
+EN (ours): Should time, or the nature of things, or necessity, or chance, or the elements, or the womb, or the person be thought of as the cause? But not their union either, since there is the self; and the self too is not master, since there is a cause of pleasure and pain.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 3, page image read twice independently on 2026-12-14 (spacing only (नत्वात्मभावा- joined in A and in B note; stored joined)). Witness: Nirnaya printed p. 121: reads कालः स्वभावो and चिन्त्यम् for base कालस्वभावो and चिन्त्या; otherwise agrees.
@@ -28,7 +28,7 @@ Check: base: Varma 1916, printed p. 3, page image read twice independently on 20
 ते ध्यानयोगानुगता अपश्यन्देवात्मशक्तिं स्वगुणैर्निगूढाम् ।  
 यः कारणानि निखिलानि तानि कालात्मयुक्तान्यधितिष्ठत्येकः ॥३॥  
 
-EN (ours): Following meditation and yoga, they saw the power of God himself, hidden by its own qualities: the one who alone rules all those causes, from time to the self.
+EN (ours): Following meditation and yoga, they saw the power of God himself, hidden by its own qualities: the one who alone rules all those causes, together with time and the self.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 5, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words.
@@ -38,7 +38,7 @@ Check: base: Varma 1916, printed p. 5, page image read twice independently on 20
 तमेकनेमिं त्रिवृतं षोडशान्तं शतार्धारं विंशतिप्रत्यराभिः ।  
 अष्टकैः षड्भिर्विश्वरूपैकपाशं त्रिमार्गभेदं द्विनिमित्तैकमोहम् ॥४॥  
 
-EN (ours): We ponder that wheel: one rim, three bands, sixteen ends, fifty spokes, twenty counter-spokes, six sets of eight, one rope of many forms, three roads, and one delusion from two causes.
+EN (ours): (They saw) him (as a wheel): one rim, threefold, sixteen ends, fifty spokes, twenty counter-spokes, six sets of eight, one bond of many forms, three different roads, and one delusion from two causes.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 7, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words.
@@ -48,7 +48,7 @@ Check: base: Varma 1916, printed p. 7, page image read twice independently on 20
 पञ्चस्रोतोऽम्बुं पञ्चयोन्युग्रवक्रां पञ्चप्राणोर्मिं पञ्चबुद्ध्यादिमूलाम् ।  
 पञ्चावर्तां पञ्चदुःखौघवेगां पञ्चाशद्भेदां पञ्चपर्वामधीमः ॥५॥  
 
-EN (ours): We ponder that river: five streams of water, five springs, fierce and winding, five breaths for waves, mind for its source, five whirlpools, five rapids of sorrow, fifty branches of suffering, five joints.
+EN (ours): We ponder that (river): its water in five streams, fierce and winding from five sources, the five breaths for its waves, the five perceptions and the rest for its root, five whirlpools, the flood of five sorrows for its rapids, fifty divisions, five joints.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 11, page image read twice independently on 2026-12-14 (marks (A पञ्चस्रोतोम्बुं no avagraha, B पञ्चस्रोतोऽम्बुं; B and witness stored)). Witness: Nirnaya printed p. 121: agrees, including पञ्चस्रोतोऽम्बुं.
@@ -88,7 +88,7 @@ Check: base: Varma 1916, printed p. 16, page image read twice independently on 2
 ज्ञाज्ञौ द्वावजावीशनीशावजा ह्येका भोक्तृभोगार्थयुक्ता ।  
 अनन्तश्चात्मा विश्वरूपो ह्यकर्ता त्रयं यदा विन्दते ब्रह्ममेतत् ॥९॥  
 
-EN (ours): Two unborn ones, one knowing and one not knowing, one master and one not master; one unborn she, joined to the enjoyer and the enjoyed; and the infinite self, of every form, yet no doer. When one finds this triad, that is Brahman.
+EN (ours): Two unborn ones, one knowing and one not knowing, one master and one not master; one unborn she, engaged for the sake of the enjoyer and the enjoyment; and the infinite self, of every form, yet no doer. When one finds this triad, that is Brahman.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 17, page image read twice independently on 2026-12-14 (marks (A विंदते anusvara, B विन्दते; B and witness stored)). Witness: Nirnaya printed p. 121: reads ईशानीशा- for base ईशनीशा- and विन्दते; otherwise agrees.

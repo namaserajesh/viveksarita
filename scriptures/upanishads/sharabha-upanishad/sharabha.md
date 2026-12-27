@@ -210,7 +210,7 @@ Check: base: the 1925 Adyar print, printed p. 169, page image read twice indepen
 अणोरणीयान् महतो महीयानात्माऽस्य जन्तोर्निहितो गुहायाम् ।  
 तमक्रतुं पश्यति वीतशोको धातुः प्रसादान्महिमानमीशम् ॥ २१ ॥  
 
-EN (ours): The self, smaller than small, greater than great, is set in the cave of this creature('s heart); one free of sorrow sees it, the one free of desire, the Lord, (its) greatness, by the grace of the creator.
+EN (ours): Smaller than the small, greater than the great, the self is set in the cave of this creature('s heart); one free of sorrow sees it, the one free of desire, the Lord, (its) greatness, by the grace of the creator.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 169, page image read twice independently on 2026-12-24 (leaf n184; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: agrees in words.

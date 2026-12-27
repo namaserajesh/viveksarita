@@ -141,8 +141,9 @@ Notes on single lines:
 - **1.3.3 to 1.3.10:** the Sanskrit has no noun for the one who tries to seize the food; "(the person)" is supplied
   from 1.1.3. In 1.3.3 to 1.3.9 "(everyone) would be satisfied" supplies Shankara's general subject (सर्वोऽपि लोकः);
   the Sanskrit names no new subject. In 1.3.4 प्राण is "breath", as elsewhere; Shankara counts it there among the
-  organs (करण) without naming it further. In 1.3.10
-  आवयत् is "took it in", and वायु is "air", the down-breath being the air that takes food in.
+  organs (करण) without naming it further. In 1.3.10 आवयत् is "took it in", and वायु is "air", the down-breath being
+  the air that takes food in. अन्नायुः is "what lives by food", as Shankara explains it (अन्नजीवनः); the word could
+  also be "what gives life by food".
 - **1.3.11:** कतरेण asks "by which of two"; Shankara names the two ways as the tip of the foot and the crown.
 - **1.3.12:** सीमन् is the parting of the hair, which Shankara takes as the crown of the head; विदृति is "the cleft"
   and नान्दन "the place of delight". तस्य cannot be the door, which is feminine; it is taken as the self that entered,
@@ -150,7 +151,8 @@ Notes on single lines:
   the text has them.
 - **1.3.13:** किमिहान्यं वावदिषत् is hard; the line reads it as the born self finding nothing to name as other than
   itself. ततमम् is "spread through everything". अभिव्यैख्यत् is "looked over"; Shankara takes it as naming the beings
-  apart.
+  apart. The drawn-out vowel of इती३ marks, in Shankara, a pause of wonder and thought ("I have seen this, ah!");
+  English has no sign for it.
 - **1.3.14:** the passage itself gives इदन्द्र as the true name and इन्द्र as the hidden way of saying it; "(the one who saw this)" is
   supplied from इदमदर्शम् in 1.3.13.
 - **2.1.1:** the print has तद्यथा ("as that"), the witness तद्यदा ("when that"), and the print's own commentary
@@ -160,10 +162,13 @@ Notes on single lines:
   birth he gives to the woman); the words could also be taken as "before the birth and after it". In 2.1.4 एव is
   kept: the new birth comes in the very act of leaving.
 - **2.1.5:** the verse is Rigveda 4.27.1, quoted by the Upanishad as Vamadeva's. "(then, like)" is from the
-  commentary; the verse has only "a hawk".
-- **3.1.2:** Shankara takes the heart and mind here as the one inner instrument, and the self as the one who knows
-  by it. The sixteen names of knowing are given one English word each; several are close in sense and the choice
-  between neighbors (thought, reflection; resolve, purpose) is ours.
+  commentary; the verse has only "a hawk". अधः, "below", is taken with "guarded", as Shankara takes it (they kept him
+  down, from getting out of the noose of rebirth); it could also go with the hawk, "down".
+- **3.1.1:** कतरः asks "which of the two", as कतरेण does in 1.3.11: in Shankara the two are what one perceives by and
+  the one who perceives, and the second is the self. "Or" stands in the Sanskrit each time (वा).
+- **3.1.2:** Shankara takes the heart and mind here as the one inner instrument, and the self as the one who knows by
+  it. The sixteen names of knowing are given one English word each; several are close in sense and the choice between
+  neighbors (thought, reflection; resolve, purpose) is ours.
 - **3.1.3:** एतानि closes the list of the five elements and इमानि च opens the next group, as Shankara divides it;
   क्षुद्रमिश्राणीव is "mixed with the small, as it were"; the egg-born and the rest are the kinds of seed; प्रज्ञानेत्रम् is
   "led by knowing". The print sets a danda after क्षुद्रमिश्राणीव, and the commentary glosses the small mixed creatures
@@ -200,6 +205,11 @@ Notes on single lines:
   prints a different vowel in a word (अक्षिभ्यां, ओषधि; इति for इती३), and the library counts a different letter that
   is not sandhi or a spelling convention as a difference in words, a likely misprint included (the stricter reading,
   confirmed by Rajesh Namase on 2026-12-23 for the Prashna).
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. Of 12 points, 4 were accepted in part and 4 rejected; 4 asked for no change. English changed in 1.3.11
+  and in 3.1.1 ("which of the two"). Notes were added at 1.3.10, 1.3.13 and 2.1.5. No Sanskrit letter and no status
+  changed.
 
 ## Not yet done
 

@@ -457,7 +457,7 @@ Check: base: the 1921 Adyar print, printed p. 480, page image read twice indepen
 तदेतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानु-  
 शासनम् ॥ ७ ॥  
 
-EN (ours): The Person alone is all this, what has been and what will be. The wise always see that highest place of Vishnu, like an eye stretched out in the sky. The inspired, singing praise, wide awake, kindle it: that which is the highest place of Vishnu. This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda.
+EN (ours): All this is the Person alone, whatever has been and whatever is to be. The wise always see that highest place of Vishnu, like an eye stretched out in the sky. The inspired, singing praise, wide awake, kindle it: that which is the highest place of Vishnu. This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 480, page image read twice independently on 2026-12-24 (leaf n509; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 208, page image read twice independently on 2026-12-24: differs in words: it adds उतामृतत्वस्येशानो यदन्नेनातिरोहति after भव्यम्.

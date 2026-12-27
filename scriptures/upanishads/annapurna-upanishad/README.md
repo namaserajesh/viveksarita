@@ -414,7 +414,7 @@ Notes on single lines:
   distress.
 - **3.10:** His own words end with the first half; the second half tells what happened to him, and its simile follows
   in 3.11.
-- **3.11:** The first half completes 3.10. "Like a fire whose fuel is burnt" is also the image of Shvetashvatara 6.19.
+- **3.11:** The first half completes 3.10. A fire that has burnt up its fuel is also the image of Shvetashvatara 6.19.
   The second half has no subject; the commentary takes it of the sage, who has a body and senses and yet does not act
   as people do. ज्वालाजाल is "web of flames"; जाल is "web" throughout, but "net" in 3.15. The second half can also be
   read with 3.12, as his own words.
