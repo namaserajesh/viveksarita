@@ -14717,6 +14717,1371 @@
    }
   }
  },
+ "scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-1.md": {
+  "intro": [
+   "The 80 passages of adhyaya 1 of the Brihadaranyaka Upanishad, in six brahmanas, from the 1910 Vani Vilas print of Shankara's text, volume 8 (see README.md). Every passage was read twice independently on 2026-12-24 from the page images of archive.org `dli.ernet.496574`, and the two reads agree on every letter. Witness, its page images read twice independently on 2026-12-24: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2026-12-24."
+  ],
+  "sections": [],
+  "text": "Brihadaranyaka",
+  "title": "Brihadaranyaka Upanishad, adhyaya 1",
+  "verses": {
+   "100": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 26 and 27, page image read twice independently on 2026-12-24 (leaves n46 and n47; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इममभिमꣳस्ये, तेनात्मनेदꣳ, यजूꣳषि, च्छन्दाꣳसि, तददितेरदितित्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 75, page image read twice independently on 2026-12-24: differs in words, reading एक्षेत for ऐक्षत."
+   },
+   "1015": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 189, page image read twice independently on 2026-12-24 (leaf n209; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 82, page image read twice independently on 2026-12-24: differs in words, reading षोडशकलोऽयमेवं for षोडशकलोऽयमेव."
+   },
+   "1030": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 190 and 191, page image read twice independently on 2026-12-24 (leaves n210 and n211; see README.md), the two reads agreeing on every letter. The print writes ꣳ in लोकानाꣳ, प्रशꣳसन्ति (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 82, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1044": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 191 and 192, page image read twice independently on 2026-12-24 (leaves n211 and n212; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in यज्ञास्तेषाꣳ, लोकास्तेषाꣳ, सर्वꣳ, तस्मादेनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 82, page image read twice independently on 2026-12-24: differs in words, reading यदेवंविदस्माल्लोकात्प्रैत्यथैभिरेव for यदैवंविदस्माल्लोकात्प्रैत्यथैभिरेव; देवाः for दैवाः."
+   },
+   "1067": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 196, page image read twice independently on 2026-12-24 (leaf n216; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 82, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1078": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 197 and 198, page image read twice independently on 2026-12-24 (leaves n217 and n218; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 82, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1089": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 198, page image read twice independently on 2026-12-24 (leaf n218; see README.md), the two reads agreeing on every letter. The print writes ꣳ in संचरꣳश्चासंचरꣳश्च, देवतैवꣳ, देवताꣳ, भूतान्यवन्त्येवꣳ, हैवंविदꣳ (written ं). The print has भूतान्यवन्त्यैवꣳ, a slip of type; भूतान्यवन्त्येवꣳ is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 82, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1106": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 200 and 201, page image read twice independently on 2026-12-24 (leaves n220 and n221; see README.md), the two reads agreeing on every letter. The print writes ꣳ in व्रतमीमाꣳसा, संचरꣳश्चासंचरꣳश्च, रूपमभवꣳस्तस्मादेत (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 82 and 83, page image read twice independently on 2026-12-24: differs in words, reading मृत्युरवारुन्धत्तस्माच्छ्राम्यत्येव for मृत्युरवारुन्ध तस्माच्छ्राम्यत्येव."
+   },
+   "1132": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 204, page image read twice independently on 2026-12-24 (leaf n224; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यथादैवतꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 83, page image read twice independently on 2026-12-24: differs in words, reading वायुर्निम्लोचन्ति for वायुर्म्लोचन्ति."
+   },
+   "1147": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 205, page image read twice independently on 2026-12-24 (leaf n225; see README.md), the two reads agreeing on every letter. The print writes ꣳ in धर्मꣳ, सायुज्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 83, page image read twice independently on 2026-12-24: differs in words, reading पद्युचरेत्समापिपयिषेत्तेनो for यद्यु चरेत्समापिपयिषेत्तेनो."
+   },
+   "1164": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 208, page image read twice independently on 2026-12-24 (leaf n228; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एतदेषाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 83, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "117": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 28 and 29, page image read twice independently on 2026-12-24 (leaves n48 and n49; see README.md), the two reads agreeing on every letter. The print writes ꣳ in शरीरꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 75 and 76, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1177": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 210, page image read twice independently on 2026-12-24 (leaf n230; see README.md), the two reads agreeing on every letter. The print writes ꣳ in रूपाण्युत्तिष्ठन्त्येतदेषाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 83, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1189": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 210 and 211, page image read twice independently on 2026-12-24 (leaves n230 and n231; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in कर्माण्युत्तिष्ठन्त्येतदेषाꣳ, तदेतत्त्रयꣳ, तदेतदमृतꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 83, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "131": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 30, page image read twice independently on 2026-12-24 (leaf n50; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इदꣳ, तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 76, page image read twice independently on 2026-12-24: differs in words, reading समभवद्यदश्ववत्तन्मेध्यमभूदिति for समभवद्यदश्वत्तन्मेध्यमभूदिति."
+   },
+   "154": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 34 and 35, page image read twice independently on 2026-12-24 (leaves n54 and n55; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 76, page image read twice independently on 2026-12-24: differs in words, reading कनीयसा for कानीयसा."
+   },
+   "166": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 44, page image read twice independently on 2026-12-24 (leaf n64; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 76, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "181": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 46, page image read twice independently on 2026-12-24 (leaf n66; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 76, page image read twice independently on 2026-12-24: differs in words, reading प्राणभोगस्तं for प्राणे भोगस्तं."
+   },
+   "196": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 46 and 47, page image read twice independently on 2026-12-24 (leaves n66 and n67; see README.md), the two reads agreeing on every letter. The print has यश्चभुषि, a slip of type; यश्चक्षुषि is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 76, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "211": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 47, page image read twice independently on 2026-12-24 (leaf n67; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in आगायद्यत्कल्याणꣳ, यदेवेदमप्रतिरूपꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 76, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "226": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 47 and 48, page image read twice independently on 2026-12-24 (leaves n67 and n68; see README.md), the two reads agreeing on every letter. The print writes ꣳ in आगायद्यत्कल्याणꣳ, यदेवेदमप्रतिरूपꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 76, page image read twice independently on 2026-12-24: differs in words, reading पाप्मभिरुपासृजन्नेवमनाः for पाप्मभिरुपासृजन्नेवमेनाः."
+   },
+   "243": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 48 and 49, page image read twice independently on 2026-12-24 (leaves n68 and n69; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in विध्वꣳसेतैवꣳ, विध्वꣳसमाना (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 76 and 77, page image read twice independently on 2026-12-24: differs in words, reading तदभिद्रुत्य for तमभिद्रुत्य; पाप्मनाविध्यन्स for पाप्मनाविव्यत्सन्स; लोष्ठो for लोष्टो; विध्वꣳ समानं for विध्वꣳसमाना."
+   },
+   "259": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 51, page image read twice independently on 2026-12-24 (leaf n71; see README.md), the two reads agreeing on every letter. The print writes ꣳ in आङ्गिरसोऽङ्गानाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: differs in words, reading इत्थमसक्तेत्ययमास्येऽन्तरति for इत्थमसक्तेत्ययमास्येऽन्तरिति; सोऽथास्य for सोऽयास्य."
+   },
+   "26": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 11, page image read twice independently on 2026-12-24 (leaf n31; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 75, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "270": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 52, page image read twice independently on 2026-12-24 (leaf n72; see README.md), the two reads agreeing on every letter. The print writes ꣳ in दूरꣳ, मृत्युर्दूरꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "281": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 54, page image read twice independently on 2026-12-24 (leaf n74; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "294": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 56, page image read twice independently on 2026-12-24 (leaf n76; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: differs in words, reading मृत्युमपहत्याथैनां for मृत्युमपहत्याथैना."
+   },
+   "305": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 56, page image read twice independently on 2026-12-24 (leaf n76; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "317": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 57, page image read twice independently on 2026-12-24 (leaf n77; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: differs in words: it adds ह between अथ and प्राणमत्यवहत्."
+   },
+   "328": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 57, page image read twice independently on 2026-12-24 (leaf n77; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "339": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 58, page image read twice independently on 2026-12-24 (leaf n78; see README.md), the two reads agreeing on every letter. The print writes ꣳ in दिशोऽभवꣳस्ता (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "350": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 58, page image read twice independently on 2026-12-24 (leaf n78; see README.md), the two reads agreeing on every letter. The print writes ꣳ in भात्येवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "363": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 58, page image read twice independently on 2026-12-24 (leaf n78; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "373": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 59 and 60, page image read twice independently on 2026-12-24 (leaves n79 and n80; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इदꣳ, तꣳ, तेनैतास्तृप्यन्त्येवꣳ, एनꣳ, स्वानाꣳ, हैवंविदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: differs in words, reading प्रतिपत्तिर्बुभूषति for प्रति प्रतिर्बुभूषति; वै तमनुभार्यान् बुभूषति for वैतमनु भार्यान्बुभूर्षति."
+   },
+   "392": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 62 and 63, page image read twice independently on 2026-12-24 (leaves n82 and n83; see README.md), the two reads agreeing on every letter. The print writes ꣳ in आङ्गिरसोऽङ्गानाꣳ, अङ्गानाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "405": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 64, page image read twice independently on 2026-12-24 (leaf n84; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "41": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 13, page image read twice independently on 2026-12-24 (leaf n33; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 75, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "415": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 64 and 65, page image read twice independently on 2026-12-24 (leaves n84 and n85; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "425": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 65 and 66, page image read twice independently on 2026-12-24 (leaves n85 and n86; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in सायुज्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: differs in words: it adds जयति between सलोकतां and य."
+   },
+   "439": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 67, page image read twice independently on 2026-12-24 (leaf n87; see README.md), the two reads agreeing on every letter. The print writes ꣳ in हीदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "450": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 68, page image read twice independently on 2026-12-24 (leaf n88; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 77 and 78, page image read twice independently on 2026-12-24: differs in words, reading तस्य for त्यस्य; आङ्गिरसोऽन्येनोद्गायदिति for आङ्गिरसोऽन्येनोदगायदिति."
+   },
+   "463": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 69 and 70, page image read twice independently on 2026-12-24 (leaves n89 and n90; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 78, page image read twice independently on 2026-12-24: differs in words, reading स्वरसंपन्नयात्विंज्यं for स्वरसंपन्नयार्त्विज्यं."
+   },
+   "478": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 71, page image read twice independently on 2026-12-24 (leaf n91; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 78, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "490": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 71, page image read twice independently on 2026-12-24 (leaf n91; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 78, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "5": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 8, page image read twice independently on 2026-12-24 (leaf n28; see README.md), the two reads agreeing on every letter. The print writes ꣳ in माꣳसानि, ऊवध्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 75, page image read twice independently on 2026-12-24: differs in words, reading तद्विजृम्भते for यद्विजृम्भते; यद्विद्योतते for तद्विद्योतते."
+   },
+   "502": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 72 and 73, page image read twice independently on 2026-12-24 (leaves n92 and n93; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 78, page image read twice independently on 2026-12-24: differs in words, reading ज्योतिर्गमय मृत्योर्मामृत् for ज्योतिर्गमय मृत्योर्मामृतं; कामयेत for कामयते."
+   },
+   "527": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 78, page image read twice independently on 2026-12-24 (leaf n98; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 78, page image read twice independently on 2026-12-24: differs in words, reading औषति for ओषति."
+   },
+   "543": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 81, page image read twice independently on 2026-12-24 (leaf n101; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 78, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "555": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 84 and 85, page image read twice independently on 2026-12-24 (leaves n104 and n105; see README.md), the two reads agreeing on every letter. The print writes ꣳ in स्त्रीपुमाꣳसौ, ताꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 78, page image read twice independently on 2026-12-24: differs in words, reading द्वेधा पातयात्ततः for द्वेधापातयत्ततः."
+   },
+   "56": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 22, page image read twice independently on 2026-12-24 (leaf n42; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अर्कस्तद्यदपाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 75, page image read twice independently on 2026-12-24: differs in words: it lacks तत् after आसीत्."
+   },
+   "571": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 87, page image read twice independently on 2026-12-24 (leaf n107; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इतरस्ताꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 78 and 79, page image read twice independently on 2026-12-24: differs in words, reading साहेयमीक्षांचक्रे for सो हेयमीक्षांचक्रे; मात्मान for मात्मन."
+   },
+   "589": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 88, page image read twice independently on 2026-12-24 (leaf n108; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सृष्टिरस्म्यहꣳ, हीदꣳ, सृष्टिरभवत्सृष्ट्याꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 79, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "600": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 89, page image read twice independently on 2026-12-24 (leaf n109; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इदꣳ, तस्मादतिसृष्टिरतिसृष्ट्याꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 79, page image read twice independently on 2026-12-24: differs in words, reading योनिरन्तस्तद्यदि तमाहुरमुं for योनिरन्तरतः तद्यदिदमाहुरमुं."
+   },
+   "620": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 94 and 95, page image read twice independently on 2026-12-24 (leaves n114 and n115; see README.md), the two reads agreeing on every letter. The print writes ꣳ in व्याक्रियतासौनामायमिदꣳरूप, व्याक्रियतेऽसौनामायमिदꣳरूप, वदन्वाक्पश्यꣳश्चक्षुः, कीर्तिꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 79, page image read twice independently on 2026-12-24: differs in words, reading व्याक्रियतेꣳसौ नामायमिदꣳरूप for व्याक्रियतासौनामायमिदꣳरूप in the first place."
+   },
+   "644": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 117, page image read twice independently on 2026-12-24 (leaf n137; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in ब्रूयात्प्रियꣳ (written ं). The print has योऽन्यमात्मानः, a slip of type; योऽन्यमात्मनः is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 79, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "658": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 119, page image read twice independently on 2026-12-24 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 79, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "669": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 121, page image read twice independently on 2026-12-24 (leaf n141; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मनुरभवꣳ, इदꣳ, ह्येषाꣳ, पशुरेवꣳ (written ं). The print has तद्धैतत्पश्यनृषिर्, a slip of type; तद्धैतत्पश्यन्नृषिर् is stored, with the witness, the doubled न् that the vowel before it needs. Witness: the 1925 Nirnaya Sagar print, printed p. 79, page image read twice independently on 2026-12-24: differs in words, reading देवतामुपास्तेऽसावन्योऽहमस्मीति for देवतामुपास्तेऽन्योऽसावन्योऽहमस्मीति."
+   },
+   "68": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 23, page image read twice independently on 2026-12-24 (leaf n43; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तृतीयꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 75, page image read twice independently on 2026-12-24: differs in words: it reads चेमौ for चेर्मौ; it lacks चासौ after पुच्छमसौ."
+   },
+   "693": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 143 and 144, page image read twice independently on 2026-12-24 (leaves n163 and n164; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तदेकꣳ, एनꣳ, स्वाꣳ, श्रेयाꣳसꣳ, हिꣳसित्वा (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 79 and 80, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "713": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 146, page image read twice independently on 2026-12-24 (leaf n166; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 80, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "725": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 146 and 147, page image read twice independently on 2026-12-24 (leaves n166 and n167; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पूषेयꣳ, हीदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 80, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "736": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 147, page image read twice independently on 2026-12-24 (leaf n167; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अबलीयान्बलीयाꣳसमाशꣳसते, वदन्तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 80, page image read twice independently on 2026-12-24: differs in words, reading नास्त्यतो for नास्त्यथो."
+   },
+   "751": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 149, page image read twice independently on 2026-12-24 (leaf n169; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in मनुष्येष्वेताभ्याꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 80, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "772": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 155, page image read twice independently on 2026-12-24 (leaf n175; see README.md), the two reads agreeing on every letter. The print writes ꣳ in वयाꣳस्या, लोकायारिष्टिमिच्छेदेवꣳ, मीमाꣳसितम् (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 80, page image read twice independently on 2026-12-24: differs in words, reading पितॄणामथ for पितृणामथ."
+   },
+   "793": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 158 and 159, page image read twice independently on 2026-12-24 (leaves n178 and n179; see README.md), the two reads agreeing on every letter. The print writes ꣳ in नेच्छꣳश्चनातो, देवꣳ, पाङ्क्तमिदꣳ, तदिदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 80, page image read twice independently on 2026-12-24: differs in words, reading दैवꣳ for देवꣳ."
+   },
+   "816": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 164, page image read twice independently on 2026-12-24 (leaf n184; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed pp. 80 and 81, page image read twice independently on 2026-12-24: differs in words, reading देवानपि यच्छति for देवानपिगच्छति."
+   },
+   "832": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 165 to 167, page image read twice independently on 2026-12-24 (leaves n185 to n187; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मिश्रꣳ, हीदꣳ, विद्वान्सर्वꣳ, प्रशꣳसा (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 81, page image read twice independently on 2026-12-24: differs in words, reading यदिदमद्येत for यदिदमद्यते; ह्येतद्वै for ह्येतत् द्वे; च क्षीयन्तेऽद्यमानानि for न क्षीयन्तेऽद्यमानानि."
+   },
+   "84": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 25, page image read twice independently on 2026-12-24 (leaf n45; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मिथुनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 75, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "867": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 176 and 177, page image read twice independently on 2026-12-24 (leaves n196 and n197; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 81, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "887": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 180, page image read twice independently on 2026-12-24 (leaf n200; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 81, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "897": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 180, page image read twice independently on 2026-12-24 (leaf n200; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 81, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "907": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 180, page image read twice independently on 2026-12-24 (leaf n200; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 81, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "917": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 181, page image read twice independently on 2026-12-24 (leaf n201; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 81, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "927": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 181, page image read twice independently on 2026-12-24 (leaf n201; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 81, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "938": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 181, page image read twice independently on 2026-12-24 (leaf n201; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 81, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "948": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 182, page image read twice independently on 2026-12-24 (leaf n202; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 81, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "958": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 182 and 183, page image read twice independently on 2026-12-24 (leaves n202 and n203; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 81, page image read twice independently on 2026-12-24: differs in words, reading तस्यैव for तस्यै."
+   },
+   "969": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 183, page image read twice independently on 2026-12-24 (leaf n203; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मिथुनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 81 and 82, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "983": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 184 and 185, page image read twice independently on 2026-12-24 (leaves n204 and n205; see README.md), the two reads agreeing on every letter. The print writes ꣳ in उपास्तेऽन्तवन्तꣳ, हैताननन्तानुपास्तेऽनन्तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 82, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "998": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 186 and 187, page image read twice independently on 2026-12-24 (leaves n206 and n207; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सोऽमावास्याꣳ, तस्मादेताꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 82, page image read twice independently on 2026-12-24: agrees in words."
+   }
+  }
+ },
+ "scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-2.md": {
+  "intro": [
+   "The 66 passages of adhyaya 2 of the Brihadaranyaka Upanishad, in six brahmanas, from the 1910 Vani Vilas print of Shankara's text, volume 8 (see README.md). Every passage was read twice independently on 2026-12-24 from the page images of archive.org `dli.ernet.496574`, and the two reads agree on every letter. Witness, its page images read twice independently on 2026-12-24: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2026-12-24."
+  ],
+  "sections": [],
+  "text": "Brihadaranyaka",
+  "title": "Brihadaranyaka Upanishad, adhyaya 2",
+  "verses": {
+   "104": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 223, page image read twice independently on 2026-12-24 (leaf n242; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in प्रतिरूपꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 84, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "118": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 224, page image read twice independently on 2026-12-24 (leaf n243; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सर्वाꣳस्तानतिरोचते (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 84, page image read twice independently on 2026-12-24: differs in words, reading एवमेतमुपास्ते for एतमेवमुपास्ते."
+   },
+   "133": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 224 and 225, page image read twice independently on 2026-12-24 (leaves n243 and n244; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सर्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 84, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "148": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 225, page image read twice independently on 2026-12-24 (leaf n244; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 84, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "162": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 226, page image read twice independently on 2026-12-24 (leaf n245; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in सर्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 84, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "176": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 226, page image read twice independently on 2026-12-24 (leaf n245; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 84 and 85, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "18": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 218 and 219, page image read twice independently on 2026-12-24 (leaves n237 and n238; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 83, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "191": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 227, page image read twice independently on 2026-12-24 (leaf n246; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 85, page image read twice independently on 2026-12-24: differs in words, reading होवाचाजातशत्रुरेतावन्नु for होवाचाजातशत्रुरेतावन्नू."
+   },
+   "202": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 228 and 229, page image read twice independently on 2026-12-24 (leaves n247 and n248; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पुरुषꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 85, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "218": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 236, page image read twice independently on 2026-12-24 (leaf n255; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 85, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "230": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 237 and 238, page image read twice independently on 2026-12-24 (leaves n256 and n257; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in चक्षुर्गृहीतꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 85, page image read twice independently on 2026-12-24: differs in words, reading होवाचाजातशत्रुर्यन्नैष for होवाचाजातशत्रुर्यत्रैष."
+   },
+   "245": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 239, page image read twice independently on 2026-12-24 (leaf n258; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 85, page image read twice independently on 2026-12-24: differs in words, reading यत्रैतत्स्वप्नायाचरति for यत्रैतत्स्वप्न्यया चरति."
+   },
+   "260": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 243, page image read twice independently on 2026-12-24 (leaf n262; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 85, page image read twice independently on 2026-12-24: differs in words, reading द्वासप्ततिसहस्राणि for द्वासप्ततिः सहस्राणि; शयीतैवमेष for शयीतैवमेवैष."
+   },
+   "275": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 248, page image read twice independently on 2026-12-24 (leaf n267; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 85, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "289": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 272 and 273, page image read twice independently on 2026-12-24 (leaves n291 and n292; see README.md), the two reads agreeing on every letter. The print writes ꣳ in शिशुꣳ, साधानꣳ, सप्रत्याधानꣳ, सस्थूणꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 85, page image read twice independently on 2026-12-24: differs in words, reading साधनꣳ for साधानꣳ; सस्थूलꣳ for सस्थूणꣳ."
+   },
+   "302": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 275, page image read twice independently on 2026-12-24 (leaf n294; see README.md), the two reads agreeing on every letter. The print writes ꣳ in राजयस्ताभिरेनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 85, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "317": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 276 and 277, page image read twice independently on 2026-12-24 (leaves n295 and n296; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 85 and 86, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "33": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 220, page image read twice independently on 2026-12-24 (leaf n239; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 83 and 84, page image read twice independently on 2026-12-24: differs in words, reading बृहत्पाण्डरवासाः for बृहन्पाण्डरवासाः."
+   },
+   "336": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 278, page image read twice independently on 2026-12-24 (leaf n297; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 86, page image read twice independently on 2026-12-24: differs in words, reading ह्यन्नमद्यतेऽत्ति ह for ह्यन्नमद्यतेऽत्तिर्ह."
+   },
+   "351": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 280, page image read twice independently on 2026-12-24 (leaf n299; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 86, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "362": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 281, page image read twice independently on 2026-12-24 (leaf n300; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 86, page image read twice independently on 2026-12-24: differs in words, reading यदन्यद्वायोश्चान्तरिक्षाच्च तन्मर्त्यमेतत्स्थितमेतत्सत्तस्यैतस्य for यदन्यद्वायोश्चान्तरिक्षाच्चैतन्मर्त्यमेतत्स्थितमेतत्सत्तस्यैतस्य."
+   },
+   "375": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 283, page image read twice independently on 2026-12-24 (leaf n302; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 86, page image read twice independently on 2026-12-24: differs in words, reading चैतदमृतमेतद्यदेतत्त्यन्तस्यैतस्यामूर्तस्यैतस्यामृतस्यैतस्य for चैतदमृतमेतद्यदेतत्त्यत्तस्यैतस्यामूर्तस्यैतस्यामृतस्यैतस्य; तस्यैष for त्यस्यैष; पुरुषस्तस्य for पुरुषस्त्यस्य."
+   },
+   "388": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 285, page image read twice independently on 2026-12-24 (leaf n304; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 86, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "401": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 286, page image read twice independently on 2026-12-24 (leaf n305; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 86, page image read twice independently on 2026-12-24: differs in words, reading एतदमृतमेतद्यदेतत्त्यं तस्यैतस्यामूर्तस्यैतस्यामृतस्यैतस्य for एतदमृतमेतद्यदेतत्त्यत्तस्यैतस्यामूर्तस्यैतस्यामृतस्यैतस्य."
+   },
+   "414": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 287, page image read twice independently on 2026-12-24 (leaf n306; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सकृद्विद्युत्तꣳ, नामधेयꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 86, page image read twice independently on 2026-12-24: differs in words, reading महारजनं for माहारजनं; या वा for ह वा."
+   },
+   "430": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 299, page image read twice independently on 2026-12-24 (leaf n318; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 86, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "441": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 299 and 300, page image read twice independently on 2026-12-24 (leaves n318 and n319; see README.md), the two reads agreeing on every letter. The print writes ꣳ in जीवितꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 86, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "455": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 300, page image read twice independently on 2026-12-24 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 86, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "466": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 301, page image read twice independently on 2026-12-24 (leaf n320; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 86, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "478": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 301 to 303, page image read twice independently on 2026-12-24 (leaves n320 and n322; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विज्ञानेनेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 86 and 87, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "48": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 221, page image read twice independently on 2026-12-24 (leaf n240; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 84, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "5": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 217, page image read twice independently on 2026-12-24 (leaf n236; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 83, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "512": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 304 and 305, page image read twice independently on 2026-12-24 (leaves n323 and n324; see README.md), the two reads agreeing on every letter. The print writes ꣳ in भूतानीदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 87, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "529": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 305 and 306, page image read twice independently on 2026-12-24 (leaves n324 and n325; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 87, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "541": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 307, page image read twice independently on 2026-12-24 (leaf n326; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 87, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "553": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 307, page image read twice independently on 2026-12-24 (leaf n326; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 87, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "564": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 308, page image read twice independently on 2026-12-24 (leaf n327; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 87, page image read twice independently on 2026-12-24: differs in words: it reads यथार्द्रैधाग्नेरभ्याहतात्पृथग्धूमा for यथार्द्रैधाग्नेरभ्याहितात्पृथग्धूमा; it adds सर्वाणि before निश्वसितानि."
+   },
+   "579": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 310 and 311, page image read twice independently on 2026-12-24 (leaves n329 and n330; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सर्वासामपाꣳ, एकायनमेवꣳ, सर्वेषाꣳ, त्वगेकायनमेवꣳ, जिह्वैकायनमेवꣳ, चक्षुरेकायनमेवꣳ, शब्दानाꣳ, श्रोत्रमेकायनमेवꣳ, विद्यानाꣳ, हृदयमेकायनमेवꣳ, कर्मणाꣳ, हस्तावेकायनमेवꣳ, पायुरेकायनमेवꣳ, पादावेकायनमेवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 87, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "600": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 313 and 314, page image read twice independently on 2026-12-24 (leaves n332 and n333; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 87, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "615": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 317, page image read twice independently on 2026-12-24 (leaf n336; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 87 and 88, page image read twice independently on 2026-12-24: differs in words: it adds याज्ञवल्क्यो between होवाच and न."
+   },
+   "62": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 221 and 222, page image read twice independently on 2026-12-24 (leaves n240 and n241; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 84, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "627": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 319, page image read twice independently on 2026-12-24 (leaf n338; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इतरꣳ, कꣳ, येनेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 88, page image read twice independently on 2026-12-24: differs in words, reading जानाति यत्र for विजानाति यत्र."
+   },
+   "645": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 324, page image read twice independently on 2026-12-24 (leaf n343; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यश्चायमध्यात्मꣳ, ब्रह्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 88, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "659": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 326, page image read twice independently on 2026-12-24 (leaf n345; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मध्वासामपाꣳ, यश्चायमध्यात्मꣳ, ब्रह्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 88, page image read twice independently on 2026-12-24: differs in words, reading रेतसस्तेजोमयोऽमृतमयः for रैतसस्तेजोमयोऽमृतमयः."
+   },
+   "673": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 326, page image read twice independently on 2026-12-24 (leaf n345; see README.md), the two reads agreeing on every letter. The print writes ꣳ in ब्रह्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 88, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "687": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 327, page image read twice independently on 2026-12-24 (leaf n346; see README.md), the two reads agreeing on every letter. The print writes ꣳ in ब्रह्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 88, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "701": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 327, page image read twice independently on 2026-12-24 (leaf n346; see README.md), the two reads agreeing on every letter. The print writes ꣳ in ब्रह्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 88, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "715": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 328, page image read twice independently on 2026-12-24 (leaf n347; see README.md), the two reads agreeing on every letter. The print writes ꣳ in दिशाꣳ, यश्चायमध्यात्मꣳ, ब्रह्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 88, page image read twice independently on 2026-12-24: differs in words, reading श्रोत्रः for श्रौत्रः."
+   },
+   "729": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 328, page image read twice independently on 2026-12-24 (leaf n347; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यश्चायमस्मिꣳश्चन्द्रे, ब्रह्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 88, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "743": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 329, page image read twice independently on 2026-12-24 (leaf n348; see README.md), the two reads agreeing on every letter. The print writes ꣳ in ब्रह्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 88, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "757": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 329, page image read twice independently on 2026-12-24 (leaf n348; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in अयꣳ, यश्चायमध्यात्मꣳ, ब्रह्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 88 and 89, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "76": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 222, page image read twice independently on 2026-12-24 (leaf n241; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 84, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "771": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 329 and 330, page image read twice independently on 2026-12-24 (leaves n348 and n349; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यश्चायमध्यात्मꣳ, ब्रह्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 89, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "785": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 330, page image read twice independently on 2026-12-24 (leaf n349; see README.md), the two reads agreeing on every letter. The print writes ꣳ in ब्रह्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 89, page image read twice independently on 2026-12-24: differs in words, reading धर्मस्तेजोमयोऽमृतमयः for धार्मस्तेजोमयोऽमृतमयः."
+   },
+   "799": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 331, page image read twice independently on 2026-12-24 (leaf n350; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इदꣳ, सत्यꣳ, यश्चायमध्यात्मꣳ, ब्रह्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 89, page image read twice independently on 2026-12-24: differs in words, reading सत्यस्तेजोमयोऽमृतमयः for सात्यस्तेजोमयोऽमृतमयः."
+   },
+   "813": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 332, page image read twice independently on 2026-12-24 (leaf n351; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मानुषꣳ, ब्रह्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 89, page image read twice independently on 2026-12-24: differs in words, reading तेजोमयोऽमृतमयः पुरुषोऽयमेव for तेजोमयोऽमृतमयः पुरुषो यश्चायमध्यात्मं मानुषस्तेजोमयोऽमृतमयः पुरुषोऽयमेव."
+   },
+   "827": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 333, page image read twice independently on 2026-12-24 (leaf n352; see README.md), the two reads agreeing on every letter. The print writes ꣳ in ब्रह्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 89, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "841": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 333 and 334, page image read twice independently on 2026-12-24 (leaves n352 and n353; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 89, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "855": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 338, page image read twice independently on 2026-12-24 (leaf n357; see README.md), the two reads agreeing on every letter. The print writes ꣳ in दꣳस (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 89, page image read twice independently on 2026-12-24: differs in words, reading तद्वां तरा for तद्वां नरा."
+   },
+   "869": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 341, page image read twice independently on 2026-12-24 (leaf n360; see README.md), the two reads agreeing on every letter. The print writes ꣳ in दधीचेऽश्व्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 89, page image read twice independently on 2026-12-24: differs in words, reading पश्यन्नवोचदाथर्वणायाश्विनादधीचेश्व्यꣳ for पश्यन्नवोचत् आथर्वणायाश्विनौ दधीचेऽश्व्यꣳ."
+   },
+   "882": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 342 and 343, page image read twice independently on 2026-12-24 (leaves n361 and n362; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 89, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "897": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 344, page image read twice independently on 2026-12-24 (leaf n363; see README.md), the two reads agreeing on every letter. The print writes ꣳ in रूपꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 89, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "90": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 223, page image read twice independently on 2026-12-24 (leaf n242; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 84, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "914": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed p. 347, page image read twice independently on 2026-12-24 (leaf n366; see README.md), the two reads agreeing on every letter. The print writes ꣳ in वꣳशः (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 89 and 90, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "927": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 347 and 348, page image read twice independently on 2026-12-24 (leaves n366 and n367; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सैतवप्राचीनयोग्याभ्याꣳ (written ं). The print has पारशर्यो, a slip of type; पाराशर्यो is stored, with the witness and the form of the same name just before it. Witness: the 1925 Nirnaya Sagar print, printed p. 90, page image read twice independently on 2026-12-24: differs in words, reading अग्निवेश्यादाग्निवेश्यः for आग्निवेश्यादाग्निवेश्यः."
+   },
+   "945": {
+    "check": "base: the 1910 Vani Vilas print, vol. 8, printed pp. 348 and 349, page image read twice independently on 2026-12-24 (leaves n367 and n368; see README.md), the two reads agreeing on every letter. The print writes ꣳ in प्राध्वꣳसनान्मृत्युः, प्राध्वꣳसनः, प्रध्वꣳसनात्प्रध्वꣳसन (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 90, page image read twice independently on 2026-12-24: agrees in words."
+   }
+  }
+ },
+ "scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-3.md": {
+  "intro": [
+   "The 92 passages of adhyaya 3 of the Brihadaranyaka Upanishad, in 9 brahmanas, from the 1910 Vani Vilas print of Shankara's text, volume 9 (see README.md). Every passage was read twice independently on 2026-12-24 from the page images of archive.org `dli.ernet.496575`, and the two reads agree on every letter but one (in 3.9.27, settled on the page image). Printed pp. 356 and 357 are missing in every scan of the print that was found, so the end of 3.1.2 and the whole of 3.1.3 are stored from the witness, and both are marked single-source. Witness, its page images read twice independently on 2026-12-24: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2026-12-24."
+  ],
+  "sections": [],
+  "text": "Brihadaranyaka",
+  "title": "Brihadaranyaka Upanishad, adhyaya 3",
+  "verses": {
+   "1004": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 457 and 458, page image read twice independently on 2026-12-24 (leaves n124 and n125; see README.md), the two reads agreeing on every letter. The print writes ꣳ in हीदꣳ, सर्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 96 and 97, page image read twice independently on 2026-12-24: differs in words: it adds वसु between हीदꣳ and सर्वꣳ."
+   },
+   "101": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 364, page image read twice independently on 2026-12-24 (leaf n31; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 91, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1017": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 458, page image read twice independently on 2026-12-24 (leaf n125; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 97, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1030": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 458 and 459, page image read twice independently on 2026-12-24 (leaves n125 and n126; see README.md), the two reads agreeing on every letter. The print writes ꣳ in हीदꣳ, यदिदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 97, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1043": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 459, page image read twice independently on 2026-12-24 (leaf n126; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 97, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1056": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 460, page image read twice independently on 2026-12-24 (leaf n127; see README.md), the two reads agreeing on every letter. The print writes ꣳ in हीदꣳ, सर्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 97, page image read twice independently on 2026-12-24: differs in words, reading सर्व for सर्वꣳ."
+   },
+   "1068": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 460, page image read twice independently on 2026-12-24 (leaf n127; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 97, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1081": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 461, page image read twice independently on 2026-12-24 (leaf n128; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यदस्मिन्निदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 97, page image read twice independently on 2026-12-24: differs in words, reading तदित्याचक्षते for त्यदित्याचक्षते."
+   },
+   "1094": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 462, page image read twice independently on 2026-12-24 (leaf n129; see README.md), the two reads agreeing on every letter. The print writes ꣳ in परायणꣳ, पुरुषꣳ, एवायꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 97, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1110": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 463 and 464, page image read twice independently on 2026-12-24 (leaves n130 and n131; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in यस्यायतनꣳ, परायणꣳ, पुरुषꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 97, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1126": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 464 and 465, page image read twice independently on 2026-12-24 (leaves n131 and n132; see README.md), the two reads agreeing on every letter. The print writes ꣳ in परायणꣳ, पुरुषꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 97, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1142": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 465, page image read twice independently on 2026-12-24 (leaf n132; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यस्यायतनꣳ, परायणꣳ, पुरुषꣳ, एवायꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 97, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1159": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 466, page image read twice independently on 2026-12-24 (leaf n133; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in यस्यायतनꣳ, परायणꣳ, पुरुषꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 97, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "116": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 365 and 366, page image read twice independently on 2026-12-24 (leaves n32 and n33; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 91, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1175": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 466 and 467, page image read twice independently on 2026-12-24 (leaves n133 and n134; see README.md), the two reads agreeing on every letter. The print writes ꣳ in परायणꣳ, पुरुषꣳ (written ं). The print has याज्ञवल्क्यस्य वेद, a slip of type; याज्ञवल्क्य वेद is stored, with the witness and the same words in 3.9.10 to 3.9.17. Witness: the 1925 Nirnaya Sagar print, printed pp. 97 and 98, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1191": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 467, page image read twice independently on 2026-12-24 (leaf n134; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यस्यायतनꣳ, परायणꣳ, पुरुषꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 98, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1207": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 468, page image read twice independently on 2026-12-24 (leaf n135; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यस्यायतनꣳ, परायणꣳ, पुरुषꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 98, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1224": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 468, page image read twice independently on 2026-12-24 (leaf n135; see README.md), the two reads agreeing on every letter. The print writes ꣳ in याज्ञवल्क्यस्त्वाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 98, page image read twice independently on 2026-12-24: differs in words, reading स्वदिमे for स्विदिमे."
+   },
+   "1236": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 469, page image read twice independently on 2026-12-24 (leaf n136; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 98, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1250": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 470, page image read twice independently on 2026-12-24 (leaf n137; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 98, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1268": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 472, page image read twice independently on 2026-12-24 (leaf n139; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in श्रद्धायाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 98, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1287": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 473 and 474, page image read twice independently on 2026-12-24 (leaves n140 and n141; see README.md), the two reads agreeing on every letter. The print has हदय इति, a slip of type; हृदय इति is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 98, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1304": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 474 and 475, page image read twice independently on 2026-12-24 (leaves n141 and n142; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 98, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1322": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 475 and 476, page image read twice independently on 2026-12-24 (leaves n142 and n143; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 98, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1335": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 477, page image read twice independently on 2026-12-24 (leaf n144; see README.md), the two reads agreeing on every letter. The print writes ꣳ in वैनदद्युर्वयाꣳसि (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 98, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1348": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 477 and 478, page image read twice independently on 2026-12-24 (leaves n144 and n145; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). The print has विवक्ष्यति, a slip of type; विवक्ष्यसि is stored, with the witness, the second person that the sentence needs. Witness: the 1925 Nirnaya Sagar print, printed pp. 98 and 99, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "136": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 367, page image read twice independently on 2026-12-24 (leaf n34; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 91, page image read twice independently on 2026-12-24: differs in words, reading मनोऽन्ता for मनोऽनन्ता."
+   },
+   "1373": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 481, page image read twice independently on 2026-12-24 (leaf n148; see README.md), the two reads agreeing but for the last word, where the foot of the line did not print and the signs below the letters are cut off: दधृषुः is stored, the word as it stands whole in 3.1.2 and in the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 99, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1387": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 482 to 485, page image read twice independently on 2026-12-24 (leaves n149 to n152; see README.md), the two reads agreeing on every letter. The print numbers the seven verses १ to ७ and gives the passage no number of its own; ॥ २८ ॥ is written after the last verse. The print writes ꣳ in माꣳसान्यस्य, किनाटꣳ (written ं). The print has कस्मन्मूला, a slip of type; कस्मान्मूला is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 99, page image read twice independently on 2026-12-24: differs in words, reading स्राव for स्नाव; कोन्वेवं for को न्वेनं."
+   },
+   "150": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 368 and 369, page image read twice independently on 2026-12-24 (leaves n35 and n36; see README.md), the two reads agreeing on every letter. The print writes ꣳ in द्युलोकꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 91, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "169": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 373 and 374, page image read twice independently on 2026-12-24 (leaves n40 and n41; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 91, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "183": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 375, page image read twice independently on 2026-12-24 (leaf n42; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 91, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "194": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 375, page image read twice independently on 2026-12-24 (leaf n42; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 91, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "205": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 376, page image read twice independently on 2026-12-24 (leaf n43; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 91, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "21": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 355, page image read twice independently on 2026-12-24 (leaf n24; see README.md), the two reads agreeing on every letter. The end of the passage, from वाच of स होवाच on, stood on printed p. 356, which is missing in every scan of the print that was found; it is stored from the witness, on which both of its reads agree. The 1925 print writes ꣳ in वयꣳ, तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 90, page image read twice independently on 2026-12-24: agrees in words in the part that the 1910 print has."
+   },
+   "216": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 376, page image read twice independently on 2026-12-24 (leaf n43; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 91 and 92, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "227": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 376, page image read twice independently on 2026-12-24 (leaf n43; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 92, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "238": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 376, page image read twice independently on 2026-12-24 (leaf n43; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 92, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "249": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 376, page image read twice independently on 2026-12-24 (leaf n43; see README.md), the two reads agreeing on every letter. The print writes ꣳ in हस्ताभ्याꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 92, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "260": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 376, page image read twice independently on 2026-12-24 (leaf n43; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 92, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "272": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 377, page image read twice independently on 2026-12-24 (leaf n44; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यदिदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 92, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "285": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 378, page image read twice independently on 2026-12-24 (leaf n45; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 92, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "299": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 379 and 380, page image read twice independently on 2026-12-24 (leaves n46 and n47; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 92, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "312": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 380 and 381, page image read twice independently on 2026-12-24 (leaves n47 and n48; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पृथिवीꣳ, यत्प्रशशꣳसतुः, तत्प्रशशꣳसतुः (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 92, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "334": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 394 and 395, page image read twice independently on 2026-12-24 (leaves n61 and n62; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 92, page image read twice independently on 2026-12-24: differs in words, reading पतञ्चलस्य for पतञ्जलस्य."
+   },
+   "352": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 397, page image read twice independently on 2026-12-24 (leaf n64; see README.md), the two reads agreeing on every letter. The print writes ꣳ in द्वात्रिꣳशतं, लोकस्तꣳ, ताꣳ, प्रशशꣳस (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 92, page image read twice independently on 2026-12-24: differs in words, reading पृथ्वी द्विस्तावत्पर्येति for पृथिवी द्विस्तावत्पर्येति."
+   },
+   "375": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 400 and 401, page image read twice independently on 2026-12-24 (leaves n67 and n68; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 92 and 93, page image read twice independently on 2026-12-24: differs in words, reading योऽपानेनापानिति for योऽपानेनापानीति; व्यानिति for व्यानीति."
+   },
+   "394": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 402 and 403, page image read twice independently on 2026-12-24 (leaves n69 and n70; see README.md), the two reads agreeing on every letter. The print writes ꣳ in श्रोतारꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 93, page image read twice independently on 2026-12-24: differs in words, reading शृणुयान्न for शृणुया न."
+   },
+   "40": {
+    "check": "base: the 1925 Nirnaya Sagar print, printed pp. 90 and 91, page image read twice independently on 2026-12-24 (leaves n102 and n103; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यदिदꣳ, मृत्युनाप्तꣳ (written ं). The passage stands on printed pp. 356 and 357 of the 1910 Vani Vilas print, vol. 9, which are missing in every scan of it that was found, so it rests on this one print."
+   },
+   "413": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 407 and 408, page image read twice independently on 2026-12-24 (leaves n74 and n75; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 93, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "439": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 422 and 423, page image read twice independently on 2026-12-24 (leaves n89 and n90; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यदिदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 93, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "473": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 426 and 427, page image read twice independently on 2026-12-24 (leaves n93 and n94; see README.md), the two reads agreeing on every letter. The print writes ꣳ in याज्ञिकाꣳश्च, लोकꣳ, सूत्रमविद्वाꣳस्तं (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 93 and 94, page image read twice independently on 2026-12-24: differs in words, reading पतञ्चल for पतञ्जल in every form of the name; लोकवित्स for लोकवित्स देववित्स."
+   },
+   "5": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 354, page image read twice independently on 2026-12-24 (leaf n23; see README.md), the two reads agreeing on every letter. The print writes ꣳ in गवाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 90, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "508": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 430, page image read twice independently on 2026-12-24 (leaf n97; see README.md), the two reads agreeing on every letter. The print writes ꣳ in प्रेतमाहुर्व्यस्रꣳसिषतास्याङ्गानीति (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 94, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "525": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 431, page image read twice independently on 2026-12-24 (leaf n98; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 94, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "53": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 359 and 360, page image read twice independently on 2026-12-24 (leaves n26 and n27; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यदिदꣳ, सर्वमहोरात्राभ्यामाप्तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 91, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "538": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 432, page image read twice independently on 2026-12-24 (leaf n99; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 94, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "550": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 432 and 433, page image read twice independently on 2026-12-24 (leaves n99 and n100; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 94, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "562": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 433, page image read twice independently on 2026-12-24 (leaf n100; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यस्यान्तरिक्षꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 94, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "575": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 433, page image read twice independently on 2026-12-24 (leaf n100; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 94, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "587": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 433, page image read twice independently on 2026-12-24 (leaf n100; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 94, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "599": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 433, page image read twice independently on 2026-12-24 (leaf n100; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 94, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "612": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 433 and 434, page image read twice independently on 2026-12-24 (leaves n100 and n101; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 94, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "624": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 434, page image read twice independently on 2026-12-24 (leaf n101; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तिष्ठꣳश्चन्द्रतारकादन्तरो, चन्द्रतारकꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 94, page image read twice independently on 2026-12-24: differs in words, reading यश्चन्द्रतारकामन्तरो for यश्चन्द्रतारकमन्तरो."
+   },
+   "637": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 434, page image read twice independently on 2026-12-24 (leaf n101; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 94, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "650": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 434, page image read twice independently on 2026-12-24 (leaf n101; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in तिष्ठꣳस्तमसोऽन्तरो (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 94 and 95, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "662": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 434, page image read twice independently on 2026-12-24 (leaf n101; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तिष्ठꣳस्तेजसोऽन्तरो (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "675": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 435, page image read twice independently on 2026-12-24 (leaf n102; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "689": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 435, page image read twice independently on 2026-12-24 (leaf n102; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "69": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 361, page image read twice independently on 2026-12-24 (leaf n28; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यदिदꣳ, पूर्वपक्षापरपक्षाभ्यामाप्तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 91, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "701": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 435, page image read twice independently on 2026-12-24 (leaf n102; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "713": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 436, page image read twice independently on 2026-12-24 (leaf n103; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तिष्ठꣳश्चक्षुषोऽन्तरो (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "725": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 436, page image read twice independently on 2026-12-24 (leaf n103; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यꣳ, श्रोत्रꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "738": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 436, page image read twice independently on 2026-12-24 (leaf n103; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "750": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 436, page image read twice independently on 2026-12-24 (leaf n103; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तिष्ठꣳ (written ं). The print has तिष्टꣳ, a slip of type; तिष्ठꣳ is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "762": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 436 and 437, page image read twice independently on 2026-12-24 (leaves n103 and n104; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विज्ञानꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: differs in words, reading य विज्ञानं for यं विज्ञानं; आन्मान्तर्याम्यमृतः for आत्मान्तर्याम्यमृतः."
+   },
+   "775": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 437, page image read twice independently on 2026-12-24 (leaf n104; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: differs in words, reading आत्मान्तर्याभ्यमृतोऽदृष्टो for आत्मान्तर्याम्यमृतोऽदृष्टो; श्रोत्राऽमतो for श्रोतामतो; आत्मान्तर्याम्यमृतोऽन्यदार्तं for आत्मान्तर्याम्यमृतोऽतोऽन्यदार्तं."
+   },
+   "793": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 439, page image read twice independently on 2026-12-24 (leaf n106; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "806": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 439 and 440, page image read twice independently on 2026-12-24 (leaves n106 and n107; see README.md), the two reads agreeing on every letter. The print has प्रश्नाभ्यामुपादस्थां, a slip of type; प्रश्नाभ्यामुपोदस्थां is stored, with the witness; the prefix उप needs it. Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: differs in words, reading पाश्यो for काश्यो; कृत्वोपोत्तिष्ठदेवमेवाहं for कृत्वोपोत्तिष्ठेदेवमेवाहं."
+   },
+   "821": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 441, page image read twice independently on 2026-12-24 (leaf n108; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कस्मिꣳस्तदोतं (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "834": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 441, page image read twice independently on 2026-12-24 (leaf n108; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: differs in words, reading द्यावपृथिवी for द्यावापृथिवी."
+   },
+   "847": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 442, page image read twice independently on 2026-12-24 (leaf n109; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "85": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 362, page image read twice independently on 2026-12-24 (leaf n29; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 91, page image read twice independently on 2026-12-24: differs in words, reading यदिदमन्तरिक्षमनारम्भणमिव for यदिदमन्तरिक्षमनारम्बणमिव."
+   },
+   "859": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 442, page image read twice independently on 2026-12-24 (leaf n109; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कस्मिꣳस्तदोतं (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 95 and 96, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "872": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 443, page image read twice independently on 2026-12-24 (leaf n110; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 96, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "886": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 443 and 444, page image read twice independently on 2026-12-24 (leaves n110 and n111; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 96, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "902": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 445 and 446, page image read twice independently on 2026-12-24 (leaves n112 and n113; see README.md), the two reads agreeing on every letter. The print writes ꣳ in प्रशꣳसन्ति (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 96, page image read twice independently on 2026-12-24: differs in words: it lacks वा अक्षरस्य between दिशमन्वेतस्य and प्रशासने."
+   },
+   "923": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 449 and 450, page image read twice independently on 2026-12-24 (leaves n116 and n117; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 96, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "938": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 451, page image read twice independently on 2026-12-24 (leaf n118; see README.md), the two reads agreeing on every letter. The print writes ꣳ in द्रष्ट्रश्रुतꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 96, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "953": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 452, page image read twice independently on 2026-12-24 (leaf n119; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 96, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "966": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 455 and 456, page image read twice independently on 2026-12-24 (leaves n122 and n123; see README.md), the two reads agreeing on every letter. The print writes ꣳ in त्रयस्त्रिꣳशदित्योमिति (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 96, page image read twice independently on 2026-12-24: differs in words: it lacks त्रय इत्योमिति होवाच कत्येव देवा याज्ञवल्क्येति between याज्ञवल्क्येति and द्वावित्योमिति."
+   },
+   "990": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 457, page image read twice independently on 2026-12-24 (leaf n124; see README.md), the two reads agreeing on every letter. The print writes ꣳ in त्रयस्त्रिꣳशत्त्वेव, त्रयस्त्रिꣳशदित्यष्टौ, एकत्रिꣳशदिन्द्रश्चैव, त्रयस्त्रिꣳशाविति (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 96, page image read twice independently on 2026-12-24: agrees in words."
+   }
+  }
+ },
+ "scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-4.md": {
+  "intro": [
+   "The 92 passages of adhyaya 4 of the Brihadaranyaka Upanishad, in six brahmanas, from the 1910 Vani Vilas print of Shankara's text, volume 9 (see README.md). Every passage was read twice independently on 2026-12-24 from the page images of archive.org `dli.ernet.496575`, and the two reads agree on every letter but one (in 4.5.6, settled on the page image). Witness, its page images read twice independently on 2026-12-24: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2026-12-24."
+  ],
+  "sections": [],
+  "text": "Brihadaranyaka",
+  "title": "Brihadaranyaka Upanishad, adhyaya 4",
+  "verses": {
+   "1010": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 634, page image read twice independently on 2026-12-24 (leaf n300; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: differs in words, reading चेदवेदीर्महती for चेदवेदिर्महती."
+   },
+   "1022": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 635, page image read twice independently on 2026-12-24 (leaf n301; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1033": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 636, page image read twice independently on 2026-12-24 (leaf n302; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1045": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 636, page image read twice independently on 2026-12-24 (leaf n302; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1057": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 637, page image read twice independently on 2026-12-24 (leaf n303; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "106": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 501, page image read twice independently on 2026-12-24 (leaf n167; see README.md), the two reads agreeing on every letter. The print writes ꣳ in किꣳ, श्रोत्रꣳ, नैनꣳ, हस्त्यृषभꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 100, page image read twice independently on 2026-12-24: differs in words: it lacks अन्तं between नैवास्या and गच्छत्यनन्ता."
+   },
+   "1069": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 637, page image read twice independently on 2026-12-24 (leaf n303; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1081": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 638, page image read twice independently on 2026-12-24 (leaf n304; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1093": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 640, page image read twice independently on 2026-12-24 (leaf n306; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विग्लापनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1105": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 640 and 641, page image read twice independently on 2026-12-24 (leaves n306 and n307; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in विद्वाꣳसः (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 106 and 107, page image read twice independently on 2026-12-24: differs in words, reading सज्जतेऽसितो for सज्यतेऽसितो."
+   },
+   "1137": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 653 and 654, page image read twice independently on 2026-12-24 (leaves n319 and n320; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 107, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1159": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 656, page image read twice independently on 2026-12-24 (leaf n322; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 107, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1170": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 657, page image read twice independently on 2026-12-24 (leaf n323; see README.md), the two reads agreeing on every letter. The print writes ꣳ in ब्रह्माभयꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 107, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1182": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 660, page image read twice independently on 2026-12-24 (leaf n326; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 107, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1196": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 660, page image read twice independently on 2026-12-24 (leaf n326; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 107, page image read twice independently on 2026-12-24: differs in words, reading अरेऽयमस्मात्स्थानादस्मि for अरेऽहमस्मात्स्थानादस्मि."
+   },
+   "1208": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 661, page image read twice independently on 2026-12-24 (leaf n327; see README.md), the two reads agreeing on every letter. The print writes ꣳ in जीवितꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 107, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1223": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 661, page image read twice independently on 2026-12-24 (leaf n327; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 107, page image read twice independently on 2026-12-24: differs in words, reading विब्रूहीति for ब्रूहीति."
+   },
+   "1235": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 661 and 662, page image read twice independently on 2026-12-24 (leaves n327 and n328; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 107, page image read twice independently on 2026-12-24: differs in words, reading व्याचक्षणस्य for व्याचक्षाणस्य."
+   },
+   "1248": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 662 and 663, page image read twice independently on 2026-12-24 (leaves n328 and n329; see README.md), the two reads differing in one letter (क्षत्त्रं and क्षत्रं in its last place), settled on the enlarged page image as क्षत्रं. The print writes ꣳ in इदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 107 and 108, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1287": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 664, page image read twice independently on 2026-12-24 (leaf n330; see README.md), the two reads agreeing on every letter. The print writes ꣳ in भूतानीदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 108, page image read twice independently on 2026-12-24: differs in words, reading परादाद्योऽन्यात्रात्मनः सर्वं for परादाद्योऽन्यत्रात्मनः सर्वं."
+   },
+   "1306": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 664, page image read twice independently on 2026-12-24 (leaf n330; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 108, page image read twice independently on 2026-12-24: differs in words, reading दुन्दुभेर्ग्रहणेन for दुन्दुभेस्तु ग्रहणेन."
+   },
+   "1318": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 665, page image read twice independently on 2026-12-24 (leaf n331; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 108, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1330": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 665, page image read twice independently on 2026-12-24 (leaf n331; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 108, page image read twice independently on 2026-12-24: differs in words, reading वाद्यमामानायै for वाद्यमानायै."
+   },
+   "134": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 502 and 503, page image read twice independently on 2026-12-24 (leaves n168 and n169; see README.md), the two reads agreeing on every letter. The print writes ꣳ in किꣳ, हस्त्यृषभꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 100 and 101, page image read twice independently on 2026-12-24: differs in words, reading तथा मातृमान्पितृमानाचार्यवान्ब्रूयात्तथा for यथा मातृमान्पितृमानाचार्यवान्ब्रूयात्तथा; प्रतिष्ठा न for प्रतिष्ठां न."
+   },
+   "1342": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 665, page image read twice independently on 2026-12-24 (leaf n331; see README.md), the two reads agreeing on every letter. The print writes ꣳ in व्याख्यानानीष्टꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 108, page image read twice independently on 2026-12-24: differs in words, reading हतमाशितं for हुतमाशितं."
+   },
+   "1360": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 665 and 666, page image read twice independently on 2026-12-24 (leaves n331 and n332; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सर्वासामपाꣳ, एकायनमेवꣳ, सर्वेषाꣳ, त्वगेकायनमेवꣳ, सर्वेषांꣳ, जिह्वैकायनमेवꣳ, चक्षुरेकायनमेवꣳ, शब्दानाꣳ, श्रोत्रमेकायनमेवꣳ, विद्यानाꣳ, हृदयमेकायनमेवꣳ, हस्तावेकायनमेवꣳ, पायुरेकायनमेवꣳ, पादावेकायनमेवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 108 and 109, page image read twice independently on 2026-12-24: differs in words, reading हस्तामेवेकायनमेवꣳ for हस्तावेकायनमेवꣳ."
+   },
+   "1382": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 666 and 667, page image read twice independently on 2026-12-24 (leaves n332 and n333; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 109, page image read twice independently on 2026-12-24: differs in words, reading अरेऽहमात्माऽनन्तरोऽबाह्यः for अरेऽयमात्मानन्तरोऽबाह्यः."
+   },
+   "1397": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 667, page image read twice independently on 2026-12-24 (leaf n333; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 109, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1411": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 668 and 669, page image read twice independently on 2026-12-24 (leaves n334 and n335; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इतरꣳ, कꣳ, विजानीयाद्येनेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 109, page image read twice independently on 2026-12-24: differs in words: it adds हि between न and गृह्यतेऽशीर्यो; it reads सज्जते सितो for सज्यतेऽसितो."
+   },
+   "1437": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 679, page image read twice independently on 2026-12-24 (leaf n345; see README.md), the two reads agreeing on every letter. The print writes ꣳ in वꣳशः (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 109, page image read twice independently on 2026-12-24: differs in words: it adds पौतिमाष्यात् after वंशः."
+   },
+   "1451": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 679 and 680, page image read twice independently on 2026-12-24 (leaves n345 and n346; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 109, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1469": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 680 and 681, page image read twice independently on 2026-12-24 (leaves n346 and n347; see README.md), the two reads agreeing on every letter. The print writes ꣳ in प्राध्वꣳसनान्मृत्युः, प्राध्वꣳसनः, प्रध्वꣳसनात्प्रध्वꣳसन (written ं). The print has र्दैवादथर्वा, a slip of type; दैवादथर्वा is stored, with 2.6.3, where the same line stands; a stray reph. Witness: the 1925 Nirnaya Sagar print, printed pp. 109 and 110, page image read twice independently on 2026-12-24: differs in words, reading औपजङ्घनेरौपजङ्घनिः for औपजन्धनेरौपजन्धनिः; आथर्वणाद्दध्यङ्ङाथर्वणो दैवादथर्वाद्दैवो for आथर्वणाद्दध्यङ्ङाथर्वणोऽथर्वणो दैवादथर्वा दैवो."
+   },
+   "161": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 503 and 504, page image read twice independently on 2026-12-24 (leaves n169 and n170; see README.md), the two reads agreeing on every letter. The print writes ꣳ in किꣳ, भूतानामायतनꣳ, नैनꣳ, हस्त्यृषभꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 101, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "19": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 494 and 495, page image read twice independently on 2026-12-24 (leaves n160 and n161; see README.md), the two reads agreeing on every letter. The print writes ꣳ in किꣳ, व्याख्यानानीष्टꣳ, हस्त्यृषभꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 99 and 100, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "190": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 505, page image read twice independently on 2026-12-24 (leaf n171; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 101, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "209": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 506 and 507, page image read twice independently on 2026-12-24 (leaves n172 and n173; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एतमिन्धꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 101, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "222": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 507 and 508, page image read twice independently on 2026-12-24 (leaves n173 and n174; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सꣳस्तावो (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 101, page image read twice independently on 2026-12-24: differs in words, reading चालकमिवाथैनयोरेषा for जालकमिवाथैनयोरेषा; भवन्त्येव ताभिर्वा for भवन्त्येताभिर्वा."
+   },
+   "242": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 510, page image read twice independently on 2026-12-24 (leaf n176; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 101 and 102, page image read twice independently on 2026-12-24: differs in words, reading सज्जतेऽसितो for सज्यतेऽसितो."
+   },
+   "263": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 513, page image read twice independently on 2026-12-24 (leaf n179; see README.md), the two reads agreeing on every letter. The print writes ꣳ in जनकꣳ, तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 102, page image read twice independently on 2026-12-24: differs in words: it lacks ह between तꣳ and सम्राडेव."
+   },
+   "278": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 514, page image read twice independently on 2026-12-24 (leaf n180; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 102, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "291": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 516, page image read twice independently on 2026-12-24 (leaf n182; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 102, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "305": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 517, page image read twice independently on 2026-12-24 (leaf n183; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 102, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "319": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 517, page image read twice independently on 2026-12-24 (leaf n183; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 102, page image read twice independently on 2026-12-24: differs in words, reading वागुच्चारयत्युपैव for वागुच्चरत्युपैव."
+   },
+   "335": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 518 and 519, page image read twice independently on 2026-12-24 (leaves n184 and n185; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 102, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "349": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 524 and 525, page image read twice independently on 2026-12-24 (leaves n190 and n191; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 102, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "363": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 541, page image read twice independently on 2026-12-24 (leaf n207; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in सꣳसृज्यते (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 102, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "375": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 542 and 543, page image read twice independently on 2026-12-24 (leaves n208 and n209; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तृतीयꣳ, आनन्दाꣳश्च (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 102, page image read twice independently on 2026-12-24: differs in words, reading तमाक्रम्याक्रम्योभयान् पाप्मन for तमाक्रममाक्रम्योभयान्पाप्मन; मात्रामुपादाय for मात्रामपादाय."
+   },
+   "395": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 547, page image read twice independently on 2026-12-24 (leaf n213; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed pp. 102 and 103, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "410": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 549, page image read twice independently on 2026-12-24 (leaf n215; see README.md), the two reads agreeing on every letter. The print writes ꣳ in स्थानꣳ, एकहꣳसः (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 103, page image read twice independently on 2026-12-24: differs in words, reading पुनरेति for पुनरैति."
+   },
+   "423": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 550, page image read twice independently on 2026-12-24 (leaf n216; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कामꣳ, एकहꣳसः (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 103, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "435": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 550 and 551, page image read twice independently on 2026-12-24 (leaves n216 and n217; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 103, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "447": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 551, page image read twice independently on 2026-12-24 (leaf n217; see README.md), the two reads agreeing on every letter. The print writes ꣳ in दुर्भिषज्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 103, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "464": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 554 and 555, page image read twice independently on 2026-12-24 (leaves n220 and n221; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 103, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "480": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 558, page image read twice independently on 2026-12-24 (leaf n224; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 103, page image read twice independently on 2026-12-24: differs in words, reading प्रतियोन्याद्रवत्ति for प्रतियोन्याद्रवति."
+   },
+   "496": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 559, page image read twice independently on 2026-12-24 (leaf n225; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 103, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "5": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 493 and 494, page image read twice independently on 2026-12-24 (leaves n159 and n160; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 99, page image read twice independently on 2026-12-24: differs in words, reading पशूनिच्छन्नण्वन्तानीति for पशूनिच्छन्नण्वन्तानिति."
+   },
+   "50": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 498 and 499, page image read twice independently on 2026-12-24 (leaves n164 and n165; see README.md), the two reads agreeing on every letter. The print writes ꣳ in किꣳ, हस्त्यृषभꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 100, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "508": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 561, page image read twice independently on 2026-12-24 (leaf n227; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 103, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "521": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 562, page image read twice independently on 2026-12-24 (leaf n228; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in सꣳहत्य (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 103, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "535": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 564, page image read twice independently on 2026-12-24 (leaf n230; see README.md), the two reads agreeing on every letter. The print writes ꣳ in राजेवाहमेवेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 103, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "553": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 568, page image read twice independently on 2026-12-24 (leaf n234; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अपहतपाप्माभयꣳ, अस्यैतदाप्तकाममात्मकाममकामꣳ, रूपꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 103 and 104, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "569": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 571 and 572, page image read twice independently on 2026-12-24 (leaves n237 and n238; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 104, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "585": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 578, page image read twice independently on 2026-12-24 (leaf n244; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 104, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "598": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 581, page image read twice independently on 2026-12-24 (leaf n247; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 104, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "611": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 581, page image read twice independently on 2026-12-24 (leaf n247; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 104, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "624": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 581, page image read twice independently on 2026-12-24 (leaf n247; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 104, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "637": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 581, page image read twice independently on 2026-12-24 (leaf n247; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 104, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "650": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 581 and 582, page image read twice independently on 2026-12-24 (leaves n247 and n248; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 104, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "663": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 582, page image read twice independently on 2026-12-24 (leaf n248; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 104, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "676": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 582, page image read twice independently on 2026-12-24 (leaf n248; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 104, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "689": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 585, page image read twice independently on 2026-12-24 (leaf n251; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 104, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "702": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 586, page image read twice independently on 2026-12-24 (leaf n252; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 104, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "717": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 588 and 589, page image read twice independently on 2026-12-24 (leaves n254 and n255; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मनुष्याणाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 104 and 105, page image read twice independently on 2026-12-24: differs in words, reading पितॄणां जितलोकानामानन्दोऽथ for पितृणां जितलोकानामानन्दोऽथ; पितॄणां जितलोकानामानन्दाः for पितृणां जितलोकानामानन्दाः; एव ब्रह्मलोकः for एष ब्रह्मलोकः."
+   },
+   "748": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 592 and 593, page image read twice independently on 2026-12-24 (leaves n258 and n259; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "760": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 594, page image read twice independently on 2026-12-24 (leaf n260; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सुसमाहितमुत्सर्जद्यायादेवमेवायꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: differs in words, reading प्राज्ञेनात्मनान्वारूढमुत्सर्जन्याति for प्राज्ञेनात्मनान्वारूढ उत्सर्जन्याति."
+   },
+   "773": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 596, page image read twice independently on 2026-12-24 (leaf n262; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: differs in words, reading वोपतपन्तावाणिमानं for वोपतपता वाणिमानं; वौदुम्बरं for वोदुम्बरं."
+   },
+   "788": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 598 and 599, page image read twice independently on 2026-12-24 (leaves n264 and n265; see README.md), the two reads agreeing on every letter. The print writes ꣳ in प्रतिकल्पन्तेऽयमायात्ययमागच्छतीत्येवꣳ, हैवंविदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: differs in words, reading प्रतिकल्प्यन्त इदं for प्रतिकल्पन्त इदं."
+   },
+   "79": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 499 and 500, page image read twice independently on 2026-12-24 (leaves n165 and n166; see README.md), the two reads agreeing on every letter. The print writes ꣳ in किꣳ, हस्त्यृषभꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 100, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "802": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 600, page image read twice independently on 2026-12-24 (leaf n266; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "815": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 601, page image read twice independently on 2026-12-24 (leaf n267; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "829": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 603 and 604, page image read twice independently on 2026-12-24 (leaves n269 and n270; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in प्राणमनूत्क्रामन्तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: differs in words, reading स विज्ञातमेवान्ववक्रामति for सविज्ञानमेवान्ववक्रामति."
+   },
+   "851": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed pp. 608 and 609, page image read twice independently on 2026-12-24 (leaves n274 and n275; see README.md), the two reads agreeing on every letter. The print writes ꣳ in गत्वान्यमाक्रममाक्रम्यात्मानमुपसꣳहरत्येवमेवायमात्मेदꣳ, गमयित्वान्यमाक्रममाक्रम्यात्मानमुपसꣳहरति (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "865": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 610, page image read twice independently on 2026-12-24 (leaf n276; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कल्याणतरꣳ, एवमेवायमात्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: differs in words, reading मात्रामुपादायान्यन्नवतरं for मात्रामपादायान्यन्नवतरं."
+   },
+   "881": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 611, page image read twice independently on 2026-12-24 (leaf n277; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 105 and 106, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "903": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 615, page image read twice independently on 2026-12-24 (leaf n281; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "920": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 624, page image read twice independently on 2026-12-24 (leaf n290; see README.md), the two reads agreeing on every letter. The print writes ꣳ in शयीतैवमेवेदꣳ, शरीरꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: differs in words, reading यद्यथाऽहिनिर्ल्वयनी for तद्यथाहिनिर्ल्वयनी."
+   },
+   "937": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 627, page image read twice independently on 2026-12-24 (leaf n293; see README.md), the two reads agreeing on every letter. The print writes ꣳ in माꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "950": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 629, page image read twice independently on 2026-12-24 (leaf n295; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in पिङ्गलꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "962": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 631, page image read twice independently on 2026-12-24 (leaf n297; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विद्यायाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "974": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 631, page image read twice independently on 2026-12-24 (leaf n297; see README.md), the two reads agreeing on every letter. The print writes ꣳ in ताꣳस्ते, प्रेत्याभिगच्छन्त्यविद्वाꣳसोऽबुधो (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "986": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 632, page image read twice independently on 2026-12-24 (leaf n298; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "998": {
+    "check": "base: the 1910 Vani Vilas print, vol. 9, printed p. 633, page image read twice independently on 2026-12-24 (leaf n299; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: differs in words, reading लोकाः for लोकः."
+   }
+  }
+ },
+ "scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-5.md": {
+  "intro": [
+   "The 30 passages of adhyaya 5 of the Brihadaranyaka Upanishad, in 15 brahmanas, from the 1910 Vani Vilas print of Shankara's text, volume 10 (see README.md). Every passage was read twice independently on 2026-12-24 from the page images of archive.org `dli.ernet.496568`, and the two reads agree on every letter but one (in 5.10.1, settled on the page image). Witness, its page images read twice independently on 2026-12-24: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2026-12-24."
+  ],
+  "sections": [],
+  "text": "Brihadaranyaka",
+  "title": "Brihadaranyaka Upanishad, adhyaya 5",
+  "verses": {
+   "112": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 707, page image read twice independently on 2026-12-24 (leaf n36; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "128": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 709, page image read twice independently on 2026-12-24 (leaf n38; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एकꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 110 and 111, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "143": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 710, page image read twice independently on 2026-12-24 (leaf n39; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एकꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: differs in words, reading प्रतिष्ठे द्वे for द्वे प्रतिष्ठे."
+   },
+   "158": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 711, page image read twice independently on 2026-12-24 (leaf n40; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "171": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 712, page image read twice independently on 2026-12-24 (leaf n41; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: differs in words, reading विद्युद्ब्रह्येति for विद्युद्ब्रह्मेति."
+   },
+   "183": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 713, page image read twice independently on 2026-12-24 (leaf n42; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: differs in words, reading स्वधाकारस्तस्य for स्वधाकारस्तस्यै."
+   },
+   "19": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 696, page image read twice independently on 2026-12-24 (leaf n25; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: differs in words, reading त्रयः for त्रयाः."
+   },
+   "198": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 714, page image read twice independently on 2026-12-24 (leaf n43; see README.md), the two reads agreeing on every letter. The print writes ꣳ in घोषꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "212": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 715, page image read twice independently on 2026-12-24 (leaf n44; see README.md), the two reads differing in one damaged letter (गच्छत्स and गच्छत्य), settled on the enlarged page image as a broken त्य. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "230": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 717, page image read twice independently on 2026-12-24 (leaf n46; see README.md), the two reads agreeing on every letter. The print numbers this passage ११; it is numbered 5.11.1 by its place. The print writes ꣳ in परमꣳ, प्रेतमरण्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: differs in words: it lacks य between जयति and एवं, the first and second times."
+   },
+   "245": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 718, page image read twice independently on 2026-12-24 (leaf n47; see README.md), the two reads agreeing on every letter. The print writes ꣳ in किꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 111 and 112, page image read twice independently on 2026-12-24: differs in words, reading प्रातृदः कस्त्वेनयोरेकधाभूयं for प्रातृद कस्त्वेनयोरेकधाभूयं."
+   },
+   "268": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 721, page image read twice independently on 2026-12-24 (leaf n50; see README.md), the two reads agreeing on every letter. The print writes ꣳ in हीदꣳ, सायुज्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "281": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 721, page image read twice independently on 2026-12-24 (leaves n50 and n51; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सायुज्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "294": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 722, page image read twice independently on 2026-12-24 (leaf n51; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सायुज्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "308": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 723, page image read twice independently on 2026-12-24 (leaf n52; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सायुज्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: differs in words: it lacks प्राणो between क्षत्त्रं and हि; it lacks वै क्षत्त्रं between हि and त्रायते; it reads क्षणितो प्रक्षत्रमन्नमाप्नोति for क्षणितोः प्र क्षत्त्रमत्रमाप्नोति."
+   },
+   "321": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 724, page image read twice independently on 2026-12-24 (leaf n53; see README.md), the two reads agreeing on every letter. The print writes ꣳ in द्यौरित्यष्टावक्षराण्यष्टाक्षरꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "334": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 725, page image read twice independently on 2026-12-24 (leaf n54; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in यजूꣳषि, सामानीत्यष्टावक्षराण्यष्टाक्षरꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: differs in words, reading एतात्स for एतत्स."
+   },
+   "347": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 726, page image read twice independently on 2026-12-24 (leaf n55; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इत्यष्टावक्षराण्यष्टाक्षरꣳ, तपत्येवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "35": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 697, page image read twice independently on 2026-12-24 (leaf n26; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "366": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 727, page image read twice independently on 2026-12-24 (leaves n56 and n57; see README.md), the two reads agreeing on every letter. The print writes ꣳ in गायत्र्येतस्मिꣳस्तुरीये, तस्मादाहुर्बलꣳ, गयाꣳस्तत्रे, गयास्तत्प्राणाꣳस्तत्रे, तद्यद्गयाꣳस्तत्रे, यामेवामूꣳ, प्राणाꣳस्त्रायते (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: differs in words: it reads गायत्र्यैतस्मिꣳस्तुरीये for गायत्र्येतस्मिꣳस्तुरीये; it reads सत्यादोजीय for सत्यादोगीय; it reads इत्येवंवैषा for इत्येवम्वेषा; it lacks सा between सावित्रीमन्वाहैषैव and स."
+   },
+   "389": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 730, page image read twice independently on 2026-12-24 (leaves n59 and n60; see README.md), the two reads agreeing on every letter. The print writes ꣳ in ताꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "403": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 731, page image read twice independently on 2026-12-24 (leaves n60 and n61; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इमाꣳस्त्रीँल्लोकान्पूर्णान्प्रतिगृह्णीयात्सोऽस्या (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 112 and 113, page image read twice independently on 2026-12-24: differs in words, reading यावदितं for यावदिदं."
+   },
+   "421": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 733, page image read twice independently on 2026-12-24 (leaf n62; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 113, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "437": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 734, page image read twice independently on 2026-12-24 (leaves n63 and n64; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कथꣳ, मुखꣳ, तत्संदहत्येवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 113, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "455": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 736, page image read twice independently on 2026-12-24 (leaf n65; see README.md), the two reads agreeing on every letter. The print writes ꣳ in भस्मान्तꣳ, कृतꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 113, page image read twice independently on 2026-12-24: differs in words, reading दृष्टयो for दृष्टये."
+   },
+   "49": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 697, page image read twice independently on 2026-12-24 (leaves n26 and n27; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तदेतत्त्रयꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "5": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 685, page image read twice independently on 2026-12-24 (leaf n14; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "66": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 701, page image read twice independently on 2026-12-24 (leaf n30; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तदेतत्त्र्यक्षरꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: differs in words, reading हृश्चेत्येकमक्षरमभिहरन्त्यस्मै for हृ इत्येकमक्षरमभिहरन्त्यस्मै."
+   },
+   "81": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 703, page image read twice independently on 2026-12-24 (leaf n32; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: differs in words, reading तदेव for तदेतदेव; इन्वसावसद्य for इन्न्वसावसद्य; एवमेतं महद्यक्षं for एवमेतन्महद्यक्षं."
+   },
+   "95": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 705, page image read twice independently on 2026-12-24 (leaf n34; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in प्रजापतिर्देवाꣳस्ते, तदेतत्त्र्यक्षरꣳ, परिगृहीतꣳ, विद्वाꣳसमनृतꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: differs in words, reading तदेतत्त्रयक्षरꣳ for तदेतत्त्र्यक्षरꣳ; तदेतदमृतमुभयतः for तदेतदनृतमुभयतः; नैनं for नैवं."
+   }
+  }
+ },
+ "scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-6.md": {
+  "intro": [
+   "The 75 passages of adhyaya 6 of the Brihadaranyaka Upanishad, in five brahmanas, from the 1910 Vani Vilas print of Shankara's text, volume 10 (see README.md). Every passage was read twice independently on 2026-12-24 from the page images of archive.org `dli.ernet.496568`, and the two reads agree on every letter but two (in 6.4.2 and 6.4.9, settled on the page image). Witness, its page images read twice independently on 2026-12-24: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2026-12-24."
+  ],
+  "sections": [],
+  "text": "Brihadaranyaka",
+  "title": "Brihadaranyaka Upanishad, adhyaya 6",
+  "verses": {
+   "1011": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 810, page image read twice independently on 2026-12-24 (leaves n138 and n139; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कꣳसे, पृषदाज्यꣳ, प्राणाꣳस्त्वयि, अग्निष्टत्स्विष्टकृद्विद्वान्स्विष्टꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 119, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1029": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 811, page image read twice independently on 2026-12-24 (leaf n139; see README.md), the two reads agreeing on every letter. The print writes ꣳ in घृतꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 119 and 120, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1043": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 811, page image read twice independently on 2026-12-24 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 120, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1054": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 812, page image read twice independently on 2026-12-24 (leaf n140; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 120, page image read twice independently on 2026-12-24: differs in words: it reads मयोभूर्येन विश्वा पुष्यसि वार्याणि यो for मयोभूर्यो; it lacks येन विश्वा पुष्यसि वार्याणि between सुदत्रः and सरस्वति."
+   },
+   "1067": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 812, page image read twice independently on 2026-12-24 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 120, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1084": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 814, page image read twice independently on 2026-12-24 (leaf n142; see README.md), the two reads agreeing on every letter. The print writes ꣳ in वꣳशः (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 120, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "110": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 747, page image read twice independently on 2026-12-24 (leaf n75; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in विद्वाꣳसो (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 114, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "1102": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 814, page image read twice independently on 2026-12-24 (leaves n142 and n143; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 120, page image read twice independently on 2026-12-24: differs in words, reading शाण्डिलीपुत्राच्छाण्डिलीपुत्रो for शाण्डलीपुत्राच्छाण्डलीपुत्रो."
+   },
+   "1131": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 815, page image read twice independently on 2026-12-24 (leaves n143 and n144; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यजूꣳषि (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 120, page image read twice independently on 2026-12-24: differs in words, reading अम्भिण्यादित्यादित्यानीमानि for अम्भिण्यादित्यादादित्यानीमानि."
+   },
+   "1151": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 816, page image read twice independently on 2026-12-24 (leaves n144 and n145; see README.md), the two reads agreeing on every letter. The print has शाण्डिल्याच्छण्डिल्यो, a slip of type; शाण्डिल्याच्छाण्डिल्यो is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed pp. 120 and 121, page image read twice independently on 2026-12-24: differs in words, reading वात्साद्वात्स्यः for वात्स्याद्वात्स्यः."
+   },
+   "125": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 748, page image read twice independently on 2026-12-24 (leaf n76; see README.md), the two reads agreeing on every letter. The print writes ꣳ in श्रोत्रꣳ, विद्वाꣳसो (written ं). The print has प्राणान्तः, a slip of type; प्राणन्तः is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 114, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "141": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 748, page image read twice independently on 2026-12-24 (leaf n76; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अविद्वाꣳसो (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 114, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "157": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 748, page image read twice independently on 2026-12-24 (leaves n76 and n77; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विद्वाꣳसो (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 114, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "173": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 749, page image read twice independently on 2026-12-24 (leaf n77; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पड्वीशशङ्कून्संवृहेदेवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 114, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "18": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 742, page image read twice independently on 2026-12-24 (leaves n70 and n71; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 113, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "187": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 750, page image read twice independently on 2026-12-24 (leaves n78 and n79; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अहꣳ, तद्विद्वाꣳसः (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 114, page image read twice independently on 2026-12-24: differs in words, reading नान्नं for नानन्नं; परिगृहीतं for प्रतिगृहीतं."
+   },
+   "210": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 757, page image read twice independently on 2026-12-24 (leaves n85 and n86; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 114, page image read twice independently on 2026-12-24: differs in words, reading कुमार for कुमारा."
+   },
+   "225": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 759, page image read twice independently on 2026-12-24 (leaf n87; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यतिथ्यामाहुत्याꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 114 and 115, page image read twice independently on 2026-12-24: differs in words, reading पितॄणामहं for पितृणामहं."
+   },
+   "249": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 762, page image read twice independently on 2026-12-24 (leaf n90; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ, कथꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 115, page image read twice independently on 2026-12-24: differs in words, reading भवान्पुरानुशिष्टानवोचदिति for भवान्पुरानुशिष्टानवोच इति."
+   },
+   "265": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 763, page image read twice independently on 2026-12-24 (leaf n91; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 115, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "282": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 764, page image read twice independently on 2026-12-24 (leaf n92; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 115, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "294": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 764, page image read twice independently on 2026-12-24 (leaf n92; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 115, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "30": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 743, page image read twice independently on 2026-12-24 (leaf n71; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 113, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "305": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 765, page image read twice independently on 2026-12-24 (leaf n93; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 115, page image read twice independently on 2026-12-24: differs in words, reading हिरण्यस्योपात्तं for हिरण्यस्यापात्तं; परिधानस्य for परिदानस्य."
+   },
+   "321": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 766, page image read twice independently on 2026-12-24 (leaf n94; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कस्मिꣳश्चन (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 115, page image read twice independently on 2026-12-24: differs in words, reading यथा नस्त्वं for तथा नस्त्वं."
+   },
+   "335": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 767, page image read twice independently on 2026-12-24 (leaf n95; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 115, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "349": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 771, page image read twice independently on 2026-12-24 (leaf n99; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सोमꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 115, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "363": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 772, page image read twice independently on 2026-12-24 (leaf n100; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अन्नꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 115, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "377": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 773, page image read twice independently on 2026-12-24 (leaf n101; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 115, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "391": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 774, page image read twice independently on 2026-12-24 (leaf n102; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 115, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "406": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 775, page image read twice independently on 2026-12-24 (leaf n103; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 115 and 116, page image read twice independently on 2026-12-24: differs in words: it adds अङ्गारा between धूमोऽर्चिरर्चिरङ्गारा and विस्फुलिङ्गा."
+   },
+   "420": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 776, page image read twice independently on 2026-12-24 (leaf n104; see README.md), the two reads agreeing on every letter. The print writes ꣳ in श्रद्धाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 116, page image read twice independently on 2026-12-24: differs in words: it lacks ते between ब्रह्मलोकान्गमयति and तेषु."
+   },
+   "43": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 744, page image read twice independently on 2026-12-24 (leaf n72; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 113, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "438": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 780, page image read twice independently on 2026-12-24 (leaves n108 and n109; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in धूमाद्रात्रिꣳ, ताꣳस्तत्र, सोमꣳ, राजानमाप्यायस्वापक्षीयस्वेत्येवमेनाꣳस्तत्र (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 116, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "461": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 785, page image read twice independently on 2026-12-24 (leaf n113; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कꣳसे, परिस्तीर्यावृताज्यꣳ, सꣳस्कृत्य, पुꣳसा, मन्थꣳ, सꣳराधनीमहꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 116, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "483": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 788, page image read twice independently on 2026-12-24 (leaf n116; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सꣳस्रवमवनयति (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 116, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "5": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 741, page image read twice independently on 2026-12-24 (leaf n69; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 113, page image read twice independently on 2026-12-24: differs in words: it lacks ह between यो and वै; it reads यैषां for येषां."
+   },
+   "504": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 788, page image read twice independently on 2026-12-24 (leaves n116 and n117; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सꣳस्रवमवनयति (written ं). The print has सꣳस्रवमनयति, a slip of type; सꣳस्रवमवनयति is stored, with the witness and the other places in the passage. Witness: the 1925 Nirnaya Sagar print, printed pp. 116 and 117, page image read twice independently on 2026-12-24: differs in words, reading स्वास्वाहेत्यग्नौ हुत्वा for स्वः स्वाहेत्यग्नौ हुत्वा."
+   },
+   "530": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 790, page image read twice independently on 2026-12-24 (leaf n118; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 117, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "546": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 790, page image read twice independently on 2026-12-24 (leaf n118; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अथैनमुद्यच्छत्यामꣳ, स्यामꣳ, माꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 117, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "558": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 790, page image read twice independently on 2026-12-24 (leaves n118 and n119; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मधुमत्पार्थिवꣳ, वनस्पतिर्मधुमाꣳ, मधुमतीरहमेवेदꣳ, वꣳशं (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 117, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "56": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 744, page image read twice independently on 2026-12-24 (leaf n72; see README.md), the two reads agreeing on every letter. The print writes ꣳ in वेदायतनꣳ, आयतनमायतनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 113, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "583": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 792, page image read twice independently on 2026-12-24 (leaf n120; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ, एनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 117, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "596": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 792, page image read twice independently on 2026-12-24 (leaf n120; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 117, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "609": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 792, page image read twice independently on 2026-12-24 (leaves n120 and n121; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 117, page image read twice independently on 2026-12-24: differs in words, reading पैङ्ग्यश्चलाय for पैङ्ग्यश्चूलाय."
+   },
+   "622": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 793, page image read twice independently on 2026-12-24 (leaf n121; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 117, page image read twice independently on 2026-12-24: differs in words, reading भागवित्तिर्जानकय for भागवित्तिर्जानकाय."
+   },
+   "635": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 793, page image read twice independently on 2026-12-24 (leaf n121; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 117, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "648": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 793, page image read twice independently on 2026-12-24 (leaf n121; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 117, page image read twice independently on 2026-12-24: differs in words, reading नानन्तेवासिने for वान्तेवासिने."
+   },
+   "662": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 794, page image read twice independently on 2026-12-24 (leaves n122 and n123; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 117, page image read twice independently on 2026-12-24: differs in words, reading उपषिञ्चत्यास्य for उपसिञ्चत्याज्यस्य."
+   },
+   "678": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 796, page image read twice independently on 2026-12-24 (leaf n124; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 117, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "69": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 745, page image read twice independently on 2026-12-24 (leaf n73; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 113, page image read twice independently on 2026-12-24: differs in words, reading प्रजापतिं for प्रजातिं; प्रजापतिः for प्रजातिः."
+   },
+   "691": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 797, page image read twice independently on 2026-12-24 (leaf n125; see README.md), the two reads differing in one damaged letter (एष and एव), settled on the enlarged page image as एव. The print writes ꣳ in स्त्रियꣳ, ताꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 117 and 118, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "705": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 797, page image read twice independently on 2026-12-24 (leaves n125 and n126; see README.md), the two reads agreeing on every letter. The print writes ꣳ in चरत्यासाꣳ, स्त्रीणाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 118, page image read twice independently on 2026-12-24: differs in words, reading इदमविद्वानधोपहासंचरत्यस्य for इदमविद्वानधोपहासं चरत्यास्य."
+   },
+   "721": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 798, page image read twice independently on 2026-12-24 (leaves n126 and n127; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इदमविद्वाꣳसोऽधोपहासं, इदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 118, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "738": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 799, page image read twice independently on 2026-12-24 (leaves n127 and n128; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 118, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "754": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 800, page image read twice independently on 2026-12-24 (leaf n128; see README.md), the two reads agreeing on every letter. The print writes ꣳ in द्रविणꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 118, page image read twice independently on 2026-12-24: differs in words, reading एषां स्त्रीणां for एषा स्त्रीणां."
+   },
+   "768": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 801, page image read twice independently on 2026-12-24 (leaf n129; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 118, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "782": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 801, page image read twice independently on 2026-12-24 (leaf n129; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 118, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "793": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 802, page image read twice independently on 2026-12-24 (leaf n130; see README.md), the two reads differing in one sign (दिग्धविद्धमिव and दिग्धविद्धामिव), settled on the enlarged page image as दिग्धविद्धमिव. The print writes ꣳ in मुखꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 118, page image read twice independently on 2026-12-24: differs in words, reading दिग्धविद्धामिव for दिग्धविद्धमिव."
+   },
+   "807": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 802, page image read twice independently on 2026-12-24 (leaf n130; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मुखꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 118, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "81": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 745, page image read twice independently on 2026-12-24 (leaf n73; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अहꣳश्रेयसे, इदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 113, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "820": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 803, page image read twice independently on 2026-12-24 (leaf n131; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मुखꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 118, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "833": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 803, page image read twice independently on 2026-12-24 (leaves n131 and n132; see README.md), the two reads agreeing on every letter. The print writes ꣳ in प्रतिलोमꣳ, पुत्रपशूꣳस्त (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 118, page image read twice independently on 2026-12-24: differs in words, reading यमेवं विद्वान्ब्राह्मणः for यमेवंविद्ब्राह्मणः."
+   },
+   "855": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 804, page image read twice independently on 2026-12-24 (leaves n132 and n133; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कꣳसेन (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 118 and 119, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "868": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 805, page image read twice independently on 2026-12-24 (leaf n133; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 119, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "881": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 806, page image read twice independently on 2026-12-24 (leaf n134; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 119, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "894": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 806, page image read twice independently on 2026-12-24 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 119, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "907": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 806, page image read twice independently on 2026-12-24 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 119, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "920": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 807, page image read twice independently on 2026-12-24 (leaf n135; see README.md), the two reads agreeing on every letter. The print writes ꣳ in माꣳसौदनं (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 119, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "935": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 807, page image read twice independently on 2026-12-24 (leaves n135 and n136; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 119, page image read twice independently on 2026-12-24: differs in words, reading प्रफर्व्यां for प्रपूर्व्यां."
+   },
+   "95": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 746, page image read twice independently on 2026-12-24 (leaf n74; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विद्वाꣳसो (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 113 and 114, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "952": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 808, page image read twice independently on 2026-12-24 (leaf n136; see README.md), the two reads agreeing on every letter. The print writes ꣳ in त्वꣳ, सꣳरभावहै, पुꣳसे (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 119, page image read twice independently on 2026-12-24: agrees in words."
+   },
+   "966": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 809, page image read twice independently on 2026-12-24 (leaf n137; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मुखꣳ, पिꣳशतु (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 119, page image read twice independently on 2026-12-24: differs in words, reading अथास्य ऊरू for अथास्या उरू."
+   },
+   "983": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 809, page image read twice independently on 2026-12-24 (leaves n137 and n138; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 119, page image read twice independently on 2026-12-24: differs in words, reading सूतवे for सूतये."
+   },
+   "997": {
+    "check": "base: the 1910 Vani Vilas print, vol. 10, printed p. 810, page image read twice independently on 2026-12-24 (leaf n138; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in पुष्करिणीꣳ, सावराꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 119, page image read twice independently on 2026-12-24: differs in words, reading वज्रः for व्रजः."
+   }
+  }
+ },
  "scriptures/upanishads/chandogya-upanishad/chandogya-1.md": {
   "intro": [
    "The 104 passages of adhyaya 1 of the Chandogya Upanishad, in its 13 khandas, from the Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 6, Srirangam), the passages taken from among the commentary (see README.md). Every passage was read twice independently on 2026-12-23 from the page images of archive.org `dli.ernet.496572`, and the two reads agree on every letter except for one mark in 1.6.4, settled on the page image and named on the Check line. Witness, its page images read once on 2026-12-23: the 1925 Nirnaya Sagar print of the 108 Upanishads (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2026-12-23."

@@ -134,8 +134,9 @@ it.
 - **No mark is supplied and no letter corrected from the witness.** The stored text is the print's throughout,
   including its slips (see Meanings).
 - **Vedic nasal sign:** the print writes ꣳ throughout; it is written ं, the library's rule, and each Check line names
-  the words that carry the sign in the print. Where the print sets both an anusvara and ꣳ (विद्वांꣳश्च in 4.8.4,
-  सर्वांꣳश्च in 8.7.2) one ं is stored.
+  the words that carry the sign in the print. Where the print carries the sign over to the head of a new line, it is
+  moved back to its letter. Where the print sets both an anusvara and ꣳ (विद्वांꣳश्च in 4.8.4, सर्वांꣳश्च in 8.7.2) one
+  ं is stored.
 - **Chant figures:** the figures ३ and २ after a prolonged vowel (ओ३म्, हा३उ) are the print's and are kept.
 - **Spelling, sandhi and word division follow the print**, including the places where it leaves two words unjoined at
   a pause (उपासीत ओमिति in 1.1.1). Differences of that kind in the witness are not listed; a Check line names every

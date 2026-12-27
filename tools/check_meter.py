@@ -10,7 +10,8 @@ Each Sanskrit line in a chapter file is one half-verse (two padas) or, in long m
 Folders in NO_METER hold text with no meter to count and are skipped by name: Marathi ovi, as in the Dasbodh, has no
 fixed syllable count (added 2026-11-20), the Yoga Sutras are prose aphorisms (added 2026-12-02), and the Chandogya
 Upanishad is prose stored in the print's own line breaks, 629 passages with a handful of quoted verses among them
-(added 2026-12-23). Every other Sanskrit text is checked exactly as before.
+(added 2026-12-23), and so is the Brihadaranyaka Upanishad, 435 passages (added 2026-12-24). Every other Sanskrit
+text is checked exactly as before.
 Prose passages keyed with a p (`## 1.p3`) are skipped by their heading (added 2026-11-22).
 
 Known warnings in tools/known.py are keyed by text, heading and count, (registry id, heading, syllables), so a key
@@ -36,8 +37,9 @@ OK = {8, 11, 12, 13, 14, 15, 17, 19, 21,  # single pada (4-line layouts; 13 = pr
 # Marathi ovi: no fixed count (Dasbodh). Sutra prose: the Yoga Sutras (added 2026-12-02) are aphorisms, not verse, so no
 # syllable count applies to them. The Chandogya Upanishad (added 2026-12-23) is prose throughout, kept in the print's
 # line breaks; listing its 384 short lines one by one in known.py would hide nothing more and tell the reader less.
+# The Brihadaranyaka Upanishad (added 2026-12-24) is prose with a few quoted verses, skipped for the same reason.
 NO_METER = ('scriptures/marathi-saints/', 'scriptures/darshana/yoga-sutras/',
-            'scriptures/upanishads/chandogya-upanishad/')
+            'scriptures/upanishads/chandogya-upanishad/', 'scriptures/upanishads/brihadaranyaka-upanishad/')
 # A prose passage numbered with a p (Sarvadarshanasangraha 1.p3, added 2026-11-22) has no meter and is skipped by its
 # heading; its verses are checked as before.
 PROSE_HEADING = re.compile(r'\.p\d+$')

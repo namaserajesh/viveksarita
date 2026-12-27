@@ -43,6 +43,7 @@ never to use in a group.
 | Upanishads | [Niralamba Upanishad](upanishads/niralamba-upanishad/README.md) | 40 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Niralamba 16`) |
 | Upanishads | [Sarvasara Upanishad](upanishads/sarvasara-upanishad/README.md) | 21 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Sarvasara 8`) |
 | Upanishads | [Chandogya Upanishad](upanishads/chandogya-upanishad/README.md) | 629 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.khanda.passage (`Chandogya 6.8.7`) |
+| Upanishads | [Brihadaranyaka Upanishad](upanishads/brihadaranyaka-upanishad/README.md) | 435 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.brahmana.passage (`Brihadaranyaka 4.4.5`) |
 | Upanishads | [Atma Upanishad](upanishads/atma-upanishad/README.md) | 35 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | part.passage (`Atma 2.5`) |
 | Upanishads | [Atmabodha Upanishad](upanishads/atmabodha-upanishad/README.md) | 39 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | part.passage (`Atmabodha 2.10`) |
 | Upanishads | [Ekakshara Upanishad](upanishads/ekakshara-upanishad/README.md) | 13 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | verse number (`Ekakshara 5`) |
@@ -134,6 +135,7 @@ The whole Shvetashvatara Upanishad (2026-12-14, unreleased) is in the `reading` 
 The whole Aitareya Upanishad (2026-12-22, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Kaivalya, Amritabindu, Skanda, Vajrasuchika, Niralamba and Sarvasara Upanishads (2026-12-23, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Chandogya Upanishad (2026-12-23, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet; the Vedic selection keeps its twelve Chandogya excerpts.
+The whole Brihadaranyaka Upanishad (2026-12-24, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet; the Vedic selection keeps its three Brihadaranyaka excerpts.
 The whole Atma, Atmabodha, Ekakshara, Garbha, Mantrika, Shariraka, Surya and Savitri Upanishads (2026-12-23, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Akshi, Adhyatma, Pranagnihotra, Mudgala, Paingala and Shukarahasya Upanishads (2026-12-23, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Muktika, Maitrayani and Subala Upanishads (2026-12-24, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
@@ -179,6 +181,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Niralamba Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 13 (a recorded witness variant with the base kept) | 0 | 0 | 27 (both reads match) |
 | Sarvasara Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 10 (a recorded witness variant with the base kept) | 0 | 0 | 11 (both reads match) |
 | Chandogya Upanishad (whole text, 2026-12-23; the Vani Vilas print read twice, the Nirnaya Sagar 1925 print once, unreleased) | 154 (a recorded witness variant with the base kept) | 0 | 0 | 475 (both reads match) |
+| Brihadaranyaka Upanishad (whole text, 2026-12-24; the Vani Vilas print read twice, the Nirnaya Sagar 1925 print twice, unreleased) | 161 (a recorded witness variant with the base kept) | 2 (two pages missing in every scan of the base) | 0 | 272 (both reads match) |
 | Atma Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 5 (a recorded witness variant with the base kept) | 0 | 0 | 30 (both reads match) |
 | Atmabodha Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 15 (a recorded witness variant with the base kept) | 0 | 0 | 24 (both reads match) |
 | Ekakshara Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 8 (a recorded witness variant with the base kept) | 0 | 0 | 5 (both reads match) |

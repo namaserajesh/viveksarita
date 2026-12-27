@@ -807,8 +807,8 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 58, page image read twice 
 ति होवाचामुष्य लोकस्य का गतिरि-  
 त्ययं लोक इति होवाचास्य लोकस्य का  
 गतिरिति न प्रतिष्ठां लोकमति नयेदिति  
-होवाच प्रतिष्ठां वयं लोकं सामाभिस-  
-ंस्थापयामः प्रतिष्ठासंस्तावं हि सा-  
+होवाच प्रतिष्ठां वयं लोकं सामाभिसं-  
+स्थापयामः प्रतिष्ठासंस्तावं हि सा-  
 मेति ॥ ७ ॥  
 
 EN (ours): Come, let me know this from you, sir, (said Dalbhya). Know it, he said. What does that world go back to? To this world, he said. What does this world go back to? One should not carry (the Saman) beyond the world that is the foundation, he said. We settle the Saman in the world that is the foundation, for the Saman is praised as the foundation.
