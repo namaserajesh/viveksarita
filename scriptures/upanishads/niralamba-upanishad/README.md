@@ -116,8 +116,8 @@ Notes on single lines:
   the witness has the feminine (प्रकृत्यभिधेयाम्); the sense is the same.
 - **5:** स्थूल is "gross", that is, a solid body. अध्यास is "superimposition", laying the character of one thing on
   another. Ishana is a name of Shiva, kept as the text has it. सोऽहम् is read as "that I".
-- **6:** ब्रह्मणः सकाशात् is "from Brahman", literally "from the presence of Brahman". प्रकृति is "primal nature", to
-  keep it apart from स्वरूप "own nature".
+- **6:** ब्रह्मणः सकाशात् is "through the presence of Brahman"; the commentary compares iron that moves when a magnet
+  is near. प्रकृति is "primal nature", to keep it apart from स्वरूप "own nature".
 - **8:** "It" is the highest self of passage 7. The question about Rudra in passage 2 has no answer in the print here,
   where one would expect it between Vishnu and Indra.
 - **9:** The same two sayings return among the great sayings in passage 39 and are translated the same way there. The
@@ -152,16 +152,18 @@ Notes on single lines:
 - **25:** The compound आज्ञाभयसंशयात्मगुण is read as "command, fear and doubt (as) qualities of the self"; it could
   also be a plain list, "command, fear, doubt and the qualities of the self".
 - **26:** विधि is "rule" and विधान "performance".
-- **27:** केवल is "alone"; it can also be "mere", so that even the bare wish for liberation is a bond.
+- **27:** केवल is "mere": even the bare wish for liberation is a bond, and so the commentary explains it. It could
+  also be "alone".
 - **29:** नित्य and अनित्य are "lasting" and "passing". क्षेत्र is "field", as in passage 19.
 - **30:** The print has सर्वशरीस्थ, with a letter missing; सर्वशरीरस्थ, "present in every body", is plainly meant and
   is what the line translates.
 - **31:** The passage plays on शिष्य, "pupil", and अवशिष्ट, "left remaining". विद्या and ज्ञान are both "knowledge".
-  प्रपञ्च is "the manifold world".
+  प्रपञ्च is "the manifold world". The commentary supports "once knowledge has destroyed the manifold world": the
+  pupil is what is left when knowledge has done away with it.
 - **32:** संविद् is "awareness".
 - **33:** आरूढ is literally "mounted on". भावना is "idea", to keep it apart from संकल्प "notion".
 - **34:** जप is "muttered prayer", the repeating of a sacred formula. संतापयति is "scorches", and the same root
-  returns in passage 35 as "scorching". अपेक्षित is "depends on".
+  returns in passage 35 as "scorching". अपेक्षित is "depends on". विहिंसा is "harm", injury done to others.
 - **35:** तपस् is from the root for heat, so the passage explains it by fire and scorching (संताप). मिथ्या is "false".
 - **36:** पद is "state" and स्थान "place". अन्तःकरण is "the inner instrument", the mind with its functions.
 - **38:** सत्यत्व is "being true". "(the world)" is repeated for the sake of the English.
@@ -206,6 +208,10 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
   added: 5, 9, 18 and 27; reworded: 16.
 - **2026-12-24, one saying, one English.** 9 and 39: नेह नानाऽस्ति किंचन is now "there is nothing here that is many", the
   line of Katha 2.1.11 and Adhyatma 2.64; it was "there is no diversity here at all". No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 6 (able through the presence of Brahman), 27 (bondage is the mere notion of looking
+  for liberation) and 34 ("harm"). Notes changed at 6, 27, 31 and 34. No Sanskrit letter and no status changed.
 
 ## Not yet done
 

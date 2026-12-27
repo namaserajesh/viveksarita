@@ -130,7 +130,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice
 विरिञ्चिनारायणशंकरात्मकं नृसिंह देवेश तव प्रसादतः ।  
 अचिन्त्यमव्यक्तमनन्तमव्ययं वेदात्मकं ब्रह्म निजं विजानते ॥ १३ ॥  
 
-EN (ours): To the glorious highest abode: well-being, long life, Om, homage. Nrisimha, lord of gods, by your grace (people) know as their own the Brahman whose self is Virinchi, Narayana and Shankara, beyond thought, unmanifest, endless, undecaying, whose self is the Veda.
+EN (ours): To the one of the glorious highest abode: well-being, long life, Om, homage. Nrisimha, lord of gods, by your grace (people) know as their own the Brahman whose nature is Virinchi, Narayana and Shankara, beyond thought, unmanifest, endless, undecaying, whose nature is the Veda.
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 511, page image read once on 2026-12-23: agrees in words.

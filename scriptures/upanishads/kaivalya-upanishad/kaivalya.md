@@ -108,7 +108,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice
 आत्मानमरणिं कृत्वा प्रणवं चोत्तरारणिम् ।  
 ज्ञाननिर्मथनाभ्यासात्पापं दहति पण्डितः ॥ ११ ॥  
 
-EN (ours): Making the self the (lower) fire stick and the syllable Om the upper fire stick, the wise person burns up evil by steady practice of the churning of knowledge.
+EN (ours): Making the self the (lower) fire stick and the syllable Om the upper fire stick, the wise person burns up evil by practice of the churning of knowledge.
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 51, page image read once on 2026-12-23: agrees in words.
@@ -139,7 +139,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice
 पुरत्रये क्रीडति यश्च जीवस्ततः सुजातं सकलं विचित्रम् ॥  
 आधारमानन्दमखण्डबोधं यस्मिँल्लयं याति पुरत्रयं च ॥ १४ ॥  
 
-EN (ours): And again, through its tie to the actions of another birth, that same living being sleeps (and then is) awake. The living being that plays in the three cities: from that, everything varied was well born. (It is) the support, bliss, unbroken awareness, in which the three cities too go to dissolution.
+EN (ours): And again, through its tie to the actions of another birth, that same living being sleeps (and dreams, or is) awake. The living being that plays in the three cities: from that, everything varied was well born. (It is) the support, bliss, unbroken awareness, in which the three cities too go to dissolution.
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 52, page image read once on 2026-12-23: differs in words, reading स्वपिति for स्वपति; जीवस्ततस्तु जातं for जीवस्ततः सुजातं.

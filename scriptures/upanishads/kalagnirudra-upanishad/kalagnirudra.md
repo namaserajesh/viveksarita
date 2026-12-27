@@ -34,7 +34,7 @@ Check: base: the 1925 Adyar print, printed p. 40, page image read twice independ
 सर्वेषु वेदेषु वेदवादिभिरुक्तं भवति तस्मात् समाचरेन्मुमुक्षुर्न  
 पुनर्भवाय ॥ ३ ॥  
 
-EN (ours): The blessed Kalagnirudra said to him: The substance is ash that comes from fire. One should take it up with the five Brahman mantras that begin with Sadyojata, speak over it this mantra: Fire is ash, air is ash, space is ash, water is ash, earth is ash, lift it out with (the mantra) Do not (harm) us in our child, in our offspring, mix it with water with (the mantra) Do not (harm) our great one, and with (the mantra) The threefold life of Jamadagni draw three lines across on the head, the forehead, the chest and the shoulders, with the threefold life (mantras), with the Tryambaka (mantras), with the three powers. This is the vow of Shambhu, declared in all the Vedas by those who speak the Veda. Therefore one who longs for liberation should practice it, so as not to be born again.
+EN (ours): The blessed Kalagnirudra said to him: The substance is ash that comes from fire. One should take it up with the five Brahman mantras that begin with Sadyojata, speak over it this (mantra): Fire is ash, air is ash, space is ash, water is ash, earth is ash, lift it out with (the mantra) Do not (harm) us in our child, in our offspring, mix it with water with (the mantra) Do not (harm) our great one, and with (the mantra) The threefold life of Jamadagni, draw three lines across on the head, the forehead, the chest and the shoulders, with the threefold life (mantras), with the Tryambaka (mantras), with the three powers. This is the vow of Shambhu, declared in all the Vedas by those who speak the Veda. Therefore one who longs for liberation should practice it, so as not to be born again.
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 41, page image read twice independently on 2026-12-24 (leaf n58; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 200, page image read twice independently on 2026-12-24: differs in words: it lacks खमिति भस्म between भस्म and जलमिति; it reads स्थलमिति भस्म व्योमेति for स्थलमिति; it reads मानस्तोक for मानस्तोके तनय; it reads त्रियायुषमिति for त्रियायुषं जमदग्नेरिति; it reads देवेषु for वेदेषु; it reads तस्मात्तत्समाचरेन्मुमुक्षुर्न for तस्मात् समाचरेन्मुमुक्षुर्न.
@@ -52,7 +52,7 @@ Check: base: the 1925 Adyar print, printed p. 42, page image read twice independ
 
 त्रिधा रेखा आललाटादाचक्षुषोरामूर्ध्नोराभ्रुवोर्मध्यतश्च ॥ ५ ॥  
 
-EN (ours): The line is threefold: as far as the forehead, as far as the eyes, as far as the head, and as far as the middle of the brows.
+EN (ours): The line is threefold: from the eyes and from the middle of the brows, up to the forehead and up to the head.
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 42, page image read twice independently on 2026-12-24 (leaf n59; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 200 and 201, page image read twice independently on 2026-12-24: differs in words, reading भवत्याललाटादाचक्षुषोरामूर्ध्नोराभ्रुवोर्मध्यतश्च for आललाटादाचक्षुषोरामूर्ध्नोराभ्रुवोर्मध्यतश्च.

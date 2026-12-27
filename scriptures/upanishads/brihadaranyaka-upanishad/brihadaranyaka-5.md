@@ -10,7 +10,7 @@ The 30 passages of adhyaya 5 of the Brihadaranyaka Upanishad, in 15 brahmanas, f
 ति ह स्माह कौरव्यायणीपुत्रो वेदोऽयं  
 ब्राह्मणा विदुर्वेदैनेन यद्वेदितव्यम् ॥ १ ॥  
 
-EN (ours): Om. Full is that, full is this; out of the full the full rises up. When the full has been taken from the full, it is still the full that is left. Om. Space is Brahman. Space is the ancient one. Space is where the air is: so the son of Kauravyayani used to say. This (Om) is the Veda: so the Brahmins know. By it one knows what is to be known.
+EN (ours): Om. Full is that, full is this; out of the full the full rises up. When the full has been taken from the full, it is still the full that is left. Om. Space is Brahman: the ancient space. Space is where the air is: so the son of Kauravyayani used to say. This (Om) is the Veda: so the Brahmins know. By it one knows what is to be known.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -103,7 +103,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 703, page image read
 भयतः सत्येन परिगृहीतं सत्यभूयमेव  
 भवति नैवं विद्वांसमनृतं हिनस्ति ॥ १ ॥  
 
-EN (ours): In the beginning this (world) was water alone. That water created truth. Truth is Brahman. Brahman (created) Prajapati, Prajapati the gods. Those gods meditate on truth alone. It has three syllables, satyam (truth): sa is one syllable, ti is one syllable, yam is one syllable. The first and the last syllables are truth; in the middle is untruth. This untruth is held on both sides by truth: it comes to be truth itself. Untruth does not harm one who knows this.
+EN (ours): In the beginning this (world) was water alone. That water created truth. Truth is Brahman. Brahman (created) Prajapati, Prajapati the gods. Those gods meditate on truth alone. It has three syllables, satyam (truth): sa is one syllable, ti is one syllable, yam is one syllable. The first and the last syllables are truth; in the middle is untruth. This untruth is held on both sides by truth, and so it is truth that has the greater share. Untruth does not harm one who knows this.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -174,7 +174,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 711, page image read
 पाप्मनो य एवं वेद विद्युद्ब्रह्मेति विद्यु-  
 द्ध्येव ब्रह्म ॥ १ ॥  
 
-EN (ours): Lightning is Brahman, they say. It is lightning (vidyut) because it cuts apart (vidana). For whoever knows this, that lightning is Brahman, evils are cut apart, for lightning is indeed Brahman.
+EN (ours): Lightning is Brahman, they say. It is lightning (vidyut) because it cuts apart (vidana). Whoever knows this, that lightning is Brahman, cuts apart the evils (that stand against) the self, for lightning is indeed Brahman.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -221,7 +221,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 714, page image read
 ऊर्ध्व आक्रमते स लोकमागच्छत्यशोक-  
 महिमं तस्मिन्वसति शाश्वतीः समाः ॥ १ ॥  
 
-EN (ours): When a person departs from this world, that person comes to the air. There it opens for that person like the hole of a chariot wheel. Through that, the person goes upward and comes to the sun. There it opens for that person like the hole of a lambara drum. Through that, the person goes upward and comes to the moon. There it opens for that person like the hole of a kettledrum. Through that, the person goes upward and comes to a world without sorrow, without cold. There that person lives for endless years.
+EN (ours): When a person departs from this world, that person comes to the air. There it opens for that person like the hole of a chariot wheel. Through that, the person goes upward and comes to the sun. There it opens for that person like the hole of a lambara (drum). Through that, the person goes upward and comes to the moon. There it opens for that person like the hole of a kettledrum. Through that, the person goes upward and comes to a world without sorrow, without cold. There that person lives for endless years.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -380,7 +380,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 726, page image read
 सा स यस्मा अन्वाह तस्य प्राणांस्त्रा-  
 यते ॥ ४ ॥  
 
-EN (ours): This Gayatri is founded on this fourth, visible foot, beyond the dust. That (foot) is founded on truth. Sight is indeed truth, for sight is indeed truth. So if two people should now come disputing, (one saying:) I saw, (the other:) I heard, we would trust the very one who said: I saw. That truth is founded on strength. Breath is indeed strength; so it is founded on breath. That is why people say: Strength is mightier than truth. In this way this Gayatri is founded with regard to the self. She protected (tatre) the gayas. The breaths are indeed the gayas; so she protected the breaths. Because she protected the gayas, her name is Gayatri. That Savitri which (the teacher) recites (to the student) is this very one. Of the one to whom he recites it, she protects the breaths.
+EN (ours): This Gayatri is founded on this fourth, visible foot, beyond the dust. That (foot) is founded on truth. Sight is indeed truth, for sight is indeed truth. So if two people should now come disputing, (one saying:) I saw, (the other:) I heard, we would trust the very one who said: I saw. That truth is founded on strength. Breath is indeed strength; so (truth) is founded on breath. That is why people say: Strength is mightier than truth. In this way this Gayatri is founded with regard to the self. She protected (tatre) the gayas. The breaths are indeed the gayas; so she protected the breaths. Because she protected the gayas, her name is Gayatri. That Savitri which (the teacher) recites (to the student) is this very one. Of the one to whom he recites it, she protects the breaths.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -428,7 +428,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 731, page image read
 हैवास्मै स कामः समृध्यते यस्मा एवमु-  
 पतिष्ठतेऽहमदः प्रापमिति वा ॥ ७ ॥  
 
-EN (ours): Her worship is (this): Gayatri, you have one foot, two feet, three feet, four feet. You are without a foot, for you are not reached. Homage to your fourth foot, the visible one, beyond the dust. May that one not reach that: (so one may say) of someone one hates. Or: May this desire not be fulfilled for that one. That desire is indeed not fulfilled for the one against whom one worships in this way. Or (one may say): May I reach that.
+EN (ours): Her worship is (this): Gayatri, you have one foot, two feet, three feet, four feet. You are without a foot, for you are not reached. Homage to your fourth foot, the visible one, beyond the dust. May that one not reach that: (so one may say) of someone one hates. Or: May the desire of so-and-so not be fulfilled. That desire is indeed not fulfilled for the one against whom one worships in this way. Or (one may say): May I reach that.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -446,7 +446,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 733, page image read
 मेव तत्संप्साय शुद्धः पूतोऽजरोऽमृतः  
 संभवति ॥ ८ ॥  
 
-EN (ours): About this Janaka of Videha said to Budila Ashvatarashvi: Now then! You called yourself a knower of the Gayatri; how is it, then, that you have become an elephant and carry (me)? He said: Because I did not know her mouth, Your Majesty. (Janaka said:) Fire itself is her mouth. However much people lay on a fire, it burns up all of it. In just the same way, however much evil one who knows this seems to do, that person eats up all of it and becomes pure, clean, free of old age, deathless.
+EN (ours): About this Janaka of Videha said to Budila Ashvatarashvi: Now then! You called yourself a knower of the Gayatri; how is it, then, that you have become an elephant and carry (me)? He said: Because I did not know her mouth, Your Majesty. (Janaka said:) Fire itself is her mouth. However much people lay on a fire, it burns up all of it. In just the same way, however much evil one who knows this does, that person eats up all of it and becomes pure, clean, free of old age, deathless.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  

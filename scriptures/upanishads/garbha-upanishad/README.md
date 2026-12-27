@@ -25,8 +25,8 @@ Guide with a `Guide: yes` line.
 > (2 to 3). It turns to the organs (4), the six tastes (5), the seven notes (6) and the chain from juice to semen (7).
 > Then it describes growth in the womb month by month (8), gives an old account of how sex, disability and twins arise
 > (9), and has the unborn reflect on Om (10). In the ninth month it remembers its former birth and deeds (11). It
-> laments its many births (12 to 13), says it will turn to Sankhya and Yoga, to the great Lord and to Narayana (14 to
-> 16), and burns alone for its deeds (17). At birth it forgets (18). The close names three fires in the body (19),
+> laments its many births (12 to 13), says it will turn to the yoga of Sankhya, to the great Lord and to Narayana (14
+> to 16), and burns alone for its deeds (17). At birth it forgets (18). The close names three fires in the body (19),
 > likens the body to a sacrifice (20), lists its measures (21) and calls itself the Paippalada treatise on liberation
 > (22).
 
@@ -119,8 +119,10 @@ Notes on single lines:
 
 - **1:** The verse is a list of headings, and the prose after it takes up some of them. तम् ("it") has no verb to
   govern it; "(such is)" is supplied. त्रियोनिम् is "with three wombs"; योनि can also mean a source, and the text
-  never says which three are meant. A variant reads द्वियोनिम्, "two wombs". The three impurities (त्रिमलम्) and the
-  four kinds of food are not listed here; passage 19 names what is eaten, drunk, licked and sucked.
+  never says which three are meant; the commentary names plant, man and woman. A variant reads द्वियोनिम्, "two
+  wombs". The three impurities (त्रिमलम्) and the four kinds of food are not listed here; passage 19 names what is
+  eaten, drunk, licked and sucked. The commentary takes "abiding in five" as the five works of passage 3, the six
+  qualities as the six inner foes that begin with desire, and the three impurities as the fluids of the parents.
 - **2:** "(is it called)" supplies the sense of इति कस्मात्, and is used the same way in passages 5 and 19. तेजस् is
   "fire" as one of the five elements; the word also means heat and brightness.
 - **3:** तत्र is "of these". पिण्डीकरण is making into a lump or mass. A variant has fire प्रकाशने, "for giving light".
@@ -132,33 +134,36 @@ Notes on single lines:
   Sanskrit has one word for both. विन्दते is "finds", that is, gets or experiences.
 - **6:** These are the seven notes of the musical scale. The print sets Panchama before Madhyama, and the line keeps
   that order. प्रतिविधाः is rare and is taken as "each in its kind". A variant reads प्रणिधानाद्दशविधा भवन्ति, "by
-  close attention they are of ten kinds".
+  close attention they are of ten kinds". The commentary explains it as "of many kinds".
 - **7:** देवदत्त is the stock name for any man at all. परस्पररसोगुणत्वात् is irregular as printed; it is taken as
   "because they have the quality of juice (रस), one for another". A variant has सौम्य ("mild", "of Soma") in place of
-  रसो. शुक्ल is "white" in the list of colors and "semen" afterward: one Sanskrit word. गर्भ is "embryo". The subject
-  of नयति is not named; it is taken as the embryo, and "(them)" is supplied. वायु is "air", here the bodily wind.
-  प्राजापत्य is taken with ऋतुकाले, "in the fertile season"; a variant reads प्राजापत्यात् क्रमात्, "from the order
-  set by Prajapati". Another variant puts sinews between fat and bones. The six kinds of juice are the six tastes of
-  passage 5: रस is both words.
+  रसो. शुक्ल is "white" in the list of colors and "semen" afterward: one Sanskrit word. गर्भ is "embryo". "(longings)"
+  is supplied from the commentary (तद्विषयाः स्पृहाः). हृदि व्यवस्थां नयति is taken with the commentary as the embryo
+  taking firm root in the heart. वायु is "air", here the bodily wind. प्राजापत्य is taken with ऋतुकाले, "in the
+  fertile season"; a variant reads प्राजापत्यात् क्रमात्, "from the order set by Prajapati". Another variant puts
+  sinews between fat and bones. The six kinds of juice are the six tastes of passage 5: रस is both words.
 - **8:** The Sanskrit names no subject; "it" is the embryo of passage 7. कलिल is something mixed or thick, "a mingled
   fluid". कुरुते is literally "makes". जीव is "living being".
 - **9:** रेतस् and बीज are both "seed". पुरुष is "man" here because it is set against women. नपुंसक is "one who is
-  neither man nor woman". व्याकुलितमनसः is read as an ablative singular, "from one whose mind is troubled", like the
-  ablatives before it; in form it can also be a nominative plural describing the children. स्त्रियः is in form
-  "women"; it is taken loosely as "of the woman" with योन्याम्, "in the womb", hence the parentheses.
+  neither man nor woman". व्याकुलितमनसः is an ablative singular, like the ablatives before it; "(parents)" and the
+  plural follow the commentary, which speaks of the two at the time of conception. In form it can also be a nominative
+  plural describing the children. स्त्रियः is in form "women"; it is taken loosely as "of the woman" with योन्याम्,
+  "in the womb", hence the parentheses.
 - **10:** The subject is not named; from the passages around it, it is the embryo. इद्ध is "kindled"; the manuscripts
-  differ at this word. रस is "juice", as in passage 7. अक्षर is "syllable" and also "the imperishable". ज्ञात्वा
-  ("having known") has no subject in its sentence, so the line says "when this is known". The eight natures (प्रकृति)
-  and sixteen modifications (विकार) are not listed here; the Shariraka Upanishad, 17, names the eight.
-- **11:** The first words, "of that same embodied one", belong with "in the body" at the end of 10; "(That is the
-  body)" is supplied to carry them. "It" is the embryo: the adjective is masculine, as in 8. विभाति is "shines out",
-  that is, becomes clear. A variant repeats विभाति for विन्दति, "finds". देहिन् is "embodied one".
+  differ at this word. रस is "juice", as in passage 7. अक्षर is "syllable" and also "the imperishable". "(the breath)"
+  and "(it sees)" are supplied from the commentary (पश्यतीति वाक्यशेषः), which gives ज्ञात्वा, "having known", its
+  subject: the living being in the womb. The eight natures (प्रकृति) and sixteen modifications (विकार) are not listed
+  here; the Shariraka Upanishad, 17, names the eight.
+- **11:** The commentary supplies देहः, "the body", after "of that same embodied one", and जीवः, "the living being",
+  as the one who remembers; both stand in parentheses. विभाति is "shines out", that is, becomes clear. A variant
+  repeats विभाति for विन्दति, "finds". देहिन् is "embodied one".
 - **12:** Passages 12 to 17 are spoken in the first person. The text does not name the speaker; from passage 11 it is
   the embodied one in the womb.
 - **13:** एव after both जातस्य and मृतस्य gives stress only. दुःख is "suffering" here and in passage 18.
 - **14:** योन्याम् is a locative, literally "in the womb"; the sense with प्रमुञ्चामि is getting free of it, and the
-  same words open passages 15 and 16. The closing description is singular in the Sanskrit. फलमुक्ति is taken as the
-  fruit that is liberation; it could also be "the fruit and liberation".
+  same words open passages 15 and 16. साङ्ख्यं योगम् is taken as one thing, "the yoga of Sankhya", since the closing
+  description is singular in the Sanskrit and the commentary reads it so. फलमुक्ति is taken as the fruit that is
+  liberation; it could also be "the fruit and liberation".
 - **15:** महेश्वर, "the great Lord", is a title of Shiva.
 - **16:** भगवन्तम् is "the blessed Lord". A variant names Janardana, another name of Vishnu, in place of these words.
 - **17:** परिजन is one's household and dependents, "my people". कर्म is singular in the Sanskrit.
@@ -172,11 +177,13 @@ Notes on single lines:
   is in the nominative and सन्तोषम् in the accusative, so the two do not join cleanly; they are taken as a pair,
   consecration and contentment. बुद्धीन्द्रिय is "organs of knowledge", the five senses. कपाल is the potsherd on which
   the offering cake is baked, and also the skull. केश is the hair of the head and रोमन् the hair of the body. दर्भ is
-  "the sacred grass". नवस्नायुशतम् is read as nine hundred; built like अशीतिसन्धिशतम्, "a hundred and eighty joints",
-  it could also be a hundred and nine, which is what the 1925 print has. कोटि is ten million.
+  "the sacred grass". नवस्नायुशतम् is "a hundred and nine sinews", built like अशीतिसन्धिशतम्, "a hundred and eighty
+  joints"; the commentary counts it so (नवाधिकशत), and the 1925 print has the same number. कोटि is ten million.
+  यजमानाय is a dative; the commentary takes it as "of the sacrificer".
 - **21:** Pala, prastha, adhaka and kudupa (elsewhere kudava) are old weights and measures, kept as names. The end is
-  terse: तत् is taken as the amount of urine and feces, which follows from day to day the measure of what is drunk
-  (पानपरिमाणम्).
+  terse. With the commentary, द्वावेव, "just two", goes with urine and feces, and the measure of what is drunk
+  (पानपरिमाणम्) is again two; the commentary counts the two of urine and feces as great prasthas, each twice the
+  common one. "(so is)" is supplied.
 - **22:** पैप्पलाद is "of Pippalada", the sage whose name the treatise carries. The closing words are said twice, as
   is usual at the end of a text.
 
@@ -188,20 +195,21 @@ Places marked as uncertain:
   discharge beside the down-breath.
 - 6: प्रतिविधाः is rare; taken as each in its kind.
 - 7: परस्पररसोगुणत्वात् is irregular and the clause about Devadatta does not close; taken as because they have the
-  quality of juice, one for another. The subject of नयति is taken as the embryo, and प्राजापत्य as a locative with
-  ऋतुकाले.
+  quality of juice, one for another. The subject of नयति is taken as the embryo, which settles in the heart, as the
+  commentary has it, and प्राजापत्य as a locative with ऋतुकाले.
 - 9: स्त्रियः is nominative plural in form; taken loosely as of the woman with योन्याम्. व्याकुलितमनसः is taken as an
-  ablative singular, from one whose mind is troubled, and could be a nominative plural describing the children.
-- 10: ज्ञात्वा has no subject in its sentence, and पञ्चात्मकसमर्थः is terse; taken as able as one made of five.
-- 11: the genitive तस्यैव देहिनः belongs with शरीरे, the last word of 10, across the passage number; (That is the
-  body) is supplied to carry it.
+  ablative and, with the commentary, of the two parents; it could be a nominative plural describing the children.
+- 10: ज्ञात्वा has no main verb in its sentence, and पञ्चात्मकसमर्थः is terse; both are completed from the commentary,
+  "(it sees)" and "able through (the breath) made of five".
+- 11: the genitive तस्यैव देहिनः has no noun of its own; (the body) is supplied from the commentary.
 - 14: योन्याम् (also in 15 and 16) is a locative where from the womb is expected; taken as get free of the womb.
 - 19: as printed, the seeing of forms falls to the fire of the belly, and the line keeps that; a footnote variant
   gives it to the fire of seeing.
 - 20: दीक्षा and सन्तोषम् differ in case; taken as a pair. षोडश पार्श्वदन्तपटलानि is unclear; taken as sixteen side
-  rows of teeth. नवस्नायुशतम् is taken as nine hundred sinews and could be a hundred and nine.
-- 21: the last sentence is terse; taken as saying that the daily amount of urine and feces follows what is drunk. The
-  words two prasthas could also be joined to urine and feces.
+  rows of teeth. नवस्नायुशतम् is taken with the commentary as a hundred and nine sinews; nine hundred is possible in
+  form.
+- 21: the last sentence is terse; taken with the commentary, "just two" being the measure of urine and feces and of
+  what is drunk. The words "just two" could also belong to the fat.
 
 ## Corrections log
 
@@ -217,6 +225,11 @@ Places marked as uncertain:
   none. Statuses changed: none; the counts stay 0 and 22. Check lines rewritten after a look at the pages of the 1925
   print, which sets the verses in another order: 1, 2, 13 to 15 and 17 to 21. The terms list and the sentences on
   words shared with other stored texts were brought up to date. No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 7, 9, 10, 11, 14 (the yoga of Sankhya), 20 (a hundred and nine sinews) and 21. Notes
+  changed at 1, 6, 7, 9, 10, 11, 14, 20 and 21, and the draft introduction with 14. No Sanskrit letter and no status
+  changed.
 
 ## Not yet done
 

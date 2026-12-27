@@ -326,7 +326,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 765, page image read
 त्वहं तुभ्यं वक्ष्यामि को हि त्वैवं ब्रुवन्त-  
 मर्हति प्रत्याख्यातुमिति ॥ ८ ॥  
 
-EN (ours): (The king) said: Do not, then, hold us at fault, Gautama, as your grandfathers too (did not). As (you know), this knowledge has never before now lived in any Brahmin. But I shall tell it to you, for who could refuse you when you speak like this?
+EN (ours): (The king) said: Do not, then, hold us at fault, Gautama, as your grandfathers too (did not). As (you know), this knowledge has never before now lived in any Brahmin. Yet I will tell it to you, for who has the right to turn you away when you speak like this?
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -429,7 +429,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 775, page image read
 राः परावतो वसन्ति तेषां न पुनरा-  
 वृत्तिः ॥ १५ ॥  
 
-EN (ours): Those who know this in this way, and those in the forest who devote themselves to faith and to truth, go into the flame; from the flame into the day, from the day into the fortnight of the waxing moon, from the fortnight of the waxing moon into the six months when the sun goes north, from the months into the world of the gods, from the world of the gods into the sun, from the sun into the lightning. When they have come to the lightning, a person made of mind comes to them and leads them to the worlds of Brahman. In those worlds of Brahman they live, exalted, through long ages. For them there is no coming back.
+EN (ours): Those who know this in this way, and those in the forest who, with faith, meditate on truth, go into the flame; from the flame into the day, from the day into the fortnight of the waxing moon, from the fortnight of the waxing moon into the six months when the sun goes north, from the months into the world of the gods, from the world of the gods into the sun, from the sun into the lightning. When they have come to the lightning, a person made of mind comes to them and leads them to the worlds of Brahman. In those worlds of Brahman they live, exalted, through long ages. For them there is no coming back.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -452,7 +452,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 776, page image read
 एवमेवानुपरिवर्तन्तेऽथ य एतौ पन्थानौ न  
 विदुस्ते कीटाः पतङ्गा यदिदं दन्दशूकम् ॥ १६ ॥  
 
-EN (ours): But those who win worlds by sacrifice, by giving, by discipline, go into the smoke; from the smoke into the night, from the night into the fortnight of the waning moon, from the fortnight of the waning moon into the six months when the sun goes south, from the months into the world of the ancestors, from the world of the ancestors into the moon. On reaching the moon they become food. There the gods feed on them, just as (priests feed on) King Soma, (as if saying): Swell, wane. When that comes to an end for them, they pass into this very space, from space into air, from air into rain, from rain into the earth. On reaching the earth they become food. They are offered again in the fire that is man, and from there they are born in the fire that is woman, rising up toward the worlds. In just this way they go round and round. But those who do not know these two paths become insects, moths, and whatever there is here that bites.
+EN (ours): But those who win worlds by sacrifice, by giving, by discipline, go into the smoke; from the smoke into the night, from the night into the fortnight of the waning moon, from the fortnight of the waning moon into the six months when the sun goes south, from the months into the world of the ancestors, from the world of the ancestors into the moon. On reaching the moon they become food. There the gods feed on them, just as (priests feed on) King Soma, (as if saying): Swell, wane. When that comes to an end for them, they pass into this very space, from space into air, from air into rain, from rain into the earth. On reaching the earth they become food. Once more they are offered in the fire that is man, and from there they are born in the fire that is woman, rising up toward the worlds. In just this way they go round and round. But those who do not know these two paths become insects, moths, and whatever there is here that bites.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -574,7 +574,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 790, page image read
 ति यथेतमेत्य जघनेनाग्निमासीनो वं-  
 शं जपति ॥ ६ ॥  
 
-EN (ours): Then one sips it, (saying): That of Savitar, worthy of choice. For one who keeps to what is right the winds (bring) honey, the rivers run with honey; may the plants be sweet as honey for us. Bhuh, svaha. On (that) splendor of the god let us meditate. Honey be the night and the dawns, full of honey the dust of the earth; honey be the sky, our father. Bhuvah, svaha. Who may urge our thoughts forward. Full of honey be the tree for us, full of honey the sun; may the cows be sweet as honey for us. Svah, svaha. One recites the whole Savitri and all the honey verses, (and says): May I myself become all this. Bhuh, bhuvah, svah, svaha. At the end one sips, washes both hands and lies down to the west of the fire with the head to the east. In the morning one worships the sun, (saying): You are the one lotus of the directions; may I become the one lotus of humans. Then one goes back the way one came, sits down to the west of the fire and recites softly the line (of teachers).
+EN (ours): Then one sips it, (saying): That of Savitar, worthy of choice. For one who keeps to what is right the winds (bring) honey, the rivers run with honey; may the plants be sweet as honey for us. Bhuh, svaha. On (that) splendor of the god let us meditate. Honey be the night and the dawns, full of honey the dust of the earth; honey be the sky, our father. Bhuvah, svaha. Who may urge our thoughts forward. Full of honey be the tree for us, full of honey the sun; may the cows be sweet as honey for us. Svah, svaha. One recites the whole Savitri and all the honey verses, (and says): May I myself become all this. Bhuh, bhuvah, svah, svaha. At the end one sips, washes both hands and lies down behind the fire with the head to the east. In the morning one worships the sun, (saying): You are the one lotus of the directions; may I become the one lotus of humans. Then one goes back the way one came, sits down behind the fire and recites softly the line (of teachers).
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -653,7 +653,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 793, page image read
 पलाशानीति तमेतं नापुत्राय वान्तेवा-  
 सिने वा ब्रूयात् ॥ १२ ॥  
 
-EN (ours): And Satyakama Jabala told this same (rite) to his students and said: Even if one poured it on a dry stump, branches would grow and leaves would sprout. One should not tell this to anyone who is not a son or a student.
+EN (ours): And Satyakama Jabala told this same (rite) to his students and said: Even if one poured it on a dry stump, branches would grow and leaves would sprout. One should not tell this to anyone who is neither a son nor a student.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -943,7 +943,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 807, page image read
 त्युत्तिष्ठातो विश्वावसोऽन्यामिच्छ प्रपू-  
 र्व्यां सं जायां पत्या सहेति ॥ १९ ॥  
 
-EN (ours): Then, toward morning, he prepares the ghee by the rule for food cooked in the pot, and offers of the food cooked in the pot, portion by portion, (saying): Svaha to Agni. Svaha to Anumati. Svaha to the god Savitar, whose prompting is true. Having offered, he takes up (what is left) and eats. Having eaten, he gives (some) to the other (his wife). He washes both hands, fills a water vessel and sprinkles her with it three times, (saying): Rise up from here, Vishvavasu; seek another, a young woman; (leave) the wife together with her husband.
+EN (ours): Then, toward morning, he prepares the ghee by the rule for food cooked in the pot, and offers of the food cooked in the pot, portion by portion, (saying): Svaha to Agni. Svaha to Anumati. Svaha to the god Savitar, whose prompting is true. Having offered, he takes up (what is left) and eats. Having eaten, he gives (some) to the other (his wife). He washes both hands, fills a water vessel and sprinkles her with it three times, (saying): Rise up from here, Vishvavasu; seek another, a young woman; (unite) the wife with her husband.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -1020,7 +1020,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 810, page image read
 ग्निष्टत्स्विष्टकृद्विद्वान्स्विष्टं सुहुतं करोतु  
 नः स्वाहेति ॥ २४ ॥  
 
-EN (ours): When (the child) is born, he builds up the fire, takes (the child) on his lap, mixes curds and ghee in a goblet, and offers of the curds and ghee, portion by portion, (saying): In this (son) may I feed a thousand, growing in my own house. In his line may there be no break, with offspring and with animals. Svaha. The breaths that are in me I offer in you with the mind. Svaha. Whatever I have done too much in this rite, or whatever I have here done too little, may Agni, who knows, who makes the sacrifice good, make it well sacrificed and well offered for us. Svaha.
+EN (ours): When (the child) is born, he builds up the fire, takes (the child) on his lap, mixes curds and ghee in a goblet, and offers of the curds and ghee, portion by portion, (saying): In this (son) may I feed a thousand, growing in my own house. In his line may there be no break, with offspring and with animals. Svaha. The breaths that are in me I offer in you with the mind. Svaha. Whatever I have overdone in this rite, or have left short here, may Agni, who knows, who makes the sacrifice good, make it well sacrificed and well offered for us. Svaha.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
@@ -1075,7 +1075,7 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 812, page image read
 य एवंविदो ब्राह्मणस्य पुत्रो जायत  
 इति ॥ २८ ॥  
 
-EN (ours): Then he speaks over the child's mother: You are Ila, daughter of Mitra and Varuna. Heroine, you have borne a hero. Be a mother of heroes, you who have given us a hero (for a son). People indeed say of such a one: Ah, you have gone beyond your father! Ah, you have gone beyond your grandfather! Ah, he has reached the highest point, in prosperity, in glory, in the radiance of sacred learning, the one who is born as the son of a Brahmin who knows this.
+EN (ours): Then he speaks over the child's mother: You are Ila, daughter of Mitra and Varuna. Heroine, you have borne a hero. Be a mother of heroes, you who have given us a hero (for a son). People indeed say of such a one: Ah, you have gone beyond your father! Ah, you have gone beyond your grandfather! Ah, he has come to the topmost height, in prosperity, in glory, in the radiance of sacred learning, the one who is born as the son of a Brahmin who knows this.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  

@@ -329,7 +329,7 @@ Check: base: the 1925 Adyar print, printed p. 77, page image read twice independ
 शेमुषी दक्षिणा प्रोक्ता सा यस्याभीक्षणे मुखम् ।  
 दक्षिणाभिमुखः प्रोक्तः शिवोऽसौ ब्रह्मवादिभिः ॥ ३२ ॥  
 
-EN (ours): Insight is called dakshina. That Shiva, for the beholding of whom it is the way in (the face), is called by the speakers of Brahman the one who faces dakshina.
+EN (ours): Insight is called dakshina. It is the way in (the face) to beholding that Shiva, (and so) he is called by the speakers of Brahman the one who faces dakshina.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 77, page image read twice independently on 2026-12-24 (leaf n94; see README.md), the two reads agreeing on every letter. The print numbers this passage ३१; it is numbered 32 by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 304, page image read twice independently on 2026-12-24: agrees in words.

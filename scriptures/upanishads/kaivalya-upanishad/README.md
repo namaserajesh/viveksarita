@@ -108,7 +108,8 @@ Notes on single lines:
   पितामह, the Grandfather. यथा is "so that"; the witness has यया, "by which". In परात्परम् the word पर is "higher" and
   "high"; elsewhere it is "supreme" (16), "beyond" (3) and "final" (4).
 - **2:** योग is kept as "yoga". "(it)" is the knowledge of Brahman asked for in passage 1; the Sanskrit names no
-  object for अवैहि. अवैहि has one more prefix than the witness's अवेहि; the sense is the same.
+  object for अवैहि. अवैहि has one more prefix than the witness's अवेहि; the sense is the same. The commentary in the
+  Adyar print takes the compound as four means side by side: faith, devotion, meditation and yoga.
 - **3:** त्याग is "giving up", kept apart from संन्यास "renunciation" in passage 4. नाक is "heaven", the vault of the
   sky. The text does not say which cave गुहा is; passage 6 speaks of the lotus of the heart.
 - **4:** सत्त्व is "being", the inner nature. ब्रह्मलोकेषु is plural, so "the worlds of Brahman". परान्तकाल, "the time
@@ -119,11 +120,13 @@ Notes on single lines:
   supplied, so that the line is not heard as speaking of old age.
 - **6:** "(the sage)" is supplied from passage 7, and विचिन्त्य ("having thought of") is given as a plain verb. शिवम्
   is "Shiva", though the neuter form can also be the plain word "kindly, auspicious". ब्रह्मयोनिम् can be the source
-  of Brahma or the source that is Brahman.
+  of Brahma or the source that is Brahman. The commentary in the Adyar print takes the second sense in both places,
+  "auspicious" and "Brahman, the source"; the line keeps "Shiva" because 7 describes him.
 - **7:** उमासहाय is the one who has Uma as companion. चित् is "consciousness" and आनन्द "bliss". This passage closes
   the sentence begun in passage 5.
 - **8:** स is "he": it points to the Lord described in passage 7. कालोऽग्निः sets time and fire side by side without a
-  joining word; "(and)" is supplied. अक्षर is "the imperishable".
+  joining word; "(and)" is supplied. अक्षर is "the imperishable". The commentary in the Adyar print takes "he" as the
+  sage who has become Brahman; the English can carry either.
 - **10:** हेतु, "cause", is "means" here.
 - **11:** अरणि is one of the two sticks churned together to make fire; "(lower)" is supplied because the second is
   called उत्तरारणि, the upper one. प्रणव is "the syllable Om".
@@ -132,18 +135,21 @@ Notes on single lines:
   "that very one" and "it".
 - **13:** जीव is "living being". भोक्ता is "enjoyer" as in passage 18, though of pain it means the one who undergoes
   it.
-- **14:** स्वपति प्रबुद्धः sets "sleeps" and "awake" side by side with no joining word; "(and then is)" is supplied, one state after the other. योग is
-  "tie" here, the joining to past actions. The text does not say what the three cities (पुरत्रय) are; passages 12, 13
-  and 17 suggest waking, dream and deep sleep.
+- **14:** स्वपति प्रबुद्धः sets "sleeps" and "awake" side by side with no joining word; "(and dreams, or is)" is
+  supplied from the commentary in the Adyar print: from deep sleep the living being goes to dream, or, awake, to
+  waking. योग is "tie" here, the joining to past actions. The text does not say what the three cities (पुरत्रय) are;
+  passages 12, 13 and 17 suggest waking, dream and deep sleep. That commentary takes them as the three bodies, bounded
+  by those three states, and takes "from that" (ततः) as from the highest self.
 - **15:** ख is "space". ज्योतिः is "light", standing here in the place of fire among the five elements. विश्व is "the
   universe".
 - **16:** पर is "supreme" and परम "highest" in these lines.
 - **17:** प्रपञ्च is "display", the world spread out. प्रकाशते is properly "shines"; with प्रपञ्चम् as its object it
-  is taken as "lights up". बन्ध is in the plural here: "bonds".
+  is taken as "lights up". बन्ध is in the plural here: "bonds". The commentary in the Adyar print explains यत्प्रकाशते
+  the same way, as तत्प्रकाशकम्, "what lights it up".
 - **18:** The three abodes (धामन्) are not named here; passage 17 has just named waking, dream and deep sleep. सदाशिव
   is "always Shiva"; it is also a name of Shiva, Sadashiva.
 - **19:** अद्वय here and अद्वितीय in passage 23 are both "without a second".
-- **20:** शिवरूपम् can also be "of kindly form".
+- **20:** शिवरूपम् can also be "of kindly form". The commentary in the Adyar print takes it so, as "auspicious".
 - **21:** अचक्षुः is "without eyes", since the line is about parts of the body (hands, feet, ears). "That same one"
   carries स. विविक्त is "set apart" here and "lonely", of a place, in passage 5.
 - **22:** पुण्य is "merit" and पाप "evil". The last "(no)" is carried over from न जन्म. देहेन्द्रियबुद्धिः can also be
@@ -151,7 +157,8 @@ Notes on single lines:
 - **23:** The sentence runs on into passage 24, so the line ends with a comma. विदित्वा ("having known") is given as a
   plain verb. अम्बर is "space", as the fifth of the elements.
 - **24:** The first sentence completes passage 23. The Shatarudriya is the Vedic hymn to Rudra. अविमुक्त, "never
-  forsaken", is kept as a name; the text does not say here whether it is Shiva or his holy place. The print's
+  forsaken", is kept as a name; the text does not say here whether it is Shiva or his holy place. The commentary in
+  the Adyar print allows two senses, the holy place at Kashi or the linga of light between the brows. The print's
   भवत्वित्याश्रमी is followed: "(with the thought)" and "(this one)" are supplied, since भवतु, "let ... be", has no
   named subject. "(faults in)" is supplied before "what should and should not be done", and "(it)" is the
   Shatarudriya. संसार, the round of birth and death, is kept as "samsara". पद is "place". कैवल्य, "aloneness", is the
@@ -164,9 +171,10 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
   "supremely deathless".
 - 6: ब्रह्मयोनिम् may be the source of Brahma or the source that is Brahman; "the source of Brahma" chosen. शिवम् may
   be the plain adjective; "Shiva" chosen, since 7 describes him.
-- 14: स्वपति प्रबुद्धः puts "sleeps" beside "awake" with no joining word; read as two states, "sleeps (and then is) awake".
-  It could also be "wakened, sleeps". The last sentence (आधारम् ... यस्मिन्) has no main verb; "(It is)" is supplied,
-  though the words could also be accusatives left without a verb.
+- 14: स्वपति प्रबुद्धः puts "sleeps" beside "awake" with no joining word; read with the commentary in the Adyar print
+  as two outcomes after deep sleep, "sleeps (and dreams, or is) awake". It could also be "wakened, sleeps". The last
+  sentence (आधारम् ... यस्मिन्) has no main verb; "(It is)" is supplied, though the words could also be accusatives
+  left without a verb.
 - 17: प्रकाशते is "shines", but प्रपञ्चम् stands as if it were its object; taken as "lights up". It could also be read
   as "the display that shines".
 - 22: देहेन्द्रियबुद्धिः is read as body, senses and intellect; "the notion of body and senses" is also possible.
@@ -189,6 +197,10 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
   of sandhi only taken out) and 23 (the place of मम now shown). Looked at again on the page images: the base for 8,
   and the witness for 11, which prints पापं as the base does, and for 23. Notes added or corrected: 1, 2, 5, 12, 14,
   17, 21, 24, and in the terms कैवल्य, सर्व and सकल. Caution leads added: 5, 16 to 22, 24. No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  witness. English changed in 11 ("steady" had nothing behind it) and 14 (the living being dreams or is awake). Notes
+  changed at 2, 6, 8, 14, 17, 20 and 24. No Sanskrit letter and no status changed.
 
 ## Not yet done
 

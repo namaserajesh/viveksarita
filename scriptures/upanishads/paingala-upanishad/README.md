@@ -337,6 +337,8 @@ Places marked as uncertain:
   4.29, 4.30, 4.31. Caution leads added: 1.1, 2.11, 2.17, 4.6, 4.25, 4.26. Statuses changed: none; the counts stay 53
   and 21. The terms list and the sentences on words shared with other stored texts were brought up to date. No
   Sanskrit was changed.
+- **2026-12-27, English of one line.** "Hundreds of thousands of times" in 4.29, since शतसहस्राणि is plural. Changed
+  together with Atharvashiras 68 and Maha 6.83, which have the same words.
 
 ## Not yet done
 

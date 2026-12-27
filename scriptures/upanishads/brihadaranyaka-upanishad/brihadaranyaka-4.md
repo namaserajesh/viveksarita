@@ -254,7 +254,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 507 and 508, page im
 ल्क्य यो नो भगवन्नभयं वेदयसे नमस्ते-  
 ऽस्त्विमे विदेहा अयमहमस्मि ॥ ४ ॥  
 
-EN (ours): The eastern direction is its eastern breaths, the southern direction its southern breaths, the western direction its western breaths, the northern direction its northern breaths, the upper direction its upper breaths, the lower direction its lower breaths; all the directions are all its breaths. This self is not this, not this. It cannot be grasped, for it is not grasped; it cannot be broken, for it does not break; it is unattached, for it does not cling; it is unbound, it does not waver, it is not harmed. You have indeed reached fearlessness, Janaka, said Yajnavalkya. Janaka of Videha said: May fearlessness come to you, Yajnavalkya, to you, sir, who make fearlessness known to us. Homage to you. Here are the Videhas, and here am I.
+EN (ours): The eastern direction is its eastern breaths, the southern direction its southern breaths, the western direction its western breaths, the northern direction its northern breaths, the upper direction its upper breaths, the lower direction its lower breaths; all the directions are all its breaths. This self is not this, not this. It cannot be grasped, for it is not grasped; it cannot be broken, for it does not break; it is unattached, for it does not cling; it is unbound, it does not waver, it is not harmed. You have indeed reached fearlessness, Janaka, said Yajnavalkya. Janaka of Videha said: May fearlessness come to you, Yajnavalkya, to you, sir, who make fearlessness known to us. Homage to you. The Videhas are here (for you), and I am here too.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -269,7 +269,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 510, page image read 
 मप्रश्नमेव वव्रे तं हास्मै ददौ तं ह स-  
 म्राडेव पूर्वं पप्रच्छ ॥ १ ॥  
 
-EN (ours): Yajnavalkya went to Janaka of Videha. He thought: I will not speak. But (once), when Janaka of Videha and Yajnavalkya had talked together at an Agnihotra, Yajnavalkya had given him a boon. (Janaka) had chosen to ask whatever question he wished, and (Yajnavalkya) had granted him that. The king himself questioned him first.
+EN (ours): Yajnavalkya went to Janaka of Videha. He thought: I will not speak. But (once), when Janaka of Videha and Yajnavalkya had talked together about the Agnihotra, Yajnavalkya had given him a boon. (Janaka) had chosen to ask whatever question he wished, and (Yajnavalkya) had granted him that. The king himself questioned him first.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -455,7 +455,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 550 and 551, page im
 वति सोऽहं भगवते सहस्रं ददाम्यत  
 ऊर्ध्वं विमोक्षाय ब्रूहीति ॥ १४ ॥  
 
-EN (ours): (People) see its pleasure ground; no one sees it. They say: One should not wake it suddenly. For that (part of the body) to which it does not come back, healing is hard. Now others say: This is only its waking place, for whatever it sees when awake, it sees when asleep. (That is not so:) here this person is itself the light. (Janaka said:) I give you, sir, a thousand (cows). Beyond this, speak for (my) liberation.
+EN (ours): (People) see its pleasure ground; no one sees it. They say: One should not wake it suddenly. If there is (a part of the body) to which it does not come back, this (body) is hard to heal. Now others say: This is only its waking place, for whatever it sees when awake, it sees when asleep. (That is not so:) here this person is itself the light. (Janaka said:) I give you, sir, a thousand (cows). Beyond this, speak for (my) liberation.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -856,7 +856,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 603 and 604, page im
 गमयित्वान्यमाक्रममाक्रम्यात्मानमुपसं-  
 हरति ॥ ३ ॥  
 
-EN (ours): As a grass leech, having gone to the end of a blade of grass, steps onto another foothold and draws itself together, just so this self strikes down this body, sends it into ignorance, steps onto another foothold and draws itself together.
+EN (ours): As a grass leech, having gone to the end of a blade of grass, steps onto another foothold and draws itself together, just so this self strikes down this body, sends it into unconsciousness, steps onto another foothold and draws itself together.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -872,7 +872,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 608 and 609, page im
 प्राजापत्यं वा ब्राह्मं वान्येषां वा भूता-  
 नाम् ॥ ४ ॥  
 
-EN (ours): As a goldsmith takes a measure of gold and fashions another form, newer and more beautiful, just so this self strikes down this body, sends it into ignorance, and makes another form, newer and more beautiful: that of the ancestors, or of the gandharvas, or of the gods, or of Prajapati, or of Brahma, or of other beings.
+EN (ours): As a goldsmith takes a measure of gold and fashions another form, newer and more beautiful, just so this self strikes down this body, sends it into unconsciousness, and makes another form, newer and more beautiful: that of the ancestors, or of the gandharvas, or of the gods, or of Prajapati, or of Brahma, or of other beings.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -928,7 +928,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 615, page image read 
 सोऽहं भगवते सहस्रं ददामीति होवाच  
 जनको वैदेहः ॥ ७ ॥  
 
-EN (ours): On this there is this verse: When all the desires lodged in one's heart are let go, then the mortal becomes immortal and reaches Brahman here. As the slough of a snake might lie on an anthill, dead, cast off, just so this body lies. Now this bodiless, deathless breath is Brahman itself, brilliance itself. I give you, sir, a thousand (cows), said Janaka of Videha.
+EN (ours): On this there is this verse: When all the desires lodged in one's heart are let go, then the mortal becomes immortal and reaches Brahman here. As the cast skin of a snake might lie on an anthill, dead, thrown off, just so this body lies. Now this bodiless, deathless breath is Brahman itself, brilliance itself. I give you, sir, a thousand (cows), said Janaka of Videha.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
@@ -1128,7 +1128,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 640, page image read 
 पापमकरवमित्यतः कल्याणमकरवमित्यु-  
 भे उ हैवैष एते तरति नैनं कृताकृते तपतः ॥ २२ ॥  
 
-EN (ours): This is the great unborn self, the one made of understanding among the breaths. In the space within the heart it lies, the master of all, the Lord of all, the overlord of all. It does not become greater by a good deed, nor indeed smaller by a bad one. This is the lord of all, this is the overlord of beings, this is the guardian of beings. This is the causeway, the support that holds these worlds so that they do not break apart. This is what Brahmins seek to know by reciting the Veda, by sacrifice, by giving, by discipline, by fasting. Knowing this alone, one becomes a sage. Wanting this alone as their world, the wanderers go forth (from home). Knowing this, the people of old did not desire offspring: What shall we do with offspring, we who have this self, this world? Rising up from the longing for sons, from the longing for wealth and from the longing for worlds, they then lived by going for alms. For the longing for sons is itself the longing for wealth, and the longing for wealth is the longing for worlds: both of these are longings and nothing else. This self is not this, not this. It cannot be grasped, for it is not grasped; it cannot be broken, for it does not break; it is unattached, for it does not cling; it is unbound, it does not waver, it is not harmed. These two do not overcome the one (who knows this): For this I did evil, and: For this I did good. That one overcomes both of them; what was done and what was not done do not burn that one.
+EN (ours): This is the great unborn self, the one made of understanding among the breaths. In the space within the heart it lies, the master of all, the Lord of all, the overlord of all. It does not become greater by a good deed, nor indeed smaller by a bad one. This is the lord of all, this is the overlord of beings, this is the guardian of beings. This is the causeway, the support that holds these worlds so that they do not break apart. This is what Brahmins seek to know by reciting the Veda, by sacrifice, by giving, by discipline, by fasting. Knowing this alone, one becomes a sage. Wanting this alone as their world, the wanderers go forth (from home). Those who knew this in earlier times did not desire offspring: What would we do with offspring, we whose world is this self? Rising up from the longing for sons, from the longing for wealth and from the longing for worlds, they then lived by going for alms. For the longing for sons is itself the longing for wealth, and the longing for wealth is the longing for worlds: both of these are longings and nothing else. This self is not this, not this. It cannot be grasped, for it is not grasped; it cannot be broken, for it does not break; it is unattached, for it does not cling; it is unbound, it does not waver, it is not harmed. These two do not overcome the one (who knows this): For this I did evil, and: For this I did good. That one overcomes both of them; what was done and what was not done do not burn that one.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  

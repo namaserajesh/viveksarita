@@ -19,7 +19,7 @@ Check: base: the 1921 Adyar print, printed p. 444, page image read twice indepen
 आत्मेश्वरजीवोऽनात्मनां देहादीनामात्मत्वेनाभिमन्यते सोऽ-  
 भिमान आत्मनो बन्धः । तन्निवृत्तिर्मोक्षः ॥ २ ॥  
 
-EN (ours): The self, the Lord as living being, claims things that are not the self, the body and the rest, as the self. That claim is the self's bondage. Its ceasing is liberation.
+EN (ours): The self, (appearing as) the Lord and (as) the living being, claims things that are not the self, the body and the rest, as the self. That claim is the self's bondage. Its ceasing is liberation.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 444, page image read twice independently on 2026-12-23 (leaf n475; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 215, page image read twice independently on 2026-12-23: agrees in words.
@@ -175,7 +175,7 @@ Check: base: the 1921 Adyar print, printed p. 451, page image read twice indepen
 कालत्रयेऽपि पामराणां वास्तवी च सत्त्वबुद्धिर्लौकिकानामिदमित्यनिर्व-  
 चनीया वक्तुं न शक्यते ॥ १५ ॥  
 
-EN (ours): As for maya: without beginning, having an end, common to valid and invalid knowledge, not existent, not nonexistent, not both existent and nonexistent, itself something over and above, without change, empty of any other mark when it is examined: that is called maya. It is ignorance; though it is void and does not exist in any of the three times, to the untaught it is real, and worldly people have the thought that it exists. It cannot be defined as: It is this. It cannot be told.
+EN (ours): As for maya: without beginning, having an end, common to valid and invalid knowledge, not existent, not nonexistent, not both existent and nonexistent, itself something over and above, without change, empty of any mark other (than Brahman) when it is examined: that is called maya. It is ignorance; though it is void and does not exist in any of the three times, to the untaught it is real, and worldly people have the thought that it exists. It cannot be defined as: It is this. It cannot be told.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 451 and 452, page image read twice independently on 2026-12-23 (leaves n482 and n483; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: differs in words, reading सत्त्वबुद्धिर्लौकिकानामिदमित्थमित्यनिर्वचनीया for सत्त्वबुद्धिर्लौकिकानामिदमित्यनिर्वचनीया.
@@ -205,7 +205,7 @@ Check: base: the 1921 Adyar print, printed p. 453, page image read twice indepen
 नाहं कर्ता नैव भोक्ता प्रकृतेः साक्षिरूपकः ।  
 मत्सान्निध्यात् प्रवर्तन्ते देहाद्या अजडा इव ॥ १८ ॥  
 
-EN (ours): I am not the doer, and not the enjoyer either; my form is that of the witness of primal nature. Through my nearness the body and the rest act, as if they were not lifeless.
+EN (ours): I am not the doer, and not the enjoyer either; my form is that of the witness of primal nature. Through my nearness the body and the rest act, as if they were not inert.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 453, page image read twice independently on 2026-12-23 (leaf n484; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: agrees in words.

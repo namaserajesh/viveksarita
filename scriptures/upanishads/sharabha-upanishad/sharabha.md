@@ -27,7 +27,7 @@ Check: base: the 1925 Adyar print, printed p. 166, page image read twice indepen
 बहूनि पुण्यानि कृतानि येन तेनैव लभ्यः परमेश्वरोऽसौ ।  
 यस्याङ्गजोऽहं हरिरिन्द्रमुख्या मोहान्न जानन्ति सुरेन्द्रमुख्याः ॥ ३ ॥  
 
-EN (ours): Only by one who has done many deeds of merit can he be reached, that highest Lord, from whose body I was born, (and) Hari, (and) those led by Indra. Out of delusion those led by the lords of the gods do not know him.
+EN (ours): Only by one who has done many deeds of merit can he be reached, that highest Lord, from whose body I was born, (and) Hari, (and) those led by Indra. Out of delusion those led by the lord of the gods do not know him.
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 167, page image read twice independently on 2026-12-24 (leaf n182; see README.md), the two reads agreeing on every letter. The print has कृताति, a slip of type; कृतानि is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: agrees in words.
@@ -281,7 +281,7 @@ Check: base: the 1925 Adyar print, printed p. 171, page image read twice indepen
 चतुर्भिश्च चतुर्भिश्च द्वाभ्यां पञ्चभिरेव च ।  
 हूयते च पुनर्द्वाभ्यां स मे विष्णुः प्रसीदतु ॥ २८ ॥  
 
-EN (ours): With four and with four, with two and also with five, and again with two, an offering is made: may that Vishnu be gracious to me.
+EN (ours): With four and with four, with two and also with five, and again with two, an offering is made (in him, the sacrifice): may that Vishnu be gracious to me.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 171, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: agrees in words.

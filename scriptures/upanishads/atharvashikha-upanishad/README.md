@@ -175,8 +175,9 @@ Notes on single lines:
 - **2.2:** विष्णु is explained from संविशन्ति, "enter into". "It" is the syllable Om, not said in the Sanskrit; so in
   2.3 to 2.5.
 - **2.3:** ब्रह्म is explained from बृंहयति, "makes grow great".
-- **2.4:** प्रकाश, "light", is explained from प्रकाशयति. The endings can also mean "from all the places within"; the
-  commentary takes ध्येयेभ्यः as "distinct from" the things lit.
+- **2.4:** प्रकाश, "light", is explained from प्रकाशयति. The endings are taken with the commentary as "from": like a
+  lamp, the syllable is distinct (विविक्त) from the things within that it lights, and "(standing apart)" and "(to
+  them)" are supplied from it. By the bare endings it could also be "gives light to all the places within".
 - **2.5:** सदोमित्यन्तः is divided सदा ओम् इति अन्तः. प्रतीयां दिशम् is an odd form, taken as "the direction that it
   faces"; the other print has प्रतीयाद्दिशं, which would give "one should know it to be like lightning; having broken
   through the direction". व्यापी is "the pervader". The commentary explains the direction as the covering called maya,
@@ -192,10 +193,13 @@ Notes on single lines:
   the mind and the mind in the end of the resonance.
 - **3.4:** The passage is loosely joined, and the line follows the commentary. ध्रुवम्, "the constant one", is the
   object of स्तब्ध्वा, "having held still", and the space is that of one's own heart. चतुःसप्तत्या is added to the
-  hundred. ओंकारो वेद is "one who knows the syllable Om", who gains that fruit; पर ईशः is "the highest Lord", and वा
-  is not carried. न is taken with the one who meditates (ध्याता); the commentary takes it with the senses and
-  elements, which are not the cause, and ध्याता as the highest Lord. शिवंकर is "the maker of what is gracious", with a
-  play on the name Shiva.
+  hundred. अधिकं क्षणमेकम् is "for one moment (or) longer": the commentary has a longer moment, one moment or half a
+  moment. ओंकारगतिः is nominative, so it is no object of "gains"; "(becomes known)" is supplied from the commentary.
+  The other print has the accusative, which makes the way a second thing gained. ओंकारो वेद is "one who knows the
+  syllable Om", who gains that fruit; पर ईशः is "the highest Lord", and वा is not carried; the commentary reads that
+  one who knows the syllable Om is the highest Lord, or Shiva alone, the one to be meditated on. न is taken with the
+  one who meditates (ध्याता); the commentary takes it with the senses and elements, which are not the cause, and
+  ध्याता as the highest Lord. शिवंकर is "the maker of what is gracious", with a play on the name Shiva.
 - **3.5:** द्विज, "twice-born", is one of the three classes given the rite of initiation. "Dwelling in the womb"
   stands for being born again. मुच्यते is "is freed", विमुच्यते "is fully freed"; the commentary takes the two as
   freedom while living and freedom at the fall of the body.
@@ -220,6 +224,10 @@ Places marked as uncertain:
   commentary printed with the base text. English changed in 1.2, 1.9, 2.1, 2.5, 3.2, 3.4 and 3.5, for the most part
   after the commentary printed with the text: the number in 3.4 is a hundred and seventy-four rites, and वेद there is
   "knows", not a command.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 2.4 (the syllable stands apart from the places it lights) and 3.4 (the way of the
+  syllable Om becomes known). No Sanskrit letter and no status changed.
 
 ## Not yet done
 

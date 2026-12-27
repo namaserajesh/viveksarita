@@ -75,7 +75,7 @@ Check: base: the 1921 Adyar print, printed p. 170, page image read twice indepen
 नयति हृदयेऽभ्यन्तराऽग्निः अग्निस्थाने पित्तं पित्तस्थाने वायुः  
 वायुस्थाने हृदयं प्राजापत्य ऋतुकाले संप्रयोगतः ॥ ७ ॥  
 
-EN (ours): White, red, black, smoky, yellow, tawny and pale: these are the seven bodily elements. Why? When objects that are things arise for Devadatta, (it is) because they have the quality of juice, one for another. Juice is of six kinds. From juice comes blood, from blood flesh, from flesh fat, from fat bones, from bones marrow, from marrow semen. From the joining of semen and blood the embryo comes about. It brings (them) to a settled order in the heart. In the heart is the inner fire, in the place of the fire is bile, in the place of the bile is air, in the place of the air is the heart. (This comes about) through union in the fertile season, which is Prajapati's.
+EN (ours): White, red, black, smoky, yellow, tawny and pale: these are the seven bodily elements. Why? When (longings) for things arise for Devadatta, (it is) because they have the quality of juice, one for another. Juice is of six kinds. From juice comes blood, from blood flesh, from flesh fat, from fat bones, from bones marrow, from marrow semen. From the joining of semen and blood the embryo comes about. It takes a settled place in the heart. In the heart is the inner fire, in the place of the fire is bile, in the place of the bile is air, in the place of the air is the heart. (This comes about) through union in the fertile season, which is Prajapati's.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 170 and 171, page image read twice independently on 2026-12-23 (leaves n203 and n204; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 134 and 135, page image read twice independently on 2026-12-23: differs in words, reading पाण्डर इति सप्तधातुकमिति for पाण्डरः सप्त धातव इति; द्रव्यादिविषया for द्रव्यविषया; परस्परं सौम्यगुणत्वात् for परस्पररसोगुणत्वात्; मेदसः स्नायवः स्नायुभ्योऽस्थीनि for मेदसोऽस्थीनि; मज्जातः for मज्जायाः; शुक्रं for शुक्लं; शुक्रशोणितसंयोगादावर्तते for शुक्लशोणितसंयोगादावर्तते; हृदयेन्तराग्निः for हृदयेऽभ्यन्तराऽग्निः; वायुतो for वायुस्थाने; प्राजापत्यात्क्रमात् ऋतुकाले for प्राजापत्य ऋतुकाले; संप्रयोगादेकरात्रोषितं for संप्रयोगतः एकरात्रोषितं.
@@ -102,7 +102,7 @@ Check: base: the 1921 Adyar print, printed p. 172, page image read twice indepen
 अन्योन्यवायुपरिपीडितानां शुक्लद्वैधे स्त्रियो योन्यां युग्माः  
 प्रजायन्ते ॥ ९ ॥  
 
-EN (ours): From an excess of the father's seed a man comes to be. From an excess of the mother's seed women come to be. From the equal measure of the seed of both, one who is neither man nor woman comes to be. From one whose mind is troubled come the blind, the lame, the hunchbacked and the dwarfed. When the semen of those pressed by each other's air is split in two, twins are born in the womb (of) the woman.
+EN (ours): From an excess of the father's seed a man comes to be. From an excess of the mother's seed women come to be. From the equal measure of the seed of both, one who is neither man nor woman comes to be. From (parents) whose minds are troubled come the blind, the lame, the hunchbacked and the dwarfed. When the semen of those pressed by each other's air is split in two, twins are born in the womb (of) the woman.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 173, page image read twice independently on 2026-12-23 (leaf n206; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 134 and 135, page image read twice independently on 2026-12-23: differs in words, reading पितू रेतोऽतिरेकात्पुरुषो for पितुः रेतोऽतिरिक्तात् पुरुषो; मातू रेतोऽतिरेकात्स्त्री उभयोर्बीजतुल्यत्वान्नपुंसको for भवति मातुः रेतोऽतिरिक्तात् स्त्रियो भवन्ति उभयोः बीजतुल्यत्वात् नपुंसको; अन्योन्यवायुपरिपीडितशुक्रद्वैविध्यात्तनु स्यात्ततो for अन्योन्यवायुपरिपीडितानां शुक्लद्वैधे स्त्रियो योन्यां.
@@ -113,7 +113,7 @@ Check: base: the 1921 Adyar print, printed p. 173, page image read twice indepen
 ध्यानादक्षरमोङ्कारं चिन्तयति । तदेतदेकाक्षरं ज्ञात्वा अष्टौ प्रकृतयः  
 षोडश विकाराः शरीरे ॥ १० ॥  
 
-EN (ours): Able as one made of five, its juice kindled by the fire made of five, from right knowledge, from meditation, it reflects on the syllable Om. When this one syllable is known, (there are) eight natures and sixteen modifications in the body.
+EN (ours): Able through (the breath) made of five, its juice kindled by the fire made of five, from right knowledge, from meditation, it reflects on the syllable Om. Having known this one syllable, (it sees) the eight natures and sixteen modifications in the body.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 173, page image read twice independently on 2026-12-23 (leaf n206; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 134 and 135, page image read twice independently on 2026-12-23: differs in words, reading पञ्चात्मकः समर्थः for पञ्चात्मकसमर्थः; पञ्चात्मिका चेतसा बुद्धिर्गन्धरसादिज्ञानाक्षराक्षरमोंकारं for पञ्चात्मकतेजसेद्धरसश्च सम्यज्ज्ञानात् ध्यानादक्षरमोङ्कारं; चिन्तयतीति for चिन्तयति.
@@ -124,7 +124,7 @@ Check: base: the 1921 Adyar print, printed p. 173, page image read twice indepen
 पूर्वजातिं स्मरति । कृताकृतं कर्म विभाति । शुभाशुभं कर्म  
 विन्दति ॥ ११ ॥  
 
-EN (ours): (That is the body) of that same embodied one. Then, in the ninth month, it becomes complete with all its marks. It remembers its former birth. Its deeds, done and not done, shine out. It finds its good and evil deeds.
+EN (ours): Then, in the ninth month, (the body) of that same embodied one becomes complete with all its marks. (The living being) remembers its former birth. Its deeds, done and not done, shine out. It finds its good and evil deeds.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 174, page image read twice independently on 2026-12-23 (leaf n207; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 134 and 135, page image read twice independently on 2026-12-23: differs in words: it reads तस्यैव देहिनः अथ मात्राशितपीतनाडीसूत्रगतेन प्राण आप्यायते अथ for तस्यैवदेहिनोऽथ; it reads मासि सर्वलक्षणज्ञानकरणसंपूर्णो for मासे सर्वलक्षणसम्पूर्णो; it lacks कृताकृतं कर्म विभाति between स्मरति and शुभाशुभं; it adds च between शुभाशुभं and कर्म.
@@ -154,7 +154,7 @@ Check: base: the 1921 Adyar print, printed p. 175, page image read twice indepen
 यदि योन्यां प्रमुञ्चामि साङ्ख्यं योगं समाश्रये ।  
 अशुभक्षयकर्तारं फलमुक्तिप्रदायिनम् ॥ १४ ॥  
 
-EN (ours): If I get free of the womb, I take refuge in Sankhya and Yoga, the ender of evil, the giver of liberation as the fruit.
+EN (ours): If I get free of the womb, I take refuge in the yoga of Sankhya, the ender of evil, the giver of liberation as the fruit.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 175, page image read twice independently on 2026-12-23 (leaf n208; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 135, page image read twice independently on 2026-12-23: differs in words: it reads योन्याः प्रमुच्येऽहं for योन्यां प्रमुञ्चामि; it reads तत्सांख्यं योगमभ्यसे for साङ्ख्यं योगं समाश्रये; it reads फलमुक्तिप्रदायकम् for फलमुक्तिप्रदायिनम्; it sets this verse after the one that is 16 here.
@@ -219,7 +219,7 @@ Check: base: the 1921 Adyar print, printed p. 177, page image read twice indepen
 मुखमन्तर्वेदिः षोडश पार्श्वदन्तपटलान्यष्टोत्तरमर्मशतमशीतिसन्धिशतं  
 नवस्नायुशतमष्टसहस्ररोमकोट्यः ॥ २० ॥  
 
-EN (ours): Of these there are three places: in the heart the southern fire, in the belly the householder's fire, the mouth the offering fire. With the intellect set as wife for the sacrificer, consecration (is) contentment, the organs of knowledge the vessels of the sacrifice, the head the potsherd, the hair of the head the sacred grass, the mouth the space within the altar. (There are) sixteen side rows of teeth, a hundred and eight vital points, a hundred and eighty joints, nine hundred sinews, and eight thousand times ten million hairs of the body.
+EN (ours): Of these there are three places: in the heart the southern fire, in the belly the householder's fire, the mouth the offering fire. With the intellect set as wife for the sacrificer, consecration (is) contentment, the organs of knowledge the vessels of the sacrifice, the head the potsherd, the hair of the head the sacred grass, the mouth the space within the altar. (There are) sixteen side rows of teeth, a hundred and eight vital points, a hundred and eighty joints, a hundred and nine sinews, and eight thousand times ten million hairs of the body.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 178, page image read twice independently on 2026-12-23 (leaf n211; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 135, page image read twice independently on 2026-12-23: differs in words: it reads त्रीणि for तत्र त्रीणि; it reads मुखे आहवनीय उदरे गार्हपत्यो हृदि दक्षिणाग्निः for हृदये दक्षिणाग्निः उदरे गार्हपत्यं मुखमाहवनीयम्; it reads आत्मा यजमानो मनो ब्रह्मा लोभादयः पशवो धृतिर्दीक्षा for यजमानाय बुद्धिं पत्नीं निधाय दीक्षा; it reads संतोषश्च for सन्तोषं; it adds हवींषि कर्मेन्द्रियाणि after यज्ञपात्राणि; it adds चतुष्कपालं शिरः after मुखमन्तर्वेदिः; it reads पार्श्वदन्तपटलानि सप्तोत्तरं मर्मशतं साशीतिकं संधिशतं for पार्श्वदन्तपटलान्यष्टोत्तरमर्मशतमशीतिसन्धिशतं; it reads सनवकं स्नायुशतं सप्त शिराशतानि पञ्च मज्जाशतानि अस्थीनि च ह वै त्रीणि शतानि षष्टीः सार्धचतस्रो रोमाणि कोट्यो for नवस्नायुशतमष्टसहस्ररोमकोट्यः.
@@ -230,7 +230,7 @@ Check: base: the 1921 Adyar print, printed p. 178, page image read twice indepen
 शुक्लं कुडुपं मेदः प्रस्थौ द्वावेव हि तन्मूत्रपुरीषयोः अहरहः  
 पानपरिमाणम् ॥ २१ ॥  
 
-EN (ours): The heart is eight palas, the tongue twelve palas, bile one prastha, phlegm one adhaka, semen one kudupa, fat two prasthas exactly. That of urine and feces is, day by day, the measure of what is drunk.
+EN (ours): The heart is eight palas, the tongue twelve palas, bile one prastha, phlegm one adhaka, semen one kudupa, fat two prasthas. That of urine and feces is just two; (so is), day by day, the measure of what is drunk.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 179, page image read twice independently on 2026-12-23 (leaf n212; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 135, page image read twice independently on 2026-12-23: differs in words, reading हृदयं पलान्यष्टौ for हृदयपलान्यष्टौ; पित्तप्रस्थं for पित्तं प्रस्थं; शुक्रकुडवं for शुक्लं कुडुपं; द्वावनियतं मूत्रपुरीषमाहारपरिमाणात् for द्वावेव हि तन्मूत्रपुरीषयोः अहरहः पानपरिमाणम्.

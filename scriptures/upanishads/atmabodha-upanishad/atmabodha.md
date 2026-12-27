@@ -29,7 +29,7 @@ Check: base: the 1921 Adyar print, printed p. 99, page image read twice independ
 ब्रह्मण्यो देवकीपुत्रो ब्रह्मण्यो मधुसूदनः ।  
 ब्रह्मण्यः पुण्डरीकाक्षो ब्रह्मण्यो विष्णुरच्युतः ॥ ३ ॥  
 
-EN (ours): Devoted to Brahman is the son of Devaki; devoted to Brahman is Madhusudana; devoted to Brahman is the lotus-eyed one; devoted to Brahman is Vishnu, the unfailing.
+EN (ours): Devoted to Brahmins is the son of Devaki; devoted to Brahmins is Madhusudana; devoted to Brahmins is the lotus-eyed one; devoted to Brahmins is Vishnu, the unfailing.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 99, page image read twice independently on 2026-12-23 (leaf n132; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 260, page image read twice independently on 2026-12-23: agrees in words.
@@ -80,7 +80,7 @@ Check: base: the 1921 Adyar print, printed p. 100, page image read twice indepen
 लोकेऽभ्यर्हितं तस्मिन् मा देही स्वमानमृते लोके अक्षते अच्युते  
 लोके अक्षते अमृतत्वं च गच्छन्त्यों नमः ॥ ८ ॥  
 
-EN (ours): Where the light is unceasing, in the world where it is honored, there give me my own honor, in the true world, unharmed, unfailing, in the world unharmed; and they go to the deathless state. Om, homage.
+EN (ours): Where the light is unceasing, in the world where it is honored, there give me my own honor, in the true world, unharmed, unfailing, in the world unharmed; and (those who meditate so) go to the deathless state. Om, homage.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 100, page image read twice independently on 2026-12-23 (leaf n133; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 260, page image read twice independently on 2026-12-23: differs in words, reading तस्मिन्मां देहि for तस्मिन् मा देही; गच्छत्यों for गच्छन्त्यों.
@@ -90,7 +90,7 @@ Check: base: the 1921 Adyar print, printed p. 100, page image read twice indepen
 प्रगलितनिजमायोऽहं निस्तुलदृशिरूपवस्तुमात्रोऽहम् ।  
 अस्तमिताहंतोऽहं प्रगलितजगदीशजीवभेदोऽहम् ॥ १ ॥  
 
-EN (ours): I am the one whose own maya has melted away; I am only the real thing, whose form is seeing without compare. I am the one whose I-ness has set; I am the one for whom the divisions of universe, lord and living being have melted away.
+EN (ours): I am the one whose own maya has melted away; I am only the real thing, whose form is seeing without compare. I am the one whose I-ness has set; I am the one for whom the divisions between universe, lord and living being have melted away.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 101, page image read twice independently on 2026-12-23 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 260, page image read twice independently on 2026-12-23: agrees in words.
@@ -170,7 +170,7 @@ Check: base: the 1921 Adyar print, printed p. 102, page image read twice indepen
 शुद्धोऽहमद्वयोऽहं संततभातोऽहमादिशून्योऽहम् ।  
 शमितान्तत्रितयोऽहं बुद्धो मुक्तोऽहमद्भुतात्माऽहम् ॥ ९ ॥  
 
-EN (ours): I am pure, I am nondual; I shine without a break, I have no beginning. I am the one in whom the three limits are stilled; I am awakened, I am free, I am a self of wonder.
+EN (ours): I am pure, I am nondual; I shine without a break, I have no beginning. I am the one in whom the three limits (of place, time and thing) are stilled; I am awakened, I am free, I am a self of wonder.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 102, page image read twice independently on 2026-12-23 (leaf n135; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: differs in words, reading संततभावोऽहमादिशून्योऽहम् for संततभातोऽहमादिशून्योऽहम्; बद्धो for बुद्धो.

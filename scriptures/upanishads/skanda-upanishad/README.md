@@ -98,7 +98,7 @@ is "Achyuta, Hari, Keshava, Nrisimha, Narayana; Mahadeva, Shankara; Virinchi". W
 Notes on single lines:
 
 - **1:** अच्युत, "the unfallen", is a name of Vishnu, and महादेव, "great god", a name of Shiva; both are kept as
-  names. The speaker is not named in the numbered passages.
+  names. The speaker is not named in the numbered passages; the commentary in the Adyar print names Skanda.
 - **2:** अन्तःकरण, "the inner organ", is the mind and its powers taken together. संविद् is "awareness". हरि is a name
   of Vishnu.
 - **3:** जड is "inert", without consciousness. "(from it)", that is, from awareness, is supplied.
@@ -117,7 +117,9 @@ Notes on single lines:
   "liberation" is kept for मोक्ष.
 - **13:** नृसिंह is the man-lion form of Vishnu; विरिञ्चि is Brahma and शंकर is Shiva. चिरायुष्योन्नमः is divided as
   चिरायुष्य, ओम्, नमः. विजानते is taken as "(people) know". इति, which closes the greeting, is carried by the full
-  stop.
+  stop. आत्मक at the end of a compound is "whose nature is". श्रीपरमधाम्ने is taken with the commentary in the Adyar
+  print as "to the one whose abode is glorious and highest", the one god in the three forms. That commentary supplies
+  "sages" (मुनयः) as those who know.
 - **14:** चक्षुस् is "eye"; it can also be "sight". पद is "place"; it can also be "step".
 - **15:** विप्र is "the inspired", the old sense that suits the singing; the word later means a Brahmin. निर्वाण is
   kept as "nirvana".
@@ -131,7 +133,8 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
   match the second half.
 - 9: यथा ... तथा joins seeing no gap to the wish for well-being; the wish is read as following from that seeing.
   स्वस्तिः is unusual in form.
-- 10: one न is taken with both halves, "no gap" and "no differences".
+- 10: one न is taken with both halves, "no gap" and "no differences". The commentary in the Adyar print joins this
+  line to the wish in 9: as inner differences would not be, so between Shiva and Keshava.
 - 13: चिरायुष्योन्नम इति is divided as चिरायुष्य, ओम्, नमः. विजानते may be "they know" or "for the one who knows"; the
   first is chosen, with "(people)" supplied. निजम् is read as "their own".
 - 14: दिवीव चक्षुराततम् may be an eye stretched out in the sky or sight reaching across it; the first is chosen.
@@ -151,6 +154,10 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
   added and two words that do not stand in this text taken out. Caution leads added: 1 (and 4 to 5), 10, 11, 15. No Sanskrit was changed.
 - **2026-12-24, one closing, one English.** 15: इत्युपनिषत् is now "This is the Upanishad.", as in the other short
   Upanishads; it was "So (ends) the Upanishad." No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  witness. English changed in 13 ("the one of the glorious highest abode", and "nature" for "self" twice). Notes
+  changed at 1, 10 and 13. No Sanskrit letter and no status changed.
 
 ## Not yet done
 

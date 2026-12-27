@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Fixed
+- 24 unreleased Upanishads (GitHub issue #229, batches 5, 12, 13, 14 and 15): an outside reader's points on the
+  Brihadaranyaka, the ten short Upanishads around the Kaivalya, and the thirteen Shaiva Upanishads were checked one by
+  one against the Sanskrit and the printed commentaries. About one in four held in whole or in part; the English lines
+  and notes that changed are listed in each text's Corrections log. No Sanskrit letter and no status changed. Maha
+  6.83, Paingala 4.29 and Shvetashvatara 4.8 changed with the lines that share their words.
 - Small corrections to unreleased Upanishads, 2026-12-27; no Sanskrit changes. The English of Shvetashvatara 3.20 gives
   "free of desire" to the self that is seen, as the grammar has it, and no longer to the one who sees. A Check line of
   the Brihadaranyaka names the leaf between two others. Seven British spellings became US spellings in the Chandogya,

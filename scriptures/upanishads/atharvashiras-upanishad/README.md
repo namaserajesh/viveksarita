@@ -295,8 +295,9 @@ Notes on single lines:
 - **68:** पशु is "bound creature" (literally an animal) and पाश "bond". The opening words are placed here as the print
   sets them; the commentary joins them, as we do, to the one who studies. The list has the wording used in all the
   Shaiva Upanishads, close to Paingala 4.29 and Maha 6.83. रूपे रूपे, "in form after form", may mean in each birth.
-  "ten before and ten after" are generations. गाणापत्य is "lordship over the hosts", the rank of Ganapati. The name
-  अथर्वशिरः is printed twice; the second may only mark the close.
+  "ten before and ten after" are generations. शतसहस्राणि, of the histories, the Puranas and the Rudra hymns, is
+  plural, "hundreds of thousands"; शतसहस्रम्, of the Gayatri, is singular. गाणापत्य is "lordship over the hosts", the
+  rank of Ganapati. The name अथर्वशिरः is printed twice; the second may only mark the close.
 - **69:** Close to Atharvaveda 7.87.1 and in thought to Shvetashvatara 2.17, whose "homage" is used for नमः here,
   since नमो अस्तु is "let there be homage".
 - **70:** The first part is close to two verses of Atharvaveda 10.2, 26 and 27, and our print's letters differ from
@@ -337,6 +338,10 @@ Places marked as uncertain:
 - **2026-12-27, fresh review.** A reviewer who had not worked on the text read every passage, the statuses and the
   commentary printed with the base text. English changed in 4, 6, 45, 49, 51, 61, 65 and 70 after the commentary
   printed with the text; three Check lines (2, 57, 64) no longer count differences of spelling.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 68: "hundreds of thousands of times", since the Sanskrit is plural. No Sanskrit letter
+  and no status changed.
 
 ## Not yet done
 

@@ -119,32 +119,38 @@ Notes on single lines:
 - **1:** त्वक्षरेतोऽसि is read as तु अक्षरे अतः असि, "indeed in the syllable, and so", the print setting no avagraha;
   one manuscript has अत्रास्ति, "is here". न एकः is read as नः एकः, "our one", because "not one" would have joined
   into नैकः; "(lord)" is supplied. One manuscript has स एकः, "that one". सुषुम्ना is the central channel of the yogic
-  body, and पर्जन्य the god of rain; both are kept as names. अक्षर means both "syllable" and "imperishable".
+  body, and पर्जन्य the god of rain; both are kept as names. अक्षर means both "syllable" and "imperishable". The
+  commentary takes Soma as the highest Lord together with Uma, and "here" as the thousand-petaled lotus to which the
+  Sushumna leads.
 - **2:** पदवीः is taken in its Vedic sense, one who leads along the track: "guide". जातवेदस्, a name of the fire god,
   is a direct address here. अजातम् is neuter and has no verb; it is read as a further name of the one addressed.
 - **3:** "(You are)" and "(are)" are supplied. योनिपरासु is obscure and is read as "in the highest wombs"; two
   manuscripts read these words differently. गर्भे is "in the embryo", though it can also be "in the womb". विशिख is
-  "without a topknot"; the same word can name an arrow, which would suit the bow here and the arrow in 4.
+  "with an arrow (in hand)", as the commentary explains it (करधृतविशिखः), which suits the bow here and the arrow in 4;
+  the word can also mean "without a topknot". The commentary takes the obscure words before it as one compound:
+  Vishnu, who holds in his womb the origin and the womb of all, and in whom the one youth is born.
 - **4:** हिरण्यगर्भ, "golden embryo", is kept as a name. तार्क्ष्य is a sky bird or horse of the Veda, later a name of
   Garuda; अरिष्टनेमि, "whose wheel rim is unharmed", is a name found beside it. "(your)" is supplied.
 - **5:** स्वाहा, स्वधा and वषट् are the calls made with offerings to gods and ancestors. The bearer of the thunderbolt
-  is Indra. गुहया निरुग्नः, "broken down by the cave", is obscure as printed; three manuscripts have निमग्नः, "sunk",
-  which would give "sunk in the cave", that is, hidden there.
+  is Indra. गुहया निरुग्नः is read with the commentary as "unbroken in the cave" (गुहायां ... निरुद्विग्नः,
+  "untroubled"): the god dwells within creatures and is not troubled by what they do; three manuscripts have निमग्नः,
+  "sunk", which would give "sunk in the cave", that is, hidden there.
 - **6:** रहस् is "the secret place"; it can also mean solitude. क्रम, "sequence" here and in 9, is the order in which
   things follow each other. परमाक्षरम् can also be "the highest imperishable".
 - **7:** "(your)" and "(you are)" are supplied. वसु is singular both times and is repeated in the Sanskrit; the Vasus
   are a group of gods. दैत्य, a class of foes of the gods, is kept as a name, because "demon" stands for असुर in this
   library.
-- **8:** The grammar is loose. अन्ये is plural ("others") while the verb is singular; two manuscripts have अन्यः,
-  "another". अन्ये could also be a loose locative with चक्रे, "on another wheel", as विश्वे is "in all" in 2.
+- **8:** The grammar is loose. अन्ये is taken with the commentary as a loose locative, "elsewhere", as विश्वे is "in
+  all" in 2; as a plural, "others", it would not fit the singular verb. Two manuscripts have अन्यः, "another".
   निरुन्ध्यः is read as "holding back". रश्मिमिमम्, "this ray", is an object with no verb, so "(he holds)" is
   supplied. सुनाभि is "of the fair navel"; नाभि is also the hub of a wheel, which fits the car.
 - **9:** प्रोता and ओता are the two directions of weaving, lengthwise and across; they are feminine, agreeing with
   विचितिः, "the sorting out". गर्भ is "embryo" in 3 and 12, but it can also name the womb, and विगर्भ is "without a
   womb" in that sense: one who was not born from a womb.
-- **10:** The first half is loosely joined. सामैश्चिदन्तः is read as सामैः चिदन्तः, with चित् as "consciousness" and
-  "(known)" supplied; चित् can also be the particle "even". बाहुम्, "arm", stands beside यम्, "whom", as the object of
-  praise. अध्वर is "ceremony" and क्रतु "rite", kept apart from यज्ञ "sacrifice".
+- **10:** The first half is loosely joined. सामैश्चिदन्तः is read with the commentary as सामैः चित् अन्तः, with चित्
+  as the particle "even"; "(cannot be known)" is supplied from it. चित् could also be "consciousness". बाहुम्, "arm",
+  stands beside यम्, "whom", as the object of praise. अध्वर is "ceremony" and क्रतु "rite", kept apart from यज्ञ
+  "sacrifice".
 - **11:** धाता is "the maker", as in 6. अर्यम is read as the god Aryaman; four manuscripts have वत्सरोऽग्निर्यम एव,
   "the year, Agni, Yama indeed".
 - **12:** सविता, the sun as the one who impels, is "Savitar", so as to stay apart from the feminine सावित्री, and
@@ -162,14 +168,14 @@ Places marked as uncertain:
 - 2: अजातमग्रे is neuter among masculine words and has no verb; read as "the unborn in the beginning", another name of
   the one addressed. पदवीः is read as "guide".
 - 3: विश्वभूत्योनिपरासु गर्भे cannot be construed with confidence; "who have become all, in the highest wombs, in the
-  embryo" chosen. विशिखः may be "without a topknot" or "arrow".
-- 5: गुहया निरुग्नः, "broken down by the cave", translates what stands, but the sense is doubtful; the variant निमग्नः
-  would give "sunk in the cave".
-- 8: अन्ये is plural with the singular verb अभ्यतिष्ठेत, निरुन्ध्यः is irregular, and रश्मिमिमम् has no verb. The line
-  supplies "(and)" and "(he holds)". अन्ये as a loose locative, "on another wheel", is possible.
+  embryo" chosen. विशिखः is read with the commentary as "with an arrow (in hand)"; "without a topknot" is possible.
+- 5: गुहया is an instrumental, taken with the commentary as "in the cave", and निरुग्नः as "not broken"; the variant
+  निमग्नः would give "sunk in the cave".
+- 8: अन्ये is read with the commentary as a loose locative, "elsewhere", निरुन्ध्यः is irregular, and रश्मिमिमम् has
+  no verb. The line supplies "(and)" and "(he holds)".
 - 9: विचितिः क्रमाणाम् is read as "the sorting out of the sequences"; विगर्भः as "without a womb".
-- 10: सामैश्चिदन्तः may be "whose end is consciousness" or, with चित् as a particle, "even the end, with Samans"; the
-  first chosen. The accusatives बाहुं हिरण्मयम् are taken with यम्.
+- 10: सामैश्चिदन्तः is read with the commentary, चित् as the particle "even"; "whose end is consciousness" is
+  possible. The accusatives बाहुं हिरण्मयम् are taken with यम्.
 - 12: उद्भवगर्भः is masculine and is taken with "you", since जगत् is neuter.
 
 ## Corrections log
@@ -185,6 +191,10 @@ Places marked as uncertain:
   Sanskrit. English lines changed: 4, 6, 12, 13, and the introduction. Notes changed: 6, 8, 9, 12, 13. Caution leads
   added: 1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 13. Statuses changed: none; the counts stay 5 and 8. The terms list and the
   sentences on words shared with other stored texts were brought up to date. No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 3 (with an arrow in hand), 5 (unbroken in the cave), 8 and 10 (whose end cannot be
+  known even by the Samans). Notes changed at 1, 3, 5, 8 and 10. No Sanskrit letter and no status changed.
 
 ## Not yet done
 

@@ -1391,6 +1391,8 @@ Places marked as uncertain:
   list. Two differences of the witness that the script comparison had passed over, a dropped virama in 5.15 and ळ for
   ड in 5.179, are now on their Check lines, so both passages are witness-checked; one in 5.138 was spelling only and
   is no longer counted. No letter of the stored Sanskrit changed.
+- **2026-12-27, English of one line.** "Hundreds of thousands of times" in 6.83, since शतसहस्राणि is plural. Changed
+  together with Atharvashiras 68 and Paingala 4.29, which have the same words.
 
 ## Not yet done
 
