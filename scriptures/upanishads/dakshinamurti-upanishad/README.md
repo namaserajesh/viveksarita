@@ -1,0 +1,255 @@
+# Dakshinamurti Upanishad: the whole text
+
+The *Dakshinamurti Upanishad*: 34 numbered passages, prose and verse, in one file,
+[`dakshinamurti.md`](dakshinamurti.md).
+
+**Build status.** Stages 1 and 2 (ingest and check) done 2026-12-27 from page images read on 2026-12-24, on the
+instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
+the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
+rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is a draft.
+The text is registered in `docs/texts.json` with `released: false`.
+
+**Name.** Both prints head the text दक्षिणामूर्त्युपनिषत्, so that is the registry's Devanagari title, and the
+library's English title follows it. The 1925 Nirnaya Sagar print adds ॥ ५१ ॥, its number in that book, and closes the
+text इति दक्षिणामूर्त्युपनिषत्समाप्ता. The 1925 Adyar print has no closing line that names the text, which ends with
+इत्युपनिषत् inside 34; the closing line of its commentary has the same name and counts the text number 49 of the 108.
+Dakshinamurti (दक्षिणामूर्ति) is Shiva as the one who faces south; 32 explains दक्षिणा in the name as insight
+(शेमुषी).
+
+**Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
+Guide with a `Guide: yes` line.
+
+## Introduction (DRAFT, not yet approved)
+
+> Seers ask Markandeya by what he lives long (1); he answers: by the knowledge of the truth of Shiva (2). They ask
+> about its parts (3). He names Shiva who faces south (4) and the god who draws all into the self (5), then gives five
+> mantras in code, each with a verse of praise (6 to 20). The other parts are inward: abiding in the thought, I am
+> that, repeating the mantra, one stream of thought (21 to 26). Asked again (27), he speaks of the lamp of knowing
+> (28), of discernment overtaken by delusion and brought back to life (30, 31), of dakshina as insight (32), and of
+> Brahma as the one who meditates on him (33). Whoever knows this experiences aloneness (34).
+
+## Numbering
+
+By passage number (`Dakshinamurti 12`), 1 to 34. The 1925 Adyar print has the same 34 passages but numbers them 1 to
+33, because it sets the number ७ twice, on our 7 and again on our 8. From 8 to 34 the library's number is therefore
+one higher than the number in the print. The 1925 Nirnaya Sagar print numbers only 20 passages and leaves the last
+prose, our 34, without a number. Its 1 holds our 1 to 7, its 2 to 12 are our 8 to 18, its 13 is our 19 with words
+before it that the Adyar print has elsewhere or lacks, its 14 is our 20, its 15 holds our 21 to 28, and its 16 to 20
+are our 29 to 33. A mantra is given in two passages in 7 and 8, in 12 and 13 and in 17 and 18, and the sentences of 29
+and 30 run on into the next number. The questions of 3 are answered in 4 to 26, and those of 27 in 28 to 33.
+
+## Edition and conventions
+
+- **Base:** the text as printed in the 1925 Adyar print (below), the Upanishad's text set in larger type above the
+  commentary, printed pp. 70 to 78. It is chosen as the base because it numbers the questions and the answers one by
+  one, so that each can be cited, while the 1925 Nirnaya Sagar print, which also has the whole text, puts our 1 to 7
+  under one number and our 21 to 28 under another. In 31 the other print reads more smoothly (बद्धं द्वैतभयातुरम् for
+  बद्धद्वैतभयातुरम्), and it has no number set twice.
+- **The scan.** Read from archive.org `dli.ernet.496565`, leaves n87 to n95 (leaf = printed page plus 17). Both
+  readers opened the title page first.
+- **Two reads.** Every passage was read from the page images twice, independently (2026-12-24), by two readers working
+  separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
+  reads match on every letter of all 34 passages.
+- **No mark is supplied and no letter corrected.** The stored text is the base print's throughout.
+- **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
+  Check line names every reading that differs in words.
+- **Line breaks** follow the print. A hyphen at a line end is the print's.
+- **Marks:** each passage ends ॥ N ॥ in Devanagari digits, as the library writes them; the print's dandas inside a
+  passage are kept.
+- **Not stored:** the peace chant, given by its first words only (सह नाववतु), the editor's topic headings
+  (शिवतत्त्वज्ञानेन चिरजीवित्वप्राप्तिः and so on), his footnotes of variant readings, and Upanishad Brahmayogin's
+  commentary with its closing line (दक्षिणामूर्त्युपनिषद्विवरणं सम्पूर्णम्); and, from the 1925 Nirnaya Sagar print,
+  the verse between the heading and the chant (यन्मौनव्याख्यया मौनिपटलं and so on), the chant before and after the
+  text (ॐ सहनाववत्विति शान्तिः) and the closing line (इति दक्षिणामूर्त्युपनिषत्समाप्ता).
+- **What only the 1925 Nirnaya Sagar print has:** two more questions in 3, on the murmuring and the gesture (को जपः,
+  का मुद्रा); the word ध्यानम् before 9 and 20, ब्रह्मर्षिन्यासः after मन्त्रेण न्यासः in 12 and, in round brackets,
+  in 15, and मौनमुद्रा before 21; the line वह्निजायां ततस्त्वेष द्वात्रिंशद्वर्णको मनुः before 19; and in 33 the words
+  धन्यः and धाता, one before and one after सोपास्योपासको भवति (the Adyar print has सोऽस्योपासको भवति). It lacks अस्य
+  श्री in 6, and a footnote of the Adyar print says that four of its copies lack these words too.
+- **The mantra of 17 and 18** differs in the two prints. In the 1925 Adyar print the first half of 18 has the words
+  for the lord of speech and for great knowledge (वागीशाय पदं पश्चान्महाज्ञानपदं ततः). In the other print that place
+  has प्रज्ञामेधापदं पश्चादादिसिद्धिं ततो वदेत्, and वागीशाय ततः पश्चान्महाज्ञानपदं ततः comes after our 18, with the
+  line that counts thirty-two letters. The footnotes of the Adyar print report the same half verse and the same added
+  line from two of its manuscripts. The mantra as stored comes to thirty-two syllables, by our count.
+- **Odd forms, kept as printed:** प्रमुच्चार्य in 8 (the other print has समुच्चार्य); the seed syllable च्छं in 8 and
+  विष्णू with a long vowel in 17, both in both prints; अतरं in 10 (there अन्तरं); ब्लूंनम and मूर्तयेपदम् in 12, each
+  set as one word (there ब्रूंनम and मूर्तये पदम्); पाण्डराङ्गः in 14 (there पाण्डुराङ्गः); मन्वाम्रेडनं in 22 (there
+  मन्त्राम्रेडनं); and बद्धद्वैतभयातुरम् in 31, one compound, in which the noose binds the duality (there बद्धं
+  द्वैतभयातुरम्, in which it binds the person).
+- **Footnote readings of note:** in 11 two copies of the Adyar print have वरस for बिलस in भुजगबिलसमाबद्ध; in 29 one
+  has चित्तगुं for चित्रगुम्. The 1925 Nirnaya Sagar print gives at that place in 29 कृत्वोत्तरारणिम्, "having made
+  the upper fire stick", and in 15 it gives तारं मायां and बीजं पदं.
+- **Broken type:** in ते, the first word of 27, only the slanted head of the vowel sign is clear, and the ब of प्रबोध
+  in 28 is broken open. Both readers read the same letters, and the other print has them too.
+
+## Sources and rights
+
+| Part | Source | Rights and use |
+|---|---|---|
+| Base text | *The Saiva Upanishads* with the commentary of Sri Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1925 (edition `adyar-saiva-upanishads-1925`), this text on printed pp. 70 to 78, read from the page images of archive.org `dli.ernet.496565` (leaves n87 to n95) | Public domain (published 1925); the Sanskrit is copied from the page images, never from OCR or an e-text |
+| Witness | *Ishadyashtottarashatopanishadah* (the 108 Upanishads in one volume), ed. Vasudev Laxman Shastri Panshikar, third edition, Nirnaya Sagar Press, Bombay, 1925, archive.org `Ishadi108Upanishads1925INirnaySagarPress`, this text on printed pp. 303 and 304 (leaves n315 and n316; leaf = printed page plus 12), page images read twice independently on 2026-12-24 | Public domain by the library's pre-1930 rule; compared, its readings recorded and never adopted |
+
+No e-text was used for the text, and none was opened by the readers.
+
+## Verification
+
+| Status | Count |
+|---|---|
+| print-checked | 19 (both reads match letter for letter, and the witness does not differ in words) |
+| witness-checked | 15 (the witness differs in words, with the base kept and the reading on the Check line) |
+| single-source | 0 |
+| doubtful | 0 |
+
+A difference of spelling, sandhi, avagraha, word division, danda or question mark in the witness does not lower a
+status; a different letter in a word does, a likely misprint in either print included (the stricter reading of the
+rule, as in the Prashna), and so does a compound in one print against separate inflected words in the other. Both
+readers of the witness transcribed it separately. Their two transcriptions agree on every letter of this text but for
+ब and व, which that print does not keep apart in every place. The page or pages named for the witness are those of its
+own passage that holds the words, so two neighboring passages here can name the same page turn.
+
+**Passages where the witness differs in words, the base kept:** 3, 6, 8, 9, 10, 12, 14, 15, 18, 19, 20, 21, 22, 31,
+33. Each reading is on that passage's Check line.
+
+## Meanings
+
+Each passage carries one line of our own plain English (`EN (ours)`), written fresh from the Sanskrit on 2026-12-27.
+No translation was opened while writing, and the lines have not yet been compared with a public-domain translation;
+that comparison is listed under Not yet done.
+
+Terms fixed for this text: तत्त्व is "truth"; परमरहस्य is "the highest secret"; निष्ठा is "firm abiding"; परिकर is
+"equipment"; बलि is "bali offering"; दक्षिणामूर्ति, दक्षिणामुख, दक्षिणाऽऽस्य is "Dakshinamurti, the one who faces
+south, the south-faced one"; उद्धृ is "bring out"; अर्ण, वर्ण (in counts of a mantra) is "letter"; परा (code word) is
+"the highest one"; मेधा, प्रज्ञा is "intelligence, wisdom"; वैराग्य, विवेक, मोह is "dispassion, discernment,
+delusion"; प्रबोध is "awakening"; ज्ञप्ति, शेमुषी is "knowing, insight"; पाश (31) is "noose"; उपासक, उपास् is "one who
+meditates on, meditate on"; शशिकला is "digit of the moon" (20); चन्द्रखण्ड (11) and शशिशकल (14) are "piece of the
+moon". The library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman". Words in parentheses are supplied.
+
+**Words shared with other stored texts.** No passage stands whole in another stored text. The words ब्रह्मा ऋषिः ।
+गायत्री छन्दः in 6 also stand in Surya 1, with the same English, "the seer is Brahma. The meter is Gayatri". The words
+सर्वपापेभ्यो मुक्तो भवति in 34 ("becomes freed from all sins") are close to सर्वेभ्यः पापेभ्यो मुक्तो भवति in Mudgala
+4.10, where the English is "is freed from all evils". The three abodes of 25 (त्रीणि धामानि) are named with the same
+English words in Kaivalya 18 (त्रिषु धामसु).
+
+Notes on single lines:
+
+- **1:** महासत्र is "a great sacrificial session", a soma sacrifice of many days. भाण्डीर is taken as the name of the
+  tree. तत्त्व is "truth" throughout. Fuel in hand (समित्पाणि) is the sign of one who comes as a student.
+- **2:** परमरहस्यशिवतत्त्वज्ञान is one compound; "the highest secret" is taken with the truth of Shiva, here and in 3,
+  4 and 34. It answers both questions of 1.
+- **3:** The questions are answered in order in 4 to 26. निष्ठा is "firm abiding". परिकर is "equipment"; it can also
+  be "retinue" or a girding of the waist for work. बलि is a gift of food set out in worship, kept apart from होम. The
+  other print also asks about the murmuring and the gesture.
+- **4:** दक्षिणामुख is "the one who faces south"; 32 explains दक्षिणा in it as insight. अपरोक्षीकृत is "made directly
+  evident".
+- **5:** सर्वान् is masculine, so "all" can also be "all beings". The time when everything comes to rest can be the
+  dissolution of the world; the commentary takes it as the moment of self-knowledge.
+- **6:** मेधा, "intelligence", stands before the god's name because the mantra asks for it (8). दक्षिणामूर्ति is "the
+  one whose form faces south"; दक्षिणाऽऽस्य, "south-faced", is the same god. श्री is "revered".
+- **7:** The passage builds a mantra word by word, so the mantra's own words stay in Sanskrit with the sense in
+  parentheses. dakshina + murtaye is "to Dakshinamurti". उद्धृ is "bring out", the term for lifting the pieces of a
+  mantra from the code. The print numbers this passage and the next both 7.
+- **8:** The word for I in the fourth (dative) case is mahyam, "to me". The seed of air (वायुबीज) is ya; with pra and
+  chchha it makes prayachchha, "grant". The wife of Agni (अग्निजाया) is svaha. The whole then runs: om namo bhagavate
+  dakshinamurtaye mahyam medham prajnam prayachchha svaha, "Om, homage to the blessed Dakshinamurti: grant me
+  intelligence and wisdom, svaha", which has twenty-four syllables. प्रम् is pra with an ending added so that it can
+  stand in the sentence.
+- **9:** This is the verse for meditation on the god of the mantra in 7 and 8 (the other print heads it ध्यानम्).
+  विद्या among things held in the hands is taken as a book, which 14 and 16 name; "(as a book)" is supplied from
+  there. ज्ञानमुद्रा is "the gesture of knowledge".
+- **10:** "The beginning of the Veda" (वेदादि) and "the taraka syllable" (तार) are both Om. The visarga is the
+  breathed ending, written h. The commentary gives the whole mantra as om dakshinamurtir atarom, nine syllables, so
+  the five letters are those of dakshinamurti and atara is a word of the mantra; it does not show the first vowel as a
+  separate syllable. The other print has अन्तरं for अतरं.
+- **11:** भव is a name of Shiva, and it plays on भाव in भावशुद्धि, "purity of heart" (as in Bhagavad Gita 17.16).
+  भद्रार्थदात्री is "that gives a happy aim", from भद्र "happy, good". बिल is "hole"; the snake is the girdle.
+- **12:** The taraka syllable (तार) is Om. Maya (माया) is hrim, and "the one born of speech" (वाग्भव) is aim. The
+  mantra is finished in 13. The other print has ब्रूं for ब्लूं.
+- **13:** The wife of Fire (वह्निजाया) is svaha. With 12 the mantra runs: om blum namo hrim aim dakshinamurtaye jnanam
+  dehi svaha. अर्ण is "letter", and here a letter is one syllable: there are eighteen.
+- **14:** योगपट्ट, "the yoga band", is a cloth band that holds the back and knees in a sitting posture. व्याख्यापीठ is
+  the seat from which a teacher explains. प्रसन्न is "serene"; it can also be "well pleased". ईश is here the word,
+  "the Lord".
+- **15:** The taraka syllable is Om. "The highest one" (परा, feminine) is hrim. The seed of Rama (रमाबीज), who is
+  Lakshmi, is shrim. The wife of Fire (अनलजाया) is svaha. The mantra runs: om hrim shrim sambashivaya tubhyam svaha,
+  twelve syllables.
+- **16:** अभ्राभगल, "whose throat is like a cloud", is the dark throat of Shiva. वराढ्य is "rich in boons"; it can
+  also be "rich in what is best". नीड is "nest", a home.
+- **17:** The taraka syllable is Om. vata + mula + vasine is "to the one who dwells at the foot of the banyan". विष्णू
+  ऋषिः is विष्णुः before ऋषिः, with the vowel made long in joining. The mantra is finished in 18.
+- **18:** With 17 the mantra runs: om namo bhagavate tubhyam vatamulavasine vagishaya mahajnanadayine mayine namah,
+  thirty-two syllables, the count of the Anushtubh meter named in 19. The other print builds a different mantra here.
+  The commentary prints vatamulanivasine, one syllable more.
+- **19:** The line describes the mantra of 17 and 18.
+- **20:** "The first words" (आदिमगिर्) are most likely the Veda. The compound आदिमादिमगिराम् is divided as आदिम् "the
+  first" and आदिमगिराम् "of the first words". अन्त in न्यग्रोधान्त is "beside"; it can also be "within". Bhavani is
+  the wife of Bhava, Shiva.
+- **21:** This answers "What is the firm abiding?" in 3. सोऽहम् is "I am that"; the pronoun is masculine and points to
+  the god. यावत् is "as long as"; the commentary takes it as until the body falls.
+- **22:** तदभेदेन is "without any difference from that one": the one who murmurs does not hold himself apart from the
+  god. आम्रेडन is saying a thing again and again. मनु is "mantra".
+- **23:** एकतानता is a single unbroken stretch, as of a thread or a stream. The commentary takes "that one" as the
+  mantra.
+- **24:** The outer gift of food is replaced by whatever the body does.
+- **25:** त्रीणि धामानि, "the three abodes", are most likely waking, dream and deep sleep, as in Kaivalya 18; the text
+  does not name them. The time for this worship is then every state.
+- **26:** द्वादशान्त, "the end of the twelve", is a term of yoga. The text does not explain it; the commentary printed
+  with it takes it as the heart or as the Sahasrara, the lotus of a thousand petals at the top of the head. इति closes
+  the answer to the questions of 3.
+- **27:** अस्य can mean the god or the knowledge; the answers in 32 and 33 speak of the god. The three questions are
+  answered in 28 and 29, in 30 to 32, and in 33.
+- **28:** प्रबोधपूर्णपात्र is taken as the full vessel that is awakening. ज्ञप्ति is "knowing", kept apart from ज्ञान
+  "knowledge".
+- **29:** "He" is the god asked about in 27. निःसार is "without substance, without sap". अरणि is one of the two sticks
+  that are rubbed to make fire. चित्रगु is a rare word. The commentary explains it as the churning peg (मन्थानशङ्कु)
+  in which the bright fire lies hidden, and it takes dispassion and devotion as the lower and upper sticks. The
+  sentence runs on into 30. A footnote of the other print has कृत्वोत्तरारणिम्, "having made the upper fire stick".
+- **30:** The second half begins a new sentence that is finished in 31. The son of Mrikandu (मृकण्डुज) is Markandeya,
+  the speaker, and the son of the sun (भानुज) is Yama, death. The story that Shiva saved the boy Markandeya from Yama
+  is read as a picture: discernment is saved from delusion. निवेदयेत् is "make known"; it can also be "offer", and the
+  commentary takes it as "should behold, should know".
+- **31:** The sentence began in 30. पाश is "noose" here, where the other Shaiva Upanishads have "bond", because the
+  picture is Yama's noose. "(the god)" is supplied from the story, since the verse names no subject. The other print
+  reads बद्धं द्वैतभयातुरम्, "bound by the noose ..., stricken with fear of duality", which is smoother. The
+  commentary also takes the highest self as the subject.
+- **32:** This is the text's own explanation of the name: दक्षिणा, which also means "south", is here शेमुषी,
+  "insight", and मुख is both "face" and "way in". So insight is the way in to seeing Shiva.
+- **33:** विरिञ्चि is Brahma the creator. सामर्थ्य is "power" in the sense of being able. This answers the last
+  question of 27.
+- **34:** एवं वेद is "knows this", literally "knows thus". कैवल्य is "aloneness".
+
+Places marked as uncertain:
+
+- 11: बिल in भुजगबिलसमाबद्धकक्ष्यः is odd ("hole"). Chosen: girt with a snake from its hole.
+- 26: द्वादशान्त is not explained in the text; the note gives the sense of the commentary printed with it: the heart,
+  or the Sahasrara.
+- 31: बद्धद्वैतभयातुरम् is one compound as printed, so the noose binds the duality; the other print has the noose bind
+  the person.
+
+## Corrections log
+
+- **2026-12-24, ingest.** Two readers transcribed the 34 passages from the page images of the 1925 Adyar print, each
+  without seeing the other's work. The script comparison found no difference in any passage.
+- **2026-12-27, witness.** The 1925 Nirnaya Sagar print was read twice independently from its page images on
+  2026-12-24 and compared by script: 15 passages differ in words (listed under Verification) and the rest only in
+  spelling, sandhi, word division and dandas.
+- **2026-12-27, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
+  layer.
+- **2026-12-27, fresh review.** A reviewer who had not worked on the text read every passage, the statuses and the
+  commentary printed with the base text. English changed in 6, 14, 21, 27, 29, 32 and 33: the rare word in 29 is the
+  churning peg, as the commentary explains. 11 became print-checked, the difference recorded there being one of
+  sandhi, and a word was added to the Check line of 15.
+
+## Not yet done
+
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
+  for whoever writes that list:
+  - **2:** Never quote to someone who is seriously ill, or to the bereaved: it gives knowledge as the reason a man
+    lives long.
+  - **30 and 31:** Never quote to someone who has lost a child or is watching one die: the picture is a boy caught by
+    death and brought back to life.
+  - **34:** Never quote as leave to do wrong, or to tell someone who was harmed that the wrong is wiped away: it
+    promises freedom from all sins for study.
+- **Meanings against a public-domain translation**, as was done for the Prashna.
+- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
+  is ours.

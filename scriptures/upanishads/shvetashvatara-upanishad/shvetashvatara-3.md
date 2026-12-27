@@ -200,7 +200,7 @@ Check: base: Varma 1916, printed p. 58, page image read twice independently on 2
 जन्तोः । तमक्रतुं पश्यति वीतशोको धातुः प्रसादान्महिमान-  
 मीशम् ॥२०॥  
 
-EN (ours): The self, smaller than small, greater than great, is set in the cave of this creature's heart; one free of sorrow and desire sees the Lord, his greatness, by the grace of the creator.
+EN (ours): The self, smaller than small, greater than great, is set in the cave of this creature's heart; one free of sorrow sees it, the one free of desire, the Lord, (its) greatness, by the grace of the creator.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 58, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123, carried to p. 124: agrees in words (महिमानमीशम् joined across the print hyphen).

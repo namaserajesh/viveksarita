@@ -5,6 +5,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Fixed
+- Small corrections to unreleased Upanishads, 2026-12-27; no Sanskrit changes. The English of Shvetashvatara 3.20 gives
+  "free of desire" to the self that is seen, as the grammar has it, and no longer to the one who sees. A Check line of
+  the Brihadaranyaka names the leaf between two others. Seven British spellings became US spellings in the Chandogya,
+  Mandukya Karika, Mudgala and Shukarahasya files.
 - The Mundaka Upanishad's verification, renewed 2026-12-24 (still unreleased); no Sanskrit or English line changes. All 64
   verses were read again, twice independently, from a clearer second scan of the same 1910 print, and the two reads match
   on every letter. The 186 marks once named as supplied from the witnesses are all printed, and the three misprints once
@@ -71,6 +75,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- Thirteen Shaiva Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased: Akshamalika (16
+  passages), Atharvashikha (20), Atharvashiras (70), Kalagnirudra (10), Ganapati (19), Jabali (23), Dakshinamurti
+  (34), Panchabrahma (41), Rudrahridaya (51), Rudrakshajabala (49), Sharabha (39), Brihajjabala (178) and Bhasmajabala
+  (41), 591 passages in all, in the `reading` layer. The base is the 1925 Adyar Library volume of the Saiva
+  Upanishads, the witness the 1925 Nirnaya Sagar volume of the 108 Upanishads, each read twice and independently from
+  page images. 359 passages are print-checked, 223 witness-checked, each differing reading on its Check line, and 9
+  single-source: the Atharvashiras of the witness is another form of the text and lacks them. 15 slips of type in the
+  base are corrected, each named. Every passage has our own one-line English. Introductions are drafts. A fresh review
+  of every passage is applied; indexes and caution lines are not done.
 - The Brihadaranyaka Upanishad, the whole text (GitHub issue #114), stages 1 to 3, unreleased: 435 passages in six
   adhyayas and 47 brahmanas, in the `reading` layer, one file per adhyaya. The base is the 1910 Vani Vilas print of
   Shankara's text, volumes 8, 9 and 10, read twice independently from page images; the witness is the 1925 Nirnaya

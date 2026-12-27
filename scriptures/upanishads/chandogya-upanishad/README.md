@@ -1645,7 +1645,7 @@ house" (8.15.1; as in adhyayas 2 and 4); उपतापिन् "ill" (8.4.2; 
 - **8.4.2:** उपतापिन् is one in pain or illness. अभिनिष्पद्यते, "comes forth", is the verb of 8.3.4.
 - **8.5.1:** Khanda 5 explains the names of rites by plays on sound that English can seldom carry. Here यज्ञ,
   "sacrifice", is heard in यो ज्ञाता, "one who is a knower"; and इष्ट, "offering", in इष्ट्वा, "having made offering".
-  Shankara gives इष्ट्वा as "having worshipped" (पूजयित्वा) and, as a second choice, "having sought" (एषणा).
+  Shankara gives इष्ट्वा as "having worshiped" (पूजयित्वा) and, as a second choice, "having sought" (एषणा).
   ब्रह्मचर्य is "chastity" for short: the student's life of chastity.
 - **8.5.2:** सत्त्रायण, a long Soma session, is heard as सत्, "being", and त्राण, "protection". सत आत्मनस्त्राणम् is
   read with Shankara as protection of the self from (that is, given by) being; it could also be "protection of the
@@ -1726,7 +1726,7 @@ Places marked as uncertain, looked at again in the stage 5 review:
 - 8.3.4: "he said" has no named speaker; taken as the teacher of 8.1.2.
 - 8.4.1: असंभेदाय is "so that they do not break apart"; "so that they do not run together" is also possible.
 - 8.5.1: इष्ट्वा is given as "having made offering", which keeps the play on इष्ट, "offering"; Shankara gives "having
-  worshipped" (पूजयित्वा) and, as a second choice, "having sought" (एषणा).
+  worshiped" (पूजयित्वा) and, as a second choice, "having sought" (एषणा).
 - 8.5.2: सत आत्मनस्त्राणम् read with Shankara as protection of the self from (given by) being; "of the self that is"
   is also possible.
 - 8.5.3: ऐरं मदीयं, two words in this print, is kept as a name, Airam Madiyam, with Shankara's gloss in the note.
