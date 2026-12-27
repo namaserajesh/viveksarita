@@ -119,7 +119,8 @@ a word states, what it points to"; परोक्ष, अपरोक्ष is 
 "undecaying"; पद is "place in परमं पदम्; state in 3.11 and 4.12; word in 3.3 and 4.25"; ज्ञानिन् is "the knower";
 तत्त्व is "the real; principle in महत्तत्त्व (1.5)"; तीर्थ is "sacred ford"; पर, परम is "supreme, highest"; उन्मनीभाव
 is "the state beyond mind"; घटीयन्त्र is "a wheel of water pots". The library's shared choices hold for आत्मन् "self",
-प्राण "breath", पुरुष "person". Words in parentheses are supplied.
+प्राण "breath", पुरुष "person". Words in parentheses are supplied. "The commentary" in the notes is that of Upanishad
+Brahmayogin, printed below the text in the base print.
 
 **Words shared with other stored texts.** The first sentence of the teaching in 1.2 is the opening of Chandogya 6.2.1,
 and the sentences on the elements in 1.6 are those of Taittiriya 2.1. 3.3 to 3.5 run closely with Adhyatma 2.30 to
@@ -139,7 +140,9 @@ Notes on single lines:
   सोम्य). सत् is "being", सत्य "truth", सनातन "everlasting".
 - **1.3:** The examples pair off in order: water in a desert, silver in mother-of-pearl, a person in a post, streaks
   in a crystal. The three colors stand for the three qualities: rajas (stir), sattva (clarity) and tamas (darkness).
-  मूलप्रकृति is "root nature", चैतन्य "consciousness", साक्षिन् "witness".
+  मूलप्रकृति is "root nature", चैतन्य "consciousness", साक्षिन् "witness". गुणसाम्या describes root nature, "in whom
+  the qualities are in balance"; the two words गुणसाम्या and अनिर्वाच्या are run together in the print. As one
+  compound they could be "beyond description because the qualities are in balance".
 - **1.4:** "It" at the start is root nature (सा, feminine). सत्त्व is the quality of clarity. "(spreads it out)" is
   supplied from the simile, since एष has no finite verb of its own before पुनस्तिरोभावयति. जगत् is "world" and विश्वम्
   "universe". लय is "dissolution".
@@ -170,7 +173,9 @@ Notes on single lines:
   3.2 and 3.4. प्रचेतस् is Varuna, उपेन्द्र is Vishnu (who is named again later in the list), मृत्यु is Death, क (Ka)
   is Prajapati, चतुर्वक्त्र "the four-faced one" is Brahma, and शंभु is Shiva. The five secondary breaths are left as
   names. मृत्युकाः is taken as मृत्यु and क, which gives fourteen lords for the ten organs and the four of the inner
-  instrument; -क could also be a suffix without meaning, leaving thirteen.
+  instrument; -क could also be a suffix without meaning, leaving thirteen. The organs of action and the organs of
+  knowledge are each named in the singular, as a group. The print puts the inner instrument itself first among its own
+  functions, and the line keeps it there.
 - **2.4:** लिङ्गशरीर, "the linga body" (the body that is a sign or mark), is the subtle body. "These three" are the
   sheaths of breath, mind and understanding. अज्ञान is "not knowing", kept apart from अविद्या "ignorance". विज्ञान is
   "understanding".
@@ -208,8 +213,9 @@ Notes on single lines:
 - **3.3:** पद + वाच्य is what a word states, and लक्ष्य what it points to. परोक्ष्य (so printed, for पारोक्ष्य) is
   "indirectness": the Lord is known only at second hand. बोध is "awareness" here and not "awakening", since it is the
   ordinary consciousness of a person.
-- **3.4:** एकान्तेन is "in solitude"; it can also be "exclusively". वस्तु is "the reality". गोचर is "field", the range
-  of a sense or a thought.
+- **3.4:** एकान्तेन is "exclusively, with a single end"; "(by reasoning)" is supplied from the commentary (युक्तिभिः),
+  and Adhyatma 2.33 defines reflection the same way. "In solitude" would rather be एकान्ते. वस्तु is "the reality".
+  गोचर is "field", the range of a sense or a thought.
 - **3.5:** वृत्ति is "movement (of thought)" here and "function" in chapters 1 and 2. संसार, the round of births,
   keeps its name. An amalaka fruit in the palm is the usual image for something seen plainly and whole. साक्षात्कार is
   "realization". ततः before योगवित्तमाः is "therefore"; it can also be "then".
@@ -241,9 +247,10 @@ Notes on single lines:
 - **4.7:** तीर्थ is "sacred ford", a place of pilgrimage. श्वपच, "dog-cooker", is a name for a person treated as
   outcaste; the line says that the place of death makes no difference. "(the knower)" is supplied from 4.1.
 - **4.8:** तम् is masculine and is taken as the dead knower's body, left to the birds and animals of the directions
-  (दिग्बलि). प्रव्रजन, "going forth", is leaving home as a renouncer. पुंसः is "a man" because the text marks the
-  male; the editor's heading takes the verse as part of the rule on the knower's death. इतर, "another", is not
-  explained: another person than such a knower, or than a man.
+  (दिग्बलि). प्रव्रजन, "going forth", is leaving home as a renouncer. The second half follows the commentary: burial
+  and the rest are to be done only for that person (पुंसः) for whom going forth has been declared, and never for
+  another. "(This is) for" is supplied. Taken alone, the words could also be "Going forth is declared for a man, never
+  for another."
 - **4.9:** अशौच is the period of impurity after a death; पिण्ड is the rice ball offered to the dead; पार्वण is the
   rite for the dead on the days of the moon's change.
 - **4.10:** श्राद्ध, the offering for the dead, keeps its name.
@@ -251,7 +258,9 @@ Notes on single lines:
   oneself to be the body and mind.
 - **4.12:** सोऽहमस्मि is "I am that one". The nominatives before it describe the "I" of the saying, which इति closes
   after the second सोऽहमस्मि. The subject of the last clause is not stated. विज्ञाने, ज्ञेये and परमात्मनि are taken
-  together; विज्ञाने could also stand alone: "when understanding (has come) through knowledge".
+  together; विज्ञाने could also stand alone: "when understanding (has come) through knowledge". The commentary takes
+  radiance, mind and intellect to stand for the three states of waking, dream and deep sleep, with all that ignorance
+  makes, which then come to nothing.
 - **4.13:** अमृत is "the deathless", here a drink set against milk. तत्त्व is "the real". पिण्ड is "the body" here and
   "rice ball" in 4.9.
 - **4.14:** The last words परं सुखम् could also be the object of पश्येत्: "one should see the supreme happiness". अपि
@@ -311,8 +320,8 @@ Places marked as uncertain:
 - 4.4: मनीषिणः may be the subject (the thoughtful call) or a genitive (the hearts of a thoughtful person); the subject
   was chosen.
 - 4.5: आत्मेन्द्रियमनोयुक्तम् has no noun of its own; it was taken as what is yoked to body, senses and mind.
-- 4.8: पुंसः प्रव्रजनं प्रोक्तं नेतराय कदाचन: what going forth means here and who the other is are not said; the words
-  were translated as they stand.
+- 4.8: पुंसः प्रव्रजनं प्रोक्तं नेतराय कदाचन is terse; it is read with the commentary as a rule on whose body is
+  treated so, and not as a rule on who may go forth.
 - 4.12: the run of locatives and the unstated subject of भवति; विज्ञाने was taken with परमात्मनि, and (one) supplied.
 - 4.17: the first half has no verb; (one reaches) was supplied.
 - 4.18: the print gives no verse number; स बाह्यमभ्यन्तरनिश्चलात्मा was taken as the outer (object) and motionless
@@ -339,6 +348,11 @@ Places marked as uncertain:
   Sanskrit was changed.
 - **2026-12-27, English of one line.** "Hundreds of thousands of times" in 4.29, since शतसहस्राणि is plural. Changed
   together with Atharvashiras 68 and Maha 6.83, which have the same words.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. The sense changed in 3.4 (single-mindedly, by reasoning) and 4.8 (for the person for whom going forth is
+  declared). English changed as well in 1.3 and 2.3. The caution lead for 4.8 follows its new line. No Sanskrit letter
+  and no status changed.
 
 ## Not yet done
 
@@ -373,7 +387,7 @@ Places marked as uncertain:
   - **4.7:** Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of giving up
     the body as the way to aloneness. Never quote it to or about anyone by caste: श्वपच is an insulting caste name.
   - **4.8:** Never quote to the bereaved or as advice on how to treat a body. Never quote it to a woman to say that
-    renunciation is closed to her: the second half has been open to that use.
+    renunciation is closed to her: the verse speaks of whose body is treated so, and says nothing on who may go forth.
   - **4.9:** Never quote to a grieving family who are performing, or were unable to perform, the rites for their dead:
     it speaks only of a renouncer who has become Brahman.
   - **4.10:** Never quote to a grieving family or near a cremation: it speaks only of the knower, and its image of

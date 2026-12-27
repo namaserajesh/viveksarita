@@ -105,7 +105,8 @@ person"; जप्; पठ् is "repeat, repetition; recite"; प्रत्�
 "sky"; वायु; ज्योतिस् is "air; light"; अन्तःकरण; बुद्धि; चित्त; अहंकार is "inner instrument; intellect; thought; ego";
 आनन्द; विज्ञान is "bliss; understanding"; लय is "dissolution"; मनु is "mantra"; क्रतु is "rite"; इत्युपनिषत् is "This
 is the Upanishad". The library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman", प्राण "breath". Words in
-parentheses are supplied.
+parentheses are supplied. "The commentary" in the notes is that of Upanishad Brahmayogin, printed below the text in
+the base print.
 
 **Words shared with other stored texts.** The Gayatri verse of 2 is taken apart foot by foot in the Savitri Upanishad,
 10 to 12, and its words stand again inside the mantra of 14 there; the English words are the same in both texts. The
@@ -125,20 +126,27 @@ Notes on single lines:
   heaven and are kept as sounds. "Who" is Savitar. सविता is "Savitar", so as to stay apart from सावित्री, the name of
   the verse in 8.
 - **3:** सूर्य is the sun as a god, and is kept as the name throughout this text. पर्जन्य is "rain" here, between
-  sacrifice and food; as a god's name in the Ekakshara it is "Parjanya". "(come)" is supplied.
+  sacrifice and food; as a god's name in the Ekakshara it is "Parjanya". "(come)" and "(and)" are supplied. वै and
+  खलु, two words of emphasis, are given as one "indeed". The commentary explains the self here as the living beings,
+  who eat the food.
 - **4:** प्रत्यक्षम्, "before the eyes", is "visibly". ब्रह्माऽसि is read as ब्रह्मा, "Brahma", beside Vishnu and
   Rudra; the print sets its avagraha after a long vowel in कर्ताऽसि and अथर्वाऽसि, and leaves it out in सामासि. The
   words could also be ब्रह्म, "Brahman". Rig, Yajus, Saman and Atharvan are the four Vedas. The same sentence is said
   to Vayu in the Taittiriya, 1.1 and 1.12, where it is read as ब्रह्म, "Brahman", and प्रत्यक्षम् is "seen face to
-  face". Here Vishnu and Rudra follow, so "Brahma" is chosen.
+  face". Here Vishnu and Rudra follow, so "Brahma" is chosen; the commentary too takes the three as the threefold
+  form.
 - **5:** The six lists are the inner instrument with its parts, the breaths, the powers of sense, the powers of
-  action, the objects of sense, and the works of the powers of action. रसन, the power of tasting, and रस, what is
-  tasted, are both "taste". विज्ञानमय, "made of understanding", is printed twice; four manuscripts have ज्ञानमय, "made
-  of knowledge", for the first. आगमन is "coming", the work of the feet. आनन्द is "bliss" in the last list, where the
-  Shariraka, 3, has "joy", because आनन्दमय, "made of bliss", follows.
+  action, the objects of sense, and the works of the powers of action. The five breaths are व्यान, समान, उदान, अपान
+  and प्राण, in that order. The powers of sense are named by their organs, ear, skin, eye, tongue and nose; रसन, the
+  power of tasting, is "tongue", to keep it apart from रस, "taste". विज्ञानमय, "made of understanding", is printed
+  twice; four manuscripts have ज्ञानमय, "made of knowledge", for the first. The commentary takes the first two words
+  as standing for the five sheaths, and the last as the living being. आगमन is "coming", the work of the feet. आनन्द is
+  "bliss" in the last list, where the Shariraka, 3, has "joy", because आनन्दमय, "made of bliss", follows.
 - **6:** "(is)" is supplied twice; the first two clauses can also be prayers that borrow "may ... give" from the
-  third. तन्नः is read as "us ... to that". पुरस्तात् and the other three words can also be the quarters: east, west,
-  north and south. सर्वताति is "wholeness", having everything. धाता is "the maker", as in the Ekakshara.
+  third. तन्नः is read as "us ... to that". पुरस्तात् and the other three words are taken as the quarters, as in the
+  commentary; they can also be "in front, behind, above, below". पर्वत is "mountain"; the commentary explains it as
+  time, "the one with joints", and "sight" as the eye of knowledge. सर्वताति is "wholeness", having everything; the
+  commentary has "being all-pervading". धाता is "the maker", as in the Ekakshara.
 - **7:** The count 1, 2, 2 and 3 makes eight, with सूर्य as two syllables and आदित्य as three. घृणि, "glowing heat",
   is part of the mantra and is kept as a sound. मनु is "mantra" here.
 - **8:** "Going to one who must not be gone to" (अगम्यागमन) is forbidden sexual union. The "fallen" (पतित) are those
@@ -153,8 +161,8 @@ Places marked as uncertain:
 - 4: ब्रह्माऽसि may be ब्रह्मा or ब्रह्म; "Brahma" chosen from the print's use of the avagraha and from the neighbors
   Vishnu and Rudra.
 - 5: एतन्मण्डलं तपति is "heats this disk" as it stands; the variant एतस्मिन्मण्डले gives "shines in this disk".
-- 6: चक्षुर्नो देवः सविता has no verb; "(is)" supplied. The four direction words are read as in front, behind, above
-  and below.
+- 6: चक्षुर्नो देवः सविता has no verb; "(is)" supplied. The four direction words are read as the quarters, with the
+  commentary; they could also be in front, behind, above and below.
 - 8: सैषा सावित्री विद्यां न किंचिदपि न कस्मैचित् प्रशंसयेत् does not construe smoothly as printed; translated as it
   stands, with the bracket's reading in the note.
 - 8: हस्तादित्ये is read as "when Aditya is in Hasta"; it may also mean a Sunday that falls under the star Hasta.
@@ -175,6 +183,10 @@ Places marked as uncertain:
   sandhi; the counts are 4 and 4. Check lines corrected: 6 (one change of order), 8 (इत्युपनिषत् does stand in the
   1925 print; a sandhi difference taken out). The terms list and the sentences on words shared with other stored texts
   were brought up to date. No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. The sense changed in 6 (Savitar in the east, west, north and south). English changed as well in 3 and 5.
+  No Sanskrit letter and no status changed.
 
 ## Not yet done
 

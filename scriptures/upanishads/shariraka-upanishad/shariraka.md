@@ -20,7 +20,7 @@ Check: base: the 1921 Adyar print, printed p. 423, page image read twice indepen
 शब्दस्पर्शरूपरसगन्धाश्चैते विषयाः पृथिव्यादिमहाभूतेषु क्रमेणो-  
 त्पन्नाः ॥ २ ॥  
 
-EN (ours): Hearing and the rest are the organs of knowledge. Hearing is in space, the skin in air, sight in fire, the tongue in water, the nose in earth. So for the organs, in due order, sound, touch, form, taste and smell: these objects have arisen in order in the great elements, earth and the rest.
+EN (ours): The ear and the rest are the organs of knowledge. The ear is in space, the skin in air, the eye in fire, the tongue in water, the nose in earth. So for the organs, in due order, sound, touch, form, taste and smell: these objects have arisen in order in the great elements, earth and the rest.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 424, page image read twice independently on 2026-12-23 (leaf n455; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 392, page image read twice independently on 2026-12-23: differs in words, reading शब्दस्पर्शरूपरसगन्धाश्चैति for शब्दस्पर्शरूपरसगन्धाश्चैते.
@@ -74,7 +74,7 @@ Check: base: the 1921 Adyar print, printed p. 425, page image read twice indepen
 
 सात्त्विकराजसतामसलक्षणानि त्रयो गुणाः ॥ ७ ॥  
 
-EN (ours): The qualities are three, with the marks of sattva, rajas and tamas.
+EN (ours): The qualities are three, marked as sattvic, rajasic and tamasic.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 425, page image read twice independently on 2026-12-23 (leaf n456; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 392, page image read twice independently on 2026-12-23: agrees in words.
@@ -94,7 +94,7 @@ Check: base: the 1921 Adyar print, printed p. 425, page image read twice indepen
 अमानित्वमदम्भित्वमास्तिकत्वमहिंसता ।  
 एते सर्वे गुणा ज्ञेयाः सात्विकस्य विशेषतः ॥ ९ ॥  
 
-EN (ours): Freedom from pride, freedom from pretense, belief, doing no harm: all these qualities are to be known as belonging especially to the sattvic (one).
+EN (ours): Freedom from pride, freedom from pretense, belief, doing no harm (to the self): all these qualities are to be known as belonging especially to the sattvic (one).
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 425, page image read twice independently on 2026-12-23 (leaf n456; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 392, page image read twice independently on 2026-12-23: differs in words, reading अमानित्वमदम्भित्वमास्तिकत्वमहिंस्रता for अमानित्वमदम्भित्वमास्तिकत्वमहिंसता.
@@ -155,7 +155,7 @@ Check: base: the 1921 Adyar print, printed p. 426, page image read twice indepen
 उन्मीलितनिमीलितमध्यस्थजीवपरमात्मनोर्मध्ये जीवात्मा  
 क्षेत्रज्ञ इति विज्ञायते ॥ १५ ॥  
 
-EN (ours): Between the supreme self and the living being that stands in the middle of the opened and the closed, the living self is known as the knower of the field.
+EN (ours): Of the living being and the supreme self, who stand in the middle between the opened and the closed (sight), the living self is known as the knower of the field.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 427, page image read twice independently on 2026-12-23 (leaf n458; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 392 and 393, page image read twice independently on 2026-12-23: agrees in words.
@@ -185,7 +185,7 @@ Check: base: the 1921 Adyar print, printed p. 427, page image read twice indepen
 श्रोत्रं त्वक्चक्षुषी जिह्वा घ्राणं चैव तु पञ्चमम् ।  
 पायूपस्थौ करौ पादौ वाक्चैव दशमी मता ॥ १८ ॥  
 
-EN (ours): Hearing, the skin, the two eyes, the tongue, and the nose as the fifth; the anus and the generative organ, the two hands, the two feet, and speech, held to be the tenth;
+EN (ours): The ear, the skin, the two eyes, the tongue, and the nose as the fifth; the anus and the generative organ, the two hands, the two feet, and speech, held to be the tenth;
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 427, page image read twice independently on 2026-12-23 (leaf n458; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 393, page image read twice independently on 2026-12-23: agrees in words.

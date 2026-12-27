@@ -108,14 +108,16 @@ that comparison is listed under Not yet done.
 
 Terms fixed for this text: रहस्योपनिषद् is "the secret Upanishad"; महावाक्य is "great saying"; प्रणव is "the pranava";
 षडङ्ग is "six limbs"; सच्चिदानन्द is "being, consciousness and bliss"; साक्षात् is "directly"; महाप्राज्ञ is "great in
-knowing"; निधि is "treasury"; विज्ञान is "understanding"; बुद्धि, धी is "intellect"; चित्त is "thought"; बोध is
-"awareness"; अहंकार is "the sense of I"; वाच्य, लक्ष्य is "the stated, the indicated"; तत्पद, त्वंपद, असिपद is "the
-word That, the word You, the word Are"; सायुज्य is "union"; ऐक्य, एकता is "oneness, being one"; भूमन् is "the vast";
-सत्यं ज्ञानमनन्तं ब्रह्म is "Brahman is truth, knowledge, without end"; पर, परम is "highest, but supreme with self and
-swan"; हंस, परमहंस is "the swan (Hamsa), the supreme swan (Paramahamsa)"; नमः is "homage"; दिग्बन्ध is "the binding of
-the directions"; प्रकृति is "nature"; पाप is "evil"; स्थावरजङ्गम is "the unmoving and the moving"; देवर्षि is "divine
-seer"; तत्त्व is "truth". The library's shared choices hold for आत्मन् "self", पुरुष "person". Words in parentheses
-are supplied.
+knowing"; निधि is "treasury"; विज्ञान is "understanding"; प्रज्ञान is "Knowing", as the word of the saying; बुद्धि, धी
+is "intellect"; चित्त is "thought"; बोध is "awareness"; अहंकार is "the sense of I"; वाच्य, लक्ष्य is "the stated, the
+indicated"; तत्पद, त्वंपद, असिपद is "the word That, the word You, the word Are"; सायुज्य is "union"; ऐक्य, एकता is
+"oneness, being one"; भूमन् is "the vast"; सत्यं ज्ञानमनन्तं ब्रह्म is "Brahman is truth, knowledge, without end"; पर,
+परम is "highest, but supreme with self and swan"; हंस, परमहंस is "the swan (Hamsa), the supreme swan (Paramahamsa)";
+नमः is "homage"; दिग्बन्ध is "the binding of the directions"; प्रकृति is "nature"; पाप is "evil"; स्थावरजङ्गम is "the
+unmoving and the moving"; देवर्षि is "divine seer"; तत्त्व is "truth". The library's shared choices hold for आत्मन्
+"self", पुरुष "person". Words in parentheses are supplied, or give the Sanskrit name beside its English (as in "the
+swan (Hamsa)"). "The commentary" in the notes is that of Upanishad Brahmayogin, printed below the text in the base
+print.
 
 **Words shared with other stored texts.** The four sayings in 22 are stored elsewhere in the library, with the same
 English: प्रज्ञानं ब्रह्म in Aitareya 3.1.3, तत्त्वमसि in Chandogya 6.8.7 and after, अयमात्मा ब्रह्म in Mandukya 2,
@@ -135,11 +137,14 @@ Notes on single lines:
 - **5:** The sentence begins in 4.
 - **6:** विहाय, "having left", has no object in the Sanskrit; "(everything)" is supplied. निर्वेद is weariness with
   the world. स्वयम् is taken with the going ("of himself"); it could also be joined to प्रकाशम्, "the light that is
-  his own". साक्षात् is "itself" here, because it goes with the noun Brahman; elsewhere it is "directly".
-- **7:** The sentence runs on into 8. उपनायन is the rite in which a boy is brought to the teacher.
+  his own". साक्षात् is "itself" here, because it goes with the noun Brahman; elsewhere it is "directly". The
+  commentary takes the light as Brahman alone, and what is left as the delusion that anything else exists.
+- **7:** The sentence runs on into 8. उपनायन is the rite in which a boy is brought to the teacher. "Be that as it may"
+  (यथा तथा वा भवतु) is said of Shuka in the commentary: let him go on in the world or go forth.
 - **8:** One manuscript (उ) leaves this verse out. The text does not say what the four kinds of liberation are.
 - **9:** Shambhu is Shiva. देवर्षि is taken as "divine seers", as in 2; it could also mean "gods and seers".
-- **10:** प्रणव is the syllable Om. "Him" is Shiva.
+- **10:** प्रणव is the syllable Om. "Him" is Shiva. कृतकृत्यः is said of Shuka before he is taught: the commentary
+  explains that he already knew what is to be known, and came to the teacher for the sake of the rule.
 - **11:** सच्चिदानन्द is "being, consciousness and bliss" throughout.
 - **12:** The sentence runs on into 13. परम् stands twice in the first line and is kept twice. प्रज्ञा here points to
   the saying प्रज्ञानं ब्रह्म (22).
@@ -158,7 +163,8 @@ Notes on single lines:
   suvah, the names of the three worlds. भूमन् is "the vast". The first six placings are on the hands, the second six
   on the body, where "the armor" and "the weapon" are gestures of protection.
 - **21:** धी is "intellect", as बुद्धि is in 33. The three qualities (गुण) are sattva (clearness), rajas (drive) and
-  tamas (dullness).
+  tamas (dullness). भावातीतम् is "beyond conceiving", as the commentary explains it: out of reach of anything the mind
+  can bring before itself. It can also be "beyond states" or "beyond being".
 - **22:** अभेदवाचकम्, "which states non-difference", describes तत्त्वमसि. सायुज्य is "union".
 - **23:** तत्पद is the word तत्, "that", of तत्त्वमसि. The five names are the five faces of Shiva. The ritual calls
   are as in 20.
@@ -183,25 +189,28 @@ Notes on single lines:
 - **35:** 35 and 36 explain तत्त्वमसि, "You are that".
 - **36:** वस्तु is "reality", the thing itself.
 - **37:** 37 and 38 explain अयमात्मा ब्रह्म, "This self is Brahman". अपरोक्ष is "immediate", known without anything
-  between. The ablative देहान्तात् is taken with प्रत्यक्, "inward of", so that the verse explains the word "self";
-  प्रत्यगात्मा could also be read as one compound, "the inner self".
+  between. The verse explains the word "self". प्रत्यगात्मा is read with the commentary as one compound, "the inward
+  self", and the ablative देहान्तात् goes with its first part, प्रत्यक्: turned inward, away from the sense of I and
+  the rest. "(everything)" is supplied.
 - **38:** तत्त्व is "truth", what the world really is.
-- **39:** The Sanskrit does not name the speaker here; the print's topic title gives the verse to Shuka. "(the self
-  in)" is supplied.
-- **40:** वाच्य is what a word states outright, लक्ष्य what it indicates beyond that. For वाच्यस्य, "of what is
-  stated", the print suggests in brackets वाक्यस्य, "of the saying", which gives easier sense. ईशताकृतमतिः is taken as
-  "the one whose notion is shaped by lordship", that is, the Lord as ruler.
+- **39:** The Sanskrit does not name the speaker here; the print's topic title and the commentary give the verse to
+  Shuka. अनात्मदृष्टेः is read with the commentary as a genitive, "of me, whose sight was on what is not the self".
+- **40:** वाच्य is what a word states outright, लक्ष्य what it indicates beyond that. वाच्यस्य, "of what is stated",
+  is joined to "in the word You", as in the commentary; the print suggests in brackets वाक्यस्य, "of the saying".
+  ईशताकृतमतिः is "the notion shaped by lordship": the commentary explains it as being all-knowing, being the Lord of
+  all, and the rest.
 - **41:** The example is a man seen before in one place and now in another: "that" and "this" differ by place and
   time, the man is one. The effect is the adjunct of You, the cause that of That, as 42 says.
 - **43:** The three are श्रवण, मनन and निदिध्यासन.
 - **44:** परिज्ञान, "complete knowing", is given as "mastery" to keep it apart from विद्या, "knowledge".
-- **45:** ब्रह्मणः can be "of Brahma" or "of Brahman" (the Veda); it is taken as the god Brahma.
+- **45:** ब्रह्मणः can be "of Brahma" or "of Brahman" (the Veda); it is taken as the god Brahma, as in the commentary,
+  where these are his words to the divine seers.
 - **46:** The sentence runs on into 47. The Sanskrit has उक्त्वा, "having told", with no main verb of its own.
 - **47:** The sentence begins in 46. विहरिष्यसि is "you will go about, roam at ease".
 - **48:** The sound (स्वर) is Om. वेदान्त, "the end of the Veda", is also the name for the Upanishads. प्रकृति is
-  "nature".
+  "nature". The commentary takes "the one who is beyond" as the student so taught, who becomes the highest self.
 - **49:** The sentence runs on into 50. "He" is Shuka. जगत्तन्मयता is literally "the state of being made of that, the
-  world".
+  world". The commentary explains: by the power of Shiva's teaching he became the self of all.
 - **50:** The sentence begins in 49 and the next runs on into 51. Krishna Dvaipayana is Vyasa. प्रव्रजन्तम् is the
   word for going forth as a renouncer.
 - **51:** The sentence begins in 50. प्रतिनेदुः is plural though जगत् is singular; other copies read सर्वे, "all", in
@@ -222,11 +231,11 @@ Places marked as uncertain:
 - 27: अव्यक्तादिः has no noun; chose "that which begins with the unmanifest".
 - 28: the accusative वाक्यार्थम् is read in apposition to असिपदम्, and तल्लये as the dissolving of the mind; the
   syntax is loose and the variants differ.
-- 37: the ablative अहंकारादिदेहान्तात् is read with प्रत्यक् ("inward of"), and आत्मा alone is what is sung of;
-  प्रत्यगात्मा could also be one compound, "the inner self".
-- 39: अनात्मदृष्टेः is read as an ablative of cause; it could be a genitive, "of one whose sight is on what is not the
-  self".
-- 40: वाच्यस्य stands as printed (bracket: वाक्यस्य); ईशताकृतमतिः is read as a compound describing the Lord.
+- 37: the ablative अहंकारादिदेहान्तात् is read with the प्रत्यक् of प्रत्यगात्मा ("inward of"), as in the commentary.
+- 39: अनात्मदृष्टेः is read with the commentary as a genitive, said of the speaker; it could be an ablative of cause,
+  "from seeing the self in what is not the self".
+- 40: वाच्यस्य stands as printed (bracket: वाक्यस्य) and is read with त्वंपदे; ईशताकृतमतिः is read with the commentary
+  as "the notion shaped by lordship", though it could also be "the one whose notion is shaped by lordship".
 - 41: the last quarter is compressed; the example of Devadatta is spelled out with supplied words.
 - 45: ब्रह्मणः may be Brahma or Brahman (the Veda); chose Brahma.
 - 46: उक्त्वा has no main verb and रहस्योपनिषत् is nominative; joined to 47 as "having been told".
@@ -251,6 +260,11 @@ Places marked as uncertain:
   print-checked, because its one recorded difference (अश्नुत इति for अश्नुते इति) is sandhi, so the counts are 37 and
   16. The terms list and the sentences on words shared with other stored texts were brought up to date. No Sanskrit
   was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. The sense changed in 37 (the inward self), 39 (my sight on what is not the self) and 40 (the path of
+  meaning is twofold). English changed as well in 10, 21, 31, 32 and 45, and a caution lead was added for 39. No
+  Sanskrit letter and no status changed.
 
 ## Not yet done
 
@@ -276,6 +290,8 @@ Places marked as uncertain:
     for knowledge" can be heard as saying that their body is not fit.
   - **34:** Never quote to someone in a state of mania or who has lost hold of who they are: it says flatly "I am
     Brahman".
+  - **39:** Never quote to someone living with dissociation or who has lost hold of who they are: it calls the sense of
+    I and mine a dream.
   - **44:** Never quote to a student or a skilled worker as a way to belittle what they have learned.
   - **45:** Never quote to someone harmed or controlled by a teacher: it makes the right teaching depend on the
     teacher.

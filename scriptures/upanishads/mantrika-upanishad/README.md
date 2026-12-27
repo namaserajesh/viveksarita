@@ -22,12 +22,12 @@ Guide with a `Guide: yes` line.
 
 > The Mantrika Upanishad speaks in twenty verses of one highest being, pictured as a swan. One may look on every side
 > and still miss it (1); those who stand in sattva see it once the darkness is broken (2). Beside it stands the mother
-> of changes, unborn and of eight forms, who brings forth the world under its rule (3 to 5). The one who does not
-> understand drinks from her, and so does the god, at his own will (6, 7). Great ones see both the bird that eats the
-> fig and the swan that sits apart (8). Priests of the Vedas recite and sing (9), the Bhargavas recite the hidden
-> teaching of the mantras (10), and the Atharvans praise the highest being under many names, such as time, breath and
-> Prajapati (11 to 13). Thinkers count it differently, as the twenty-sixth, as non-dual, as dual (14, 15), while
-> others see it as one alone (16). All things are strung on Brahman, dissolve into it like rivers in the sea, and
+> of changes, unborn and of eight forms, who brings forth the world under its rule (3 to 5). The lord drinks from her,
+> and the one god, free as he is, comes under her power (6, 7). Great ones see both the bird that eats the fig and the
+> swan that sits apart (8). Priests of the Vedas recite and sing (9), the Bhargavas recite the hidden teaching of the
+> mantras (10), sages see the highest being spread out in many ways (11), and it is praised as time, breath, Prajapati
+> and more (12, 13). Thinkers count it differently, as the twenty-sixth, as non-dual, as dual (14, 15), while others
+> see it as one alone (16). All things are strung on the highest being, dissolve into it like rivers in the sea, and
 > appear again like bubbles (17 to 19). Those who know Brahman dissolve right here (20).
 
 ## Numbering
@@ -102,84 +102,112 @@ that comparison is listed under Not yet done.
 
 Terms fixed for this text: अव्यय is "unchanging"; तेजस् is "radiance"; विभु is "all-pervading, the all-pervading one";
 भगवत् is "blessed one, blessed"; ध्रुव is "firm"; अध्यासित; अधिष्ठित is "overseen; presided over"; जननी, जनित्री is
-"mother"; पुरुषार्थ is "the person's aim"; कुमारक is "little boy"; सुपर्ण is "the fair-winged bird"; क्रिया is
-"action"; व्यक्त; अव्यक्त is "manifest; unmanifest"; अद्वैत; द्वैत is "non-dual; dual"; स्थावर; जंगम is "what stands
-still; what moves"; लय, प्रली, लीन is "dissolution, dissolve, dissolved"; प्रोत is "strung"; इत्युपनिषत् is "This is
-the Upanishad". The library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman", प्राण "breath". Words in
-parentheses are supplied.
+"mother"; पुरुषार्थ is "the person's aim"; कुमारक is "boy sage"; सुपर्ण is "the fair-winged bird"; क्रिया is "action";
+व्यक्त; अव्यक्त is "manifest; unmanifest"; अद्वैत; द्वैत is "non-dual; dual"; स्थावर; जंगम is "what stands still; what
+moves"; लय, प्रली, लीन is "dissolution, dissolve, dissolved"; प्रोत is "strung"; इत्युपनिषत् is "This is the
+Upanishad". The library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman", प्राण "breath". Words in
+parentheses are supplied, or give the Sanskrit name beside its English (as in "the swan (Hamsa)"). "The commentary" in
+the notes is that of Upanishad Brahmayogin, printed below the text in the base print.
 
 Notes on single lines:
 
 - **1:** हंस, the swan, is the image for the highest self. The eight feet, three threads and three paths are not
-  explained in the text. तेजसोऽहम् is read as तेजसः अहम्, "the I of radiance". The words for the swan are objects of
-  "see"; "(though)" and "(it)" are supplied.
+  explained in the text. तेजसोऽहम् is तेजसः अहम्; the commentary takes the genitive as an object, "the radiance", and
+  अहम् as what is known by the thought "I". The words for the swan are objects of "see"; "(though)" and "(it)" are
+  supplied.
 - **2:** सत्त्व is the quality of clearness, the first of the three qualities (गुण). तमस् is "darkness" here; it is
   also the name of the third quality. अतः is "then"; one manuscript has अन्तः, "within". गह्वर is a thicket or cave, a
-  place hard to enter: "deep hiding place".
+  place hard to enter: "deep hiding place". The commentary takes काले, "in the time that deludes beings", apart from
+  "the harsh darkness", which breaks when the sun of right knowledge rises. It explains "the deep hiding place of the
+  qualities" as the spread-out world.
 - **3:** The second half runs on into 4, where "the mother of changes" is the object of "meditates on". कुमारकैः is
-  "by little boys", taken as the childish. अजा is "unborn"; the same word also means a she-goat.
-- **4:** The sentence begins in 3. ध्यायते has no named subject; "someone" is supplied, following the print's section
-  title, which speaks here of the one who does not know and is under the power of maya. "That one" (तेन) is the swan
-  of 1. पुरुषार्थम् is "for the person's aim".
+  "by the boys": the commentary names Sanaka and his fellows, the boy sages, and explains "in no other way" as by no
+  means other than hearing the Vedanta. अज्ञाम् is taken with the commentary as "unknown": for those who see the truth
+  she is no more real than the horn of a hare. By form it can also be "unknowing". अजा is "unborn"; the same word also
+  means a she-goat.
+- **4:** The sentence begins in 3. ध्यायते has no named subject; "the one who does not know" is supplied from the
+  commentary and the print's section title. The commentary finds this subject in अध्यासिता, as "the one who
+  superimposes", and takes तेन as "by that meditating"; the line keeps the plainer sense, "overseen by that one".
+  "That one" (तेन) is the swan of 1. पुरुषार्थम् is "for the person's aim".
 - **5:** गौरवाद्यन्तवती is read as गौरव, "weight", with आदि and अन्त, "beginning and end"; the variant गौरनाद्यन्तवती
   gives "a cow without beginning or end", which would suit दुघा, "giving milk". The three colors are not explained in
-  the text; they are commonly matched with the three qualities, sattva, tamas and rajas.
-- **6:** अविज्ञाता is read as "the one who does not understand", and कुमारकैः as "along with the little boys", the
-  childish of 3. "Her" is the mother of 3 to 5, pictured as one who gives milk. वशानुगः is "following (his own)
-  power"; the word more often means one who follows another's will.
-- **7:** "Her" is the mother of 3 to 5. प्रसहत् is read as "with force". सर्वसाधारणी is "common to all", open to every
-  being alike.
+  the text; they are commonly matched with the three qualities, sattva, tamas and rajas. The commentary keeps the
+  printed reading and divides it so: to the one who does not know she has weight; to the one who knows she has a
+  beginning and an end.
+- **6:** "Her" is the mother of 3 to 5, pictured as one who gives milk. "(The lord)" is supplied from the commentary
+  (प्रभुः). अविज्ञाता कुमारकैः is taken with the commentary as a clause about her: "not known to the boy sages", who
+  do not count her as real. वशानुगः is "following the power of another": the commentary says that the one god, the
+  living being, though free, comes under her power.
+- **7:** "Her" is the mother of 3 to 5. प्रसहत् is an irregular form; the commentary explains it as अवशात्, "not by
+  his own power", so "cannot help enjoying". It takes the blessed one here as the living being. सर्वसाधारणी is "common
+  to all", open to every being alike.
 - **8:** पिप्पल is the fruit of the sacred fig. उदासीन is one who sits apart and takes no side. महात्मानः is "the
   great ones". स्नातक is a student who has taken the bath that ends the years of study. "(of them)" is supplied. Four
   manuscripts have ध्रुवम्, "firm", for परम्, "supreme".
 - **9:** बह्वृच is a priest of the Rigveda. रथन्तर and बृहत् are two named Saman chants. वैध्र is obscure and is kept
-  as a name. शंसन्तम् is "the one who recites"; it can also be "the one who praises".
+  as a name; the commentary explains the seven Vaidhras as the Saman singers, who hold the Samaveda with its seven
+  songs. शंसन्तम् is "the one who recites"; it can also be "the one who praises".
 - **10:** मन्त्रोपनिषद् is "the hidden teaching of the mantras"; it is close to the name of this Upanishad. पद and
-  क्रम are two ways of reciting the Veda, word by word and in overlapping steps. ब्रह्म may also mean the sacred text
-  itself here.
-- **11:** These are names under which the Atharvans praise the one god; 11 to 13 are one list, closed by "is praised"
-  in 13. पश्यन्तः, "seeing", has no main verb, so "(so they speak)" is supplied. व्रत्य is "the one of vows".
-  रोहितोच्छिष्ट is "the leavings of the red one"; it may also hold two names, the red one and the leavings.
-- **12:** The list goes on from 11 and into 13. शर्व, भव and रुद्र are names of one god or of close companions. One
-  manuscript has मृत्युः, "death", for मन्युः, "wrath". शरावान् is read as "the one with arrows", and साधुरः, an
-  unknown form, as "the good one".
-- **13:** This closes the list begun in 11. पूष्णः is read as the god Pushan. "(names)" is supplied for the two
-  adjectives, which have no noun.
+  क्रम are two ways of reciting the Veda, word by word and in overlapping steps. ब्रह्म is taken with the commentary
+  as the Veda, the sacred text that is recited; it could also be Brahman.
+- **11:** The commentary takes these as the names of sages: Vratya, a fellow student of Bhrigu, then Stambha, Phalita,
+  Anadvan, Rohita and Ucchishta. They are the subject of पश्यन्तः, "seeing", which stands for "they see". The words
+  can also be names under which the Atharvans praise the one god, and the verse could then be read as the start of the
+  list in 12. रोहितोच्छिष्टः is taken as two names; it could also be one, "the leavings of the red one". "(these
+  sages)" and "(it)" are supplied; the meanings of the names stand in parentheses.
+- **12:** The list runs on into 13 and gives the forms of the one god. शर्व, भव and रुद्र are names of one god or of
+  close companions. One manuscript has मृत्युः, "death", for मन्युः, "wrath". शरावान् is read as "the one with
+  arrows"; the commentary has "the one who protects living beings", taking शर as a living being. साधुरः is read with
+  the commentary as "the one who gives to the good" (साधून् राति).
+- **13:** This closes the list begun in 12. पूष्णः is read as the god Pushan; the commentary says that the genitive
+  stands for the nominative. "(the gods)" is supplied from the commentary as the ones who praise, since the two
+  adjectives have no noun.
 - **14:** The numbers count the principles of which things are made, in the manner of the Sankhya. "(call)" and
-  "(person)" are supplied. अथर्वशिरसः is "those of the Atharvashiras", who hold to the text of that name.
-- **15:** "(Others call it)" is supplied from 14. The text only reports these views side by side.
+  "(person)" are supplied. अथर्वशिरसः is "those of the Atharvashiras", who hold to the text of that name. The
+  commentary counts twenty-four principles; the living being is the twenty-fifth, the Lord the twenty-sixth, and the
+  witness the twenty-seventh. It explains सांख्यम् as the one in whose presence the principles are counted.
+- **15:** "(Others call it)" is supplied from 14. The text only reports these views side by side. The commentary
+  explains threefold as Brahma, Vishnu and Rudra, and fivefold as the five forms of Brahman.
 - **16:** ब्रह्माद्यम् is read with ब्रह्मा, "Brahma", the first of beings. स्थावर is what does not move, such as
-  plants and stones. द्विज, "twice-born", is one who has been given the sacred thread.
-- **17:** प्रोत is "strung", like beads on a thread. ब्रह्म is taken as what the first clause names, with "(is)"
-  supplied; it could also be read with "all this". One manuscript has the plural यान्ति, "they go".
-- **18:** भाव is "thing", whatever has come to be. "They" is taken as those same things; the Sanskrit names no subject
-  for "see".
+  plants and stones. द्विज, "twice-born", is one who has been given the sacred thread. The commentary takes it so too:
+  they see him who stands as the ground of all this, from Brahma down. It explains द्विज here as the best knowers of
+  Brahman.
+- **17:** प्रोत is "strung", like beads on a thread. ब्रह्म is taken with "all this", as in the commentary: everything
+  "from Brahma" to what stands still and what moves. It could also be what the first clause names: "that ... is
+  Brahman". One manuscript has the plural यान्ति, "they go".
+- **18:** भाव is whatever has come to be; the commentary explains it as the living beings, which come to be by their
+  own karma. "They" is those same beings: the commentary has them reach the manifest state again at the time of
+  creation.
 - **19:** क्षेत्रज्ञ, the knower of the field, is the one who knows the body and all that belongs to it. "It" is the
   manifest world of 17 and 18; the Sanskrit names no subject. "(him)" is supplied, since the god stands in the
   nominative.
 - **20:** "(saying)" stands for इति, which closes the doubled word Brahman. शालिन् is one who has or is rich in
   something, so अव्यक्तशालिनः is "they have the unmanifest as their own". The last words are said twice to mark the
-  end.
+  end. The commentary explains ब्राह्मणाः as the best of those who know Brahman, and "come" as said of others who
+  reach the same end by repeated practice.
 
 Places marked as uncertain:
 
-- 1: तेजसोऽहम् is obscure; read as तेजसः अहम्, "the I of radiance".
-- 3 and 4: one sentence runs across the two passages, so neither line is whole alone. ध्यायते has no named subject;
-  "someone" supplied. It could also be the god who meditates on her. कुमारकैः may be the childish or the Kumaras, the
-  boy sages.
-- 5: गौरवाद्यन्तवती is doubtful; read as "with weight, with a beginning and an end". This goes against अजाम्,
-  "unborn", in 3, which the variant "without beginning or end" would suit.
-- 6: अविज्ञाता कुमारकैः is read as "the one who does not understand, along with the little boys"; it could also be
-  "unknown by the little boys", said of her. वशानुगः is read as following his own power.
-- 7: प्रसहत् is taken as "with force".
-- 9: सप्तवैध्रैः is an unknown word; kept as "the seven Vaidhras".
-- 11: पश्यन्तः has no main verb; "(so they speak)" supplied. सब्रह्मचारी is "the fellow student"; if divided as स
-  ब्रह्मचारी it would be "that student of the chaste life".
-- 12: साधुरः is not a known word; read as "the good one". शरावान् is read as "the one with arrows", though as it
-  stands it could also be "dishes" in the accusative.
-- 13: पूष्णः would normally be "of Pushan"; read as the name in the nominative, like its neighbors.
+- 1: तेजसोऽहम् is obscure; read with the commentary as "the radiance (known as) I". Word for word it is "I of
+  radiance".
+- 3 and 4: one sentence runs across the two passages, so neither line is whole alone. ध्यायते has no plain subject;
+  "the one who does not know" is supplied. It could also be the god who meditates on her. अध्यासिता is read as
+  "overseen"; the commentary makes it the subject.
+- 5: गौरवाद्यन्तवती is doubtful; read with the commentary as "with weight, with a beginning and an end". This goes
+  against अजाम्, "unborn", in 3, which the variant "without beginning or end" would suit.
+- 6: अविज्ञाता कुमारकैः and वशानुगः follow the commentary. The first could also be "the one who does not understand,
+  along with the boys", and the second "following his own power".
+- 7: प्रसहत् is taken with the commentary as "not by his own power"; the root often means "by force".
+- 9: सप्तवैध्रैः is an unknown word; kept as "the seven Vaidhras", with the commentary's sense in parentheses.
+- 11: the names are taken with the commentary as those of sages who see; they could also be names of the highest
+  being, and then पश्यन्तः has no subject. If सब्रह्मचारी is divided as स ब्रह्मचारी it would be "that student of the
+  chaste life".
+- 12: साधुरः is not a known word; read with the commentary as "the one who gives to the good". शरावान् is read as "the
+  one with arrows", though as it stands it could also be "dishes" in the accusative.
+- 13: पूष्णः would normally be "of Pushan"; read as the name in the nominative, like its neighbors. The commentary
+  reads it so. मन्त्रसंस्तुत्यैः and अथर्वविदितैः have no noun; "(the gods)" could also be "(names)".
 - 14: सांख्यम् stands beside पुरुषम्; read as "the Sankhya (person)".
-- 17: ब्रह्म may be the predicate, as chosen, or stand with "all this".
+- 17: ब्रह्म is taken with "all this", as in the commentary; it may also be the predicate: "that ... (is) Brahman".
 - 19: स भगवान् देवः is nominative where "see" needs an object; two clauses made of it.
 
 ## Corrections log
@@ -195,14 +223,20 @@ Places marked as uncertain:
   Sanskrit. English lines changed: 4, 14, and the introduction. Notes changed: 3, 4, 14. Caution leads added: 5.
   Statuses changed: none; the counts stay 9 and 11. The terms list and the sentences on words shared with other stored
   texts were brought up to date. No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. The commentary settles most of this text, and the sense changed in 1 to 4, 6, 7, 10 to 13, 17 and 18:
+  among them, the lord and the one god drink (6), the living being cannot help enjoying (7), the Bhargavas recite the
+  Veda (10), and 11 is a list of sages who see. English changed as well in 9, and the draft introduction with 6, 7, 11
+  to 13 and 17. The caution lead for 7 follows its new line. No Sanskrit letter and no status changed.
 
 ## Not yet done
 
 - **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
   for whoever writes that list:
   - **5:** Never quote to a woman, or to a new or nursing mother, as a picture of her role: the mother here is nature.
-  - **7:** Never quote to a woman or to anyone who has suffered abuse or assault: the image of a god who "enjoys with
-    force" one who is "common to all" is about nature and its lord, and says nothing about women.
+  - **7:** Never quote to a woman or to anyone who has suffered abuse or assault: the image of a god who "cannot help
+    enjoying" one who is "common to all" is about nature and the living being, and says nothing about women.
   - **16:** Never quote to anyone to suggest that birth or caste decides who can know: "twice-born" is a word of rank.
   - **17:** Never quote to the bereaved or to someone who is dying as a comfort or a promise: it speaks of the whole
     world going into Brahman.

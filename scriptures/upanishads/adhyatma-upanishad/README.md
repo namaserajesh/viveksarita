@@ -120,7 +120,8 @@ awareness"; अज्ञान is "ignorance"; निष्ठा is "firm abidi
 "sentence"; परोक्ष, अपरोक्ष is "indirect, direct"; अन्तःकरण is "inner instrument"; संसार, संसृति is "round of births";
 यति is "ascetic"; स्थितप्रज्ञ is "one of steady knowing"; केवल is "alone"; कल्प is "world-age"; कल्पना is
 "supposition"; धर्म is "dharma; property"; अनघ is "sinless one"; असङ्ग is "unattached"; उदासीन is "indifferent". The
-library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman". Words in parentheses are supplied.
+library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman". Words in parentheses are supplied. "The commentary"
+in the notes is that of Upanishad Brahmayogin, printed below the text in the base print.
 
 **Words shared with other stored texts.** The whole of 2.3 is also Akshi 2.41 (second half) and 2.42 (first half), and
 the English is the same in both texts. The words तद्ब्रह्माहमिति ज्ञात्वा in 2.10 also stand in Amritabindu 8 and
@@ -166,7 +167,8 @@ Notes on single lines:
   is "true being" and भावना "dwelling on".
 - **2.14:** विद्यायाम् is "in the matter of knowledge".
 - **2.15:** The Sanskrit leaves the water unnamed: the weed closes over it again. For "so maya" two of the print's
-  sources read "so ignorance" (तथाविद्या).
+  sources read "so ignorance" (तथाविद्या). पराङ्मुखम् is "with the face turned away"; "(from abiding in Brahman)" is
+  supplied from 2.14 and the commentary, which speaks here of falling from that abiding.
 - **2.16:** विकल्प is "imagining", the mind's setting up of distinctions, and निर्विकल्प is "free of imagining"
   throughout.
 - **2.17:** अज्ञान is "ignorance", as अविद्या is in 2.32.
@@ -290,6 +292,10 @@ Places marked as uncertain:
   leads added: 2.7, 2.18, 2.20, 2.39, 2.45, 2.50, 2.51, 2.56, 2.57. Statuses changed: none; the counts stay 56 and 16.
   Check line corrected: 2.60 (the witness page). The terms list and the sentences on words shared with other stored
   texts were brought up to date. No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 2.15 (turned away from abiding in Brahman) and 2.50 (a hundred crores). No Sanskrit
+  letter and no status changed.
 
 ## Not yet done
 

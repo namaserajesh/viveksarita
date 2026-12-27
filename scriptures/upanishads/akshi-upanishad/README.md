@@ -111,7 +111,8 @@ deeds; karma in 2.22 and 2.25"; असंसर्ग is "non-contact"; अस�
 out"; दुःख, सुख is "pain, pleasure"; भगवत् is "blessed one; venerable (of Samkriti)"; श्री is "revered"; नमः is
 "homage"; स्वाहा is "svaha"; विश्व, तैजस, प्राज्ञ is "Vishva, Taijasa, Prajna"; अकार, उकार, मकार is "the sound a, the
 sound u, the sound m". The library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman", प्राण "breath". Words in
-parentheses are supplied.
+parentheses are supplied, or give the Sanskrit name beside its English (as in "the swan (Hamsa)"). "The commentary" in
+the notes is that of Upanishad Brahmayogin, printed below the text in the base print.
 
 **Words shared with other stored texts.** The three petitions in 1.1, असतो मा सद्गमय, तमसो मा ज्योतिर्गमय and
 मृत्योर्माऽमृतं गमय, are the words of Brihadaranyaka 1.3.28, and the English follows the line stored there. The second
@@ -131,7 +132,9 @@ Notes on single lines:
   सहस्ररश्मिः, is word for word Prashna 1.8; its first half differs (घृणिनं for हरिणं, इरामयं ज्योतीरूपं for परायणं
   ज्योतिरेकं). "(I praise)" is supplied, because the words from विश्वरूपं to तपन्तम् are objects with no verb. "(each
   form)" fills out प्रतिरूपः. For प्राणः a footnote variant reads पुरुषः, "the person of creatures". अहोवाहिनी वाहिनी
-  वा is taken as "the day-bearer, the bearer indeed". स्वाहा is the call made with an offering.
+  वा is taken as "the day-bearer, the bearer indeed". स्वाहा is the call made with an offering. The commentary
+  supplies "I dwell on" for these objects, and explains घृणिनम् as "compassionate", इरामयम् as "made of the
+  deathless", and अहोवाहिनी as the sun's host of rays, asked not to burn the one who prays.
 - **2.1:** The first two sentences are the unnumbered prose that opens the second khanda; the rest is verse 1. तत्त्व
   is "truth", the way things really are.
 - **2.2:** भूतार्थ is what is really the case, so भूतार्थचिद्रूपं is read as "its form the consciousness that is truly
@@ -178,7 +181,8 @@ Notes on single lines:
 - **2.25:** The sentence runs on into verse 26, where even this thought is put away. "(the thought comes)" is
   supplied. महात्मन् is "great one", literally "great self".
 - **2.26:** इति points back to the thought in verse 25. "(that remains)" is supplied. शब्दार्थ is "words and
-  meanings", or "the meaning of the words".
+  meanings", or "the meaning of the words". The commentary explains the silence as the senses not grasping their
+  objects, the sitting as resting in the inward self, and the peace as not calling outward things to mind.
 - **2.27:** आमोद is "joy" and also "fragrance", so the first words could be "sweet with the fragrance of contentment".
   भूमि is both the ground and a stage, a play on words English cannot keep.
 - **2.28:** परिमृष्टा is "wiped clean", as a plot is cleared.
@@ -200,15 +204,16 @@ Notes on single lines:
   going along with.
 - **2.42:** The first half completes verse 41; the second runs on into verse 43. The words from लोकानुवर्तनं in 2.41
   to कुरु here are word for word Adhyatma 2.3, and the English is the same. स्वाध्यास is taken as what is superimposed
-  on oneself, taking the self for what it is not; it could also be "your own superimposition". विश्व, तैजस and प्राज्ञ
-  are the self in waking, dream and deep sleep.
+  on oneself, taking the self for what it is not; it could also be "your own superimposition". "(this)" is supplied
+  from the commentary: all this is Om. विश्व, तैजस and प्राज्ञ are the self in waking, dream and deep sleep.
 - **2.43:** The first half gives the reason for verse 42; the list runs on into verse 44. वाच्य is what is named and
   वाचक the name.
 - **2.44:** The first half completes verse 43; the second runs on into verse 45. The three sounds a, u and m make up
   Om. "(it)" is supplied and stands for the whole correspondence.
-- **2.45:** The first sentence completes verse 44. "(One should see)" is supplied from परिपश्येत् in verse 44, because
-  चिदात्मानं is an object with no verb while the words that follow are in the subject case. A footnote variant reads
-  चिदात्माहं, "I am the self that is consciousness", which joins smoothly to verse 46.
+- **2.45:** The first sentence completes verse 44. "(One should dwell on)" is supplied from the commentary (भावयेत्)
+  and from विभावयेत् in verse 48, because चिदात्मानं is an object with no verb while the words that follow are in the
+  subject case. A footnote variant reads चिदात्माहं, "I am the self that is consciousness", which joins smoothly to
+  verse 46.
 - **2.46:** The first half completes verse 45; the second runs on into verse 47. The print has संदेह, whose usual
   sense, "doubt", does not fit; we take its older sense, "body" (in Chandogya 5.15.2 and 5.18.2 the same word is
   "trunk", the middle of the body). The expected word would be संदोह, "mass".
@@ -229,8 +234,8 @@ Places marked as uncertain:
 - 2.23: भोगाभोगाः is split as भोग and आभोग (fullness); भोग and अभोग is also possible.
 - 2.24: कलन is "counting off"; "driving on" or "seizing" is also possible.
 - 2.27: प्रोदितमात्रः is masculine and does not agree with सा or अंकुरिका; taken with the stage all the same.
-- 2.45: चिदात्मानं is accusative beside nominatives; "(One should see)" is supplied from 2.44. The variant चिदात्माहं
-  removes the difficulty.
+- 2.45: चिदात्मानं is accusative beside nominatives; "(One should dwell on)" is supplied from the commentary and 2.48.
+  The variant चिदात्माहं removes the difficulty.
 - 2.46: संदेहो usually means "doubt", which does not fit; taken in the older sense "body".
 
 ## Corrections log
@@ -252,6 +257,9 @@ Places marked as uncertain:
   longer counted as a difference) and 2.46 (the witness page). The count of lines in the odd verses of the witness,
   which did not add up, was taken out of Numbering. The terms list and the sentences on words shared with other stored
   texts were brought up to date. No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 2.40, 2.42 and 2.45. Notes were added. No Sanskrit letter and no status changed.
 
 ## Not yet done
 

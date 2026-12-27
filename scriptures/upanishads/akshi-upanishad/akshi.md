@@ -421,7 +421,7 @@ Check: base: the 1921 Adyar print, printed p. 9, page image read twice independe
 षष्ठ्यां भूमावसौ स्थित्वा सप्तमीं भूमिमाप्नुयात् ।  
 विदेहमुक्तताऽत्रोक्ता सप्तमी योगभूमिका ॥ ४० ॥  
 
-EN (ours): Having stayed on the sixth stage, that person will reach the seventh stage. The state of liberation without the body is here called the seventh stage of yoga.
+EN (ours): Having stayed on the sixth stage, that person may reach the seventh stage. The state of liberation without the body is here called the seventh stage of yoga.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 9, page image read twice independently on 2026-12-23 (leaf n42; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 444, page image read twice independently on 2026-12-23: agrees in words.
@@ -441,7 +441,7 @@ Check: base: the 1921 Adyar print, printed p. 9, page image read twice independe
 शास्त्रानुवर्तनं त्यक्त्वा स्वाध्यासापनयं कुरु ।  
 ओंकारमात्रमखिलं विश्वप्राज्ञादिलक्षणम् ॥ ४२ ॥  
 
-EN (ours): having given up following the scriptures, remove the superimposition on yourself. All of it is only the syllable Om, marked as Vishva, Prajna and the rest,
+EN (ours): having given up following the scriptures, remove the superimposition on yourself. All (this) is only the syllable Om, marked as Vishva, Prajna and the rest,
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed pp. 9 and 10, page image read twice independently on 2026-12-23 (leaves n42 and n43; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 444, page image read twice independently on 2026-12-23: agrees in words.
@@ -471,7 +471,7 @@ Check: base: the 1921 Adyar print, printed p. 10, page image read twice independ
 स्थूलसूक्ष्मक्रमात् सर्वं चिदात्मनि विलापयेत् ।  
 चिदात्मानं नित्यशुद्धबुद्धमुक्तसदद्वयः ॥ ४५ ॥  
 
-EN (ours): one should dissolve everything, in order from gross to subtle, into the self that is consciousness. (One should see) the self that is consciousness: ever pure, awakened, free, real, without a second,
+EN (ours): one should dissolve everything, in order from gross to subtle, into the self that is consciousness. (One should dwell on) the self that is consciousness: ever pure, awakened, free, real, without a second,
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 10, page image read twice independently on 2026-12-23 (leaf n43; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 444 and 445, page image read twice independently on 2026-12-23: agrees in words.

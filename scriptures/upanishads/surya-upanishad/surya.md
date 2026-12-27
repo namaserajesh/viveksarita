@@ -32,7 +32,7 @@ Check: base: the 1921 Adyar print, printed p. 503, page image read twice indepen
 सूर्य आत्मा जगतस्तस्थुषश्च । सूर्याद्वै खल्विमानि भूतानि  
 जायन्ते । सूर्याद्यज्ञः पर्जन्योऽन्नमात्मा ॥ ३ ॥  
 
-EN (ours): Surya is the self of what moves and what stands still. From Surya indeed, for certain, these beings are born. From Surya (come) sacrifice, rain, food, the self.
+EN (ours): Surya is the self of what moves and what stands still. From Surya indeed these beings are born. From Surya (come) sacrifice, rain, food (and) the self.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 503, page image read twice independently on 2026-12-23 (leaf n532; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 441 and 442, page image read twice independently on 2026-12-23: agrees in words.
@@ -62,7 +62,7 @@ Check: base: the 1921 Adyar print, printed p. 504, page image read twice indepen
 रसगन्धाः । आदित्यो वै वचनादानागमनविसर्गानन्दाः ।  
 आनन्दमयो विज्ञानमयो विज्ञानमय आदित्यः ॥ ५ ॥  
 
-EN (ours): From Aditya air is born. From Aditya the earth is born. From Aditya the waters are born. From Aditya light is born. From Aditya the sky and the directions are born. From Aditya the gods are born. From Aditya the Vedas are born. This Aditya indeed heats this disk. That Aditya yonder is Brahman. Aditya is the inner instrument, mind, intellect, thought and ego. Aditya indeed is the through-breath, the even breath, the up-breath, the down-breath, the breath. Aditya indeed is hearing, skin, sight, taste and smell. Aditya indeed is speech, hands, feet, anus and generative organ. Aditya indeed is sound, touch, form, taste and scent. Aditya indeed is speaking, taking, coming, discharge and bliss. Made of bliss, made of understanding, made of understanding is Aditya.
+EN (ours): From Aditya air is born. From Aditya the earth is born. From Aditya the waters are born. From Aditya light is born. From Aditya the sky and the directions are born. From Aditya the gods are born. From Aditya the Vedas are born. This Aditya indeed heats this disk. That Aditya yonder is Brahman. Aditya is the inner instrument, mind, intellect, thought and ego. Aditya indeed is the through-breath, the even breath, the up-breath, the down-breath, the breath. Aditya indeed is ear, skin, eye, tongue and nose. Aditya indeed is speech, hands, feet, anus and generative organ. Aditya indeed is sound, touch, form, taste and scent. Aditya indeed is speaking, taking, coming, discharge and bliss. Made of bliss, made of understanding, made of understanding is Aditya.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 504 and 505, page image read twice independently on 2026-12-23 (leaves n533 and n534; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 441 and 442, page image read twice independently on 2026-12-23: differs in words, reading ज्ञानमयो for विज्ञानमयो.
@@ -82,7 +82,7 @@ Check: base: the 1921 Adyar print, printed pp. 504 and 505, page image read twic
 सविता नः सुवतु सर्वतातिं  
 सविता नो रासतां दीर्घमायुः ॥ ६ ॥  
 
-EN (ours): Homage to Mitra, the shining one: protect me from death. Homage to the brilliant one, the cause of all. From Surya beings come to be, and by Surya they are protected; in Surya they reach dissolution, and the one who is Surya, that very one am I. The god Savitar (is) our sight, and the mountain (is) our sight; may the maker give us sight. We know Aditya; on the one of a thousand rays let us meditate; may Surya urge us forward to that. Savitar in front, Savitar behind, Savitar above, Savitar below: may Savitar send us wholeness, may Savitar grant us long life.
+EN (ours): Homage to Mitra, the shining one: protect me from death. Homage to the brilliant one, the cause of all. From Surya beings come to be, and by Surya they are protected; in Surya they reach dissolution, and the one who is Surya, that very one am I. The god Savitar (is) our sight, and the mountain (is) our sight; may the maker give us sight. We know Aditya; on the one of a thousand rays let us meditate; may Surya urge us forward to that. Savitar in the east, Savitar in the west, Savitar in the north, Savitar in the south: may Savitar send us wholeness, may Savitar grant us long life.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 505 and 506, page image read twice independently on 2026-12-23 (leaves n534 and n535; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 441 and 442, page image read twice independently on 2026-12-23: differs in words: it has पुरस्तात् and पश्चात्तात् in the opposite order.
