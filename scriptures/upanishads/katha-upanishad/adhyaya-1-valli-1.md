@@ -200,7 +200,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 141 (le
 ब्रह्मजज्ञं देवमीड्यं विदित्वा  
 निचाय्येमां शान्तिमत्यन्तमेति ॥ १७ ॥  
 
-EN (ours): Whoever has built the Nachiketa fire three times, has joined with the three and done the three works, crosses beyond birth and death. Knowing the god born of Brahman, the knowing one, worthy of praise, and seeing it for oneself, one comes to this peace for ever.
+EN (ours): Whoever has built the Nachiketa fire three times, has joined with the three and done the three works, crosses beyond birth and death. Knowing the god born of Brahman, the knowing one, worthy of praise, and seeing it for oneself, one comes to this peace forever.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 142 (leaf n160), page image read twice independently on 2026-12-03 with matching results. The print sets निचाय्य माꣳ, two words with no e-sign: corrected to निचाय्येमां, as Roer (निचाय्येमाꣳ) and Basu read and as Shankara's commentary on the same page glosses it (निचाय्य ... इमां). The print sets no verse number. Marks the scan does not show, supplied from the witnesses: anusvara in संधिं, ब्रह्मजज्ञं, देवमीड्यं. Witnesses: Roer's 1850 print, PDF p. 89, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 80, page image read once: agrees in words, differing in spelling only.
@@ -317,7 +317,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 148 (le
 अपि सर्वं जीवितमल्पमेव  
 तवैव वाहास्तव नृत्यगीते ॥ २६ ॥  
 
-EN (ours): These things last only until tomorrow, Ender, and they wear down the vigor of all a mortal's senses. Even a whole life is short. Keep your horses; keep your dancing and singing. (Nachiketas.)
+EN (ours): These things last only until tomorrow, Ender, and they wear down the vigor of all a mortal's senses. Even a whole life is short. Let the chariots be yours, and the dancing and singing too. (Nachiketas.)
 
 Status: witness-checked  
 Guide: yes  

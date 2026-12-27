@@ -88,8 +88,10 @@ nasal), word division, and marks the scan does not show (each named on the verse
 
 ## Index A, Index B and lines not to use in groups
 
-None yet. Choosing lines for the Guide, with their indexes and cautions, is a separate step after this text's
-introduction (plan v2, sections 4 and 7.2).
+No indexes yet. Four verses carry a "Do not use in groups" line in their verse blocks (approved by Rajesh Namase,
+2026-12-27): 3 (dark worlds for "those who kill the self", which can be heard as a verdict on suicide), 9 and 12 (blind
+darkness for a way of worship or learning) and 17 (a prayer at the point of death). Choosing lines for the Guide, with
+their indexes, is a separate step (plan v2, sections 4 and 7.2).
 
 ## Corrections log
 
@@ -108,6 +110,10 @@ introduction (plan v2, sections 4 and 7.2).
 - **Conventions applied to the print** (listed under Edition and conventions): ꣳ written ँ; verse 1's opening ॐ left
   out; the ! in verse 18 written as a danda; verse 8's runover word joined to its line; verse-number spacing. No word
   of the print is changed.
+- **Outside review (2026-12-27, approved by Rajesh Namase the same day; GitHub issue #229):** the English of 8 says "he
+  has ordained all things as they truly are" (it said he gave each thing its true nature), as याथातथ्यतः and अर्थान् have
+  it. Notes on the Check lines of 3 and 8 say which commentary the meaning follows. Cautions added on 3, 9, 12 and 17. No
+  Sanskrit and no status changed.
 
 ## Not yet done
 
