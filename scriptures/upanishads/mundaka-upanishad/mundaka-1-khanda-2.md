@@ -41,7 +41,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 21, page image read twice ind
 स्फुलिङ्गिनी विश्वरुची च देवी  
 लेलायमाना इति सप्त जिह्वाः ॥ ४ ॥  
 
-EN (ours): Kali (black), Karali (dreadful), Manojava (swift as thought), Sulohita (deep red), Sudhumravarna (smoke-colored), Sphulingini (throwing sparks) and the goddess Vishvaruchi (shining every way): these are the seven flickering tongues of fire.
+EN (ours): Kali (black), Karali (dreadful), Manojava (swift as thought), Sulohita (deep red), Sudhumravarna (smoke-colored), Sphulingini (throwing sparks) and the goddess Vishvaruchi (shining every way): these are the seven flickering tongues (of fire).
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 22, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n47), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n41), read twice on 2026-12-14, is known to have lost dots. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 280 and 281: reads विश्वरुपी for विश्वरुची, the short vowel sign broken but shaped as in its पुरुष, and जिह्वा, without visarga, for जिह्वाः; otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 232: reads विश्वरूपी for विश्वरुची, its gloss naming "Viśva-ruchi" as another reading; otherwise agrees. The first read of Roer had विश्वरूपी and did not note the missing visarga; a third, enlarged look on 2026-12-24 shows विश्वरुपी and जिह्वा. Where Roer reads विश्वरुपी and Basu विश्वरूपी, the Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 17, page image read once, agrees with the base: विश्वरुची.
@@ -63,7 +63,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 23, page image read twice ind
 प्रियां वाचमभिवदन्त्योऽर्चयन्त्य  
 एष वः पुण्यः सुकृतो ब्रह्मलोकः ॥  
 
-EN (ours): Saying "Come, come", the bright offerings carry the sacrificer on the rays of the sun, praising and honoring them with sweet words: "This is your holy world of Brahma, earned by your good deeds."
+EN (ours): Saying "Come, come", the bright offerings carry the sacrificer by the sun's rays, praising and honoring that person with sweet words: "This is your holy world of Brahma, earned by your good deeds."
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 23, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n48), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n42), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no verse number; numbered by place, as the witnesses number it. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 282: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 233: agrees.
@@ -118,7 +118,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 26, page image read twice ind
 सूर्यद्वारेण ते विरजाः प्रयान्ति  
 यत्रामृतः स पुरुषो ह्यव्ययात्मा ॥ ११ ॥  
 
-EN (ours): But those who live in the forest in austerity and faith, calm and wise, living on alms, go free of stain through the door of the sun to where that deathless person, the unchanging self, dwells.
+EN (ours): But those who live in the forest in austerity and faith, calm and wise, living on alms, go free of stain through the door of the sun to where that deathless person dwells, whose self is unchanging.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed pp. 26 and 27, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaves n51 and n52), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaves n45 and n46), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 285: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 239: agrees in the mantra; its gloss says that Madhva reads "abhi-upavasanti" for उपवसन्ति, a recorded variant of his recension, the base kept.
@@ -140,7 +140,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 28, page image read twice ind
 येनाक्षरं पुरुषं वेद सत्यं  
 प्रोवाच तां तत्त्वतो ब्रह्मविद्याम् ॥  
 
-EN (ours): To one who has come in the proper way, whose mind is calm and senses at peace, let the wise teacher truly teach the knowledge of Brahman by which one knows the imperishable, the true person.
+EN (ours): To one who has come in the proper way, whose mind is calm and (senses) at peace, let the wise teacher truly teach the knowledge of Brahman by which one knows the imperishable, the true person.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 30, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n55), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n49), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no verse number; numbered by place, as the witnesses number it. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 288: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 240: reads तं for तां in the mantra, ताम् in its gloss; otherwise agrees in words. The first read of Basu took तां as left out; a third, enlarged look on 2026-12-24 shows तं.

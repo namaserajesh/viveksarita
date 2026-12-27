@@ -357,7 +357,7 @@ Check: base: the 1921 Adyar print, printed p. 75, page image read twice independ
 चिद्व्योमेव किलास्तीह परापरविवर्जितम् ।  
 सर्वत्रासंभवच्चैत्यं यत् कल्पान्तेऽवशिष्यते ॥ ३६ ॥  
 
-EN (ours): What is here, they say, and what is left over at the end of a world-age, is as it were the space of consciousness, free of higher and lower, in which no object of consciousness arises anywhere.
+EN (ours): What is here, they say, and what is left over at the end of a world-age, is as it were the space of consciousness, free of higher and lower, in which no object of consciousness can arise anywhere.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 75, page image read twice independently on 2026-12-24 (leaf n108; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 437, page image read twice independently on 2026-12-24: agrees in words.
@@ -487,7 +487,7 @@ Check: base: the 1921 Adyar print, printed p. 76, page image read twice independ
 सम्यज्ज्ञानावरोधेन नित्यमेकसमाधिना ।  
 सांख्य एवावबुद्धा ये ते सांख्या योगिनः परे ॥ ४९ ॥  
 
-EN (ours): Those who are awakened in Sankhya itself, through holding fast to right knowledge and through one samadhi, always, are the yogis of Sankhya, the foremost.
+EN (ours): Those who are awakened in Sankhya itself, through holding fast to right knowledge and through one samadhi, always, are the Sankhyas; the others are the yogis.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 77, page image read twice independently on 2026-12-24 (leaf n110; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 438, page image read twice independently on 2026-12-24: agrees in words.
@@ -1187,7 +1187,7 @@ Check: base: the 1921 Adyar print, printed p. 88, page image read twice independ
 वेदान्ते परमं गुह्यं पुराकल्पप्रचोदितम् ।  
 नाप्रशान्ताय दातव्यं नापुत्रायाशिष्याय वै पुनः ॥ ११९ ॥  
 
-EN (ours): The highest secret in the Vedanta, taught in an earlier age, is not to be given to one whose mind is not calmed, nor to one who is not a son or a pupil.
+EN (ours): The highest secret in the Vedanta, taught in an earlier age, must not be given to one whose mind is not calmed, and never to anyone who is neither son nor pupil.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 89, page image read twice independently on 2026-12-24 (leaf n122; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 441, page image read twice independently on 2026-12-24: differs in words, reading न चाशिष्याय for नापुत्रायाशिष्याय.

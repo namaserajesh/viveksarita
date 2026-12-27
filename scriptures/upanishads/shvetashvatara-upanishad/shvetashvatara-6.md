@@ -222,7 +222,7 @@ Check: base: Varma 1916, printed p. 117, page image read twice independently on 
 वेदान्ते परमं गुह्यं पुराकल्पे प्रचोदितम् । नाप्रशान्ताय  
 दातव्यं नापुत्रायाशिष्याय वा पुनः ॥ २२ ॥  
 
-EN (ours): The highest secret in the Vedanta, taught in an earlier age, is not to be given to one whose mind is not calmed, nor to one who is not a son or a pupil.
+EN (ours): The highest secret in the Vedanta, taught in an earlier age, must not be given to one whose mind is not calmed, and never to anyone who is neither son nor pupil.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 118, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 127: agrees in words.

@@ -61,7 +61,7 @@ Check: base: the 1910 Vani Vilas print, printed pp. 12 and 13, page image read t
 नित्यं विभुं सर्वगतं सुसूक्ष्मं  
 तदव्ययं यद्भूतयोनिं परिपश्यन्ति धीराः ॥  
 
-EN (ours): That which cannot be seen or grasped, which has no lineage and no class, no eyes or ears, no hands or feet; eternal, all-pervading, present everywhere, most subtle, unchanging: that the wise see as the source of all beings.
+EN (ours): That which cannot be seen or grasped, which has no lineage and no class, no eyes or ears, no hands or feet; eternal, all-pervading, present everywhere, most subtle, unchanging: that the wise see as the source of beings.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 14, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n39), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n33), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no verse number; numbered by place, as the witnesses number it. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 272 to 274: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 225: agrees in words, differing in spelling only.
@@ -94,7 +94,7 @@ Check: base: the 1910 Vani Vilas print, printed pp. 16 and 17, page image read t
 तस्मादेतद्ब्रह्म नाम  
 रूपमन्नं च जायते ॥ ९ ॥  
 
-EN (ours): From the one who knows all and sees all, whose brooding is knowledge itself, are born this Brahman, name and form, and food.
+EN (ours): From the one who knows all and understands all, whose brooding is knowledge itself, are born this Brahman, name and form, and food.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 18, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n43), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n37), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 276: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 227: agrees.

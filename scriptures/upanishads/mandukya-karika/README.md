@@ -173,8 +173,18 @@ a small letter. Where one Sanskrit word has two English words, or the Upanishad'
 - **परतन्त्र** (4.24, 4.73, 4.74) is "dependent", the word's Buddhist sense, which fits its pairing with "imagined"
   (कल्पित). Shankara's commentary reads "another school's teaching".
 - **विशारद** (4.93, 4.94, 4.100) is "fearless", its ordinary sense; the commentary prefers "pure".
-- **2.20:** भूतानि is "the elements", since the list names what different schools take as first; "beings" is also possible.
-- **2.27:** लैङ्गाः is "the grammarians", our reading of the word. **3.15:** लोह is "metal"; it can also mean iron or copper.
+- **1.10:** the genitive सर्वभावानाम् is read as Shankara reads it: as the rope is the nondual and true thing of the
+  snake and the rest, so is Turya of all things (base print p. 108).
+- **2.4:** the ablative अन्तःस्थानात् is taken with भिद्यते, as in Shankara's commentary: dream things differ from
+  waking things by being inside and enclosed, and both are unreal (base print p. 124).
+- **2.20:** भूतानि is "the elements", since the list names what different schools take as first; "beings" is also
+  possible.
+- **2.27:** लैङ्गाः is "the grammarians", our reading of the word. **3.15:** लोह is "metal"; it can also mean iron or
+  copper.
+- **2.30:** कल्पयेत् is "may imagine"; Shankara takes it as interpreting the Veda, giving each sentence its purpose
+  (base print p. 135).
+- **2.33:** the nondual is the real ground of the imagining, as the rope is when a snake is imagined (base print p.
+  139).
 
 **4.67.** Both prints (Vani Vilas, p. 213; Roer, p. 567) set a space in the last quarter, तन्मते नैव गृह्यते, which read as
 spaced would say "in that view ... not grasped at all". It is one phrase, तन्मतेन एव, "only through the thought of the
@@ -194,6 +204,12 @@ word does not move).
   4.47, 4.72, 4.74, 4.79, 4.83, 4.84, 4.89 to 4.91 and 4.99. Changed only so that one Sanskrit term or repeated line has one
   English form: 1.1 to 1.4, 1.11, 3.21, 3.48, 4.6, 4.7, 4.19, 4.31, 4.32, 4.61, 4.62, 4.71, 4.73 and 4.92; and "Self" to
   "self" in chapters 2 and 3.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. Of 19 points, 4 were accepted, 6 in part and 9 rejected. The sense changed in 1.10 (the nondual reality
+  of all things), 2.4 (dream is what being inside and enclosed sets apart), 2.14 (two times, each measured by the
+  other) and 2.33 (imagined through unreal things and through the nondual). English changed as well in 1.11, 2.2,
+  2.16, 2.28, 2.30 and 2.36. Nothing changed in chapters 3 and 4. No Sanskrit letter and no status changed.
 
 ## Not yet done
 

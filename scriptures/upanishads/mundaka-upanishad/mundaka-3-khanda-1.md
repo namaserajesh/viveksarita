@@ -19,7 +19,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 59, page image read twice ind
 जुष्टं यदा पश्यत्यन्यमीश-  
 मस्य महिमानमिति वीतशोकः ॥ २ ॥  
 
-EN (ours): On that same tree a person sinks into grief, bewildered by helplessness. When they see the other, the Lord, at peace, and know its greatness, their grief is gone.
+EN (ours): On that same tree a person, sunk down, grieves in helplessness, bewildered. When they see the other, the Lord, at peace, and (see) its greatness, their grief is gone.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 60, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n85), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n79), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 312 and 313: agrees; Basu's 1911 print (Madhva's text), PDF p. 266: agrees.
@@ -41,7 +41,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 62, page image read twice ind
 आत्मक्रीड आत्मरतिः क्रियावा-  
 नेष ब्रह्मविदां वरिष्ठः ॥ ४ ॥  
 
-EN (ours): This is the life that shines forth in all beings. One who knows it is wise and talks no more of other things; at play in the self, delighting in the self, active, such a one is the best of those who know Brahman.
+EN (ours): This is the breath that shines forth in all beings. Knowing it, the wise one talks no more of other things; at play in the self, delighting in the self, active, such a one is the best of those who know Brahman.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 63, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n88), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n82), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 314 to 316: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 267: agrees.
@@ -52,7 +52,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 63, page image read twice ind
 अन्तः शरीरे ज्योतिर्मयो हि शुभ्रो  
 यं पश्यन्ति यतयः क्षीणदोषाः ॥ ५ ॥  
 
-EN (ours): This self is always won by truth, austerity, right knowledge and a chaste life. Within the body, made of light and pure, it is seen by seekers whose faults are gone.
+EN (ours): This self is always won by truth, austerity, right knowledge and a chaste life. Within the body, made of light and pure, it is seen by ascetics whose faults are gone.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 64, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n89), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n83), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets अन्तःशरीरे as one word; it is stored with a space. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 316 and 317: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 269: agrees.
@@ -74,7 +74,7 @@ Check: base: the 1910 Vani Vilas print, printed pp. 65 and 66, page image read t
 दूरात्सुदूरे तदिहान्तिके च  
 पश्यत्स्विहैव निहितं गुहायाम् ॥ ७ ॥  
 
-EN (ours): Vast, divine, beyond thought, it shines, finer than the finest; it is farther than the far and near here as well, hidden in the cave (of the heart) of those who see.
+EN (ours): Vast, divine, its form beyond thought, it shines, finer than the finest; it is farther than the far and near here as well, right here in those who see, hidden in the cave (of the heart).
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 66, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n91), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n85), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 318 and 319: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 272: agrees.
@@ -85,7 +85,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 66, page image read twice ind
 ज्ञानप्रसादेन विशुद्धसत्त्व-  
 स्ततस्तु तं पश्यते निष्कलं ध्यायमानः ॥  
 
-EN (ours): It is not grasped by the eye, nor by speech, nor by the other senses, nor by austerity or rites. When the mind is made pure by the clear light of knowledge, then, in meditation, one sees it, the one without parts.
+EN (ours): The eye does not grasp it, nor does speech, nor the other senses, nor austerity or rites. When the mind is made pure by the calm clearness of knowledge, then, in meditation, one sees it, the one without parts.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 67, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n92), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n86), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no verse number; numbered by place, as the witnesses number it. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 319: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 273: agrees.
@@ -107,7 +107,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 68, page image read twice ind
 तं तं लोकं जयते तांश्च कामां-  
 स्तस्मादात्मज्ञं ह्यर्चयेद्भूतिकामः ॥१०॥  
 
-EN (ours): Whatever world a person of pure mind thinks of, and whatever wishes they wish, they win that world and those wishes. So anyone who wants well-being should honor one who knows the self.
+EN (ours): Whatever world a person of pure mind sets the mind on, and whatever wishes they wish, they win that world and those wishes. So anyone who wants well-being should honor one who knows the self.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 69, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n94), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n88), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 320 and 321: reads जायते for जयते; otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 276: reads जायते for जयते; otherwise agrees. Where Roer and Basu read जायते, the Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 43, page image read once, agrees with the base: जयते.

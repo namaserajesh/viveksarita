@@ -241,6 +241,8 @@ Places marked as uncertain:
 - **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   base text. No English line changed; notes changed at 31, 40 and 45. No Sanskrit letter and no status changed.
+- **2026-12-27, English of one line.** In 38 "(in its target)" is now marked as supplied, together with Mundaka 2.2.4,
+  which has the same verse.
 
 ## Not yet done
 

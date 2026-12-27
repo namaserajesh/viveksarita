@@ -19,7 +19,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 33, page image read twice ind
 अप्राणो ह्यमनाः शुभ्रो  
 ह्यक्षरात्परतः परः ॥ २ ॥  
 
-EN (ours): Shining and formless is that person, outside and within, unborn, without breath and without mind, pure, higher than the high imperishable.
+EN (ours): Divine and formless is that person, outside and within, unborn, without breath and without mind, pure, and higher than the high imperishable.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 34, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n59), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n53), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Corrected on 2026-12-22 to what the print shows: परः for परं; Shankara's commentary takes the word with the person (परो निरुपाधिकः पुरुष, Roer's print, PDF p. 292). Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 291 and 292: agrees in words, setting स वाह्याभ्यन्तरो as two words, differing otherwise in spelling only; Basu's 1911 print (Madhva's text), PDF p. 244: agrees in words, setting स बाह्याभ्यन्तरो as two words.
@@ -52,7 +52,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 37, page image read twice ind
 पुमान्रेतः सिञ्चति योषितायां  
 बह्वीः प्रजाः पुरुषात्संप्रसूताः ॥ ५ ॥  
 
-EN (ours): From it comes fire, whose fuel is the sun; from the moon, the rain cloud; (from the cloud) plants on the earth; a man pours seed into a woman: so many creatures are born from that person.
+EN (ours): From it comes fire, whose fuel is the sun; from the moon, the rain cloud; (from the cloud) plants on the earth; a man pours seed into a woman; (in this way) many creatures are born from that person.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 38, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n63), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n57), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 295: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 247: reads समिधो ऽयश्च for समिधो यस्य, its gloss explaining यस्य and saying that Madhva reads अयः च; otherwise agrees.
@@ -74,7 +74,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 39, page image read twice ind
 प्राणापानौ व्रीहियवौ तपश्च  
 श्रद्धा सत्यं ब्रह्मचर्यं विधिश्च ॥ ७ ॥  
 
-EN (ours): From it the gods are born in many kinds, the Sadhyas, humans, cattle, birds, the in-breath and the out-breath, rice and barley, austerity, faith, truth, chastity and the rule of life.
+EN (ours): From it the gods are born in many kinds, the Sadhyas, humans, cattle, birds, the in-breath and the out-breath, rice and barley, austerity, faith, truth, chastity and the rule (for what is to be done).
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 40, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n65), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n59), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 296 and 297: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 249: agrees in words, writing the Vedic nasal sign in वयाꣳसि.

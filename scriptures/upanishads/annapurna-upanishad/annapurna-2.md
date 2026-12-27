@@ -338,7 +338,7 @@ Check: base: the 1921 Adyar print, printed p. 44, page image read twice independ
 यतो वाचो निवर्तन्ते विकल्पकलनान्विताः ।  
 विकल्पसंक्षयाज्जन्तोः पदं तदवशिष्यते ॥ ३४ ॥  
 
-EN (ours): The place from which words turn back, together with the suppositions of imagining, is what remains for a creature when imagining has wholly worn away.
+EN (ours): What remains for a creature, when imagining has wholly worn away, is the place from which words turn back together with the suppositions of imagining.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 44, page image read twice independently on 2026-12-24 (leaf n77; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 431, page image read twice independently on 2026-12-24: agrees in words.
