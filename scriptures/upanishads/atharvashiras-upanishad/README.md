@@ -70,9 +70,10 @@ numbers of the two prints do not match, so those of the Nirnaya Sagar print cann
   heading and its chant (अथर्वशिरसामर्थमनर्थप्रोतवाचकम् and so on), the ॐ before the text, the peace chant (ॐ भद्रं
   कर्णेभिरिति शान्तिः), its closing line (इत्यथर्वशिरउपनिषत्समाप्ता) and the passages that only it has, named below.
 - **The rows of dots:** in 7 to 39 the dots are the print's own marks for the words यो ह वै रुद्रः स भगवान् before
-  each name and तस्मै वै नमो नमः after it, given in full in 6. They are stored as printed, and nothing is filled in;
-  by the commentary Om, भूर्भुवः सुवः and the closing words of 6 are to be repeated as well. The English supplies the
-  shorter formula in parentheses.
+  each name and तस्मै वै नमो नमः after it, given in full in 6. They are stored as printed, but a row that stands alone
+  on its line in the print (12 and seven others) is set with the words it belongs to, and nothing is filled in; by the
+  commentary Om, भूर्भुवः सुवः and the closing words of 6 are to be repeated as well. The English supplies the shorter
+  formula in parentheses.
 - **What only the base print has:** the salutations to Maheshvara, Uma, Vinayaka, the world of men (जनः), the world of
   discipline (तपः), the stars, breath, and what has been, is and will be (8, 9, 10, 18, 19, 28, 30 and 35), and one of
   the two to truth (20 and 39); भूर्भुवः सुवः in 6; the name महादेवः in 44 and 60 (the Nirnaya Sagar print explains

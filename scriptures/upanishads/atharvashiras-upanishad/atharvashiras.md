@@ -119,8 +119,7 @@ Check: base: the 1925 Adyar print, printed p. 23, page image read twice independ
 
 ## 12
 
-. . .  
-यश्चेन्द्रः . . . ॥ १२ ॥  
+. . . यश्चेन्द्रः . . . ॥ १२ ॥  
 
 EN (ours): (He who is indeed Rudra is the Blessed one,) and he who is Indra: (to him indeed we bow, we bow).
 
@@ -157,8 +156,7 @@ Check: base: the 1925 Adyar print, printed p. 23, page image read twice independ
 
 ## 16
 
-. . .  
-यश्च सुवः . . . ॥ १६ ॥  
+. . . यश्च सुवः . . . ॥ १६ ॥  
 
 EN (ours): (He who is indeed Rudra is the Blessed one,) and that which is suvah: (to him indeed we bow, we bow).
 
@@ -176,8 +174,7 @@ Check: base: the 1925 Adyar print, printed p. 23, page image read twice independ
 
 ## 18
 
-. . .  
-यश्च जनः . . . ॥ १८ ॥  
+. . . यश्च जनः . . . ॥ १८ ॥  
 
 EN (ours): (He who is indeed Rudra is the Blessed one,) and that which is janah: (to him indeed we bow, we bow).
 
@@ -195,8 +192,7 @@ Check: base: the 1925 Adyar print, printed p. 23, page image read twice independ
 
 ## 20
 
-. . .  
-यच्च सत्यम् . . . ॥ २० ॥  
+. . . यच्च सत्यम् . . . ॥ २० ॥  
 
 EN (ours): (He who is indeed Rudra is the Blessed one,) and that which is truth: (to him indeed we bow, we bow).
 
@@ -214,8 +210,7 @@ Check: base: the 1925 Adyar print, printed p. 23, page image read twice independ
 
 ## 22
 
-. . .  
-याश्चापः . . . ॥ २२ ॥  
+. . . याश्चापः . . . ॥ २२ ॥  
 
 EN (ours): (He who is indeed Rudra is the Blessed one,) and those which are the waters: (to him indeed we bow, we bow).
 
@@ -252,8 +247,7 @@ Check: base: the 1925 Adyar print, printed p. 23, page image read twice independ
 
 ## 26
 
-. . .  
-यश्च सूर्यः . . . ॥ २६ ॥  
+. . . यश्च सूर्यः . . . ॥ २६ ॥  
 
 EN (ours): (He who is indeed Rudra is the Blessed one,) and he who is the sun: (to him indeed we bow, we bow).
 
@@ -271,8 +265,7 @@ Check: base: the 1925 Adyar print, printed p. 23, page image read twice independ
 
 ## 28
 
-. . .  
-यानि च नक्षत्राणि . . . ॥ २८ ॥  
+. . . यानि च नक्षत्राणि . . . ॥ २८ ॥  
 
 EN (ours): (He who is indeed Rudra is the Blessed one,) and those which are the stars: (to him indeed we bow, we bow).
 
@@ -299,8 +292,7 @@ Check: base: the 1925 Adyar print, printed p. 23, page image read twice independ
 
 ## 31
 
-. . . यश्च कालः  
-. . . ॥ ३१ ॥  
+. . . यश्च कालः . . . ॥ ३१ ॥  
 
 EN (ours): (He who is indeed Rudra is the Blessed one,) and he who is time: (to him indeed we bow, we bow).
 
