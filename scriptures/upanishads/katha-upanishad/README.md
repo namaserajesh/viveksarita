@@ -212,8 +212,9 @@ words defend, and the stored text is Shankara's):
 - **2.1.5 and 2.1.12, न ततो विजुगुप्सते:** MM (pp. 15, 16): fears no more; Whitney (p. 105): feels no abhorrence; Roer (pp.
   110 to 111), after Shankara: no longer tries to guard the self. Ours: "no longer shrinks from anything".
 - **2.1.6 and 2.1.7:** abrupt and obscure. MM (p. 15, note) supplies "knows" from 2.1.4; Whitney (p. 105) calls 2.1.6
-  nonsense without emendation; Roer (pp. 110 to 111) follows Shankara (Hiranyagarbha, and Aditi as the senses). Ours
-  stays with the words and supplies no verb.
+  nonsense without emendation; Roer (pp. 110 to 111) follows Shankara (Hiranyagarbha, and Aditi as the senses). In
+  2.1.6 the first-born (जातम्, तिष्ठन्तम्) is what is seen, and ours follows the commentary on the page (printed pp. 194 to
+  195): whoever sees him, dwelling with the beings, sees Brahman. In 2.1.7 ours stays with the words and supplies no verb.
 - **2.2.13, नित्यो नित्यानां:** the stored reading, "the eternal among the eternal", is a manuscript reading of Shankara's text,
   but which reading he wrote is not settled (see its Check line and the corrections log); Roer (p. 115) and MM (pp. 19 to 20) translate the witnesses' नित्योऽनित्यानां, "the eternal
   among things that pass". Whitney (p. 109) notes both and leans to the stored one for its match with "the conscious
@@ -371,11 +372,12 @@ their copies there, so their blocks here are not proposed.
 - **Page map:** 1.1.23 lies wholly on PDF p. 165, as both readers noted.
 - **Conventions applied to the print** (listed under Edition and conventions): 241 anusvara and visarga marks supplied from
   the witnesses; ꣳ written ं; verse numbers written ॥ N ॥, eleven of them missing in the print.
-- **Outside review (2026-12-27, approved by Rajesh Namase the same day; GitHub issue #229):** four English lines changed to
+- **Outside review (2026-12-27, approved by Rajesh Namase the same day; GitHub issue #229):** five English lines changed to
   follow the commentary on the page. 1.1.26 has the chariots (वाहाः, glossed रथादयः) for the horses; 1.2.13 draws the self
   out of the body and makes Brahman the dwelling open to Nachiketas, with its Meanings entry; 1.2.18 says that nothing
-  else came from the self; 1.3.1 no longer gives सुकृतस्य twice. 1.1.17 has the US spelling "forever". No Sanskrit and no
-  status changed.
+  else came from the self; 1.3.1 no longer gives सुकृतस्य twice; 2.1.6 makes the first-born the one who is seen, and no
+  longer the one who looks, with its Meanings entry. 1.1.17 has the US spelling "forever". No Sanskrit and no status
+  changed.
 
 ## Not yet done
 

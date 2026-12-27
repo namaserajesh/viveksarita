@@ -9,9 +9,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
 ### Fixed
-- Seven English lines of three released Upanishads (approved by Rajesh Namase, 2026-12-27; GitHub issue #229, batch 11):
-  Isha 8, Kena 1.2, Katha 1.1.17, 1.1.26, 1.2.13, 1.2.18 and 1.3.1 now follow the printed commentaries, 1.1.17 in
-  spelling only. Caution lines are added on Isha 3, 9, 12 and 17 and on Kena 1.5, 1.6, 1.8 and 1.9. No Sanskrit and no
+- Eight English lines of three released Upanishads (approved by Rajesh Namase, 2026-12-27; GitHub issue #229, batch 11):
+  Isha 8, Kena 1.2, Katha 1.1.17, 1.1.26, 1.2.13, 1.2.18, 1.3.1 and 2.1.6 now follow the printed commentaries,
+  1.1.17 in spelling only. Caution lines are added on Isha 3, 9, 12 and 17 and on Kena 1.5, 1.6, 1.8 and 1.9. No Sanskrit and no
   status changed.
 - Nearly every unreleased Upanishad (GitHub issue #229, batches 2 to 10 and 12 to 15): an outside reader wrote out a
   meaning of every passage from the Sanskrit and reported where ours differs, and each point was checked against the
