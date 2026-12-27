@@ -4,11 +4,12 @@ The *Kaivalya Upanishad*: 24 numbered passages, verse with a prose opening and c
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1925 Nirnaya Sagar print; that choice
-is ours, made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings)
-done 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review of the
-text, the statuses and every English line) done 2026-12-23, its fixes applied the same day (see the Corrections log).
-Stage 4 (indexes, MAP rows, caution lines) is not done. The introduction below is a draft. The text is registered in
-`docs/texts.json` with `released: false`.
+was made for this text on 2026-12-23 (see Edition and conventions) and confirmed by Rajesh Namase, 2026-12-27. Stage 3
+(meanings) done 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context
+review of the text, the statuses and every English line) done 2026-12-23, its fixes applied the same day (see the
+Corrections log). Stage 4 (indexes and caution lines) done 2026-12-27. The introduction below is approved (Rajesh
+Namase, 2026-12-27). The text is registered in `docs/texts.json` with `released: false`: it is not on the public site
+yet.
 
 **Name.** The base print heads the text कैवल्योपनिषत् ॥ १३ ॥ (the thirteenth Upanishad in its book) and closes it
 इत्यथर्ववेदीया कैवल्योपनिषत्समाप्ता ॥ १३ ॥, so the registry's Devanagari title is कैवल्योपनिषत्. The Adyar print heads
@@ -17,7 +18,7 @@ it the same.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved by Rajesh Namase, 2026-12-27)
 
 > Ashvalayana asks Parameshthin, the Grandfather, for the knowledge of Brahman (1). The answer names the way: faith,
 > devotion and meditation (2), and giving up in place of action, offspring or wealth (3, 4). The sage sits in a lonely
@@ -182,6 +183,66 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
   recites. अविमुक्त is kept as a name. कृत्याकृत्यात् is "what should and should not be done", that is, faults in
   duty; "what was done and not done" is also possible.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Kaivalya is a teaching on
+   Brahman, the self and release, spoken in the names of Shiva, and it rests on the Upanishads' own belief; in a
+   mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`kaivalya.md`](kaivalya.md),
+   copy the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
+   gives, unless the row says otherwise.
+2. Format: `Kaivalya 2: "श्रद्धाभक्तिध्यानयोगादवैहि" (know it through the yoga of faith, devotion and meditation).`
+3. Hard lines apply: a line supports the point and never labels a person. Two passages say there is no other way (9,
+   and the second half of 10); never point either at someone who follows another path.
+4. **From 17 to 23 the voice is "I", and it means the one self.** Never hand 16 ("that is you indeed") or any of 17 to
+   22 to someone in mania or psychosis or who believes they are God, and never use them to deny a loss or excuse a
+   wrong. Never hand any passage on death, rebirth, dream or release to someone who is grieving, ill or in crisis as
+   if their pain did not matter. The passages that read worst that way are in the do-not-use list below.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| A talk on where to begin: faith, devotion and meditation taken together | **2** | श्रद्धाभक्तिध्यानयोगादवैहि | And the Grandfather said to him: Know (it) through the yoga of faith, devotion and meditation. Quote these words only; the Grandfather says them to Ashvalayana, who has asked for the knowledge of Brahman |
+| One Lord under many names (a group that shares the tradition, where members pray to different gods) | **8** | स ब्रह्मा स शिवः सेन्द्रः सोऽक्षरः परमः स्वराट् । स एव विष्णुः स प्राणः स कालोऽग्निः स चन्द्रमाः | He is Brahma, he is Shiva, he is Indra, he is the imperishable, the highest, the self-ruler. He himself is Vishnu, he is breath, he is time (and) fire, he is the moon. The whole passage. "He" is the Lord of passage 7, the companion of Uma, so never quote it to rank Shiva over Vishnu; Skanda 8 names the two as equals |
+| Seeing oneself in others, and others in oneself | **10** | सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि | Seeing clearly the self that stands in all beings, and all beings in the self, one goes to the highest Brahman, by no other means. Quote the first half only; the second half says "by no other means", which can sound like a verdict on another path |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Making a place and a posture for meditation | **5** | विविक्तदेशे च सुखासनस्थः शुचिः समग्रीवशिरःशरीरः | And in a lonely place, seated at ease, clean, with neck, head and body in line, in the last stage of life (the renouncer's), (the sage) holds back all the senses and bows with devotion to the sage's own teacher. Quote the first half only; the second half speaks of the renouncer's stage of life and of holding back all the senses. It is a description of a sage's seat, not health advice |
+| Keeping up a practice that seems to give nothing yet | **11** | ज्ञाननिर्मथनाभ्यासात्पापं दहति पण्डितः | Making the self the (lower) fire stick and the syllable Om the upper fire stick, the wise person burns up evil by practice of the churning of knowledge. Quote the second half; the first half names the two fire sticks, which give fire only after long churning. It speaks of knowledge of the self, and never means that a practice clears a wrong done to someone |
+| Caught up in what I enjoy, and asking what in me only watches | **18** | तेभ्यो विलक्षणः साक्षी | Whatever in the three abodes is the enjoyed, the enjoyer and the enjoyment, I am different from these: the witness, consciousness alone, always Shiva. Quote these words only: "I am different from these: the witness". The passage goes on to "always Shiva", said of the one self |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 3 | Not by action, offspring or wealth, but by giving up: said to someone who is childless, has lost a child or is short of money, it makes light of what they lack or have lost. Never a reason to leave a family. Never guidance |
+| 4 | Release "at the time of the final end", promised to ascetics: said to someone dying or bereaved it reads as a promise about what follows death, and one that leaves out everyone who is no ascetic. Never guidance |
+| 5 | "The last stage of life" and "a lonely place" describe a renouncer's seat for meditation; aimed at someone old, ill or cut off from others they can sound like words about their own state. In Index B for its first half, as private counsel only |
+| 9 | "One passes beyond death; there is no other path to release": to someone dying or bereaved a promise of escape from death, and to someone on another path a word that puts their faith down. Never guidance |
+| 12 | Women listed beside food and drink as things to be enjoyed: speaks of women in the terms of its age. Never guidance |
+| 13 | Pain in a world the dreamer has made up, and happiness when all dissolves in deep sleep: said to someone in pain or grief it can sound as if they made up their suffering, and to someone who longs not to wake it can sound like an invitation. Never guidance |
+| 14 | A person's state tied to "the actions of another birth": said to someone ill, disabled or bereaved it can be heard as blame. Never guidance |
+| 16 | "That is you indeed", said of the one self in all: to someone in mania or psychosis, or who believes they are God, it can sound like proof. Never guidance |
+| 17, 19, 20 | "I am that Brahman", "in me alone everything was born", "I am the person, the Lord", said of the one self: to someone in mania or psychosis, or who believes they are God, they can feed the delusion. Never guidance |
+| 18 | "I am different from these ... always Shiva": the same risk as 17, 19 and 20. In Index B for three words, as private counsel only |
+| 21 | No hands or feet, seeing without eyes, hearing without ears, said of the one self: to someone who is blind or deaf or has lost a limb it can make light of the loss, and it carries the same risk as 17, 19 and 20. Never guidance |
+| 22 | "No merit or evil", "no destruction, no birth", "I alone am to be known", said of the one self: never an excuse for a wrong done to someone, never to a person facing death or grief, and the same risk as 17, 19 and 20. Never guidance |
+| 24 | Study of the Shatarudriya said to purify one of drinking, of killing a Brahmin and of stealing gold: to someone who struggles with drink, or who did or suffered such a wrong, it can sound as if a recitation wipes the act away. Singling out the killing of a Brahmin ranks lives by caste, and "the place of aloneness", which means release, wounds someone lonely. Never guidance |
+
+The rest of the text (1, 2, 6, 7, 8, 10, 11, 15, 23) carries no caution. 1 is the student's request, 6 and 7 the
+meditation on the Lord, 15 the birth of the elements, and 23 runs on into 24, so these five are in no index.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-23, ingest.** Two readers transcribed the 24 passages from the page images of the 1925 Nirnaya Sagar
@@ -197,6 +258,9 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
   of sandhi only taken out) and 23 (the place of मम now shown). Looked at again on the page images: the base for 8,
   and the witness for 11, which prints पापं as the base does, and for 23. Notes added or corrected: 1, 2, 5, 12, 14,
   17, 21, 24, and in the terms कैवल्य, सर्व and सकल. Caution leads added: 5, 16 to 22, 24. No Sanskrit was changed.
+- **2026-12-27, stage 4.** Added: How to use a line, Index A (3 passages), Index B (3), the do-not-use list, and a
+  caution line in the block of 15 passages (3, 4, 5, 9, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 24), with their rows
+  in `docs/caution-labels.tsv`. No caution lead was dropped. No Sanskrit, English line or status was changed.
 - **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   witness. English changed in 11 ("steady" had nothing behind it) and 14 (the living being dreams or is awake). Notes
@@ -206,31 +270,6 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
 
 Stage 5, the fresh-context review, was done on 2026-12-23 (see the Corrections log). Still open:
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
-  and the stage 5 review, for whoever writes that list:
-  - **3:** Never quote to someone who is childless, who has lost a child or who is in money trouble: it sets offspring
-    and wealth aside as of no use. Never quote it as a reason to leave a family.
-  - **4:** Never quote to someone who is dying, or to the bereaved, as a promise about what follows death: it speaks
-    only of ascetics.
-  - **5:** Never quote to someone who is old, ill or dying, or to someone who is isolated: "the last stage of life"
-    and "a lonely place" describe a renouncer's seat for meditation.
-  - **9:** Never quote to someone who is dying or bereaved as a promise of escaping death, and never to put down
-    another person's path.
-  - **12:** Never quote to a woman, or about women: it lists women beside food and drink as things to be enjoyed.
-  - **13:** Never quote to someone in pain, ill or in grief: it makes pain sound like something they have made up.
-    Never quote it to someone who longs to sleep and not wake.
-  - **14:** Never quote to someone who is ill, disabled or bereaved: the actions of another birth can be heard as
-    blame for their suffering.
-  - **16 to 22:** Never quote to someone in mania or psychosis, or who believes they are God: "I am the Lord", "I
-    alone am to be known" and "everything was born in me" are said of the one self, and can feed a delusion.
-  - **21:** Never quote to someone who is blind, deaf or has lost a limb: it speaks of the self, and can sound like
-    making light of their loss.
-  - **22:** Never quote to someone facing death or grief to deny their loss, and never as an excuse for a wrong done:
-    "no merit or evil" is said of the self.
-  - **24:** Never quote to someone who struggles with drink, or to anyone guilty of or hurt by a killing or a theft:
-    it can sound as if a recitation wipes the act away. Never quote it as a promised reward, and never in a talk of
-    caste, since it singles out the killing of a Brahmin. Never quote "the place of aloneness" to someone who is
-    lonely or cut off from others.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Nirnaya Sagar print as the base for
-  this text is ours.
+- **Release**: a separate yes from Rajesh Namase, then `released: true` in `docs/texts.json`.
+- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
