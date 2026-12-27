@@ -8,8 +8,8 @@ was made for this text on 2026-12-23 (see Edition and conventions) and confirmed
 (meanings) done 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context
 review of the text, the statuses and every English line) done 2026-12-23, its fixes applied the same day (see the
 Corrections log). Stage 4 (indexes and caution lines) done 2026-12-27. The introduction below is approved (Rajesh
-Namase, 2026-12-27). The text is registered in `docs/texts.json` with `released: false`: it is not on the public site
-yet.
+Namase, 2026-12-27). The text is registered in `docs/texts.json` and released to the
+public site on 2026-12-27 (Rajesh Namase, 2026-12-27).
 
 **Name.** The base print heads the text कैवल्योपनिषत् ॥ १३ ॥ (the thirteenth Upanishad in its book) and closes it
 इत्यथर्ववेदीया कैवल्योपनिषत्समाप्ता ॥ १३ ॥, so the registry's Devanagari title is कैवल्योपनिषत्. The Adyar print heads
@@ -268,11 +268,11 @@ meditation on the Lord, 15 the birth of the elements, and 23 runs on into 24, so
 - **2026-12-27, fresh review of stage 4.** A reviewer who had no part in the work construed every passage again and
   read the indexes, the caution lines and the approved introduction against it. No English line changed. Reworded:
   rules 0 and 4 under How to use a line, and the index rows for 2, 8, 11 and 18.
+- **2026-12-27, released.** Rajesh Namase, 2026-12-27: "Whatever is ready, push and deploy".
 
 ## Not yet done
 
 Stage 5, the fresh-context review, was done on 2026-12-23 (see the Corrections log). Still open:
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Release**: a separate yes from Rajesh Namase, then `released: true` in `docs/texts.json`.
 - **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).

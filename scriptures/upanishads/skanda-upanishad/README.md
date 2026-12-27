@@ -9,8 +9,8 @@ was made for this text on 2026-12-23 (see Edition and conventions) and confirmed
 (meanings) done 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context
 review of the text, the statuses and every English line) done 2026-12-23, its fixes applied the same day (see the
 Corrections log). Stage 4 (indexes and caution lines) done 2026-12-27. The introduction below is approved (Rajesh
-Namase, 2026-12-27). The text is registered in `docs/texts.json` with `released: false`: it is not on the public site
-yet.
+Namase, 2026-12-27). The text is registered in `docs/texts.json` and released to the
+public site on 2026-12-27 (Rajesh Namase, 2026-12-27).
 
 **Name.** The base print heads the text स्कन्दोपनिषत् ॥ ५३ ॥ (the fifty-third in its book) and closes it इति
 स्कन्दोपनिषत्समाप्ता, so the registry's Devanagari title is स्कन्दोपनिषत्. The Adyar print heads it the same.
@@ -220,11 +220,11 @@ place of Vishnu, so these five are in no index.
 - **2026-12-27, fresh review of stage 4.** A reviewer who had no part in the work construed every passage again and
   read the indexes, the caution lines and the approved introduction against it. No English line changed. The caution
   on 3 now also covers its "I am the unborn".
+- **2026-12-27, released.** Rajesh Namase, 2026-12-27: "Whatever is ready, push and deploy".
 
 ## Not yet done
 
 Stage 5, the fresh-context review, was done on 2026-12-23 (see the Corrections log). Still open:
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Release**: a separate yes from Rajesh Namase, then `released: true` in `docs/texts.json`.
 - **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).

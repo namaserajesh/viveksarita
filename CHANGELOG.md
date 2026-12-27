@@ -5,8 +5,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
-- Kaivalya and Skanda Upanishads: approved introductions and base print (Rajesh Namase, 2026-12-27), how to use a
-  line, both indexes, the do-not-use list and caution lines. Both stay unreleased.
+- Kaivalya and Skanda Upanishads released (Rajesh Namase, 2026-12-27): approved introductions and base print, how to
+  use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
 ### Fixed
 - Nearly every unreleased Upanishad (GitHub issue #229, batches 2 to 10 and 12 to 15): an outside reader wrote out a
