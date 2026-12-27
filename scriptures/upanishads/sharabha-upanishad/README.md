@@ -265,8 +265,7 @@ Places marked as uncertain:
   a word there; and the hymn of 9 to 15 is the gods', as the introduction now says.
 - **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
-  base text. English changed in 3 ("lord", singular) and 28 (the offering is made in Vishnu, the sacrifice). Notes
-  changed at 1, 28 and 30. No Sanskrit letter and no status changed.
+  base text. English changed in 3 ("lord", singular) and 28 (the offering is made in Vishnu, the sacrifice). Notes changed at 3, 19, 28 and 30. No Sanskrit letter and no status changed.
 
 ## Not yet done
 
