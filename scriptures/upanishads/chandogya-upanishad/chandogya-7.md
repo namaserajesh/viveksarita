@@ -124,7 +124,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 422, page image read twice
 मनो हि लोको मनो हि ब्रह्म मन उपा-  
 स्स्वेति ॥ १ ॥  
 
-EN (ours): Mind indeed is greater than speech. As a closed fist holds two amalaka fruits, or two jujubes, or two aksha nuts, so mind holds speech and name. When with the mind a person intends: Let me recite the mantras, then that person recites them. (When a person intends:) Let me do the works, then that person does them. (When a person intends:) Let me wish for sons and animals, then that person wishes for them. (When a person intends:) Let me wish for this world and that one, then that person wishes for them. For mind is the self, mind is the world, mind is Brahman. Meditate on mind.
+EN (ours): Mind indeed is greater than speech. As a fist holds two amalaka fruits, or two jujubes, or two aksha nuts, so mind holds speech and name. When with the mind a person intends: Let me recite the mantras, then that person recites them. (When a person intends:) Let me do the works, then that person does them. (When a person intends:) Let me wish for sons and animals, then that person wishes for them. (When a person intends:) Let me wish for this world and that one, then that person wishes for them. For mind is the self, mind is the world, mind is Brahman. Meditate on mind.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -482,7 +482,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 444, page image read twice
 जानीरन्स्मरेण वै पुत्रान्विजानाति स्म-  
 रेण पशून्स्मरमुपास्स्वेति ॥ १ ॥  
 
-EN (ours): Memory indeed is greater than space. So even if many people sat (together), if they did not remember they would hear no one, they would not think, they would not understand. But when they did remember, then they would hear, then they would think, then they would understand. It is by memory that a person recognizes sons, by memory animals. Meditate on memory.
+EN (ours): Memory indeed is greater than space. So even if many people sat (together), if they did not remember they would not hear anyone, nor think, nor understand. But when they did remember, then they would hear, then they would think, then they would understand. It is by memory that a person recognizes sons, by memory animals. Meditate on memory.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  

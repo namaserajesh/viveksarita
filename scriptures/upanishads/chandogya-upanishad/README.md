@@ -208,7 +208,7 @@ translator to an adhyaya, each working from the transcription and, for hard plac
 printed in the base print. No translation was opened while writing. On 2026-12-27 the lines of adhyayas 1 to 4 were
 compared by script with F. Max Muller's translation (Sacred Books of the East 1, 1879, public domain), and a few that
 shared a distinctive phrase or a long run of words with it were reworded; short plain sentences and formulas that the
-Sanskrit fixes were left. Adhyayas 5 to 8 have not yet been compared (see Not yet done).
+Sanskrit fixes were left. Adhyayas 5 to 8 were compared in the same way on the same day.
 
 Conventions, shared with the library's other Upanishads: आत्मन् is "self" and the self is "it"; ब्रह्म is "Brahman";
 प्राण is "breath" (मुख्यः प्राणः "the chief breath"); पुरुष is "person"; देवता is "deity" and देव "god"; अमृत is
@@ -1163,6 +1163,8 @@ in 1.3.12, 2.1.4 and 3.19.4); अधिपति, आधिपत्य "lord, l
   Kshatriyas". प्रशासन is "rule"; the commentary takes it as the right to teach this knowledge to students.
 - **5.4.1:** That world is heaven. The five fires of 5.4 to 5.8 are one comparison, each with its fuel, smoke, flame,
   embers and sparks.
+- **5.4.2:** "Faith" is, for the commentary, water: the fine water of the poured offerings, called faith because faith
+  goes with them. So the water of the question in 5.3.3 is there from the first offering on.
 - **5.5.1:** पर्जन्य is Parjanya, the god of rain; the name is kept here and in 5.22.2, as in 2.15.1 and 3.13.4. The
   clouds themselves have their own words, अभ्र and मेघ (5.10.6).
 - **5.7.1:** पुरुष is "man" here because it is set against the woman of 5.8.1.
@@ -1192,7 +1194,7 @@ in 1.3.12, 2.1.4 and 3.19.4); अधिपति, आधिपत्य "lord, l
 - **5.11.2:** वैश्वानर, "belonging to all people", is kept as Vaishvanara. अध्येति is "knows", "holds in mind". "On a
   teacher" is supplied from the commentary (आत्मन उपदेष्टारम्).
 - **5.11.3:** संपादयांचकार is the verb of 5.11.2, "settled"; "on a course" is supplied for the sense. The plain future
-  is "I shall not tell them quite everything"; "be able" follows the commentary (वक्तुं नोत्सहे).
+  is "I shall not tell them quite everything"; "cannot" follows the commentary (वक्तुं नोत्सहे).
 - **5.11.5:** स्वैरी and स्वैरिणी, man and woman who go as they please, are "loose man" and "loose woman".
 - **5.11.7:** Fuel in the hand is the sign of one who asks to be a student. उपनीय is the formal taking of a student.
 - **5.12.1:** Aupamanyava is Prachinashala of 5.11.1. सुतेजस् is "of fine brilliance": तेजस् is a quality here, as the
@@ -1219,8 +1221,8 @@ in 1.3.12, 2.1.4 and 3.19.4); अधिपति, आधिपत्य "lord, l
   it as the glow of the body; it is "heat" where it is the element beside water and food.
 - **5.23.2:** The print has no तृप्यति here, unlike the four parallel passages; "that person is satisfied" is supplied
   from them.
-- **5.24.4:** आत्मनि वैश्वानरे is read as the self of the one who gives (अस्य). The commentary takes it otherwise: the
-  food is offered in the Vaishvanara who dwells in the Chandala's body (चण्डालदेहस्थे वैश्वानरे).
+- **5.24.4:** अस्य, "that person's", could be the giver or the Chandala. The line follows the commentary: the food is
+  offered in the Vaishvanara who dwells in the Chandala's body (चण्डालदेहस्थे वैश्वानरे).
 - **5.24.5:** उपासते has its first sense here, "sit around", to match पर्युपासते; elsewhere it is "meditate on".
 
 Places marked as uncertain, looked at again in the stage 5 review:
@@ -1250,8 +1252,8 @@ Places marked as uncertain, looked at again in the stage 5 review:
 - 5.18.1: प्रादेशमात्रम् and अभिविमानम् are both disputed; the first is given literally, the second with the
   commentary.
 - 5.23.2: the print lacks तृप्यति after तृप्तिं; the verb is supplied in parentheses.
-- 5.24.4: आत्मनि वैश्वानरे is read as the self of the one who gives (अस्य); the commentary takes it as the Vaishvanara
-  who dwells in the Chandala's body (चण्डालदेहस्थे वैश्वानरे).
+- 5.24.4: आत्मनि वैश्वानरे could also be the self of the one who gives (अस्य); followed the commentary, the
+  Vaishvanara who dwells in the Chandala's body (चण्डालदेहस्थे वैश्वानरे).
 
 ### Adhyaya 6
 
@@ -1324,8 +1326,9 @@ adhyayas 2, 3 and 4).
 - **6.7.1:** The print sets नपिबतः as one word, "of one who does not drink", and its commentary explains it so.
   Divided न पिबतः, the line would say that the breath of one who drinks will not be cut off; the advice is the same.
 - **6.7.2:** न मा प्रतिभान्ति is "they do not appear to me"; the commentary says he does not see them in his mind.
-- **6.7.3:** "Fire" is supplied from the commentary (अग्नेः). ततोऽपि is "even beyond that"; "size" is supplied from
-  the commentary, which explains "that" as the size of the ember. अनुभवसि is "grasp".
+- **6.7.3:** "Fire" is supplied from the commentary (अग्नेः). ततोऽपि is "even than that"; "size" and "a little" are
+  supplied from the commentary, which explains "that" as the size of the ember and has "not even a little more"
+  (ईषदपि). अनुभवसि is "grasp".
 - **6.7.4:** प्रतिपेदे is "he had it, he knew it".
 - **6.7.5:** The same words as 6.7.3, turned to the opposite case. "Fire" and "size" are supplied from the commentary,
   as there.
@@ -1338,7 +1341,8 @@ adhyayas 2, 3 and 4).
   अपीत, "gone into". संपद् is "merge" throughout.
 - **6.8.2:** बन्धन is the tie, and so the place of the tie; प्राणबन्धन is "tied to breath". आयतन, "dwelling" in
   adhyayas 4 and 5, is "resting place" here, since a tied bird looks for a place to settle; 6.8.4 and 6.8.6 take up
-  the same word.
+  the same word. The commentary takes "the mind" here as the living self that has entered it, and "breath" as being,
+  the highest deity, so that the example goes on with the sleep of 6.8.1.
 - **6.8.3:** अशनाया means "hunger"; the text explains it by sound as the one that leads (नाय) the food (अशन). "Body"
   is supplied from the commentary (शरीरम्).
 - **6.8.4:** आयतन is "resting place", as in 6.8.2. प्रजाः is "creatures".
@@ -1371,8 +1375,8 @@ adhyayas 2, 3 and 4).
 - **6.13.1:** न विवेद is "he did not find it" or "did not know it"; we keep "find", since he is feeling for the salt
   in the water. The sentence goes on in 6.13.2.
 - **6.13.2:** The speakers are supplied. यथा विलीनमेव is read with the end of 6.13.1; the commentary joins it to the
-  father's next words. The commentary takes the first अन्त as the top of the water and the second as the bottom, and
-  gives "It is there always" (तच्छश्वत्संवर्तते), said of the salt, to the son.
+  father's next words. "At the top" and "at the bottom" are the commentary's senses of the two अन्त, "edge" (उपरि,
+  अधोदेशात्). The commentary also gives "It is there always" (तच्छश्वत्संवर्तते), said of the salt, to the son.
 - **6.13.3:** The refrain, as in 6.8.7.
 - **6.14.1:** प्रध्मायीत is "would cry out", as the commentary explains it. अधराङ् is literally "downward", the south.
   The commentary makes the last words the cry itself. The sentence goes on in 6.14.2.
@@ -1509,8 +1513,8 @@ food; as in 3.14.2); तदेष श्लोकः "On this there is this vers
   the stories of adhyaya 4 the same verb is "answered". आकाशमभिजायते, "is born toward space", the commentary explains
   by a sprout, which grows up toward space.
 - **7.12.2:** उरुगायवतः is "with wide room to move", as the commentary explains it.
-- **7.13.1:** कंचन is "no one" with the negative; the commentary supplies "sound" (शब्दम्): they would hear no sound
-  at all. विजानाति, elsewhere "understands", is "recognizes" with sons and animals, as the commentary explains ("these
+- **7.13.1:** नैव ... कंचन is "not ... anyone"; the commentary supplies "sound" (शब्दम्): they would hear no sound at
+  all. विजानाति, elsewhere "understands", is "recognizes" with sons and animals, as the commentary explains ("these
   are my sons").
 - **7.14.1:** The subject of all the verbs is स्मरः (memory); the commentary explains it as the person who remembers.
   आशा is "hope"; the commentary explains it as longing for what one does not yet have.
@@ -1635,6 +1639,7 @@ house" (8.15.1; as in adhyayas 2 and 4); उपतापिन् "ill" (8.4.2; 
 - **8.3.1:** अनृत is "untruth"; अस्य is taken as "of one's own", one's own people. "(again)" is Shankara's (पुनः).
 - **8.3.2:** अत्र, "there (within)", is the space in the heart, as Shankara takes it. The daily going is deep sleep
   (compare 8.6.3). इमाः सर्वाः प्रजाः is "all these creatures", as in 6.9.2, which speaks of the same deep sleep.
+  प्रत्यूढाः is "drawn away", after his हृताः and बहिरपकृष्टाः.
 - **8.3.3:** A play on sound: हृदि अयम्, "in the heart, this one", gives हृदयम्, "heart".
 - **8.3.4:** संप्रसाद is "the calm one", the self at rest in deep sleep; the same root gives संप्रसन्न, "wholly calm",
   in 8.6.3 and 8.11.1. "He" is the teacher of 8.1.2. The refrain returns in 8.7.4, 8.8.3, 8.10.1 and 8.11.1.
@@ -1656,7 +1661,8 @@ house" (8.15.1; as in adhyayas 2 and 4); उपतापिन् "ill" (8.4.2; 
   Soma; अपराजिता is "the unconquered". "(hall)" is his मण्डप, and he takes ब्रह्मणः here as Hiranyagarbha. The
   commentary explains a second तत् ("there") before अरश्च, as the witness reads; the base text prints one.
 - **8.6.1:** नाडी is "channel"; अणिमन् is "a fineness", a fine essence.
-- **8.6.2:** सृप्त is "slipped into", here and in 8.6.3.
+- **8.6.2:** सृप्त is "slipped into", here and in 8.6.3. आतत, "stretches out", of the road, and प्रतायन्ते, "stretch
+  out", of the rays, are from one root.
 - **8.6.3:** समस्त is "wholly gathered in". विजानाति is "knows" here and in 8.11.1, against "understands" elsewhere,
   because what the sleeper lacks is any awareness of a dream. तेजस् is "heat": it is the light and heat of the sun in
   the channels, and no personal gift. संपन्न is "endowed with" here (Shankara: pervaded by), against "merged" in
@@ -1776,6 +1782,11 @@ Places marked as uncertain, looked at again in the stage 5 review:
   the page numbers of thirteen passages removed, a note on chant figures wrongly set on 5.9.1 removed, and short or
   repeated words in the witness's readings now named with their neighbor. English lines, notes, terms and caution
   leads were revised adhyaya by adhyaya; the Meanings section and the caution leads below are the revised ones.
+- **2026-12-27, adhyayas 5 to 8 against a public-domain translation.** The lines were compared with F. Max Muller's
+  (1879) by script and by reading. 23 lines were reworded where a long run of words or a distinctive phrase was shared.
+  Four passages changed in sense, all to follow the commentary in the base print: 5.24.4 (the leavings are offered in the
+  Vaishvanara in the Chandala's body), 6.7.3 and 6.7.5 (how much an ember can burn) and 6.13.2 (sipping at the top, then
+  at the bottom). No Sanskrit letter and no status changed.
 - **2026-12-27, outside reading of adhyayas 1 to 4.** An outside reader wrote out a meaning of all 359 passages from
   the Sanskrit before opening our lines, and reported 90 points. Two fresh readers checked each point against the
   Sanskrit and the commentary in the base print: 3 were accepted, 35 in part and 52 rejected. English lines of 56
@@ -2391,6 +2402,5 @@ Places marked as uncertain, looked at again in the stage 5 review:
   - **8.15.1:** Never quote to justify harming a person or an animal (the exception is a rule about rites), nor to a
     bereaved person as a verdict on where the dead have gone.
 - **Terms across the eight adhyayas:** stage 5 was done adhyaya by adhyaya; one more pass should read the whole text for a term given two English words in two adhyayas.
-- **Meanings of adhyayas 5 to 8 against a public-domain translation**, as was done for adhyayas 1 to 4 and the Prashna.
 - **A second witness** of Shankara's text, to sort the recorded readings.
 - **Confirm the base print** (Rajesh Namase to decide): that the Vani Vilas print is the base for the Chandogya is inferred from his choice for the other Upanishads.

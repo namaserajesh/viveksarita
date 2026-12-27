@@ -1346,6 +1346,8 @@ Places marked as uncertain:
 
 ## Corrections log
 
+- **2026-12-27, wording of 6.1.8 to 6.1.12.** "How were you able to live without me?", with the simple past of the
+  Sanskrit, where the line had "have you been"; changed together with Chandogya 5.1.8 to 5.1.11, which tell the same story.
 - **2026-12-24, ingest.** Two readers for each part transcribed the 435 passages from the page images of the 1910
   print, each without seeing the other's work. The script comparison found five places, each looked at again on the
   enlarged page image (see Edition and conventions).
