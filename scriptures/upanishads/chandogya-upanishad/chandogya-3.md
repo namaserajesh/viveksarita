@@ -169,7 +169,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 146, page image read twice
 तद्व्यक्षरत्तदादित्यमभितोऽश्रयत्तद्वा ए-  
 तद्यदेतदादित्यस्य मध्ये क्षोभत इव ॥ ३ ॥  
 
-EN (ours): It flowed out and settled around the sun. That is what seems to stir in the middle of the sun.
+EN (ours): It flowed out and settled around the sun. That is what seems to quiver in the middle of the sun.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 146, page image read twice independently on 2026-12-23 (leaf n310; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23: agrees in words.
@@ -181,7 +181,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 146, page image read twice
 तानाममृतानि वेदा ह्यमृतास्तेषामेतान्य-  
 मृतानि ॥ ४ ॥  
 
-EN (ours): These are the essences of the essences: for the Vedas are essences, and these are their essences. These are the deathless of the deathless: for the Vedas are deathless, and these are their deathless (essences).
+EN (ours): These (forms) are the essences of the essences: for the Vedas are essences, and these are their essences. These are the deathless of the deathless: for the Vedas are deathless, and these are their deathless (essences).
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 146 and 147, page image read twice independently on 2026-12-23 (leaves n310 and n311; see README.md), the two reads agreeing on every letter. The print writes ꣳ in रसानाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23: agrees in words.
@@ -225,7 +225,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 149, page image read twice
 स्तमेता वसूनामेव तावदाधिपत्यं स्वा-  
 राज्यं पर्येता ॥ ४ ॥  
 
-EN (ours): As long as the sun will rise in the east and set in the west, so long will that person encompass the lordship and self-rule of the Vasus themselves.
+EN (ours): As long as the sun will rise in the east and set in the west, so long will that person hold the lordship and self-rule of the Vasus themselves.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 150, page image read twice independently on 2026-12-23 (leaf n314; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तावदाधिपत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 43, page image read once on 2026-12-23: agrees in words.
@@ -270,7 +270,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 151, page image read twice
 ऽस्तमेता रुद्राणामेव तावदाधिपत्यं स्वा-  
 राज्यं पर्येता ॥ ४ ॥  
 
-EN (ours): As long as the sun will rise in the east and set in the west, for twice as long will it rise in the south and set in the north. So long will that person encompass the lordship and self-rule of the Rudras themselves.
+EN (ours): As long as the sun will rise in the east and set in the west, for twice as long will it rise in the south and set in the north. So long will that person hold the lordship and self-rule of the Rudras themselves.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 151, page image read twice independently on 2026-12-23 (leaf n315; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तावदाधिपत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 43, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading रुद्राणामेतावदाधिपत्यꣳ for रुद्राणामेव तावदाधिपत्यꣳ.
@@ -315,7 +315,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 152, page image read twice
 स्तादस्तमेतादित्यानामेव तावदाधिपत्यं  
 स्वाराज्यं पर्येता ॥ ४ ॥  
 
-EN (ours): As long as the sun will rise in the south and set in the north, for twice as long will it rise in the west and set in the east. So long will that person encompass the lordship and self-rule of the Adityas themselves.
+EN (ours): As long as the sun will rise in the south and set in the north, for twice as long will it rise in the west and set in the east. So long will that person hold the lordship and self-rule of the Adityas themselves.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 152, page image read twice independently on 2026-12-23 (leaf n316; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तावदाधिपत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 43, page image read once on 2026-12-23: agrees in words.
@@ -360,7 +360,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 154, page image read twice
 ऽस्तमेता मरुतामेव तावदाधिपत्यं स्वा-  
 राज्यं पर्येता ॥ ४ ॥  
 
-EN (ours): As long as the sun will rise in the west and set in the east, for twice as long will it rise in the north and set in the south. So long will that person encompass the lordship and self-rule of the Maruts themselves.
+EN (ours): As long as the sun will rise in the west and set in the east, for twice as long will it rise in the north and set in the south. So long will that person hold the lordship and self-rule of the Maruts themselves.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 154, page image read twice independently on 2026-12-23 (leaf n318; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तावदाधिपत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 43, page image read once on 2026-12-23: agrees in words.
@@ -405,7 +405,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 155, page image read twice
 गस्तमेता साध्यानामेव तावदाधिपत्यं  
 स्वाराज्यं पर्येता ॥ ४ ॥  
 
-EN (ours): As long as the sun will rise in the north and set in the south, for twice as long will it rise above and set below. So long will that person encompass the lordship and self-rule of the Sadhyas themselves.
+EN (ours): As long as the sun will rise in the north and set in the south, for twice as long will it rise above and set below. So long will that person hold the lordship and self-rule of the Sadhyas themselves.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 155, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तावदाधिपत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 43, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading द्विस्तावदूर्ध्वमुदेतार्वागस्तमेता for द्विस्तावदूर्ध्व उदेतार्वागस्तमेता.
@@ -415,7 +415,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 155, page image read twice
 अथ तत ऊर्ध्व उदेत्य नैवोदेता नास्त-  
 मेतैकल एव मध्ये स्थाता तदेष श्लोकः ॥ १ ॥  
 
-EN (ours): Then, having risen upward from there, it will no longer rise or set. It will stand alone in the middle. On this there is this verse:
+EN (ours): Then, having risen upward from there, (the sun) will no longer rise or set. It will stand alone in the middle. On this there is this verse:
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 156, page image read twice independently on 2026-12-23 (leaf n320; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 43, page image read once on 2026-12-23: agrees in words.
@@ -426,7 +426,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 156, page image read twice
 कदाचन । देवास्तेनाहं सत्येन मा विरा-  
 धिषि ब्रह्मणेति ॥ २ ॥  
 
-EN (ours): There it is not so. Never has it set there, nor has it risen. Gods, by this truth may I not fall away from Brahman.
+EN (ours): There it is not (so). Never has it set there, nor has it risen. Gods, by this truth may I not fall away from Brahman.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 156, page image read twice independently on 2026-12-23 (leaf n320; see README.md), the two reads agreeing on every letter. The print writes ꣳ in देवास्तेनाहꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 43, page image read once on 2026-12-23: agrees in words.
@@ -469,7 +469,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 158, page image read twice
 द्भिः परिगृहीतां धनस्य पूर्णां दद्यादेतदेव  
 ततो भूय इत्येतदेव ततो भूय इति ॥ ६ ॥  
 
-EN (ours): and to no one else at all, even if someone should give him this (earth), encircled by water and full of wealth. This is greater than that, (he should say), this is greater than that.
+EN (ours): and to no one else at all, even if someone should give him (the teacher) this (earth), encircled by water and full of wealth. This is greater than that, (he should say), this is greater than that.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 158, page image read twice independently on 2026-12-23 (leaf n322; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
@@ -480,7 +480,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 158, page image read twice
 किंच वाग्वै गायत्री वाग्वा इदं सर्वं  
 भूतं गायति च त्रायते च ॥ १ ॥  
 
-EN (ours): The Gayatri is all this that has come to be, whatever there is here. The Gayatri is speech. Speech both sings and protects all this that has come to be.
+EN (ours): The Gayatri is all this that has come to be, whatever there is here. The Gayatri is speech. Speech is all this that has come to be: it both sings and protects (all this).
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 159, page image read twice independently on 2026-12-23 (leaf n323; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
@@ -652,7 +652,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 168 and 169, page image r
 लोकेष्विदं वाव तद्यदिदमस्मिन्नन्तः पुरुषे  
 ज्योतिः ॥ ७ ॥  
 
-EN (ours): Now the light that shines beyond this sky, above all, above everything, in the highest worlds, which have none higher, is the same as this light here within a person.
+EN (ours): Now the light that shines beyond this sky, on the heights above all, on the heights above everything, in the highest worlds, which have none higher, is the same as this light here within a person.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 169 and 170, page image read twice independently on 2026-12-23 (leaves n333 and n334; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
@@ -690,7 +690,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 173, page image read twice
 सर्वगन्धः सर्वरसः सर्वमिदमभ्यात्तोऽवा-  
 क्यनादरः ॥ २ ॥  
 
-EN (ours): Made of mind, with breath for its body and light for its form, whose resolve is true, with space for its self, having all action, all desire, all scent, all taste, reaching through all this, without speech, without agitation:
+EN (ours): Made of mind, with breath for its body and light for its form, whose resolve is true, with space for its self, having all action, all desire, all scent, all taste, reaching through all this, without speech, without concern:
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 174, page image read twice independently on 2026-12-23 (leaf n338; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23: agrees in words.
@@ -717,7 +717,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 176 and 177, page image r
 विचिकित्सास्तीति ह स्माह शाण्डिल्यः  
 शाण्डिल्यः ॥ ४ ॥  
 
-EN (ours): Having all action, all desire, all scent, all taste, reaching through all this, without speech, without agitation: this is my self within the heart, this is Brahman. On going from here I shall reach it: one who has this certainty, and has no doubt, (does reach it). So said Shandilya, Shandilya.
+EN (ours): Having all action, all desire, all scent, all taste, reaching through all this, without speech, without concern: this is my self within the heart, this is Brahman. On going from here I shall reach it: one who has this certainty, and has no doubt, (does reach it). So said Shandilya, Shandilya.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 177, page image read twice independently on 2026-12-23 (leaf n341; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23: agrees in words.
@@ -743,7 +743,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 179, page image read twice
 रोदिति सोऽहमेतमेवं वायुं दिशां वत्सं  
 वेद मा पुत्ररोदं रुदम् ॥ २ ॥  
 
-EN (ours): Its eastern direction is named Juhu, the southern is named Sahamana, the western is named Rajni, the northern is named Subhuta. The wind is their calf. Whoever knows this wind in this way as the calf of the directions does not weep in mourning for a son. I know this wind in this way as the calf of the directions: may I not weep in mourning for a son.
+EN (ours): Its eastern direction is named Juhu, the southern is named Sahamana, the western is named Rajni, the northern is named Subhuta. The wind is their calf. Whoever knows this wind in this way as the calf of the directions does not weep (in mourning) for a son. I know this wind in this way as the calf of the directions: may I not weep (in mourning) for a son.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 180, page image read twice independently on 2026-12-23 (leaf n344; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पुत्ररोदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23: agrees in words.
@@ -864,7 +864,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 185 and 186, page image r
 न्वायत्ताः प्राणा वावादित्या एते हीदं  
 सर्वमाददते ॥ ५ ॥  
 
-EN (ours): Now the (next) forty-eight years are the third pressing. The Jagati has forty-eight syllables, and the third pressing goes with the Jagati. The Adityas are attached to this (part) of it. The breaths are the Adityas, for they take up all this.
+EN (ours): Now the (next) forty-eight years are the third pressing. The Jagati has forty-eight syllables, and the third pressing goes with the Jagati. The Adityas are attached to this (part) of it. The breaths are the Adityas, for they take all this to themselves.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 186, page image read twice independently on 2026-12-23 (leaf n350; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यान्यष्टाचत्वारिꣳशद्वर्षाणि, तत्तृतीयसवनमष्टाचत्वारिꣳशदक्षरा, हीदꣳ (written ं). The nasal sign after हीद is printed without its tail (so also in a second scan, archive.org `wg1061`, leaf n368); by its place and size it is the ꣳ sign. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तृतीयसवनमष्टाचत्वारिꣳशदक्षरा for तत्तृतीयसवनमष्टाचत्वारिꣳशदक्षरा.
@@ -940,7 +940,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 188, page image read twice
 तस्मादाहुः सोष्यत्यसोष्टेति पुनरुत्पा-  
 दनमेवास्य तन्मरणमेवावभृथः ॥ ५ ॥  
 
-EN (ours): Therefore they say: Will bring forth, has brought forth. That is this person's being brought forth again. Death itself is the closing bath.
+EN (ours): Therefore they say (the same words of a mother and of one who presses the Soma): Will bring forth, has brought forth. That is this person's being brought forth again. Death itself is the closing bath.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 189, page image read twice independently on 2026-12-23 (leaf n353; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तन्मरणमेवास्यावभृथः for तन्मरणमेवावभृथः.
@@ -976,7 +976,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 190, page image read twice
 दैवतमाकाशो ब्रह्मेत्युभयमादिष्टं भवत्य-  
 ध्यात्मं चाधिदैवतं च ॥ १ ॥  
 
-EN (ours): One should meditate on mind as Brahman: this is with regard to the self. Now with regard to the gods: space is Brahman. So both are taught, with regard to the self and with regard to the gods.
+EN (ours): One should meditate on mind as Brahman: this is with regard to the self. Now with regard to the gods: (one should meditate on) space as Brahman. So both are taught, with regard to the self and with regard to the gods.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 192, page image read twice independently on 2026-12-23 (leaf n356; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.

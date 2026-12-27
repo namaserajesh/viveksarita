@@ -62,7 +62,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 13, page image read twice 
 सृज्यते यदा वै मिथुनौ समागच्छत  
 आपयतो वै तावन्योन्यस्य कामम् ॥ ६ ॥  
 
-EN (ours): This couple is joined together in this syllable, Om. When two partners come together, each brings the other's desire to attainment.
+EN (ours): This couple is united in this syllable, Om. When two partners come together, each brings the other's desire to attainment.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 14, page image read twice independently on 2026-12-23 (leaf n180; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सꣳसृज्यते (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 31, page image read once on 2026-12-23: agrees in words.
@@ -108,7 +108,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 16, page image read twice 
 वीर्यवत्तरं भवतीति खल्वेतस्यैवाक्षरस्यो-  
 पव्याख्यानं भवति ॥ १० ॥  
 
-EN (ours): By it both act, the one who knows this and the one who does not. But knowledge and ignorance are different. Only what one does with knowledge, with faith, with the hidden teaching, becomes stronger. This indeed is the further explanation of this very syllable.
+EN (ours): By it both perform (the rite), the one who knows this and the one who does not. But knowledge and ignorance are different. Only what one does with knowledge, with faith, with the hidden teaching, becomes stronger. This indeed is the further explanation of this very syllable.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 17, page image read twice independently on 2026-12-23 (leaf n183; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 31, page image read once on 2026-12-23: agrees in words.
@@ -595,7 +595,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 46, page image read twice 
 श्यते हिरण्यश्मश्रुर्हिरण्यकेश आप्रणखा-  
 त्सर्व एव सुवर्णः ॥ ६ ॥  
 
-EN (ours): Now the white light of the sun is itself sa, and the blue, the deep black, is ama: that is the Saman. And the golden person who is seen within the sun has a golden beard and golden hair, and is all gold, to the very tips of the nails.
+EN (ours): Now the white light of the sun is itself sa, and the blue, the deep black, is ama: that is the Saman. And the golden person seen within the sun has a beard of gold and hair of gold, and is all gold, down to the tips of the nails.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 47, page image read twice independently on 2026-12-23 (leaf n213; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 34, page image read once on 2026-12-23: agrees in words.
@@ -642,7 +642,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 50, page image read twice 
 च्यध्यूढं साम तस्मादृच्यध्यूढं साम  
 गीयते । चक्षुरेव सात्मामस्तत्साम ॥ २ ॥  
 
-EN (ours): Sight itself is the Rig verse, the self is the Saman. This Saman rests upon this Rig verse. So the Saman is sung resting upon the Rig verse. Sight itself is sa, the self is ama: that is the Saman.
+EN (ours): Sight itself is the Rig verse, the self (the image in the eye) is the Saman. This Saman rests upon this Rig verse. So the Saman is sung resting upon the Rig verse. Sight itself is sa, the self is ama: that is the Saman.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 50, page image read twice independently on 2026-12-23 (leaf n216; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तदेतदेतस्यामृच्यध्यूढꣳ, तस्मादृच्यध्यूढꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 34, page image read once on 2026-12-23: agrees in words.
@@ -679,7 +679,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 51, page image read twice 
 स्यैतस्य तदेव रूपं यदमुष्य रूपं यावमु-  
 ष्य गेष्णौ तौ गेष्णौ यन्नाम तन्नाम ॥ ५ ॥  
 
-EN (ours): Now the person who is seen within the eye is itself the Rig verse, the Saman, the uktha, the Yajus formula, Brahman. The form of this one is the very form of that one; the joints of that one are his joints; the name of that one is his name.
+EN (ours): Now the person who is seen within the eye is itself the Rig verse, the Saman, the uktha, the Yajus formula, Brahman (the three Vedas). The form of this one is the very form of that one; the joints of that one are his joints; the name of that one is his name.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 51, page image read twice independently on 2026-12-23 (leaf n217; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 34, page image read once on 2026-12-23: agrees in words.
@@ -691,7 +691,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 51, page image read twice 
 णायां गायन्त्येतं ते गायन्ति तस्मात्ते  
 धनसनयः ॥ ६ ॥  
 
-EN (ours): He rules the worlds that lie below this, and the desires of human beings. So those who sing to the vina sing of him, and that is why they win wealth.
+EN (ours): He rules the worlds that lie below this, and the desires of human beings. So those who sing with the vina sing of him, and that is why they win wealth.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 52, page image read twice independently on 2026-12-23 (leaf n218; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 34, page image read once on 2026-12-23: agrees in words.
@@ -784,7 +784,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 57, page image read twice 
 कं सामाभिसंस्थापयामः स्वर्गसंस्तावं  
 हि सामेति ॥ ५ ॥  
 
-EN (ours): What does water go back to? To that world, he said. What does that world go back to? One should not carry (the Saman) beyond the world of heaven, he said. We settle the Saman in the world of heaven, for the Saman is praised as heaven.
+EN (ours): What does water go back to? To that world, he said. What does that world go back to? One should not lead (the Saman) past the world of heaven, he said. We settle the Saman in the world of heaven, for the Saman is praised as heaven.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 57 and 58, page image read twice independently on 2026-12-23 (leaves n223 and n224; see README.md), the two reads agreeing on every letter. The print writes ꣳ in लोकꣳ, स्वर्गसꣳस्तावꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 34 and 35, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading सामाभिसंस्थापयाम for सामाभिसंस्थापयामः.
@@ -811,7 +811,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 58, page image read twice 
 स्थापयामः प्रतिष्ठासंस्तावं हि सा-  
 मेति ॥ ७ ॥  
 
-EN (ours): Come, let me know this from you, sir, (said Dalbhya). Know it, he said. What does that world go back to? To this world, he said. What does this world go back to? One should not carry (the Saman) beyond the world that is the foundation, he said. We settle the Saman in the world that is the foundation, for the Saman is praised as the foundation.
+EN (ours): Come, let me know this from you, sir, (said Dalbhya). Know it, he said. What does that world go back to? To this world, he said. What does this world go back to? One should not lead (the Saman) past the world that is the foundation, he said. We settle the Saman in the world that is the foundation, for the Saman is praised as the foundation.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 59, page image read twice independently on 2026-12-23 (leaf n225; see README.md), the two reads agreeing on every letter. The print writes ꣳ in लोकꣳ, सामाभिसꣳस्थापयामः, प्रतिष्ठासꣳस्तावꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 35, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading वधं लोकꣳ for वयं लोकꣳ.
@@ -884,7 +884,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 63, page image read twice 
 योषस्तिर्ह चाक्रायण इभ्यग्रामे प्रद्राणक  
 उवास ॥ १ ॥  
 
-EN (ours): When the Kuru land had been struck by thunderbolts, Ushasti Chakrayana lived with his wife Atiki in a rich man's village, in utter want.
+EN (ours): When the Kuru land had been struck by thunderbolts, Ushasti Chakrayana lived with his wife, (still) a young girl, in a rich man's village, in utter want.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 64, page image read twice independently on 2026-12-23 (leaf n230; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 35, page image read once on 2026-12-23: agrees in words.
@@ -928,7 +928,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 65, page image read twice 
 हार साग्र एव सुभिक्षा बभूव तान्प्रति-  
 गृह्य निदधौ ॥ ५ ॥  
 
-EN (ours): When he had eaten, he brought what was left to his wife. She had already been given good alms. She took them and put them away.
+EN (ours): When he had eaten, he brought what was left to his wife. She had already been given good alms. She accepted them and put them away.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 66, page image read twice independently on 2026-12-23 (leaf n232; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 35, page image read once on 2026-12-23: agrees in words.
@@ -940,7 +940,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 66, page image read twice 
 जासौ यक्ष्यते स मा सर्वैरार्त्विज्यैर्वृणी-  
 तेति ॥ ६ ॥  
 
-EN (ours): In the morning, as he got up, he said: Ah, if only we could get some food, we could get a little wealth. That king is going to hold a sacrifice; he might choose me for all the priestly offices.
+EN (ours): In the morning, as he got up, he said: Ah, if only we could get some food, we could get a little wealth. That king is going to hold a sacrifice; he would choose me to fill all the priestly offices.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 66, page image read twice independently on 2026-12-23 (leaf n232; see README.md), the two reads agreeing on every letter. The print writes ꣳ in धनमात्राꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 35, page image read once on 2026-12-23: agrees in words.
@@ -1006,7 +1006,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 69, page image read twice 
 वा अहं विविदिषाणीत्युषस्तिरस्मि चा-  
 क्रायण इति होवाच ॥ १ ॥  
 
-EN (ours): Then the sacrificer said to him: I should like to know who you are, sir. I am Ushasti Chakrayana, he said.
+EN (ours): The sacrificer then said to him: Sir, I wish to know who you are. I am Ushasti Chakrayana, he said.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 70, page image read twice independently on 2026-12-23 (leaf n236; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23: agrees in words.
@@ -1054,7 +1054,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 71, page image read twice 
 न्वायत्ता तां चेदविद्वान्प्रास्तोष्यो मूर्धा  
 ते व्यपतिष्यत्तथोक्तस्य मयेति ॥ ५ ॥  
 
-EN (ours): Breath, he said. All these beings enter into breath itself, and toward breath they rise up. This is the deity attached to the prastava. If you had sung the prastava without knowing this deity, your head would have fallen off, once I had told you so.
+EN (ours): Breath, he said. All these beings enter into breath itself, and they rise up (out of) breath. This is the deity attached to the prastava. If you had sung the prastava without knowing this deity, your head would have fallen off, once I had told you so.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 71 and 72, page image read twice independently on 2026-12-23 (leaves n237 and n238; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23: agrees in words.
@@ -1137,7 +1137,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 75 and 76, page image rea
 तद्ध बको दाल्भ्यो ग्लावो वा मैत्रेयः प्र-  
 तिपालयांचकार ॥ ३ ॥  
 
-EN (ours): It said to them: Come to me right here in the morning. Baka Dalbhya, or Glava Maitreya, kept watch for them.
+EN (ours): It said to them: Come to me right here in the morning. Baka Dalbhya, or Glava Maitreya, kept watch (for them).
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 76, page image read twice independently on 2026-12-23 (leaf n242; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23: agrees in words.

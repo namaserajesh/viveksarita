@@ -76,7 +76,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 87, page image read twice 
 त्ताश्च य एतदेवं विद्वाँल्लोकेषु पञ्चविधं  
 सामोपास्ते ॥ ३ ॥  
 
-EN (ours): The worlds, going upward and coming back down, fall into order for one who, knowing this, meditates on the fivefold Saman in the worlds.
+EN (ours): The worlds, going upward and coming back down, stand ready for one who, knowing this, meditates on the fivefold Saman in the worlds.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 88, page image read twice independently on 2026-12-23 (leaf n253; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 37, page image read once on 2026-12-23: agrees in words.
@@ -88,7 +88,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 88, page image read twice 
 ति स उद्गीथो विद्योतते स्तनयति स प्र-  
 तिहार उद्गृह्णाति तन्निधनम् ॥ १ ॥  
 
-EN (ours): One should meditate on the fivefold Saman in rain. The wind that comes first is the hinkara. A rain cloud forms: that is the prastava. It rains: that is the udgitha. It flashes and thunders: that is the pratihara. It lets up: that is the nidhana.
+EN (ours): One should meditate on the fivefold Saman in rain. The wind that comes first is the hinkara. A rain cloud forms: that is the prastava. It rains: that is the udgitha. It flashes, it thunders: that is the pratihara. It lets up: that is the nidhana.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 89, page image read twice independently on 2026-12-23 (leaf n254; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पञ्चविधꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 37, page image read once on 2026-12-23: agrees in words (its 2.3.1 and 2.3.2).
@@ -142,7 +142,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 91, page image read twice 
 य एतदेवं विद्वानृतुषु पञ्चविधं सामो-  
 पास्ते ॥ २ ॥  
 
-EN (ours): The seasons fall into order for one who, knowing this, meditates on the fivefold Saman in the seasons, and that person becomes rich in seasons.
+EN (ours): The seasons stand ready for one who, knowing this, meditates on the fivefold Saman in the seasons, and that person becomes rich in seasons.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 91, page image read twice independently on 2026-12-23 (leaf n256; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पञ्चविधꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 37, page image read once on 2026-12-23: agrees in words.
@@ -368,7 +368,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 102, page image read twice
 इतोऽसावादित्यो द्वाविंशेन परमादि-  
 त्याज्जयति तन्नाकं तद्विशोकम् ॥ ५ ॥  
 
-EN (ours): With twenty-one, one reaches the sun, for that sun is the twenty-first from here. With the twenty-second, one wins what is beyond the sun. That is the place of joy; that is free of sorrow.
+EN (ours): With twenty-one, one reaches the sun, for that sun is twenty-first, counting from here. With the twenty-second, one wins what lies beyond the sun. That is the place of joy; that is free of sorrow.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 102, page image read twice independently on 2026-12-23 (leaf n267; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एकविꣳशत्यादित्यमाप्नोत्येकविꣳशो, द्वाविꣳशेन (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 38, page image read once on 2026-12-23: agrees in words.
@@ -441,7 +441,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 105, page image read twice
 तन्निधनं पारं गच्छति तन्निधनमेतद्वामदे-  
 व्यं मिथुने प्रोतम् ॥ १ ॥  
 
-EN (ours): (A man) invites (a woman): that is the hinkara. He makes (his wish) known: that is the prastava. He lies down with the woman: that is the udgitha. He lies with (her), facing the woman: that is the pratihara. He comes to the time: that is the nidhana. He comes to the end: that is the nidhana. This is the Vamadevya, woven into the union of a couple.
+EN (ours): (A man) invites (a woman): that is the hinkara. He pleases (her): that is the prastava. He lies down with the woman: that is the udgitha. He lies with (her), facing the woman: that is the pratihara. He passes the time (in union): that is the nidhana. He comes to the end: that is the nidhana. This is the Vamadevya, woven into the union of a couple.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 106, page image read twice independently on 2026-12-23 (leaf n271; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 39, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading प्रतिस्त्री for प्रति स्त्रीं.
@@ -489,7 +489,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 108, page image read twice
 विद्योतते स्तनयति स प्रतिहार उद्गृह्णा-  
 ति तन्निधनमेतद्वैरूपं पर्जन्ये प्रोतम् ॥ १ ॥  
 
-EN (ours): Clouds gather: that is the hinkara. A rain cloud forms: that is the prastava. It rains: that is the udgitha. It flashes and thunders: that is the pratihara. It lets up: that is the nidhana. This is the Vairupa, woven into Parjanya.
+EN (ours): Clouds gather: that is the hinkara. A rain cloud forms: that is the prastava. It rains: that is the udgitha. It flashes, it thunders: that is the pratihara. It lets up: that is the nidhana. This is the Vairupa, woven into Parjanya.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 109, page image read twice independently on 2026-12-23 (leaf n274; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 39, page image read once on 2026-12-23: agrees in words.
@@ -620,7 +620,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 114, page image read twice
 ज्योग्जीवति महान्प्रजया पशुभिर्भवति  
 महान्कीर्त्या ब्राह्मणान्न निन्देत्तद्व्रतम् ॥ २ ॥  
 
-EN (ours): Whoever knows this Rajana in this way, woven into the deities, goes to the same world as these very deities, to equal power and to union with them, reaches the full span of life, lives long, becomes great in offspring and animals, and great in fame. One should not speak ill of Brahmins: that is the vow.
+EN (ours): Whoever knows this Rajana in this way, woven into the deities, goes to the same world as these very deities, to equal prosperity and to union with them, reaches the full span of life, lives long, becomes great in offspring and animals, and great in fame. One should not speak ill of Brahmins: that is the vow.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 114, page image read twice independently on 2026-12-23 (leaf n279; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in देवतानाꣳ, सलोकताꣳ, सार्ष्टिताꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 40, page image read once on 2026-12-23: agrees in words.
@@ -653,7 +653,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 115, page image read twice
 तदेष श्लोको यानि पञ्चधा त्रीणि  
 त्रीणि तेभ्यो न ज्यायः परमन्यदस्ति ॥ ३ ॥  
 
-EN (ours): On this there is this verse: What are fivefold, three and three, than these nothing else is greater or higher.
+EN (ours): On this there is this verse: The things that are in five parts, three and three: nothing else is greater than these or beyond these.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 116, page image read twice independently on 2026-12-23 (leaf n281; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 40, page image read once on 2026-12-23: agrees in words.
@@ -912,7 +912,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 135, page image read twice
 वा३र्णू३३ पश्येम त्वा वयं साम्रा३३३३३  
 हु३म् आ३३ ज्या३यो३आ ३२१११ इति ॥ १३ ॥  
 
-EN (ours): That was (the Saman) of the Adityas. Now that of the All-Gods: Open the door of the world. Let us see you, hum, a, for supreme kingship, a.
+EN (ours): (That was the Saman) of the Adityas. Now (that) of the All-Gods: Open the door of the world. Let us see you, hum, a, for supreme kingship, a.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 135, page image read twice independently on 2026-12-23 (leaf n300; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in वयꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 41, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading साम्ना for साम्रा३३३३३; हुं आ यो आ for हु३म् आ३३ ज्या३यो३आ.
