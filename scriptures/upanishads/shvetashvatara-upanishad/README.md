@@ -65,6 +65,8 @@ without softening; which lines suit which audience is stage 4.
 - **Review of 2026-12-15 (Rajesh Namase):** 1.10's closing number, on a line of its own, joined to the verse's second
   line (the index check refused it). The reviewer compared 1.3, 3.8, 4.20 and 6.11 with the base's page images
   (printed pp. 5, 49, 78, 106): all four agree letter for letter with the stored text.
+- **2026-12-27, English of 3.20.** अक्रतुम्, "free of desire", is accusative and belongs to the self that is seen; the
+  line gave it to the one who sees. Found in the review of the Sharabha, whose 21 has the same words.
 
 ## Not yet done
 
