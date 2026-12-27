@@ -859,8 +859,8 @@ flowchart TD
 | [Jabali 21](../scriptures/upanishads/jabali-upanishad/jabali.md#L195) | [Kalagnirudra 8](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L80) | near, 0.872 |
 | [Jabali 22](../scriptures/upanishads/jabali-upanishad/jabali.md#L209) | [Kalagnirudra 9](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L90) | near, 0.84 |
 | [Jabali 23](../scriptures/upanishads/jabali-upanishad/jabali.md#L222) | [Rudrakshajabala 49](../scriptures/upanishads/rudrakshajabala-upanishad/rudrakshajabala.md#L500) | near, 0.65 |
-| [Kaivalya 11](../scriptures/upanishads/kaivalya-upanishad/kaivalya.md#L106) | [Shvetashvatara 1.14](../scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-1.md#L136) | near, 0.684 |
-| [Kaivalya 8](../scriptures/upanishads/kaivalya-upanishad/kaivalya.md#L76) | [Maha 1.14](../scriptures/upanishads/maha-upanishad/maha-1.md#L142) | near, 0.698 |
+| [Kaivalya 11](../scriptures/upanishads/kaivalya-upanishad/kaivalya.md#L114) | [Shvetashvatara 1.14](../scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-1.md#L136) | near, 0.684 |
+| [Kaivalya 8](../scriptures/upanishads/kaivalya-upanishad/kaivalya.md#L82) | [Maha 1.14](../scriptures/upanishads/maha-upanishad/maha-1.md#L142) | near, 0.698 |
 | [Kalagnirudra 2](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L15) | [Rudrakshajabala 46](../scriptures/upanishads/rudrakshajabala-upanishad/rudrakshajabala.md#L461) | near, 0.776 |
 | [Katha 1.2.20](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L234) | [Sharabha 21](../scriptures/upanishads/sharabha-upanishad/sharabha.md#L208) | near, 0.6 |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1073) | near, 0.622 |
@@ -891,8 +891,8 @@ flowchart TD
 | [Muktika 2.2.5](../scriptures/upanishads/muktika-upanishad/muktika.md#L680) | [Yoga Vasistha 2.9.30](../scriptures/vedanta/yoga-vasistha/mumukshu-2.md#L192) | near, 0.838 |
 | [Muktika 2.2.77](../scriptures/upanishads/muktika-upanishad/muktika.md#L1403) | [Paingala 4.30](../scriptures/upanishads/paingala-upanishad/paingala.md#L802) | near, 0.857 |
 | [Muktika 2.2.77](../scriptures/upanishads/muktika-upanishad/muktika.md#L1403) | [Rudrakshajabala 49](../scriptures/upanishads/rudrakshajabala-upanishad/rudrakshajabala.md#L500) | near, 0.65 |
-| [Muktika 2.2.77](../scriptures/upanishads/muktika-upanishad/muktika.md#L1403) | [Skanda 14](../scriptures/upanishads/skanda-upanishad/skanda.md#L138) | near, 0.857 |
-| [Muktika 2.2.77](../scriptures/upanishads/muktika-upanishad/muktika.md#L1403) | [Skanda 15](../scriptures/upanishads/skanda-upanishad/skanda.md#L148) | near, 0.75 |
+| [Muktika 2.2.77](../scriptures/upanishads/muktika-upanishad/muktika.md#L1403) | [Skanda 14](../scriptures/upanishads/skanda-upanishad/skanda.md#L154) | near, 0.857 |
+| [Muktika 2.2.77](../scriptures/upanishads/muktika-upanishad/muktika.md#L1403) | [Skanda 15](../scriptures/upanishads/skanda-upanishad/skanda.md#L164) | near, 0.75 |
 | [Muktika 2.2.9](../scriptures/upanishads/muktika-upanishad/muktika.md#L720) | [Yoga Vasistha 2.9.38](../scriptures/vedanta/yoga-vasistha/mumukshu-2.md#L210) | near, 0.857 |
 | [Mundaka 1.1.5](../scriptures/upanishads/mundaka-upanishad/mundaka-1-khanda-1.md#L47) | [Subala 2.2](../scriptures/upanishads/subala-upanishad/subala.md#L78) | near, 0.64 |
 | [Mundaka 1.1.6](../scriptures/upanishads/mundaka-upanishad/mundaka-1-khanda-1.md#L58) | [Rudrahridaya 32](../scriptures/upanishads/rudrahridaya-upanishad/rudrahridaya.md#L313) | near, 0.735 |
@@ -965,13 +965,13 @@ flowchart TD
 | [Brihajjabala 7.17](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-7.md#L178) | [Rudrakshajabala 48](../scriptures/upanishads/rudrakshajabala-upanishad/rudrakshajabala.md#L486) | identical |
 | [Brihajjabala 8.10](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L112) | [Muktika 2.2.77](../scriptures/upanishads/muktika-upanishad/muktika.md#L1403) | identical |
 | [Brihajjabala 8.10](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L112) | [Paingala 4.31](../scriptures/upanishads/paingala-upanishad/paingala.md#L812) | identical |
-| [Brihajjabala 8.10](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L112) | [Skanda 15](../scriptures/upanishads/skanda-upanishad/skanda.md#L148) | identical |
+| [Brihajjabala 8.10](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L112) | [Skanda 15](../scriptures/upanishads/skanda-upanishad/skanda.md#L164) | identical |
 | [Brihajjabala 8.10](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L112) | [Subala 6.7](../scriptures/upanishads/subala-upanishad/subala.md#L450) | identical |
 | [Brihajjabala 8.9](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L101) | [Muktika 1.1.51](../scriptures/upanishads/muktika-upanishad/muktika.md#L507) | identical |
 | [Brihajjabala 8.9](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L101) | [Muktika 2.2.77](../scriptures/upanishads/muktika-upanishad/muktika.md#L1403) | identical |
 | [Brihajjabala 8.9](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L101) | [Mundaka 3.2.10](../scriptures/upanishads/mundaka-upanishad/mundaka-3-khanda-2.md#L104) | identical |
 | [Brihajjabala 8.9](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L101) | [Paingala 4.30](../scriptures/upanishads/paingala-upanishad/paingala.md#L802) | identical |
-| [Brihajjabala 8.9](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L101) | [Skanda 14](../scriptures/upanishads/skanda-upanishad/skanda.md#L138) | identical |
+| [Brihajjabala 8.9](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L101) | [Skanda 14](../scriptures/upanishads/skanda-upanishad/skanda.md#L154) | identical |
 | [Brihajjabala 8.9](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L101) | [Subala 6.7](../scriptures/upanishads/subala-upanishad/subala.md#L450) | identical |
 | [Chanakya 1.6](../scriptures/niti/chanakya-niti/chapter-01.md#L54) | [Vidura 5.37.17](../scriptures/niti/vidura-niti/chapter-37.md#L176) | identical |
 | [Chanakya 10.2](../scriptures/niti/chanakya-niti/chapter-10.md#L14) | [Uddhava 11.18.16](../scriptures/gita/uddhava-gita/chapter-18.md#L162) | identical |
@@ -991,7 +991,7 @@ flowchart TD
 | [Gita 2.20](../scriptures/gita/bhagavad-gita/chapter-02.md#L172) | [Katha 1.2.18](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L208) | identical |
 | [Gita 2.47](../scriptures/gita/bhagavad-gita/chapter-02.md#L418) | [Yoga Vasistha 6.1.54.26](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L150) | identical |
 | [Gita 4.24](../scriptures/gita/bhagavad-gita/chapter-04.md#L198) | [Sharabha 29](../scriptures/upanishads/sharabha-upanishad/sharabha.md#L289) | identical |
-| [Gita 6.29](../scriptures/gita/bhagavad-gita/chapter-06.md#L230) | [Kaivalya 10](../scriptures/upanishads/kaivalya-upanishad/kaivalya.md#L96) | identical |
+| [Gita 6.29](../scriptures/gita/bhagavad-gita/chapter-06.md#L230) | [Kaivalya 10](../scriptures/upanishads/kaivalya-upanishad/kaivalya.md#L104) | identical |
 | [Gita 6.5](../scriptures/gita/bhagavad-gita/chapter-06.md#L38) | [Vidura 5.34.62](../scriptures/niti/vidura-niti/chapter-34.md#L572) | identical |
 | [Gita 8.11](../scriptures/gita/bhagavad-gita/chapter-08.md#L92) | [Katha 1.2.15](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L169) | identical |
 | [Isha 1](../scriptures/upanishads/isha-upanishad/isha.md#L5) | [Isha Upanishad 1](../scriptures/vedic/upanishads.md#L7) | identical |
@@ -1053,15 +1053,15 @@ flowchart TD
 | [Niti Shataka 26](../scriptures/niti/niti-shataka/section-02.md#L130) | [Vairagya Shataka 63](../scriptures/kavya/vairagya-shataka/verses-061-070.md#L29) | identical |
 | [Niti Shataka 8](../scriptures/niti/niti-shataka/section-01.md#L85) | [Vairagya Shataka 31](../scriptures/kavya/vairagya-shataka/verses-031-040.md#L5) | identical |
 | [Niti Shataka 92](../scriptures/niti/niti-shataka/section-09.md#L51) | [Vairagya Shataka 110](../scriptures/kavya/vairagya-shataka/verses-101-113.md#L115) | identical |
-| [Paingala 4.30](../scriptures/upanishads/paingala-upanishad/paingala.md#L802) | [Skanda 14](../scriptures/upanishads/skanda-upanishad/skanda.md#L138) | identical |
+| [Paingala 4.30](../scriptures/upanishads/paingala-upanishad/paingala.md#L802) | [Skanda 14](../scriptures/upanishads/skanda-upanishad/skanda.md#L154) | identical |
 | [Paingala 4.30](../scriptures/upanishads/paingala-upanishad/paingala.md#L802) | [Subala 6.7](../scriptures/upanishads/subala-upanishad/subala.md#L450) | identical |
-| [Paingala 4.31](../scriptures/upanishads/paingala-upanishad/paingala.md#L812) | [Skanda 15](../scriptures/upanishads/skanda-upanishad/skanda.md#L148) | identical |
+| [Paingala 4.31](../scriptures/upanishads/paingala-upanishad/paingala.md#L812) | [Skanda 15](../scriptures/upanishads/skanda-upanishad/skanda.md#L164) | identical |
 | [Paingala 4.31](../scriptures/upanishads/paingala-upanishad/paingala.md#L812) | [Subala 6.7](../scriptures/upanishads/subala-upanishad/subala.md#L450) | identical |
 | [Ramayana 3.37.2](../scriptures/ramayana/aranya-3-37-39-maricha.md#L28) | [Vidura 5.37.14](../scriptures/niti/vidura-niti/chapter-37.md#L147) | identical |
 | [Ramayana 6.16.21](../scriptures/ramayana/yuddha-6-9-16-vibhishana.md#L1016) | [Vidura 5.37.14](../scriptures/niti/vidura-niti/chapter-37.md#L147) | identical |
 | [Sharabha 20](../scriptures/upanishads/sharabha-upanishad/sharabha.md#L198) | [Taittiriya 2.9](../scriptures/upanishads/taittiriya-upanishad/taittiriya-2.md#L185) | identical |
-| [Skanda 14](../scriptures/upanishads/skanda-upanishad/skanda.md#L138) | [Subala 6.7](../scriptures/upanishads/subala-upanishad/subala.md#L450) | identical |
-| [Skanda 15](../scriptures/upanishads/skanda-upanishad/skanda.md#L148) | [Subala 6.7](../scriptures/upanishads/subala-upanishad/subala.md#L450) | identical |
+| [Skanda 14](../scriptures/upanishads/skanda-upanishad/skanda.md#L154) | [Subala 6.7](../scriptures/upanishads/subala-upanishad/subala.md#L450) | identical |
+| [Skanda 15](../scriptures/upanishads/skanda-upanishad/skanda.md#L164) | [Subala 6.7](../scriptures/upanishads/subala-upanishad/subala.md#L450) | identical |
 | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.35.5](../scriptures/niti/vidura-niti/chapter-35.md#L43) | identical |
 
 ## Ideas
