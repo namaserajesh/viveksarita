@@ -11,7 +11,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   Library volume of the Vaishnava-Upanishads, the witness the 1925 Nirnaya Sagar volume of the 108 Upanishads, each
   read twice and independently from page images. 131 passages are print-checked, 149 witness-checked, each differing
   reading on its Check line, and 1 single-source: the last section of the Krishna, of which the witness has only the
-  closing words. 13 slips of type in the base are corrected, each named. Every passage has our own one-line English.
+  closing words. 14 slips of type in the base are corrected, each named. Every passage has our own one-line English.
   Introductions are drafts. A fresh review of every passage is applied; indexes and caution lines are not done.
 - Kaivalya and Skanda Upanishads released (Rajesh Namase, 2026-12-27): approved introductions and base print, how to
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.

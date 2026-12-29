@@ -49,20 +49,20 @@ leaves long pieces without one, among them the whole prose of 2.1 to 2.26, so it
   commentary, printed pp. 41 to 48 and 52 to 77. It is chosen as the base because it numbers all 117 passages, while
   the 1925 Nirnaya Sagar print starts its numbers again several times and leaves long pieces without one, and because
   it has the commentary, without which much of 1.18, 1.25 and 2.44 could not be construed. The 1925 Nirnaya Sagar
-  print is the better one in places: it shows the right form in the five places where the base print has a slip of
-  type (1.7, 1.9, 1.18, 1.38, 2.43).
+  print is the better one in places: it shows the right form in five of the six places where the base print has a slip
+  of type (1.7, 1.9, 1.18, 1.38, 2.43); in the sixth, 2.64, it lacks the word.
 - **The scan.** Read from archive.org `wg1248`, leaves n66 to n73 and n77 to n102 (leaf = printed page plus 25). Both
   readers opened the title page first.
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-27), by two readers working
   separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
   reads match on every letter of 115 of the 117 passages. The other two: 1.29, the two reads differing in one
   conjunct, settled on the enlarged page image as चरमपदाद्व्योमेति; 2.64, the two reads differing in one letter (वा
-  and षा before अपानात्मने), settled as वा: the letter has a stroke across it on the page and looks like ष, but वा
-  stands clear before उदानात्मने.
+  and षा before अपानात्मने), settled on the enlarged page image: the print has षा, a slip of type for वा.
 - **Slips of type corrected,** each named, with its ground, on its Check line: 1.7 गोपवेषमभ्राभं, printed
   गोपवेपमभ्राभं; 1.9 गोपगोपीगवावीतं, printed गोपगीपीगवावीतं; 1.18 यथावद्व्यालिख्य, printed यथावद्व्यालिख्या; 1.38
-  पार्थसारथये, printed पार्थंसारथये; 2.43 अर्धमात्रात्मकः, printed अर्धंमात्रात्मकः. A letter is corrected only where
-  the print's letters cannot be read as they stand. Everything else is the base print's, odd forms included.
+  पार्थसारथये, printed पार्थंसारथये; 2.43 अर्धमात्रात्मकः, printed अर्धंमात्रात्मकः; 2.64 वा before
+  अपानात्मने, printed षा, with the वा before उदानात्मने as the ground. A letter is corrected only where the print's
+  letters cannot be read as they stand. Everything else is the base print's, odd forms included.
 - **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
   Check line names every reading that differs in words.
 - **Line breaks** follow the print. A hyphen at a line end is the print's.
@@ -527,7 +527,8 @@ Places marked as uncertain:
   spelling, sandhi, word division and dandas.
 - **2026-12-27, meanings.** English lines written.
 - **2026-12-27, doubtful words.** Every word that looked like a slip of type was looked at again on the page images of
-  both prints: five slips corrected and three forms kept as printed.
+  both prints: five slips corrected and three forms kept as printed. A sixth, षा for वा in 2.64, was added on
+  2026-12-29.
 - **2026-12-29, registration.** The files were built and read through once, and the text registered as unreleased in
   the `reading` layer.
 - **2026-12-29, fresh review.** Reviewers who had not worked on the text read every passage, the statuses and the
