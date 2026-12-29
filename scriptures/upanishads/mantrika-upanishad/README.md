@@ -5,8 +5,7 @@ The *Mantrika Upanishad*: 20 numbered verses, all stored in one file, [`mantrika
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
-not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29: Index A (3 passages), Index B (2), the do-not-use list and 6 caution lines, with MAP candidates listed below and no MAP rows yet. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft, waiting for approval. The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text मन्त्रिकोपनिषत् (the 1925 print has अथ मन्त्रिकोपनिषत् ॥ ३४ ॥, with its number in
@@ -18,9 +17,9 @@ closing line, मन्त्रिकोपनिषद्विवरणं, w
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (draft, waiting for approval)
 
-> The Mantrika Upanishad speaks in twenty verses of one highest being, pictured as a swan. One may look on every side
+> The Mantrika Upanishad speaks in twenty verses of one highest being, pictured as a swan (1, 8). One may look on every side
 > and still miss it (1); those who stand in sattva see it once the darkness is broken (2). Beside it stands the mother
 > of changes, unborn and of eight forms, who brings forth the world under its rule (3 to 5). The lord drinks from her,
 > and the one god, free as he is, comes under her power (6, 7). Great ones see both the bird that eats the fig and the
@@ -28,7 +27,7 @@ Guide with a `Guide: yes` line.
 > mantras (10), sages see the highest being spread out in many ways (11), and it is praised as time, breath, Prajapati
 > and more (12, 13). Thinkers count it differently, as the twenty-sixth, as non-dual, as dual (14, 15), while others
 > see it as one alone (16). All things are strung on the highest being, dissolve into it like rivers in the sea, and
-> appear again like bubbles (17 to 19). Those who know Brahman dissolve right here (20).
+> appear again like bubbles (17 to 19). The Brahmins who know it, saying Brahman, Brahman, dissolve right here (20).
 
 ## Numbering
 
@@ -210,6 +209,57 @@ Places marked as uncertain:
 - 17: ब्रह्म is taken with "all this", as in the commentary; it may also be the predicate: "that ... (is) Brahman".
 - 19: स भगवान् देवः is nominative where "see" needs an object; two clauses made of it.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Mantrika speaks of one highest being, a swan, and of the mother of changes, and it rests on the Upanishads' own belief; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`mantrika.md`](mantrika.md),
+   copy the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
+   gives, unless the row says otherwise.
+2. Format: `Mantrika 8: "पश्यन्त्यस्यां महात्मानः सुपर्णं पिप्पलाशनम्" (In her the great ones see the fair-winged bird eating the fig).`
+3. Hard lines apply: a line supports the point and never labels a person. Where thinkers count the highest being differently (14, 15), no count is quoted to rank one school or one faith over another.
+4. **Never hand 17, 18 or 20, on dissolving into Brahman and births like bubbles, to someone bereaved or dying as a comfort or a promise,** and never quote 5 or 7, where the mother is nature, as a picture of a woman or a mother. The passages that read worst that way are in the do-not-use list below.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Two birds in one place: the one that eats the fig and the swan that sits apart | **8** | पश्यन्त्यस्यां महात्मानः सुपर्णं पिप्पलाशनम् । उदासीनं परं हंसं | In her the great ones see the fair-winged bird eating the fig, (and) the supreme swan who sits apart; (of them) the bathed graduates and the Adhvaryu priests have sung. Quote the first line only; the second half says the bathed graduates and the Adhvaryu priests have sung of them. "In her" is in the mother of changes of verses 3 to 5, who is nature, not a woman |
+| Thinkers counting the same being differently, in a talk on schools of thought | **14** | तं षड्विंशक इत्येके सप्तविंशं तथाऽपरे । पुरुषं निर्गुणं सांख्यमथर्वशिरसो विदुः | Some (call) it the twenty-sixth, and others likewise the twenty-seventh. Those of the Atharvashiras know the person without qualities, the Sankhya (person). The whole verse. Some call it the twenty-sixth and others the twenty-seventh; never quote either count to settle a debate or rank a school |
+| Non-dual, dual, threefold, fivefold: names given differently | **15** | चतुर्विंशतिसंख्यातं व्यक्तमव्यक्तमेव च । अद्वैतं द्वैतमित्याहुस्त्रिधा तं पञ्चधा तथा | (Others call it) counted as twenty-four, manifest and also unmanifest. They call it non-dual, dual; (they call) it threefold, and likewise fivefold. The whole verse. It reports what others call it, counted as twenty-four, manifest and unmanifest; never aim "dual" or "non-dual" at a person or a faith |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Looking on every side and still missing what is there | **1** | सर्वतः पश्यन् न पश्यति | The swan (Hamsa), eight-footed, pure, of three threads, minute, unchanging, of three paths, the radiance (known as) I: (though) seeing on every side, one does not see (it). Quote these words only; the rest of the verse describes the swan, eight-footed, pure, of three threads and three paths. It is about missing the highest being, never a verdict on anyone's sight or attention |
+| Seeing again and again: a practice that returns | **19** | एवं स भगवान् देवः पश्यन्त्यन्ये पुनः पुनः | And, presided over by the knower of the field, it is found again through causes. Such is that blessed god: others see (him) again and again. Quote the second half only; the first half speaks of being presided over by the knower of the field and found again through causes. The text does not say how often, or how long it takes |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 5 | Nature as the mother who brings beings to be and gives milk: never a picture of a woman's or a mother's role. Never guidance |
+| 7 | A god who "cannot help enjoying" her who is "common to all", of nature and the living being: heard by a woman, or by someone abused or assaulted, as leave for what was done. Never guidance |
+| 16 | The twice-born seeing it as one alone: never to suggest birth or caste decides who can know. Never guidance |
+| 17 | All dissolving into Brahman as rivers in the sea: no comfort or promise to the bereaved or dying. Never guidance |
+| 18 | Births like bubbles: makes light of a life lost, above all a child's. Never guidance |
+| 20 | Brahmins who know dissolving right here: a promise about death, and never to suggest only Brahmins can know. Never guidance |
+
+The rest of the text (1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15, 19) carries no caution line. Of these, 2, 3, 4, 6, 9, 10, 11, 12 and 13 are in no index: 3 and 4 run on into each other, and 6, the lord drinking her and following her power, stands with 5 and 7 in the mother image.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
+**MAP candidates.** No rows are added to `MAP.md` yet. Candidates for a later change, from the indexes above:
+
+- Differing counts and names, without ranking a school: Mantrika 14 and Mantrika 15 (Index A).
+- The two birds, for a group that shares the tradition: Mantrika 8 (Index A).
+- Missing what is there, and seeing again and again: Mantrika 1 and Mantrika 19 (Index B).
+
 ## Corrections log
 
 - **2026-12-23, ingest.** Two readers transcribed the 20 passages from the page images of the 1921 Adyar print, each
@@ -230,20 +280,13 @@ Places marked as uncertain:
   Veda (10), and 11 is a list of sages who see. English changed as well in 9, and the draft introduction with 6, 7, 11
   to 13 and 17. The caution lead for 7 follows its new line. No Sanskrit letter and no status changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (2), the do-not-use list, MAP candidates (no MAP rows), and a caution line in the block of 6 passages, with their rows in `docs/caution-labels.tsv`. Every caution lead under Not yet done was tested against its passage; no lead was dropped. The introduction stays a draft, waiting for approval. In `docs/texts.json` the unit is now `parts`, since the text is held in one file. No Sanskrit, English line or status was changed, and no `Guide: yes` line, release or cover was added.
+
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **5:** Never quote to a woman, or to a new or nursing mother, as a picture of her role: the mother here is nature.
-  - **7:** Never quote to a woman or to anyone who has suffered abuse or assault: the image of a god who "cannot help
-    enjoying" one who is "common to all" is about nature and the living being, and says nothing about women.
-  - **16:** Never quote to anyone to suggest that birth or caste decides who can know: "twice-born" is a word of rank.
-  - **17:** Never quote to the bereaved or to someone who is dying as a comfort or a promise: it speaks of the whole
-    world going into Brahman.
-  - **18:** Never quote to the bereaved or to someone who is dying, or about a child who has died: it likens births to
-    bubbles.
-  - **20:** Never quote to the bereaved or to someone who is dying as a promise about what follows death, or to anyone
-    to suggest that only Brahmins can know Brahman.
+- **Introduction approval:** the introduction above is a draft, waiting for approval.
+- **MAP rows:** none yet; the candidates are listed above, under MAP candidates.
+
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.

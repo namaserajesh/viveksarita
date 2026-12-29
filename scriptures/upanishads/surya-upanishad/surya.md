@@ -17,6 +17,7 @@ EN (ours): Now we will explain the Atharvangiras (teaching) of Surya. The seer i
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 502, page image read twice independently on 2026-12-23 (leaf n531; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 441 and 442, page image read twice independently on 2026-12-23: differs in words, reading चतुर्विधपुरुषार्थसिद्ध्यर्थे for चतुर्विधपुरुषार्थसिद्ध्यर्थे जपे.
 
+**Do not use in groups:** ends the picture of Surya Narayana with "one who knows him thus is indeed a Brahmin": quoted to rank people by caste or to question who is a Brahmin, it fixes worth by birth. Readable, never guidance.
 ## 2
 
 ॐ भूर्भुवः सुवः । तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि ।  
@@ -67,6 +68,7 @@ EN (ours): From Aditya air is born. From Aditya the earth is born. From Aditya t
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 504 and 505, page image read twice independently on 2026-12-23 (leaves n533 and n534; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 441 and 442, page image read twice independently on 2026-12-23: differs in words, reading ज्ञानमयो for विज्ञानमयो.
 
+**Do not use in groups:** lists speech, hands, feet, anus and generative organ, and discharge and bliss, among what Aditya is: never to a child, and never as a remark on anyone's body. Readable, never guidance.
 ## 6
 
 नमो मित्राय भानवे मृत्योर्मा पाहि । भ्राजिष्णवे विश्वहेतवे  
@@ -87,6 +89,7 @@ EN (ours): Homage to Mitra, the shining one: protect me from death. Homage to th
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 505 and 506, page image read twice independently on 2026-12-23 (leaves n534 and n535; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 441 and 442, page image read twice independently on 2026-12-23: differs in words: it has पुरस्तात् and पश्चात्तात् in the opposite order.
 
+**Do not use in groups:** prays for protection from death, for sight and for long life, and says "the one who is Surya, that very one am I": said to someone dying or gravely ill, to the bereaved, or to someone blind or losing their sight, it reads as a promise, and the "I" can feed a delusion of being God. Readable, never guidance.
 ## 7
 
 ॐ इत्येकाक्षरं ब्रह्म । घृणिरिति द्वे अक्षरे । सूर्य  
@@ -115,3 +118,5 @@ EN (ours): One who always repeats (it), day after day, indeed becomes a Brahmin,
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 507, page image read twice independently on 2026-12-23 (leaf n536; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints विद्यां[द्या]न. Witness: the 1925 Nirnaya Sagar print, printed pp. 441 and 442, page image read twice independently on 2026-12-23: differs in words: it reads सैषां सावित्रीं for सैषा सावित्री; it reads भाग्यवाञ्जायते for भाग्यवान् जायते; it adds यो between क्रतुशतफलमवाप्नोति and हस्तादित्ये.
+
+**Do not use in groups:** promises that repeating the mantra makes one a Brahmin, frees one from fear of great disease and from the five great sins, purifies one of eating what must not be eaten, of going to one who must not be gone to and of talking with the fallen and the bad, and crosses over the great death: said to someone ill or caring for the ill it is a false promise, said to a survivor of incest or sexual abuse it can excuse an offender, quoted on caste, food or company it ranks people, and said to someone poor or in trouble it lays misfortune to not repeating a mantra. Readable, never guidance.

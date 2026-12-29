@@ -5,8 +5,7 @@ The *Ekakshara Upanishad*: 13 numbered verses, all stored in one file, [`ekaksha
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
-not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29: Index A (1 passage), Index B (2), the do-not-use list and 12 caution lines, with MAP candidates listed below and no MAP rows yet. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft, waiting for approval. The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text एकाक्षरोपनिषत् (the 1925 print adds ॥ ७२ ॥, its number in that book, and closes it
@@ -17,9 +16,9 @@ counts the text as the 69th.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (draft, waiting for approval)
 
-> The Ekakshara Upanishad is a hymn of thirteen verses spoken to one god as "you". It opens by naming that god as the
+> The Ekakshara Upanishad is a hymn of thirteen verses spoken to one god as "you" (1 to 7, 9 to 12). It opens by naming that god as the
 > one syllable, the origin of all and the one guardian of the world (1). The god is then the sacrifice, the womb of
 > the world, the youth with a fine bow, and the shining one in the sky (2 to 4). Desire, the calls made at offerings,
 > time, what has been and what will be are all this god, and the verses of the Vedas come from this god's mouth (5 to
@@ -178,6 +177,55 @@ Places marked as uncertain:
   possible. The accusatives बाहुं हिरण्मयम् are taken with यम्.
 - 12: उद्भवगर्भः is masculine and is taken with "you", since जगत् is neuter.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Ekakshara is a hymn of praise to one god, and it rests on the Upanishads' own belief; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`ekakshara.md`](ekakshara.md),
+   copy the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
+   gives, unless the row says otherwise.
+2. Format: `Ekakshara 8: "स एष देवोऽम्बरयानचक्रे" (This is that god: he would take his stand on the wheel of the car that goes through the sky).`
+3. Hard lines apply: a line supports the point and never labels a person. In most verses the hymn speaks to the god as "you"; that "you" is never the person in the thread, and no verse is quoted to tell anyone what they are.
+4. **Never hand a "you" verse to someone in mania or psychosis or who believes they are God,** and never quote 3 or 9 about a child, a womb or a pregnancy to someone who is pregnant, has lost a pregnancy or cannot have a child. The passages that read worst that way are in the do-not-use list below.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| A talk on the hymn turning from "you" to "he": the god on the wheel in the sky, holding back the darkness | **8** | स एष देवोऽम्बरयानचक्रे अन्येऽभ्यतिष्ठेत तमो निरुन्ध्यः | This is that god: he would take his stand on the wheel of the car that goes through the sky, (and) elsewhere, holding back the darkness. In the midst of the sky all that is his shines golden; (he holds) this ray, he of the fair navel. Quote the first half only; the second half speaks of all that is his shining golden and of the ray he holds. This is the one verse of the hymn that speaks of the god as "he" throughout |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Praise for one's own reading: the origin of all, the one guardian of the world | **1** | त्वं विश्वभूर्भूतपतिः पुराणः पर्जन्य एको भुवनस्य गोप्ता | You are indeed the one syllable, in the syllable and so in Soma; and here, through the Sushumna, firm, (you are) our one (lord). You are the origin of all, the lord of beings, ancient, Parjanya, the one guardian of the world. Quote the second half only; the first half names the one syllable, Soma and the Sushumna. The "you" is the god the hymn praises, never the reader |
+| Praise in a rite, for one's own reading | **10** | यमध्वरे ब्रह्मविदः स्तुवन्ति सामैर्यजुर्भिः क्रतुभिस्त्वमेव | The one whose end (cannot be known) even by the Samans, and who is free of dust, the golden arm, the best of the knowers of the Veda, whom the knowers of Brahman praise in the ceremony with Samans, with Yajus formulas, with rites: that one is you alone. Quote the second half only; the first half speaks of the golden arm and the best of the knowers of the Veda. The "you" is the god the hymn praises, never the reader |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 1 | The "you" is the god, the origin and guardian of the world. In Index B for its second half, as private counsel only |
+| 2, 4 to 7, 12 | The "you" is the god praised, as lord, sacrifice, time and many gods: quoted to a person as if the "you" were that person it can feed a delusion of being God. Never guidance |
+| 3 | The womb of the world and the god in the embryo: wounds someone pregnant, who has lost a pregnancy or who cannot have a child, and carries the same "you" risk. Never guidance |
+| 9 | "Without a womb", said of a god not born from one: wounds someone who has lost a womb or a pregnancy or cannot have a child, and carries the same "you" risk. Never guidance |
+| 10 | The "you" is the god praised in the rite. In Index B for its second half, as private counsel only |
+| 11 | "You are woman, and you are man", said to a god present in all: never to tell anyone what they are, and the same "you" risk. Never guidance |
+| 13 | "Those who have intellect" and standing beyond intellect: ranks people by intellect, said to someone shamed for learning or with an intellectual disability. Never guidance |
+
+The rest of the text is verse 8 alone, which carries no caution line and is the one Index A row: it speaks of the god as "he" throughout, where the hymn elsewhere says "you".
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
+**MAP candidates.** No rows are added to `MAP.md` yet. Candidates for a later change, from the indexes above:
+
+- Praise and the one god, for a group that shares the tradition: Ekakshara 8 (Index A).
+- Praise for one's own reading: Ekakshara 1 and Ekakshara 10 (Index B).
+
 ## Corrections log
 
 - **2026-12-23, ingest.** Two readers transcribed the 13 passages from the page images of the 1921 Adyar print, each
@@ -196,31 +244,13 @@ Places marked as uncertain:
   base text. English changed in 3 (with an arrow in hand), 5 (unbroken in the cave), 8 and 10 (whose end cannot be
   known even by the Samans). Notes changed at 1, 3, 5, 8 and 10. No Sanskrit letter and no status changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (1 passage), Index B (2), the do-not-use list, MAP candidates (no MAP rows), and a caution line in the block of 12 passages, with their rows in `docs/caution-labels.tsv`. Every caution lead under Not yet done was tested against its passage; no lead was dropped. The introduction stays a draft, waiting for approval. In `docs/texts.json` the unit is now `parts`, since the text is held in one file. No Sanskrit, English line or status was changed, and no `Guide: yes` line, release or cover was added.
+
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **1 and 2:** Never quote to a person as if the "you" were that person, above all to someone in mania or psychosis,
-    or who believes they are God: the hymn speaks to the one god it praises.
-  - **3:** Never quote to someone who is pregnant, who has lost a pregnancy or who cannot have a child, as a statement
-    about the child: it praises a god present in all. Never quote it to a person as if the "you" were that person,
-    above all to someone in mania or psychosis, or who believes they are God: the hymn speaks to the one god it
-    praises.
-  - **4 to 7:** Never quote to a person as if the "you" were that person, above all to someone in mania or psychosis,
-    or who believes they are God: the hymn speaks to the one god it praises.
-  - **9:** Never quote to someone who has lost a womb or a pregnancy, or who cannot have a child, as a statement about
-    them: "without a womb" is said of a god who was not born from one. Never quote it to a person as if the "you" were
-    that person, above all to someone in mania or psychosis, or who believes they are God: the hymn speaks to the one
-    god it praises.
-  - **10:** Never quote to a person as if the "you" were that person, above all to someone in mania or psychosis, or
-    who believes they are God: the hymn speaks to the one god it praises.
-  - **11:** Never quote to someone to tell them what they are, as a woman, a man or neither: "You are woman, and you
-    are man" is said to a god present in all. Never quote it to a person as if the "you" were that person, above all
-    to someone in mania or psychosis, or who believes they are God: the hymn speaks to the one god it praises.
-  - **12:** Never quote to a person as if the "you" were that person, above all to someone in mania or psychosis, or
-    who believes they are God: the hymn speaks to the one god it praises.
-  - **13:** Never quote to someone shamed for a lack of learning, or to someone with an intellectual disability:
-    "those who have intellect" can be heard as ranking people.
+- **Introduction approval:** the introduction above is a draft, waiting for approval.
+- **MAP rows:** none yet; the candidates are listed above, under MAP candidates.
+
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.

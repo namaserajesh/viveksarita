@@ -52,6 +52,7 @@ EN (ours): She would be one with weight, with a beginning and an end, the mother
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 227, page image read twice independently on 2026-12-23 (leaf n260; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 214, page image read twice independently on 2026-12-23: differs in words, reading गौरनाद्यन्तवती for गौरवाद्यन्तवती; सा जनित्री for स्याज्जनित्री.
 
+**Do not use in groups:** calls nature the mother who brings beings to be, white, black and red, giving the milk of every desire: quoted to a woman, or to a new or nursing mother, as a picture of her role, it fixes her by the verse's image. Readable, never guidance.
 ## 6
 
 पिबत्येनामविषयामविज्ञाता कुमारकैः ।  
@@ -72,6 +73,7 @@ EN (ours): By meditation and action that blessed one, the all-pervading, cannot 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 228, page image read twice independently on 2026-12-23 (leaf n261; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 214, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** says the blessed one cannot help enjoying her who is common to all, the milk-giver, while she is drunk by the sacrificers, of nature and the living being: quoted to a woman, or to anyone who has suffered abuse or assault, it can be heard as leave for what was done to them, and it says nothing about women. Readable, never guidance.
 ## 8
 
 पश्यन्त्यस्यां महात्मानः सुपर्णं पिप्पलाशनम् ।  
@@ -162,6 +164,7 @@ EN (ours): Those with the eye of knowledge see (it as) beginning with Brahma and
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 231, page image read twice independently on 2026-12-23 (leaf n264; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 214, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** says the twice-born see the highest being as one alone, wholly bright and all-pervading: quoted to suggest that birth or caste decides who can know, it ranks people by birth. Readable, never guidance.
 ## 17
 
 यस्मिन् सर्वमिदं प्रोतं ब्रह्म स्थावरजंगमम् ।  
@@ -172,6 +175,7 @@ EN (ours): That on which all this is strung, (from) Brahma (to) what stands stil
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 231, page image read twice independently on 2026-12-23 (leaf n264; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 214, page image read twice independently on 2026-12-23: differs in words, reading यान्ति for याति.
 
+**Do not use in groups:** says all that is strung on Brahman goes to dissolution in it, as rivers do in the sea: said to the bereaved or to someone dying as a comfort or a promise about death, it can deny the loss. Readable, never guidance.
 ## 18
 
 यस्मिन् भावाः प्रलीयन्ते लीनाश्चाव्यक्ततां ययुः ।  
@@ -182,6 +186,7 @@ EN (ours): That in which beings are dissolved, and, being dissolved, have gone t
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 232, page image read twice independently on 2026-12-23 (leaf n265; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 214, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** likens beings dissolved and born again to bubbles: said to the bereaved or to someone dying, or about a child who has died, it makes light of the life that was lost. Readable, never guidance.
 ## 19
 
 क्षेत्रज्ञाधिष्ठितं चैव कारणैर्विद्यते पुनः ।  
@@ -202,3 +207,5 @@ EN (ours): Then those Brahmins who know (it) so come (saying): Brahman, Brahman.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 232, page image read twice independently on 2026-12-23 (leaf n265; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 214, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** says the Brahmins who know it, saying Brahman, Brahman, dissolve right here: said to the bereaved or to someone dying it reads as a promise about what follows death, and quoted to suggest that only Brahmins can know Brahman it ranks people by caste. Readable, never guidance.

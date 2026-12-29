@@ -5,8 +5,7 @@ The *Surya Upanishad*: 8 numbered passages, mostly prose, with the Gayatri at 2 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
-not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29: Index A (2 passages), Index B (2), the do-not-use list and 4 caution lines, with MAP candidates listed below and no MAP rows yet. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft, waiting for approval. The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text सूर्योपनिषत् (the 1925 print adds ॥ ७४ ॥, its number in that book, and closes it
@@ -17,9 +16,9 @@ the 71st.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (draft, waiting for approval)
 
-> The Surya Upanishad gives a mantra of the sun and the praise that goes with it. It first names the parts of the
+> The Surya Upanishad gives a mantra of the sun (1, 7) and the praise that goes with it (4, 6). It first names the parts of the
 > mantra, its seer, meter, deity, seed and use, and pictures Surya Narayana in a red lotus with a chariot of seven
 > horses (1). The Gayatri verse follows (2). Surya is called the self of all that moves and stands still, the one from
 > whom beings are born (3). A hymn greets Aditya as visibly Brahma, Vishnu, Rudra and the Vedas (4). Then the
@@ -167,6 +166,54 @@ Places marked as uncertain:
   stands, with the bracket's reading in the note.
 - 8: हस्तादित्ये is read as "when Aditya is in Hasta"; it may also mean a Sunday that falls under the star Hasta.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Surya is praise and a mantra of the sun as Aditya and Surya Narayana, and it rests on the Upanishads' own belief; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`surya.md`](surya.md),
+   copy the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
+   gives, unless the row says otherwise.
+2. Format: `Surya 3: "सूर्य आत्मा जगतस्तस्थुषश्च" (Surya is the self of what moves and what stands still).`
+3. Hard lines apply: a line supports the point and never labels a person. Passage 4 names Brahma, Vishnu and Rudra in one homage; never quote it to rank one god over another, and never quote the rewards of passage 8 as a promise.
+4. **Never hand 6, which prays for protection from death, sight and long life, or 8, which promises freedom from fear of disease and from death, to someone dying, gravely ill, blind or bereaved,** and never quote 1 or 8 to rank people by caste. The passages that read worst that way are in the do-not-use list below.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Surya as the self of what moves and what stands still (a group that shares the tradition) | **3** | सूर्य आत्मा जगतस्तस्थुषश्च । सूर्याद्वै खल्विमानि भूतानि जायन्ते । सूर्याद्यज्ञः पर्जन्योऽन्नमात्मा | Surya is the self of what moves and what stands still. From Surya indeed these beings are born. From Surya (come) sacrifice, rain, food (and) the self. The whole passage. Beings, sacrifice, rain, food and the self are said to come from Surya inside this text's own belief; never quote it as a claim about the natural world to settle a debate |
+| One homage, many names: Brahma, Vishnu and Rudra | **4** | त्वमेव प्रत्यक्षं ब्रह्माऽसि । त्वमेव प्रत्यक्षं विष्णुरसि । त्वमेव प्रत्यक्षं रुद्रोऽसि | Homage to you, Aditya. You alone are visibly the doer of action. You alone are visibly Brahma. You alone are visibly Vishnu. You alone are visibly Rudra. You alone are visibly the Rig. You alone are visibly the Yajus. You alone are visibly the Saman. You alone are visibly the Atharvan. You alone are all meter. Quote these words only; the whole passage also calls Aditya the doer of action and the Rig, Yajus, Saman, Atharvan and all meter. Never quote it to rank Brahma, Vishnu or Rudra over one another |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| The Gayatri, for one's own meditation | **2** | ॐ भूर्भुवः सुवः । तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि । धियो यो नः प्रचोदयात् | Om, bhuh, bhuvah, suvah. On that splendor of the god Savitar, worthy of choice, let us meditate, who may urge our thoughts forward. The whole passage. "Let us meditate" on the splendor of Savitar, who may urge our thoughts forward; the verse promises nothing and is never pressed on anyone |
+| Counting the mantra of eight syllables | **7** | ॐ इत्येकाक्षरं ब्रह्म | Om: this one syllable is Brahman. Ghrini: these are two syllables. Surya: this is a pair of syllables. Aditya: these are three syllables. Of this very Surya (this is) the mantra of eight syllables. Quote the first sentence only; the rest counts Ghrini, Surya and Aditya to make the mantra of eight syllables. The rewards promised for repeating it stand in passage 8, which is in the do-not-use list and is never a promise to anyone |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 1 | "One who knows him thus is indeed a Brahmin": never to rank by caste or question who is a Brahmin. Never guidance |
+| 5 | Anus and generative organ, discharge and bliss, in the list of what Aditya is: never to a child or as a remark on a body. Never guidance |
+| 6 | Prayers for protection from death, sight and long life, and "that very one am I": a promise to someone dying, ill, blind or bereaved, and the "I" can feed a delusion. Never guidance |
+| 8 | Rewards for repeating the mantra: becoming a Brahmin, freedom from fear of disease and from great sins, purification of forbidden food, a forbidden union and company with the fallen, and crossing the great death. A false promise to the ill, an excuse to an offender, a ranking by caste, food and company, and blame laid on the poor. Never guidance |
+
+The rest of the text (2, 3, 4, 7) carries no caution line, and all four passages are in the indexes above. No passage that promises a reward for repeating the mantra is in either index.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
+**MAP candidates.** No rows are added to `MAP.md` yet. Candidates for a later change, from the indexes above:
+
+- The sun as self of all, and one homage under many names, for a group that shares the tradition: Surya 3 and Surya 4 (Index A).
+- The Gayatri and the counting of the mantra, for one's own reading: Surya 2 and Surya 7 (Index B).
+- No candidate from the prayers for protection and long life (6) or the promised rewards (8).
+
 ## Corrections log
 
 - **2026-12-23, ingest.** Two readers transcribed the 8 passages from the page images of the 1921 Adyar print, each
@@ -188,18 +235,13 @@ Places marked as uncertain:
   base text. The sense changed in 6 (Savitar in the east, west, north and south). English changed as well in 3 and 5.
   No Sanskrit letter and no status changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (2 passages), Index B (2), the do-not-use list, MAP candidates (no MAP rows), and a caution line in the block of 4 passages, with their rows in `docs/caution-labels.tsv`. Every caution lead under Not yet done was tested against its passage; no lead was dropped. The introduction stays a draft, waiting for approval. In `docs/texts.json` the unit is now `parts`, since the text is held in one file. No Sanskrit, English line or status was changed, and no `Guide: yes` line, release or cover was added.
+
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **1:** Never quote to anyone to rank people by caste or to question who is a Brahmin.
-  - **5:** Never quote to a child, or to anyone as a remark on their body: it names excretion and the sexual organ.
-  - **6:** Never quote to someone who is dying or gravely ill, or to the bereaved, or to someone who is blind or
-    losing their sight: it prays for protection from death, for sight and for long life.
-  - **8:** Never quote to someone who is ill or caring for the ill: it promises freedom from fear of disease and from
-    death through repeating a mantra. Never quote it to a survivor of incest or sexual abuse, or to excuse an
-    offender: it says a wrong union and great sins are wiped away. Never quote it to rank people by caste, food or
-    company. Never quote it to someone who is poor or in trouble, as if misfortune came from not repeating a mantra.
+- **Introduction approval:** the introduction above is a draft, waiting for approval.
+- **MAP rows:** none yet; the candidates are listed above, under MAP candidates.
+
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.

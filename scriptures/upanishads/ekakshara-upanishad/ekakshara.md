@@ -12,6 +12,7 @@ EN (ours): You are indeed the one syllable, in the syllable and so in Soma; and 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 106, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 426, page image read twice independently on 2026-12-23: differs in words, reading त्वक्षरेऽत्रास्ति for त्वक्षरेतोऽसि; सुषुम्नायां for सुषुम्नया; स एकः for न एकः.
 
+**Do not use in groups:** private counsel only: aimed at a person as if the "you" were that person, above all at someone in mania or psychosis or who believes they are God, "you are the origin of all, the one guardian of the world" can feed the delusion, though the hymn speaks to the one god it praises.
 ## 2
 
 विश्वे निमग्नः पदवीः कवीनां त्वं जातवेदो भुवनस्य नाथः ।  
@@ -22,6 +23,7 @@ EN (ours): Sunk in all, the guide of the seers, you, Jatavedas, are the lord of 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 106, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 426, page image read twice independently on 2026-12-23: differs in words, reading निमग्नपदवीः for निमग्नः पदवीः.
 
+**Do not use in groups:** speaks to the god as "you", the lord of the world and the sacrifice itself: quoted to a person as if the "you" were that person, above all to someone in mania or psychosis or who believes they are God, it can feed the delusion. Readable, never guidance.
 ## 3
 
 प्राणः प्रसूतिर्भुवनस्य योनिर्व्याप्तं त्वया एकपदेन विश्वम् ।  
@@ -32,6 +34,7 @@ EN (ours): (You are) breath, birth, the womb of the world; by you everything is 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 106, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 426, page image read twice independently on 2026-12-23: differs in words, reading विश्वभूर्योनिपारः स्वगर्भे for विश्वभूत्योनिपरासु गर्भे.
 
+**Do not use in groups:** calls the god the womb of the world and present in the embryo, and speaks to the god as "you": said to someone pregnant, who has lost a pregnancy or who cannot have a child, it wounds as a statement about the child, and quoted to a person as if the "you" were that person it can feed a delusion of being God. Readable, never guidance.
 ## 4
 
 वितत्य बाणं तरुणार्कवर्णं व्योमान्तरे भासि हिरण्यगर्भः ।  
@@ -42,6 +45,7 @@ EN (ours): Drawing the arrow colored like the young sun, you shine in the midst 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 106, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 426, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** speaks to the god as "you", drawing an arrow and shining in the sky: quoted to a person as if the "you" were that person, above all to someone in mania or psychosis or who believes they are God, it can feed the delusion. Readable, never guidance.
 ## 5
 
 त्वं वज्रभृद्भूतपतिस्त्वमेव कामः प्रजानां निहितोऽसि सोमे ।  
@@ -52,6 +56,7 @@ EN (ours): You are the bearer of the thunderbolt, you alone are the lord of bein
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 106, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 426, page image read twice independently on 2026-12-23: differs in words, reading निमग्नः for निरुग्नः.
 
+**Do not use in groups:** speaks to the god as "you", the bearer of the thunderbolt and the desire of creatures: quoted to a person as if the "you" were that person, above all to someone in mania or psychosis or who believes they are God, it can feed the delusion. Readable, never guidance.
 ## 6
 
 धाता विधाता पवनः सुपर्णो विष्णुर्वराहो रजनी रहश्च ।  
@@ -62,6 +67,7 @@ EN (ours): (You are) the maker, the ordainer, the wind, the fair-winged bird, Vi
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 107, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 426, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** speaks to the god as "you", time, sequence and the highest syllable: quoted to a person as if the "you" were that person, above all to someone in mania or psychosis or who believes they are God, it can feed the delusion. Readable, never guidance.
 ## 7
 
 ऋचो यजूंषि प्रसवन्ति वक्त्रात् सामानि सम्राड्वसुरन्तरिक्षम् ।  
@@ -72,6 +78,7 @@ EN (ours): Rig verses, Yajus formulas and Samans come forth from (your) mouth; (
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 107, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 426, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** speaks to the god as "you", from whose mouth the Vedic verses come forth: quoted to a person as if the "you" were that person, above all to someone in mania or psychosis or who believes they are God, it can feed the delusion. Readable, never guidance.
 ## 8
 
 स एष देवोऽम्बरयानचक्रे अन्येऽभ्यतिष्ठेत तमो निरुन्ध्यः ।  
@@ -92,6 +99,7 @@ EN (ours): He is the knower of all, the guardian of the world, the navel of crea
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 107, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 426, page image read twice independently on 2026-12-23: differs in words, reading ताभिः for नाभिः.
 
+**Do not use in groups:** calls the god "without a womb" and then speaks to the god as "you", strung through and woven in: said to someone who has lost a womb or a pregnancy, or who cannot have a child, it wounds as a statement about them, and quoted to a person as if the "you" were that person it can feed a delusion of being God. Readable, never guidance.
 ## 10
 
 सामैश्चिदन्तो विरजश्च बाहुं हिरण्मयं वेदविदां वरिष्ठम् ।  
@@ -102,6 +110,7 @@ EN (ours): The one whose end (cannot be known) even by the Samans, and who is fr
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 107, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 426, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** private counsel only: aimed at a person as if the "you" were that person, above all at someone in mania or psychosis or who believes they are God, "that one is you alone" can feed the delusion, though the hymn speaks to the one god it praises.
 ## 11
 
 त्वं स्त्री पुमांस्त्वं च कुमार एकस्त्वं वै कुमारी ह्यथ भूस्त्वमेव ।  
@@ -112,6 +121,7 @@ EN (ours): You are woman, and you are man, and the one youth; you indeed are the
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 107, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 426, page image read twice independently on 2026-12-23: differs in words, reading वत्सरोऽग्न्यर्यम for वत्सरोऽर्यम.
 
+**Do not use in groups:** "you are woman, and you are man", with youth, maiden and earth, is said to a god present in all: quoted to tell anyone what they are, as a woman, a man or neither, it fixes them by the hymn's image, and quoted to a person as if the "you" were that person it can feed a delusion of being God. Readable, never guidance.
 ## 12
 
 मित्रः सुपर्णश्चन्द्र इन्द्रो वरुणो रुद्रस्त्वष्टा विष्णुः सविता  
@@ -124,6 +134,7 @@ EN (ours): You are Mitra, the fair-winged bird, the moon, Indra, Varuna, Rudra, 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 107, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 426 and 427, page image read twice independently on 2026-12-23: differs in words, reading दैत्यांस्त्वयावृतं for दैत्यात्त्वयाऽऽवृतं.
 
+**Do not use in groups:** speaks to the god as "you" under many gods' names, self-existing with a face on every side: quoted to a person as if the "you" were that person, above all to someone in mania or psychosis or who believes they are God, it can feed the delusion. Readable, never guidance.
 ## 13
 
 य एवं नित्यं वेदयते गुहाशयं प्रभुं पुराणं सर्वभूतं हिरण्मयम् ।  
@@ -134,3 +145,5 @@ EN (ours): One who always knows in this way the one lying in the cave, the lord,
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 110, page image read twice independently on 2026-12-23 (leaf n143; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 426 and 427, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** speaks of "those who have intellect" and of standing beyond intellect: said to someone shamed for a lack of learning, or to someone with an intellectual disability, it can be heard as ranking people by intellect. Readable, never guidance.
