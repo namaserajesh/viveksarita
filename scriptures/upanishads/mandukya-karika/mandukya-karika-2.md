@@ -157,7 +157,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 130, reread 2026-12-22 from t
 जीवं कल्पयते पूर्वं ततो भावान्पृथग्विधान् ।  
 बाह्यानाध्यात्मिकांश्चैव यथाविद्यस्तथास्मृतिः ॥ १६ ॥  
 
-EN (ours): He imagines the living being first, and then the various things, external and internal; as the knowledge is, so is the memory.
+EN (ours): (The Lord) imagines the living being first, and then the various things, external and internal; as the knowledge is, so is the memory.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 130, reread 2026-12-22 from the second scan of the same edition (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`); two passes by one reader agreed (see README). Witness: Roer's 1850 print, read once; the main variants are listed in the README.

@@ -374,8 +374,8 @@ Notes on single lines:
   the commentary has it (कर्तव्यम्, "is to be done"). The second sentence speaks to Bhusunda directly.
 - **3.36:** कल्प is "rule", the way of making. The names are kept: anukalpa is "the rule that follows", upakalpa "the
   lesser rule", upopakalpa "the rule below the lesser", akalpa "without a rule".
-- **3.37:** The Agnihotra is the daily fire offering. The Viraja fire is the fire of the rite that makes one "free of
-  dust"; "what comes from the Agnihotra" and "what is born of the Viraja fire" could also be two kinds. The Kalpa is
+- **3.37:** The Agnihotra is the daily fire offering. The viraja fire is the fire of the rite that makes one "free of
+  dust"; "what comes from the Agnihotra" and "what is born of the viraja fire" could also be two kinds. The Kalpa is
   the book of ritual rules. शतकल्प is "a hundred kalpas", worth a hundred of the rules.
 - **3.38:** ददाति is "gives"; "says" is supplied.
 - **4.1:** The same words for the rule stand in 2.1.
@@ -594,7 +594,7 @@ Places marked as uncertain:
   be done".
 - 3.28: उत्तरम् is "next" or "the upper, later (ash)".
 - 3.31: ब्रह्मतः is taken as "by (the mantra of) Brahman", after 3.30; the other print has बृहतः, "large".
-- 3.37: "what comes from the Agnihotra" and "born of the Viraja fire" may be one kind or two; they stand side by side.
+- 3.37: "what comes from the Agnihotra" and "born of the viraja fire" may be one kind or two; they stand side by side.
 - 4.6: त्रिदश was taken as thirteen; the commentary takes it as "the gods". 4.7: साध्येन is loose; the commentary is
   followed.
 - 4.15: तच्छिरोदितम् was taken as "what is told of the head".
