@@ -12,6 +12,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   because the base page prints dashakas 6 and 7 in a modernized spelling; the print is registered as the edition
   `dev-dasbodh-1925`. 36 ovis carry a "Do not use in groups" line. None of the five sections is offered as guidance:
   every ovi without a caution that keeps it out carries `Guide: no`. No index, MAP or topic row is added.
+- The first ten Vaishnava Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased: Narayana (5
+  passages), Vasudeva (28), Avyakta (21), Tarasara (26), Gopala Tapini (117), Krishna (27), Hayagriva (20), Dattatreya
+  (9), Garuda (25) and Kalisantarana (3), 281 passages in all, in the `reading` layer. The base is the 1923 Adyar
+  Library volume of the Vaishnava-Upanishads, the witness the 1925 Nirnaya Sagar volume of the 108 Upanishads, each
+  read twice and independently from page images. 131 passages are print-checked, 149 witness-checked, each differing
+  reading on its Check line, and 1 single-source: the last section of the Krishna, of which the witness has only the
+  closing words. 14 slips of type in the base are corrected, each named. Every passage has our own one-line English.
+  Introductions are drafts. A fresh review of every passage is applied; indexes and caution lines are not done.
 - Kaivalya and Skanda Upanishads released (Rajesh Namase, 2026-12-27): approved introductions and base print, how to
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
