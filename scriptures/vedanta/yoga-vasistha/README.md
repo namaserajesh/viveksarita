@@ -374,8 +374,8 @@ the best places to look if more candidates are wanted.
 
 | Status | Count |
 |---|---|
-| print-checked | 193 |
-| witness-checked | 9 |
+| print-checked | 192 |
+| witness-checked | 10 |
 | single-source | 0 |
 | doubtful | 0 |
 
@@ -397,7 +397,9 @@ read twice independently, gave दुःखदः there, which was corrected; th
 difference was settled by a direct look at the page, beside the same letters elsewhere on it. Two stored words were wrong
 and are corrected: 2.14.27 संसारश्चिर° to संसारचिर°, and 5.9.27 हृतं हृतमिदं to हतं हतमिदं. Three misprints that the
 second reader of 2026-11-29 had reported in the 1937 print (2.14.37, 5.10.24, 5.64.12) are not on the page: it reads as
-stored, and these verses and 5.9.27 are now `print-checked`. No English line changed.
+stored, and these verses and 5.9.27 are now `print-checked`. One slip of the 1911 print had gone unreported: 6.2.170.2
+begins खप्रवाहेहितं there, and the stored स्वप्रवाहेहितं (Wikisource) is kept, so the verse is `witness-checked`. No
+English line changed.
 
 Dropped at the print reading (10), because the Sanskrit under the number does not say what the selection's gist (taken
 from Mitra's English) says: 1.22.11 (the gist is 1.22.12), 2.5.6 ("tomorrow" is Mitra's; the words say the present

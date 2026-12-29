@@ -65,8 +65,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ones too"). Six verses had a wrong word and now follow the print: Katha 2.1.12 ईशानं, Niti Shataka 6, 22 and 85, Yoga
   Vasistha 2.14.27 and 5.9.27; the English of Katha 2.1.12 follows. Slips of the prints that the earlier
   readers had not reported are named on the Check lines of Niti Shataka 57, 63, 77 and 106, Vairagya Shataka 52, Raghuvamsha
-  1.10, 1.22 and 1.28 and Sarvadarshanasangraha 1.p9; three misprints wrongly reported for the Yoga Vasistha are withdrawn.
-  Statuses are recounted.
+  1.10, 1.22 and 1.28, Sarvadarshanasangraha 1.p9 and Yoga Vasistha 6.2.170.2; three misprints wrongly reported for the
+  Yoga Vasistha are withdrawn. Statuses are recounted.
 - A text's own page: a long Sanskrit name ("तैत्तिरीयोपनिषत्") is set as large as its column allows and is no longer broken
   before its last letter, the rule chapter pages already had.
 - Taittiriya and Shvetashvatara, read twice again, blind, from the page images of their base prints, and
