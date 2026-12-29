@@ -150,6 +150,8 @@ EN (ours): Make kind that form of yours which stands in speech, in the ear and i
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 258, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 257), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 276), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 189-190: agrees in words, सन्तता spelling. Basu PDF 180: agrees.
 
+**Do not use in groups:** a prayer that breath stay in the body, "do not go out": to someone ill, dying or bereaved it reads as a plea against death. Readable, never guidance.
+
 ## 2.13
 
 प्राणस्येदं वशे सर्वं  

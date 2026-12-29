@@ -38,6 +38,8 @@ EN (ours): If someone meditates on one measure, made aware by that alone, that p
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 284, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 283), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 302), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: अभिसंपद्यते and संपन्नो for अभिसम्पद्यते and सम्पन्नो. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The letters स्तू of संवेदितस्तूर्णम् are damaged in the second scan and whole in the first. Witnesses, page images checked again on 2026-12-22: Roer PDF 226-227: agrees in words. Basu PDF 200: prints संवेदिस्तूर्णम् for संवेदितस्तूर्णम्, a likely misprint (its gloss has संवेदितः); otherwise agrees in words.
 
+**Do not use in groups:** meditation on Om with its promised result after death, another birth on earth, or the world of the moon and then a return: rebirth stated as fact; read as a guarantee it misleads, and said to someone dying or bereaved it presses a belief on them. Readable, never guidance.
+
 ## 5.4
 
 अथ यदि द्विमात्रेण मनसि संपद्यते  
@@ -49,6 +51,8 @@ EN (ours): If someone (meditates) with two measures and becomes one with the min
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 285, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 284), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 303), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: संपद्यते for सम्पद्यते. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 227-228: reads उन्नीयते । स सोमलोकं स सोमलोके, with an extra स before सोमलोकं; otherwise agrees in words. Basu PDF 201: reads स सोमलोकं, with an extra स, and a double danda after it; otherwise agrees in words.
+
+**Do not use in groups:** meditation on Om with its promised result after death, another birth on earth, or the world of the moon and then a return: rebirth stated as fact; read as a guarantee it misleads, and said to someone dying or bereaved it presses a belief on them. Readable, never guidance.
 
 ## 5.5
 
@@ -64,6 +68,8 @@ EN (ours): But who meditates on the highest person with three measures, with thi
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 285, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 284), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 303), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: संपन्नः for सम्पन्नः. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 229-231: reads त्रिमात्रेणैवोमित्येतेनैवाक्षरेण, with an extra एव; otherwise agrees in words. Basu PDF 201: reads एतत् for एतं and त्रिमात्रेणैव for त्रिमात्रेण, with a danda after ब्रह्मलोकं; otherwise agrees in words.
+
+**Do not use in groups:** meditation on Om with a promised result, being led to the world of Brahma and coming "free of evil" as a snake comes free of its skin: read as a guarantee it misleads, and said about a wrong done to someone it can sound as if a practice wipes the act away. Readable, never guidance.
 
 ## 5.6
 
@@ -88,3 +94,5 @@ EN (ours): By the Rig verses one reaches this world, by the Yajus formulas the s
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 288, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 287), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 306), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: ओंकारेण, with its anusvara, for ओकारेण. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no number here; numbered 5.7 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 232-233: reads अन्तरिक्षं स सामभिः, with an extra स; otherwise agrees in words, तमोङ्कारेण spelling. Basu PDF 203: reads ससामभिः, with an extra स; otherwise agrees in words, तमोङ्कारेण spelling.
+
+**Do not use in groups:** religion-specific (Om), and a promised result, reaching by Om alone what is "ageless, deathless, fearless and highest": read as a guarantee it misleads. Readable, never guidance.

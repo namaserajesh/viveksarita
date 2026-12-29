@@ -13,6 +13,8 @@ EN (ours): This is the truth: the rites the sages saw in the hymns were spread o
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 19, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n44), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n38), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets a hyphen at the end of the first line (यान्यपश्यं-), not recorded in the first reads and not yet in the stored line. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 277 to 279: reads स्वकृतस्य for सुकृतस्य, clear on the page; otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 229: agrees.
 
+**Do not use in groups:** the fire rites with their promised reward (the world of good deeds, the place of the lord of the gods, the world of Brahma): religion-specific ritual, and read as a guarantee it misleads. Readable, never guidance.
+
 ## 1.2.2
 यदा लेलायते ह्यर्चिः  
 समिद्धे हव्यवाहने ।  
@@ -34,6 +36,8 @@ EN (ours): If a person's fire rite is not followed by the new-moon and full-moon
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 21, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n46), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n40), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 280: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 231: agrees.
+
+**Do not use in groups:** a threat over a rite: one done without its parts, without guests or against the rule "destroys that person's worlds up to the seventh"; said of someone's worship, or to someone who has missed a rite, it frightens. Readable, never guidance.
 
 ## 1.2.4
 काली कराली च मनोजवा च  
@@ -57,6 +61,8 @@ EN (ours): One who performs the rites while these flames shine, the offerings ma
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 23, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n48), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n42), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Corrected on 2026-12-22 to what the print shows: तं for त. Both readers saw a small dot over the र of यश्चरते and read it as a speck, not an anusvara. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 281 and 282: agrees in words, तन्नयन्त्येताः joined by sandhi, differing otherwise in spelling only; Basu's 1911 print (Madhva's text), PDF p. 232: agrees in words, तन्नयन्त्येताः joined by sandhi.
 
+**Do not use in groups:** the fire rites with their promised reward (the world of good deeds, the place of the lord of the gods, the world of Brahma): religion-specific ritual, and read as a guarantee it misleads. Readable, never guidance.
+
 ## 1.2.6
 एह्येहीति तमाहुतयः सुवर्चसः  
 सूर्यस्य रश्मिभिर्यजमानं वहन्ति ।  
@@ -67,6 +73,8 @@ EN (ours): Saying "Come, come", the bright offerings carry the sacrificer by the
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 23, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n48), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n42), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no verse number; numbered by place, as the witnesses number it. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 282: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 233: agrees.
+
+**Do not use in groups:** the fire rites with their promised reward (the world of good deeds, the place of the lord of the gods, the world of Brahma): religion-specific ritual, and read as a guarantee it misleads. Readable, never guidance.
 
 ## 1.2.7
 प्लवा ह्येते अदृढा यज्ञरूपा  
@@ -79,6 +87,8 @@ EN (ours): But unsteady rafts are these sacrifices, the eighteen forms on which 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 24, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n49), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n43), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 282 and 283: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 236: agrees.
 
+**Do not use in groups:** private counsel only, and only the first half: "unsteady rafts" aimed at anyone's worship puts it down, and the second half calls those who praise the rites fools who go again to old age and death.
+
 ## 1.2.8
 अविद्यायामन्तरे वर्तमानाः  
 स्वयं धीराः पण्डितंमन्यमानाः ।  
@@ -89,6 +99,8 @@ EN (ours): Living in the midst of ignorance, yet wise in their own eyes and sure
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 25, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n50), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n44), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 283: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 237: agrees.
+
+**Do not use in groups:** private counsel only: aimed at a person it calls them a fool or childish, which is an insult.
 
 ## 1.2.9
 अविद्यायां बहुधा वर्तमाना  
@@ -101,6 +113,8 @@ EN (ours): Living in ignorance in many ways, the childish think, "We have reache
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 25, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n50), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n44), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets a hyphen at the end of the third line (रागा-), not recorded in the first reads and not yet in the stored line. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 284: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 237: agrees.
 
+**Do not use in groups:** private counsel only, and only the first half: aimed at a person it calls them childish, and the second half says that those who live by rites "fall, in misery", which judges their worship and what follows their death.
+
 ## 1.2.10
 इष्टापूर्तं मन्यमाना वरिष्ठं  
 नान्यच्छ्रेयो वेदयन्ते प्रमूढाः ।  
@@ -111,6 +125,8 @@ EN (ours): Taking sacrifice and charitable works for the best, the deluded know 
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 26, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n51), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n45), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Corrected on 2026-12-22 to what the print shows: हीनतरं for हीनतर. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 284 and 285: reads च for वा (हीनतरञ्चाविशन्ति, that is हीनतरं च आविशन्ति); otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 238: reads च for वा (हीनतरं चाविशन्ति); otherwise agrees. Where Roer and Basu read च, the Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 19, page image read once, agrees with the base: हीनतरं वा.
+
+**Do not use in groups:** "the deluded" is said of those who take sacrifice and charitable works for the best, and they enter this world again, "or a lower one": aimed at someone who worships or gives it is an insult, and said of someone who has died it judges them. Readable, never guidance.
 
 ## 1.2.11
 तपःश्रद्धे ये ह्युपवसन्त्यरण्ये  
@@ -123,6 +139,8 @@ EN (ours): But those who live in the forest in austerity and faith, calm and wis
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed pp. 26 and 27, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaves n51 and n52), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaves n45 and n46), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 285: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 239: agrees in the mantra; its gloss says that Madhva reads "abhi-upavasanti" for उपवसन्ति, a recorded variant of his recension, the base kept.
 
+**Do not use in groups:** praises living in the forest on alms, with the deathless promised "through the door of the sun": never a reason to leave home, work or family; to someone lonely, poor or ill it can sound like a reason to stay that way, and to someone dying or bereaved like a promise about what follows death. Readable, never guidance.
+
 ## 1.2.12
 परीक्ष्य लोकान्कर्मचितान्ब्राह्मणो  
 निर्वेदमायान्नास्त्यकृतः कृतेन ।  
@@ -133,6 +151,8 @@ EN (ours): Having examined the worlds won by works, let a Brahmin come to dispas
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 28, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n53), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n47), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no verse number; numbered by place, as the witnesses number it. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 286 to 288: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 239: agrees.
+
+**Do not use in groups:** private counsel only: it names a Brahmin as the one who turns from rewards and goes to a teacher; never use it to say who may seek or learn, or to test anyone by birth.
 
 ## 1.2.13
 तस्मै स विद्वानुपसन्नाय सम्य-  

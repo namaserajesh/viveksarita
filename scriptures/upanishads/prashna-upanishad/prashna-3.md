@@ -83,6 +83,8 @@ EN (ours): By one channel the up-breath leads upward: by good deeds to the good 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 264, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 263), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 282), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 195-196: agrees in words. Basu PDF 186: agrees in words.
 
+**Do not use in groups:** "by good deeds to the good world, by bad deeds to the bad world": said to the bereaved it judges the dead, and to someone ill or in crisis it frightens. Readable, never guidance.
+
 ## 3.8
 
 आदित्यो ह वै बाह्यः प्राण उदयत्येष  
@@ -106,6 +108,8 @@ EN (ours): Light is the up-breath, so one whose light is stilled is born again, 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 265, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 264), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 283), is known to have lost dots. The print sets no number here; numbered 3.9 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 198: reads ह वै for ह वाव; otherwise agrees in words, and numbers the passage ९. Basu PDF 187: agrees in words and numbers the passage ९.
 
+**Do not use in groups:** "one whose light is stilled is born again" states rebirth as fact; said to someone dying or bereaved it presses a belief on them. Readable, never guidance.
+
 ## 3.10
 
 यच्चित्तस्तेनैष प्राणमायाति प्राणस्तेज-  
@@ -117,6 +121,8 @@ EN (ours): Whatever a person's thought (at death), with that they come to breath
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 266, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 265), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 284), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 198-199: agrees in words, यथा सङ्कल्पितं divided. Basu PDF 188: agrees in words, यथा संकल्पितं divided.
 
+**Do not use in groups:** the thought at death is said to lead a person "to the world they have resolved on": to someone bereaved it turns the last moments into a verdict on the dead, above all after a sudden or troubled death, and to someone ill it frightens. Readable, never guidance.
+
 ## 3.11
 
 य एवंविद्वान्प्राणं वेद न हास्य प्रजा  
@@ -126,6 +132,8 @@ EN (ours): Who knows breath in this way, their line of offspring is not cut off 
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 266, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 265), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 284), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 200: agrees, with a danda after वेद. Basu PDF 189: agrees in words, dividing एवं विद्वान्, with a danda after वेद.
+
+**Do not use in groups:** promises that "their line of offspring is not cut off" and that they become deathless: said to someone childless, or who has lost a child, it wounds and can sound like blame, and read as a guarantee it misleads. Readable, never guidance.
 
 ## 3.12
 
@@ -139,3 +147,5 @@ EN (ours): Who knows the origin, the coming, the place, the fivefold lordship an
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 267, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 266), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 285), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: आयतिं for आयातिं. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no number here; numbered 3.12 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 200: agrees in words, including आयतिं, and numbers the verse १२. Basu PDF 189: reads आयति (its gloss has आयतिम्) for आयतिं, and अश्नुते इति for अश्नुत इति; numbers the verse १२.
+
+**Do not use in groups:** promises that one who knows the working of breath "wins the deathless": read as a guarantee it misleads, and to someone ill or dying it holds out an escape from death. Readable, never guidance.

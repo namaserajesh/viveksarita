@@ -5,6 +5,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Mundaka, Mandukya and Prashna Upanishads released (Rajesh Namase, 2026-12-29), 143 passages, with the introductions he
+  approved on 2026-12-22, both indexes, the do-not-use lists and caution lines. They are in the reading section, with no
+  guide lines.
+- Caution lines for the Mundaka (23) and the Prashna (21), so every passage named in their do-not-use
+  lists now says so in its own block (GitHub issue #235, batch D12); the Mandukya had all of its own already. No
+  Sanskrit, English line, status or introduction changed.
 - Indexes, caution lines and introductions for fifteen unreleased Upanishads (GitHub issue #235, batches D1 to D3):
   Aitareya, Taittiriya, Shvetashvatara, Amritabindu, Vajrasuchika, Niralamba, Sarvasara, Atma, Atmabodha, Ekakshara,
   Garbha, Mantrika, Shariraka, Surya and Savitri; 222 caution lines are new. A second reader read every passage
