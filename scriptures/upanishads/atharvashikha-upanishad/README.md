@@ -12,9 +12,10 @@ The *Atharvashikha Upanishad*: 20 numbered passages of prose in three khandas of
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-27 from page images read on 2026-12-24, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text अथर्वशिखोपनिषत्, so that is the registry's Devanagari title. The 1925 Nirnaya
 Sagar print adds ॥ २४ ॥, its number in that book, and closes the text इत्यथर्वशिखोपनिषत्समाप्ता. The base print closes
@@ -27,13 +28,23 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Paippalada, Angiras and Sanatkumara ask Atharvan what meditation comes first, who meditates and on whom (1.1). He
-> answers: the syllable Om, the highest Brahman, whose quarters are the four Vedas (1.2). Its three measures and the
-> half measure at its end are matched with worlds, letters, Vedas, gods, meters and fires (1.3 to 1.6) and with colors
-> and deities (1.7). Its form and use are described (1.8, 1.9) and its names explained (1.10 to 2.5). The measures are
-> waking, dream, deep sleep and the fourth (3.1), and Brahman is the fourth (3.2). The meditation is Vishnu, the one
-> who meditates Rudra, the one meditated on Ishana (3.3). Shiva alone is to be meditated on (3.4). Study of the text
-> is said to free the twice-born from the womb (3.5).
+> This is a short prose text on the syllable Om and on how to meditate with it (1.1 to 3.5). Three seers ask the sage
+> Atharvan which meditation comes first, who the one is who meditates, and who is to be meditated on (1.1). Om, he
+> answers, is the meditation, and this syllable is the highest Brahman, the highest reality (1.2). It has three
+> measures, the sounds a, u and m, and a half measure at its end; each is matched with a world, a Veda, gods and a
+> fire (1.3 to 1.6), and with colors and a deity (1.7). The text then explains the names of the syllable by words of
+> like sound (1.10 to 2.5). It carries one across all sufferings and fears, he says, so it is the syllable that
+> carries across (2.1); the gods enter into it, so it is Vishnu (2.2); and it makes all things grow great, so it is
+> Brahman (2.3). We do not promise that a syllable ends suffering: someone in pain or fear needs help from people as
+> well.
+>
+> The last part ties the measures to states of the mind: waking, dream, deep sleep and a fourth (3.1). It says that
+> one who knows becomes Brahman oneself (3.2), and answers the last questions: the meditation is Vishnu, the one who
+> meditates is Rudra, and the one to be meditated on is Ishana, the Lord (3.3). Shiva alone is to be meditated on, it
+> says, all else being given up, and holding him still for one moment or longer brings the fruit of a hundred and
+> seventy-four rites (3.4). That is praise, and no measure of what meditation gives. The close promises freedom from
+> being born again to a "twice-born" person who studies the text (3.5). The word means a man of the three upper
+> classes, so the promise leaves out everyone else; we do not share that limit, and we do not promise the result.
 
 ## Numbering
 
@@ -211,6 +222,68 @@ Places marked as uncertain:
 - 3.4: loosely joined; the commentary is followed for ध्रुवं स्तब्ध्वा, for the number of the rites and for ओंकारो
   वेद.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Atharvashikha Upanishad teaches
+   meditation on the syllable Om and on Shiva as the one to be meditated on, and it rests on the Upanishads' own
+   belief; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`atharvashikha.md`](atharvashikha.md), copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it
+   out), and give the reference and our meaning in the same message. Quote only the words the row gives. The meaning
+   beside them is the part of our own line that goes with those words.
+2. Format: `Atharvashikha 1.2: "ओमित्येतदक्षरमादौ प्रयुक्तं ध्यानं ध्यायितव्यमित्येतदक्षरं परं ब्रह्मास्य पादाश्चत्वारो वेदाश्चतुष्पादिदमक्षरं परं ब्रह्म" (Om, this syllable, used at the beginning, is the meditation to be meditated on. This syllable is the highest Brahman. Its quarters are the four Vedas. This syllable, of four quarters, is the highest Brahman).`
+3. Hard lines apply: a line supports the point and never labels a person. 3.4 says that Shiva alone is to be meditated
+   on, while 2.2 gives the syllable the name of Vishnu; never use either to rank one person's god over another's.
+4. **The text describes meditation; it is no method to try from this page and no treatment.** Never hand the lines on
+   holding the breath in the mind (3.3) to anyone as an exercise. Never hand 3.2 to someone in mania or psychosis or
+   who believes they are God. "It dissolves all the breaths" (1.10) explains a name of the syllable and is never a
+   call to stop breathing.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Someone asks what Om is, in a group that shares the tradition | **1.2** | ओमित्येतदक्षरमादौ प्रयुक्तं ध्यानं ध्यायितव्यमित्येतदक्षरं परं ब्रह्मास्य पादाश्चत्वारो वेदाश्चतुष्पादिदमक्षरं परं ब्रह्म | Om, this syllable, used at the beginning, is the meditation to be meditated on. This syllable is the highest Brahman. Its quarters are the four Vedas. This syllable, of four quarters, is the highest Brahman. The whole answer, without the words that name the speaker. अक्षर, "syllable", also means "the imperishable" |
+| Worshipers of Vishnu and of Shiva who both begin with Om | **2.2** | सर्वे देवाः संविशन्तीति विष्णुः | All the gods enter into it: so it is Vishnu. The whole passage. "It" is the syllable Om. 2.5 gives the same syllable the name Mahadeva, which is Shiva, so quote it for what the two share |
+| The states of the mind and the parts of Om | **3.1** | पूर्वाऽस्य मात्रा जागर्ति जागरितं द्वितीया स्वप्नं तृतीया सुषुप्तिश्चतुर्थी तुरीयम् | Its first measure is awake: (it is) waking; the second is dream; the third is deep sleep; the fourth is the fourth (state). The whole passage. "Its" is of the syllable Om; Mandukya 9 to 12 has the same teaching at more length |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| I say Om as a habit and want a picture to sit with | **2.4** | प्रदीपवत् प्रकाशयतीति प्रकाशः | Like a lamp ... it gives light (to them): so it is light. Quote these words only. "It" is the syllable Om, and "them" the places within. An image for meditation; it promises nothing |
+| Before I begin a practice: what am I doing, and toward whom? | **1.1** | किं तद्ध्यानं को वा ध्याता कश्च ध्येयः | What is that meditation? Who is the one who meditates? And who is the one to be meditated on? Quote the last three questions only. They are the seers' questions to Atharvan, asked here of oneself |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here. The table is made from the caution lines in the verse file by a script, so the two agree.
+
+| Passages | Why |
+|---|---|
+| 2.1 | Says that the syllable Om carries one across "out of all sufferings and fears": to someone in pain, in danger, grieving or in crisis it raises a false hope, as if saying a syllable were all that is needed. That is not promised by us: suffering and danger need help from people. Never guidance |
+| 3.2 | Says that one who knows the measures of Om "becomes Brahman oneself": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It is said of the one self, not of any one person. Never guidance |
+| 3.3 | Speaks of having "firmly set the breath in the mind" and says that "the one who meditates is Rudra": breath practice is no method to try from this page, least of all with a heart, lung or panic condition, and to someone who believes they are God the words can feed the delusion. Never guidance |
+| 3.4 | Says that "Shiva alone, is to be meditated on", "all else being given up": to someone who prays to another god it puts their worship down, and to someone thinking of leaving family, work or treatment it can sound like advice. It also promises the fruit of "a hundred and seventy-four rites" for one moment of meditation, which is praise and is not true as a measure. Never guidance |
+| 3.5 | Promises that a "twice-born one" who studies this is "fully freed from dwelling in the womb": it names only the three upper classes, which shuts out everyone else by birth. To someone pregnant, or who has lost a pregnancy, it makes the womb a thing to escape, and to someone dying or bereaved it reads as a promise about what follows death that nobody can make. Never guidance |
+
+The rest of the text (1.1 to 1.10, 2.2 to 2.5, 3.1) carries no caution. Of it, 1.2, 2.2, 3.1 are in Index A and 1.1,
+2.4 in Index B. 1.3 to 1.8 match the measures of Om with worlds, gods and colors and describe its form, 1.9, 1.10, 2.3
+and 2.5 explain how it is used and named; they are in no index.
+
+**Leads tested.** Both caution leads held (3.4 and 3.5). Three cautions were added on reading every passage: 2.1 (an
+end of all sufferings and fears), 3.2 (becoming Brahman) and 3.3 (the breath). 1.10 was looked at for "it dissolves
+all the breaths" and is covered by rule 4.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- Beginning a meditation: Atharvashikha 1.1 and 2.4 (Index B).
+- The meaning of Om, for a group that shares the tradition: Atharvashikha 1.2 and 3.1 (Index A).
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-24, ingest.** Two readers transcribed the 20 passages from the page images of the 1925 Adyar print, each
@@ -228,16 +301,19 @@ Places marked as uncertain:
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   base text. English changed in 2.4 (the syllable stands apart from the places it lights) and 3.4 (the way of the
   syllable Om becomes known). No Sanskrit letter and no status changed.
+- **2026-12-29, stage 4.** Every passage was read for cautions, not only the leads. Added: How to use a line, Index A
+  (3 lines), Index B (2 lines), the do-not-use list, MAP candidates (no MAP row), and a caution line in the block of 5
+  passages (2.1, 3.2 to 3.5), with their rows in `docs/caution-labels.tsv`. No Sanskrit, English line or status was
+  changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
+  opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
+  ours.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **3.4:** Never quote to someone as a measured promise that one moment of meditation earns the reward of a hundred
-    rites, nor to a person of another devotion as a reason to give up their god. Nor to someone thinking of leaving
-    family or duties: it says that all else is given up.
-  - **3.5:** Never quote to someone who is pregnant or has lost a pregnancy, since it speaks of the womb as something
-    to be freed from; nor to anyone shut out by class, since it names only the twice-born.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
   is ours.

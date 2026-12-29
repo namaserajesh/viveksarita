@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Indexes and 47 caution lines for seven unreleased Shaiva Upanishads, and introductions rewritten so that every sentence
+  stands on a passage (GitHub issue #235, batch D8): Akshamalika, Atharvashikha, Atharvashiras, Kalagnirudra, Ganapati,
+  Jabali and Dakshinamurti, 192 passages. Where a text promises wealth, a cure or freedom from sin for ash, beads, study
+  or recitation, the introduction and the caution say that we do not promise it. The introductions stay drafts until a
+  second reader has checked them. No Sanskrit, English line or status changed.
 - 49 more lines an answer may quote, from the texts released on 2026-12-29 (chosen by Rajesh Namase, 2026-12-29): 27 from ten
   Upanishads (Shvetashvatara 8; Mundaka 4; Prashna and Amritabindu 3 each; Kaivalya, Skanda and Taittiriya 2 each; Aitareya,
   Niralamba and Surya 1 each), now `Guide: yes`, and 22 ovis of the Dasbodh sections on God, no longer held back. Each is

@@ -6,9 +6,10 @@ The *Ganapati Upanishad*: 19 numbered passages, prose with a few verses set into
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-27 from page images read on 2026-12-24, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text गणपत्युपनिषत्, so that is the registry's Devanagari title. The 1925 Nirnaya Sagar
 print adds ॥ ९२ ॥, its number in that book, and closes the text इति गणपत्युपनिषत्समाप्ता; the verse it sets over the
@@ -22,13 +23,24 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> The text greets Ganapati (1) and calls him the real, the sole maker, upholder and one who takes away, Brahman and
-> the self (2). The speaker promises to speak what is right and true (3) and asks for protection on every side (4).
-> Ganapati is praised as speech, consciousness and bliss (5), as the source of the world and as all the gods (6). His
-> seed syllable is built from its sounds (7, 8), its seer, meter and deity are named (9) and his Gayatri is given
-> (10). He is pictured one-tusked, four-handed and red (11 to 14) and greeted by his names (15). The rest tells the
-> fruits of study (16), who may receive the text (17), rites with their rewards (18) and what one who knows becomes
-> (19).
+> This text is a hymn to Ganapati, the god Ganesha, with his mantra, a picture of him for meditation and a list of
+> rewards (1 to 19). The speaker greets him (1) and calls him the sole maker, the sole upholder and the sole one who
+> takes away, all this, which is Brahman, the highest reality, and the self (2). The speaker says that the words are
+> right and true (3) and asks for protection on every side, for the one who speaks, the one who hears and the student
+> (4). Ganapati is made of speech, consciousness and bliss (5). The world is born from him and returns into him, and
+> he is Brahma, Vishnu, Rudra and the other gods (6). His seed syllable, a short sound that stands for him, is built
+> up letter by letter (7, 8), and a verse on the pattern of the Gayatri, the old prayer to the sun, asks him to urge
+> us forward (10). For meditation he is pictured one-tusked and four-handed, with noose and goad, freedom from fear
+> and the giving of boons, a mouse on his banner, clothed in red, compassionate to devotees (11 to 14).
+>
+> The rest is about rewards. Study is said to bring happiness on every side, to let no obstacle hold one back and to
+> free one from the five great sins (16). The text is not to be given to one who is not a student, and whoever gives
+> it away out of delusion becomes more sinful (17). Rites with durva grass, parched grain or a thousand sweet balls
+> are said to bring wealth like that of Vaishravana, the god of riches, then fame, wisdom and whatever is wished for;
+> murmuring it while fasting is said to bring knowledge, and having eight Brahmins learn it, the luster of the sun
+> (18). One who knows this becomes a knower of all, it ends (19). None of this is promised by us: no recitation, fast
+> or offering brings wealth, success in studies or a cure, and none undoes a wrong. That the teaching goes to Brahmins
+> is the rule of its age, and birth shuts no one out of it here.
 
 ## Numbering
 
@@ -202,6 +214,68 @@ Places marked as uncertain:
 - 2: तत्त्वमसि read as "you are the real", with the echo of "You are that" in the note.
 - 18: ब्रह्माद्याचरणं विद्यात् can be divided in more than one way; "the practice of Brahma and the rest" is chosen.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Ganapati Upanishad praises
+   Ganapati, the god Ganesha, as the self and as Brahman, and it rests on the Upanishads' own belief; in a mixed-faith
+   thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`ganapati.md`](ganapati.md),
+   copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it out), and give the reference and our
+   meaning in the same message. Quote only the words the row gives. The meaning beside them is the part of our own
+   line that goes with those words.
+2. Format: `Ganapati 9: "ॐ गणपतये नमः" (Om, homage to Ganapati).`
+3. Hard lines apply: a line supports the point and never labels a person. The belly, ears and tusk of 11, 12 and 15
+   are said of the god's form with love; never use them of anyone's body.
+4. **The rewards of 16, 18 and 19 are the text's own belief.** Never offer the text, a fast or an offering to someone
+   who is ill, childless, in debt or facing an examination as a way to get what they need. Never look at the sun
+   during an eclipse, and never go into a river because of 18.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Opening a gathering of devotees of Ganapati | **9** | ॐ गणपतये नमः | Om, homage to Ganapati. Quote these words only. The rest of the passage names the seer, the meter and the deity of the mantra |
+| Opening a time of study together (a group that shares the tradition) | **4** | अव त्वं माम् । अव वक्तारम् । अव श्रोतारम् | Protect me. Protect the speaker. Protect the hearer. Quote these words only. A prayer to Ganapati at the start of a lesson. It promises nothing, and to someone in real danger it is no help by itself |
+| A gathering where members pray to different gods of the tradition | **6** | त्वं ब्रह्मा त्वं विष्णुस्त्वं रुद्रस्त्वमिन्द्रस्त्वमग्निस्त्वं वायुस्त्वं सूर्यस्त्वं चन्द्रमास्त्वं ब्रह्म | You are Brahma, you are Vishnu, you are Rudra, you are Indra, you are Agni, you are Vayu, you are Surya, you are the moon, you are Brahman. Quote these words only. "You" is Ganapati throughout, never the person spoken to; and it is said to praise him, never to rank him over the others |
+| Before a shared task, among devotees of Ganapati | **10** | एकदन्ताय विद्महे वक्रतुण्डाय धीमहि । तन्नो दन्तिः प्रचोदयात् | We know the one-tusked; on the one with the curved trunk let us meditate; may the tusked one urge us forward to that. The whole passage. The print has दन्तिः where the other print has दन्ती |
+| Closing a gathering of devotees of Ganapati | **15** | नमो व्रातपतये नमो गणपतये नमः प्रमथपतये | Homage to the lord of the troop. Homage to Ganapati. Homage to the lord of the pramathas. Quote these words only. The pramathas are the attendants of Shiva |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Before I speak: is what I am about to say right, and is it true? | **3** | नित्यमृतं वच्मि । सत्यं वच्मि | I always speak what is right. I speak what is true. The whole passage, taken as a resolve. Never a claim to make at someone else in a dispute |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here. The table is made from the caution lines in the verse file by a script, so the two agree.
+
+| Passages | Why |
+|---|---|
+| 2 | Calls Ganapati "the sole one who takes away": to someone newly bereaved it can sound as if a god had taken the person from them. "You are directly the self" is said to the god and not to a person, and to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Never guidance |
+| 16 | Says that one who studies this "thrives in happiness on every side", "is not held back by any obstacle" and "is freed from the five great sins": to someone in trouble it raises a false hope, and to someone who did or suffered a grave wrong it can sound as if a recitation wiped the deed out. None of this is promised by us, and a wrong still has to be made good. Never guidance |
+| 17 | Says that anyone who gives this text to "one who is not a student" "becomes more sinful": to someone who has shared it, sung it or heard it without a teacher it reads as a judgment. It is a rule of its time about teaching, and no one does wrong by reading or sharing the text. Never guidance |
+| 18 | Promises that repetitions, a fast and offerings bring "whatever desire one studies it for", wealth, fame and learning: to someone poor, ill, childless, in debt or before an examination it raises a false hope, and it is not true. Fasting can harm someone ill, weak or with an eating disorder, and an eclipse or a "great river" is a danger to eyes and life. It also has "eight Brahmins" learn the text, which wounds someone shut out of learning by birth. Never guidance |
+| 19 | Says that whoever knows this "becomes a knower of all": to someone in mania it can feed the belief that they know everything, and to a student it is a false promise. No text gives all knowledge. Never guidance |
+
+The rest of the text (1, 3 to 15) carries no caution. Of it, 4, 6, 9, 10, 15 are in Index A and 3 in Index B. 1 is the
+greeting, 5 praises Ganapati as consciousness and bliss, 7 and 8 build his seed syllable, and 11 to 14 are one
+sentence that pictures him; they are in no index.
+
+**Leads tested.** All three caution leads held (16, 17 and 18). Two cautions were added on reading every passage: 2
+("the one who takes away", and the address to the self) and 19 ("a knower of all"). The words on the god's body in 11,
+12 and 15 are covered by rule 3.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- Speaking the truth: Ganapati 3 (Index B).
+- Beginning a new work or a lesson, for a group that shares the tradition: Ganapati 4 and 10 (Index A).
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-24, ingest.** Two readers transcribed the 19 passages from the page images of the 1925 Adyar print, each
@@ -217,18 +291,19 @@ Places marked as uncertain:
 - **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   base text. No English line changed; the note on तार now gives its sense. No Sanskrit letter and no status changed.
+- **2026-12-29, stage 4.** Every passage was read for cautions, not only the leads. Added: How to use a line, Index A
+  (5 lines), Index B (1 line), the do-not-use list, MAP candidates (no MAP row), and a caution line in the block of 5
+  passages (2, 16 to 19), with their rows in `docs/caution-labels.tsv`. No Sanskrit, English line or status was
+  changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
+  opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
+  ours.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **16:** Never quote to someone who has done grave harm, or to the one harmed, as if recitation wiped it away; nor
-    to someone in trouble as a promise that no obstacle will hold them back.
-  - **17:** Never quote to someone who has shared or heard this text without a teacher, as a judgment that they have
-    sinned.
-  - **18:** Never quote to someone poor, ill, childless or in debt as a promise that an offering brings wealth,
-    learning or success; nor to someone weak or ill as a reason to fast. Nor to anyone as if only one caste may
-    receive the teaching: it names eight Brahmins.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
   is ours.

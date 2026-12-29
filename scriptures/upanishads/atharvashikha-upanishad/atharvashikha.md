@@ -117,6 +117,8 @@ EN (ours): And (let) the gods so agree: it carries (one) across, out of all suff
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 14, page image read twice independently on 2026-12-24 (leaf n31; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 158, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that the syllable Om carries one across "out of all sufferings and fears": to someone in pain, in danger, grieving or in crisis it raises a false hope, as if saying a syllable were all that is needed. That is not promised by us: suffering and danger need help from people. Readable, never guidance.
+
 ## 2.2
 
 सर्वे देवाः संविशन्तीति विष्णुः ॥ २ ॥  
@@ -177,6 +179,8 @@ EN (ours): The measures of the measure having gone each into the next measure, (
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 17, page image read twice independently on 2026-12-24 (leaf n34; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 158 and 159, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that one who knows the measures of Om "becomes Brahman oneself": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It is said of the one self, not of any one person. Readable, never guidance.
+
 ## 3.3
 
 सर्वकरणानि संप्रतिष्ठाप्य ध्यानं विष्णुः प्राणं मनसि सह  
@@ -187,6 +191,8 @@ EN (ours): Having firmly set all the instruments, the meditation is Vishnu. Havi
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 17, page image read twice independently on 2026-12-24 (leaf n34; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 158 and 159, page image read twice independently on 2026-12-24: differs in words: it sets मनसि after सर्वकरणानि, not after करणैः.
+
+**Do not use in groups:** speaks of having "firmly set the breath in the mind" and says that "the one who meditates is Rudra": breath practice is no method to try from this page, least of all with a heart, lung or panic condition, and to someone who believes they are God the words can feed the delusion. Readable, never guidance.
 
 ## 3.4
 
@@ -202,6 +208,8 @@ EN (ours): All this, Brahma, Vishnu, Rudra and Indra, they are brought forth, an
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 18, page image read twice independently on 2026-12-24 (leaf n35; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 158 and 159, page image read twice independently on 2026-12-24: differs in words, reading कृत्स्नमोंकारगतिं च for कृत्स्नमोंकारगतिश्च.
 
+**Do not use in groups:** says that "Shiva alone, is to be meditated on", "all else being given up": to someone who prays to another god it puts their worship down, and to someone thinking of leaving family, work or treatment it can sound like advice. It also promises the fruit of "a hundred and seventy-four rites" for one moment of meditation, which is praise and is not true as a measure. Readable, never guidance.
+
 ## 3.5
 
 समाप्ताऽथर्वशिखा तामधीत्य द्विजो गर्भवासाद्विमुक्तो मुच्यत  
@@ -212,3 +220,5 @@ EN (ours): The Atharvashikha is finished. Having studied it, a twice-born one, f
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 19, page image read twice independently on 2026-12-24 (leaf n36; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 158 and 159, page image read twice independently on 2026-12-24: differs in words, reading समस्ताथर्वशिखैतामधीत्य for समाप्ताऽथर्वशिखा तामधीत्य; विमुच्यत एतामधीत्य for मुच्यत एतामधीत्य.
+
+**Do not use in groups:** promises that a "twice-born one" who studies this is "fully freed from dwelling in the womb": it names only the three upper classes, which shuts out everyone else by birth. To someone pregnant, or who has lost a pregnancy, it makes the womb a thing to escape, and to someone dying or bereaved it reads as a promise about what follows death that nobody can make. Readable, never guidance.

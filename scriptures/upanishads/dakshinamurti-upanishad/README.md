@@ -6,9 +6,10 @@ The *Dakshinamurti Upanishad*: 34 numbered passages, prose and verse, in one fil
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-27 from page images read on 2026-12-24, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text दक्षिणामूर्त्युपनिषत्, so that is the registry's Devanagari title, and the
 library's English title follows it. The 1925 Nirnaya Sagar print adds ॥ ५१ ॥, its number in that book, and closes the
@@ -22,12 +23,23 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Seers ask Markandeya by what he lives long (1); he answers: by the knowledge of the truth of Shiva (2). They ask
-> about its parts (3). He names Shiva who faces south (4) and the god who draws all into the self (5), then gives five
-> mantras in code, each with a verse of praise (6 to 20). The other parts are inward: abiding in the thought, I am
-> that, repeating the mantra, one stream of thought (21 to 26). Asked again (27), he speaks of the lamp of knowing
-> (28), of discernment overtaken by delusion and brought back to life (30, 31), of dakshina as insight (32), and of
-> Brahma as the one who meditates on him (33). Whoever knows this experiences aloneness (34).
+> This text is about Dakshinamurti, Shiva who faces south, pictured as a teacher beneath a banyan tree (1 to 34).
+> Seers ask the long-lived sage Markandeya by what he lives long and what makes him glad (1), and he answers: by the
+> knowledge of the truth of Shiva (2). They ask what that knowledge is and what belongs to it, the god, the mantras,
+> the offering, the time and the place (3). It is that by which Shiva, who faces south, becomes directly evident (4).
+> Mantras follow, spelled out word by word, with verses that picture him (6 to 20): he holds a string of beads, a jar
+> of nectar and a book, or the vina, a stringed instrument, the moon is on his crest, and sages sit around him (9, 11,
+> 14, 16). One mantra asks for intelligence and wisdom (8), another for knowledge (13).
+>
+> Then outward worship is turned inward. To abide in the thought "I am that" is the firm abiding (21); thought flowing
+> to that one in a single stream is the equipment (23); the movements of the limbs, offered up, are the food offering
+> (24); the time is the three abodes, which the text does not explain (25). Asked again (27), Markandeya speaks in
+> pictures: a lamp of knowing, with dispassion for oil and devotion for a wick (28), and the god who rises of himself
+> when delusion has lost its substance (29). The old story of Markandeya, the boy whom Shiva saved from Yama, the god
+> of death, is read as a picture: discernment is overtaken by delusion and brought back to life (30, 31). The first
+> part of the name, dakshina, is explained as insight (32). The text ends with the promise that whoever studies it is
+> freed from all sins (34). We do not promise that, nor that any knowledge makes a life long (2): a long life is no
+> sign of wisdom, an early death no sign of its lack, and study undoes no wrong.
 
 ## Numbering
 
@@ -226,6 +238,73 @@ Places marked as uncertain:
 - 31: बद्धद्वैतभयातुरम् is one compound as printed, so the noose binds the duality; the other print has the noose bind
   the person.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Dakshinamurti Upanishad teaches
+   the mantras and the knowledge of Dakshinamurti, Shiva as the teacher who faces south, and it rests on the
+   Upanishads' own belief; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`dakshinamurti.md`](dakshinamurti.md), copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it
+   out), and give the reference and our meaning in the same message. Quote only the words the row gives. The meaning
+   beside them is the part of our own line that goes with those words.
+2. Format: `Dakshinamurti 9: "स्फटिकरजतवर्णं मौक्तिकीमक्षमालाममृतकलशविद्यां ज्ञानमुद्रां कराग्रे । दधतमुरगकक्ष्यं चन्द्रचूडं त्रिणेत्रं विधृतविविधभूषं दक्षिणामूर्तिमीडे" (I praise Dakshinamurti, the color of crystal and silver, who holds a string of beads of pearl, a jar of nectar, knowledge (as a book), and at the tip of the hand the gesture of knowledge, girt with a serpent, the moon on his crest, three-eyed, wearing ornaments of many kinds).`
+3. Hard lines apply: a line supports the point and never labels a person. When you quote the picture of the teacher
+   (9, 11, 14, 16), it is of Shiva; never use it to ask for obedience to a living teacher.
+4. **"I am that" is said of the one self** (21, 22). Never hand those lines to someone in mania or psychosis or who
+   believes they are God. The mantras of 7 to 18 are given in code for those taught in this tradition; never offer
+   them for a cure, for success in an examination or as a way to gain what is wished for, which 20 and 33 speak of.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Opening a lesson or a study group (a group that shares the tradition) | **9** | स्फटिकरजतवर्णं मौक्तिकीमक्षमालाममृतकलशविद्यां ज्ञानमुद्रां कराग्रे । दधतमुरगकक्ष्यं चन्द्रचूडं त्रिणेत्रं विधृतविविधभूषं दक्षिणामूर्तिमीडे | I praise Dakshinamurti, the color of crystal and silver, who holds a string of beads of pearl, a jar of nectar, knowledge (as a book), and at the tip of the hand the gesture of knowledge, girt with a serpent, the moon on his crest, three-eyed, wearing ornaments of many kinds. The whole verse |
+| A closing prayer for purity of heart, among worshipers of Shiva | **11** | दद्यादाद्यः शुकाद्यैर्मुनिभिरभिवृतो भावशुद्धिं भवो नः | May the first one, Bhava, give us purity of heart ... surrounded by the sages, Shuka and the rest. Quote the last line only. Bhava is a name of Shiva |
+| Someone says they have nothing to bring to worship or to study | **23** | चित्ते तदेकतानता परिकरः | The flowing of thought to that one in a single stream is the equipment. The whole passage. "That one" is the god, or the mantra as the commentary has it. It answers the question "What is the equipment?" in 3 |
+| A talk on what understanding needs | **28** | वैराग्यतैलसंपूर्णे भक्तिवर्तिसमन्विते । प्रबोधपूर्णपात्रे तु ज्ञप्तिदीपं विलोकयेत् | In the full vessel of awakening, filled with the oil of dispassion and fitted with the wick of devotion, one should look upon the lamp of knowing. The verse without "He said". Dispassion is a mind not pulled about by wanting; it is no advice to stop caring for people |
+| Someone asks why Dakshinamurti faces "dakshina" | **32** | शेमुषी दक्षिणा प्रोक्ता | Insight is called dakshina. Quote these words only. The word also means "south"; the verse gives its own second sense |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Before I study, a short prayer | **13** | ज्ञानं देहि | give knowledge. Quote these two words only. They are part of a mantra that the text calls hidden; as plain words they are a prayer, and no promise about an examination |
+| I think I cannot worship without things to offer | **24** | अङ्गचेष्टार्पणं बलिः | The offering up of the movements of the limbs is the bali offering. The whole passage: what I do with my body today can be the offering. A bali is a gift of food set out in worship. Never say it to someone who cannot move, or as praise of overwork |
+| When may I turn my mind to this? | **25** | त्रीणि धामानि कालः | The three abodes are the time. The whole passage. The three abodes are most likely waking, dream and deep sleep, so the time is always; the text does not name them |
+| I am waiting to understand, and cannot force it | **29** | मोहान्धकारे निःसारे उदेति स्वयमेव हि | When the darkness of delusion is without substance, he rises, indeed, of himself. Quote the first half only. "He" is the god. The darkness is delusion; never say it of a depression, which needs help and does not lift by waiting |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here. The table is made from the caution lines in the verse file by a script, so the two agree.
+
+| Passages | Why |
+|---|---|
+| 2 | Gives "the knowledge of the truth of Shiva" as the reason why a man lives long: to someone gravely ill, or to those who mourn an early death, it can sound as if the dead had lacked the right knowledge. That is not true: no knowledge of this kind lengthens a life. Never guidance |
+| 21 | Teaches one to abide in the thought "I am that" for as long as life lasts: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It is said of the one self, not of any one person. Never guidance |
+| 22 | Teaches one to repeat the mantra "without any difference from that one", the god: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Never guidance |
+| 30 | Pictures the son of Mrikandu, a boy in the old story, "overtaken by the son of the sun", who is death: to someone who has lost a child, or whose child is dying, it wounds, though discernment and delusion are what is meant. Never guidance |
+| 31 | Ends the story of the boy caught by death, "bringing him to life": to someone who has lost a child, or whose child is dying, it wounds, and it can sound as if a god had saved that boy and not theirs. The "noose" is a picture of not inquiring, but it can harm someone who is suicidal. Never guidance |
+| 34 | Says that whoever studies this "becomes freed from all sins": to someone who did or suffered a wrong it can sound as if study wiped the deed out. That is not promised by us, and a wrong still has to be made good. The word "aloneness" means release here, and to someone lonely the bare word wounds. Never guidance |
+
+The rest of the text (1, 3 to 20, 23 to 29, 32, 33) carries no caution. Of it, 9, 11, 23, 28, 32 are in Index A and
+13, 24, 25, 29 in Index B. The other passages are the questions of the seers, the code of the mantras, further verses
+in praise of Dakshinamurti, the place of the worship (26) and the story of Virinchi (33); they are in no index.
+
+**Leads tested.** All the caution leads held (2, 30 and 31, and 34). Two cautions were added on reading every passage:
+21 and 22 ("I am that", and no difference from the god). 20 ("to gain what is wished for") and 33 (the things he
+wished for) are covered by rule 4.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- Before I study: Dakshinamurti 13 (Index B).
+- Nothing to offer in worship: Dakshinamurti 23 (Index A) and 24 (Index B).
+- Patience with my own understanding: Dakshinamurti 29 (Index B).
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-24, ingest.** Two readers transcribed the 34 passages from the page images of the 1925 Adyar print, each
@@ -243,17 +322,19 @@ Places marked as uncertain:
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   base text. English changed in 32: insight is the way in to beholding Shiva, and he is called Dakshinamukha for that.
   No Sanskrit letter and no status changed.
+- **2026-12-29, stage 4.** Every passage was read for cautions, not only the leads. Added: How to use a line, Index A
+  (5 lines), Index B (4 lines), the do-not-use list, MAP candidates (no MAP row), and a caution line in the block of 6
+  passages (2, 21, 22, 30, 31, 34), with their rows in `docs/caution-labels.tsv`. No Sanskrit, English line or status
+  was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
+  opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
+  ours.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **2:** Never quote to someone who is seriously ill, or to the bereaved: it gives knowledge as the reason a man
-    lives long.
-  - **30 and 31:** Never quote to someone who has lost a child or is watching one die: the picture is a boy caught by
-    death and brought back to life.
-  - **34:** Never quote as leave to do wrong, or to tell someone who was harmed that the wrong is wiped away: it
-    promises freedom from all sins for study.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
   is ours.

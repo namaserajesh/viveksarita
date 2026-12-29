@@ -6,9 +6,10 @@ The *Atharvashiras Upanishad*: 70 numbered passages, prose with verses set into 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-27 from page images read on 2026-12-24, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** The 1925 Nirnaya Sagar print heads the text अथर्वशिरउपनिषत्, which is the registry's Devanagari title, adds
 ॥ २३ ॥, its number in that book, and closes it इत्यथर्वशिरउपनिषत्समाप्ता. The base print has the same heading with a
@@ -22,12 +23,29 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> The gods ask Rudra who he is (1). He answers that he alone was, is and will be (2), and that he is all things (3,
-> 4); whoever knows him knows all the gods (5). They praise him as gods, worlds, elements, time and death (6 to 39)
-> and as Brahman (40), and bow to him as the great swallower (42), who is in the heart, beyond the three measures
-> (43). The names of the syllable and of Rudra are listed (44) and explained one by one (45 to 60). Verses tell of his
-> presence everywhere and in the heart (61 to 66). The Pashupata vow of ash follows (67), the fruits of study (68),
-> homage (69) and a prayer that the breath may guard the head of Atharvan (70).
+> This text praises Rudra, a name of Shiva, as the one behind all the gods and all things (1 to 70). The gods go to
+> the heavenly world and ask him who he is (1). He alone was at first, is and will be, he answers, and there is no one
+> apart from him (2); he is the lasting and the passing, male and not male, and women too, water and fire, the
+> perishable and the imperishable (4). The gods do not see him because of his own light, so they meditate on him and
+> praise him with raised arms (6). In a long row of salutations they bow to him as Brahma, Vishnu, Uma and other gods,
+> as the worlds, the elements, the sun, time, death and the deathless (6 to 39). He is peace, thriving and
+> contentment, and Brahman, the highest reality (40). All the deities stand in the heart, and he is in the heart,
+> beyond the three measures of the syllable Om (43).
+>
+> Next the names of that syllable and of Rudra are listed (44) and explained one by one, by words of like sound (45 to
+> 60). Om is all-pervading as oil is in ground sesame (47); Rudra is Mahadeva, "the great god", because he is exalted
+> in the knowledge of the self and in yoga (60). Verses say that he is born and will be born, with faces everywhere
+> (61), and that the wise who see him within themselves have lasting peace, and no one else (64). Oneness in him is
+> said to come when one has cut off thirst, the root of the net of causes, and has set the mind in him (66). The
+> Pashupata vow, a vow of the worshipers of Shiva as lord of creatures, is to touch the limbs with ash while saying
+> that fire, air, water, earth and sky are ash (67).
+>
+> The close promises much to a Brahmin who studies the text: to be purified by fire, air, sun and truth, to purify ten
+> generations before and ten after, and at the third murmuring to enter into God himself (68). That is the text's own
+> belief and not ours: no recitation undoes a wrong or decides what becomes of the dead, and the promise names
+> Brahmins only, a limit of its age that we do not share. The text ends with homage to Rudra in fire, waters and
+> plants (69) and with a prayer that the breath may guard the head of Atharvan, and food, fortune, knowledge and the
+> mind (70).
 
 ## Numbering
 
@@ -326,6 +344,84 @@ Places marked as uncertain:
 - 70: the first sentence is irregular as printed (संशीर्यः, मन्मस्तिष्कात्, प्रेरयन् with no finite verb); the
   commentary's division is followed, with "(is)" supplied.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Atharvashiras Upanishad praises
+   Rudra, who is Shiva, as all the gods and as Brahman, and it rests on the Upanishads' own belief; in a mixed-faith
+   thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`atharvashiras.md`](atharvashiras.md), copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it
+   out), and give the reference and our meaning in the same message. Quote only the words the row gives. The meaning
+   beside them is the part of our own line that goes with those words.
+2. Format: `Atharvashiras 40: "शान्तिश्च त्वं पुष्टिश्च त्वं तुष्टिश्च त्वं" (you are peace, you are thriving, you are contentment).`
+3. Hard lines apply: a line supports the point and never labels a person. The text sees every god in Rudra (6 to 13);
+   never use it to rank Shiva over the god of someone else, and never use "no second" (55) or "no one else" (64) at
+   all.
+4. **In 2, 4 and 5 the voice is Rudra's, and "I" means him.** Never hand those lines to someone in mania or psychosis
+   or who believes they are God. What 45 and 52 say of the syllable Om, that it raises the body and lights it up,
+   explains two names by their sound; it is no effect to wait for and no treatment.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Someone asks who Rudra is to those who praise him (a group that shares the tradition) | **40** | शान्तिश्च त्वं पुष्टिश्च त्वं तुष्टिश्च त्वं | you are peace, you are thriving, you are contentment. Quote these words only. The gods say them to Rudra, never one person to another |
+| Where the gods are to be found: a talk on inner worship | **43** | हृदिस्था देवताः सर्वा हृदि प्राणाः प्रतिष्ठिताः | All the deities stand in the heart; in the heart the breaths are set. The first half of the verse. It speaks of the heart as the place of worship within, not of the organ |
+| A picture for what is everywhere and not seen | **47** | यस्मादुच्चार्यमाण एव सर्वान् लोकान् व्याप्नोति स्नेहो यथा पललपिण्डं शान्तमूलमोतं प्रोतमनुप्राप्य व्यतिषिक्तस्तस्मादुच्यते सर्वव्यापी | Because, even as it is being uttered, it pervades all the worlds, as oil, having reached a lump of ground sesame whose root is at rest, warp and weft, is poured all through it. Therefore it is called all-pervading. The answer without its question. "It" is the syllable Om. The wording is hard; the picture is oil in ground sesame (see Meanings) |
+| What a teacher is for: turning a person toward knowledge of the self | **58** | यः सर्वान् भावान् निरीक्षित्यात्मज्ञानं निरीक्षयति योगं गमयति तस्मादुच्यते भगवान् | (It is) he who, having looked over all things, makes (one) look upon the knowledge of the self and brings (one) to yoga. Therefore he is called the Blessed one. The answer without its question. It is said of Rudra; never give a living teacher the name "Blessed one" from it |
+| Rudra in the living world: plants, water and fire (worshipers of Shiva) | **69** | यो रुद्रो अग्नौ यो अप्स्वन्तर्य ओषधीर्वीरुधः आविवेश । य इमा विश्वा भुवनानि चक्लृपे तस्मै रुद्राय नमो अस्तु | Rudra who is in fire, who is within the waters, who has entered the plants and the creepers, who has shaped all these worlds: to that Rudra let there be homage. The whole passage. The step from there to how we treat water and plants is the speaker's own |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Someone's ill will or gossip keeps running in my head | **41** | किं नूनमस्मान् कृणवदरातिः | What can ill will do to us now? Quote these words only. A verse for a hurt from words; it is no protection. If someone threatens or harms me, I go to people who can help |
+| I look at my own anger, wanting and impatience | **66** | प्राणेष्वन्तर्मनसो लिङ्गमाहुर्यस्मिन् क्रोधो या च तृष्णाऽक्षमा च | Within the breaths, they say, is the mark of the mind, in which are anger, and thirst, and lack of patience. Quote the first half only. Thirst is craving here, never the body's need for water. Said of oneself, never to label another person |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here. The table is made from the caution lines in the verse file by a script, so the two agree.
+
+| Passages | Why |
+|---|---|
+| 2 | Says in Rudra's own voice "I alone was at first, I am, and I will be. There is no one else apart from me": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Never guidance |
+| 4 | Says in Rudra's own voice "I am Brahman" and "this I alone am": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. "I am male and not male, and I am women" is never a ruling on anyone's sex or gender, and never a word to mock a person with. Never guidance |
+| 5 | Says in Rudra's own voice "Whoever knows me knows all the gods", which can feed the delusion of someone who believes they are God, and it satisfies "Brahmins with Brahminhood", as if worth came with a class: to someone hurt by caste it wounds. Never guidance |
+| 32 | Bows to Rudra as "Yama", the lord of the dead: to someone dying, gravely ill or grieving it can sound as if they were asked to bow to the death that has come to them. Never guidance |
+| 33 | Bows to Rudra as "he who is death": to someone dying, gravely ill or grieving it can sound as if they were asked to bow to the death that has come to them, and to someone suicidal as praise of death. Never guidance |
+| 41 | Private counsel only, and only the question on ill will: "We drank soma, we became deathless" is said of a drink in a rite, and to someone who drinks or takes drugs it can sound like praise of them, to someone dying like a promise. "What can ill will do to us now?" is no protection, and to someone in real danger it makes light of the danger. In Index B, never guidance |
+| 42 | Says that the syllable "swallows the person" and bows "to the great swallower": to someone living through a disaster or a sudden loss it can sound as if a god had devoured the one they lost. Never guidance |
+| 46 | Says that the syllable makes the Vedas and Brahman "bow at the sacrifice to the Brahmins": it sets one class in the place of honor by birth, and to someone hurt by caste it wounds. Never guidance |
+| 49 | Says that the syllable Om carries one across "the great fear of the womb, birth, old age, death": to someone pregnant or with a newborn it makes birth a horror, and to someone old, dying or bereaved it reads as a promise of escape that nobody can make. Never guidance |
+| 50 | Says that the syllable "presides over the very bodies of others": to someone who fears possession, or whose body was controlled or abused by another, it wounds, and to someone fixed on another person it can feed harm. No sound gives power over anyone's body. Never guidance |
+| 55 | Says "Rudra is one alone; they allow no second": pointed at someone who prays to another god, or to none, it puts their faith down. Never guidance |
+| 59 | Says that "the devourer, devours all the worlds": to someone living through a disaster or a sudden loss it can sound as if a god had done it, or as a threat. Never guidance |
+| 64 | Lasting peace for the wise who see him within themselves, "and no one else": never pointed at someone on another path or without belief, or at someone without peace as if the fault were theirs. Never guidance |
+| 65 | Promises that one who meditates deeply on the Lord "reaches peace forever": to someone ill in mind, grieving or in crisis it can sound as if they had only to meditate, and to someone dying as a promise about what follows death. That is not promised by us, and meditation takes the place of no treatment. Never guidance |
+| 67 | Says that "all this, indeed, is ash; the mind (and) these eyes are ash": to someone newly bereaved, after a cremation above all, it wounds, and to someone in despair it can sound as if nothing were worth anything. The ash is a sign in a vow of one tradition; it heals nothing. Never guidance |
+| 68 | Promises "whatever Brahmin studies the Atharvashiras" that such a person is purified by all and "purifies ten before and ten after": it names one class only, which wounds someone shut out by birth. To someone who did or suffered a wrong it can sound as if a recitation wiped the deed out, and to someone mourning as if their dead depended on it. None of this is promised by us. Never guidance |
+| 70 | Speaks of "sending the heart upward from my brain, then from the head" and of "the casket of the gods, let loose": to someone with an injury or illness of the head or the heart, or to someone dying, it frightens, and it is never a practice to try. The prayer for "fortune, food and also the mind" is no promise of any of them. Never guidance |
+
+The rest of the text (1, 3, 6 to 31, 34 to 40, 43 to 45, 47, 48, 51 to 54, 56 to 58, 60 to 63, 66, 69) carries no
+caution. Of it, 40, 43, 47, 58, 69 are in Index A and 66 in Index B. 6 to 31 and 34 to 39 are the salutations, 44
+lists the names, 45 to 63 explain them and tell of his presence everywhere, but for those above; they are in no index.
+The nine single-source passages could not stand in Index A in any case.
+
+**Leads tested.** All nine caution leads held (32, 33, 46, 49, 50, 59, 67, 68 and 70). Eight cautions were added on
+reading every passage: 2, 4 and 5 (Rudra's "I", and the word on Brahmins), 41 (soma and deathlessness), 42 (the great
+swallower), 55 and 64 ("no second", "no one else") and 65 (peace forever).
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- Someone's ill will: Atharvashiras 41 (Index B).
+- My own anger and impatience: Atharvashiras 66 (Index B).
+- God in plants, water and fire, for a group that shares the tradition: Atharvashiras 69 (Index A).
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-24, ingest.** Two readers transcribed the 70 passages from the page images of the 1925 Adyar print, each
@@ -343,27 +439,19 @@ Places marked as uncertain:
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   base text. English changed in 68: "hundreds of thousands of times", since the Sanskrit is plural. No Sanskrit letter
   and no status changed.
+- **2026-12-29, stage 4.** Every passage was read for cautions, not only the leads. Added: How to use a line, Index A
+  (5 lines), Index B (2 lines), the do-not-use list, MAP candidates (no MAP row), and a caution line in the block of
+  17 passages (2, 4, 5, 32, 33, 41, 42, 46, 49, 50, 55, 59, 64, 65, 67, 68, 70), with their rows in
+  `docs/caution-labels.tsv`. No Sanskrit, English line or status was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
+  opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
+  ours.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **32:** Never quote to someone grieving or gravely ill: it bows to Yama, the lord of the dead.
-  - **33:** Never quote to someone grieving or gravely ill, because it bows to death itself.
-  - **46:** Never quote to someone hurt by caste, because it sets the Brahmins in the place of honor at the sacrifice.
-  - **49:** Never quote to someone who is pregnant or has a newborn, or to someone old or dying, because it names the
-    womb, birth, old age and death as one great fear.
-  - **50:** Never quote to someone who fears possession, or whose body has been controlled by another: it says that
-    the syllable presides over the very bodies of others.
-  - **59:** Never quote to someone living through a disaster or a sudden loss, because it says that the god devours
-    all the worlds.
-  - **67:** Never quote to someone newly bereaved, because after a cremation the words that all this, the mind and the
-    eyes are ash would wound.
-  - **68:** Never quote to someone hurt by caste, or as a promise to someone ill, grieving or burdened by guilt,
-    because it names the Brahmin as the one who studies and promises purity to that person and to twenty generations
-    for reciting.
-  - **70:** Never quote to someone with an illness or injury of the head, or to someone dying, because it speaks of
-    the heart being sent up out of the head.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
   is ours.
