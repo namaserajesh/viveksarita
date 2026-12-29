@@ -22,13 +22,15 @@ Guide with a `Guide: yes` line.
 
 > The person is threefold (1.1). The first self is the body, a list of parts that is born and dies (1.2). The inner
 > self feels, remembers, hears, acts and understands (1.3). The highest self is imperishable, without qualities or
-> parts, beyond thought, and outside the round of birth and death (1.4). The verses then speak of that one alone (2.1).
-> Brahman itself appears as the universe and as every division in it (2.1 to 2.5). The self is ever established and
-> waits for no place, time or purity (2.6, 2.7), and nothing else can light up what lights up everything (2.8 to
-> 2.10). The one who knows it lives content, embodied yet bodiless, as an actor is a man in any costume (2.10 to
-> 2.22). When the limiting conditions dissolve, that person is Brahman, as water poured into water is one (2.22 to
-> 2.24), and does not return again (2.25). Bondage and liberation are fashioned by maya, like the snake seen in a
-> rope, and are not in the self (2.26 to 2.29). In the ultimate truth no one is bound and no one released (2.31).
+> parts, beyond thought, and outside the round of birth and death (1.4). The verses then speak of that one alone, which
+> they call Shiva, pure and nondual (2.1). Brahman itself appears as the universe and as every division in it (2.2,
+> 2.3). The universe appearing as true sets the round of birth and death going, and its appearing as untrue makes that
+> round cease (2.4, 2.5). The self is ever established and waits for no place, time or purity (2.6, 2.7), and nothing
+> else can light up what lights up everything (2.8 to 2.10). The one who knows it lives content, embodied yet bodiless
+> (2.10 to 2.20), and is always Brahman, as an actor is a man in any costume (2.21, 2.22). When the limiting conditions
+> dissolve, that person is Brahman, as water poured into water is one (2.22 to 2.24), and does not return again (2.25).
+> Bondage and liberation are fashioned by maya, like the snake seen in a rope, and are not in the self (2.26 to 2.29).
+> In the ultimate truth no one is bound and no one released (2.31).
 
 ## Numbering
 
@@ -242,17 +244,17 @@ Places marked as uncertain:
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| Brahman appearing as the universe | **2.2** | जगद्रूपतयाऽप्येतद्ब्रह्मैव प्रतिभासते | In the form of the universe too it is this Brahman itself that appears, through the division into knowledge, ignorance and the rest, through the division into existence, nonexistence and the rest. Quote the first half only; the second half speaks of divisions into knowledge and ignorance, existence and nonexistence. |
-| Teacher and student, and what appears through the division | **2.3** | गुरुशिष्यादिभेदेन ब्रह्मैव प्रतिभासते | Through the division into teacher, student and the rest it is Brahman itself that appears; when the truth is seen, there is Brahman itself alone, pure. Quote the first half only; the second half says that when the truth is seen there is Brahman itself alone, pure. It never sets aside what a teacher or a student owes the other. |
-| The self ever established, shining | **2.6** | अयमात्मा नित्यसिद्धः प्रमाणे सति भासते | other than the soundness of the means of knowledge, given which there is the thought of the object? This self, ever established, shines when the means of knowledge is there. Quote the second half only. The verse runs on from 2.5, which asks what rule is needed to know a pot, and its first half speaks of the means of knowledge and the thought of the object. |
+| A talk on how the world and Brahman are related | **2.2** | जगद्रूपतयाऽप्येतद्ब्रह्मैव प्रतिभासते | In the form of the universe too it is this Brahman itself that appears, through the division into knowledge, ignorance and the rest, through the division into existence, nonexistence and the rest. Quote the first half only; the second half speaks of divisions into knowledge and ignorance, existence and nonexistence. |
+| A teacher and students reading together | **2.3** | गुरुशिष्यादिभेदेन ब्रह्मैव प्रतिभासते | Through the division into teacher, student and the rest it is Brahman itself that appears; when the truth is seen, there is Brahman itself alone, pure. Quote the first half only; the second half says that when the truth is seen there is Brahman itself alone, pure. It never sets aside what a teacher or a student owes the other. |
+| A talk on whether the self has to be gained | **2.6** | अयमात्मा नित्यसिद्धः प्रमाणे सति भासते | This self, ever established, shines when the means of knowledge is there. Quote the second half only. The verse runs on from 2.5, which asks what rule is needed to know a pot, and its first half speaks of the means of knowledge and the thought of the object. |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
-| Needing no place or time, for oneself | **2.7** | न देशं नापि कालं वा न शुद्धिं वाऽप्यपेक्षते | It needs no place, no time and no purity. The understanding: I am Devadatta, needs nothing (else); Quote the first half only; the second half is the understanding "I am Devadatta", and 2.8, "I am Brahman", stays out of groups. Purity here is what the self does not wait for, never a word about cleanliness or health. |
+| Feeling that I must wait for the right place or hour to turn to the self | **2.7** | न देशं नापि कालं वा न शुद्धिं वाऽप्यपेक्षते | It needs no place, no time and no purity. Quote the first half only; the second half is the understanding "I am Devadatta", and 2.8, "I am Brahman", stays out of groups. Purity here is what the self does not wait for, never a word about cleanliness or health. |
 | Delighting without "mine" or "I", in one's own day | **2.11** | तथैव विद्वान् रमते निर्ममो निरहं सुखी | just so the one who knows delights, without "mine", without "I", happy. The sage who walks alone moves among desires in a desireless form. Quote the first half only; the second half is the sage who walks alone among desires in a desireless form. For oneself, and never to tell someone grieving or in need to be happy. |
-| No covering, noticed for oneself | **2.28** | नावृतिर्ब्रह्मणः काचिदन्याभावादनावृतम् | Brahman has no covering at all; since there is nothing else, it is uncovered. The notion: It is, and the notion: It is not, about the thing, Quote the first half only; the second half, on the notions "it is" and "it is not", runs into 2.29, which stays out of groups. |
+| Thinking that something stands between me and Brahman | **2.28** | नावृतिर्ब्रह्मणः काचिदन्याभावादनावृतम् | Brahman has no covering at all; since there is nothing else, it is uncovered. Quote the first half only; the second half, on the notions "it is" and "it is not", runs into 2.29, which stays out of groups. |
 
 ## Do not use in groups
 
@@ -264,7 +266,7 @@ not listed as a reason here.
 | Passages | Why |
 |---|---|
 | 1.2 | The body part by part, born and dying: never to someone grieving, gravely ill, or distressed about their body. Never guidance |
-| 2.4, 2.30 | No universe and nothing else, and no imagining in the supreme truth: never to someone who feels unreal or cut off from the world. Never guidance |
+| 2.4, 2.5, 2.30 | No universe and nothing else, the universe appearing as untrue, and no imagining in the supreme truth: never to someone who feels unreal or cut off from the world, and 2.5 never to someone in grief, pain or despair. Never guidance |
 | 2.8, 2.20 | "I am Brahman" and "is Shiva himself": never to someone in mania or psychosis, or who believes they are God. Never guidance |
 | 2.10 | Hunger and the body's pain set aside as a child plays: never to someone hungry, in pain or ill, or a sick child's parent. Never guidance |
 | 2.12 | Content without wealth or a helper: never to someone in poverty or left without help. Never guidance |
@@ -273,8 +275,8 @@ not listed as a reason here.
 | 2.21 to 2.25 | Limiting conditions perishing and dissolving, the broken pot, bodiless aloneness and not returning: never to someone grieving a death or thinking of ending their life. Never guidance |
 | 2.26, 2.27, 2.29, 2.31 | Bondage and liberation fashioned by maya, and none bound and none released in the ultimate truth: never to someone captive, abused, oppressed, or struggling and asking for help. Never guidance |
 
-No caution lead was dropped: each lead under "Not yet done" was tested against its passage and held. The rest of the
-text (1.1, 1.3, 1.4, 2.1, 2.2, 2.3, 2.5, 2.6, 2.7, 2.9, 2.11, 2.14, 2.16, 2.28) carries no caution.
+No caution lead was dropped: each lead from the translator and the review was tested against its passage and held. The rest of the
+text (1.1, 1.3, 1.4, 2.1, 2.2, 2.3, 2.6, 2.7, 2.9, 2.11, 2.14, 2.16, 2.28) carries no caution.
 
 **MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 2.3, teacher
 and student, for what appears through a division; 2.2, Brahman appearing as the universe; 2.6, the self ever
@@ -305,7 +307,7 @@ established, for what shines when knowledge is there.
   introduction with 1.1. No Sanskrit letter and no status changed.
 
 - **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (3), the do-not-use list, MAP
-  candidates in this README with no MAP row added, and a caution line in the block of 21 passages (1.2, 2.4, 2.8,
+  candidates in this README with no MAP row added, and a caution line in the block of 22 passages (1.2, 2.4, 2.5, 2.8,
   2.10, 2.12, 2.13, 2.15, 2.17, 2.18, 2.19, 2.20, 2.21, 2.22, 2.23, 2.24, 2.25, 2.26, 2.27, 2.29, 2.30, 2.31), with
   their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against the passage. One sentence
   of the draft introduction was given its passage number, so every sentence stands on a named passage. In

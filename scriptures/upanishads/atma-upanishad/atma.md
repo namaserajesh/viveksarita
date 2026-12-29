@@ -23,6 +23,8 @@ EN (ours): (Outer) skin, (inner) skin, flesh, hair, thumbs, fingers, backbone, n
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 90, page image read twice independently on 2026-12-23 (leaf n123; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 451 and 452, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** the body listed part by part, the generative organ among them, and said to be born and to die: never to someone grieving a death, gravely ill, or distressed about their body. Readable, never guidance.
+
 ## 1.3
 
 अथान्तरात्मा नाम पृथिव्यापस्तेजोवायुराकाशमिच्छाद्वेषसु-  
@@ -93,6 +95,8 @@ EN (ours): There is no knowledge and no ignorance, no universe and nothing else.
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 93, page image read twice independently on 2026-12-23 (leaf n126; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 452, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** "no knowledge and no ignorance, no universe and nothing else": never to someone who feels unreal or cut off from the world, where it can deepen that state. Readable, never guidance.
+
 ## 2.5
 
 असत्यत्वेन भानं तु संसारस्य निवर्तकम् ।  
@@ -102,6 +106,8 @@ EN (ours): But its appearing as untrue is what makes the round of birth and deat
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 93, page image read twice independently on 2026-12-23 (leaf n126; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 452, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** the universe appearing as untrue, which makes the round of birth and death cease: never to someone who feels unreal or cut off from the world, or to someone in grief, pain or despair, where it can sound as if their life or loss did not matter. Readable, never guidance.
 
 ## 2.6
 
@@ -133,6 +139,8 @@ EN (ours): so too, for this knower of Brahman, does the insight: I am Brahman. T
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 93, page image read twice independently on 2026-12-23 (leaf n126; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 452, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** the insight "I am Brahman", said of the knower of Brahman: never to someone in mania or psychosis, or who believes they are God, where it can feed a delusion. Readable, never guidance.
+
 ## 2.9
 
 अनात्मकमसत्तुच्छं किं नु तस्यावभासकम् ।  
@@ -152,6 +160,8 @@ EN (ours): have their meaning through that knower: what, then, could illumine it
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed pp. 93 and 94, page image read twice independently on 2026-12-23 (leaves n126 and n127; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 452, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** hunger and the body's pain set aside, as a child plays with some thing: never to someone hungry, in pain or ill, or to the parent of a sick child. Readable, never guidance.
 
 ## 2.11
 
@@ -173,6 +183,8 @@ EN (ours): Always content with their own self alone, they abide of themselves as
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 94, page image read twice independently on 2026-12-23 (leaf n127; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 452, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** the sage content with the self alone, without wealth and without a helper: never to someone in poverty or left without help, since it praises the sage's contentment and does not tell the needy to be content. Readable, never guidance.
+
 ## 2.13
 
 नित्यतृप्तोऽप्यभुञ्जानोऽप्यसमः समदर्शनः ।  
@@ -182,6 +194,8 @@ EN (ours): ever satisfied though not enjoying, without an equal yet seeing (all)
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 94, page image read twice independently on 2026-12-23 (leaf n127; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 452, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** "not a doer though doing, not an enjoyer though enjoying", said of the sage content with the self alone: never to someone who has done wrong, as an excuse, or to someone who has been harmed, to brush them off. Readable, never guidance.
 
 ## 2.14
 
@@ -203,6 +217,8 @@ EN (ours): the pleasant and the unpleasant do not touch, nor do the good and the
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 94, page image read twice independently on 2026-12-23 (leaf n127; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 452, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** the pleasant and the unpleasant, the good and the evil, said not to touch the knower of Brahman: never to someone who has harmed others, as an excuse, or to someone who has been harmed, since it does not pardon wrong. Readable, never guidance.
+
 ## 2.16
 
 ग्रस्त इत्युच्यते भ्रान्त्या ह्यज्ञात्वा वस्तुलक्षणम् ।  
@@ -223,6 +239,8 @@ EN (ours): the deluded see as if embodied, because they see the semblance of a b
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 95, page image read twice independently on 2026-12-23 (leaf n128; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 452, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** the body of the one set free staying like the cast skin of a snake: never to someone grieving, dying or in despair about their life. Readable, never guidance.
+
 ## 2.18
 
 इतस्ततश्चाल्यमानो यत्किंचित्प्राणवायुना ।  
@@ -232,6 +250,8 @@ EN (ours): moved here and there in whatever way by the wind of breath. As wood i
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 95, page image read twice independently on 2026-12-23 (leaf n128; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 452, page image read twice independently on 2026-12-23: agrees in words. In the witness the two readers read दारू and दारु at the end of a line, and the scan does not settle it; it is not counted as a difference.
+
+**Do not use in groups:** the body moved here and there by the wind of breath, as wood is carried by a stream: never to someone seriously ill, disabled or dying, as if their body were a thing moved about. Readable, never guidance.
 
 ## 2.19
 
@@ -243,6 +263,8 @@ EN (ours): (so) the body is carried by destiny to what it is to undergo, each in
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 95, page image read twice independently on 2026-12-23 (leaf n128; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 452, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** the body carried by destiny to what it is to undergo: never to someone ill, bereaved or struck by misfortune, as if destiny explained it. Readable, never guidance.
+
 ## 2.20
 
 शिव एव स्वयं साक्षादयं ब्रह्मविदुत्तमः ।  
@@ -252,6 +274,8 @@ EN (ours): is Shiva himself, directly; this is the highest knower of Brahman. Wh
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 95, page image read twice independently on 2026-12-23 (leaf n128; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 452, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** "is Shiva himself", said of one who abides as the self alone: never to someone in mania or psychosis, or who believes they are God, where it can feed a delusion. Readable, never guidance.
 
 ## 2.21
 
@@ -263,6 +287,8 @@ EN (ours): when the limiting conditions perish, being Brahman itself, goes into 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 95, page image read twice independently on 2026-12-23 (leaf n128; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 452 and 453, page image read twice independently on 2026-12-23: differs in words, reading सद्ब्रह्माप्येति for सन् ब्रह्माप्येति.
 
+**Do not use in groups:** the limiting conditions perishing and the knower going into Brahman, as an actor is a man with or without his costume: never to someone grieving a death or thinking of ending their life, since the perishing is that of the limits placed on the self and it does not recommend death. Readable, never guidance.
+
 ## 2.22
 
 तथैव ब्रह्मविच्छ्रेष्ठः सदा ब्रह्मैव नापरः ।  
@@ -272,6 +298,8 @@ EN (ours): so the foremost knower of Brahman is always Brahman itself, nothing e
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed pp. 95 and 96, page image read twice independently on 2026-12-23 (leaves n128 and n129; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 453, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** the pot destroyed and its space becoming simply space: never to someone grieving a death, where the broken pot stands for the body. Readable, never guidance.
 
 ## 2.23
 
@@ -283,6 +311,8 @@ EN (ours): so, when the limiting conditions dissolve, the knower of Brahman is s
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 96, page image read twice independently on 2026-12-23 (leaf n129; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 453, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** the limiting conditions dissolving, as milk, oil and water are poured into their own kind: never to someone grieving a death, where the dissolving can be heard as a remark on the loss. Readable, never guidance.
+
 ## 2.24
 
 संयुक्तमेकतां याति तथाऽऽत्मन्यात्मविन्मुनिः ।  
@@ -292,6 +322,8 @@ EN (ours): once joined, goes to oneness, so does the sage who knows the self, in
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 96, page image read twice independently on 2026-12-23 (leaf n129; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 453, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** joining and going to oneness, and bodiless aloneness: never to someone grieving, or thinking of ending their life, as a word about freedom without the body. Readable, never guidance.
 
 ## 2.25
 
@@ -303,6 +335,8 @@ EN (ours): Having reached the state of Brahman, this ascetic does not return aga
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 96, page image read twice independently on 2026-12-23 (leaf n129; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 453, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** the ascetic who has reached Brahman not returning again: never to someone grieving a death or thinking of ending their life. Readable, never guidance.
+
 ## 2.26
 
 अमुष्य ब्रह्मभूतत्वाद्ब्रह्मणः कुत उद्भवः ।  
@@ -313,6 +347,8 @@ EN (ours): for that one, because that one has become Brahman, how could Brahman 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 96, page image read twice independently on 2026-12-23 (leaf n129; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 453, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** bondage and liberation, fashioned by maya, said not to be in one's own self: never to someone held captive, abused or oppressed, as if their suffering were unreal. Readable, never guidance.
+
 ## 2.27
 
 यथा रज्जौ निष्क्रियायां सर्पाभासविनिर्गमौ ।  
@@ -322,6 +358,8 @@ EN (ours): as the semblance of a snake and its going away (are not) in the rope,
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 96, page image read twice independently on 2026-12-23 (leaf n129; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 453, page image read twice independently on 2026-12-23: differs in words, reading अवृतेः for आवृतेः.
+
+**Do not use in groups:** the semblance of a snake and its going away in the rope, and bondage and liberation spoken of by a covering: never to someone held captive, abused or oppressed, as if their suffering were unreal. Readable, never guidance.
 
 ## 2.28
 
@@ -343,6 +381,8 @@ EN (ours): these two are qualities of the intellect alone, and not of the eterna
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 96, page image read twice independently on 2026-12-23 (leaf n129; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 453, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** bondage and liberation fashioned by maya and not in the self, the notions "it is" and "it is not" belonging to the intellect: never to someone held captive, abused or oppressed, as if their suffering were unreal. Readable, never guidance.
+
 ## 2.30
 
 निष्कले निष्क्रिये शान्ते निरवद्ये निरञ्जने ।  
@@ -353,6 +393,8 @@ EN (ours): In the supreme truth, without parts, without action, at peace, withou
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 97, page image read twice independently on 2026-12-23 (leaf n130; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 453, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** no imagining in the supreme truth, without parts, action, fault or a second: never to someone who feels unreal or cut off from the world, where it can deepen that state. Readable, never guidance.
+
 ## 2.31
 
 न निरोधो न चोत्पत्तिर्न बद्धो न च साधकः ।  
@@ -362,45 +404,5 @@ EN (ours): There is no dissolution and no origination, none bound and none striv
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 97, page image read twice independently on 2026-12-23 (leaf n130; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 453, page image read twice independently on 2026-12-23: agrees in words.
-
-**Do not use in groups:** the body listed part by part, the generative organ among them, and said to be born and to die: never to someone grieving a death, gravely ill, or distressed about their body. Readable, never guidance.
-
-**Do not use in groups:** "no knowledge and no ignorance, no universe and nothing else": never to someone who feels unreal or cut off from the world, where it can deepen that state. Readable, never guidance.
-
-**Do not use in groups:** the insight "I am Brahman", said of the knower of Brahman: never to someone in mania or psychosis, or who believes they are God, where it can feed a delusion. Readable, never guidance.
-
-**Do not use in groups:** hunger and the body's pain set aside, as a child plays with some thing: never to someone hungry, in pain or ill, or to the parent of a sick child. Readable, never guidance.
-
-**Do not use in groups:** the sage content with the self alone, without wealth and without a helper: never to someone in poverty or left without help, since it praises the sage's contentment and does not tell the needy to be content. Readable, never guidance.
-
-**Do not use in groups:** "not a doer though doing, not an enjoyer though enjoying", said of the sage content with the self alone: never to someone who has done wrong, as an excuse, or to someone who has been harmed, to brush them off. Readable, never guidance.
-
-**Do not use in groups:** the pleasant and the unpleasant, the good and the evil, said not to touch the knower of Brahman: never to someone who has harmed others, as an excuse, or to someone who has been harmed, since it does not pardon wrong. Readable, never guidance.
-
-**Do not use in groups:** the body of the one set free staying like the cast skin of a snake: never to someone grieving, dying or in despair about their life. Readable, never guidance.
-
-**Do not use in groups:** the body moved here and there by the wind of breath, as wood is carried by a stream: never to someone seriously ill, disabled or dying, as if their body were a thing moved about. Readable, never guidance.
-
-**Do not use in groups:** the body carried by destiny to what it is to undergo: never to someone ill, bereaved or struck by misfortune, as if destiny explained it. Readable, never guidance.
-
-**Do not use in groups:** "is Shiva himself", said of one who abides as the self alone: never to someone in mania or psychosis, or who believes they are God, where it can feed a delusion. Readable, never guidance.
-
-**Do not use in groups:** the limiting conditions perishing and the knower going into Brahman, as an actor is a man with or without his costume: never to someone grieving a death or thinking of ending their life, since the perishing is that of the limits placed on the self and it does not recommend death. Readable, never guidance.
-
-**Do not use in groups:** the pot destroyed and its space becoming simply space: never to someone grieving a death, where the broken pot stands for the body. Readable, never guidance.
-
-**Do not use in groups:** the limiting conditions dissolving, as milk, oil and water are poured into their own kind: never to someone grieving a death, where the dissolving can be heard as a remark on the loss. Readable, never guidance.
-
-**Do not use in groups:** joining and going to oneness, and bodiless aloneness: never to someone grieving, or thinking of ending their life, as a word about freedom without the body. Readable, never guidance.
-
-**Do not use in groups:** the ascetic who has reached Brahman not returning again: never to someone grieving a death or thinking of ending their life. Readable, never guidance.
-
-**Do not use in groups:** bondage and liberation, fashioned by maya, said not to be in one's own self: never to someone held captive, abused or oppressed, as if their suffering were unreal. Readable, never guidance.
-
-**Do not use in groups:** the semblance of a snake and its going away in the rope, and bondage and liberation spoken of by a covering: never to someone held captive, abused or oppressed, as if their suffering were unreal. Readable, never guidance.
-
-**Do not use in groups:** bondage and liberation fashioned by maya and not in the self, the notions "it is" and "it is not" belonging to the intellect: never to someone held captive, abused or oppressed, as if their suffering were unreal. Readable, never guidance.
-
-**Do not use in groups:** no imagining in the supreme truth, without parts, action, fault or a second: never to someone who feels unreal or cut off from the world, where it can deepen that state. Readable, never guidance.
 
 **Do not use in groups:** "none bound and none striving, none seeking release and none released", said of the ultimate truth: never to someone held captive, abused, or struggling and asking for help, as if their bondage or effort were nothing. Readable, never guidance.

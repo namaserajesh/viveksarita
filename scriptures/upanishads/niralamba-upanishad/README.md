@@ -19,14 +19,15 @@ Guide with a `Guide: yes` line.
 ## Introduction (draft, waiting for approval)
 
 > The Niralamba sets out a long list of questions, from what Brahman is to who the renouncer is (1 to 2), and answers
-> most of them in turn. Brahman is consciousness without a second (3). The Lord, the living being, primal nature and
-> the highest self are each explained through it (4 to 7), and every god and creature is it (8 to 9). Birth, the
-> ground of class, belongs to neither body nor self (10). Then come action and non-action (11 to 12), knowledge and
-> ignorance (13 to 14), happiness (15), heaven and hell, which are kinds of company (16 to 17). Bondage is notion in
-> many forms, even the looking for liberation (18 to 28), and liberation is the end of the sense of mine (29). Next
-> come the teacher and pupil (30 to 31), the wise and the deluded (32 to 33), demonic and true discipline (34 to 35),
-> the highest state (36), and what to accept or not (37 to 38). It ends with the renouncer (39) and the fruit of study
-> (40).
+> most of them in turn. Brahman is consciousness without a second (3). The Lord, primal nature and the highest self are
+> each explained through Brahman (4, 6, 7). The living being comes from a false thought, "I am gross", that is, a solid
+> body, and though one it is many (5). The highest self is every god and creature, and all this is Brahman (8, 9).
+> Birth, the ground of class, belongs to neither body nor self, and is made up for everyday dealings (10). Then come
+> action and non-action (11 to 12), knowledge and ignorance (13 to 14), happiness (15), heaven and hell, which are kinds
+> of company (16 to 17). Bondage is a notion held in the mind, in many forms, even the looking for liberation (18 to
+> 28), and liberation is the wasting away of the sense of mine (29). Next come the teacher and pupil (30 to 31), the
+> wise and the deluded (32 to 33), demonic and true discipline (34 to 35), the highest state (36), and what to accept or
+> not (37 to 38). It ends with the renouncer (39) and the fruit of study (40).
 
 ## Numbering
 
@@ -200,8 +201,8 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
 1. Pick a line from Index A for a group, or from Index B for your own decisions; open
    [`niralamba.md`](niralamba.md), copy the Sanskrit exactly, and give the reference and our meaning in the same
    message. Quote only the line the row gives, unless the row says otherwise.
-2. Format: `Niralamba 15: "ज्ञात्वाऽऽनन्दरूपो यः स्थितिः सैव सुखम्" (the abiding that has the form of bliss, that itself is
-   happiness).`
+2. Format: `Niralamba 15: "सच्चिदानन्दस्वरूपं ज्ञात्वाऽऽनन्दरूपो यः स्थितिः सैव सुखम्" (having known one's own nature as being,
+   consciousness and bliss, the abiding that has the form of bliss, that itself is happiness).`
 3. Hard lines apply: a line supports the point and never labels a person. Much of the text calls things bondage,
    notion, ignorance or deluded (14, 18 to 28 and 33); never aim those words at a person, their family, their worship,
    their yoga, their fear or their longing for liberation.
@@ -213,15 +214,15 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| Happiness named without a promise attached | **15** | ज्ञात्वाऽऽनन्दरूपो यः स्थितिः सैव सुखम् | As for happiness: having known one's own nature as being, consciousness and bliss, the abiding that has the form of bliss, that itself is happiness. Quote these words only; the passage begins by knowing one's own nature as being, consciousness and bliss. It defines happiness, and is never a measure of whether someone in grief should feel happy. |
-| The wise one, and the awareness within all | **32** | सर्वान्तरस्थस्वसंविद्रूपविद्विद्वान् | As for the wise one: the wise one is the one who knows the form of their own awareness, which stands within all. Quote the closing words; the passage answers who the wise one is. Never use it to rank one person's knowing over another's. |
-| What is to be accepted, without limits of place or time | **37** | देशकालवस्तुपरिच्छेदराहित्यचिन्मात्रस्वरूपं ग्राह्यम् | As for what is to be accepted: what is to be accepted is one's own nature as consciousness alone, without limits of place, time and thing. Quote these words only. What is to be accepted is one's own nature as consciousness alone; the next passage, on the world not being true, stays out of groups. |
+| A talk on what happiness is | **15** | सच्चिदानन्दस्वरूपं ज्ञात्वाऽऽनन्दरूपो यः स्थितिः सैव सुखम् | As for happiness: having known one's own nature as being, consciousness and bliss, the abiding that has the form of bliss, that itself is happiness. The whole answer, without its opening words "As for happiness". It defines happiness, and is never a measure of whether someone in grief should feel happy. |
+| A talk on who is called wise | **32** | सर्वान्तरस्थस्वसंविद्रूपविद्विद्वान् | As for the wise one: the wise one is the one who knows the form of their own awareness, which stands within all. Quote the closing words; the passage answers who the wise one is. Never use it to rank one person's knowing over another's. |
+| A talk on what to accept as one's own nature | **37** | देशकालवस्तुपरिच्छेदराहित्यचिन्मात्रस्वरूपं ग्राह्यम् | As for what is to be accepted: what is to be accepted is one's own nature as consciousness alone, without limits of place, time and thing. Quote these words only. What is to be accepted is one's own nature as consciousness alone; the next passage, on the world not being true, stays out of groups. |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
-| Acting, and noticing the thought "I do" | **11** | निष्ठतया कृतं कर्मैव कर्म | As for action: action is just that action which is done by the senses at work while one is settled in the inner self, (with the thought): I do actions. Quote these words only; the passage begins with the senses at work and the thought: I do actions. For oneself, to notice the doer thought, never to aim at someone about their work. |
+| Acting, and noticing the thought "I do" | **11** | क्रियमाणेन्द्रियैः कर्माण्यहं करोमीत्यध्यात्मनिष्ठतया कृतं कर्मैव कर्म | As for action: action is just that action which is done by the senses at work while one is settled in the inner self, (with the thought): I do actions. The whole answer, without its opening words "As for action". For oneself, to notice the doer thought, never to aim at someone about their work. |
 | The ego of being the doer, noticed in oneself | **20** | कर्तृत्वाद्यहंकारसंकल्पो बन्धः | Bondage is the notion of ego, of being the doer and the rest. The whole passage. For oneself only; never aim the word bondage at someone else's ego or work. |
 | Wanting powers, and seeing the wanting | **21** | अणिमाद्यष्टैश्वर्याशासिद्धसंकल्पो बन्धः | Bondage is the notion formed by hope for the eight lordly powers, beginning with becoming minute. The whole passage. For oneself only; never use it to mock someone's hopes or practice. |
 
@@ -250,10 +251,10 @@ not listed as a reason here.
 | 30 | The teacher to be revered: never to press obedience to a teacher, or to someone a teacher has harmed. Never guidance |
 | 33, 34 | The deluded one, and discipline for power with hatred and show called demonic: never to call a person deluded, and never about fasting, prayer or a vow kept in good faith. Never guidance |
 | 35, 38 | The world as false, and the thought that the world is true not to be accepted: never to someone in grief, pain or despair. Never guidance |
-| 39 | The renouncer who has given up all duties, ending "that person is the Brahmin": never to urge leaving family, work, treatment or duties, and never to say who is or is not a real Brahmin. Never guidance |
+| 39 | The renouncer who has given up all duties, certain that "I am Brahman itself", ending "that person is the Brahmin": never to urge leaving family, work, treatment or duties, never to someone in mania or psychosis, or who believes they are God, and never to say who is or is not a real Brahmin. Never guidance |
 | 40 | Study purifying, no return and no birth again: never as a promise of reward, or to someone dying or in mourning about rebirth. Never guidance |
 
-No caution lead was dropped: each lead under "Not yet done" was tested against its passage and held. The rest of the
+No caution lead was dropped: each lead from the translator and the review was tested against its passage and held. The rest of the
 text (2, 3, 4, 6, 7, 11, 13, 15, 20, 21, 31, 32, 36, 37) carries no caution.
 
 **MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 15, happiness

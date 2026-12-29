@@ -22,11 +22,12 @@ Guide with a `Guide: yes` line.
 > other things are the self, and liberation is the ceasing of that claim (2); ignorance brings the claim about and
 > knowledge ends it (3). The text describes waking, dream, deep sleep and the fourth (4), then the five sheaths (5). It
 > explains the doer and the conditioned living being (6), the five groups and the subtle body, called the knot of the
-> heart (7), the knower of the field (8), the witness (9), the unchanging one (10) and the inner ruler (11). The inward
-> self is the meaning of You (12) and the highest self the meaning of That (13); beyond both is the supreme Brahman,
-> whose nature is being only (14). Maya cannot be defined (15). The closing verses speak as I: not body, senses, mind
-> or ego (16), always the witness (17 to 19), Brahman itself (20), for whom birth and death, hunger and thirst, grief
-> and delusion, bondage and liberation have no place (21).
+> heart (7), the knower of the field (8), the witness (9), the unchanging one (10) and the inner ruler (11). Then it
+> takes up the two words of the saying "You are that": the inward self is the meaning of You (12) and the highest self
+> the meaning of That (13). Distinct from both is the supreme Brahman, whose nature is being only (14). Maya, which is
+> ignorance, cannot be defined (15). The closing verses speak as I: not body, senses, mind or ego (16), always the
+> witness (17 to 19), Brahman itself (20), for whom birth and death, hunger and thirst, grief and delusion, bondage and
+> liberation have no place (21).
 
 ## Numbering
 
@@ -181,17 +182,17 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| The witness, without appearing or disappearing | **9** | स्वयमाविर्भावतिरोभावरहितः स्वयंज्योतिः साक्षीत्युच्यते | The one that knows the appearing and disappearing of knower, knowledge and what is to be known, itself without appearing and disappearing, its own light, is called the witness. Quote the second part only; the first part knows the appearing and disappearing of knower, knowledge and what is to be known. |
-| The unchanging one, from Brahma down to the ant | **10** | ब्रह्मादिपिपीलिकापर्यन्तं सर्वप्राणिबुद्धिष्ववशिष्टतयोपलभ्यमानः | When it stands in the intellect of all creatures, perceived as what remains in the intellects of all creatures from Brahma down to the ant, then it is called the unchanging one. Quote these words only; the passage goes on to name it the unchanging one. It stands in the intellects of all creatures, and is never a ranking of beings. |
-| The inner ruler, like a thread in a string of gems | **11** | मणिगणे सूत्रमिव सर्वक्षेत्रेष्वनुस्यूतत्वेन | When the self, having become the cause by which the differing conditioned forms of the unchanging one gain their own nature, shines as running through all fields, like the thread in a string of gems, then it is called the inner ruler. Quote these words only; the passage begins with the differing conditioned forms gaining their own nature, and ends by naming the inner ruler. |
+| A talk on what in us knows when knowing comes and goes | **9** | स्वयमाविर्भावतिरोभावरहितः स्वयंज्योतिः साक्षीत्युच्यते | The one that knows the appearing and disappearing of knower, knowledge and what is to be known, itself without appearing and disappearing, its own light, is called the witness. Quote the second part only; the first part knows the appearing and disappearing of knower, knowledge and what is to be known. |
+| A talk on what is the same in every creature | **10** | ब्रह्मादिपिपीलिकापर्यन्तं सर्वप्राणिबुद्धिष्ववशिष्टतयोपलभ्यमानः सर्वप्राणिबुद्धिस्थो यदा तदा कूटस्थ इत्युच्यते | When it stands in the intellect of all creatures, perceived as what remains in the intellects of all creatures from Brahma down to the ant, then it is called the unchanging one. The whole passage. It stands in the intellects of all creatures, and is never a ranking of beings. |
+| A talk on one self running through many bodies | **11** | मणिगणे सूत्रमिव सर्वक्षेत्रेष्वनुस्यूतत्वेन यदा काशते आत्मा तदाऽन्तर्यामीत्युच्यते | When the self, having become the cause by which the differing conditioned forms of the unchanging one gain their own nature, shines as running through all fields, like the thread in a string of gems, then it is called the inner ruler. Quote these words only: when the self shines as running through all fields, like the thread in a string of gems, then it is called the inner ruler. The first part speaks of the differing conditioned forms gaining their own nature. |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
-| A claim ceasing, in my own reading | **3** | सोऽभिमानो यया निवर्तते सा विद्या | What brings about that claim is ignorance. That by which the claim ceases is knowledge. Quote the second sentence only; the first says what brings the claim about is ignorance. For oneself, and never to call someone else ignorant. |
-| Gold without bracelet or crown, as an image for oneself | **12** | कटकमुकुटाद्युपाधिरहितसुवर्णघनवद् | Truth, knowledge, the endless, bliss, free of every limiting condition: when the self whose nature is understanding, consciousness alone, shines like a mass of gold without the limiting conditions of bracelet, crown and the rest, then it is called the inward self, the meaning of the word You. Brahman is truth, knowledge, the endless. Truth is the imperishable. As for the imperishable: what does not perish when place, time, thing and cause perish is the imperishable. As for knowledge: unbroken consciousness without arising and perishing is called knowledge. As for the endless: like clay in things made of clay, like gold in things made of gold, like thread in things made of thread, the full, pervading consciousness in the manifold worlds of creation, the unmanifest and the rest, is called the endless. As for bliss: that whose own nature is happiness and consciousness, an ocean of measureless bliss, whose own nature is the happiness that remains, is called bliss. Quote the image only. The long passage defines truth, knowledge, the endless and bliss, and names the inward self, the meaning of the word You. |
-| Being only, at the end of the definitions | **14** | केवलं सत्तामात्रस्वभावं परं ब्रह्मेत्युच्यते | What is distinct from the meaning of the word You, which rests on limiting conditions, and from the meaning of the word That, which differs through limiting conditions, subtle like space, alone, whose nature is being only, is called the supreme Brahman. Quote the closing words only; the passage sets the supreme Brahman apart from the meanings of You and That, which rest on limiting conditions. |
+| Noticing that I claim as myself what is not myself | **3** | सोऽभिमानो यया निवर्तते सा विद्या | What brings about that claim is ignorance. That by which the claim ceases is knowledge. Quote the second sentence only; the first says what brings the claim about is ignorance. For oneself, and never to call someone else ignorant. |
+| Thinking of the self apart from what is laid over it | **12** | कटकमुकुटाद्युपाधिरहितसुवर्णघनवद्विज्ञानचिन्मात्रस्वभावात्मा यदा भासते तदा त्वंपदार्थः प्रत्यगात्मेत्युच्यते | Truth, knowledge, the endless, bliss, free of every limiting condition: when the self whose nature is understanding, consciousness alone, shines like a mass of gold without the limiting conditions of bracelet, crown and the rest, then it is called the inward self, the meaning of the word You. Brahman is truth, knowledge, the endless. Truth is the imperishable. As for the imperishable: what does not perish when place, time, thing and cause perish is the imperishable. As for knowledge: unbroken consciousness without arising and perishing is called knowledge. As for the endless: like clay in things made of clay, like gold in things made of gold, like thread in things made of thread, the full, pervading consciousness in the manifold worlds of creation, the unmanifest and the rest, is called the endless. As for bliss: that whose own nature is happiness and consciousness, an ocean of measureless bliss, whose own nature is the happiness that remains, is called bliss. Quote these words only: when the self whose nature is understanding, consciousness alone, shines like a mass of gold without the limiting conditions of bracelet, crown and the rest, then it is called the inward self, the meaning of the word You. The rest of the long passage defines truth, knowledge, the endless and bliss. |
+| Closing a study of the words You and That | **14** | केवलं सत्तामात्रस्वभावं परं ब्रह्मेत्युच्यते | What is distinct from the meaning of the word You, which rests on limiting conditions, and from the meaning of the word That, which differs through limiting conditions, subtle like space, alone, whose nature is being only, is called the supreme Brahman. Quote the closing words only; the passage sets the supreme Brahman apart from the meanings of You and That, which rest on limiting conditions. |
 
 ## Do not use in groups
 
@@ -207,11 +208,12 @@ not listed as a reason here.
 | 15 | Maya void, yet real to the untaught: never to call someone simple or untaught, and never to someone in grief or despair. Never guidance |
 | 16 | "I am not the body", senses, intellect, mind or ego: never to someone ill, in pain, at risk of harming themselves, or cut off from their body. Never guidance |
 | 17 | "Without breath and without mind", always the witness: never to someone dying, struggling for breath or in mourning. Never guidance |
-| 18, 20 | "Not the doer", "not form, not name, not action": never to excuse a harm done, and 20 never to someone cut off from body or identity. Never guidance |
+| 18, 20 | "I am not the doer" and "I am not form, I am not name, I am not action": never to excuse a harm done, and 20 never to someone cut off from body or identity. Never guidance |
+| 19, 20 | "I am the self of all beings" and "I am Brahman itself": never to someone in mania or psychosis, or who believes they are God. Never guidance |
 | 21 | Birth, death, hunger, thirst, grief, delusion, bondage and liberation not one's own: never to someone dying, bereaved, hungry, depressed, in pain, or a woman who has lost a child. Never guidance |
 
-No caution lead was dropped: each lead under "Not yet done" was tested against its passage and held. The rest of the
-text (1, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 19) carries no caution.
+No caution lead was dropped: each lead from the translator and the review was tested against its passage and held. The rest of the
+text (1, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14) carries no caution.
 
 **MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 9, the
 witness, for what does not appear or disappear; 10, from Brahma down to the ant, for the unchanging one in all; 11,
@@ -240,8 +242,8 @@ the thread in gems, for the inner ruler.
   2 and 15. No Sanskrit letter and no status changed.
 
 - **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (3), the do-not-use list, MAP
-  candidates in this README with no MAP row added, and a caution line in the block of 8 passages (2, 6, 15, 16, 17,
-  18, 20, 21), with their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against the
+  candidates in this README with no MAP row added, and a caution line in the block of 9 passages (2, 6, 15, 16, 17,
+  18, 19, 20, 21), with their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against the
   passage. The draft introduction was checked sentence by sentence, and every sentence stands on a named passage. In
   `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit, English line or
   status was changed.

@@ -22,6 +22,8 @@ EN (ours): For human beings the mind alone is the cause of bondage and liberatio
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 26, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** the mind alone called the cause of bondage and liberation: never to someone with depression, anxiety or any illness of the mind, or to someone trapped or mistreated by others, as if their own mind were to blame. Readable, never guidance.
+
 ## 3
 
 यतो निर्विषयस्यास्य मनसो मुक्तिरिष्यते ।  
@@ -42,6 +44,8 @@ EN (ours): When the mind, its clinging to objects thrown off, held back fully in
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 27, page image read once on 2026-12-23: differs in words, reading यात्यात्मनोऽभावं for यात्युन्मनीभावं.
 
+**Do not use in groups:** the mind held back in the heart going to the state beyond mind: never to someone in mental illness or in a crisis, where going beyond the mind, a yogi's stillness here, can be heard as losing or ending the mind. Readable, never guidance.
+
 ## 5
 
 तावदेव निरोद्धव्यं यावद्धृदि गतं क्षयम् ।  
@@ -51,6 +55,8 @@ EN (ours): It is to be held back just so long, until it has come to its end in t
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 27, page image read once on 2026-12-23: differs in words, reading ध्यानं for मोक्षं; शेषो न्यायश्च विस्तरः for अतोऽन्यो ग्रन्थविस्तरः.
+
+**Do not use in groups:** the mind held back until it has come to its end in the heart: never to someone who is suicidal or in mental distress, where the mind coming to its end can be heard as a call to end oneself. Readable, never guidance.
 
 ## 6
 
@@ -82,6 +88,8 @@ EN (ours): That alone is Brahman, without parts, without distinctions, without s
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 28, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** "I am that Brahman", said of the one self: never to someone in mania or psychosis, or who believes they are God, where it can feed a delusion. Readable, never guidance.
+
 ## 9
 
 निर्विकल्पमनन्तं च हेतुदृष्टान्तवर्जितम् ।  
@@ -102,6 +110,8 @@ EN (ours): No ceasing and no arising, no one to be revered and no command, no lo
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 29, page image read once on 2026-12-23: differs in words, reading बद्धो for वन्द्यो; साधकः for शासनम्; मुमुक्षुर्न for मुमुक्षा न; वै मुक्तः for मुक्तिश्च.
 
+**Do not use in groups:** "no one to be revered and no command" and "no release", said of the highest truth: never to someone in despair or in a hard recovery, as if there were no way out, and never to set aside parents, teachers, law or duty. Readable, never guidance.
+
 ## 11
 
 एक एवात्मा मन्तव्यो जाग्रत्स्वप्नसुषुप्तिषु ।  
@@ -111,6 +121,8 @@ EN (ours): The self is to be thought of as one alone in waking, dream and deep s
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 30, page image read once on 2026-12-23: differs in words, reading स्थानत्रयव्यतीतस्य for स्थानत्रयाद्व्यतीतस्य.
+
+**Do not use in groups:** "no birth again", said of one who has passed beyond waking, dream and deep sleep: never to someone bereaved, dying or suicidal, as a promise about a death. Readable, never guidance.
 
 ## 12
 
@@ -132,6 +144,8 @@ EN (ours): As with the space held in a jar when the jar dissolves: the jar would
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 31, page image read once on 2026-12-23: differs in words, reading घटसंवृतमाकाशं for घटसंभृतमाकाशं; नीयमाने for लीयमाने; नाकाशः for नाकाशं; नभोपमः for घटोपमः.
 
+**Do not use in groups:** the living being compared to a jar that dissolves while the space in it does not: never to someone newly bereaved or facing death. Readable, never guidance.
+
 ## 14
 
 घटवद्विविधाकारं भिद्यमानं पुनः पुनः ।  
@@ -141,6 +155,8 @@ EN (ours): What has various shapes, like jars, is broken again and again. That b
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed pp. 127 and 128, page image read twice independently on 2026-12-23 (leaves n139 and n140; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 31, page image read once on 2026-12-23: differs in words, reading तद्भेदे च न for तद्भग्नं न च.
+
+**Do not use in groups:** what has various shapes broken again and again, like jars: never to someone bereaved or seriously ill, as a word about what lives being broken. Readable, never guidance.
 
 ## 15
 
@@ -182,6 +198,8 @@ EN (ours): A person of insight, having studied the book according to the truth o
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 32, page image read once on 2026-12-23: differs in words, reading ज्ञानविज्ञानतत्परः for ज्ञानविज्ञानतत्त्वतः.
 
+**Do not use in groups:** the book given up entirely, like straw, after it has been studied: never to a student who wants to drop their studies, and never to belittle books or scripture. Readable, never guidance.
+
 ## 19
 
 गवामनेकवर्णानां क्षीरस्याप्येकवर्णता ।  
@@ -191,6 +209,8 @@ EN (ours): Cows are of many colors, yet their milk is of one color. (One) sees k
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 33, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** those who bear the marks compared to cows of many colors, and knowledge to milk of one color: never about people of another faith or order. Readable, never guidance.
 
 ## 20
 
@@ -212,6 +232,8 @@ EN (ours): Taking up the cord of knowledge, one should then work the fire. Witho
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 34, page image read once on 2026-12-23: differs in words, reading समाधाय for समादाय; चोद्धरेद्वह्निवत् for चरेद्वह्निमतः; निश्चलं for निर्मलं.
 
+**Do not use in groups:** "I am that Brahman", said of the one self: never to someone in mania or psychosis, or who believes they are God, where it can feed a delusion. Readable, never guidance.
+
 ## 22
 
 सर्वभूताधिवासं च यद्भूतेषु वसत्यधि ।  
@@ -221,23 +243,5 @@ EN (ours): That which is the dwelling of all beings, and which dwells in beings 
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 34, page image read once on 2026-12-23: differs in words: no च after सर्वभूताधिवासं; reads च वसत्यपि for वसत्यधि; reads इत्युपनिषत् for इति.
-
-**Do not use in groups:** the mind alone called the cause of bondage and liberation: never to someone with depression, anxiety or any illness of the mind, or to someone trapped or mistreated by others, as if their own mind were to blame. Readable, never guidance.
-
-**Do not use in groups:** the mind held back in the heart going to the state beyond mind: never to someone in mental illness or in a crisis, where going beyond the mind, a yogi's stillness here, can be heard as losing or ending the mind. Readable, never guidance.
-
-**Do not use in groups:** the mind held back until it has come to its end in the heart: never to someone who is suicidal or in mental distress, where the mind coming to its end can be heard as a call to end oneself. Readable, never guidance.
-
-**Do not use in groups:** "no one to be revered and no command" and "no release", said of the highest truth: never to someone in despair or in a hard recovery, as if there were no way out, and never to set aside parents, teachers, law or duty. Readable, never guidance.
-
-**Do not use in groups:** "no birth again", said of one who has passed beyond waking, dream and deep sleep: never to someone bereaved, dying or suicidal, as a promise about a death. Readable, never guidance.
-
-**Do not use in groups:** the living being compared to a jar that dissolves while the space in it does not: never to someone newly bereaved or facing death. Readable, never guidance.
-
-**Do not use in groups:** what has various shapes broken again and again, like jars: never to someone bereaved or seriously ill, as a word about what lives being broken. Readable, never guidance.
-
-**Do not use in groups:** the book given up entirely, like straw, after it has been studied: never to a student who wants to drop their studies, and never to belittle books or scripture. Readable, never guidance.
-
-**Do not use in groups:** those who bear the marks compared to cows of many colors, and knowledge to milk of one color: never about people of another faith or order. Readable, never guidance.
 
 **Do not use in groups:** "I, Vasudeva, am that", said of the dwelling of all beings: never to someone in mania or psychosis, or who believes they are God, where it can feed a delusion. Readable, never guidance.

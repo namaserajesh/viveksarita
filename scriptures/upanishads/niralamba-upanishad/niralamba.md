@@ -12,6 +12,8 @@ EN (ours): To quiet every misfortune of these ignorant creatures, I state all th
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 181, page image read twice independently on 2026-12-23 (leaf n214; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: differs in words, adding नमः शिवाय गुरवे सच्चिदानन्दमूर्तये निष्प्रपञ्चाय शान्ताय निरालम्बाय तेजसे निरालम्बं समाश्रित्य सालम्बं विजहाति यः स संन्यासी च योगी च कैवल्यं पदमश्नुते before एषामज्ञानजन्तूनां.
 
+**Do not use in groups:** these ignorant creatures, and quieting every misfortune: never to someone as a way of calling them ignorant, and never as a promise that misfortune or illness will end. Readable, never guidance.
+
 ## 2
 
 किं ब्रह्म क ईश्वरः को जीवः  
@@ -62,6 +64,8 @@ EN (ours): As for the living being: through the names and forms of Brahma, Vishn
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 183, page image read twice independently on 2026-12-23 (leaf n216; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** "I am gross", said of the living being under a false superimposition: never about a person's body or weight, where cut off from its passage it reads as an insult. Readable, never guidance.
+
 ## 6
 
 प्रकृतिरिति च ब्रह्मणः सकाशान्नानाविचित्रजगन्निर्माण-  
@@ -92,6 +96,8 @@ EN (ours): It is Brahma, it is Vishnu, it is Indra, it is Shamana (Yama), it is 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 184, page image read twice independently on 2026-12-23 (leaf n217; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** gods, demons, human beings, women, animals, the unmoving and the Brahmins and the rest each said to be it, in the order of the questions: never to a woman, or about a caste or class, as if the list ranked people. Readable, never guidance.
+
 ## 9
 
 सर्वं खल्विदं ब्रह्म  
@@ -101,6 +107,8 @@ EN (ours): All this is indeed Brahman; there is nothing here that is many.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 184, page image read twice independently on 2026-12-23 (leaf n217; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** "there is nothing here that is many": never to someone who speaks of being treated differently for caste, sex or community, where it can sound like a denial of what happened to them. Readable, never guidance.
 
 ## 10
 
@@ -112,6 +120,8 @@ EN (ours): As for birth: birth does not belong to the skin, or the blood, or the
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 184, page image read twice independently on 2026-12-23 (leaf n217; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** birth said to belong neither to skin, blood, flesh or bone nor to the self, and to be made up for everyday dealings: never to wave away caste discrimination someone has suffered, since the passage does not say the harm is unreal. Readable, never guidance.
 
 ## 11
 
@@ -133,6 +143,8 @@ EN (ours): As for non-action: aiming at results in the regular and occasional (r
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 185, page image read twice independently on 2026-12-23 (leaf n218; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** aiming at results in rites, sacrifice, vow, discipline and giving called non-action and a cause of birth: never to belittle a person's vow, rite or gift. Readable, never guidance.
 
 ## 13
 
@@ -157,6 +169,8 @@ EN (ours): As for ignorance: like the mistake of a snake in a rope, ignorance is
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 185, page image read twice independently on 2026-12-23 (leaf n218; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** ignorance as knowledge made up out of differences of god, animal, human being, woman, man, class and stage of life: never to tell someone that their being a woman, or their caste, or what they have suffered for either, is only a mistake of theirs. Readable, never guidance.
+
 ## 15
 
 सुखमिति च सच्चिदानन्दस्वरूपं ज्ञात्वाऽऽनन्दरूपो यः  
@@ -176,6 +190,8 @@ EN (ours): As for heaven: heaven is keeping company with the good.
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 186, page image read twice independently on 2026-12-23 (leaf n219; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** heaven explained as keeping company with the good: never to someone dying or in mourning, where it could sound like a denial of their hope for the dead. Readable, never guidance.
+
 ## 17
 
 नरक इति च  
@@ -185,6 +201,8 @@ EN (ours): As for hell: hell is just keeping company with people (given to) the 
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 186, page image read twice independently on 2026-12-23 (leaf n219; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** hell explained as keeping company with people given to the objects of unreal worldly existence: never to or about a person's family, friends or community, as if they were hell, and never to someone in mourning. Readable, never guidance.
 
 ## 18
 
@@ -196,6 +214,8 @@ EN (ours): As for bondage: bondage is the notion, (coming) from the trace of beg
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** bondage as the notion "I was born": never to someone in despair or at risk of harming themselves. Readable, never guidance.
+
 ## 19
 
 पितृमातृसहोदरदारापत्यगृहारामक्षेत्रममता-  
@@ -205,6 +225,8 @@ EN (ours): Bondage is the notion that is the covering of worldly existence, the 
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** bondage as the sense of mine toward father, mother, brothers and sisters, wife, children, house, garden and field: never to someone grieving a parent, partner or child, or to someone caring for family. Readable, never guidance.
 
 ## 20
 
@@ -234,6 +256,8 @@ EN (ours): Bondage is the notion of the desire to revere gods, human beings and 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** bondage as the notion of the desire to revere gods, human beings and the rest: never to belittle a person's worship or devotion. Readable, never guidance.
+
 ## 23
 
 यमाद्यष्टाङ्गयोग-  
@@ -244,6 +268,8 @@ EN (ours): Bondage is the notion of the yoga of eight limbs, beginning with the 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** bondage as the notion of the yoga of eight limbs, beginning with the restraints: never to put someone off a practice of yoga that helps them. Readable, never guidance.
+
 ## 24
 
 वर्णाश्रमधर्मकर्मसंकल्पो बन्धः ॥ २४ ॥  
@@ -253,6 +279,8 @@ EN (ours): Bondage is the notion of the duties and actions of class and stage of
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** bondage as the notion of the duties and actions of class and stage of life: never to anyone about their caste or class. Readable, never guidance.
+
 ## 25
 
 आज्ञाभयसंशयात्मगुणसंकल्पो बन्धः ॥ २५ ॥  
@@ -261,6 +289,8 @@ EN (ours): Bondage is the notion that command, fear and doubt are qualities of t
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** bondage as the notion that command, fear and doubt are qualities of the self: never to someone living with fear or anxiety, as if it were a fault in their thinking. Readable, never guidance.
 
 ## 26
 
@@ -272,6 +302,8 @@ EN (ours): Bondage is the notion of knowing the rules and the performance of sac
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: differs in words, reading यागव्रततपोदानविधिविधानज्ञानसंभवो for यागव्रततपोदानविधिविधानज्ञानसंकल्पो.
 
+**Do not use in groups:** bondage as the notion of knowing the rules and the performance of sacrifice, vow, discipline and giving: never to belittle a person's vow, rite or gift. Readable, never guidance.
+
 ## 27
 
 केवलमोक्षापेक्षासंकल्पो  
@@ -282,6 +314,8 @@ EN (ours): Bondage is the mere notion of looking for liberation.
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** bondage as the mere notion of looking for liberation: never to belittle someone's longing for liberation, least of all someone dying. Readable, never guidance.
+
 ## 28
 
 संकल्पमात्रसंभवो बन्धः ॥ २८ ॥  
@@ -290,6 +324,8 @@ EN (ours): Bondage has its origin in notion alone.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** bondage said to have its origin in notion alone: never to someone imprisoned, oppressed or ill, as if their hardship were only in the mind. Readable, never guidance.
 
 ## 29
 
@@ -302,6 +338,8 @@ EN (ours): As for liberation: liberation is the wasting away, through inquiry in
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** liberation as the wasting away of the bondage of the sense of mine: never to someone in mourning, where it calls the loosening of attachment liberation. Readable, never guidance.
+
 ## 30
 
 उपास्य इति च सर्वशरीस्थचैतन्यब्रह्मप्रापको गुरुरुपास्यः ॥ ३० ॥  
@@ -310,6 +348,8 @@ EN (ours): As for the one to be revered: the teacher who brings one to Brahman, 
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 188, page image read twice independently on 2026-12-23 (leaf n221; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: differs in words, reading सर्वशरीरस्थचैतन्यब्रह्मप्रापको for सर्वशरीस्थचैतन्यब्रह्मप्रापको.
+
+**Do not use in groups:** the teacher who brings one to Brahman called the one to be revered: never to press someone into obeying a teacher, and never to someone whom a teacher has harmed. Readable, never guidance.
 
 ## 31
 
@@ -339,6 +379,8 @@ EN (ours): As for the deluded one: the deluded one is the one mounted on the ide
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 188, page image read twice independently on 2026-12-23 (leaf n221; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: differs in words, reading कर्तृत्वाद्यहंकारभावारूढो for कर्तृत्वाद्यहंकारभावनारूढो.
 
+**Do not use in groups:** the deluded one as the one mounted on the idea of ego and of being the doer: never to call a person deluded, least of all someone with a mental illness. Readable, never guidance.
+
 ## 34
 
 आसुरमिति च ब्रह्मविष्ण्वीशानेन्द्रादीनामैश्वर्यकामनया  
@@ -350,6 +392,8 @@ EN (ours): As for the demonic: the discipline that, out of desire for the lordly
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 188, page image read twice independently on 2026-12-23 (leaf n221; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** discipline done for lordly power, with fierce passion, hatred, harm and show, called demonic: never to someone who fasts, prays or keeps a vow in good faith, as if their practice were demonic. Readable, never guidance.
+
 ## 35
 
 तप इति च ब्रह्म सत्यं जगन्मिथ्येत्यपरोक्षज्ञानाग्निना  
@@ -359,6 +403,8 @@ EN (ours): As for discipline: discipline is the scorching, in the fire of the di
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 189, page image read twice independently on 2026-12-23 (leaf n222; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** discipline as the scorching of notions in the fire of the knowledge that Brahman is true and the world is false: never to someone in grief, pain or despair, where it can sound as if their life or loss did not matter. Readable, never guidance.
 
 ## 36
 
@@ -390,6 +436,8 @@ EN (ours): As for what is not to be accepted: what is not to be accepted is the 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 189, page image read twice independently on 2026-12-23 (leaf n222; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** the thought that the world is true called what is not to be accepted: never to someone in grief, pain or despair, where it can sound as if their suffering did not count. Readable, never guidance.
+
 ## 39
 
 संन्यासीति च सर्वधर्मान् परित्यज्य निर्ममो निरहंकारो  
@@ -404,6 +452,8 @@ EN (ours): As for the renouncer: one who has given up all duties, has become fre
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 190, page image read twice independently on 2026-12-23 (leaf n223; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: differs in words, adding अहं ब्रह्मास्मि before सर्वं, and reading किंचनेत्यादिमहावाक्यार्थानुभवज्ञानाद्ब्रह्मैवाहमस्मीति for किंचनेत्यादिमहावाक्यार्थानुभवज्ञानाद्ब्रह्मैवाहस्मीति.
 
+**Do not use in groups:** the renouncer who has given up all duties and the sense of mine, certain that "I am Brahman itself", ending "that person is the Brahmin": never to urge someone to leave their family, work, treatment or duties, never to someone in mania or psychosis, or who believes they are God, and never to say who is or is not a real Brahmin. Readable, never guidance.
+
 ## 40
 
 निरालम्बोपनिषदं योऽधीते गुर्वनुग्रहतः सोऽग्निपूतो भवति  
@@ -414,55 +464,5 @@ EN (ours): Whoever studies the Niralamba Upanishad through the teacher's grace b
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 191, page image read twice independently on 2026-12-23 (leaf n224; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: differs in words, adding इदं before निरालम्बोपनिषदं.
-
-**Do not use in groups:** these ignorant creatures, and quieting every misfortune: never to someone as a way of calling them ignorant, and never as a promise that misfortune or illness will end. Readable, never guidance.
-
-**Do not use in groups:** "I am gross", said of the living being under a false superimposition: never about a person's body or weight, where cut off from its passage it reads as an insult. Readable, never guidance.
-
-**Do not use in groups:** gods, demons, human beings, women, animals, the unmoving and the Brahmins and the rest each said to be it, in the order of the questions: never to a woman, or about a caste or class, as if the list ranked people. Readable, never guidance.
-
-**Do not use in groups:** "there is nothing here that is many": never to someone who speaks of being treated differently for caste, sex or community, where it can sound like a denial of what happened to them. Readable, never guidance.
-
-**Do not use in groups:** birth said to belong neither to skin, blood, flesh or bone nor to the self, and to be made up for everyday dealings: never to wave away caste discrimination someone has suffered, since the passage does not say the harm is unreal. Readable, never guidance.
-
-**Do not use in groups:** aiming at results in rites, sacrifice, vow, discipline and giving called non-action and a cause of birth: never to belittle a person's vow, rite or gift. Readable, never guidance.
-
-**Do not use in groups:** ignorance as knowledge made up out of differences of god, animal, human being, woman, man, class and stage of life: never to tell someone that their being a woman, or their caste, or what they have suffered for either, is only a mistake of theirs. Readable, never guidance.
-
-**Do not use in groups:** heaven explained as keeping company with the good: never to someone dying or in mourning, where it could sound like a denial of their hope for the dead. Readable, never guidance.
-
-**Do not use in groups:** hell explained as keeping company with people given to the objects of unreal worldly existence: never to or about a person's family, friends or community, as if they were hell, and never to someone in mourning. Readable, never guidance.
-
-**Do not use in groups:** bondage as the notion "I was born": never to someone in despair or at risk of harming themselves. Readable, never guidance.
-
-**Do not use in groups:** bondage as the sense of mine toward father, mother, brothers and sisters, wife, children, house, garden and field: never to someone grieving a parent, partner or child, or to someone caring for family. Readable, never guidance.
-
-**Do not use in groups:** bondage as the notion of the desire to revere gods, human beings and the rest: never to belittle a person's worship or devotion. Readable, never guidance.
-
-**Do not use in groups:** bondage as the notion of the yoga of eight limbs, beginning with the restraints: never to put someone off a practice of yoga that helps them. Readable, never guidance.
-
-**Do not use in groups:** bondage as the notion of the duties and actions of class and stage of life: never to anyone about their caste or class. Readable, never guidance.
-
-**Do not use in groups:** bondage as the notion that command, fear and doubt are qualities of the self: never to someone living with fear or anxiety, as if it were a fault in their thinking. Readable, never guidance.
-
-**Do not use in groups:** bondage as the notion of knowing the rules and the performance of sacrifice, vow, discipline and giving: never to belittle a person's vow, rite or gift. Readable, never guidance.
-
-**Do not use in groups:** bondage as the mere notion of looking for liberation: never to belittle someone's longing for liberation, least of all someone dying. Readable, never guidance.
-
-**Do not use in groups:** bondage said to have its origin in notion alone: never to someone imprisoned, oppressed or ill, as if their hardship were only in the mind. Readable, never guidance.
-
-**Do not use in groups:** liberation as the wasting away of the bondage of the sense of mine: never to someone in mourning, where it calls the loosening of attachment liberation. Readable, never guidance.
-
-**Do not use in groups:** the teacher who brings one to Brahman called the one to be revered: never to press someone into obeying a teacher, and never to someone whom a teacher has harmed. Readable, never guidance.
-
-**Do not use in groups:** the deluded one as the one mounted on the idea of ego and of being the doer: never to call a person deluded, least of all someone with a mental illness. Readable, never guidance.
-
-**Do not use in groups:** discipline done for lordly power, with fierce passion, hatred, harm and show, called demonic: never to someone who fasts, prays or keeps a vow in good faith, as if their practice were demonic. Readable, never guidance.
-
-**Do not use in groups:** discipline as the scorching of notions in the fire of the knowledge that Brahman is true and the world is false: never to someone in grief, pain or despair, where it can sound as if their life or loss did not matter. Readable, never guidance.
-
-**Do not use in groups:** the thought that the world is true called what is not to be accepted: never to someone in grief, pain or despair, where it can sound as if their suffering did not count. Readable, never guidance.
-
-**Do not use in groups:** the renouncer who has given up all duties and the sense of mine, ending "that person is the Brahmin": never to urge someone to leave their family, work, treatment or duties, and never to say who is or is not a real Brahmin. Readable, never guidance.
 
 **Do not use in groups:** study said to purify by fire and by air, with no return and no birth again: never as a promise of reward for reading, and never to someone dying or in mourning as an assurance about rebirth. Readable, never guidance.

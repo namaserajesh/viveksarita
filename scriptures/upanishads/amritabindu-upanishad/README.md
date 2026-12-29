@@ -22,14 +22,16 @@ Guide with a `Guide: yes` line.
 ## Introduction (draft, waiting for approval)
 
 > The text begins with the mind, pure or impure (1), and says that the mind alone is the cause of bondage and
-> liberation (2). It is to be made without objects and held back in the heart until it comes to its end (3 to 5). Then
-> Brahman is attained, free of all taking sides (6), through sound and then the soundless (7), by knowing: I am that
-> Brahman (8, 9). The highest truth has no ceasing and no arising (10). The self is one in waking, dream and deep
-> sleep (11), one and many like the moon in water (12). A jar dissolves and the space in it does not (13); the broken
-> thing does not know, and another always knows (14). When the darkness breaks, oneness is seen (15). From Brahman as
-> word one reaches the supreme Brahman (16, 17), and then the book is given up like straw (18). Knowledge is one, as
-> milk is one color from cows of many colors (19). Like ghee in milk, it must be churned out with the mind (20, 21).
-> The close says: I, Vasudeva, am that (22).
+> liberation (2). The mind is to be made free of objects and held back in the heart until it goes to the state beyond
+> mind, the highest place (3 to 5). Then one attains Brahman, free of all taking sides (6). Yoga is joined with sound,
+> and the supreme is brought to mind as soundless (7); whoever knows "I am that Brahman" attains Brahman (8, 9). The
+> highest truth has no ceasing and no arising (10). The self is one in waking, dream and deep sleep (11), and is seen
+> as one and as many, like the moon in water (12). The living being is like a jar: the jar dissolves, and the space in
+> it does not (13). What is broken does not know, and the one who knows, knows always (14). When the darkness breaks,
+> oneness is seen (15). From Brahman as word one reaches the supreme Brahman (16, 17), and the book, once studied, is
+> given up like straw (18). Knowledge is one, as milk is of one color though the cows are of many (19). Understanding
+> is hidden in every being like ghee in milk, and must be churned out with the mind (20, 21). The close speaks of that
+> which is the dwelling of all beings and dwells in them, showing kindness to all: "I, Vasudeva, am that" (22).
 
 ## Numbering
 
@@ -181,7 +183,7 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| A talk that has hardened into taking sides | **6** | पक्षपातविनिर्मुक्तं ब्रह्म संपद्यते तदा | (It is) not within thought and not beyond thought; it is beyond thought and within thought too. Then one attains Brahman, free of all taking sides. Quote the second half only; the first half says it is not within thought and not beyond thought, and beyond thought and within thought too. |
+| A talk that has hardened into taking sides | **6** | पक्षपातविनिर्मुक्तं ब्रह्म संपद्यते तदा | (It is) not within thought and not beyond thought; it is beyond thought and within thought too. Then one attains Brahman, free of all taking sides. Quote the second half only; the first half says it is not within thought and not beyond thought, and beyond thought and within thought too. It is Brahman that is called free of taking sides; never use it to call a person partisan. |
 | One self seen as many, in a group that shares the tradition | **12** | एक एव हि भूतात्मा भूते भूते व्यवस्थितः । एकधा बहुधा चैव दृश्यते जलचन्द्रवत् | One alone, indeed, is the self of beings, settled in being after being. It is seen as one and as many, like the moon in water. The whole passage. The moon in water is its image for one seen as many; never use it to deny the differences people live with. |
 | Study that begins with words, and what lies beyond them | **17** | द्वे विद्ये वेदितव्ये तु शब्दब्रह्म परं च यत् । शब्दब्रह्मणि निष्णातः परं ब्रह्माधिगच्छति | But two knowledges are to be known: Brahman as word, and that which is supreme. One well versed in Brahman as word reaches the supreme Brahman. The whole passage. It names two knowledges to be known; never use it to rank one person's study over another's. |
 
@@ -209,10 +211,10 @@ not listed as a reason here.
 | 13, 14 | The living being as a jar that dissolves, and what has shapes broken again and again: never to someone newly bereaved, facing death or seriously ill. Never guidance |
 | 18 | The book given up like straw after study: never to a student who wants to drop their studies, and never to belittle books or scripture. Never guidance |
 | 19 | Those who bear the marks compared to cows of many colors: never about people of another faith or order. Never guidance |
-| 22 | "I, Vasudeva, am that": never to someone in mania or psychosis, or who believes they are God. Never guidance |
+| 8, 21, 22 | "I am that Brahman" and "I, Vasudeva, am that": never to someone in mania or psychosis, or who believes they are God. Never guidance |
 
-No caution lead was dropped: each lead under "Not yet done" was tested against its passage and held. The rest of the
-text (1, 3, 6, 7, 8, 9, 12, 15, 16, 17, 20, 21) carries no caution.
+No caution lead was dropped: each lead from the translator and the review was tested against its passage and held. The rest of the
+text (1, 3, 6, 7, 9, 12, 15, 16, 17, 20) carries no caution.
 
 **MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 12, the moon
 in water, for one self seen as many; 6, free of all taking sides, for a talk that has hardened; 17, two knowledges,
@@ -240,8 +242,8 @@ for study that begins with words.
   changed.
 
 - **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (3), the do-not-use list, MAP
-  candidates in this README with no MAP row added, and a caution line in the block of 10 passages (2, 4, 5, 10, 11,
-  13, 14, 18, 19, 22), with their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against
+  candidates in this README with no MAP row added, and a caution line in the block of 12 passages (2, 4, 5, 8, 10, 11,
+  13, 14, 18, 19, 21, 22), with their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against
   the passage. The draft introduction was checked sentence by sentence, and every sentence stands on a named passage.
   In `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit, English line or
   status was changed.
