@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Indexes, caution lines and introductions for six more unreleased Upanishads (GitHub issue #235, batches D4, D6 and D7):
+  Brihadaranyaka, Chandogya, Akshi, Adhyatma, Pranagnihotra and Mudgala; 646 passages now carry a caution line. A second
+  reader read every passage against them: false claims about health and the body are called wrong, the violence of
+  Brihadaranyaka 6.4 is named, and the introductions are approved after that cross review (Rajesh Namase, 2026-12-29). No
+  Sanskrit, English line or status changed, and nothing is released.
 - Thirteen Upanishads released, 297 passages: Aitareya, Amritabindu, Vajrasuchika, Niralamba, Sarvasara, Atma, Atmabodha,
   Ekakshara, Garbha, Mantrika, Shariraka, Surya and Savitri. Their base prints are confirmed (Rajesh Namase, 2026-12-29).
   They are in the reading section, with no guide lines.
