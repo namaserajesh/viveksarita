@@ -93,9 +93,9 @@ Check: base Telang's 1874 print, printed p. 21 (scan leaf 70), page image read t
 
 EN (ours): Cut off craving, practice forbearance, give up pride, take no pleasure in wrongdoing, speak the truth, follow the path of the good, serve the learned, honor those who deserve honor, win over even your enemies, hide your own merits, guard your good name and show compassion to those who suffer: this is how the good behave.
 
-Status: print-checked  
+Status: witness-checked  
 Guide: yes  
-Check: base Telang's 1874 print, printed pp. 21 to 22 (scan leaves 70 to 71), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 69 (scan image q0050): differs, base reading kept: line c: base विद्विषोप्यनुनय प्रच्छादय स्वान्गुणान् | witness विद्विषोऽप्यनुनय प्रख्यापय प्रश्रयं.
+Check: base Telang's 1874 print, printed pp. 21 to 22 (scan leaves 70 to 71), page image read twice independently on 2026-11-22. The third reading, blind, on 2026-12-29 and an enlarged look show विद्विषोष्यनुनय, with ष्य for प्य, a misprint or worn type not reported by the reads of 2026-11-22; विद्विषोप्यनुनय is stored, as the 1922 print reads; 1922 Nirnaya Sagar print (Pansikar), its verse 69 (scan image q0050): differs, base reading kept: line c: base विद्विषोप्यनुनय प्रच्छादय स्वान्गुणान् | witness विद्विषोऽप्यनुनय प्रख्यापय प्रश्रयं.
 
 ## 78
 मनसि वचसि काये पुण्यपीयूषपूर्णा-  

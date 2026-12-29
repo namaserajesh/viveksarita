@@ -23,9 +23,9 @@ Check: base Telang's 1874 print, printed p. 17 (scan leaf 66), page image read t
 
 EN (ours): Steadiness in trouble, forbearance in success, eloquence in an assembly, courage in battle, a liking for good name and a passion for learning: these come naturally to great souls.
 
-Status: print-checked  
+Status: witness-checked  
 Guide: yes  
-Check: base Telang's 1874 print, printed p. 17 (scan leaf 66), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 52 (scan image q0041): agrees apart from spelling.
+Check: base Telang's 1874 print, printed p. 17 (scan leaf 66), page image read twice independently on 2026-11-22. The third reading, blind, on 2026-12-29 and an enlarged look show प्रकृतिसिद्धिमिदं, a misprint not reported by the reads of 2026-11-22 (verse 52 prints प्रकृतिसिद्धमिदं in the same phrase); सिद्धमिदं is stored, as the 1922 print reads; 1922 Nirnaya Sagar print (Pansikar), its verse 52 (scan image q0041): agrees apart from spelling.
 
 ## 64
 प्रदानं प्रच्छन्नं गृहमुपगते संभ्रमविधिः  

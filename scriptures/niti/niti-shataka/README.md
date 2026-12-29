@@ -165,7 +165,25 @@ reader B on the print. These three verses are `witness-checked` (a slip correcte
 `print-checked`. Both readers also found the print's section headings, the missing heading before verse 39 and the two
 misnumbered verses.
 
-**Status counts (2026-11-22):** print-checked 107, witness-checked 3 (4, 71, 100), single-source 0, doubtful 0.
+**Third reading (2026-12-29).** The live texts were read again, blind, from the page (Rajesh Namase, 2026-12-29), by a
+reader who was warned that these verses are known by heart and who enlarged every line; a script compared all 110 verses
+with the stored text. It found places where both earlier readers had written the familiar form and agreed with each other:
+
+| Verse | Both reads of 2026-11-22 | The print shows | Stored |
+|---|---|---|---|
+| 6 line b | वज्रमणीञ्छिरीष | वज्रमणीञ्शिरीष | corrected to the print |
+| 22 line b | विद्वज्जनेष्वार्जवम् | विद्वज्जनेप्यार्जवम् | corrected to the print |
+| 85 line a | पतितोपि | पातितोपि | corrected to the print |
+| 57 line b | जुह्वानं | जुव्हानं, an old order of the type | जुह्वानं kept |
+| 63 line d | सिद्धमिदं | सिद्धिमिदं, a misprint | सिद्धमिदं kept |
+| 77 line c | विद्विषोप्यनुनय | विद्विषोष्यनुनय, a misprint or worn type | विद्विषोप्यनुनय kept |
+| 106 line c | वह्ने- | वन्हे-, an old order of the type | वह्ने- kept |
+
+The print's footnotes confirm its readings in 6, 22 and 85. No English line changes: 85 already had "knocked down". In
+99 the print sets हृदय with its old type for हृ, which is the same letter.
+
+**Status counts (2026-12-29):** print-checked 103, witness-checked 7 (4, 57, 63, 71, 77, 100, 106), single-source 0,
+doubtful 0.
 
 **Meter.** The arya verses (3, 37, 38, 43, 61, 87, 105) are measured by morae, not syllables. `tools/check_meter.py`
 counts syllables, and in three of them (3, 43, 87) a line's count falls outside its list, so those three are listed in
