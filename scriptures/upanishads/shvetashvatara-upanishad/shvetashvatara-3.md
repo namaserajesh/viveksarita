@@ -40,7 +40,7 @@ Check: base: Varma 1916, printed p. 45, page image read twice independently on 2
 यो देवानां प्रभवश्चोद्भवश्च विश्वाधिपो रुद्रो महर्षिः ।  
 हिरण्यगर्भं जनयामास पूर्वं स नो बुद्ध्या शुभया संयुनक्तु ॥४॥  
 
-EN (ours): He who is the source and origin of the gods, Rudra the great seer, lord of all, who first gave birth to Hiranyagarbha: may he join us with good understanding.
+EN (ours): He who is the source and origin of the gods, Rudra the great seer, lord of all, who first gave birth to Hiranyagarbha: may he join us with a good mind.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 46, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words.

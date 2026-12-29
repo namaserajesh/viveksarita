@@ -262,7 +262,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 262, page image read twice in
 ध्यातं यद्यपानेनाभ्यपानितं यदि शिश्नेन  
 विसृष्टमथ कोऽहमिति ॥ ११ ॥  
 
-EN (ours): It thought: How could this be without me? It thought: Through which of the two shall I enter? It thought: If speaking is done by speech, breathing by breath, seeing by sight, hearing by hearing, touching by the skin, thinking by the mind, taking in by the down-breath and emitting by the generative organ, then who am I?
+EN (ours): It thought: How could this be without me? It thought: Through which of the two (ways) shall I enter? It thought: If speaking is done by speech, breathing by breath, seeing by sight, hearing by hearing, touching by the skin, thinking by the mind, taking in by the down-breath and emitting by the generative organ, then who am I?
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 263, page image read twice independently on 2026-12-22 from the clear scan (leaf n288; see README.md), the two reads agreeing on every letter. A small dot over the ति of the second इति was taken by both readers, separately, as a paper speck and left out. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees in words, writing वाचाऽभिव्याहृतं with an avagraha.

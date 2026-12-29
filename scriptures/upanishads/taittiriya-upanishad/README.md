@@ -10,8 +10,8 @@ The *Taittiriya Upanishad*: three vallis, 31 anuvakas, all stored, one file per 
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-14, on the decisions recorded on GitHub issue #114
 (the overnight run). Stage 3 (meanings) done 2026-12-14. Stage 4 (indexes and caution lines) done
-2026-12-29; no MAP row is added, and MAP candidates are listed below. The introduction below is a draft waiting
-for approval. Registered in `docs/texts.json` with `released: false`, in the `reading` layer, with no guide
+2026-12-29; no MAP row is added, and MAP candidates are listed below. The introduction below is approved after cross review (see the
+Corrections log). Registered in `docs/texts.json` with `released: false`, in the `reading` layer, with no guide
 lines or cover. Passages already in
 the Vedic selection (1.11.1, 1.11.2 and the peace chant) stay there; stage 3 reuses their approved English word for
 word where the verse is the same.
@@ -19,7 +19,7 @@ word where the verse is the same.
 **Name.** The base print's title leaf was not read for this change, so the registry carries no Devanagari title
 (`sa: null`) until a print that names it is read.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The first valli, or part, opens with a peace chant that asks the gods to be kind and promises to declare what is
 > right and what is true (1.1). It names the parts of pronunciation (1.2) and sets out five great joinings, of
@@ -286,6 +286,9 @@ line.
   caution line in the block of 14 anuvakas (1.4, 1.6, 1.9 to 1.11, 2.2, 2.3, 2.6 to 2.9, 3.7, 3.8, 3.10), with their rows in
   `docs/caution-labels.tsv`. One caution lead was dropped after testing against the verse (3.9; reason in the
   do-not-use list). No Sanskrit, English line or status was changed.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 - **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   base text. Of 21 points, 19 were accepted in part and 2 rejected. The sense changed in 1.4, 1.6 (the lord of mind is
@@ -297,5 +300,4 @@ line.
 ## Not yet done
 
 - **The fresh-context review (stage 5).**
-- **Introduction:** the draft above waits for Rajesh Namase's approval.
 - **Cover and release:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

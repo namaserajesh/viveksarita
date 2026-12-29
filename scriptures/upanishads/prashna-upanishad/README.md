@@ -199,8 +199,9 @@ words defend, and the stored text is Shankara's):
 - **4.10:** अलोहितम् is literally "without redness"; "without color" is Shankara's sense.
 - **5.3 to 5.5:** "one measure", "two measures", "three measures" kept without naming the sounds a, u and m, which
   Shankara supplies.
-- **5.4 and 5.5:** संपद् with the locative is "becomes one with": Shankara has the one who meditates come to be the
-  mind itself, with a mind gathered to one point (एकाग्रतयात्मभावं गच्छति).
+- **5.4 and 5.5:** संपद् with the locative is "becomes one with" here (in 3.9, of the senses and the mind, it is
+  "gathered into"): Shankara has the one who meditates come to be the mind itself, with a mind gathered to one point
+  (एकाग्रतयात्मभावं गच्छति).
 - **5.5:** जीवघनात्परात्परम् is a comparison, "higher than this high mass of life", as Shankara reads it. पुरिशयम् is
   "who lies in the town"; the town is the body, which the line adds in parentheses.
 - **5.6:** अनविप्रयुक्ताः is a double negative, which Shankara opens as "not un-separated" (printed p. 287), so the
@@ -235,7 +236,7 @@ words defend, and the stored text is Shankara's):
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
 | Opening a study group: ask freely, and the teacher answers only what is known | **1.2** | यथाकामं प्रश्नान्पृच्छत यदि विज्ञास्यामः सर्वं ह वो वक्ष्याम | The seer said to them: Live here a year more with discipline, chastity and faith, then ask your questions as you wish; if we know, we will tell you everything. Quote this part only; the passage first asks for a year of discipline, chastity and faith |
-| Character in a group that shares the tradition: nothing crooked, false or deceitful | **1.16** | न येषु जिह्ममनृतं न माया चेति | Theirs is that stainless world of Brahma, those in whom there is no crookedness, no untruth and no deceit. Quote this part only; the whole passage speaks of the stainless world of Brahma, which is the text's own belief and not a promise to make to a person |
+| Character in a group that shares the tradition: nothing crooked, false or deceitful | **1.16** | न येषु जिह्ममनृतं न माया चेति | That stainless world of Brahma belongs to those in whom there is no crookedness, no untruth and no deceit. Quote this part only; the whole passage speaks of the stainless world of Brahma, which is the text's own belief and not a promise to make to a person |
 | First rain and the hope of food (a monsoon greeting in a group that shares the tradition) | **2.10** | यदा त्वमभिवर्षसि अथेमाः प्राण ते प्रजाः । आनन्दरूपास्तिष्ठन्ति कामायान्नं भविष्यतीति | When you rain down, breath, these creatures of yours stand full of joy, thinking there will be food as they wish. The whole verse, from the praise of breath; it is a prayer of thanks, not a forecast |
 | A closing prayer for guarding and wisdom, in a group that shares the tradition | **2.13** | मातेव पुत्रान्रक्षस्व श्रीश्च प्रज्ञां च विधेहि न इति | All this is in the power of breath, whatever stands in the third heaven; guard us as a mother guards her children, and give us prosperity and wisdom. Quote the second half only; the first half says all this is in the power of breath |
 | Welcoming a hard question that goes beyond the usual questions | **3.2** | तस्मै स होवाचातिप्रश्नान्पृच्छसि ब्रह्मिष्ठोऽसीति तस्मात्तेऽहं ब्रवीमि | He said to him: You ask questions beyond questioning; you are foremost in Brahman, so I will tell you. The whole passage; Pippalada answers because the questioner knows Brahman so well |

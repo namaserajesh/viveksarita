@@ -15,7 +15,8 @@ choice holds for the Aitareya is inferred from that decision and not yet confirm
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review of every
 English line, the statuses and this file) was done 2026-12-23 and its findings applied (see the corrections log).
 Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below.
-The introduction below is a draft waiting for approval. The text is registered in
+The introduction below is approved after cross review (see the
+Corrections log). The text is registered in
 `docs/texts.json` with `released: false`.
 
 **Name.** The print heads its first page of text ॥ ऐतरेयोपनिषत् ॥ (leaf n264, the page before printed p. 240, read by
@@ -24,7 +25,7 @@ both readers), so the registry's Devanagari title is ऐतरेयोपनि
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > In the beginning this was the self alone, one only, and it thought: let me create worlds (1.1.1). It created
 > the worlds (1.1.2), drew a person up from the waters and gave it shape (1.1.3), and the person's mouth,
@@ -279,6 +280,9 @@ nothing here to call another; 3.1.1, who is this self that we meditate on, for t
   `docs/caution-labels.tsv`. Two caution leads were dropped after testing against the verse (1.2.2 and 1.3.10;
   reasons in the do-not-use list). The draft introduction was rewritten so every sentence stands on a named
   passage. No Sanskrit, English line or status was changed.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 - **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   base text. Of 12 points, 4 were accepted in part and 4 rejected; 4 asked for no change. English changed in 1.3.11
@@ -290,5 +294,4 @@ nothing here to call another; 3.1.1, who is this self that we meditate on, for t
 - **Meanings against a public-domain translation** (Max Müller 1879, Roer 1853), as was done for the Prashna.
 - **A second witness** of Shankara's text, to sort the eight recorded readings.
 - **Base decision:** confirmation from Rajesh Namase that the 1910 Vani Vilas print is the base here too.
-- **Introduction:** the draft above waits for Rajesh Namase's approval.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

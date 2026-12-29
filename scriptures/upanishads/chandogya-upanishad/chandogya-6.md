@@ -447,7 +447,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 370, page image read twice
 तं तृणैरुपसमाधाय प्राज्वलयेत्तेन ततो  
 ऽपि बहु दहेत् ॥ ५ ॥  
 
-EN (ours): (The father) said to him: If one took that single ember the size of a firefly, my dear, left over from a great (fire) that had been built up, and built it up with grass and made it blaze, with it one could burn even much more than that (size).
+EN (ours): (The father) said to him: If one took that single ember the size of a firefly, my dear, left over from a great (fire) that had been built up, and built it up with grass and made it blaze, with it one could burn much more even than that (size).
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
