@@ -275,4 +275,4 @@ meditation on the Lord, 15 the birth of the elements, and 23 runs on into 24, so
 Stage 5, the fresh-context review, was done on 2026-12-23 (see the Corrections log). Still open:
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
+- **Cover:** painted (2026-12-29): the sage in a lonely place, and the companion of Uma (5 to 7).

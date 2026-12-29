@@ -294,4 +294,4 @@ nothing here to call another; 3.1.1, who is this self that we meditate on, for t
 
 - **Meanings against a public-domain translation** (Max Müller 1879, Roer 1853), as was done for the Prashna.
 - **A second witness** of Shankara's text, to sort the eight recorded readings.
-- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
+- **Cover:** painted (2026-12-29): the first light over the waters (1.1).

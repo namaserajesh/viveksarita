@@ -333,4 +333,4 @@ The rest of the text (1.2, 1.4, 1.6, 2.11, 2.12, 2.15, 2.28, 2.29) carries no ca
 - **MAP rows:** none yet; the candidates are listed above, under MAP candidates.
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
+- **Cover:** painted (2026-12-29): the lotus bright as a lamp (1).

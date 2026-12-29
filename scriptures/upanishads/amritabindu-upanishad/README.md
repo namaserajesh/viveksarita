@@ -261,4 +261,4 @@ Stage 5, the fresh-context review, was done on 2026-12-23 (see the Corrections l
 
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
+- **Cover:** painted (2026-12-29): one moon seen in many waters (12).
