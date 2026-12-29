@@ -77,16 +77,16 @@ never to use in a group.
 | Upanishads | [Sharabha Upanishad](upanishads/sharabha-upanishad/README.md) | 39 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Sharabha 20`) |
 | Upanishads | [Brihajjabala Upanishad](upanishads/brihajjabala-upanishad/README.md) | 178 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | brahmana.passage (`Brihajjabala 4.18`) |
 | Upanishads | [Bhasmajabala Upanishad](upanishads/bhasmajabala-upanishad/README.md) | 41 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.passage (`Bhasmajabala 2.10`) |
-| Upanishads | [Narayana Upanishad](upanishads/narayana-upanishad/README.md) | 5 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Narayana 3`) |
-| Upanishads | [Vasudeva Upanishad](upanishads/vasudeva-upanishad/README.md) | 28 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Vasudeva 15`) |
-| Upanishads | [Avyakta Upanishad](upanishads/avyakta-upanishad/README.md) | 21 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | khanda.passage (`Avyakta 4.2`) |
-| Upanishads | [Tarasara Upanishad](upanishads/tarasara-upanishad/README.md) | 26 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | khanda.passage (`Tarasara 3.1`) |
-| Upanishads | [Gopala Tapini Upanishad](upanishads/gopala-tapini-upanishad/README.md) | 117 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | part.passage (`Gopala Tapini 2.10`) |
-| Upanishads | [Krishna Upanishad](upanishads/krishna-upanishad/README.md) | 27 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Krishna 14`) |
-| Upanishads | [Hayagriva Upanishad](upanishads/hayagriva-upanishad/README.md) | 20 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Hayagriva 11`) |
-| Upanishads | [Dattatreya Upanishad](upanishads/dattatreya-upanishad/README.md) | 9 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | khanda.passage (`Dattatreya 1.5`) |
-| Upanishads | [Garuda Upanishad](upanishads/garuda-upanishad/README.md) | 25 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Garuda 13`) |
-| Upanishads | [Kalisantarana Upanishad](upanishads/kalisantarana-upanishad/README.md) | 3 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Kalisantarana 2`) |
+| Upanishads | [Narayana Upanishad](upanishads/narayana-upanishad/README.md) | 5 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Narayana 3`) |
+| Upanishads | [Vasudeva Upanishad](upanishads/vasudeva-upanishad/README.md) | 28 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Vasudeva 15`) |
+| Upanishads | [Avyakta Upanishad](upanishads/avyakta-upanishad/README.md) | 21 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | khanda.passage (`Avyakta 4.2`) |
+| Upanishads | [Tarasara Upanishad](upanishads/tarasara-upanishad/README.md) | 26 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | khanda.passage (`Tarasara 3.1`) |
+| Upanishads | [Gopala Tapini Upanishad](upanishads/gopala-tapini-upanishad/README.md) | 117 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | part.passage (`Gopala Tapini 2.10`) |
+| Upanishads | [Krishna Upanishad](upanishads/krishna-upanishad/README.md) | 27 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Krishna 14`) |
+| Upanishads | [Hayagriva Upanishad](upanishads/hayagriva-upanishad/README.md) | 20 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Hayagriva 11`) |
+| Upanishads | [Dattatreya Upanishad](upanishads/dattatreya-upanishad/README.md) | 9 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | khanda.passage (`Dattatreya 1.5`) |
+| Upanishads | [Garuda Upanishad](upanishads/garuda-upanishad/README.md) | 25 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Garuda 13`) |
+| Upanishads | [Kalisantarana Upanishad](upanishads/kalisantarana-upanishad/README.md) | 3 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Kalisantarana 2`) |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and

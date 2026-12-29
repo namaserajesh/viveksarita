@@ -44,3 +44,5 @@ EN (ours): Again Narada asked: Blessed one, what is the rule for this? He said t
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 19, page image read twice independently on 2026-12-27 (leaf n44; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 546, page image read twice independently on 2026-12-27: differs in words: it lacks वृषलीगमनात् पूतो भवति after स्वर्णस्तेयात् पूतो भवति.
+
+**Do not use in groups:** private counsel only, and only the words "There is no rule for this". The rest says that repeating the names carries one over "the killing of a Brahmin", "the killing of a hero" and theft: to someone who did or suffered such a wrong it can sound as if a chant wipes the deed out. It counts "going to a low-caste woman" as a sin, which ranks people by caste and speaks of women in the terms of its age. It says that one who gave up all duties is made clean at once, which settles nothing owed to a family or for a debt.

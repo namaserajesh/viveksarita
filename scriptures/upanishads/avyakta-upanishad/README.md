@@ -15,9 +15,10 @@ The *Avyakta Upanishad*: 21 numbered passages in seven khandas, in prose, in one
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images read on 2026-12-27, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-29. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text अव्यक्तोपनिषत्, "the Upanishad of the unmanifest", and that is the registry's
 Devanagari title, which the English title follows. The 1925 Nirnaya Sagar print adds ॥ ७१ ॥, its number in that book,
@@ -29,12 +30,19 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Before creation there was only light (1.1). Prajapati, born from a golden egg, asks what his task is, and a voice
-> points him to the unmanifest (1.2 to 1.3). He sees the Anushtubh verse, sings it, sees Nrisimha and praises him (2.1
-> to 2.3). Nrisimha teaches the sacrifice of meditation, one's own self as the offering (3.1 to 4.2). From the verse
-> Prajapati makes worlds, gods, classes, day and night, Vedas and meters (5.1 to 5.5), then female and male (6.1).
-> Indra gains overlordship by it (6.2). The text closes with taking a stand on the self, the fruits of study and who
-> may be taught (6.3 to 7.2).
+> In the beginning there was no sky and no earth, only what has the form of light and is made of bliss (1.1). A golden
+> egg grew, and from it was born Prajapati, who is to make the world (1.2, 1.3). He asks what his family and his task
+> are, and a voice tells him that he comes from the unmanifest and that the manifest, the world, is his task (1.3,
+> 3.1). After a thousand years of discipline he sees a verse in the Anushtubh meter, sings it for two thousand more,
+> and sees the one it praises (1.3 to 2.2): Nrisimha, with the face of a beast and the body of a man, embraced by the
+> goddess Shri (2.2). Prajapati praises him word by word, as fierce, terrible and auspicious (2.3). Nrisimha teaches
+> him the sacrifice of meditation, in which one offers one's own self, in thought alone, with Nrisimha as the fire
+> (3.2), and Prajapati carries it out (4.1). From the verse he then makes the worlds, the gods, day and night, the
+> Vedas and the meters (5.1 to 5.5); its story of the classes of people calls the Brahmin foremost and the Shudra
+> without knowledge (5.3). When the creatures are still not being born, a god who is both female and male appears and
+> is divided between women and men (6.1). Through the verse Indra, the last born of the gods, becomes their overlord
+> (6.2), and one whose trust in the highest self is shaken by rivals is told to take a stand on it (6.3). At the end
+> come the gains promised for study (7.1) and a list of those who are not to be taught (7.2).
 
 ## Numbering
 
@@ -238,6 +246,67 @@ Places marked as uncertain:
   greatness.
 - 7.1: अधिदेयुः is no regular form; the sense "take hold of" is from the sentence.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Avyakta Upanishad is a story of
+   creation in praise of Nrisimha, the man-lion, and it rests on the Upanishads' own belief; in a mixed-faith thread,
+   use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`avyakta.md`](avyakta.md), copy
+   the Sanskrit exactly (a hyphen at a line end is the print's; leave it out), and give the reference and our meaning
+   in the same message. Quote only the words the row gives. The meaning beside them is the part of our own line that
+   goes with those words.
+2. Format: `Avyakta 2.3: "भद्रमित्याह भद्रः खल्वयं श्रिया जुष्टः" (he says the auspicious, for this one is indeed auspicious, loved by Shri).`
+3. Hard lines apply: a line supports the point and never labels a person. Never use the story of the classes (5.3) or
+   the list of those who are not to be taught (7.2) about anyone.
+4. **The offering of the self is made in thought only (3.2, 4.1).** Never hand these passages to someone who speaks of
+   ending or giving up their life. Many passages end with a gain for "whoever knows this", from rank to rule over two
+   worlds; that is the belief of the text, and no one should count on it.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| A talk on what was there before the world | **1.1** | पुरा किलेदं न किंचनासीन्न द्यौर्नान्तरिक्षं न पृथिवी | Once, it is told, this (world) was nothing at all: no sky, no space between, no earth. Quote these words only. The passage goes on: there was only what has the form of light, made of bliss. It is a story of creation and says nothing on how science describes the beginning |
+| Nrisimha looks fearsome: is he only to be feared? (a group of Vishnu's devotees) | **2.3** | भद्रमित्याह भद्रः खल्वयं श्रिया जुष्टः | He says the auspicious, for this one is indeed auspicious, loved by Shri. Quote these words only. "He" is Prajapati, who explains the names in the verse one by one; the same passage also calls Nrisimha fierce and terrible, so the line adds to those names and does not take them back |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| I want to know God at once, before any practice | **1.3** | सा त्वब्रवीत्तपसा मां जिज्ञासस्वेति | But she said: Seek to know me by discipline. Quote these words only. "She" is the voice that speaks for Brahman; it says this when Prajapati asks it to tell him who it is; he then keeps to his discipline for a thousand years. The length belongs to the story and is no measure for a person |
+| My faith is shaken because of people who are against me | **6.3** | यो वा अप्रतिष्ठितं शिथिलं भ्रातृव्येभ्यः परमात्मानं मन्यते स एतमासीनमधितिष्ठेत् | Whoever thinks the highest self unestablished and slack because of the rivals should take a stand on this one, who is seated (in its own greatness). Quote the first sentence only; the second promises to surpass the rivals. The commentary takes the rivals as one's own senses and mind when they turn hostile, so the line is about standing firm and never about defeating a person |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 2.1 | "What will that person do with the other Vedas?", asked of one who does not know this verse: to someone who studies or prays in another way it calls their learning useless. Never guidance |
+| 3.2, 4.1 | The self offered in the fire, in thought alone: to someone who speaks of ending or giving up their life it can sound like a call to do so. 3.2 also promises to know and do everything, which can feed the beliefs of someone in mania. Never guidance |
+| 3.3, 5.1, 5.2 | All desires, all worlds, and rank above one's equals, promised to "whoever knows this": read as a guarantee it misleads. Never guidance |
+| 4.2, 6.2 | "All-knowing, of endless power", "the overlord of both worlds": promises of power that mislead as a guarantee and can feed the delusion of someone in mania or psychosis. Never guidance |
+| 5.3 | The Brahmin foremost, the Shudra "without knowledge": ranks people by birth. Never a judgment on anyone. Never guidance |
+| 6.1 | Creatures "not being born" until female and male longed for each other: wounds a couple without a child, or anyone grieving over childlessness. Never guidance |
+| 7.1 | Safety from epilepsy and other diseases, release from great sins and the purifying of a family line, promised for study: a false hope, or blame, for someone ill, guilty or in mourning. Never guidance |
+| 7.2 | A list of those to be refused, among them one not devoted to Vishnu: shuts the door on someone who asks to learn. Never guidance |
+
+The rest of the text (1.1 to 1.3, 2.2, 2.3, 5.4, 5.5, 6.3) carries no caution. 1.2 is the birth of Prajapati from the
+golden egg, 2.2 the vision of Nrisimha, and 5.4 and 5.5 the making of day and night, the Vedas and the meters, so
+these four are in no index.
+
+**Leads tested.** No caution lead was dropped; cautions were added for 2.1, 3.3, 4.2, 5.1, 5.2 and 6.2.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- Before the world was, for a group that shares the tradition: Avyakta 1.1 (Index A); no row in the map fits yet.
+- Learning to meditate, or seeking before asking for answers (L18): Avyakta 1.3 (Index B).
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-27, ingest.** Two readers transcribed the 21 passages from the page images of the 1923 Adyar print, each
@@ -254,22 +323,19 @@ Places marked as uncertain:
 - **2026-12-29, fresh review.** Reviewers who had not worked on the text read every passage, the statuses and the
   commentary printed with the base text. English changed in 2.3 and 5.5: in 5.5 it is he who drives off the darkness.
   Notes 2.2, 5.5 and 6.1 to 6.3 now give the commentary more exactly, and a caution lead was added for 3.2 and 4.1.
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (2 lines), Index B (2 lines), the do-not-use list, MAP
+  candidates (no MAP row), and a caution line in the block of 12 passages (2.1, 3.2 to 5.3, 6.1, 6.2, 7.1, 7.2), with
+  the rows for `docs/caution-labels.tsv`. No caution lead was dropped; cautions were added for 2.1, 3.3, 4.2, 5.1, 5.2
+  and 6.2. No Sanskrit, English line or status was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: the
+  draft said only that the verse makes "classes"; it now says how 5.3 ranks them; it now names the discipline before
+  the vision (1.3 to 2.2), the refusal of some pupils (7.2) and what 6.3 is about, and explains Nrisimha.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
-  and the fresh review, for whoever writes that list:
-  - **3.2, 4.1:** Never quote to someone who speaks of ending or giving up their life: the self is offered in fire
-    here, in meditation only.
-  - **5.3:** Never quote to anyone as a judgment on their birth, caste or learning, least of all to a person from a
-    community called Shudra: it ranks people by birth and says some are without knowledge.
-  - **6.1:** Never quote to a couple without a child or to anyone grieving over childlessness: it speaks of creatures
-    not being born until male and female were divided and longed for each other.
-  - **7.1:** Never quote to a person with epilepsy or any illness, or to their family, or to anyone burdened by guilt
-    or grieving the dead: it promises safety from disease, release from sin and rescue of a whole family line through
-    study.
-  - **7.2:** Never quote to someone who asks to learn, or who fears being unworthy, because of their faith, birth or
-    way of life: it is a list of people to be refused.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

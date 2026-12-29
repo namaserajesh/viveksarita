@@ -34,6 +34,8 @@ EN (ours): To this the Brahmin (Brahma) said: Krishna indeed is the highest deit
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 42, page image read twice independently on 2026-12-27 (leaf n67; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 514, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** says that death is afraid of Govinda: said to someone dying, gravely ill or bereaved it can sound like a promise that devotion keeps death away, or as if the one who died had too little of it. Readable, never guidance.
+
 ## 1.4
 
 तदु होचुः—कः कृष्णः । गोविन्दश्च कोऽसाविति । गोपी-  
@@ -54,6 +56,8 @@ EN (ours): The Brahmin (Brahma) said to them: The one who draws away sin; the on
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 43, page image read twice independently on 2026-12-27 (leaf n68; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 514, page image read twice independently on 2026-12-27: differs in words, reading गोभूमिवेदवेदितो for गोभूमिवेदविदितो; गोपीजनविद्याकलापप्रेरकः for गोपीजनविद्याकलापीप्रेरकः.
+
+**Do not use in groups:** says that Krishna draws away sin and that whoever meditates on him becomes deathless: said to someone dying it reads as a promise that they will not die, and said to someone who did or suffered a wrong it can sound as if his name had settled it. Readable, never guidance.
 
 ## 1.6
 
@@ -127,6 +131,8 @@ EN (ours): Murmuring the five-part (mantra), which has five limbs, heaven, earth
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 45, page image read twice independently on 2026-12-27 (leaf n70; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 514 and 515, page image read twice independently on 2026-12-27: differs in words: it reads द्यावाभूमी सूंर्याचन्द्रमसौ for द्यावाभूमिसूर्याचन्द्रमसाग्निः; it has ब्रह्म संपद्यते once for the twice printed here.
 
+**Do not use in groups:** promises the highest goal to one who repeats this mantra: said to someone dying, gravely ill or bereaved it reads as a guarantee about what follows death, and it is never a reason to give up treatment, work or family. Readable, never guidance.
+
 ## 1.13
 
 तदेष श्लोकः—क्लीमित्येतदादावादाय कृष्णाय गोविन्दाय  
@@ -137,6 +143,8 @@ EN (ours): On this there is this verse: Taking klim at the beginning, (then) Kri
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 45, page image read twice independently on 2026-12-27 (leaf n70; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 514 and 515, page image read twice independently on 2026-12-27: differs in words, reading बृहन्मानव्यासकृदुच्चरेत् for बृहन् भानव्यासकृदुच्चरेत्.
+
+**Do not use in groups:** "there can be no other goal", with a quick reward for whoever utters the mantra again and again: said to someone of another faith or another way of worship it shuts their path out, and said to someone dying or in despair it can sound like a quick way out. Readable, never guidance.
 
 ## 1.14
 
@@ -193,6 +201,8 @@ EN (ours): He said to them: As for his seat, (let there be) a golden lotus of ei
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed pp. 47 and 48, page image read twice independently on 2026-12-27 (leaves n72 and n73; see README.md), the two reads agreeing on every letter. The print has यथावद्व्यालिख्या, a slip of type; यथावद्व्यालिख्य is stored, with the short ending that two manuscripts in the footnote and the witness have. Witness: the 1925 Nirnaya Sagar print, printed p. 515, page image read twice independently on 2026-12-27: differs in words, reading तदन्तराधिकानलास्त्रयुगं for तदन्तराळिकानलास्रयुगं; सब्रह्मा ब्राह्मणमादाय for सब्रह्माणमादाय; यथावदालिख्य for यथावद्व्यालिख्य; रुक्मिण्यादिस्वशक्तिं नन्दादि for रुक्मिण्यादिस्वशक्तीन्द्रादि; पार्थादिनिध्यादिवीतं for पार्थादिनिध्यावीतं.
 
+**Do not use in groups:** promises that "everything comes to be" for one who worships with this diagram: said to someone in need of money, health or another person's love it holds out a gain from a rite, and it can be used to sell one. Readable, never guidance.
+
 ## 1.19
 
 तदिह श्लोका भवन्ति—  
@@ -204,6 +214,8 @@ EN (ours): On this there are these verses: Krishna is one, the one who rules, go
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 48, page image read twice independently on 2026-12-27 (leaf n73; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 515, page image read twice independently on 2026-12-27: differs in words, reading पीठं for पीठगं.
 
+**Do not use in groups:** keeps lasting accomplishment for those who serve Krishna on this seat, "and no one else": said to someone of another faith or another way of worship it shuts them out. Readable, never guidance.
+
 ## 1.20
 
 नित्यो नित्यानां चेतनश्चेतनानामेको बहूनां यो विदधाति कामान् ।  
@@ -213,6 +225,8 @@ EN (ours): The eternal among eternals, the conscious among the conscious, the on
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 48, page image read twice independently on 2026-12-27 (leaf n73; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 515, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** keeps lasting happiness for those who serve Krishna on this seat, "and no one else": said to someone of another faith or another way of worship it shuts them out, and said to someone in grief it can sound as if they lacked devotion. Readable, never guidance.
 
 ## 1.21
 
@@ -243,6 +257,8 @@ EN (ours): Those who murmur the five-part mantra of Govinda with the syllable Om
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 48, page image read twice independently on 2026-12-27 (leaf n73; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 515, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** promises that Krishna will show his own form to those who murmur the mantra: said to someone who prays and sees nothing it can sound as if their devotion had failed, and said to someone who sees or hears what others do not it can feed a delusion. Readable, never guidance.
 
 ## 1.24
 
@@ -401,6 +417,8 @@ EN (ours): To the destroyer of the line of Kamsa, the slayer of Keshin and Chanu
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 56, page image read twice independently on 2026-12-27 (leaf n81; see README.md), the two reads agreeing on every letter. The print has पार्थंसारथये, a slip of type; पार्थसारथये is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 516, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** praises Krishna as "the destroyer of the line of Kamsa", a whole family line, and as the slayer of two enemies: aimed at a person, a family or an opponent it reads as a threat. Readable, never guidance.
+
 ## 1.39
 
 वेणुनादविनोदाय गोपालायाहिमर्दिने ।  
@@ -431,6 +449,8 @@ EN (ours): Homage to the destroyer of sin and the holder up of Govardhana, the e
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 56, page image read twice independently on 2026-12-27 (leaf n81; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 516, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** praises Krishna as the destroyer of sin and as the one who ended the lives of Putana and Trinavarta: aimed at an opponent, above all at a woman called by Putana's name, it reads as a threat and an insult, and said to someone who did or suffered a wrong it can sound as if praise wiped the act away. Readable, never guidance.
+
 ## 1.42
 
 निष्कलाय विमोहाय शुद्धायाशुद्धवैरिणे ।  
@@ -441,6 +461,8 @@ EN (ours): the one without parts, free of delusion, pure, the enemy of what is i
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 56, page image read twice independently on 2026-12-27 (leaf n81; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 516, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** calls Krishna "the enemy of what is impure": said to someone who has been called impure for their birth, body, illness or monthly cycle it wounds, though the verse names no person. Readable, never guidance.
+
 ## 1.43
 
 प्रसीद परमानन्द प्रसीद परमेश्वर ।  
@@ -450,6 +472,8 @@ EN (ours): Be gracious, highest bliss. Be gracious, highest Lord. The serpent th
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 56, page image read twice independently on 2026-12-27 (leaf n81; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 516, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** private counsel only: aimed at someone who is gravely ill, in deep distress or bitten by a snake, a prayer to be lifted out can sound as if it took the place of a doctor, though the serpent here is an image for pain of mind and sickness of body.
 
 ## 1.44
 
@@ -481,6 +505,8 @@ EN (ours): Now, as I honor him in this way with praises, so you, murmuring the f
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 57, page image read twice independently on 2026-12-27 (leaf n82; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 516, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** promises the highest goal to one who repeats this mantra: said to someone dying, gravely ill or bereaved it reads as a guarantee about what follows death, and it is never a reason to give up treatment, work or family. Readable, never guidance.
+
 ## 1.47
 
 अमुं पञ्चपदं मनुमावर्तयेद्यः  
@@ -490,6 +516,8 @@ EN (ours): Whoever repeats this five-part mantra goes without effort to that pla
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 57, page image read twice independently on 2026-12-27 (leaf n82; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 516, page image read twice independently on 2026-12-27: differs in words, reading मनुमार्तयेयेद्यः for मनुमावर्तयेद्यः.
+
+**Do not use in groups:** promises the highest goal to one who repeats this mantra: said to someone dying, gravely ill or bereaved it reads as a guarantee about what follows death, and it is never a reason to give up treatment, work or family. Readable, never guidance.
 
 ## 1.48
 
@@ -510,3 +538,5 @@ EN (ours): Therefore Krishna alone is the highest God. One should meditate on hi
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 57, page image read twice independently on 2026-12-27 (leaf n82; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 516, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** "Krishna alone is the highest God", said to devotees at the close of a teaching: said to someone of another faith, or to one who prays to another god, it puts their worship down. Readable, never guidance.

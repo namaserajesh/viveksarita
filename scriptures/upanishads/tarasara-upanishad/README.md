@@ -12,9 +12,10 @@ in one file, [`tarasara.md`](tarasara.md):
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images read on 2026-12-27, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-29. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text तारसारोपनिषत्, "the essence of the taraka", the mantra that carries across, and
 that is the registry's Devanagari title, which the English title follows. The 1925 Nirnaya Sagar print adds ॥ ९४ ॥,
@@ -26,12 +27,18 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Brihaspati and Yajnavalkya speak of Avimukta as the true Kurukshetra, where Rudra explains the taraka Brahman as the
-> breaths depart (1.1 to 1.3). Asked what carries across, Yajnavalkya teaches the eight-syllabled mantra of Narayana
-> and what each syllable is (1.4 to 1.6). Om alone is its subtle form, also of eight parts (2.1), and the parts are
-> Jambavan, the leader of the monkeys, Hanuman, Shatrughna, Bharata, Lakshmana, Sita and Rama (2.2 to 2.7). Eight
-> mantras of homage follow, the last saying: I am Rama (3.1 to 3.9). The text ends with the fruits of study and the
-> highest place of Vishnu (3.10 to 3.13).
+> Brihaspati tells Yajnavalkya that Avimukta, "the place never left", is the true Kurukshetra, the field where the
+> gods sacrifice and the seat of Brahman for all beings (1.1). There, when a creature's breaths are departing, Rudra
+> explains the taraka, the Brahman that carries across, and by it that creature becomes deathless and is liberated
+> (1.2). Bharadvaja asks what the taraka is, and Yajnavalkya answers with the mantra of eight syllables, Om namo
+> narayanaya, "Om, homage to Narayana", and says what each syllable is, from Brahma to the highest self (1.4, 1.5). Om
+> by itself is the subtle form of the same mantra, and it too has eight parts (2.1). In the verses that follow, the
+> parts are the companions of Rama and Rama himself: Jambavan, the leader of the monkeys, Hanuman, Shatrughna,
+> Bharata, Lakshmana and Sita, with Rama as the highest self (2.2 to 2.5). Asked which mantras please the highest
+> self, Yajnavalkya gives eight, one for each, all of them homage to Narayana; the last says: I am Rama (3.1 to 3.9).
+> Their study is said to make one pure and to purify ten before and ten after in the family, and whoever knows them
+> reaches the place of Narayana (3.10). Two verses on the highest place of Vishnu, which the wise always see, stand
+> near the end (3.11, 3.12).
 
 ## Numbering
 
@@ -187,6 +194,64 @@ Places marked as uncertain:
 - 2.2: हरिनायक as the leader of the monkeys, Sugriva, is our reading from the other names; the commentary is silent.
 - 2.6: भव्यम् and भविष्यत् both look to the future; taken as "what is" and "what will be".
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Tarasara Upanishad teaches the
+   mantra of Narayana and worships Rama and his companions as the parts of Om, and it rests on the Upanishads' own
+   belief; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`tarasara.md`](tarasara.md),
+   copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it out), and give the reference and our
+   meaning in the same message. Quote only the words the row gives. The meaning beside them is the part of our own
+   line that goes with those words.
+2. Format: `Tarasara 2.5: "तत्परः परमात्मा च श्रीरामः पुरुषोत्तमः" (and what is beyond that is the highest self, the revered Rama, Purushottama).`
+3. Hard lines apply: a line supports the point and never labels a person. विप्र in 3.12 is "the inspired"; the word
+   later means a Brahmin, so never bring 3.12 into a talk of caste.
+4. **The text speaks of the moment of death (1.2) and says "I am Rama" (3.9).** Never hand the first to someone dying
+   or bereaved, nor the second to someone in mania or psychosis or who believes they are God. In 3.9 the words stand
+   inside a homage to Narayana as the highest self.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Devotees of Shiva and devotees of Rama in one group, or a talk on Hanuman | **2.3** | मकाराक्षरसंभूतः शिवस्तु हनुमान् स्मृतः | And Shiva, arisen from the letter m, is remembered as Hanuman. Quote these words only. The letter m is the third letter of Om (2.1); 3.4 says the same, "Hanuman, whose own nature is Shiva" |
+| Rama honored as the highest self, among his devotees | **2.5** | तत्परः परमात्मा च श्रीरामः पुरुषोत्तमः | And what is beyond that is the highest self, the revered Rama, Purushottama. Quote the second half. "That" is the seventh part of Om, which the first half names as Sita. Purushottama means the highest person |
+| Sita honored in her own right, among devotees of Sita and Rama | **3.8** | भगवती सीता चित्स्वरूपा | the blessed lady Sita, whose own nature is consciousness. Quote these words only. They stand in one of the eight mantras of homage; the mantra calls the highest self Narayana by her name too |
+| Closing a reading or a prayer among devotees of Vishnu | **3.11** | तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः | The wise always see that highest place of Vishnu. Quote these words; the verse ends "like an eye stretched out in the sky". The text itself closes with it. It is a verse of the Rigveda (1.22.20) |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| I pray with Om alone and wonder whether I need the longer mantra | **2.1** | एतदेव सूक्ष्माष्टाक्षरं भवति | This itself is the subtle eight-syllabled (mantra). Quote these words only. "This" is Om, which the passage says should be meditated on; the longer mantra is Om namo narayanaya (1.5) |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 1.2 | Rudra gives the liberating teaching in one place, as the breaths depart: to someone dying or bereaved it ties release to a place and a moment that they may not have. Never guidance |
+| 1.5 | "Becomes deathless", said of one who knows the mantra: to someone dying or to their family it can sound like a promise of not dying. Never guidance |
+| 3.9 | "I am Rama", within a homage to Narayana: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Never guidance |
+| 3.10 | Study said to purify the one who studies, and ten generations before and after: to someone burdened by guilt or mourning their dead it can sound as if a recitation wipes the deed out, or as if the dead depend on it. Never guidance |
+
+The rest of the text (1.1, 1.3, 1.4, 1.6, 2.1 to 2.7, 3.1 to 3.8, 3.11 to 3.13) carries no caution. 1.1, 1.3, 1.4 and
+3.1 are the frame of the talk, 1.6, 2.7 and 3.13 name its three parts, 2.2, 2.4 and 3.2 to 3.7 name the companions of
+Rama, 2.6 says that all that has been, is and will be is Om, and 3.12 goes with 3.11; they are in no index.
+
+**Leads tested.** No caution lead was dropped.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- Different names for the one worshiped, for a group that shares the tradition: Tarasara 2.3 (Index A); no row in the
+  map fits yet.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-27, ingest.** Two readers transcribed the 26 passages from the page images of the 1923 Adyar print, each
@@ -201,19 +266,18 @@ Places marked as uncertain:
   commentary printed with the base text. English changed in 1.1, 2.4, 3.2 to 3.9 and 3.10. In 1.1 both sentences are
   given to Brihaspati, with whom Yajnavalkya agrees in 1.3; in 3.2 to 3.9 "the blessed one" is joined with Jambavan
   and the others, as in Atharvashiras 6. Caution leads were added for 1.5 and 3.9.
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (4 lines), Index B (1 line), the do-not-use list, MAP
+  candidates (no MAP row), and a caution line in the block of 4 passages (1.2, 1.5, 3.9, 3.10), with the rows for
+  `docs/caution-labels.tsv`. No caution lead was dropped. No Sanskrit, English line or status was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: the
+  draft did not explain Avimukta, Kurukshetra or the taraka; it said that the eight parts are the eight names from
+  Jambavan to Rama without saying that these are Rama and his companions; it left out what study is said to do (3.10).
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
-  and the fresh review, for whoever writes that list:
-  - **1.2:** Never quote to a dying person, to their family or to the bereaved: it speaks of the breath departing and
-    ties release to one place and one teaching at the moment of death.
-  - **1.5:** Never quote to a dying person or to their family as a promise of not dying: "deathless" means release
-    from birth and death.
-  - **3.9:** Never quote to someone in a mental health crisis who believes they are a god: the mantra says, I am Rama,
-    and that can feed the belief.
-  - **3.10:** Never quote to anyone burdened by guilt or grieving their dead: it promises purity, and the purifying of
-    ten generations before and after, through study of a mantra.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

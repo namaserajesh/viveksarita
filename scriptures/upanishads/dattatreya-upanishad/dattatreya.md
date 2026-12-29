@@ -15,6 +15,8 @@ EN (ours): Om. In Satyakshetra Brahma (asked) Narayana, who is the great empire:
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 159, page image read twice independently on 2026-12-27 (leaf n184; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 541 and 542, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** "I am Datta" is to be said always, as a devotee's practice: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 1.2
 
 दमिति हंसः । दामिति दीर्घम् । तद्बीजं नाम बीजस्थम् ।  
@@ -40,6 +42,8 @@ EN (ours): I will explain the six-syllabled (mantra). Om is the first. Shrim is 
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 161, page image read twice independently on 2026-12-27 (leaf n186; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints षट्क[ष्ठ]म्. Witness: the 1925 Nirnaya Sagar print, printed pp. 541 and 542, page image read twice independently on 2026-12-27: differs in words: it lacks प्रथमम् । श्रीमिति between ओमिति and द्वितीयम्; it lacks सर्वसंपद्वृद्धिकरी भवति before योगानुभवो.
+
+**Do not use in groups:** promises that the mantra "makes all prosperity grow": to someone in debt or money trouble, or to a gambler, it raises a false hope. Readable, never guidance.
 
 ## 1.4
 
@@ -87,6 +91,8 @@ EN (ours): I will explain the sixteen-syllabled (mantra). (To an unfit person) b
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed pp. 162 and 163, page image read twice independently on 2026-12-27 (leaves n187 and n188; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 541 and 542, page image read twice independently on 2026-12-27: differs in words, reading षोडशाक्षरमन्त्रे for षोडशाक्षरमन्त्रो.
 
+**Do not use in groups:** says that breath, eyes and ears may be given and "one may cut off sixteen heads" sooner than give this mantra away, an extreme way to say that it is to be guarded: to anyone suicidal, violent or under the hold of a teacher or a group it can sound like a command. No one may act on it. Readable, never guidance.
+
 ## 1.7
 
 अनुष्टुप्छन्दो व्याख्यास्ये । सर्वत्र संबुद्धिरिमानीत्युच्यन्ते—  
@@ -102,6 +108,8 @@ EN (ours): I will explain the Anushtubh meter. Throughout, these (words) are sai
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed pp. 163 and 164, page image read twice independently on 2026-12-27 (leaves n188 and n189; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 541 and 542, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** says that "the faults of a birth without Brahman are wiped out", which can be read as calling a birth outside the Brahmin class a fault, and calls on the deity as "mad one": it wounds someone hurt by talk of caste, or living with a mental illness. Readable, never guidance.
 
 ## 2.1
 
@@ -126,6 +134,8 @@ EN (ours): One should say om. Om, homage to the blessed Dattatreya, who is conte
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed pp. 164 and 165, page image read twice independently on 2026-12-27 (leaves n189 and n190; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed pp. 542 and 543, page image read twice independently on 2026-12-27: differs in words, reading श्रीभिति for श्रीमिति; तोषयतोषयेति for तोषय तोषय.
 
+**Do not use in groups:** has calls of ritual magic to control, make hostile, drive away and kill others ("Kill, kill"), and asks for the end of disease and poverty: to someone angry with, afraid of or fixed on another person it can feed harm, and to someone ill or poor it raises a false hope. It is no way to treat a person, and no cure. Readable, never guidance.
+
 ## 3.1
 
 य एवं वेद । अनुष्टुप् छन्दः । सदाशिव ऋषिः । दत्तात्रेयो  
@@ -144,3 +154,5 @@ EN (ours): (So it is) for whoever knows this. The meter is Anushtubh. The seer i
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed pp. 165 and 166, page image read twice independently on 2026-12-27 (leaves n190 and n191; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 543, page image read twice independently on 2026-12-27: differs in words, reading गायत्र्या for गायत्र्याः; जप्तं भवति for जप्तो भवति; भक्ष्याभक्ष्यपापैर्मुक्तो for अभक्ष्यभक्ष्यपापैर्मुक्तो.
+
+**Do not use in groups:** says that daily study frees a person "from the killing of a Brahmin and other sins" and "from all sins without remainder": to someone who did or suffered such a wrong it can sound as if a recitation wipes the deed out, and it replaces neither justice nor making amends. Singling out the killing of a Brahmin ranks lives by caste. Readable, never guidance.

@@ -6,9 +6,10 @@ The *Garuda Upanishad*: 25 numbered passages, prose mantras with nine verses in 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images read on 2026-12-27, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-29. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text गरुडोपनिषत्, and that is the registry's Devanagari title, which the English title
 follows. The 1925 Nirnaya Sagar print closes the text इति श्रीगारुडोपनिषत्समाप्ता; its heading gives the number ॥ १०३
@@ -20,12 +21,17 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> The text hands down a mantra knowledge against poison, taught by Brahma and passed on to Bharadvaja's students (1).
-> It gives the seer, meter and use, and the placing on the hands (2 to 4), then a meditation on Garuda, whose
-> ornaments are the great serpents (5). Mantras call on him to destroy poison (6 to 8, 10), and he is praised as a
-> bird made of the Veda (11). One spell (9, 12) is then repeated against each great serpent in turn (13 to 22), and
-> against spiders, scorpions and other creatures (23 to 24). It closes with the powers promised to one who recites,
-> hears or teaches it (25).
+> The text hands down a knowledge named after Garuda, the bird that carries Vishnu; it came from Brahma through a line
+> of teachers to Bharadvaja, who gave it to students who wished to live (1). It is to be murmured to please Garuda and
+> to destroy all poison (2). First its words of homage are placed on the fingers and hands, and the directions are
+> bound (3, 4). In the meditation that follows, Garuda wears the great serpents as bracelet, thread, girdle and
+> earrings; he is golden to the knees, white as snow to the hips and red as saffron to the neck (5). Mantras call on
+> him to destroy, to remove and to cut the poison (6 to 8, 10), and one passage praises him as a bird made of the
+> Veda, with chants for wings and the meters for limbs (11). A spell declares that the poison is already slain, by
+> Brahman and by Indra's thunderbolt (9, 12); it is said again against each of ten great serpents (13 to 22), against
+> spiders and scorpions (23), and against a long list of creatures, wounds and spirits (24). Snakes, the text
+> promises, never harm one who recites or hears it on the day of the new moon (25). A bite or a poisoning needs a
+> doctor at once; a mantra is no treatment.
 
 ## Numbering
 
@@ -200,6 +206,56 @@ Places marked as uncertain:
 - 25: काष्ठे न is stored for the print's काष्ठान्, with the 1925 print (see the note). Who lets the snakes loose is
   not said.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Garuda Upanishad is a rite
+   against poison, addressed to Garuda, the bird that carries Vishnu, and it rests on the Upanishads' own belief; in a
+   mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group (Index B is empty); open [`garuda.md`](garuda.md), copy the Sanskrit exactly
+   (a hyphen at a line end is the print's; leave it out), and give the reference and our meaning in the same message.
+   Quote only the words the row gives. The meaning beside them is the part of our own line that goes with those words.
+2. Format: `Garuda 11: "सुपर्णोऽसि गरुत्मान् त्रिवृत्ते शिरो गायत्रं चक्षुः" (you are the fair-winged bird, the winged one. The Trivrit (hymn) is your head, the Gayatra (chant) is the eye).`
+3. Hard lines apply: a line supports the point and never labels a person. Never call anyone a serpent or a poison with
+   these words.
+4. **A bite, a sting or a poisoning is an emergency: go to a doctor or a hospital at once.** Nothing in this text is a
+   treatment, and nothing in it makes snakes safe to be near. It may be read as belief and prayer; never offer it to
+   someone who is hurt, and never let it delay help.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Garuda praised as a bird made of the Veda, among devotees of Vishnu | **11** | सुपर्णोऽसि गरुत्मान् त्रिवृत्ते शिरो गायत्रं चक्षुः | You are the fair-winged bird, the winged one. The Trivrit (hymn) is your head, the Gayatra (chant) is the eye. Quote these words only. The words belong to the Yajurveda, and they name no poison. Leave out the end, "go to the sky, fly to heaven", near anyone who is dying or in mourning |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+This index is empty. The text is a rite against poison, and its passages are mantras, a picture for meditation and a
+promise of safety from snakes. It gives no counsel for a decision of one's own, and to offer one of its lines as help
+would be unsafe.
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 1, 2, 5 to 10, 12 to 23 | A rite and spells against poison: to anyone bitten, stung or poisoned, or caring for such a person, they can take the place of the treatment that is needed at once. A mantra is no treatment; go to a doctor or a hospital. Never guidance |
+| 24 | The same, and also wounds, boils, sores and spirits: they need a doctor too, and to someone who believes that spirits are after them the list can feed the fear. Never guidance |
+| 25 | Safety from snakes for life, and poison removed with a blade of grass, the eye or the mind: a false safety near snakes, and no treatment for a bite. Never guidance |
+
+The rest of the text (3, 4, 11) carries no caution. 3 places the names of Garuda on the fingers and hands and 4 binds
+the directions; neither names poison, and both only open the rite, so they are in no index. Rule 4 covers the whole
+text.
+
+**Leads tested.** No caution lead was dropped.
+
+**MAP candidates.** None. The one line in Index A praises Garuda and fits no situation in the map.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-27, ingest.** Two readers transcribed the 25 passages from the page images of the 1923 Adyar print, each
@@ -217,21 +273,19 @@ Places marked as uncertain:
   commentary printed with the base text. English changed in 25. There काष्ठान्, kept at first, is now counted as a
   slip of type and corrected to काष्ठे न with the witness. The notes on 9 and 25 were completed and a caution lead was
   added for 24.
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (1 line), Index B (empty, with the reason), the
+  do-not-use list, MAP candidates (no MAP row), and a caution line in the block of 22 passages (1, 2, 5 to 10, 12 to
+  25), with the rows for `docs/caution-labels.tsv`. No caution lead was dropped. No Sanskrit, English line or status
+  was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: the
+  draft said "spiders, scorpions and other creatures" for 23 and 24, where 24 also names wounds and spirits; it now
+  tells who Garuda is, what the spell says (9, 12) and the promise about snakes in the words of 25.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
-  and the fresh review, for whoever writes that list:
-  - **1 and 2:** Never quote to anyone bitten, stung or poisoned, or to those caring for such a person: a mantra is no
-    treatment, and they need a doctor or a hospital at once.
-  - **5 to 10:** Never quote to anyone bitten, stung or poisoned, or to those caring for such a person: a mantra is no
-    treatment, and they need a doctor or a hospital at once.
-  - **12 to 24:** Never quote to anyone bitten, stung or poisoned, or to those caring for such a person: a mantra is
-    no treatment, and they need a doctor or a hospital at once.
-  - **24:** Also never quote to anyone with a wound, a boil or a sore, who needs treatment, or to someone who believes
-    that spirits are after them: it names wounds, sores and many kinds of spirits as poisons that a spell destroys.
-  - **25:** Never quote to anyone bitten, stung or poisoned, or to those caring for such a person: a mantra is no
-    treatment, and they need a doctor or a hospital at once. Never quote to anyone near snakes as a promise of safety.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

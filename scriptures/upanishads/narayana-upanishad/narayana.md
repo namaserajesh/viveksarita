@@ -46,6 +46,8 @@ EN (ours): One should say Om first, namah after it, narayanaya after that. Om is
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 170, page image read twice independently on 2026-12-27 (leaf n195; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print has नारायणास्याष्टाक्षरं, a slip of type; नारायणस्याष्टाक्षरं is stored, with the witness and the commentary. Witness: the 1925 Nirnaya Sagar print, printed p. 136, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** private counsel only, and only for the words of the mantra and their order: the passage promises "the full span of life", "increase of wealth" and deathlessness to one who studies it, and to someone ill, dying, bereaved or in money trouble that raises a false hope.
+
 ## 4
 
 प्रत्यगानन्दं ब्रह्म पुरुषं प्रणवस्वरूपम् । अकार उकारो मकार  
@@ -60,6 +62,8 @@ EN (ours): The inner bliss, Brahman, the person, whose own form is the pranava: 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 171, page image read twice independently on 2026-12-27 (leaf n196; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 136, page image read twice independently on 2026-12-27: differs in words: it reads ता अनेकधा समभवत् for तानेकधा समभवत्; it reads वैकुण्ठभुवनं for वैकुण्ठभवनं; it reads तस्मात्तडिदाभमात्रम् for तस्मात्तटिदाभमात्रम्; it adds ब्रह्मण्यः पुण्डरीकाक्षो ब्रह्मण्यो विष्णुरच्युत after मधुसूदनः.
 
+**Do not use in groups:** says that one who meditates on the mantra "will go to the dwelling of Vaikuntha": to someone dying or bereaved it reads as a promise about where a person goes after death. It also calls the Lord "devoted to Brahmins", which wounds someone shut out or ranked lower because of caste. Readable, never guidance.
+
 ## 5
 
 प्रातरधीयानो रात्रिकृतं पापं नाशयति । सायमधीयानो  
@@ -72,3 +76,5 @@ EN (ours): One who studies (this) in the morning destroys the sin done at night.
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 173, page image read twice independently on 2026-12-27 (leaf n198; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 136, page image read twice independently on 2026-12-27: differs in words, reading मध्यंदिनमादित्याभिमुखोऽधीयानः for माध्यंदिनमादित्याभिमुखोऽधीयानः.
+
+**Do not use in groups:** says that studying this text "destroys the sin done at night" and frees one "from the five great sins": to someone weighed down by guilt, or to someone they have wronged, it can sound as if a recitation wipes the deed out, and it makes light of making it good. Readable, never guidance.

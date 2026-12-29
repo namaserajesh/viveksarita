@@ -6,8 +6,9 @@ in prose (27), in one file, [`krishna.md`](krishna.md).
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images read on 2026-12-27, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-29, before stage 4. The introduction below is a draft, waiting for approval.
 The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text कृष्णोपनिषत्, and that is the registry's Devanagari title, which the English title
@@ -20,12 +21,21 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Forest sages wish to embrace Rama, and he promises it for his descent as Krishna (1 to 2). The text then says what
-> each person and thing around Krishna is: his parents and maya (3 to 6), the cowherd women and cows as Rig verses,
-> Gokula as Vaikuntha (7 to 9), his maya (10 to 12), his wives as Rig verses and Upanishads (13), his enemies as
-> hatred, envy and pride, and those dear to him as compassion, calm and truth (14 to 16), his play and the things he
-> carries (17 to 24). All this is neither different from him nor not different (25), and Vaikuntha has come to earth
-> (26). A second section, almost only in the base print, describes Shesha and his descents (27).
+> Sages who live in the forest see Rama and are filled with wonder at his beauty. They wish to embrace him, and he
+> promises that they will do so in another birth, as cowherd women, when he comes down to earth as Krishna (1, 2).
+>
+> The text then goes through the people, places and things of Krishna's story and says what each one is. His foster
+> father Nanda is the highest bliss, and his foster mother Yashoda is the lady of the house of liberation (3). The
+> cowherd women and the cows are verses of the Rigveda, his flute is Rudra, and Gokula is Vaikuntha, the heaven of
+> Vishnu, as a forest (8, 9). Krishna himself is everlasting Brahman, wearing the body of a cowherd by maya, the power
+> that deludes the world (10, 12). His enemies are hatred, envy, arrogance and pride (14). Rohini, the mother of his
+> brother, is compassion (15), and those close to him are calm, truth and self-control (16). He plays as a child, and
+> he is the protector of all beings, out of compassion (18, 19). All this is not different from him, and yet not
+> simply the same (25). And the whole of Vaikuntha was brought down to earth (26).
+>
+> A closing section in prose tells of Shesha, the serpent who holds the earth on one head and is born again age after
+> age, as Rama's brother Lakshmana and as Krishna's brother Balarama among others (27). Of the two prints compared
+> here, one has only the last words of this section.
 
 ## Numbering
 
@@ -211,6 +221,61 @@ Places marked as uncertain:
 - 20, 23: the commentary's division of the second half was followed; the other division stands in the note.
 - 27: no commentary; the passive forms ध्रीयमाणः and आवार्यमाणः are taken as active, and तेनैव as "in that very form".
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Krishna Upanishad reads the story
+   of Krishna as the coming of God among gods, virtues and the Veda, and it speaks to people who know and love that
+   story; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`krishna.md`](krishna.md), copy
+   the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
+   gives, unless the row says otherwise.
+2. Format: `Krishna 9: "लोभक्रोधादयो दैत्याः" (greed, anger and the rest are the Daityas).`
+3. Hard lines apply: a line supports the point and never labels a person. The enemies in 9, 14 and 15 are names for
+   faults, so never call an opponent by one of them. Rudra as a devotee and as the flute, and Brahma as the staff (4,
+   8, 11), never serve to rank one person's god over another's.
+4. **27 is in one print almost alone** (`single-source`), so it is never quoted as settled text, and its promises
+   about sins, sacred fords and release are the text's own belief.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| A talk on reading the stories of Krishna inwardly: what the demons stand for | **9** | लोभक्रोधादयो दैत्याः | Gokula is the forest Vaikuntha. Those trees there are ascetics. Greed, anger and the rest are the Daityas. The Kali age is put to shame. Quote these words only. The Daityas are the demons of the story. The line names greed and anger, and never a person or a people |
+| The friends around Krishna as qualities to grow in oneself | **16** | शमो मित्रः सुदामा च सत्याऽक्रूरोद्धवो दमः | The friend Sudama is calm. Akrura is truth. Uddhava is self-control. The conch is Vishnu himself, standing in the form of Lakshmi. Quote the first half: calm, truth and self-control. The text says what each friend is; that we should grow these in ourselves is the speaker's own step |
+| What Krishna's coming is for (a group that shares the tradition) | **19** | कृपार्थे सर्वभूतानां गोप्तारं | For the sake of compassion toward all beings, (know him as) the protector, as dharma, born of himself. What was made by the Lord, that wheel (of the world), bears the form of Brahman. Quote these words only: "For the sake of compassion toward all beings", "the protector". The Sanskrit has no verb here, and "(know him as)" is supplied from the commentary |
+| Members who hold different forms of God dear | **22** | यावन्ति देवरूपाणि वदन्ति विबुधा जनाः । नमन्ति देवरूपेभ्य | As many divine forms as wise people speak of, to those divine forms, to these and the others, they bow: there is no doubt. Quote as far as "to those divine forms", with its verb "they bow". The commentary gives the reason: the one Lord is the self of all. Never use "wise" to call someone who does not bow unwise |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Looking for what I have to fight in myself | **14** | द्वेषश्चाणूरमल्लोऽयं मत्सरो मुष्टिको जयः । दर्पः कुवलयापीडो गर्वो रक्षः खगो बकः | This wrestler Chanura is hatred. Mushtika the victor is envy. Kuvalayapida is arrogance. The rakshasa, the bird Baka, is pride. The whole verse: hatred, envy, arrogance and pride, each as an enemy whom Krishna killed. A list to hold against myself; never give one of these names to another person |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row for `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until
+a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it
+is not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 1, 2 | Sages who wish to embrace God and be made women, and his promise to come "into touch": said of love for God, but it wounds a child, someone who was touched against their will, or someone whose body or gender is remarked on. Never guidance |
+| 13 | More than sixteen thousand women, called the verses of the Veda: never an approval of many wives or partners, and never for someone hurt by a partner's unfaithfulness. Never guidance |
+| 15 | A demon as "the great disease" and a king as "the Kali age": to someone gravely ill it can sound as if illness were a demon or a guilt, and said of a person it brands them. Never guidance |
+| 18, 23 | "The destruction of enemies", and the mace "who destroys all enemies": a threat when aimed at a person or a group. Never guidance |
+| 27 | Heretics buried and rakshasas killed, the duties of the four classes set going, freedom from sins for remembering or studying, and freedom "from the bond of the body": a threat to people of another faith or of none, a ranking by birth, a word that never settles a wrong, and one that is never for someone thinking of ending their life. Never guidance |
+
+The rest of the text (3 to 12, 14, 16, 17, 19 to 22, 24 to 26) carries no caution. Of it, 9, 14, 16, 19 and 22 are in
+the indexes above. The others say who a person or what a thing in the story is, or speak of maya and of Krishna as
+Brahman, and are in no index.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
+**MAP candidates.** No MAP row is added at stage 4. One candidate for a later change: **14** (B), under Pride, envy
+and comparison, for a new situation such as "Seeing envy or pride in myself". 9, 16, 19 and 22 need a listener who
+knows the story of Krishna, so none of them is proposed.
+
 ## Corrections log
 
 - **2026-12-27, ingest.** Two readers transcribed the 27 passages from the page images of the 1923 Adyar print, each
@@ -224,23 +289,16 @@ Places marked as uncertain:
 - **2026-12-29, fresh review.** Reviewers who had not worked on the text read every passage, the statuses and the
   commentary printed with the base text. English changed in 1, 2, 8, 17, 21 and 27, for the most part after the
   commentary printed with the text; the notes on these passages and on 24 were completed.
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (4 passages), Index B (1), the do-not-use list, a MAP
+  candidate with no MAP row, and a caution line in the block of 7 passages (1, 2, 13, 15, 18, 23, 27). Every caution
+  lead (1, 2, 13, 15, 27) held against its passage; 18 and 23 are new. The draft introduction was rewritten so that a
+  reader who does not know the story can follow it: who the people are, what 25 says, and that one of the two prints
+  has only the last words of 27. No Sanskrit, English line or status was changed.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
-  and the fresh review, for whoever writes that list:
-  - **1:** Never quote to a child or a young person, to anyone who has been touched against their will, or to anyone
-    who is asking about their own body or gender: it speaks of embracing God and of being made women, as a picture of
-    devotion.
-  - **2:** Never quote to a child, or to anyone who has been touched against their will: it goes on with the talk of
-    touch in 1.
-  - **13:** Never quote as approval of having many wives or partners, nor to someone hurt by a partner's
-    unfaithfulness: the text says that these women are the verses of the Veda.
-  - **15:** Never quote to someone who is seriously ill or who cares for a sick person: it calls a demon "the great
-    disease", and illness is no demon and no guilt.
-  - **27:** Never quote to people of another faith or of none (it says that all heretics were buried), to anyone hurt
-    by caste (it speaks of the duties of the four classes), to someone who carries guilt for harm done as if a name
-    wiped it out, or to someone who thinks of ending their life ("freed from the bond of the body").
+- **Introduction approval:** the introduction above is a draft, waiting for approval.
+- **MAP rows:** none yet; the candidate is listed above.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

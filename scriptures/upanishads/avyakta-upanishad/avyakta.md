@@ -51,6 +51,8 @@ EN (ours): Then he saw the Rig verse in the Anushtubh, the highest knowledge, wh
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 3, page image read twice independently on 2026-12-27 (leaf n28; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints विश्वेदेवाः [वेदाः ?] प्रतिष्ठिताः. Witness: the 1925 Nirnaya Sagar print, printed pp. 423 and 424, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** asks of one who does not know this verse, "what will that person do with the other Vedas?": said to someone who studies or prays in another way, it calls their learning useless. Readable, never guidance.
+
 ## 2.2
 
 तां विदित्वा स च रक्तं जिज्ञासयामास । तामेवमनूचानां  
@@ -107,6 +109,8 @@ EN (ours): He said: I am not able to create the world. Tell me the means. The pe
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 6, page image read twice independently on 2026-12-27 (leaf n31; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 424, page image read twice independently on 2026-12-27: differs in words, reading हविर्ध्यायेत्तयैवानुष्टुभर्चा for हविर्ध्यात्वा तयैवानुष्टुभर्चा.
 
+**Do not use in groups:** teaches "meditating on your own self as the offering in me, the fire", a rite of thought alone: to someone who speaks of ending or giving up their life it can sound like a call to do so. It also promises to "know everything" and "do everything", which can feed the beliefs of someone in mania. Readable, never guidance.
+
 ## 3.3
 
 एतद्वै महोपनिषद्देवानां गुह्यम् । न ह वा एतस्य साम्ना नर्चा  
@@ -119,6 +123,8 @@ EN (ours): This is indeed the great Upanishad, a secret (even) to the gods. What
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 7, page image read twice independently on 2026-12-27 (leaf n32; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 424, page image read twice independently on 2026-12-27: differs in words, reading इमा वेद for इमां वेद; स पुनरावर्तते for च पुनरावर्तते.
 
+**Do not use in groups:** religion-specific, and a promised result, "having obtained all desires and won all worlds": read as a guarantee it misleads. Readable, never guidance.
+
 ## 4.1
 
 प्रजापतिस्तं यज्ञाय वसीयांसमात्मानं मन्यमानो मनोयज्ञेनेजे  
@@ -130,6 +136,8 @@ EN (ours): Prajapati, thinking that self (of his) more excellent for the sacrifi
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 7, page image read twice independently on 2026-12-27 (leaf n32; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 424, page image read twice independently on 2026-12-27: differs in words, reading सर्वमजानात्सर्वत्राशकत्सर्वमकरोत् for सर्वमजानत् सर्वत्राशकत् सर्वमकरोत्.
 
+**Do not use in groups:** tells how Prajapati offered the self "in the self, the fire", in thought alone: to someone who speaks of ending or giving up their life it can sound like a call to do so. Readable, never guidance.
+
 ## 4.2
 
 य एवं विद्वानिमं ध्यानयज्ञमनुतिष्ठेत् स सर्वज्ञोऽनन्तशक्तिः  
@@ -139,6 +147,8 @@ EN (ours): Whoever, knowing thus, carries out this sacrifice of meditation becom
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 8, page image read twice independently on 2026-12-27 (leaf n33; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 424, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** says that one who carries out this meditation "becomes all-knowing, of endless power": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
 
 ## 5.1
 
@@ -153,6 +163,8 @@ EN (ours): Then Prajapati, wishing to create the worlds, (made) three worlds fro
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed pp. 8 and 9, page image read twice independently on 2026-12-27 (leaves n33 and n34; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 424 and 425, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** religion-specific, and a promised result, "would become the greater among equals": read as a guarantee it misleads, and it sets one person above the others. Readable, never guidance.
+
 ## 5.2
 
 तस्या एकादशभिः पादैरेकादश रुद्रान् निर्ममे । तस्या  
@@ -165,6 +177,8 @@ EN (ours): With its eleven words he made the eleven Rudras. With its eleven (wor
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 9, page image read twice independently on 2026-12-27 (leaf n34; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints पा[प]दैरेकादश. Witness: the 1925 Nirnaya Sagar print, printed pp. 424 and 425, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** religion-specific, and a promised result, "would become the greater among equals": read as a guarantee it misleads, and it sets one person above the others. Readable, never guidance.
+
 ## 5.3
 
 स तस्या आद्यैर्द्वादशभिरक्षरैर्ब्राह्मणमजनयत् । दशभिर्दश-  
@@ -175,6 +189,8 @@ EN (ours): With its first twelve syllables he brought forth the Brahmin, with te
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 9, page image read twice independently on 2026-12-27 (leaf n34; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 424 and 425, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** ranks people by birth: "the Brahmin is foremost", and the Shudra "came to be without knowledge". Never a judgment on anyone's birth, caste or learning. Readable, never guidance.
 
 ## 5.4
 
@@ -216,6 +232,8 @@ EN (ours): Then, when the creatures, (though) created, were not being born, Praj
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 11, page image read twice independently on 2026-12-27 (leaf n36; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints सर्वमादि[वि]ष्टः. Witness: the 1925 Nirnaya Sagar print, printed p. 425, page image read twice independently on 2026-12-27: differs in words: it reads उभाभ्यामंशाभ्यां for स उभाभ्यामाशाभ्यां; it adds प्रजापतेः before सोऽपि; it reads रन्तारमिति for रन्ता रमति.
 
+**Do not use in groups:** tells of creatures "not being born" until female and male were divided and longed for each other: to a couple without a child, or to anyone grieving over childlessness, it wounds. Readable, never guidance.
+
 ## 6.2
 
 इन्द्रो वै किल देवानामानुजावर आसीत् । तं प्रजापतिर-  
@@ -236,6 +254,8 @@ EN (ours): Indra, it is told, was the last born of the gods. Prajapati said to h
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed pp. 12 and 13, page image read twice independently on 2026-12-27 (leaves n37 and n38; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 425, page image read twice independently on 2026-12-27: differs in words, reading अनुजावर for आनुजावर in all three places; प्रजापतिमभ्येत्योवाचैवं for प्रजापतिमभ्येत्योवाचेमं; स्वराडू भवेत् for स्वराड् भवेत्; पृथिवीमपि कथमपां जयेयम् for पृथिवीमिमां कथं जयेयम्.
+
+**Do not use in groups:** promises that whoever knows this "becomes the overlord of both worlds" and "wins the earth": read as a guarantee it misleads, and to someone in mania it can feed the delusion. Readable, never guidance.
 
 ## 6.3
 
@@ -267,6 +287,8 @@ EN (ours): Whoever studies this knowledge studies all the Vedas. That person sac
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed pp. 14 and 15, page image read twice independently on 2026-12-27 (leaves n39 and n40; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 425 and 426, page image read twice independently on 2026-12-27: differs in words, reading आदिधेयुः for अधिदेयुः; पुण्याँल्लोकानवाप्नुयुः for पुण्यलोकानवाप्नुयुः.
 
+**Do not use in groups:** promises that through study "epilepsy and the other diseases would not take hold", that great sins fall away and that a whole family line is purified: to someone ill, to their family, to anyone burdened by guilt or mourning their dead, it raises a false hope or sounds like blame. An illness needs a doctor. It also says that kings obey such a person, who should bow to no one but the teacher. Readable, never guidance.
+
 ## 7.2
 
 न चेमां विद्यामश्रद्दधानाय ब्रूयान्नासूयावते नानूचानाय  
@@ -277,3 +299,5 @@ EN (ours): And one should not tell this knowledge to one without faith, nor to o
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 15, page image read twice independently on 2026-12-27 (leaf n40; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints ना[न]नूचानाय. Witness: the 1925 Nirnaya Sagar print, printed pp. 425 and 426, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** lists people who are to be refused this teaching, among them one "not devoted to Vishnu" and one "not initiated": to someone who asks to learn, or who fears being unworthy because of their faith or way of life, it shuts the door. Readable, never guidance.
