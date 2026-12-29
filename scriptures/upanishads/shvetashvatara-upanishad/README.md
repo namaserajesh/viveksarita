@@ -4,12 +4,30 @@ The *Shvetashvatara Upanishad*: six chapters, 113 verses (16, 17, 21, 22, 14, 23
 `shvetashvatara-1.md` to `shvetashvatara-6.md`.
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-14, on the decisions recorded on GitHub issue #114
-(the overnight run). Stage 3 (meanings) done 2026-12-14. Registered in `docs/texts.json` with
-`released: false`, in the `reading` layer: no indexes, guide lines, introduction or cover yet. This is a theistic,
-largely Shaiva text; which lines suit which audience is stage 4 work, not settled here.
+(the overnight run). Stage 3 (meanings) done 2026-12-14. Stage 4 (indexes and caution lines) done
+2026-12-29; no MAP row is added, and MAP candidates are listed below. The introduction below is a draft waiting
+for approval. Registered in `docs/texts.json` with `released: false`, in the `reading` layer, with no guide
+lines or cover. This is a theistic, largely Shaiva text; which lines suit which audience is settled for the
+indexes below, and lines that name Rudra or Shiva are kept out of Index A.
 
 **Name.** The base print's title leaf was not read for this change, so the registry carries no Devanagari title
 (`sa: null`) until a print that names it is read.
+
+## Introduction (draft, waiting for approval)
+
+> Those who speak of Brahman ask from what we are born, by what we live, and where we rest (1.1), and set aside
+> time, the nature of things, necessity, chance, the elements, the womb and the person as the cause (1.2).
+> Following meditation and yoga, they saw the power of God himself, hidden by its own qualities (1.3), and the
+> self is grasped in oneself as oil in sesame seeds and ghee in curd, by one who seeks it with truth and
+> austerity (1.15). The second chapter yokes the mind to Savitar (2.1 to 2.7), gives the posture, the holding of
+> the breath and the place for practice (2.8 to 2.10), and ends with homage to the God who is in fire, in water,
+> in plants and in trees (2.17). The third chapter names Rudra, one only, with no second (3.2), and asks that
+> his kindly form look upon us and his arrow be made kind (3.5, 3.6). The fourth chapter sets two birds on the
+> same tree, one eating the sweet fig and the other looking on without eating (4.6), and prays that Rudra join
+> us with a good mind (4.12). The fifth chapter sets knowledge and ignorance hidden in the imperishable Brahman
+> (5.1) and follows the living self through forms that follow its deeds (5.7, 5.11). The sixth chapter knows
+> one God hidden in all beings, the witness and thinker (6.11), takes refuge in the God who first made Brahma
+> and gave him the Vedas (6.18), and closes with highest devotion to God, and as to God so to the teacher (6.23).
 
 ## Numbering
 
@@ -100,6 +118,76 @@ print sets in the verse; there the line follows the letters of the verse. Notes 
   ब्रह्माप्ययम्, "absorption into Brahman".
 - **6.22:** अपुत्र is one who is not (the teacher's) son; the notes add "worthy" to son and pupil.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Shvetashvatara is a
+   theistic, largely Shaiva text: it names God as Rudra and Shiva and rests on devotion to him, so in a
+   mixed-faith thread use the references in `../../../sayings/` instead. Lines that name Rudra or Shiva are kept
+   out of Index A; they stay readable in the text, for a group that shares the tradition and asks for them.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open the chapter file, copy the
+   Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
+   gives, unless the row says otherwise.
+2. Format: `Shvetashvatara 2.17: "यो देवोऽग्नौ योऽप्सु यो विश्वं भुवनमाविवेश" (to the God who is in fire, who is in
+   water, who has entered the whole world).`
+3. Hard lines apply: a line supports the point and never labels a person. Two verses say there is no other path
+   (3.8 and 6.15); never point either at someone who follows another path, and never hand either to someone
+   dying or bereaved as a promise of escape from death. Verses on wrath, harm and killing (3.2, 3.6, 4.21, 4.22
+   among them) are prayers to Rudra in the text's own voice, never a wish or a threat against a person.
+4. The practice verses (2.8 to 2.15: posture, breath, the place, the signs of progress in yoga) are practice
+   instructions with promised results. They are personal counsel or in the do-not-use list, never Index A, and
+   never a method to try from this page or a reason to stop or put off treatment.
+5. Several verses also stand in other texts already in the library: 3.8 beside Gita 8.9, 4.6 and 4.7 beside
+   Mundaka 3.1.1 and 3.1.2, and 3.16 and 3.17 beside Gita 13.13 and 13.14. Where a verse is shared, the index
+   row names the other reference, and the same words are not indexed twice in `MAP.md`.
+
+## Index A: for groups (each verse witness-checked or better; meanings are ours)
+
+| Situation in a thread | Verse | Line to quote | Our meaning |
+|---|---|---|---|
+| Opening a discussion on what causes pleasure and pain | **1.1** | किं कारणं ब्रह्म कुतः स्म जाता जीवाम केन क्व च संप्रतिष्ठाः | Om. Those who speak of Brahman ask: Is Brahman the cause? From what are we born, by what do we live, and where do we rest? Ruled by whom, O knowers of Brahman, do we follow our course in pleasure and in pain? Quote the question only; it is the text's opening question, not its answer |
+| What is hidden in plain things, sought with truth | **1.15** | तिलेषु तैलं दधनीव सर्पिरापः स्रोतःस्वरणीषु चाग्निः । एवमात्माऽऽत्मनि गृह्यते | As oil in sesame seeds, as ghee in curd, as water in streams, as fire in fire-sticks, so the self is grasped in oneself by one who seeks it with truth and austerity. Quote the similes and the grasping; the verse ends with seeking it with truth and austerity, which is the text's own way, never a test of anyone |
+| The divine seen in fire, water, plants and trees | **2.17** | यो देवोऽग्नौ योऽप्सु यो विश्वं भुवनमाविवेश । य ओषधीषु यो वनस्पतिषु तस्मै देवाय नमोनमः | To the God who is in fire, who is in water, who has entered the whole world, who is in plants, who is in trees, to that God be homage, homage. The whole verse. It names God without naming Rudra or Shiva, for a group that shares the tradition |
+| One reality under the names of fire, sun, wind and moon | **4.2** | तदेवाग्निस्तदादित्यस्तद्वायुस्तदु चन्द्रमाः | That alone is fire, that is the sun, that is wind, that is the moon; that alone is the bright one, that is Brahman, that is the waters, that is Prajapati. Quote the first half; the second half names the bright one, Brahman, the waters and Prajapati. Never quote it to rank one name over another |
+| One God hidden in all beings, the witness | **6.11** | एको देवः सर्वभूतेषु गूढः सर्वव्यापी सर्वभूतान्तरात्मा | One God, hidden in all beings, all-pervading, the inner self of all beings, overseer of deeds, dwelling in all beings, witness, thinker, alone and without qualities. Quote the first half; the second half calls him overseer of deeds and witness, which is never a word to watch or judge a person with |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Verse | Line | Our meaning |
+|---|---|---|---|
+| Keeping up a daily practice that seems to give nothing yet | **1.14** | स्वदेहमरणिं कृत्वा प्रणवं चोत्तरारणिम् । ध्याननिर्मथनाभ्यासाद्देवं पश्येन्निगूढवत् | Making one's own body the lower fire-stick and Om the upper one, by the practice of rubbing in meditation one should see God, as if hidden. The whole verse, for oneself; it is a meditation image, not a method to hand to a group, and the text does not say how long the practice takes |
+| Choosing a quiet place to sit | **2.10** | समे शुचौ शर्करावह्निवालुकाविवर्जिते शब्दजलाश्रयादिभिः । मनोऽनुकूले न तु चक्षुपीडने | One should practice in a level, clean place free of pebbles, fire and sand, pleasing to the mind by sound, water and shelter, not painful to the eye, in a cave sheltered from wind. Quote the place only; the verse belongs with the posture and breath verses around it (2.8, 2.9), which carry caution lines and are not a method to try from this page |
+| Something in me only watches while I taste and act | **4.6** | द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते । तयोरन्यः पिप्पलं स्वाद्वत्त्यनश्नन्नन्योऽभिचाकशीति | Two birds, joined together and friends, hold to one and the same tree; one of the two eats the sweet fig, and the other looks on without eating. The whole verse. The same verse stands at Mundaka 3.1.1; index it once, and never quote it at a person as a label for their eating or their watching |
+| Grief and helplessness, in one's own time | **4.7** | समाने वृक्षे पुरुषो निमग्नोऽनीशया शोचति मुह्यमानः | On the same tree the person, sunk down, grieves in delusion, without power; when that person sees the other, the Lord, worshiped and different, and sees his greatness, grief leaves. Quote the first half for one's own grief; never press the second half on someone newly bereaved, ill or in crisis, as if their grief should already have left. The same verse stands at Mundaka 3.1.2 |
+| Taking refuge when I seek release | **6.18** | मुमुक्षुर्वै शरणमहं प्रपद्ये | Seeking release, I take refuge in that God who first made Brahma and gave him the Vedas, who lights up knowledge of the self by understanding. Quote the last words, for oneself; the voice is "I", said by one seeking release, and it is never a word to press on someone in crisis |
+
+## Do not use in groups
+
+These verses stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its
+block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every verse out of
+guidance until a verse is given a `Guide: yes` line. The whole text speaks from within one faith, and names
+Rudra and Shiva; rule 0 above covers that, so it is not listed as a reason here.
+
+| Verses | Why |
+|---|---|
+| 2.8 | Holding the body even and restraining the senses with the mind in the heart, to cross fearful streams: a practice instruction as a yoga text states it, not a method to try from this page. Never guidance |
+| 2.9 | Holding back the breaths and breathing out through the nostrils: breath practice is not a method to try from this page, least of all with a heart, lung or panic condition, or in pregnancy. Never guidance |
+| 2.12, 2.13 | "No sickness, old age or death", and lightness, health, clear complexion, sweet voice, pleasant smell and scant urine and stool as the first signs of yoga: the text's praise of yoga, never a measure of anyone's health and never a reason to stop or put off treatment. Never guidance |
+| 6.22 | The highest secret must not be given to one whose mind is not calmed, and never to anyone who is neither son nor pupil: a rule of that time about whom to teach, never a reason to keep this teaching from anyone, or a word against a person without children or a teacher. Never guidance |
+
+One caution lead was tested against the verse and dropped, with the reason: 2.10 names only the place for
+practice, level, clean and sheltered from wind, and gives no posture and no holding of the breath, so the lead
+grouped with 2.8 and 2.9 does not hold for it; it stands in Index B for the place only, as personal counsel.
+The other practice verses (2.11, 2.14, 2.15) carry no caution line and are kept out of Index A under rule 4
+above; 2.14's cleaned disc and freedom from sorrow are not indexed, so that no promised result is offered. The
+rest of the text carries no caution.
+
+**MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 2.17,
+the God in fire, water, plants and trees, for seeing the divine in nature; 1.15, oil in sesame seeds and ghee
+in curd, for what is hidden in plain things; 6.11, one God hidden in all beings, for the witness in everyone.
+The shared verses (3.8, 4.6, 4.7, 3.16, 3.17) are not candidates here, so the same words are not indexed twice.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **Ingest, two reads (2026-12-14):** reader A and reader B read every verse from the page images of the base, each
@@ -116,6 +204,11 @@ print sets in the verse; there the line follows the letters of the verse. Notes 
   line gave it to the one who sees. Found in the review of the Sharabha, whose 21 has the same words.
 - **2026-12-27, English of 4.8.** समासते is "sit together" and इमे "these"; "in peace" had nothing behind it and is
   gone. Changed together with Brihajjabala 6.17, which has the same verse.
+- **2026-12-29, stage 4.** Added: a draft introduction waiting for approval, How to use a line, Index A
+  (5 verses), Index B (5), the do-not-use list, MAP candidates in this README with no MAP row added, and a
+  caution line in the block of 5 verses (2.8, 2.9, 2.12, 2.13, 6.22), with their rows in
+  `docs/caution-labels.tsv`. One caution lead was dropped after testing against the verse (2.10; reason in the
+  do-not-use list). No Sanskrit, English line or status was changed.
 - **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   base text. Of 24 points, 8 were accepted, 14 in part and 2 rejected. The sense changed in 1.3, 1.5, 1.9, 2.5, 3.2
@@ -127,12 +220,6 @@ print sets in the verse; there the line follows the letters of the verse. Notes 
 
 ## Not yet done
 
-- **Indexes and cautions (stage 4), and the fresh-context review (stage 5).** Caution leads, for whoever writes that
-  list:
-  - **2.8 to 2.10:** Posture and holding the breath, as a yoga text states them. Not a method to try from this page,
-    least of all with a heart, lung or panic condition, or in pregnancy.
-  - **2.12 and 2.13:** "No sickness, old age or death" and the signs of health are the text's praise of yoga. Never
-    quote them as a reason to stop or put off treatment.
-  - **6.22:** A rule of that time about whom to teach. Never quote it to keep this teaching from anyone, or against a
-    person without children or a teacher.
-- **Introduction, cover and release.**
+- **The fresh-context review (stage 5).**
+- **Introduction:** the draft above waits for Rajesh Namase's approval.
+- **Cover and release:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

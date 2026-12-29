@@ -15,6 +15,8 @@ EN (ours): In a man this (self) is first a germ, and that is the seed. It is the
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed pp. 278 and 279, page image read twice independently on 2026-12-22 from the clear scan (leaves n303 and n304; see README.md), the two reads agreeing on every letter. The print has तद्यथा, clear when enlarged; its own commentary on the same page glosses the clause with यदा ("when"), and our meaning follows that gloss (see README.md). Witness: the 1925 Nirnaya Sagar print, printed p. 30, page image read once on 2026-12-22: reads तद्यदा for तद्यथा; otherwise agrees in words.
 
+**Do not use in groups:** conception told with the man at the center, shedding seed in a woman: speaks of women in the terms of its time, and is never counsel about conception or pregnancy. Readable, never guidance.
+
 ## 2.1.2
 
 तत्स्त्रिया आत्मभूयं गच्छति यथा  
@@ -25,6 +27,8 @@ EN (ours): It becomes part of the woman herself, like a limb of her own; so it d
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 280, page image read twice independently on 2026-12-22 from the clear scan (leaf n305; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 30, page image read once on 2026-12-22: agrees in words, writing साऽस्यैतम् with an avagraha.
+
+**Do not use in groups:** "it does not harm her", said of what has become part of the woman: never an assurance to anyone pregnant or grieving a death in childbirth, and never counsel about a pregnancy. Readable, never guidance.
 
 ## 2.1.3
 
@@ -40,6 +44,8 @@ EN (ours): She nourishes, and is herself to be nourished. The woman carries him 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 280, page image read twice independently on 2026-12-22 from the clear scan (leaf n305; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 30, page image read once on 2026-12-22: agrees in words, spelling सन्तत्या and सन्तता with the class nasal and joining अधिभावयति.
 
+**Do not use in groups:** the woman carries and nourishes, and the father nourishing the child nourishes his own self so the worlds continue: never a reason to have children or a son, and never a word for someone childless or who has lost a child. Readable, never guidance.
+
 ## 2.1.4
 
 सोऽस्यायमात्मा पुण्येभ्यः कर्मभ्यः  
@@ -51,6 +57,8 @@ EN (ours): This self of his (the son) is put in his place for the doing of good 
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed pp. 281 and 282, page image read twice independently on 2026-12-22 from the clear scan (leaves n306 and n307; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 30, page image read once on 2026-12-22: agrees in words, joining प्रतिधीयतेऽथास्याऽयम् with avagrahas.
+
+**Do not use in groups:** the son is put in the father's place and the father, departing, is born again: never a reason to have children or a son, and never a word for someone childless, bereaved or who has lost a child. Readable, never guidance.
 
 ## 2.1.5
 
@@ -65,6 +73,8 @@ EN (ours): The seer has said this: While still in the womb I came to know all th
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 283, page image read twice independently on 2026-12-22 from the clear scan (leaf n308; see README.md), the two reads agreeing on every letter. A faint speck over सी of आयसीररक्षन्नधः was noted by one reader and left out. Witness: the 1925 Nirnaya Sagar print, printed p. 30, page image read once on 2026-12-22: agrees in words, joining गर्भेनु.
 
+**Do not use in groups:** knowing and speaking while still in the womb: never after a miscarriage, a stillbirth or an abortion, and never in an argument about one. Readable, never guidance.
+
 ## 2.1.6
 
 स एवं विद्वानस्माच्छरीरभेदादूर्ध्व उ-  
@@ -75,3 +85,5 @@ EN (ours): Knowing this, he rose up when this body broke apart, won all he desir
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed pp. 283 and 284, page image read twice independently on 2026-12-22 from the clear scan (leaves n308 and n309; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 30, page image read once on 2026-12-22: agrees in words, writing आप्त्वाऽमृतः with an avagraha.
+
+**Do not use in groups:** rising from the broken body to a heavenly world, all desires won and deathlessness: never a word for someone bereaved, ill or in crisis, as a promise about what follows death. Readable, never guidance.

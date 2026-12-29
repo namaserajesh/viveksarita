@@ -9,13 +9,30 @@ The *Taittiriya Upanishad*: three vallis, 31 anuvakas, all stored, one file per 
 | 3 Bhrigu | [`taittiriya-3.md`](taittiriya-3.md) | 10 |
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-14, on the decisions recorded on GitHub issue #114
-(the overnight run). Stage 3 (meanings) done 2026-12-14. Registered in `docs/texts.json` with
-`released: false`, in the `reading` layer: no indexes, guide lines, introduction or cover yet. Passages already in
+(the overnight run). Stage 3 (meanings) done 2026-12-14. Stage 4 (indexes and caution lines) done
+2026-12-29; no MAP row is added, and MAP candidates are listed below. The introduction below is a draft waiting
+for approval. Registered in `docs/texts.json` with `released: false`, in the `reading` layer, with no guide
+lines or cover. Passages already in
 the Vedic selection (1.11.1, 1.11.2 and the peace chant) stay there; stage 3 reuses their approved English word for
 word where the verse is the same.
 
 **Name.** The base print's title leaf was not read for this change, so the registry carries no Devanagari title
 (`sa: null`) until a print that names it is read.
+
+## Introduction (draft, waiting for approval)
+
+> The first valli opens with a peace chant that declares what is right and what is true (1.1), teaches
+> pronunciation (1.2) and the great joinings of worlds, lights, learning, offspring and oneself (1.3), and ends
+> with the teacher's parting instruction to the departing student: speak the truth, do what is right, treat
+> mother, father, teacher and guest as divine, and give with faith (1.11). It closes with the peace chant again
+> (1.12). The second valli names Brahman as truth, knowledge, without end (2.1), and follows the self inward
+> through food, breath, mind and understanding to bliss (2.2 to 2.5). It tells how the True created all this and
+> entered into it (2.6), finds a fearless resting place in the unseen (2.7), reckons bliss a hundredfold at a
+> time (2.8), and says that one who knows the bliss of Brahman, from which words turn back, fears nothing at all
+> (2.9). The third valli tells of Bhrigu, who asks his father Varuna to teach him Brahman (3.1) and knows it in
+> turn as food, breath, mind, understanding and bliss (3.2 to 3.6). It closes with vows about food, do not scorn
+> food, do not refuse food, make food plentiful (3.7 to 3.9), and the vow to turn away no one who asks to stay
+> (3.10).
 
 ## Numbering
 
@@ -150,6 +167,78 @@ Translation notes (moved here from the 3.10 line on 2026-12-15, updated for the 
   "golden light", which Müller follows. मदन्तमाश्मि is rendered "I, food, eat the one who eats food" as stored; the
   witness reads मदन्तमद्मि.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Taittiriya is a teaching on
+   Brahman, the self and bliss, and it rests on the Upanishads' own belief; in a mixed-faith thread, use the
+   references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open the valli file, copy the
+   Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
+   gives, unless the row says otherwise. The anuvakas are long, so a row that quotes part of one gives the
+   meaning of the quoted words and says what the rest holds.
+2. Format: `Taittiriya 3.9: "अन्नं बहु कुर्वीत" (make food plentiful).`
+3. Hard lines apply: a line supports the point and never labels a person. Several anuvakas end with a list of
+   results, offspring, cattle, the light of sacred learning and fame (3.6 to 3.9 among them); never quote a
+   result list as a promise, and never quote the food vows (3.7, 3.8) to someone with an eating disorder or who
+   must refuse a food for their health.
+4. The teacher's parting advice (1.11) and the peace chant (1.1, 1.12) already live in the Vedic selection with
+   approved English, and `MAP.md` already carries rows for speaking the truth and for treating mother and father
+   as divine from there; point to those rows and do not write a second row for the same line.
+
+## Index A: for groups (each anuvaka witness-checked or better; meanings are ours)
+
+| Situation in a thread | Anuvaka | Line to quote | Our meaning |
+|---|---|---|---|
+| A teacher and a student, and what joins them | **1.3** | अथाधिविद्यम् । आचार्यः पूर्वरूपम् । अन्तेवास्युत्तररूपम् । विद्या सन्धिः | About learning: the teacher is the first form, the student the second form, learning is the join, and teaching is what joins them. Quote these words only; the anuvaka sets out five such joinings and ends with a list of results, offspring, cattle, food and the heavenly world, which is never a promise |
+| What Brahman is said to be, in three words | **2.1** | सत्यं ज्ञानमनन्तं ब्रह्म | Brahman is truth, knowledge, without end. Quote these words only; the anuvaka goes on to the cave in the highest space, enjoying all desires, and the arising of space, air, fire, water, earth, plants, food and the person |
+| Food, and the beings who live by it | **2.2** | अन्नाद्वै प्रजाः प्रजायन्ते । याः काश्च पृथिवीँ श्रिताः । अथो अन्नेनैव जीवन्ति | From food beings are born, all that dwell on earth; then by food they live, and into it they go at the end. Quote these words only; the anuvaka calls food the cure of all and says those who worship food as Brahman win all food, which is never a promise, and never a word to someone who must refuse a food |
+| Asking what everything comes from, lives by and returns to | **3.1** | यतो वा इमानि भूतानि जायन्ते । येन जातानि जीवन्ति । यत्प्रयन्त्यभिसंविशन्ति । तद्विजिज्ञासस्व । तद्ब्रह्मेति | That from which these beings are born, by which, born, they live, into which they go and enter, seek to know that; that is Brahman. Quote these words only; Bhrigu has asked his father Varuna to teach him Brahman, and the anuvaka ends with Bhrigu practicing austerity |
+| Making sure there is food for everyone at a shared table | **3.9** | अन्नं बहु कुर्वीत । तद्व्रतम् | Make food plentiful; that is the vow. Quote the first line only; the anuvaka goes on to earth and space standing on each other and ends with a list of results, offspring, cattle, the light of sacred learning and fame, which is never a promise. It is addressed to the one who provides, never to press anyone to eat |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Anuvaka | Line | Our meaning |
+|---|---|---|---|
+| Keeping study and teaching going alongside everything else | **1.9** | स्वाध्यायप्रवचने एवेति नाको मौद्गल्यः । तद्धि तपस्तद्धि तपः | Naka Maudgalya says study and teaching alone, for that is austerity, that is austerity. Quote these words only; the anuvaka lists the duties of a student of that time, children, begetting and offspring among them, and carries a caution line |
+| Deciding how to give | **1.11** | श्रद्धया देयम् । अश्रद्धयाऽदेयम् । श्रिया देयम् । ह्रिया देयम् । भिया देयम् । संविदा देयम् | Give with faith; do not give without faith. Give generously, give with modesty, give with awe, give with understanding. Quote these words only; the whole anuvaka is the teacher's parting duties, not cutting off the family line and giving brahmins a seat among them, and carries a caution line. For speaking the truth and treating mother and father as divine, point to the rows `MAP.md` already carries from the Vedic selection |
+| Looking for a resting place when I am afraid | **2.7** | निलयनेऽभयं प्रतिष्ठां विन्दते | When one finds a fearless resting place in this unseen, bodiless, undefined one that rests on nothing, then that person has reached fearlessness. Quote these words only; the anuvaka goes on to say fear comes when one makes even a small gap in it, which is never a word to tell a frightened person |
+| Gratitude for food, in my own kitchen | **3.7** | अन्नं न निन्द्यात् । तद्व्रतम् | Do not scorn food; that is the vow. Quote the first line only, for oneself; the anuvaka ends with a list of results, and the vow is never a word to someone with an eating disorder or who must refuse a food for their health |
+| A guest at the door, and whether I can make room | **3.10** | न कंचन वसतौ प्रत्याचक्षीत । तद्व्रतम् | Turn away no one who asks to stay with you: that is the vow. Quote the first line only, for oneself; it is never a reason to let an unsafe person into a home, and the anuvaka ends with hating rivals dying around the knower, which is never a wish against a person |
+
+## Do not use in groups
+
+These anuvakas stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its
+block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every anuvaka out of
+guidance until an anuvaka is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
+above covers that, so it is not listed as a reason here.
+
+| Anuvakas | Why |
+|---|---|
+| 1.4 | A teacher's prayer for students, clothes, cows, food, prosperity and fame, and to be better than the very rich: never a promise that reciting it brings students or wealth. Never guidance |
+| 1.9 | The duties of a student of that time, children, begetting and offspring among them: in Index B for study and teaching alone, as private counsel only. Never press anyone to marry or have children |
+| 1.11 | The teacher's parting duties, not cutting off the family line, giving brahmins a seat and the judging of conduct: never press anyone to marry, have children, give money or obey a parent who harms them, and never rank people by birth. In Index B for giving with faith, as private counsel only |
+| 2.6 | "Becomes (as if) not being", said of knowing Brahman as not being: never to someone who does not believe, or who feels they do not exist or do not matter. Never guidance |
+| 2.7 | Fear comes when one makes even a small gap in it: in Index B for the fearless resting place, as private counsel only. Never tell a frightened or anxious person that their fear comes from not knowing God |
+| 2.8 | The reckoning of bliss begins with a young, strong, learned person owning the whole earth full of wealth, and ranks bliss a hundredfold at a time: never a measure of anyone's life, age, strength or wealth. Never guidance |
+| 2.9 | The knower is not tormented by "why did I not do good, why did I do evil": never tell someone that a wrong they did does not matter, or use it to quiet a person who was wronged. Never guidance |
+| 3.7 | "Do not scorn food", a vow about food: in Index B for oneself, as private counsel only. Never to someone with an eating disorder or who must refuse a food for their health |
+| 3.8 | "Do not refuse food", a vow about food: never to someone with an eating disorder, or to anyone who must refuse a food for their health. Never guidance |
+| 3.10 | "Turn away no one who asks to stay" is never a reason to let an unsafe person into a home, and the anuvaka ends with hating rivals and unloved enemies dying around the knower: in Index B for the guest line, as private counsel only. Never a wish or a prayer against a person |
+
+One caution lead was tested against the verse and dropped, with the reason: 3.9, "make food plentiful", is
+addressed to the one who provides food and does not press anyone to eat or refuse, so the lead grouped with 3.7
+and 3.8 does not hold for its first line; it stands in Index A for that line only, with its result list left
+unquoted. The rest of the text (1.1 to 1.3, 1.5 to 1.8, 1.10, 1.12, 2.1 to 2.5, 3.1 to 3.6, 3.9) carries no
+caution.
+
+**MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 3.9,
+make food plentiful, for providing for a shared table; 1.3, the teacher and the student joined by learning, for
+thanking a teacher; 2.1, truth, knowledge, without end, for what Brahman is said to be. The rows `MAP.md`
+already carries for 1.11.1 and 1.11.2 from the Vedic selection stay as they are; no second row for the same
+line.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **Ingest, two reads (2026-12-14):** reader A and reader B read the anuvakas from the page images of the base, each
@@ -181,6 +270,11 @@ Translation notes (moved here from the 3.10 line on 2026-12-15, updated for the 
   which is not in the print on printed pp. 69 to 70, was removed; and the English of 3.2 to 3.5 now ends as 3.1
   does, at "He practiced austerity; having practiced austerity.", since the Sanskrit ends स तपस्तप्त्वा and what
   Bhrigu knows next opens the next anuvaka.
+- **2026-12-29, stage 4.** Added: a draft introduction waiting for approval, How to use a line, Index A
+  (5 anuvakas), Index B (5), the do-not-use list, MAP candidates in this README with no MAP row added, and a
+  caution line in the block of 10 anuvakas (1.4, 1.9, 1.11, 2.6 to 2.9, 3.7, 3.8, 3.10), with their rows in
+  `docs/caution-labels.tsv`. One caution lead was dropped after testing against the verse (3.9; reason in the
+  do-not-use list). No Sanskrit, English line or status was changed.
 - **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   base text. Of 21 points, 19 were accepted in part and 2 rejected. The sense changed in 1.4, 1.6 (the lord of mind is
@@ -191,19 +285,6 @@ Translation notes (moved here from the 3.10 line on 2026-12-15, updated for the 
 
 ## Not yet done
 
-- **Indexes and cautions (stage 4), and the fresh-context review (stage 5).** Caution leads, for whoever writes that
-  list:
-  - **1.4:** A teacher's prayer for students and wealth. Never quote it as a promise that reciting it brings either.
-  - **1.9 and 1.11:** Duties set for a student of that time, giving, seats for Brahmins and continuing the family line
-    among them. Never quote them to press anyone to marry, have children, give money or obey a parent who harms them.
-  - **2.6:** "Becomes (as if) not being" is said of knowing Brahman. Never quote it to someone who does not believe,
-    or who feels they do not exist or do not matter.
-  - **2.7:** Never quote to tell a frightened or anxious person that their fear comes from not knowing God.
-  - **2.8:** The ranking of bliss, which begins with the young, strong and rich, is not a measure of anyone's life.
-  - **2.9:** Said of one who knows Brahman. Never quote it to tell someone that a wrong they did does not matter, or
-    to quiet a person who was wronged.
-  - **3.7 to 3.9:** Vows about food. Never quote them to someone with an eating disorder, or to anyone who must refuse
-    a food for their health.
-  - **3.10:** "Turn away no one" is never a reason to let an unsafe person into a home. The dying of rivals is never a
-    wish or a prayer against a person.
-- **Introduction, cover and release.**
+- **The fresh-context review (stage 5).**
+- **Introduction:** the draft above waits for Rajesh Namase's approval.
+- **Cover and release:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

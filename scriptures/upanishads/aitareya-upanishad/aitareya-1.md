@@ -55,6 +55,8 @@ EN (ours): It brooded over that person. When it was brooded over, its mouth brok
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 253, page image read twice independently on 2026-12-22 from the clear scan (leaf n278; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 28 and 29, page image read once on 2026-12-22: prints अक्षीभ्यां for अक्षिभ्यां and औषधिवनस्पतयो for ओषधिवनस्पतयो (ओषधि in its own 1.2.4, so a likely misprint); otherwise agrees in words, with a double danda after नासिकाभ्यां प्राणः.
 
+**Do not use in groups:** the making of the body, ending with the generative organ, seed and the waters, and death from the down-breath: never an explanation of someone's breathing trouble or approaching death, and never counsel about the body. Readable, never guidance.
+
 ## 1.2.1
 
 ता एता देवताः सृष्टा अस्मिन्महत्य-  
@@ -66,6 +68,8 @@ EN (ours): These deities, once created, fell into this great ocean. It made that
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 255, page image read twice independently on 2026-12-22 from the clear scan (leaf n280; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: reads अशनापिपासाभ्याम् for अशनायापिपासाभ्याम् and अन्वार्जत् for अन्ववार्जत्; otherwise agrees in words.
+
+**Do not use in groups:** hunger and thirst are laid on the person and the deities ask for a dwelling where they can eat: never a reason to withhold food or water, or to treat hunger and thirst as deserved. Readable, never guidance.
 
 ## 1.2.2
 
@@ -89,6 +93,8 @@ EN (ours): It brought them a person. They said: Well made indeed! A person is tr
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 257, page image read twice independently on 2026-12-22 from the clear scan (leaf n282; see README.md), the two reads agreeing on every letter. The print leaves a space in सु कृतं in its first line and none in सुकृतम् in its second; kept as printed. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees in words, printing सुकृतं as one word both times and यथाऽऽयतनं with avagrahas.
 
+**Do not use in groups:** the human form called a thing well made: never to someone living with illness, disability or distress about the body, as if their body were the measure. Readable, never guidance.
+
 ## 1.2.4
 
 अग्निर्वाग्भूत्वा मुखं प्राविशद्वायुः प्रा-  
@@ -105,6 +111,8 @@ EN (ours): Fire became speech and entered the mouth. Air became breath and enter
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed pp. 257 and 258, page image read twice independently on 2026-12-22 from the clear scan (leaves n282 and n283; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees in words, writing भूत्वाऽक्षिणी with an avagraha.
 
+**Do not use in groups:** death enters as the down-breath and the waters as seed enter the generative organ: never an explanation of someone's breathing trouble or approaching death, and never counsel about the body. Readable, never guidance.
+
 ## 1.2.5
 
 तमशनायापिपासे अब्रूतामावाभ्याम-  
@@ -118,6 +126,8 @@ EN (ours): Hunger and thirst said to it: Find (a dwelling) for the two of us. It
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 258, page image read twice independently on 2026-12-22 from the clear scan (leaf n283; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: reads अशनापिपासे for अशनायापिपासे, both times; otherwise agrees in words.
+
+**Do not use in groups:** hunger and thirst are made sharers in every offering: never a reason to withhold food or water, or to treat hunger and thirst as deserved. Readable, never guidance.
 
 ## 1.3.1
 
@@ -152,6 +162,8 @@ EN (ours): Once created, that (food) turned away and tried to escape. (The perso
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice independently on 2026-12-22 from the clear scan (leaf n286; see README.md), the two reads agreeing on every letter. The print has पराङत्यजिघांसत् with a single ङ; kept as printed. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: reads तदेतत्सृष्टं for तदेनदभिसृष्टं; otherwise agrees in words, dividing तद्वाचा जिघृक्षत् and writing वाचाऽग्रहैष्यत् with an avagraha.
 
+**Do not use in groups:** food flees and speech cannot seize it, or everyone would be satisfied merely by speaking of food: never to someone hungry or with an eating disorder, as if words could take the place of eating. Readable, never guidance.
+
 ## 1.3.4
 
 तत्प्राणेनाजिघृक्षत्तन्नाशक्नोत्प्राणेन ग्र-  
@@ -162,6 +174,8 @@ EN (ours): (The person) tried to seize it with breath and could not seize it wit
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice independently on 2026-12-22 from the clear scan (leaf n286; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees, with no danda after ग्रहीतुम्.
+
+**Do not use in groups:** breath cannot seize the fleeing food, or everyone would be satisfied merely by breathing over it: never to someone hungry or with an eating disorder, as if breath could take the place of eating. Readable, never guidance.
 
 ## 1.3.5
 
@@ -174,6 +188,8 @@ EN (ours): (The person) tried to seize it with sight and could not seize it with
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice independently on 2026-12-22 from the clear scan (leaf n286; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees in words, writing चक्षुषाऽजिघृक्षत् and चक्षुषाऽग्रहैष्यत् with avagrahas.
 
+**Do not use in groups:** sight cannot seize the fleeing food, or everyone would be satisfied merely by seeing it: never to someone hungry or with an eating disorder, as if seeing food could take the place of eating. Readable, never guidance.
+
 ## 1.3.6
 
 तच्छ्रोत्रेणाजिघृक्षत्तन्नाशक्नोच्छ्रोत्रेण  
@@ -184,6 +200,8 @@ EN (ours): (The person) tried to seize it with hearing and could not seize it wi
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice independently on 2026-12-22 from the clear scan (leaf n286; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees, with a double danda after अजिघृक्षत्.
+
+**Do not use in groups:** hearing cannot seize the fleeing food, or everyone would be satisfied merely by hearing of it: never to someone hungry or with an eating disorder, as if hearing of food could take the place of eating. Readable, never guidance.
 
 ## 1.3.7
 
@@ -196,6 +214,8 @@ EN (ours): (The person) tried to seize it with the skin and could not seize it w
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice independently on 2026-12-22 from the clear scan (leaf n286; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees in words, writing त्वचाऽजिघृक्षत् and त्वचाऽग्रहैष्यत् with avagrahas.
 
+**Do not use in groups:** the skin cannot seize the fleeing food, or everyone would be satisfied merely by touching it: never to someone hungry or with an eating disorder, as if touching food could take the place of eating. Readable, never guidance.
+
 ## 1.3.8
 
 तन्मनसाजिघृक्षत्तन्नाशक्नोन्मनसा ग्र-  
@@ -207,6 +227,8 @@ EN (ours): (The person) tried to seize it with the mind and could not seize it w
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 262, page image read twice independently on 2026-12-22 from the clear scan (leaf n287; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees in words, writing मनसाऽजिघृक्षत् and मनसाऽग्रहैष्यत् with avagrahas.
 
+**Do not use in groups:** the mind cannot seize the fleeing food, or everyone would be satisfied merely by thinking of it: never to someone hungry or with an eating disorder, as if thinking of food could take the place of eating. Readable, never guidance.
+
 ## 1.3.9
 
 तच्छिश्नेनाजिघृक्षत्तन्नाशक्नोच्छिश्नेन  
@@ -217,6 +239,8 @@ EN (ours): (The person) tried to seize it with the generative organ and could no
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 262, page image read twice independently on 2026-12-22 from the clear scan (leaf n287; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees.
+
+**Do not use in groups:** the generative organ cannot seize the fleeing food, or everyone would be satisfied merely by emitting: sexual content in a creation story, and never to someone hungry or with an eating disorder. Readable, never guidance.
 
 ## 1.3.10
 
@@ -243,6 +267,8 @@ EN (ours): It thought: How could this be without me? It thought: Through which o
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 263, page image read twice independently on 2026-12-22 from the clear scan (leaf n288; see README.md), the two reads agreeing on every letter. A small dot over the ति of the second इति was taken by both readers, separately, as a paper speck and left out. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees in words, writing वाचाऽभिव्याहृतं with an avagraha.
 
+**Do not use in groups:** private counsel only: the whole passage lists emitting by the generative organ among the acts, so quote "then who am I" alone, as Index B does, and never aim the question at someone in distress about who they are.
+
 ## 1.3.12
 
 स एतमेव सीमानं विदार्यैतया द्वारा  
@@ -255,6 +281,8 @@ EN (ours): It split open this very parting (at the crown of the head) and entere
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 265, page image read twice independently on 2026-12-22 from the clear scan (leaf n290; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees in words, writing नान्दनं and running on into तस्य.
+
+**Do not use in groups:** the self enters by splitting the parting at the crown of the head, a door called the place of delight: never an instruction to injure the head or body, or a promise that injury brings delight. Readable, never guidance.
 
 ## 1.3.13
 

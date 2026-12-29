@@ -79,6 +79,9 @@ EN (ours): May the one who is the bull of the sacred verses, who has every form,
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 12-15, page image read twice independently on 2026-12-14 (marks/spacing only (भूरि विश्रुवम् split as A and witness)). Witness: Nirnaya printed p. 20: कुर्वाणा चीरमात्मनः, वासांसि, अन्नपाने, यशो जने, श्रेयान् वस्यसो, निभगाहं, यथापः, and प्र मा पाहि प्र मा पद्यस्व for base प्रमा भाहि प्रमा पद्यस्व (recorded, base kept, both reads agree); otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ वितन्वाना शमायन्तु ब्रह्मचारिणः स्वाहा धातरायन्तु-सर्वतः स्वाहैकं च ] ॥ इति चतुर्थोऽनुवाकः ॥ ४ ॥, not stored (re-read 2026-12-15, two independent reads).
+
+**Do not use in groups:** a teacher's prayer for students, clothes, cows, food, prosperity and fame, and to be better than the very rich: never quote it as a promise that reciting it brings students or wealth. Readable, never guidance.
+
 ## 1.5
 
 भूर्भुवः सुवरिति वा एतास्तिस्रो व्याहृतयः ।  
@@ -171,6 +174,9 @@ EN (ours): Right conduct, and study and teaching; truth, and study and teaching;
 
 Status: print-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 23-24, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 21: ऋतं च etc. split, स्वाध्यायप्रवचने without hyphen, तपोनित्यः joined; agrees in words. The print closes the anuvaka with the bracketed pratika colophon [ प्रजा च स्वाध्यायप्रवचने च षट् च । ] इति नवमोऽनुवाकः ॥ ९ ॥, not stored (re-read 2026-12-15, two independent reads).
+
+**Do not use in groups:** private counsel only: the duties of a student of that time, children, begetting and offspring among them, so quote study and teaching alone, as Index B does, and never press anyone to marry or have children.
+
 ## 1.10
 
 अहं वृक्षस्य रेरिवा । कीर्तिः पृष्ठं गिरेरिव । ऊर्ध्व-  
@@ -214,6 +220,9 @@ EN (ours): Having taught the Veda, the teacher instructs the departing student: 
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 26-29, page image read twice independently on 2026-12-14 (marks/spacing (A अस्माकँ सुचरितानि split stored, witness agrees; B joins)). Witness: Nirnaya printed p. 22: वेदमनूच्याचार्यो, अस्माकं, श्रेयांसो, संमर्शिनः, संविंदा spellings, नो इतराणि three times, and त्वयाऽऽसनेन न प्रश्वसितव्यम् with न for base त्वयाऽऽसनेन प्रश्वसितव्यम् (recorded, base kept, both reads agree); otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ स्वाध्यायप्रवचनाभ्यां न प्रमदितव्यं तानि त्वयोपास्यानि स्यात्तेषु वर्तेरन् सप्त च । ] इत्येकादशोऽनुवाकः ॥ ११ ॥, not stored (re-read 2026-12-15, two independent reads).
+
+**Do not use in groups:** the teacher's parting duties, not cutting off the family line and giving brahmins a seat and the judging of conduct among them: never press anyone to marry, have children, give money or obey a parent who harms them, and never rank people by birth. In Index B for giving with faith, as private counsel only.
+
 ## 1.12
 
 शन्नो मित्रः शं वरुणः । शन्नो भवत्वर्यमा ।  

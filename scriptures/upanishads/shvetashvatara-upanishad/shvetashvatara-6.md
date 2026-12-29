@@ -227,6 +227,8 @@ EN (ours): The highest secret in the Vedanta, taught in an earlier age, must not
 Status: print-checked
 Check: base: Varma 1916, printed p. 118, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 127: agrees in words.
 
+**Do not use in groups:** the highest secret must not be given to one whose mind is not calmed, and never to anyone who is neither son nor pupil: a rule of that time about whom to teach, never a reason to keep this teaching from anyone, or a word against a person without children or a teacher. Readable, never guidance.
+
 ## 6.23
 
 यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ । तस्यैते कथिता  
