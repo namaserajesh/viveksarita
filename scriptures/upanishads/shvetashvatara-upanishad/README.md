@@ -7,12 +7,13 @@ The *Shvetashvatara Upanishad*: six chapters, 113 verses (16, 17, 21, 22, 14, 23
 (the overnight run). Stage 3 (meanings) done 2026-12-14. Stage 4 (indexes and caution lines) done
 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh review of every line, and two
 new blind reads of the base print) done 2026-12-29. The introduction below is approved after cross review (see the
-Corrections log). Registered in `docs/texts.json` with `released: false`, in the `reading` layer, with no guide
-lines or cover. This is a theistic, largely Shaiva text; which lines suit which audience is settled for the
+Corrections log). Registered in `docs/texts.json` and released
+to the public site on 2026-12-29, in the `reading` layer, with no guide lines or painted cover. The base print is confirmed
+(Rajesh Namase, 2026-12-29). This is a theistic, largely Shaiva text; which lines suit which audience is settled for the
 indexes below, and lines that name Rudra or Shiva are kept out of Index A.
 
-**Name.** The base print's title leaf was not read for this change, so the registry carries no Devanagari title
-(`sa: null`) until a print that names it is read.
+**Name.** The 1925 witness closes the text with इति कृष्णयजुर्वेदीयश्वेताश्वतरोपनिषत्संपूर्णा (printed p. 127), so the registry's
+Devanagari title is श्वेताश्वतरोपनिषत्; the base print names it in Roman letters at the head of its pages.
 
 ## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
@@ -301,7 +302,9 @@ The shared verses (3.8, 4.6, 4.7, 3.16, 3.17) are not candidates here, so the sa
   - **Introduction:** four sentences changed on the review's findings, for 1.15, 2.2, 3.5 and 3.6, and 5.1; nothing else
     in it. Notes were added on 1.6, 1.9, 1.15, 4.17, 5.4, 5.9 and 6.6 and changed on 3.2, 5.11, 6.3 and 6.4; rules 3, 4 and
     5, the index rows of 1.15, 2.10, 4.7, 6.11 and 6.18 and the MAP candidates were corrected.
+- **2026-12-29, base print and release.** Rajesh Namase, 2026-12-29, confirmed the base print. Released to
+  the public site after the second reading.
 
 ## Not yet done
 
-- **Cover and release:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).
+- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).

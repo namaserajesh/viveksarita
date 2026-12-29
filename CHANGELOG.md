@@ -7,8 +7,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ### Added
 - Thirteen Upanishads released, 297 passages: Aitareya, Amritabindu, Vajrasuchika, Niralamba, Sarvasara, Atma, Atmabodha,
   Ekakshara, Garbha, Mantrika, Shariraka, Surya and Savitri. Their base prints are confirmed (Rajesh Namase, 2026-12-29).
-  They are in the reading section, with no guide lines. The Taittiriya and the Shvetashvatara stay unreleased while their
-  letters are read again from the page images.
+  They are in the reading section, with no guide lines.
+- Taittiriya and Shvetashvatara Upanishads released, 144 passages, after a second reading of every letter (see Fixed). Their
+  base prints are confirmed (Rajesh Namase, 2026-12-29). They are in the reading section, with no guide lines.
 - Indexes and 102 caution lines for the ten unreleased Vaishnava Upanishads, and introductions rewritten so that every
   sentence stands on a passage (GitHub issue #235, batch D13). The introductions stay drafts until a second reader has
   checked them. No Sanskrit, English line or status changed.
@@ -42,7 +43,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
 ### Fixed
-- Taittiriya and Shvetashvatara (unreleased), read twice again, blind, from the page images of their base prints, and
+- Taittiriya and Shvetashvatara, read twice again, blind, from the page images of their base prints, and
   once more from the 1925 print they are compared with. The first readings had agreed on letters the pages do not have.
   The Sanskrit now follows the print in 4 anuvakas and 20 verses, misprints of the prints are named where the corrected
   word is stored, and wrong statements about the 1925 print are corrected. 37 English lines changed, most of them from a

@@ -419,8 +419,8 @@
    "short": "Taittiriya",
    "nav": null,
    "in_sentence": "the Taittiriya Upanishad",
-   "sa": null,
-   "attested": null,
+   "sa": "तैत्तिरीयोपनिषत्",
+   "attested": "scriptures/upanishads/taittiriya-upanishad/README.md",
    "lang": "sa",
    "shelf": "scriptures",
    "folder": "scriptures/upanishads/taittiriya-upanishad",
@@ -436,7 +436,7 @@
     "taittiriya"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "anandashram-taittiriya-1889"
    ],
@@ -448,8 +448,8 @@
    "short": "Shvetashvatara",
    "nav": null,
    "in_sentence": "the Shvetashvatara Upanishad",
-   "sa": null,
-   "attested": null,
+   "sa": "श्वेताश्वतरोपनिषत्",
+   "attested": "scriptures/upanishads/shvetashvatara-upanishad/README.md",
    "lang": "sa",
    "shelf": "scriptures",
    "folder": "scriptures/upanishads/shvetashvatara-upanishad",
@@ -466,7 +466,7 @@
     "svetasvatara"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "varma-shvetashvatara-1916"
    ],

@@ -12,13 +12,15 @@ The *Taittiriya Upanishad*: three vallis, 31 anuvakas, all stored, one file per 
 (the overnight run). Stage 3 (meanings) done 2026-12-14. Stage 4 (indexes and caution lines) done
 2026-12-29; no MAP row is added, and MAP candidates are listed below. The introduction below is approved after cross review (see the
 Corrections log). Stage 5 (the final review) and a second pair of blind reads of the base print done 2026-12-29.
-Registered in `docs/texts.json` with `released: false`, in the `reading` layer, with no guide lines or cover.
+Registered in `docs/texts.json` and released
+to the public site on 2026-12-29, in the `reading` layer, with no guide lines or painted cover. The base print is confirmed
+(Rajesh Namase, 2026-12-29).
 Passages already in the Vedic selection (1.11.1, 1.11.2, and excerpts of 1.11.3 and 3.10.1) stay there; stage 3 reuses
 their approved English word for word where the words are the same. The peace chant kept there, सह नाववतु, is not stored
 in this text.
 
-**Name.** The base print's title leaf was not read for this change, so the registry carries no Devanagari title
-(`sa: null`) until a print that names it is read.
+**Name.** The base print heads its pages तैत्तिरीयोपनिषत् and closes with इति तैत्तिरीयोपनिषत्संपूर्णा (printed p. 98), so the
+registry's Devanagari title is तैत्तिरीयोपनिषत्.
 
 ## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
@@ -335,7 +337,9 @@ line.
   that the first read of it had missed. Printed page ranges were corrected on 2.1 to 2.5, and the notes on
   1.3, 1.4, 2.6 and 3.10, the counts of the ingest entry and the account of what is shared with the Vedic selection were
   corrected.
+- **2026-12-29, base print and release.** Rajesh Namase, 2026-12-29, confirmed the base print. Released to
+  the public site after the second reading.
 
 ## Not yet done
 
-- **Cover and release:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).
+- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).

@@ -33,8 +33,8 @@ never to use in a group.
 | Upanishads | [Mandukya Upanishad](upanishads/mandukya-upanishad/README.md) | 12 (the whole text; released 2026-12-29) | Mantra number (`Mandukya 7`); Gaudapada's karikas are stored separately, see below |
 | Upanishads | [Mandukya Karika](upanishads/mandukya-karika/README.md) | 215 (the whole text; unreleased: Sanskrit and our English, reading layer, never guidance) | Chapter and verse (`Mandukya Karika 3.6`) |
 | Upanishads | [Prashna Upanishad](upanishads/prashna-upanishad/README.md) | 67 (the whole text; released 2026-12-29) | prashna.passage in Shankara's numbering (`Prashna 3.6`) |
-| Upanishads | [Taittiriya Upanishad](upanishads/taittiriya-upanishad/README.md) | 31 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | valli.anuvaka (`Taittiriya 2.1`) |
-| Upanishads | [Shvetashvatara Upanishad](upanishads/shvetashvatara-upanishad/README.md) | 113 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | chapter.verse (`Shvetashvatara 4.3`) |
+| Upanishads | [Taittiriya Upanishad](upanishads/taittiriya-upanishad/README.md) | 31 (the whole text; released 2026-12-29) | valli.anuvaka (`Taittiriya 2.1`) |
+| Upanishads | [Shvetashvatara Upanishad](upanishads/shvetashvatara-upanishad/README.md) | 113 (the whole text; released 2026-12-29) | chapter.verse (`Shvetashvatara 4.3`) |
 | Upanishads | [Aitareya Upanishad](upanishads/aitareya-upanishad/README.md) | 33 (the whole text; released 2026-12-29) | adhyaya.khanda.passage (`Aitareya 3.1.3`) |
 | Upanishads | [Kaivalya Upanishad](upanishads/kaivalya-upanishad/README.md) | 24 (the whole text; released 2026-12-27) | passage number (`Kaivalya 16`) |
 | Upanishads | [Amritabindu Upanishad](upanishads/amritabindu-upanishad/README.md) | 22 (the whole text; released 2026-12-29) | passage number (`Amritabindu 12`) |
@@ -153,8 +153,8 @@ The whole Mundaka Upanishad (2026-12-14, released 2026-12-29) is in the `reading
 are offered from their copies in the Vedic selection.
 The whole Mandukya Upanishad (2026-12-14, released 2026-12-29) is in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Prashna Upanishad (2026-12-14, released 2026-12-29) is in the `reading` layer, with no `Guide: yes` lines yet.
-The whole Taittiriya Upanishad (2026-12-14, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
-The whole Shvetashvatara Upanishad (2026-12-14, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
+The whole Taittiriya Upanishad (2026-12-14, released 2026-12-29) is in the `reading` layer, with no `Guide: yes` lines yet.
+The whole Shvetashvatara Upanishad (2026-12-14, released 2026-12-29) is in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Aitareya Upanishad (2026-12-22, released 2026-12-29) is in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Kaivalya and Skanda Upanishads (2026-12-23, released 2026-12-27), and the Amritabindu, Vajrasuchika, Niralamba and Sarvasara (2026-12-23, released 2026-12-29), are in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Chandogya Upanishad (2026-12-23, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet; the Vedic selection keeps its twelve Chandogya excerpts.
@@ -198,8 +198,8 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Mundaka Upanishad (whole text, 2026-12-14; the 1910 Vani Vilas print read twice again from a clearer scan, 2026-12-22, Roer's 1850 and Basu's 1911 prints twice, the 1935 Anandashrama print for ten verses, released 2026-12-29) | 28 (27 with a recorded witness variant, the base kept; 2.2.7: a letter corrected from the witnesses) | 0 | 0 | 36 (both reads match) |
 | Mandukya Upanishad (whole text, 2026-12-14; the 1910 Vani Vilas print read twice again from a clearer scan, 2026-12-22, Roer's 1850 and Basu's 1911 prints once, released 2026-12-29) | 4 (3: a damaged letter both reads left open; 5, 7 and 12: a recorded witness variant with the base kept) | 0 | 0 | 8 (both reads match) |
 | Prashna Upanishad (whole text, 2026-12-14; the 1910 Vani Vilas print read twice again from a clearer scan, 2026-12-22, Roer's 1850 and Basu's 1911 prints read once and checked again, released 2026-12-29) | 36 (a recorded witness variant with the base kept) | 0 | 0 | 31 (both reads match) |
-| Taittiriya Upanishad (whole text, 2026-12-14; the 1889 Anandashrama print read twice, and twice again on 2026-12-29, the Nirnaya Sagar 1925 plain text twice, unreleased) | 17 (a recorded witness variant with the base kept, a corrected misprint, or a letter the reads took differently) | 0 | 0 | 14 (both new reads match) |
-| Shvetashvatara Upanishad (whole text, 2026-12-14; Varma's 1916 print read twice, and twice again on 2026-12-29, the Nirnaya Sagar 1925 plain text twice, unreleased) | 36 (24 with a recorded witness variant, the base kept; 12 with a corrected misprint) | 0 | 0 | 77 (both new reads match) |
+| Taittiriya Upanishad (whole text, 2026-12-14; the 1889 Anandashrama print read twice, and twice again on 2026-12-29, the Nirnaya Sagar 1925 plain text twice, released 2026-12-29) | 17 (a recorded witness variant with the base kept, a corrected misprint, or a letter the reads took differently) | 0 | 0 | 14 (both new reads match) |
+| Shvetashvatara Upanishad (whole text, 2026-12-14; Varma's 1916 print read twice, and twice again on 2026-12-29, the Nirnaya Sagar 1925 plain text twice, released 2026-12-29) | 36 (24 with a recorded witness variant, the base kept; 12 with a corrected misprint) | 0 | 0 | 77 (both new reads match) |
 | Aitareya Upanishad (whole text, 2026-12-22; the 1910 Vani Vilas print read twice from a clear scan, the Nirnaya Sagar 1925 print once, released 2026-12-29) | 8 (a recorded witness variant with the base kept) | 0 | 0 | 25 (both reads match) |
 | Kaivalya Upanishad (whole text, 2026-12-23; the 1925 Nirnaya Sagar print read twice, the Adyar print once, released 2026-12-27) | 14 (a recorded witness variant with the base kept) | 0 | 0 | 10 (both reads match) |
 | Amritabindu Upanishad (whole text, 2026-12-23; the 1925 Nirnaya Sagar print read twice, the Adyar print once, released 2026-12-29) | 16 (a recorded witness variant with the base kept) | 0 | 0 | 6 (both reads match) |

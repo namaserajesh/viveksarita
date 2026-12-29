@@ -1181,6 +1181,10 @@ def release_flag(tmp):
     # Sources page names both (the Niti and Vairagya Shatakas share Telang's 1874 print).
     users = collections.Counter(e for r in texts.RECORDS if r['released'] for e in set(r.get('editions') or []))
     shared = {r['id'] for r in texts.RECORDS if any(users[e] > 1 for e in set(r.get('editions') or []))}
+    # Nor can one that the notes of another released text's edition name (the 1925 print of the 108 Upanishads is a base
+    # for some texts and the witness for others): that note stays on the Sources page while the text is held.
+    editions = {e['id']: json.dumps(e, ensure_ascii=False) for e in json.load(open(os.path.join(ROOT, 'docs', 'editions.json'), encoding='utf-8'))['editions']}
+    shared |= {r['id'] for r in texts.RECORDS if any(re.search(rf"\b{re.escape(r['id'])}\b", editions[e]) for e in users if e not in (r.get('editions') or []))}
     plain = sorted((r['id'] for r in texts.RECORDS if r['released'] and not r.get('parts') and r['id'] not in shared
                     and not stepped & set(by_text[r['id']])),
                    key=lambda t: (len(by_text[t]), t))
