@@ -374,8 +374,8 @@ the best places to look if more candidates are wanted.
 
 | Status | Count |
 |---|---|
-| print-checked | 189 |
-| witness-checked | 13 |
+| print-checked | 190 |
+| witness-checked | 12 |
 | single-source | 0 |
 | doubtful | 0 |
 
@@ -388,7 +388,8 @@ reading is stored and the Wikisource reading recorded on the Check line. A secon
 image blind, from the verse number and leaf alone, and a script compared the two reads: 181 agree letter for letter and
 are `print-checked`. Of the 9 that differed, a third look at the page image settled 2 in the second reader's favor
 (2.14.27 संसारश्चिरवेतालो, 6.1.53.6 शृणोतु; both corrected and `print-checked`) and found 4 where the print itself
-looks misprinted (2.14.37, 5.9.27, 5.10.24, 5.64.12: our reading kept, `doubtful`); 5.9.27 also gained हृतं for हतं.
+looks misprinted (2.14.37, 5.9.27, 5.10.24, 5.64.12: our reading kept, `doubtful`); 5.9.27 also gained हृतं for हतं, wrongly:
+the page has हतं and पश्यामि, seen on 2026-12-29 when a sample was read again, and the verse is corrected and `print-checked`.
 5.50.16 (व or ब in a stacked conjunct) and 6.1.57.10 (a first line that belongs to verse 9, read once) stay
 `witness-checked`, as do the five passages of 2026-11-16. 6.1.120.20 was `doubtful`: both reads give the print's
 दुखदः, and the meter wants दुःखदः. On 2026-11-29 a second print (the 1896 Bombay print, see Sources) settled all five
