@@ -152,8 +152,8 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
   reworded: 2.
 - **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
-  base text. English changed in 7 (action that has begun to bear fruit) and 9 (the six states). Notes changed at 9. No
-  Sanskrit letter and no status changed.
+  base text. English changed in 5 (the spelling Vasistha only), 7 (action that has begun to bear fruit) and 9 (the six
+  states). Notes changed at 9. No Sanskrit letter and no status changed.
 
 ## Not yet done
 

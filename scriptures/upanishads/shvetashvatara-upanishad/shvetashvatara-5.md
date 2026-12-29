@@ -18,7 +18,7 @@ Check: base: Varma 1916, printed p. 81, page image read twice independently on 2
 सर्वाः । ऋषिं प्रसूतं कपिलं यस्तमग्रे ज्ञानैर्बिभर्ति जायमानं च  
 पश्येत् ॥ २ ॥  
 
-EN (ours): He who alone rules over every source, all forms and all sources, who nourishes with all knowledge the seer Kapila, born at the beginning, and saw him being born.
+EN (ours): He who alone rules over every source, all forms and all sources, who nourishes with (every kind of) knowledge the seer Kapila, born at the beginning, and saw him being born.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 82, page image read twice independently on 2026-12-14 (letters (B and witness ज्ञानैर्बिभर्ति, A ज्ञानैर्विभर्ति; B stored)). Witness: Nirnaya printed p. 125: agrees in words.
