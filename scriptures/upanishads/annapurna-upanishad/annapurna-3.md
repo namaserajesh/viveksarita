@@ -42,6 +42,7 @@ EN (ours): Staying in the locked lotus posture, his eyes half open, slowly leavi
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 48, page image read twice independently on 2026-12-24 (leaf n81; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 431, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote as a posture to take to someone whose injury, illness or age makes the lotus posture unsafe or impossible. Readable, never guidance.
 ## 3.5
 
 ततः स्वमनसः स्थैर्यं मनसा विगतैनसा ।  
@@ -92,6 +93,7 @@ EN (ours): By that self, which knows much, sight and the others have been fully 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 49, page image read twice independently on 2026-12-24 (leaf n82; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 432, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone who has a fever or a grave illness, or to their family: "free of fever" is said of inner distress and would sound like a promise of cure. Readable, never guidance.
 ## 3.10
 
 स्वात्मन्येवावतिष्ठेऽहं तुर्यरूपपदेऽनिशम् ।  
@@ -102,6 +104,7 @@ EN (ours): I abide in my own self alone, without pause, in the place whose form 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 49, page image read twice independently on 2026-12-24 (leaf n82; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 432, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone who is dying, bereaved or short of breath: it tells of a breath that grows still, and says it of one sage in samadhi. Readable, never guidance.
 ## 3.11
 
 ज्वालाजालपरिस्पन्दो दग्धेन्धन इवानलः ।  
@@ -112,6 +115,7 @@ EN (ours): as a fire (does), with the stirring of its web of flames, when its fu
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 49, page image read twice independently on 2026-12-24 (leaf n82; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 432, page image read twice independently on 2026-12-24: differs in words, reading तदितोऽस्तं for उदितोऽस्तं.
 
+**Do not use in groups:** Never quote to someone who is dying, bereaved or short of breath: it likens a breath that grows still to a fire gone out. Readable, never guidance.
 ## 3.12
 
 समः समरसाभासस्तिष्ठामि स्वच्छतां गतः ।  
@@ -152,6 +156,7 @@ EN (ours): he left (his) identity with the senses, as the wind that goes through
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 50, page image read twice independently on 2026-12-24 (leaf n83; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 432, page image read twice independently on 2026-12-24: differs in words, reading जहाविन्द्रियतन्मात्रजालं for जहाविन्द्रियतादात्म्यं जालं.
 
+**Do not use in groups:** Never quote to someone who feels cut off from their body, or who is dying or bereaved: it praises a sage for leaving the awareness of the body. Readable, never guidance.
 ## 3.16
 
 सद्योजातशिशुज्ञानं प्राप्तवान् मुनिपुङ्गवः ।  
@@ -162,6 +167,7 @@ EN (ours): The best of sages reached the knowledge of a newborn child. He left t
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 50, page image read twice independently on 2026-12-24 (leaf n83; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 432, page image read twice independently on 2026-12-24: differs in words, reading चित्तं चैत्यदशां for चितश्चैत्यदशां.
 
+**Do not use in groups:** Never quote to or about someone whose mind is impaired by illness or age, or to parents who have lost a newborn: the image of the newborn's knowledge is praise of a sage and would hurt them. Readable, never guidance.
 ## 3.17
 
 चित्सामान्यमथासाद्य सत्तामात्रात्मकं ततः ।  
@@ -192,6 +198,7 @@ EN (ours): Then he became that which is out of the range even of words: which is
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 50, page image read twice independently on 2026-12-24 (leaf n83; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 432, page image read twice independently on 2026-12-24: differs in words, reading ततस्तु संबभूवासौ for ततस्तत्संबभूवासौ; यद्गिरामप्यगोचरः for यद्गिरामप्यगोचरम्.
 
+**Do not use in groups:** Never quote to weigh one religion or school against another: the verse names the same truth the void for those who speak of the void, and Brahman for those who know Brahman. Readable, never guidance.
 ## 3.20
 
 विज्ञानमात्रं विज्ञानविदां यदमलात्मकम् ।  
