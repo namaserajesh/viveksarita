@@ -24,6 +24,8 @@ EN (ours): The one unborn is always within the body, set in the cave. The earth 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 12 and 13, page image read twice independently on 2026-12-23 (leaves n45 and n46; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 445, page image read twice independently on 2026-12-23: differs in words, reading मृत्युमन्तरे for मृन्युमन्तरे.
 
+**Do not use in groups:** Never quote the member on death to someone who is dying or newly bereaved, as if it explained their loss: it speaks of the self within all things. Readable, never guidance.
+
 ## 2.1
 
 अहं ममेति यो भावो देहाक्षादावनात्मनि ।  
@@ -54,6 +56,8 @@ EN (ours): Having given up following the world, having given up following the bo
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 14, page image read twice independently on 2026-12-23 (leaf n47; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 445, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote this to someone who is ill, or who is neglecting food, sleep or medical care: "having given up following the body" could be heard as advice to stop looking after it. Never quote it to someone as a reason to drop family duties or withdraw from people. Readable, never guidance.
+
 ## 2.4
 
 स्वात्मन्येव सदा स्थित्या मनो नश्यति योगिनः ।  
@@ -63,6 +67,8 @@ EN (ours): By constant abiding in their own self alone, a yogi's mind perishes, 
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 14, page image read twice independently on 2026-12-23 (leaf n47; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 445, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote "the mind perishes" to someone in mental distress or living with memory loss: it speaks of a yogi's absorption in the self. Readable, never guidance.
 
 ## 2.5
 
@@ -74,6 +80,8 @@ EN (ours): Giving no opening anywhere to sleep, to talk of the world, to sound a
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 14, page image read twice independently on 2026-12-23 (leaf n47; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 445, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote this to someone who sleeps badly or is worn out, as if sleep were a fault: it gives no opening to sleep, talk of the world or forgetting the self. Readable, never guidance.
+
 ## 2.6
 
 मातापित्रोर्मलोद्भूतं मलमांसमयं वपुः ।  
@@ -83,6 +91,8 @@ EN (ours): The body, risen from the impurity of mother and father, made of impur
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 14, page image read twice independently on 2026-12-23 (leaf n47; see README.md), the two reads agreeing on every letter. The print sets a single danda after the number; the usual double danda is written. Witness: the 1925 Nirnaya Sagar print, printed p. 445, page image read twice independently on 2026-12-23: differs in words, reading ब्रह्मभूय for ब्रह्मीभूय.
+
+**Do not use in groups:** Never quote this to or about anyone from a community that has been called untouchable: the comparison of the body to a Chandala insults them. Never quote it to a parent, a pregnant woman, or anyone ashamed of their body or harming it. Readable, never guidance.
 
 ## 2.7
 
@@ -94,6 +104,8 @@ EN (ours): Dissolve the self in the supreme self, as the space in a pot (is diss
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 14, page image read twice independently on 2026-12-23 (leaf n47; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 445, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote "be silent always" to someone who has been abused or wronged and needs to speak, or to someone who is withdrawn: it speaks of a sage's absorption in the supreme self. Readable, never guidance.
+
 ## 2.8
 
 स्वप्रकाशमधिष्ठानं स्वयंभूय सदात्मना ।  
@@ -104,6 +116,8 @@ EN (ours): Once you have yourself become the self-luminous ground, as the self t
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 15, page image read twice independently on 2026-12-23 (leaf n48; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 445 and 446, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote this to someone who is ill, ashamed of their body, or having thoughts of ending their life: "the egg of the body be cast off" could be heard as a call to die. Readable, never guidance.
+
 ## 2.9
 
 चिदात्मनि सदानन्दे देहरूढामहंधियम् ।  
@@ -113,6 +127,8 @@ EN (ours): Settle the thought of I, which has mounted on the body, in the self t
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 15, page image read twice independently on 2026-12-23 (leaf n48; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 446, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote "be alone always" to someone who is lonely, isolated or grieving: it speaks of the self freed from what is not the self. Readable, never guidance.
 
 ## 2.10
 
@@ -164,6 +180,8 @@ EN (ours): In firm abiding in Brahman one must never be careless. Carelessness i
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 16, page image read twice independently on 2026-12-23 (leaf n49; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 446, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote "carelessness is death" to someone bereaved by an accident, or to someone who blames themselves for a death: it speaks only of lapses in abiding in Brahman. Readable, never guidance.
+
 ## 2.15
 
 यथाऽपकृष्टं शैवालं क्षणमात्रं न तिष्ठति ।  
@@ -183,6 +201,8 @@ EN (ours): One who has aloneness while living is alone without the body too. Hav
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 16, page image read twice independently on 2026-12-23 (leaf n49; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 446, page image read twice independently on 2026-12-23: differs in words, reading भावानघ for भवानघ.
+
+**Do not use in groups:** Never quote this to someone who is lonely, bereaved or near death: "aloneness" here is the freedom of the self, and could be heard as abandonment. Readable, never guidance.
 
 ## 2.17
 
@@ -204,6 +224,8 @@ EN (ours): Making selfhood firm in this, and giving it up in the I and the rest,
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 17, page image read twice independently on 2026-12-23 (leaf n50; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 446, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote "with indifference" to someone who is neglecting themselves or numb from depression: it speaks of no longer taking the ego and the rest as the self. Readable, never guidance.
+
 ## 2.19
 
 ब्रह्मादिस्तम्बपर्यन्तं मृषामात्रा उपाधयः ।  
@@ -223,6 +245,8 @@ EN (ours): Oneself is Brahma, oneself is Vishnu, oneself is Indra, oneself is Sh
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 17, page image read twice independently on 2026-12-23 (leaf n50; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 446, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote this to someone in a manic or psychotic state, who could take "oneself is Brahma, oneself is Vishnu" as a claim about their own person: it speaks of the one self. Readable, never guidance.
 
 ## 2.21
 
@@ -394,6 +418,8 @@ EN (ours): Karmas by the crore, stored up here in the beginningless round of bir
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 20, page image read twice independently on 2026-12-23 (leaf n53; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: differs in words, reading धर्मो विवर्धते for धर्मोऽभिवर्धते.
 
+**Do not use in groups:** Never quote this to someone who is ill, disabled or suffering, as if their trouble came from a store of old karma: it speaks of karmas stored up in the beginningless round of births going to dissolution. Readable, never guidance.
+
 ## 2.38
 
 धर्ममेघमिमं प्राहुः समाधिं योगवित्तमाः ।  
@@ -413,6 +439,8 @@ EN (ours): When by this the net of latent impressions has been dissolved without
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 20, page image read twice independently on 2026-12-23 (leaf n53; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote this to excuse a teacher or anyone else who has harmed people, as if samadhi cancelled what they did: it speaks of the heap of karma called merit and sin being pulled up root and all. Readable, never guidance.
 
 ## 2.40
 
@@ -474,6 +502,8 @@ EN (ours): One who nowhere has the sense of I toward the body and the senses, or
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 21, page image read twice independently on 2026-12-23 (leaf n54; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote this to someone who feels cut off from their own body or from the world, as if that distress were liberation: it describes a person who knows the self. Readable, never guidance.
+
 ## 2.46
 
 न प्रत्यग्ब्रह्मणोर्भेदं कथाऽपि ब्रह्मसर्गयोः ।  
@@ -493,6 +523,8 @@ EN (ours): One who stays the same when this (body) is honored by the good and al
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 21, page image read twice independently on 2026-12-23 (leaf n54; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote this to someone who is being abused, bullied or attacked: it describes a liberated person and does not ask anyone to put up with cruelty. Readable, never guidance.
 
 ## 2.48
 
@@ -514,6 +546,8 @@ EN (ours): As long as there is experience of happiness and the rest, karma that 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 22, page image read twice independently on 2026-12-23 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote this to someone who is ill, disabled, abused or bereaved, as if their suffering were the fruit of their own deeds: it speaks of karma that has begun to bear fruit. Readable, never guidance.
+
 ## 2.50
 
 अहं ब्रह्मेति विज्ञानात् कल्पकोटिशतार्जितम् ।  
@@ -524,6 +558,8 @@ EN (ours): Through the knowledge, I am Brahman, stored karma, earned over a hund
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 22, page image read twice independently on 2026-12-23 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote this to excuse a teacher or anyone else who has harmed people, as if knowledge cancelled what they did: it speaks of stored karma going to dissolution through the knowledge I am Brahman. Readable, never guidance.
+
 ## 2.51
 
 स्वमसङ्गमुदासीनं परिज्ञाय नभो यथा ।  
@@ -533,6 +569,8 @@ EN (ours): Having fully known oneself as unattached and indifferent, like the sk
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 22, page image read twice independently on 2026-12-23 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote this to excuse a teacher or anyone else who harms people, as if their deeds could not touch them: a person stays answerable for what they do. Readable, never guidance.
 
 ## 2.52
 
@@ -554,6 +592,8 @@ EN (ours): Karma that began before the rising of knowledge does not perish throu
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 22, page image read twice independently on 2026-12-23 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote this to someone who is ill or suffering, as if their pain were a debt that must run its course: it speaks of karma giving its own fruit, like an arrow let go at a target. Readable, never guidance.
+
 ## 2.54
 
 व्याघ्रबुद्ध्या विनिर्मुक्तो बाणः पश्चात्तु गोमतौ ।  
@@ -563,6 +603,8 @@ EN (ours): An arrow released with the thought of a tiger does not stop afterward
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 22, page image read twice independently on 2026-12-23 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote this to someone who has caused harm by accident or mistake, or to those they harmed: an arrow released at a tiger does not stop at the thought of a cow. Readable, never guidance.
 
 ## 2.55
 
@@ -574,6 +616,8 @@ EN (ours): One who comes to the self as, I am ageless, I am undying: for that pe
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 23, page image read twice independently on 2026-12-23 (leaf n56; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote "I am ageless, I am undying" to someone who is dying or bereaved, or in reply to a fear of illness: it speaks of the self, and the body does age and die. Readable, never guidance.
+
 ## 2.56
 
 प्रारब्धं सिध्यति तदा यदा देहात्मना स्थितिः ।  
@@ -584,6 +628,8 @@ EN (ours): Begun karma holds good at the time when one stands as the body. Takin
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 23, page image read twice independently on 2026-12-23 (leaf n56; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote this to someone who is ill or in pain, as if their body did not matter: it denies only that the body is the self. Readable, never guidance.
+
 ## 2.57
 
 प्रारब्धकल्पनाऽप्यस्य देहस्य भ्रान्तिरेष हि ॥ ५७ ॥  
@@ -592,6 +638,8 @@ EN (ours): Even the supposition of begun karma for this body is indeed a delusio
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 23, page image read twice independently on 2026-12-23 (leaf n56; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: differs in words, reading भ्रान्तिरेव for भ्रान्तिरेष.
+
+**Do not use in groups:** Never quote this to someone who is ill or in pain, as if their illness were a delusion: it calls even the supposition of begun karma for this body a delusion. Readable, never guidance.
 
 ## 2.58
 
@@ -603,6 +651,8 @@ EN (ours): How could what is superimposed have truth? How could the untrue have 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 23, page image read twice independently on 2026-12-23 (leaf n56; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints कुतस्त[स]त्त्वमसत्यस्य. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote this to someone bereaved, or to parents who have lost a child or a pregnancy: "how could the unborn have an end" would deny their loss. Readable, never guidance.
+
 ## 2.59
 
 ज्ञानेनाज्ञानकार्यस्य समूलस्य लयो यदि ।  
@@ -612,6 +662,8 @@ EN (ours): If the effect of ignorance is dissolved by knowledge, root and all, h
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 23, page image read twice independently on 2026-12-23 (leaf n56; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 447 and 448, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote "the dull" at a person who asks an honest question or has a learning disability: it speaks of those who doubt how the body remains. Readable, never guidance.
 
 ## 2.60
 
@@ -683,6 +735,8 @@ EN (ours): Where has it gone, or by whom was it taken, where has this world diss
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 24, page image read twice independently on 2026-12-23 (leaf n57; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 448, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote this to someone who is frightened because the world feels unreal to them, or who is newly bereaved: the knower asks where the world has dissolved. Readable, never guidance.
+
 ## 2.67
 
 किं हेयं किमुपादेयं किमन्यत् किं विलक्षणम् ।  
@@ -703,6 +757,8 @@ EN (ours): Here I see nothing, I hear nothing, I know nothing. By my own self al
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 24, page image read twice independently on 2026-12-23 (leaf n57; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 448, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote this to someone losing their sight, hearing or memory: it speaks of a state in which there is no second thing to perceive. Readable, never guidance.
+
 ## 2.69
 
 असङ्गोऽहमनङ्गोऽहमलिङ्गोऽहमहं हरिः ।  
@@ -713,6 +769,8 @@ EN (ours): I am unattached, I am without limbs, I am without mark, I am Hari. I 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 24, page image read twice independently on 2026-12-23 (leaf n57; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 448, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote "I am without limbs" to or about someone who has lost a limb or lives with a disability: it speaks of the self, which has no parts. Never quote it to someone in a manic or psychotic state, who could take "I am Hari" as a claim about their own person. Readable, never guidance.
+
 ## 2.70
 
 अकर्ताऽहमभोक्ताऽहमविकारोऽहमव्ययः ।  
@@ -722,6 +780,8 @@ EN (ours): I am not the doer, I am not the enjoyer, I am changeless, I am undimi
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 24, page image read twice independently on 2026-12-23 (leaf n57; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 448, page image read twice independently on 2026-12-23: differs in words, reading शुद्धो बोधस्वरूपोऽहं for शुद्धबोधस्वरूपोऽहं.
+
+**Do not use in groups:** Never quote "I am not the doer" to someone who has been wronged, or let it excuse a person who has done harm: it speaks of the self, and leaves a person answerable for what they do. Never quote it to someone in a manic or psychotic state, who could take "I am Sadashiva" as a claim about their own person. Readable, never guidance.
 
 ## 2.71
 

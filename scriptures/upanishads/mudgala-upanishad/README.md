@@ -5,8 +5,8 @@ The *Mudgala Upanishad*: 30 numbered passages in four khandas: nine verses with 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
-not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are
+listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft waiting for approval. The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text मुद्गलोपनिषत्, so the registry's Devanagari title is मुद्गलोपनिषत्. The 1925 print
@@ -17,17 +17,25 @@ line that names the text, which ends with इत्युपनिषत् insi
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (draft, waiting for approval)
 
-> The Mudgala Upanishad explains the Purusha Sukta, the Vedic hymn of the person. The first khanda goes through the
-> hymn by the opening words of its verses and says what they teach: Vishnu's pervading of place and time, his gift of
-> liberation, his fourfold form, and creation as a sacrifice (1.1 to 1.9). In the second, Vasudeva teaches Indra the
-> supreme secret: the person, Narayana, takes on a form that frees by being seen, divides himself into four, and
-> through the fourth part teaches Brahma to create by an inner offering of the body (2.1 to 2.7). The third says that
-> the one god is born in many ways, is meditated on differently by different beings, and that one becomes what one
-> meditates on (3.1 to 3.3). The fourth describes Brahman as beyond the burnings, sheaths, waves and changes, and says
-> that the highest person, joined with these, becomes the living being (4.1 to 4.9). It ends with the fruits promised
-> for study and the rules for teaching it (4.10 and 4.11).
+> The Mudgala Upanishad explains the settled meaning of the Purusha Sukta, the hymn of the person (1.1). The
+> first khanda goes through the hymn by the opening words of its verses and says what they teach: Vishnu's
+> pervading of place and time, his gift of liberation, his fourfold form, the arising of nature and of the
+> person from Hari, and creation as a sacrifice (1.1 to 1.9).
+>
+> In the second khanda Vasudeva teaches Indra the supreme secret by means of the two Purusha Suktas (2.1): the
+> person, Narayana, takes on a form that gives liberation by merely being seen (2.2, 2.3), makes himself
+> fourfold (2.4), and through the fourth part, Aniruddha Narayana, teaches Brahma to create, meditating on the
+> senses as priests and on the body as the offering (2.5). The way of liberation is told with the sacrifice of
+> creation (2.6, 2.7). The third khanda says that the one god, though never being born, is born in many ways
+> (3.1), is meditated on differently by different beings (3.2), and that one becomes what one meditates on
+> (3.3).
+>
+> The fourth khanda describes Brahman as beyond the three burnings, the six sheaths, the six waves and the six
+> changes of state (4.1 to 4.8), and says that the highest person, joined with these, becomes the living being
+> (4.9). It ends with the fruits promised for daily study (4.10) and the rules for teaching the meaning,
+> exceedingly secret, in the student's right ear (4.11).
 
 ## Numbering
 
@@ -195,6 +203,68 @@ Places marked as uncertain:
 - 4.11: असंवत्सरवेदिने kept literal; न बहुशो वदेत् ("not many times") stands beside असकृत् ("more than once"), and
   both are translated as they stand.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Mudgala explains the
+   Purusha Sukta as the teaching of Vishnu and Narayana, and it rests on the Upanishads' own belief about
+   creation, liberation and study; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`mudgala.md`](mudgala.md), copy the Sanskrit exactly, and give the reference and our meaning in the same
+   message. Quote only the line the row gives, unless the row says otherwise.
+2. Format: `Mudgala 3.1: "एको देवो बहुधा निविष्ट अजायमानो बहुधा विजायते" (the one god, having entered in many
+   ways, though never being born, is born in many ways).`
+3. Hard lines apply: a line supports the point and never labels a person. The fruits of study include
+   purification from going to one's mother, one's daughter or another's wife (4.10): that passage is never
+   quoted to a survivor, to an offender as an excuse, or as a promise of health, sons and wealth. The teaching
+   is called exceedingly secret and is shut to the uninitiated (4.11); never use it to tell anyone they are
+   unfit to learn, and never to a child or student told to keep something secret.
+4. Never hand the body meditated on as the offering (2.5) to someone drawn to fasting or burning as an
+   offering, and never use "one becomes what one meditates on" (3.3), which names only the Brahmin, as a sign
+   that the teaching is closed to anyone by birth.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| The one god, never born, born in many ways | **3.1** | एको देवो बहुधा निविष्ट अजायमानो बहुधा विजायते | The one god, having entered in many ways, though never being born, is born in many ways. Quote the whole line; it is the whole passage. |
+| The person, Narayana, was, is and will be | **2.3** | नारायणो भूतं भव्यं भविष्यच्चासीत् | The person, Narayana, was what has been, what is and what will be. And he it is who was the giver of liberation to all. And he is greater than all greatness. No one at all is greater than he. Quote these words only; the passage goes on to call him the giver of liberation to all, greater than all greatness. |
+| Joined with these, the highest person becomes the living being | **4.9** | एतद्योगेन परमपुरुषो जीवो भवति नान्यः | By being joined with these, the highest person becomes the living being, no other. Quote the whole line; "these" are the burnings, sheaths, waves, changes and errors named in 4.1 to 4.8. |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Meditated on differently by different beings | **3.2** | तमेतमग्निरित्यध्वर्यव उपासते | The Adhvaryu priests meditate on him, this very one, as fire (and) as the Yajus, for he joins all this together. The Saman singers (meditate on him) as the Saman, for in him all this is established. The serpents (meditate on him) as poison, those who know serpents as the serpent, the gods as nourishment, human beings as wealth, the demons as maya, the fathers as svadha, those who know the divine folk as the divine folk, the Gandharvas as form, the Apsarases as scent. Quote these words only, for oneself; the passage goes on through the Saman singers, serpents, gods, human beings, demons, fathers, Gandharvas and Apsarases, each meditating on him in their own way. |
+| Whoever knows this so is liberated | **1.9** | य एवमेतज्जानाति स हि मुक्तो भवेदिति | By the one beginning With the sacrifice, the conclusion, of creation and of liberation, is stated. Whoever knows this so is indeed liberated. Quote the second line only, for oneself; the first line says the conclusion of creation and of liberation is stated by the verse beginning With the sacrifice. A promise of the text, never a verdict on anyone. |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in
+its block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out
+of guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
+above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
+"Not yet done", each tested against its passage; no lead was dropped.
+
+| Passages | Why |
+|---|---|
+| 2.5 | Never quote to someone thinking of harming themselves or ending their life, or drawn to fasting or burning as an offering: it says to meditate on the body as the offering and to make the offering in the fire. Never guidance |
+| 2.7 | Never quote to someone who is gravely ill or mourning an early death: it ties a full life to knowing this teaching. Never guidance |
+| 3.3 | Never quote to someone as a sign that this teaching is closed to them by birth: it names only the Brahmin. Never guidance |
+| 4.3 | Never quote to someone distressed about their body: it lists the body as skin, flesh, blood, bone, sinew and marrow. Never guidance |
+| 4.7 | Never quote to someone who is hungry, grieving, old or dying, as if these were only waves that do not touch them: hunger, thirst, grief, delusion, old age and death are the six waves. Never guidance |
+| 4.8 | Never quote to someone hurt by caste or shamed for their family or looks, as if the wrong done to them were only their own error: family, lineage, birth group, class, stage of life and form are the six errors. Never guidance |
+| 4.10 | Never quote to a survivor of incest, rape or abuse, or to anyone harmed by another's drinking or adultery: it says that the one who did it is purified by study. Never quote it to someone who is ill, childless or poor: it promises health, sons and wealth. Never quote it to an offender as an excuse. Never guidance |
+| 4.11 | Never quote to someone to tell them that they are unfit to learn: it shuts out the uninitiated and those who have not studied the Veda. Never quote it to a child or student whom a teacher has told to keep something secret: it calls the teaching exceedingly secret and has it taught in the ear. Never guidance |
+
+No caution lead was dropped: each lead under "Not yet done" was tested against its passage and held. The rest
+of the text carries no caution.
+
+**MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 3.1,
+the one god born in many ways; 2.3, the person who was, is and will be; 4.9, the highest person become the
+living being.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-23, ingest.** Two readers transcribed the 30 passages from the page images of the 1921 Adyar print, each
@@ -214,28 +284,17 @@ Places marked as uncertain:
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   base text. English changed in 3.3 ("comes to be of that form"). No Sanskrit letter and no status changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (2), the do-not-use list,
+  MAP candidates in this README with no MAP row added, and a caution line in the block of 8 passages, with
+  their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against the passage. The
+  draft introduction was reviewed sentence by sentence and rewritten; it is still a draft waiting for
+  approval. In `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit,
+  English line or status was changed.
+
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **2.5:** Never quote to someone thinking of harming themselves or ending their life, or drawn to fasting or
-    burning as an offering: it says to meditate on the body as the offering and to make the offering in the fire.
-  - **2.7:** Never quote to someone who is gravely ill or mourning an early death: it ties a full life to knowing this
-    teaching.
-  - **3.3:** Never quote to someone as a sign that this teaching is closed to them by birth: it names only the
-    Brahmin.
-  - **4.3:** Never quote to someone distressed about their body: it lists the body as skin, flesh, blood, bone, sinew
-    and marrow.
-  - **4.7:** Never quote to someone who is hungry, grieving, old or dying, as if these were only waves that do not
-    touch them.
-  - **4.8:** Never quote to someone hurt by caste or shamed for their family or looks, as if the wrong done to them
-    were only their own error.
-  - **4.10:** Never quote to a survivor of incest, rape or abuse, or to anyone harmed by another's drinking or
-    adultery: it says that the one who did it is purified by study. Never quote it to someone who is ill, childless or
-    poor: it promises health, sons and wealth. Never quote it to an offender as an excuse.
-  - **4.11:** Never quote to someone to tell them that they are unfit to learn: it shuts out the uninitiated and those
-    who have not studied the Veda. Never quote it to a child or student whom a teacher has told to keep something
-    secret: it calls the teaching exceedingly secret and has it taught in the ear.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
+- **Introduction:** the draft above waits for approval after a cross review.
+- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).
