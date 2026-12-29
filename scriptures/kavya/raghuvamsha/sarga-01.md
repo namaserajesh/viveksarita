@@ -28,8 +28,8 @@ Check: base Kale's 1922 print, printed p. 4 (scan leaf 57), page image read once
 
 EN (ours): Let the good, who can tell good work from bad, hear it: gold shows its purity, or its dross, only in the fire.
 
-Status: print-checked  
-Check: base Kale's 1922 print, printed p. 5 (scan leaf 58), page image read once on 2026-11-29; GRETIL Ragh_1.10: agrees. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
+Status: witness-checked  
+Check: base Kale's 1922 print, printed p. 5 (scan leaf 58), page image read once on 2026-11-29; GRETIL Ragh_1.10: agrees. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted. Blind second read of the page image (2026-11-29): no difference reported. A third, blind reading on 2026-12-29 from the same page found संळक्ष्यते, with ळ, which the two earlier reads had not reported; an enlarged look confirms it. संलक्ष्यते is stored, as GRETIL has it (the print uses the same odd type in काळ on p. 4).
 
 ## 1.21
 जुगोपात्मानमत्रस्तो भेजे धर्ममनातुरः ।  
@@ -47,8 +47,8 @@ Guide: yes
 
 EN (ours): Silence alongside knowledge, forbearance alongside power, giving without boasting: in him each virtue came paired with another, as if virtues bore offspring.
 
-Status: print-checked  
-Check: base Kale's 1922 print, printed p. 9 (scan leaf 62), page image read once on 2026-11-29; GRETIL Ragh_1.22: agrees. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
+Status: witness-checked  
+Check: base Kale's 1922 print, printed p. 9 (scan leaf 62), page image read once on 2026-11-29; GRETIL Ragh_1.22: agrees. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted. Blind second read of the page image (2026-11-29): no difference reported. A third, blind reading on 2026-12-29 from the same page found गुणानुबन्धित्त्वात्, with a doubled त्, which the two earlier reads had not reported; an enlarged look confirms it. गुणानुबन्धित्वात् is stored, as Mallinatha's gloss on the page and GRETIL have it.
 Guide: yes
 
 ## 1.28
@@ -57,8 +57,8 @@ Guide: yes
 
 EN (ours): A good man, even one he disliked, he valued as a sick man values medicine; a wicked one, even if dear to him, he cut off like a finger bitten by a snake.
 
-Status: print-checked  
-Check: base Kale's 1922 print, printed p. 11 (scan leaf 64), page image read once on 2026-11-29; GRETIL Ragh_1.28: agrees apart from a slip in the e-text (tvājyo for त्याज्यो); the print is kept. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
+Status: witness-checked  
+Check: base Kale's 1922 print, printed p. 11 (scan leaf 64), page image read once on 2026-11-29; GRETIL Ragh_1.28: agrees apart from a slip in the e-text (tvājyo for त्याज्यो); the print is kept. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted. Blind second read of the page image (2026-11-29): no difference reported. A third, blind reading on 2026-12-29 from the same page found प्रियोऽयासीद्, with प् missing, a misprint which the two earlier reads had not reported; an enlarged look confirms it. प्रियोऽप्यासीद् is stored, as GRETIL has it; Mallinatha's gloss on the page has प्रियोऽपि.
 
 **Do not use in groups:** private counsel only (for choosing one's own advisers and company); pointed at a named person, the second line calls them wicked and to be cut off.
 

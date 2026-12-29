@@ -82,8 +82,8 @@ the commentary printed in the base volume.
 
 | Status | Count |
 |---|---|
-| print-checked | 21 |
-| witness-checked | 1 |
+| print-checked | 18 |
+| witness-checked | 4 |
 | single-source | 0 |
 | doubtful | 0 |
 
@@ -95,6 +95,9 @@ misprint, or a mark the two reads took differently that a third look at the page
 ## Corrections log
 
 - **1.79:** the print's misprint corrected to प्रतिबध्नाति (confirmed by the meter, Mallinatha's gloss and the witness); logged on the verse's Check line.
+- **1.10, 1.22 and 1.28 (2026-12-29):** the live texts were read again, blind, from the page (Rajesh Namase, 2026-12-29). The print has संळक्ष्यते
+  in 1.10, गुणानुबन्धित्त्वात् in 1.22 and प्रियोऽयासीद् in 1.28, three slips the two reads of 2026-11-29 had not reported. The stored words
+  were right and stay; the three verses are now `witness-checked`, and their Check lines name the slips.
 - **8.84:** the print's समुपस्थिते kept.
 - **Canto 17:** Pandit's print marks no avagraha (सोभूत् for सोऽभूत्); its spelling is kept.
 
