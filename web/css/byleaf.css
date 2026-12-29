@@ -43,7 +43,7 @@
 .byleaf-book {
   --margin-l: clamp(2rem, 6vw, 4.5rem); --margin-r: clamp(1.75rem, 5vw, 4rem);
   --hole: 0.5625rem; --hole-top: var(--space-6); --hole-at: calc(var(--margin-l) / 2) calc(var(--hole-top) + var(--hole));   /* the string hole: its radius, and its top edge from the leaf's */
-  --pile-in: 3px;   /* how far each leaf below is drawn in at the sides */
+  --pile-in: min(3px, (var(--margin-l) / 2 - var(--hole) - 1px) / 6);   /* how far each leaf below is drawn in at the sides: less in a narrow margin, so the ends of all six stay clear of the hole */
   position: relative; display: grid; width: min(100%, 62rem); margin: auto;   /* auto margins: centered when it fits, from the top when it scrolls */
 }
 .byleaf-book > * { grid-area: 1 / 1; }
@@ -51,8 +51,8 @@
 .byleaf-pile span {   /* one leaf's edge under the open one */
   position: absolute; inset: 0 calc(var(--k) * var(--pile-in)); translate: 0 calc(var(--k) * 3px);
   background: color-mix(in oklab, var(--leaf-paper-under) calc(100% - var(--k) * 3%), black);
-  border-radius: var(--leaf-radius); box-shadow: 0 1px 0 oklch(0% 0 0 / 0.35);   /* the line under each edge keeps the leaves apart */
-  /* Punched where the open leaf is, each a hair lower than the one above, so the hole has the depth of the pile. */
+  border-radius: var(--leaf-radius); box-shadow: inset 0 -1px 0 oklch(0% 0 0 / 0.3);   /* the line along each edge keeps the leaves apart */
+  /* Punched where the open leaf is, each a little lower than the one above, so the cut edges of the pile show at the top of the hole. */
   --hole-at: calc(var(--margin-l) / 2 - var(--k) * var(--pile-in)) calc(var(--hole-top) + var(--hole) - var(--k) * 2.25px);
 }
 
@@ -198,7 +198,7 @@
   .byleaf-tools :is(.btn-quiet, .btn-text) { padding: 0 var(--space-3); }
   .byleaf-foot { gap: var(--space-3); }
   .byleaf-body { padding-block: var(--space-5); }
-  .byleaf-book { --hole-top: var(--space-5); --pile-in: 1px; }   /* a narrow margin: the ends of the leaves below stay clear of the hole */
+  .byleaf-book { --hole-top: var(--space-5); }
   .byleaf-top { gap: var(--space-3); }
   .byleaf-margin { padding-block: var(--space-5); }
 }
