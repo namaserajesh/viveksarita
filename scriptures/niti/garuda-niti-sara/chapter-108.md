@@ -1,6 +1,6 @@
 # Garuda Purana Niti-sara, chapter 108
 
-Chapter 108 only, 29 verses, from the Khemraj print (see README.md), folio 69, leaves 157 and 158. Read twice separately on 2026-12-29 by the same agent, not by independent readers, so no verse is print-checked. Witness: the Jivananda Vidyasagara print of 1890, printed pp. 266 to 268 (leaves n285 to n287), compared verse by verse. No English meanings yet: stage 3 is not done. The speaker line सूत उवाच stands before verse 1 in both prints and is not stored as a verse.
+Chapter 108 only, 29 verses, from the Khemraj print (see README.md), folio 69 (leaf 157, verses 1 to 20 and the start of 21) and folio 70 (leaf 158, the rest). Read twice on 2026-12-29 by one agent, then read afresh by a reviewer and corrected to the page; no verse is print-checked. Witness: the Jivananda Vidyasagara print of 1890, printed pp. 266 to 268 (leaves n285 to n287), compared verse by verse. No English meanings yet: stage 3 is not done. The speaker line सूत उवाच stands before verse 1 in both prints and is not stored as a verse.
 
 ## 108.1
 
@@ -8,7 +8,7 @@ Chapter 108 only, 29 verses, from the Khemraj print (see README.md), folio 69, l
 राजादिभ्यो हितं पुण्यमायुःस्वर्गादिदायकम् ॥ १ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.2
 
@@ -16,7 +16,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 नासद्भिरिहलोकाय परलोकाय वा हितम् ॥ २ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.3
 
@@ -24,7 +24,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 विरोधं सह मित्रेण संप्रीतिं शत्रुसेविना ॥ ३ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: differs in words: दुष्टस्य चैव for अदुष्टस्य तु; the base reading is kept pending review, since the witness reading is the one the sense expects. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: differs in words: दुष्टस्य चैव for अदुष्टस्य तु; the base reading is kept, though the witness reading is the one the sense expects. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.4
 
@@ -32,7 +32,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 दुष्टानां संप्रयोगेण पण्डितोऽप्यवसीदति ॥ ४ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.5
 
@@ -40,7 +40,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 शूद्रमक्षरसंयुक्तं दूरतः परिवर्जयेत् ॥ ५ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.6
 
@@ -48,7 +48,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 कार्य्यकारणमाश्रित्य कालं क्षिपति पण्डितः ॥ ६ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.7
 
@@ -56,7 +56,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 कालः सुप्तेषु जागर्त्ति कालो हि दुरतिक्रमः ॥ ७ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.8
 
@@ -64,7 +64,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 कालो जनयते सृष्टिं पुनः कालोऽपि संहरेत् ॥ ८ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: differs in words: चरते for हरते and वर्द्धते for वर्तते; the base readings are kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: differs in words: चरते for हरते and वर्द्धते for वर्तते; the base readings are kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.9
 
@@ -72,7 +72,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 स्थूलसंग्रहचारेण सूक्ष्मचारान्तरेण च ॥ ९ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: differs in words: सूक्ष्माचारान्तरेण for सूक्ष्मचारान्तरेण; the base reading is kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: differs in words: सूक्ष्माचारान्तरेण for सूक्ष्मचारान्तरेण; the base reading is kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.10
 
@@ -80,7 +80,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 सर्वज्ञो येन चेन्द्रोऽभूद्दैत्यान्हत्वाप्नुयाद्दिवम् ॥ १० ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed pp. 266 and 267 (leaves n285 and n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed pp. 266 and 267 (leaves n285 and n286), read once on 2026-12-29: agrees in words; इममूचे is printed इममूचै there. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.11
 
@@ -88,7 +88,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 अश्वमेधेन यष्टव्यं महापातकनाशनम् ॥ ११ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.12
 
@@ -96,7 +96,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 अलुब्धैः सह मित्रत्वं कुर्वाणो नावसीदति ॥ १२ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.13
 
@@ -104,7 +104,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 परवेश्मनि वासं च न कुर्वीत कदाचन ॥ १३ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: differs in words: परदारं परार्थञ्च परिहासं परस्त्रिया for परीवादं परार्थं च परिहासं परस्त्रियम्; the base reading is kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: differs in words: परदारं परार्थञ्च परिहासं परस्त्रिया for परीवादं परार्थं च परिहासं परस्त्रियम्; the base reading is kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.14
 
@@ -112,7 +112,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 अहितो देहजो व्याधिर्हितमारण्यमौषधम् ॥ १४ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.15
 
@@ -120,7 +120,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 तन्मित्रं यत्र विश्वासः स देशो यत्र जीव्यते ॥ १५ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.16
 
@@ -128,7 +128,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 सा भार्य्या या प्रियं ब्रूते स पुत्रो यस्तु जीवति ॥ १६ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.17
 
@@ -136,7 +136,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 गुणधर्मविहीनो यो निष्फलं तस्य जीवनम् ॥ १७ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.18
 
@@ -144,7 +144,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 सा भार्य्या या पतिप्राणा सा भार्य्या या पतिव्रता ॥ १८ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words; its third सा is printed मा. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words; its third सा is printed मा. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.19
 
@@ -152,7 +152,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 अल्पभुक्ताल्पभाषी च सततं मङ्गलैर्युता ॥ १९ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: differs in words: हिता स्नाता for नित्य स्नाता and अल्पभक्ताल्पभाषिणी for अल्पभुक्ताल्पभाषी च; the base readings are kept. The base print's footnotes give हितास्नाता and भाषिणी as other readings. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: differs in words: हिता स्नाता for नित्य स्नाता and अल्पभक्ताल्पभाषिणी for अल्पभुक्ताल्पभाषी च; the base readings are kept. The base print's footnotes give हितास्नाता and भाषिणी as other readings. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.20
 
@@ -160,7 +160,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 सततं प्रियवक्त्री च सततं त्वृतुकामिनी ॥ २० ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: differs in words: ऋतुकामिनी for त्वृतुकामिनी; the base reading is kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: differs in words: ऋतुकामिनी for त्वृतुकामिनी; the base reading is kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.21
 
@@ -168,7 +168,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 यस्येदृशी भवेद्भार्य्या स देवेन्द्रो न मानुषः ॥ २१ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: differs in word order: देवेन्द्रो न स मानुषः for स देवेन्द्रो न मानुषः; the base reading is kept. The base prints भवेद्भाय्या without the reph, a slip of type; भवेद्भार्य्या is stored, as the witness has it. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folios 69 and 70, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: differs in word order: देवेन्द्रो न स मानुषः for स देवेन्द्रो न मानुषः; the base reading is kept. The base prints भवेद्भाय्या without the reph, a slip of type; भवेद्भार्य्या is stored, as the witness has it. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.22
 
@@ -176,7 +176,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 उत्तरोत्तरवादा स्या सा जरा न जरा जरा ॥ २२ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words; it prints वादास्या as one word. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words; it prints वादास्या as one word. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.23
 
@@ -184,7 +184,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 कुक्रिया त्यक्तलज्जा च सा जरा न जरा जरा ॥ २३ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed pp. 267 and 268 (leaves n286 and n287), read once on 2026-12-29: differs in words: श्रितान्यत्र for श्रितान्यञ्च; the base reading is kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed pp. 267 and 268 (leaves n286 and n287), read once on 2026-12-29: differs in words: श्रितान्यत्र for श्रितान्यञ्च; the base reading is kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.24
 
@@ -192,7 +192,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 अल्पाल्पेन तु सन्तुष्टा सा प्रिया न प्रिया प्रिया ॥ २४ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.25
 
@@ -200,7 +200,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 ससर्पे च गृहे वासो मृत्युरेव न संशयः ॥ २५ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: agrees in words; ससर्पे is printed ममर्पे there. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: agrees in words; ससर्पे is printed ममर्पे there. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.26
 
@@ -208,7 +208,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 कुरु पुण्यमहोरात्रं स्मर नित्यमनित्यताम् ॥ २६ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.27
 
@@ -218,7 +218,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 सेव्या न स्त्री विदग्धा परपुरगमना भ्रान्तचित्ता विरक्ता ॥ २७ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: differs in words: व्यालीकण्ठप्रदेशादपि च फणभृतो भीषणा for व्यालीकण्ठप्रदेशाह्यपि च फणभृद्भीषणा; the base reading is kept. Two slips of type in the base are corrected: फणभृंद्भीषणा, with a stray dot, to फणभृद्भीषणा, and विराक्त to विरक्ता, as the witness has it. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: differs in words: व्यालीकण्ठप्रदेशादपि च फणभृतो भीषणा for व्यालीकण्ठप्रदेशाह्यपि च फणभृद्भीषणा; the base reading is kept. Two slips of type in the base are corrected: फणभृंद्भीषणा, with a stray dot, to फणभृद्भीषणा, and विराक्त to विरक्ता, as the witness has it. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.28
 
@@ -226,7 +226,7 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 उत्पद्यते दैववशात्कदाचिद्वेश्यासु रागो न भवेत्कदाचित् ॥ २८ ॥  
 
 Status: doubtful  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: does not have this verse; its verse 28 is the base print's verse 29. The base print sets a parenthetical passage and a question mark in this verse, both kept as printed. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: does not have this verse; its verse 28 is the base print's verse 29. The base print sets a parenthetical passage and a question mark in this verse, both kept as printed. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
 
 ## 108.29
 
@@ -234,4 +234,4 @@ Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one 
 देहे च बाल्यादिवयोऽन्विते च कालावृतोऽसौ लभते धृतिं कः ॥ २९ ॥  
 
 Status: witness-checked  
-Check: base: the Khemraj print, folio 69, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: its verse 28; differs in words: धृतिः कः for धृतिं कः; the base reading is kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.
+Check: base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: its verse 28; differs in words: धृतिः कः for धृतिं कः; the base reading is kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build.

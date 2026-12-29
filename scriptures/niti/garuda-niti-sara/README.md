@@ -30,8 +30,8 @@ has 28 verses, because it does not have the base print's verse 28; its verse 28 
 
 - **Base:** the Garuda Mahapurana printed at Mumbai by Kshemaraja, son of Shrikrishnadasa, at the
   Shri Venkateshwar Steam Press. The title page carries no year; the closing colophon (leaf n544)
-  gives Samvat 1963 and Shaka 1828, which fall in 1906 to 1907 CE. Chapter 108 is on folio 69,
-  leaves 157 and 158 of the scan (archive.org `garudamahapurana1906`; leaf here is the scan leaf
+  gives Samvat 1963 and Shaka 1828, which fall in 1906 to 1907 CE. Chapter 108 is on the back
+  of folio 69 and the front of folio 70, leaves 157 and 158 of the scan (archive.org `garudamahapurana1906`; leaf here is the scan leaf
   as numbered in the batch A1 and B1 reports). Anusvara and visarga dots are clear on both leaves.
 - **Witness:** the Garudapuranam edited and published by Jivananda Vidyasagara Bhattacharya,
   Calcutta, Sarasvati Press, 1890 (archive.org
@@ -57,7 +57,7 @@ has 28 verses, because it does not have the base print's verse 28; its verse 28 
   not corrected. The parentheses and the question mark the base print sets in 108.28 are kept as printed.
 - **Not stored:** the speaker line सूत उवाच, the chapter colophon, the margin headings, and the base print's
   footnotes. Two footnotes bear on this chapter and are named on the Check line of 108.19: हितास्नाता and भाषिणी
-  as other readings. The other footnotes on folio 69 belong to chapters 107 and 109.
+  as other readings. The other footnotes on the two pages belong to chapters 107 and 109.
 - **Chanakya parallels not checked.** Many Niti-sara verses also stand in the Chanakya Niti, but
   no pre-1930 Chanakya print was opened in this build, so no parallel is named. Each Check line
   says so.
@@ -66,7 +66,7 @@ has 28 verses, because it does not have the base print's verse 28; its verse 28 
 
 | Part | Source | Rights and use |
 |---|---|---|
-| Base text | Garuda Mahapurana, Shri Venkateshwar Steam Press, Mumbai, Kshemaraja son of Shrikrishnadasa; colophon Samvat 1963, Shaka 1828 (1906 to 1907 CE), leaf n544; chapter 108 on folio 69, leaves 157 and 158; archive.org `garudamahapurana1906` (edition `khemraj-garuda-purana-1906`) | Public domain by the library's pre-1930 rule; the Sanskrit is copied from the page images, never from OCR or an e-text |
+| Base text | Garuda Mahapurana, Shri Venkateshwar Steam Press, Mumbai, Kshemaraja son of Shrikrishnadasa; colophon Samvat 1963, Shaka 1828 (1906 to 1907 CE), leaf n544; chapter 108 on folios 69 and 70, leaves 157 and 158; archive.org `garudamahapurana1906` (edition `khemraj-garuda-purana-1906`) | Public domain by the library's pre-1930 rule; the Sanskrit is copied from the page images, never from OCR or an e-text |
 | Witness | Garudapuranam, ed. Jivananda Vidyasagara Bhattacharya, Sarasvati Press, Calcutta, 1890; chapter 108 on printed pp. 266 to 268, leaves n285 to n287; archive.org `kakp_garuda-purana-jibananda-vidyasagara-1890-jivananda-vidyasagar-calcutta` | Public domain by the library's pre-1930 rule; compared verse by verse, its readings recorded on the Check lines and never adopted |
 
 No e-text was used for the text, and no text layer was used; the chapter was found from the
@@ -89,7 +89,7 @@ recommended, with its note on the Check line.
 
 ## Corrections log
 
-- **2026-12-29, ingest.** The 29 verses were transcribed from the page images of folio 69 (leaves
+- **2026-12-29, ingest.** The 29 verses were transcribed from the page images of folios 69 and 70 (leaves
   157 and 158) twice, in two separate files, by the same agent, and the two transcriptions were
   compared by script. Because one agent made both reads, they do not count as independent reads.
 - **2026-12-29, witness.** The Jivananda print of 1890, printed pp. 266 to 268, was read once and
@@ -108,7 +108,7 @@ recommended, with its note on the Check line.
   a sample verse नीतिसारं प्रवक्ष्यामि बृहस्पतिमुखोद्गतम् । शृणु शक्र महाबाहो धर्मार्थकाममोक्षदम् ॥ १ ॥.
   The page (folio 69, leaf 157) reads सूत उवाच ॥ नीतिसारं प्रवक्ष्यामि अर्थशास्त्रादिसंश्रितम् ।
   राजादिभ्यो हितं पुण्यमायुःस्वर्गादिदायकम् ॥ १ ॥, and that is what is stored. The B1 sample
-  verse and folio were wrong.
+  verse was wrong, and its folio was incomplete: the chapter begins on folio 69 and ends on folio 70.
 - **2026-12-29, registration.** The text was registered as unreleased in the `reading` layer, with
   the Khemraj print as its base edition. No meanings, indexes or caution lines were written.
 
@@ -123,6 +123,6 @@ recommended, with its note on the Check line.
 - **Chapters 109 to 115** of the Niti-sara, which wait until this chapter is corrected and a method
   that gives clean letters is agreed.
 - **Chanakya parallels**, from a pre-1930 print opened for the purpose.
-- **A further independent read** of folio 69 that agrees with the corrected text, which alone could
+- **A further independent read** of leaves 157 and 158 that agrees with the corrected text, which alone could
   raise verses to `print-checked`; the reviewer's read differed from the builder's in ten verses, so
   it does not. 108.3 keeps the base reading with its note, and 108.28 stays `doubtful`.
