@@ -101,7 +101,7 @@ EN (ours): He desired: Let a second self be born of me. He joined with speech as
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 25, page image read twice independently on 2026-12-24 (leaf n45; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मिथुनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 75, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to parents who have lost a newborn or fear for one: here the one who gives birth opens his mouth to swallow the child. Readable, never guidance.
+**Do not use in groups:** Never quote to parents who have lost a newborn or fear for one: here the one who gives birth opens his mouth toward the child, to eat it, as 1.2.5 shows. Readable, never guidance.
 
 ## 1.2.5
 
@@ -444,7 +444,7 @@ EN (ours): It is Ayasya Angirasa, for it is the essence of the limbs. Breath ind
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 62 and 63, page image read twice independently on 2026-12-24 (leaves n82 and n83; see README.md), the two reads agreeing on every letter. The print writes ꣳ in आङ्गिरसोऽङ्गानाꣳ, अङ्गानाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 77, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone with a paralyzed, wasted or lost limb: it says that a limb dries up when breath leaves it. Readable, never guidance.
+**Do not use in groups:** Never quote to someone with a paralyzed, wasted or lost limb: it says that a limb dries up when breath leaves it, and that is no medical cause. Readable, never guidance.
 
 ## 1.3.20
 
@@ -944,7 +944,7 @@ EN (ours): The seven foods that the father produced by intellect and by discipli
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 165 to 167, page image read twice independently on 2026-12-24 (leaves n185 to n187; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मिश्रꣳ, हीदꣳ, विद्वान्सर्वꣳ, प्रशꣳसा (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 81, page image read twice independently on 2026-12-24: differs in words, reading यदिदमद्येत for यदिदमद्यते; ह्येतद्वै for ह्येतत् द्वे; च क्षीयन्तेऽद्यमानानि for न क्षीयन्तेऽद्यमानानि.
 
-**Do not use in groups:** Never quote to someone who is dying or in mourning: it promises to conquer dying again by an offering. Never quote to a mother who cannot nurse her child, or as advice on feeding a newborn. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who is dying or in mourning: it promises to conquer dying again by an offering. Never quote to a mother who cannot nurse her child, or as advice on feeding a newborn. It has a newborn lick ghee first: a newborn should be given nothing but milk unless a doctor says so. Readable, never guidance.
 
 ## 1.5.3
 

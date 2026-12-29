@@ -137,7 +137,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 707, page image read twice independently on 2026-12-24 (leaf n36; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone who is dying, or to those who watch by them, as a sign to look for: it describes how the sun is seen before death. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who is dying, or to those who watch by them, as a sign to look for: it describes how the sun is seen before death, and that is no medical sign. Readable, never guidance.
 
 ## 5.5.3
 
@@ -225,7 +225,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 714, page image read twice independently on 2026-12-24 (leaf n43; see README.md), the two reads agreeing on every letter. The print writes ꣳ in घोषꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone who is ill, dying or losing their hearing: it makes the loss of a sound in the ears a sign of death. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who is ill, dying or losing their hearing: it makes the loss of a sound in the ears a sign of death, which it is not. Readable, never guidance.
 
 ## 5.10.1
 

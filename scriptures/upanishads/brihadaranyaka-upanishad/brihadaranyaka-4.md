@@ -249,6 +249,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 507 and 508, page image read twice independently on 2026-12-24 (leaves n173 and n174; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सꣳस्तावो (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 101, page image read twice independently on 2026-12-24: differs in words, reading चालकमिवाथैनयोरेषा for जालकमिवाथैनयोरेषा; भवन्त्येव ताभिर्वा for भवन्त्येताभिर्वा.
 
+**Do not use in groups:** Never quote as an account of the heart, or to someone with an illness of the heart: the lump of blood, the net and the channels within it are an old picture, not anatomy. Readable, never guidance.
+
 ## 4.2.4
 
 तस्य प्राची दिक्प्राञ्चः प्राणा दक्षिणा  
@@ -475,7 +477,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 551, page image read twice independently on 2026-12-24 (leaf n217; see README.md), the two reads agreeing on every letter. The print writes ꣳ in दुर्भिषज्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 103, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote as medical advice, or to someone who is ill or disabled or who cares for a person in a coma: it holds an old belief that sudden waking brings an illness hard to heal. Readable, never guidance.
+**Do not use in groups:** Never quote as medical advice, or to someone who is ill or disabled or who cares for a person in a coma: it holds an old belief that sudden waking brings an illness hard to heal, and that belief is wrong. Readable, never guidance.
 
 ## 4.3.15
 
@@ -566,7 +568,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 564, page image read twice independently on 2026-12-24 (leaf n230; see README.md), the two reads agreeing on every letter. The print writes ꣳ in राजेवाहमेवेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 103, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone living with nightmares, trauma or violence: it puts dreams of being killed and chased down to ignorance. Readable, never guidance.
+**Do not use in groups:** Never quote to someone living with nightmares, trauma or violence: it puts dreams of being killed and chased down to ignorance. The colored channels are an old picture of the body, not anatomy. Readable, never guidance.
 
 ## 4.3.21
 
@@ -602,7 +604,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 571 and 572, page image read twice independently on 2026-12-24 (leaves n237 and n238; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 104, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to a grieving parent or child, to an adopted person or to anyone who has lost or ended a pregnancy: it says that a father is no father and names the killer of an unborn child. Never quote it to or about anyone because of caste, or to excuse a crime. Readable, never guidance.
+**Do not use in groups:** Never quote to a grieving parent or child, to an adopted person or to anyone who has lost or ended a pregnancy: it says that a father is no father and names the killer of an unborn child. Never quote it to or about anyone because of caste, since it sets a Chandala and a Paulkasa (two castes held low) beside a thief and a killer; and never to excuse a crime. Readable, never guidance.
 
 ## 4.3.23
 

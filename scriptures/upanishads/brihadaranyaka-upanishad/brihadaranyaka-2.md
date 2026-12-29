@@ -296,6 +296,8 @@ EN (ours): Now when it is in deep sleep, when it knows nothing of anything, ther
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 243, page image read twice independently on 2026-12-24 (leaf n262; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 85, page image read twice independently on 2026-12-24: differs in words, reading द्वासप्ततिसहस्राणि for द्वासप्ततिः सहस्राणि; शयीतैवमेष for शयीतैवमेवैष.
 
+**Do not use in groups:** Never quote as an account of sleep or of the body: the seventy-two thousand channels from the heart are an old picture, not anatomy. Readable, never guidance.
+
 ## 2.1.20
 
 स यथोर्णनाभिस्तन्तुनोच्चरेद्यथाग्नेः क्षु-  
@@ -910,7 +912,7 @@ EN (ours): This, indeed, is that honey which Dadhyach Atharvana told the two Ash
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 338, page image read twice independently on 2026-12-24 (leaf n357; see README.md), the two reads agreeing on every letter. The print writes ꣳ in दꣳस (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 89, page image read twice independently on 2026-12-24: differs in words, reading तद्वां तरा for तद्वां नरा.
 
-**Do not use in groups:** Never quote to a child or to someone who has met with violence: it speaks of the honey Dadhyach Atharvana told by the head of a horse, and calls it a terrible deed. Readable, never guidance.
+**Do not use in groups:** Never quote to a child or to someone who has met with violence: it speaks of the honey Dadhyach Atharvana told by the head of a horse, and of a terrible deed of the two Ashvins. Readable, never guidance.
 
 ## 2.5.17
 
@@ -925,7 +927,7 @@ EN (ours): This, indeed, is that honey which Dadhyach Atharvana told the two Ash
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 341, page image read twice independently on 2026-12-24 (leaf n360; see README.md), the two reads agreeing on every letter. The print writes ꣳ in दधीचेऽश्व्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 89, page image read twice independently on 2026-12-24: differs in words, reading पश्यन्नवोचदाथर्वणायाश्विनादधीचेश्व्यꣳ for पश्यन्नवोचत् आथर्वणायाश्विनौ दधीचेऽश्व्यꣳ.
 
-**Do not use in groups:** Never quote to a child or to someone who has met with violence: it says the two Ashvins set the head of a horse on Dadhyach Atharvana so that he would tell the honey. Readable, never guidance.
+**Do not use in groups:** Never quote to a child or to someone who has met with violence: it says the two Ashvins set the head of a horse on Dadhyach Atharvana and that he then told them the honey. Readable, never guidance.
 
 ## 2.5.18
 

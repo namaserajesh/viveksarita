@@ -31,56 +31,79 @@ not replace them.
 
 ## Introduction (draft, waiting for approval)
 
-> The first adhyaya opens by naming dawn, the sun, the air, fire, the year, the sky and the earth as the head,
-> eye, breath, mouth, body, back and place of the hooves of the horse fit for sacrifice (1.1.1). Hunger, which
-> is Death, covers everything in the beginning (1.2.1) and creates all this (1.2.5); the swollen body becomes a
-> horse, and that is why the Ashvamedha is called the Ashvamedha (1.2.7). The gods and the demons contend for
-> these worlds (1.3.1); speech, smell, sight, hearing and mind are pierced with evil (1.3.2 to 1.3.6), but the
-> breath in the mouth cannot be pierced (1.3.7), and it carries the senses beyond death (1.3.11 to 1.3.16). A
-> prayer asks to be led from the unreal to the real (1.3.28). The self, alone in the beginning, splits into
-> husband and wife (1.4.1, 1.4.3) and enters here to the very tips of the nails (1.4.7); whoever knows, I am
-> Brahman, becomes all (1.4.10). Then come the classes and dharma (1.4.11 to 1.4.15), the seven foods (1.5.1 to
-> 1.5.3), the father's handing over to his son (1.5.17), and name, form and work (1.6.1 to 1.6.3).
+> The first adhyaya (chapter) opens by seeing the world as the horse fit for sacrifice: dawn is its head, the sun
+> its eye, the air its breath, the year its body (1.1.1). Hunger, which is Death, covers everything in the beginning
+> (1.2.1), creates all this and sets himself to eat it (1.2.5). His swollen body becomes a horse, which he offers
+> up. From this the text explains the Ashvamedha, the horse sacrifice, a rite in which the horse and other animals
+> are killed (1.2.7). The gods and the demons contend for these worlds (1.3.1). The demons pierce speech, smell,
+> sight, hearing and mind with evil (1.3.2 to 1.3.6), but they are shattered against the breath in the mouth
+> (1.3.7), and it carries the others beyond death (1.3.11 to 1.3.16). A prayer asks to be led from the unreal to the
+> real, from darkness to light, from death to the deathless (1.3.28). The self, alone in the beginning, falls into
+> two, a husband and a wife, and human beings are born from them (1.4.1, 1.4.3). She tries to hide, because he has
+> begotten her himself, but he joins with her again in the shape of every kind of animal (1.4.4). The self has
+> entered here to the very tips of the nails (1.4.7), and whoever knows, I am Brahman, becomes all (1.4.10). Then
+> come the four classes of society, which the text ranks (1.4.11 to 1.4.13, 1.4.15), and dharma, which it sets above
+> all and calls truth (1.4.14). The seven foods (1.5.1 to 1.5.3), what a dying father hands over to his son
+> (1.5.17), and name, form and work (1.6.1 to 1.6.3) close the adhyaya.
 >
-> In the second adhyaya Gargya, the proud Balaki, offers to tell King Ajatashatru of Brahman (2.1.1), names
-> twelve things as Brahman, and the king answers each (2.1.2 to 2.1.13); then the king teaches beside a sleeper
-> that breaths, worlds, gods and beings rise from the self (2.1.15 to 2.1.20). Breath is a young one with food
-> as its rope (2.2.1). Brahman has two forms, and the teaching about it is: not this, not this (2.3.1, 2.3.6).
-> Yajnavalkya, about to go up from this state, teaches his wife Maitreyi that all is dear for the sake of the
-> self (2.4.1, 2.4.5). Earth, waters, fire, air, sun and the rest are each honey to all beings, and all beings
-> are honey to them (2.5.1 to 2.5.14), and this self is Brahman (2.5.14). A line of teachers closes the adhyaya
-> (2.6.1 to 2.6.3).
+> In the second adhyaya the proud Gargya offers to tell King Ajatashatru of Brahman (2.1.1). He names twelve things
+> as Brahman, from the person in the sun to the person in the self, and the king answers each (2.1.2 to 2.1.13).
+> Then, beside a sleeper, the king teaches that all breaths, worlds, gods and beings rise from the self (2.1.15 to
+> 2.1.20). Breath is pictured as a young creature, with food as its rope (2.2.1). Brahman has two forms, what has
+> shape and what has no shape (2.3.1), and the teaching is: not this, not this (2.3.6). Yajnavalkya, about to leave
+> the householder's life, tells his wife Maitreyi that wealth gives no hope of deathlessness, and that husband,
+> wife, sons and all else are dear for the sake of the self (2.4.1, 2.4.2, 2.4.5). Earth, waters, fire, air, the sun
+> and the rest are each honey to all beings, and all beings are honey to them (2.5.1 to 2.5.14). This self is
+> Brahman (2.5.19). A line of teachers closes the adhyaya (2.6.1 to 2.6.3).
 >
-> The third adhyaya is a debate at Janaka's sacrifice (3.1.1). Janaka has a thousand cows penned in (3.1.1) and
-> Yajnavalkya has his student drive them home (3.1.2). Ashvala asks how a sacrificer gets beyond death (3.1.3),
-> Artabhaga about the eight graspers and what remains at death (3.2.1, 3.2.13), Bhujyu about the Parikshitas
-> (3.3.1), Ushasta and Kahola about the self inside everything (3.4.1, 3.5.1), Gargi about what all is woven in
-> (3.6.1), and Uddalaka about the thread and the inner controller (3.7.2, 3.7.3). Gargi returns and hears of
-> the imperishable (3.8.1, 3.8.8). Shakalya asks how many gods there are (3.9.1) and does not know the person
-> Yajnavalkya asks him about, and his head falls off (3.9.26). Yajnavalkya's own question, about the root from
-> which a mortal grows again, closes it (3.9.28).
+> The third adhyaya is a debate at King Janaka's sacrifice. He has a thousand cows penned in for the one foremost in
+> Brahman, and Yajnavalkya has his student drive them home (3.1.1, 3.1.2). Others then question him. Ashvala asks
+> how the sacrificer gets free, beyond the reach of death (3.1.3). Artabhaga asks about the eight graspers, which
+> are breath, speech, tongue, sight, hearing, mind, hands and skin (3.2.1 to 3.2.9), and where a person is after
+> death; the answer speaks of the deed alone (3.2.13). Bhujyu asks where the Parikshitas came to be, and hears:
+> where those who offer the horse sacrifice go (3.3.1, 3.3.2). Ushasta and Kahola ask about the self inside
+> everything (3.4.1, 3.5.1). Gargi, the one woman to question him, asks what all is woven in, until she is told not
+> to ask too far, or her head may fall off (3.6.1). Uddalaka asks about the thread and the inner controller (3.7.1
+> to 3.7.3). Gargi comes back with two questions and hears of the imperishable (3.8.1, 3.8.8). Shakalya asks how
+> many gods there are (3.9.1). Later he does not know the person Yajnavalkya asks him about, and his head falls off
+> (3.9.26). Yajnavalkya's own question closes the debate: from what root does a mortal grow again, when cut down by
+> death (3.9.28)?
 >
-> In the fourth adhyaya Yajnavalkya shows Janaka that speech, breath, sight, hearing, mind and heart are each
-> called Brahman by a teacher (4.1.2 to 4.1.7), and leads him to the self that is not this, not this (4.2.4).
-> The self is the light when sun, moon, fire and speech are gone (4.3.2 to 4.3.6). It moves between waking and
-> dream (4.3.7, 4.3.18) and to the state where, asleep, it wants no desire and sees no dream (4.3.19), and it
-> is unattached (4.3.15). Then come dying (4.3.35 to 4.4.4) and becoming what one does (4.4.5, 4.4.6), and
-> the one without desire, who knows the great unborn self (4.4.6, 4.4.25). The talk with Maitreyi is told
-> again (4.5.2, 4.5.6), and a second line of teachers follows (4.6.1 to 4.6.3).
+> In the fourth adhyaya Janaka repeats what six teachers have told him: that speech, breath, sight, hearing, the
+> mind or the heart is Brahman. Yajnavalkya answers that each of these has only one foot, and gives its dwelling and
+> its foundation (4.1.2 to 4.1.7). He leads Janaka to the self that is not this, not this (4.2.4). The self is a
+> person's light when sun, moon, fire and speech are gone (4.3.2 to 4.3.6). It moves between dream and waking as a
+> great fish moves along both banks of a river (4.3.18), and it runs, as a tired hawk makes for its nest, to the
+> state where, asleep, it wants no desire and sees no dream (4.3.19). Then come dying (4.3.35 to 4.4.4) and becoming
+> what one does (4.4.5). One who desires comes back to this world; one without desire goes to Brahman (4.4.6).
+> Whoever knows the great unborn self becomes Brahman (4.4.25). The talk with Maitreyi is told again (4.5.1 to
+> 4.5.15), and a second line of teachers follows (4.6.1 to 4.6.3).
 >
-> The fifth adhyaya opens with the full that stays full (5.1.1) and with Prajapati's one syllable, da, heard as
-> restraint, giving and compassion (5.2.1 to 5.2.3). Short passages follow on the heart (5.3.1), truth
-> (5.5.1), the person made of mind (5.6.1), lightning (5.7.1), speech (5.8.1) and the fire within (5.9.1),
-> then the way after death (5.10.1), illness as discipline (5.11.1), food and breath (5.12.1), the uktha
-> (5.13.1) and the Gayatri (5.14.1 to 5.14.8). It ends with a prayer for the hour of death (5.15.1).
+> The fifth adhyaya opens with the full that stays full (5.1.1). Prajapati says one syllable, da, to his children
+> the gods, the humans and the demons, and they hear in it: restrain yourselves, give, be compassionate (5.2.1 to
+> 5.2.3). Short passages follow on the heart (5.3.1), truth (5.4.1, 5.5.1), the person made of mind (5.6.1),
+> lightning (5.7.1), speech (5.8.1) and the fire within a person (5.9.1). The text takes it as a sign of death when
+> one no longer hears that fire in the ears; that is wrong. Then come the way after death (5.10.1) and illness,
+> which the text calls the highest discipline (5.11.1); that is never a reason to go without treatment. Food and
+> breath (5.12.1), the uktha, a recited hymn of praise (5.13.1), and the Gayatri, a verse of prayer and its meter
+> (5.14.1 to 5.14.8), come next. The adhyaya ends with a prayer for the hour of death, which also stands in the Isha
+> Upanishad (5.15.1).
 >
-> In the sixth adhyaya the breaths dispute which of them is best, and the others tell breath not to depart
-> (6.1.7, 6.1.13). Shvetaketu cannot answer a king's questions (6.2.1, 6.2.2), and the king teaches his father
-> the five fires and the two paths after death (6.2.9 to 6.2.16). A rite with a mash follows, for one who
-> seeks greatness (6.3.1, 6.3.6), then rites and formulas about union, begetting and the birth of a child
-> (6.4.1, 6.4.28), among them a passage that tells a man to buy, strike and overpower a wife who refuses him
-> (6.4.7), a charm against conceiving (6.4.10) and a curse on a wife's lover (6.4.12). A line of teachers,
-> many of them named as sons of their mothers, closes the book (6.5.1, 6.5.2).
+> In the sixth adhyaya speech, sight, hearing, mind, seed and breath dispute which of them is best, and the others
+> find that they cannot live without breath (6.1.7 to 6.1.13). Shvetaketu cannot answer a king's five questions
+> (6.2.1 to 6.2.3). The king teaches his father the five fires, the last two of them man and woman, through which a
+> person comes to be born, and the two paths after death (6.2.9 to 6.2.16). A rite with a mash, a stirred drink of
+> ground herbs, follows for one who seeks greatness (6.3.1 to 6.3.13). Then come rites and formulas about union,
+> begetting and birth, spoken to the man (6.4.1 to 6.4.28). If a woman refuses him, the text tells him to buy her
+> over, and if she still refuses, to strike her with a stick or his hand and overpower her (6.4.7). That is violence
+> and rape, and it is never guidance. There is a charm to make a woman mad for him (6.4.9), a charm against
+> conceiving (6.4.10), a curse on a wife's lover (6.4.12) and a rule that no low-caste man or woman should touch a
+> wife in her monthly course (6.4.13). Meals are named for begetting a fair, a brown or a dark son, a learned
+> daughter, or a famous son, the last with the meat of a bull (6.4.14 to 6.4.18), and a newborn is fed curds, honey
+> and ghee (6.4.25). None of this is medical fact. A charm neither prevents a pregnancy nor brings one, a meal does
+> not choose a child's sex, color or gifts, and honey can make a baby gravely ill. No one is made impure by birth or
+> by the monthly course. A line of teachers, many of them named as sons of their mothers, closes the book (6.5.1 to
+> 6.5.4).
 
 ## Numbering
 
@@ -1394,10 +1417,10 @@ Places marked as uncertain:
 1. Pick a line from Index A for a group, or from Index B for your own decisions; open the adhyaya file, copy
    the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the
    row gives, unless the row says otherwise.
-2. Format: `Brihadaranyaka 1.4.14: "धर्मात्परं नास्त्यथो" (so nothing is higher than dharma).`
+2. Format: `Brihadaranyaka 4.4.21: "नानुध्यायाद्बहूञ्छब्दान्वाचो विग्लापनं हि तदिति" (let (him) not dwell on many words, for that is a wearying of speech).`
 3. Hard lines apply: a line supports the point and never labels a person. Much of this text is in the
-   do-not-use list below, among it the classes ranked by birth (1.4.11 to 1.4.15), the passages on death and
-   what follows it (4.3.35 to 4.4.14), and the sixth adhyaya's rites about union and begetting (6.4.1 to
+   do-not-use list below, among it the classes ranked by birth (1.4.11 to 1.4.13, and 1.4.15), most passages on
+   death and what follows it (4.3.35 to 4.4.14), and the sixth adhyaya's rites about union and begetting (6.4.1 to
    6.4.28). In 6.4.7 a man is told to buy, strike and overpower a wife who refuses him: that is violence and
    rape, it is never guidance, and affection and touch need the free consent of both, in marriage too.
 4. Never hand a passage on death, rebirth or a world after death to someone who is grieving, ill or in crisis
@@ -1409,19 +1432,19 @@ Places marked as uncertain:
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
 | Power set against right: nothing stands above dharma, and the weaker has hopes against the stronger by it | **1.4.14** | धर्मात्परं नास्त्यथो अबलीयान्बलीयांसमाशंसते धर्मेण | It was still not strong enough. It created beyond (itself) a better form, dharma. This is the ruling power of the ruling power: dharma. So nothing is higher than dharma. And so a weaker one has hopes against a stronger one by dharma, as (one does) by a king. What dharma is, that is indeed truth. Quote these words only; the passage goes on to say that speaking truth and speaking dharma are the same thing |
-| Everything rising from the self, as sparks from a fire | **2.1.20** | सर्वे प्राणाः सर्वे लोकाः सर्वे देवाः सर्वाणि भूतानि व्युच्चरन्ति | As a spider would rise up by its thread, as small sparks rise up on every side from a fire, just so from this self all breaths, all worlds, all gods, all beings rise up on every side. Its hidden teaching is: the truth of truth. Quote these words only; the spider and the sparks come just before them |
+| Everything rising from the self, as sparks from a fire | **2.1.20** | स यथोर्णनाभिस्तन्तुनोच्चरेद्यथाग्नेः क्षुद्रा विस्फुलिङ्गा व्युच्चरन्त्येवमेवास्मादात्मनः सर्वे प्राणाः सर्वे लोकाः सर्वे देवाः सर्वाणि भूतानि व्युच्चरन्ति | As a spider would rise up by its thread, as small sparks rise up on every side from a fire, just so from this self all breaths, all worlds, all gods, all beings rise up on every side. Its hidden teaching is: the truth of truth. Quote the first sentence only; "the truth of truth" is explained by the breaths in the words that follow |
 | The teaching that will not name what it points to | **2.3.6** | आदेशो नेति नेति | The form of this person is like a cloth dyed with turmeric, like pale wool, like an indragopa (a red insect), like a flame of fire, like a white lotus, like a single flash of lightning. Whoever knows this, that person's splendor is indeed like a single flash of lightning. Now, then, the teaching: not this, not this. For there is no other (teaching) beyond this one: not this. Quote the teaching only; the forms before it, and the splendor promised to the one who knows, stay out of the quote |
-| Beings dear to one another, and the self in all | **2.5.14** | अयमात्मा सर्वेषां भूतानां मध्वस्यात्मनः सर्वाणि भूतानि मधु | This self is honey to all beings, and all beings are honey to this self. This person made of brilliance, made of the deathless, who is in this self, and this person made of brilliance, made of the deathless, who is this self: this very one is what this self is. This is the deathless, this is Brahman, this is all. Quote the first sentence only; the rest names this self as Brahman and as all |
-| What cannot be described by size, color or sense | **3.8.8** | तदक्षरं गार्गि ब्राह्मणा अभिवदन्त्यस्थूलमनण्वह्रस्वमदीर्घम | He said: That, Gargi, is indeed the imperishable of which the Brahmins speak. It is not gross, not minute, not short, not long, not red, not oily, without shadow, not darkness, not air, not space, unattached, without taste, without smell, without sight, without hearing, without speech, without mind, without brightness, without breath, without mouth, without measure, with nothing inside, with nothing outside. It eats nothing at all; no one at all eats it. Quote the opening words only, to "not long"; Yajnavalkya says them to Gargi, and "the Brahmins speak" names the speakers of that time, never a rank for anyone now |
-| When every outer light is gone, the self is the light | **4.3.6** | किंज्योतिरेवायं पुरुष इत्यात्मैवास्य ज्योतिर्भवतीत्यात्मनैवायं ज्योतिषा | (Janaka said:) When the sun has set, Yajnavalkya, and the moon has set, and the fire has gone out, and speech has fallen silent, what light does this person have? (Yajnavalkya said:) The self itself is this person's light. By the self itself as light this (person) sits, goes about, does work and comes back. Quote the question and the answer together, as they stand joined in the passage; they answer Janaka's question, and they are never a word to someone who has lost their sight |
+| The self and all beings, each honey to the other | **2.5.14** | अयमात्मा सर्वेषां भूतानां मध्वस्यात्मनः सर्वाणि भूतानि मधु | This self is honey to all beings, and all beings are honey to this self. This person made of brilliance, made of the deathless, who is in this self, and this person made of brilliance, made of the deathless, who is this self: this very one is what this self is. This is the deathless, this is Brahman, this is all. Quote the first sentence only; the rest names this self as Brahman and as all |
+| What cannot be described by size or color | **3.8.8** | तदक्षरं गार्गि ब्राह्मणा अभिवदन्त्यस्थूलमनण्वह्रस्वमदीर्घमलोहितमस्नेहमच्छायमतमो | He said: That, Gargi, is indeed the imperishable of which the Brahmins speak. It is not gross, not minute, not short, not long, not red, not oily, without shadow, not darkness, not air, not space, unattached, without taste, without smell, without sight, without hearing, without speech, without mind, without brightness, without breath, without mouth, without measure, with nothing inside, with nothing outside. It eats nothing at all; no one at all eats it. Quote the opening words only, to "not darkness"; Yajnavalkya says them to Gargi, and "the Brahmins speak" names the speakers of that time, never a rank for anyone now |
+| When every outer light is gone, the self is the light | **4.3.6** | किंज्योतिरेवायं पुरुष इत्यात्मैवास्य ज्योतिर्भवतीत्यात्मनैवायं ज्योतिषास्ते पल्ययते कर्म कुरुते विपल्येतीति | (Janaka said:) When the sun has set, Yajnavalkya, and the moon has set, and the fire has gone out, and speech has fallen silent, what light does this person have? (Yajnavalkya said:) The self itself is this person's light. By the self itself as light this (person) sits, goes about, does work and comes back. Quote the question and the answer together, as they stand joined in the passage; they answer Janaka's question, and they are never a word to someone who has lost their sight |
 | Too many words weary speech | **4.4.21** | नानुध्यायाद्बहूञ्छब्दान्वाचो विग्लापनं हि तदिति | Having understood that one alone, let the wise Brahmin bring about knowing. Let (him) not dwell on many words, for that is a wearying of speech. Quote the second sentence only; the first speaks of the wise Brahmin, and that is never a rank for anyone now |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
-| My mind was elsewhere, and I did not see or hear | **1.5.3** | अभूवं नादर्शमन्यत्रमना अभूवं नाश्रौषमिति मनसा ह्येव पश्यति मनसा शृणोति | Three he made for himself: mind, speech and breath, these he made for himself. (People say:) My mind was elsewhere, I did not see; my mind was elsewhere, I did not hear. For it is with the mind alone that one sees, with the mind that one hears. Quote these words only, for oneself; the passage goes on to name desire, doubt, faith, shame, thought and fear as mind |
-| Grasping a sound by grasping its source | **2.4.7** | न बाह्याञ्शब्दाञ्शक्नुयाद्ग्रहणाय दुन्दुभेस्तु ग्रहणेन दुन्दुभ्याघातस्य वा शब्दो गृहीतः | (It is) as with a drum that is being struck: no one could grasp the sounds outside it, but by the grasping of the drum, or of the striking of the drum, the sound is grasped. Quote these words only, for oneself; Yajnavalkya says them to Maitreyi about the self, which is not grasped by grasping its sounds |
+| My mind was elsewhere, and I did not see or hear | **1.5.3** | मनसा ह्येव पश्यति मनसा शृणोति | Three he made for himself: mind, speech and breath, these he made for himself. (People say:) My mind was elsewhere, I did not see; my mind was elsewhere, I did not hear. For it is with the mind alone that one sees, with the mind that one hears. Quote only the last words, for oneself: "with the mind alone that one sees, with the mind that one hears". The words before them are what people say, and the passage goes on to name desire, doubt, faith, shame, thought and fear as mind |
+| Running after each effect, when I could go to the source | **2.4.7** | न बाह्याञ्शब्दाञ्शक्नुयाद्ग्रहणाय दुन्दुभेस्तु ग्रहणेन दुन्दुभ्याघातस्य वा शब्दो गृहीतः | (It is) as with a drum that is being struck: no one could grasp the sounds outside it, but by the grasping of the drum, or of the striking of the drum, the sound is grasped. Quote these words only, for oneself; Yajnavalkya says them to Maitreyi about the self, which is not grasped by grasping its sounds |
 | Tired, and folding my wings for rest | **4.3.19** | तद्यथास्मिन्नाकाशे श्येनो वा सुपर्णो वा विपरिपत्य श्रान्तः संहत्य पक्षौ संलयायैव ध्रियत | As a hawk or an eagle, having flown about in this space, grows tired, folds its wings and makes for its nest, just so this person runs to that state where, asleep, it wants no desire and sees no dream. Quote the hawk words only, for oneself; they are an image for deep sleep, never advice about sleep and never a word to someone who is ill or grieving |
 | Telling a student or a child all that I know | **6.2.4** | यदहं किंच वेद सर्वमहं तत्तुभ्यमवोचं | (The father) said: You should know us, my son, to be such that whatever I know, I have told you all of it. But come, let us go there and live the student's life of chastity. Quote these words only, for oneself; the father says them to Shvetaketu before going himself to learn from the king |
 
@@ -1431,92 +1454,96 @@ These passages stay readable in the Reading Room. Each one below carries its "Do
 block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of
 guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
 above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
-"Not yet done", each tested against its passage; no lead was dropped. Four leads that named a whole range were
+"Not yet done", each tested against its passage; no lead was dropped. Two leads that named a whole range were
 narrowed to the passage they stand in: 1.3.2 to 1.3.5, where each passage pierces one sense and not the four
 together, and 3.7.3 to 3.7.23, where each passage says the self controls one thing from inside and not mind,
 speech and body together. The lead for 2.5.16 and 2.5.17 said the story behind the verse is a beheading; the
 passages themselves speak of a horse's head set on Dadhyach Atharvana, and the caution lines say that instead.
 The caution line for 6.3.12 also names its closing rule about a son or a student, which the lead did not.
+Two passages listed here also give a line to Index A of the Vedic selection (`scriptures/vedic/README.md`): 1.3.28, the
+prayer alone, and 5.2.3, its last sentence. The caution here is about the rest of each passage and about how it is
+aimed; that index stays as it is, and so does its note on 4.4.5.
 
 | Passages | Why |
 |---|---|
 | 1.1.1 | Never quote to someone distressed by the killing of animals: it describes, limb by limb, the horse of the sacrifice. Never guidance |
-| 1.1.2 | Never quote to someone who is dying or in mourning: it says that Death covered everything in the beginning. Never guidance |
-| 1.2.2 | Never quote to parents who have lost a newborn or fear for one: here the one who gives birth opens his mouth to swallow the child. Never guidance |
+| 1.2.1 | Never quote to someone who is dying or in mourning: it says that Death covered everything in the beginning. Never guidance |
+| 1.2.4 | Never quote to parents who have lost a newborn or fear for one: here the one who gives birth opens his mouth toward the child, to eat it, as 1.2.5 shows. Never guidance |
 | 1.2.5 | Never quote to parents of a sick or lost child: the newborn is spared here only because eating it would leave less food. Never guidance |
 | 1.2.6 | Never quote to someone who has lost a person or is caring for the dying: it describes a dead body swelling. Never guidance |
 | 1.2.7 | Never quote to someone who is dying, in mourning or in fear of death: it promises that Death does not reach the one who knows. Never quote to someone distressed by the killing of animals. Never guidance |
-| 1.3.1 | Never quote to or about someone who has difficulty in speaking: it says that speech was pierced with evil, and that the unfitting thing one speaks is that evil. Never guidance |
+| 1.3.2 | Never quote to or about someone who has difficulty in speaking: it says that speech was pierced with evil, and that the unfitting thing one speaks is that evil. Never guidance |
 | 1.3.3 | Never quote to or about someone who has lost the sense of smell: it says that the breath in the nose was pierced with evil, and that the unfitting thing one smells is that evil. Never guidance |
 | 1.3.4 | Never quote to or about someone who is blind or losing their sight: it says that sight was pierced with evil, and that the unfitting thing one sees is that evil. Never guidance |
 | 1.3.5 | Never quote to or about someone who is deaf or losing their hearing: it says that hearing was pierced with evil, and that the unfitting thing one hears is that evil. Never guidance |
 | 1.3.6 | Never quote to someone tormented by unwanted thoughts: it calls the unfitting thing the mind intends evil. Never guidance |
 | 1.3.7 | Never quote to someone in a quarrel, or about an opponent who has suffered: it promises that a rival comes to nothing. Never guidance |
-| 1.3.8 | Never quote to someone who is dying, gravely ill or in mourning: it promises that death is far from the one who knows. Never guidance |
+| 1.3.9 | Never quote to someone who is dying, gravely ill or in mourning: it promises that death is far from the one who knows. Never guidance |
 | 1.3.10 | Never quote to or about people of any region, community or caste, or people who live far off: it tells the hearer to shun the people at the ends of the earth as places of evil. Never guidance |
 | 1.3.11 to 1.3.15 | Never quote to someone who is dying or in mourning: it speaks of being carried beyond death. Never guidance |
 | 1.3.16 | Never quote to someone who is dying or in mourning: it promises to carry the one who knows beyond death. Never guidance |
-| 1.3.17 | Never quote to someone in a family quarrel, or to someone who cannot support their family: it says that one who opposes the knower is unable to support dependents. Never guidance |
-| 1.3.19 | Never quote to someone with a paralyzed, wasted or lost limb: it says that a limb dries up when breath leaves it. Never guidance |
-| 1.3.20 | Never quote to anyone as a threat or a curse, or to someone with an injury of the head: it calls for a head to fall off. Never guidance |
+| 1.3.18 | Never quote to someone in a family quarrel, or to someone who cannot support their family: it says that one who opposes the knower is unable to support dependents. Never guidance |
+| 1.3.19 | Never quote to someone with a paralyzed, wasted or lost limb: it says that a limb dries up when breath leaves it, and that is no medical cause. Never guidance |
+| 1.3.24 | Never quote to anyone as a threat or a curse, or to someone with an injury of the head: it calls for a head to fall off. Never guidance |
 | 1.3.25 | Never quote to someone who has lost their voice or who has difficulty in speaking: it asks for a fine tone in the one who serves. Never guidance |
 | 1.3.26 | Never quote to someone in want of money as a means to it: it promises gold to the one who knows. Never guidance |
-| 1.3.27 | Never quote the closing promises to someone who hopes to gain a wish by paying for a rite: they say the priest wins whatever he desires by singing. Never quote the lines on death to someone who is dying as a promise that they will not die. Never guidance |
+| 1.3.28 | Never quote the closing promises to someone who hopes to gain a wish by paying for a rite: they say the priest wins whatever he desires by singing. Never quote the lines on death to someone who is dying as a promise that they will not die. Never guidance |
 | 1.4.1 | Never quote to someone in a contest or a quarrel, or about a person who has suffered burns: it promises that the knower burns up whoever wishes to be ahead. Never guidance |
 | 1.4.2 | Never quote to someone who lives alone in fear, or who has been harmed by another person: it treats the fear as something a thought removes. Never guidance |
 | 1.4.3 | Never quote to someone who is unmarried, widowed, divorced or childless, or to a woman as her measure: it calls a person alone a half without delight. It also speaks of sexual union. Never guidance |
 | 1.4.4 | Never quote to anyone who has suffered abuse, above all within the family: it tells of a father who joins again and again with the one he begot, while she tries to hide. Never guidance |
-| 1.4.5 | Never quote to a woman or a girl, or in any talk about someone's body: it compares the mouth and the hands with the womb and speaks of seed. Never guidance |
-| 1.4.7 | Never quote to someone in mourning, to the parent of a sick or lost child, or to anyone afraid for a person they love: it says that what is dear will perish for one who holds anything but the self dear. Never guidance |
-| 1.4.9 | Never quote to someone devoted to a chosen god, or about people of any faith: it says that one who worships a deity as other does not know and is like an animal to the gods. Never guidance |
+| 1.4.6 | Never quote to a woman or a girl, or in any talk about someone's body: it compares the mouth and the hands with the womb and speaks of seed. Never guidance |
+| 1.4.8 | Never quote to someone in mourning, to the parent of a sick or lost child, or to anyone afraid for a person they love: it says that what is dear will perish for one who holds anything but the self dear. Never guidance |
+| 1.4.10 | Never quote to someone devoted to a chosen god, or about people of any faith: it says that one who worships a deity as other does not know and is like an animal to the gods. Never guidance |
 | 1.4.11 | Never quote to or about people of any caste: it ranks the Brahmin and the Kshatriya, one above the other. Never quote it to rank harm: it warns against harming a Brahmin and names no one else. Never guidance |
 | 1.4.12 | Never quote to or about people of any caste: it ranks the classes by the order in which they were created. Never guidance |
 | 1.4.13 | Never quote to or about people of any caste, above all to someone called a Shudra: it places that class last. Never guidance |
-| 1.4.14 | Never quote to or about people of any caste: it ranks the four classes and favors the Brahmin. Never quote to someone who is dying or in mourning: it says that a person who departs without knowing the self is not supported and that their good work wastes away. Never guidance |
+| 1.4.15 | Never quote to or about people of any caste: it ranks the four classes and favors the Brahmin. Never quote to someone who is dying or in mourning: it says that a person who departs without knowing the self is not supported and that their good work wastes away. Never guidance |
 | 1.4.16 | Never quote to someone who is childless: it names the wish for offspring as what is owed to the ancestors. Never guidance |
 | 1.4.17 | Never quote to someone who is unmarried, widowed, childless or poor: it says that a person without wife, children and wealth thinks themselves not whole. Never guidance |
 | 1.5.1 | Never quote to someone who is hungry or in want: it speaks of foods that do not run out. Never guidance |
-| 1.5.2 | Never quote to someone who is dying or in mourning: it promises to conquer dying again by an offering. Never quote to a mother who cannot nurse her child, or as advice on feeding a newborn. Never guidance |
-| 1.5.3 | Never quote to someone in a marriage troubled by another person, or in a contest: it promises that the knower has no rival. Never guidance |
-| 1.5.13 | Never quote to someone who has lost their money, home or livelihood: it makes light of the loss of everything as the loss of a rim. Never guidance |
+| 1.5.2 | Never quote to someone who is dying or in mourning: it promises to conquer dying again by an offering. Never quote to a mother who cannot nurse her child, or as advice on feeding a newborn. It has a newborn lick ghee first: a newborn should be given nothing but milk unless a doctor says so. Never guidance |
+| 1.5.12 | Never quote to someone in a marriage troubled by another person, or in a contest: it promises that the knower has no rival. Never guidance |
+| 1.5.15 | Never quote to someone who has lost their money, home or livelihood: it makes light of the loss of everything as the loss of a rim. Never guidance |
 | 1.5.16 | Never quote to someone who is childless, who has lost a son or who has daughters only: it says that this world is won by a son alone. Never guidance |
 | 1.5.17 | Never quote to someone who is dying, or to a person who is childless, has lost a son or has daughters only: it tells what a dying father hands to a son and says that by a son alone he stands firm in this world. Never quote to a son or a daughter in mourning as a debt they owe. Never guidance |
 | 1.5.18 | Never quote to someone who fears that their words or thoughts brought harm to another: it says that whatever one speaks with divine speech comes to be. Never guidance |
 | 1.5.19 | Never quote to someone in mourning or in depression: it says that one with the divine mind does not grieve. Never guidance |
 | 1.5.20 | Never quote to someone in mourning or in pain: it says that the grief of creatures stays with them alone and that evil does not reach the gods. Never guidance |
 | 1.5.21 | Never quote to or about someone who is wasting away, dying or in mourning, or in a quarrel: it says that one who vies with the knower withers and dies. Never guidance |
-| 1.5.22 | Never quote to someone with an illness of the breath, or to someone who is dying: it makes breathing a vow that keeps death away. Never guidance |
-| 2.1.1 | Never quote to someone who is hungry or in want: it promises food that does not run out in return for a meditation. Never guidance |
-| 2.1.4 to 2.1.5, 2.1.7, 2.1.9, 2.1.13 | Never quote to someone who longs for a child, has lost one, or worries over a child: it promises gifts to one's offspring in return for a meditation. Never guidance |
+| 1.5.23 | Never quote to someone with an illness of the breath, or to someone who is dying: it makes breathing a vow that keeps death away. Never guidance |
+| 2.1.3 | Never quote to someone who is hungry or in want: it promises food that does not run out in return for a meditation. Never guidance |
+| 2.1.4, 2.1.5, 2.1.7, 2.1.9, 2.1.13 | Never quote to someone who longs for a child, has lost one, or worries over a child: it promises gifts to one's offspring in return for a meditation. Never guidance |
 | 2.1.6 | Never quote to someone in a quarrel, a lawsuit or a contest: it promises victory over rivals in return for a meditation. Never guidance |
 | 2.1.8 | Never quote to someone who longs for a child, or whose child is adopted, disabled or simply different from the parent: it promises a child who is like the parent. Never guidance |
 | 2.1.10, 2.1.12 | Never quote to someone who is seriously ill or to the bereaved: it promises a full span of life in return for a meditation, as if those who die early had failed in something. Never guidance |
 | 2.1.11 | Never quote to someone who is lonely, widowed or left by a partner: it promises a companion who never goes away. Never guidance |
-| 2.1.14 | Never quote to anyone as a rule about who may teach or learn by birth: it speaks of a Brahmin going to a Kshatriya as the reverse of the usual order. Never guidance |
-| 2.1.16 | Never quote to someone in a family quarrel: भ्रातृव्य, "rival", is also the word for a father's brother's son, and the line could be heard as being about relatives. Never guidance |
+| 2.1.15 | Never quote to anyone as a rule about who may teach or learn by birth: it speaks of a Brahmin going to a Kshatriya as the reverse of the usual order. Never guidance |
+| 2.1.19 | Never quote as an account of sleep or of the body: the seventy-two thousand channels from the heart are an old picture, not anatomy. Never guidance |
+| 2.2.1 | Never quote to someone in a family quarrel: भ्रातृव्य, "rival", is also the word for a father's brother's son, and the line could be heard as being about relatives. Never guidance |
 | 2.2.2 | Never quote to someone who is hungry or in want: it promises food that does not run out to one who knows this. Never guidance |
-| 2.2.3, 4.5.2 | Never quote to someone whose husband, wife or parent has left or is leaving them: a man tells his wife that he is going away. Never guidance |
+| 2.4.1, 4.5.2 | Never quote to someone whose husband, wife or parent has left or is leaving them: a man tells his wife that he is going away. Never guidance |
 | 2.4.2, 4.5.3 | Never quote to someone who is dying or poor: it says that there is no hope of deathlessness through wealth, and without what follows it is only the loss of hope. Never guidance |
-| 2.4.3, 4.5.4 | Never quote to someone whose marriage is in trouble, or who has lost a husband, a wife or a child: heard alone, it seems to say that no one is loved for their own sake. Never guidance |
+| 2.4.5, 4.5.6 | Never quote to someone whose marriage is in trouble, or who has lost a husband, a wife or a child: heard alone, it seems to say that no one is loved for their own sake. Never guidance |
 | 2.4.6, 4.5.7 | Never quote to someone devoted to a chosen god, about people of any faith, or to someone who feels abandoned: it says that the gods, and all beings, abandon whoever knows them as apart from the self. Never guidance |
-| 2.4.7, 4.5.8 | Never quote to a child or in mixed company without need: it names the organs of generation and excretion. Never guidance |
-| 2.4.12 to 2.4.13, 4.5.13 | Never quote to the bereaved or the dying: it says that after departing there is no awareness, words that troubled Maitreyi herself. Never guidance |
+| 2.4.11, 4.5.12 | Never quote to a child or in mixed company without need: it names the organs of generation and excretion. Never guidance |
+| 2.4.12, 2.4.13, 4.5.13 | Never quote to the bereaved or the dying: it says that after departing there is no awareness, words that troubled Maitreyi herself. Never guidance |
 | 2.4.14 | Never quote to the bereaved who hope to see or speak with the dead again: it asks whom one would see or speak to, and with what. Never guidance |
-| 2.5.1 | Never quote to a child or to someone who has met with violence: it speaks of the honey Dadhyach Atharvana told by the head of a horse, and calls it a terrible deed. Never guidance |
-| 2.5.17 | Never quote to a child or to someone who has met with violence: it says the two Ashvins set the head of a horse on Dadhyach Atharvana so that he would tell the honey. Never guidance |
-| 3.1.1, 3.1.4 to 3.1.5, 3.1.7, 3.1.9 to 3.1.10 | Never quote to someone hoping for a result from a rite, or paying for one, as if this were a promise: it is an old account of how a sacrifice was understood. Never guidance |
+| 2.5.16 | Never quote to a child or to someone who has met with violence: it speaks of the honey Dadhyach Atharvana told by the head of a horse, and of a terrible deed of the two Ashvins. Never guidance |
+| 2.5.17 | Never quote to a child or to someone who has met with violence: it says the two Ashvins set the head of a horse on Dadhyach Atharvana and that he then told them the honey. Never guidance |
+| 3.1.3 to 3.1.5, 3.1.7, 3.1.9, 3.1.10 | Never quote to someone hoping for a result from a rite, or paying for one, as if this were a promise: it is an old account of how a sacrifice was understood. Never guidance |
 | 3.1.6 | Never quote to a grieving or dying person, or to someone paying for a rite, as a promise of heaven: it is an old account of how a sacrifice was understood. Never guidance |
 | 3.1.8 | Never quote to a bereaved person, because of what it says of the world of the ancestors, or to someone hoping for a result from a rite: it is no promise. Never guidance |
-| 3.2.1 | Never quote to a dying or bereaved person: death as an eater may wound, and the last words are no promise about a particular death. Never guidance |
+| 3.2.10 | Never quote to a dying or bereaved person: death as an eater may wound, and the last words are no promise about a particular death. Never guidance |
 | 3.2.11 | Never quote to a dying or bereaved person: it describes the dead body. Never guidance |
 | 3.2.12 | Never quote to a bereaved person as if only a name were left of the one who died, or as a promise of a world. Never guidance |
 | 3.2.13 | Never quote to a dying or bereaved person, or to someone ill or in misfortune: it describes the parts of the dead and could be heard as blame for their deeds. Never guidance |
-| 3.3.1 | Never quote to someone with a mental illness, or to that person's family: the daughter is said to be seized by a spirit. Never guidance |
+| 3.3.1 | Never quote to someone with a mental illness, or to that person's family: the daughter is said to be seized by a spirit. Illness of the mind is not the work of a spirit, and it needs a doctor. Never guidance |
 | 3.3.2 | Never quote to someone hoping for a result from a rite, or to a bereaved person, as a promise: it speaks of the reward of the horse sacrifice. Never guidance |
-| 3.4.1 | Never quote the words on what is wretched to someone who is ill, grieving or in despair: they could hear their life or their loved ones called worthless. Never guidance |
+| 3.4.2 | Never quote the words on what is wretched to someone who is ill, grieving or in despair: they could hear their life or their loved ones called worthless. Never guidance |
 | 3.5.1 | Never quote to someone in a troubled marriage or family, to one who longs for a child, or to a young person thinking of leaving home, as advice to renounce; and never the words on what is wretched to someone in despair. Never quote as a claim about any caste: "Brahmin" is said here of one who knows. Never guidance |
-| 3.6.1 | Never quote to someone, above all a woman or a student, to stop them from asking questions: she questions him again in 3.8. Never guidance |
-| 3.7.1 | Never quote to someone with a mental illness, or to that person's family (the wife is said to be seized by a spirit), or as a threat to someone who does not know an answer. Never guidance |
+| 3.6.1 | Never quote to someone, above all a woman or a student, to stop them from asking questions, or as a threat: Gargi is told not to ask too far, or her head may fall off. She questions him again in 3.8. Never guidance |
+| 3.7.1 | Never quote to someone with a mental illness, or to that person's family (the wife is said to be seized by a spirit), or as a threat to someone who does not know an answer. Illness of the mind is not the work of a spirit, and it needs a doctor. Never guidance |
 | 3.7.2 | Never quote to a dying or bereaved person: it describes the body after death. Never guidance |
 | 3.7.3 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside the earth, that the earth does not know it, and that it controls the earth from inside. Never guidance |
 | 3.7.4 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside water, that water does not know it, and that it controls water from inside. Never guidance |
@@ -1525,12 +1552,12 @@ The caution line for 6.3.12 also names its closing rule about a son or a student
 | 3.7.7 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside air, that air does not know it, and that it controls air from inside. Never guidance |
 | 3.7.8 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside the sky, that the sky does not know it, and that it controls the sky from inside. Never guidance |
 | 3.7.9 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside the sun, that the sun does not know it, and that it controls the sun from inside. Never guidance |
-| 3.7.10 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside the directions, that the directions does not know it, and that it controls the directions from inside. Never guidance |
-| 3.7.11 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside the moon and the stars, that the moon and the stars does not know it, and that it controls the moon and the stars from inside. Never guidance |
+| 3.7.10 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside the directions, that the directions do not know it, and that it controls the directions from inside. Never guidance |
+| 3.7.11 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside the moon and the stars, that the moon and the stars do not know it, and that it controls the moon and the stars from inside. Never guidance |
 | 3.7.12 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside space, that space does not know it, and that it controls space from inside. Never guidance |
 | 3.7.13 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside darkness, that darkness does not know it, and that it controls darkness from inside. Never guidance |
 | 3.7.14 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside brilliance, that brilliance does not know it, and that it controls brilliance from inside. Never guidance |
-| 3.7.15 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside all beings, that all beings does not know it, and that it controls all beings from inside. Never guidance |
+| 3.7.15 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside all beings, that none of these beings knows it, and that it controls all beings from inside. Never guidance |
 | 3.7.16 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside breath, that breath does not know it, and that it controls breath from inside. Never guidance |
 | 3.7.17 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside speech, that speech does not know it, and that it controls speech from inside. Never guidance |
 | 3.7.18 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside sight, that sight does not know it, and that it controls sight from inside. Never guidance |
@@ -1539,32 +1566,33 @@ The caution line for 6.3.12 also names its closing rule about a son or a student
 | 3.7.21 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside the skin, that the skin does not know it, and that it controls the skin from inside. Never guidance |
 | 3.7.22 | Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside understanding, that understanding does not know it, and that it controls understanding from inside. Never guidance |
 | 3.7.23 | Never quote the words on what is wretched to someone who is ill, grieving or in despair: they could hear their life or their loved ones called worthless. Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside the seed, that the seed does not know it, and that it controls the seed from inside, and that it is not seen and is the one that sees. Never guidance |
-| 3.8.1 | Never quote to press someone into giving money or paying for a rite for the dead. Never guidance |
+| 3.8.9 | Never quote to press someone into giving money or paying for a rite for the dead. Never guidance |
 | 3.8.10 | Never quote to a dying or bereaved person: it calls one who dies without this knowledge pitiable. Never use it to belittle someone's worship. Never quote as a claim about any caste: "Brahmin" is said here of one who knows. Never guidance |
-| 3.8.11 | Never quote to a dying or bereaved person: it tells of the breaths leaving the body and the family weeping. Never guidance |
-| 3.9.5 | Never quote to defend harm to animals: it names the animals of the old sacrifice. Never guidance |
-| 3.9.7 | Never quote to a woman, or to anyone about women: it names women only as the source of desire, and could be used to shame or blame them. Never guidance |
-| 3.9.12 | Never quote to a dying, bereaved or despairing person: it joins the heart, darkness and death. Never guidance |
-| 3.9.15 | Never quote to someone who has no child, has lost one, or is pressed to bear a son. Never guidance |
-| 3.9.18 | Never quote to press someone into paying priests, as if faith were measured by the gift. Never guidance |
+| 3.9.4 | Never quote to a dying or bereaved person: it tells of the breaths leaving the body and the family weeping. Never guidance |
+| 3.9.6 | Never quote to defend harm to animals: it names the animals of the old sacrifice. Never guidance |
+| 3.9.11 | Never quote to a woman, or to anyone about women: it names women only as the deity of desire, and could be used to shame or blame them. Never guidance |
+| 3.9.14 | Never quote to a dying, bereaved or despairing person: it joins the heart, darkness and death. Never guidance |
+| 3.9.17 | Never quote to someone who has no child, has lost one, or is pressed to bear a son. Never guidance |
+| 3.9.21 | Never quote to press someone into paying priests, as if faith were measured by the gift. Never guidance |
 | 3.9.22 | Never quote to someone who has no child or has lost one, or about whether a child looks like the father. Never guidance |
-| 3.9.23 | Never quote to a dying or bereaved person: it speaks of a dead body eaten by dogs and torn by birds. Never guidance |
+| 3.9.25 | Never quote to a dying or bereaved person: it speaks of a dead body eaten by dogs and torn by birds. Never guidance |
 | 3.9.26 | Never quote as a threat to someone who does not know an answer, or to a bereaved person: a man dies here and his bones are carried off. Never guidance |
-| 3.9.27 | Never quote to a dying or bereaved person, or to someone who has lost a pregnancy or a child: it compares a dead person to a felled tree and asks what could bring them back. Never guidance |
-| 4.1.1 | Never quote to or about a person who cannot speak: it asks what there could be for one who does not speak. Never guidance |
+| 3.9.28 | Never quote to a dying or bereaved person, or to someone who has lost a pregnancy or a child: it compares a dead person to a felled tree and asks what could bring them back. Never guidance |
+| 4.1.2 | Never quote to or about a person who cannot speak: it asks what there could be for one who does not speak. Never guidance |
 | 4.1.3 | Never quote to someone who fears for their life or has survived violence: it uses the fear of being killed as an example. Never quote it as leave to take what should not be taken. Never guidance |
 | 4.1.4 | Never quote to or about a person who is blind or losing their sight: it asks what there could be for one who does not see. Never guidance |
 | 4.1.5 | Never quote to or about a person who is deaf or losing their hearing: it asks what there could be for one who does not hear. Never guidance |
 | 4.1.6 | Never quote to a person or couple without children, to someone who has lost a child, or to parents of daughters: it names the birth of a son as bliss. Never quote to or about a person with dementia, a mental illness or an intellectual disability: it asks what there could be for one who has no mind. Never guidance |
-| 4.1.7 | Never quote to a new or expecting parent, to someone facing death or to the bereaved: it says that birth joins a person with evils and that dying leaves them behind. Never quote it to anyone who may be thinking of suicide. Never guidance |
-| 4.3.9 | Never quote to someone troubled by nightmares or grieving a partner's betrayal, or to a child: it speaks of dreams of pleasure with women and of fear. Never guidance |
-| 4.3.14 | Never quote as medical advice, or to someone who is ill or disabled or who cares for a person in a coma: it holds an old belief that sudden waking brings an illness hard to heal. Never guidance |
-| 4.3.15 | Never quote to someone living with nightmares, trauma or violence: it puts dreams of being killed and chased down to ignorance. Never guidance |
+| 4.2.3 | Never quote as an account of the heart, or to someone with an illness of the heart: the lump of blood, the net and the channels within it are an old picture, not anatomy. Never guidance |
+| 4.3.8 | Never quote to a new or expecting parent, to someone facing death or to the bereaved: it says that birth joins a person with evils and that dying leaves them behind. Never quote it to anyone who may be thinking of suicide. Never guidance |
+| 4.3.13 | Never quote to someone troubled by nightmares or grieving a partner's betrayal, or to a child: it speaks of dreams of pleasure with women and of fear. Never guidance |
+| 4.3.14 | Never quote as medical advice, or to someone who is ill or disabled or who cares for a person in a coma: it holds an old belief that sudden waking brings an illness hard to heal, and that belief is wrong. Never guidance |
+| 4.3.20 | Never quote to someone living with nightmares, trauma or violence: it puts dreams of being killed and chased down to ignorance. The colored channels are an old picture of the body, not anatomy. Never guidance |
 | 4.3.21 | Never quote to someone hurt in love, widowed or abused, nor to a child: it uses the embrace of a man and a woman as its image. Never guidance |
-| 4.3.22 | Never quote to a grieving parent or child, to an adopted person or to anyone who has lost or ended a pregnancy: it says that a father is no father and names the killer of an unborn child. Never quote it to or about anyone because of caste, or to excuse a crime. Never guidance |
-| 4.3.23 | Never quote to a dying person, to anyone at a deathbed or to the bereaved: it describes the groaning and gasping of the dying. Never guidance |
+| 4.3.22 | Never quote to a grieving parent or child, to an adopted person or to anyone who has lost or ended a pregnancy: it says that a father is no father and names the killer of an unborn child. Never quote it to or about anyone because of caste, since it sets a Chandala and a Paulkasa (two castes held low) beside a thief and a killer; and never to excuse a crime. Never guidance |
+| 4.3.35 | Never quote to a dying person, to anyone at a deathbed or to the bereaved: it describes the groaning and gasping of the dying. Never guidance |
 | 4.3.36 | Never quote to someone old, wasting, seriously ill or dying, or to their family: it describes the body growing thin and life coming loose from it. Never guidance |
-| 4.3.37 | Never quote to a dying person, to anyone at a deathbed or to the bereaved: it describes the last breath. Never guidance |
+| 4.3.38 | Never quote to a dying person, to anyone at a deathbed or to the bereaved: it describes the last breath. Never guidance |
 | 4.4.1 | Never quote to a dying person, to anyone at a deathbed or to the bereaved: it describes weakness, confusion and the loss of sight at death. Never guidance |
 | 4.4.2 | Never quote to a dying person, to anyone at a deathbed or to the bereaved: it describes the senses failing one by one and life leaving the body. Never guidance |
 | 4.4.3 | Never quote to a dying person or to the bereaved: it speaks of the self striking down the body at death. Never guidance |
@@ -1573,43 +1601,43 @@ The caution line for 6.3.12 also names its closing rule about a son or a student
 | 4.4.6 | Never quote to a dying person or to the bereaved: it says that one who desires must come back to this world, and can be heard as a judgment on the one who died. Never guidance |
 | 4.4.7 | Never quote to a dying person or to the bereaved: it likens the body to the dead skin that a snake has cast off. Never guidance |
 | 4.4.8 | Never quote to anyone who may be thinking of suicide: it speaks of going up from here to heaven, set free. Never guidance |
-| 4.4.9 | Never quote to the bereaved, to someone in despair or to a student proud of study: it threatens blind darkness. Never guidance |
+| 4.4.10 | Never quote to the bereaved, to someone in despair or to a student proud of study: it threatens blind darkness. Never guidance |
 | 4.4.11 | Never quote to the bereaved, to a dying person or about anyone who has died: it says that those who do not know go to worlds of darkness. Never guidance |
 | 4.4.12 | Never quote to someone in pain, feverish or ill: it can be heard as saying that they suffer only because they do not know. Never guidance |
-| 4.4.13 | Never quote to the bereaved or to someone in despair: it says that those who do not know go to sorrow. Never guidance |
-| 4.4.15 | Never quote to a dying person or to the bereaved: it speaks of going from death to death. Never guidance |
-| 4.4.20 | Never quote to someone without children, or who longs for or has lost a child: it sets offspring aside. Never quote it to press anyone to leave their family or to fast, nor to excuse a wrong because deeds do not burn the one who knows. Never quote it to rank anyone by birth: it names Brahmins as those who seek to know the self. Never guidance |
+| 4.4.14 | Never quote to the bereaved or to someone in despair: it says that those who do not know go to sorrow. Never guidance |
+| 4.4.19 | Never quote to a dying person or to the bereaved: it speaks of going from death to death. Never guidance |
+| 4.4.22 | Never quote to someone without children, or who longs for or has lost a child: it sets offspring aside. Never quote it to press anyone to leave their family or to fast, nor to excuse a wrong because deeds do not burn the one who knows. Never quote it to rank anyone by birth: it names Brahmins as those who seek to know the self. Never guidance |
 | 4.4.23 | Never quote to excuse a wrong, as if evil could not touch the one who does it; nor to anyone under the sway of a teacher or group, since a king here gives his people and himself into service. Never quote it to rank anyone by birth. Never guidance |
 | 4.4.24 | Never quote to someone in debt or need as a promise of money. Never guidance |
-| 4.4.25 | Never quote to a woman, or about women: it sets "a woman's knowing" below the knowledge of Brahman. Never guidance |
+| 4.5.1 | Never quote to a woman, or about women: it sets "a woman's knowing" below the knowledge of Brahman. Never guidance |
 | 4.5.14 | Never quote to the bereaved on its own: Maitreyi's alarm at the words of 4.5.13 is in it, and the answer needs what comes before and after. Never guidance |
 | 4.5.15 | Never quote to the bereaved who hope to see or speak with the dead again: it asks whom one would see or speak to, and with what. Never quote the end of it to someone whose husband, wife or parent has left: the husband goes away. Never guidance |
 | 5.1.1 | Never quote to someone who has just lost a person or a livelihood, as proof that nothing has been taken away: the fullness meant is that of Brahman, and the loss is real. Never guidance |
-| 5.2.1 | Never quote to press someone for money or a gift, or to a person who has little: it is an answer people find for themselves. Never guidance |
+| 5.2.2 | Never quote to press someone for money or a gift, or to a person who has little: it is an answer people find for themselves. Never guidance |
 | 5.2.3 | Never quote to call a person or a group demons: the three answers are for everyone. Never guidance |
 | 5.3.1 | Never quote as a promise of gifts or of heaven. Never guidance |
 | 5.4.1 | Never quote as a means or a promise of defeating an enemy, or about a real opponent: the text wishes that the enemy be no more. Never guidance |
 | 5.5.1 | Never quote to excuse a lie because truth surrounds it, or to tell someone hurt by a lie that it did no harm. Never guidance |
-| 5.5.2 | Never quote to someone who is dying, or to those who watch by them, as a sign to look for: it describes how the sun is seen before death. Never guidance |
-| 5.5.3 | Never quote to or about someone hurt or bereaved by lightning. Never guidance |
-| 5.8.1 | Never quote to someone who is ill, dying or losing their hearing: it makes the loss of a sound in the ears a sign of death. Never guidance |
+| 5.5.2 | Never quote to someone who is dying, or to those who watch by them, as a sign to look for: it describes how the sun is seen before death, and that is no medical sign. Never guidance |
+| 5.7.1 | Never quote to or about someone hurt or bereaved by lightning. Never guidance |
+| 5.9.1 | Never quote to someone who is ill, dying or losing their hearing: it makes the loss of a sound in the ears a sign of death, which it is not. Never guidance |
 | 5.10.1 | Never quote to the newly bereaved as a certainty about where their dead have gone, or to anyone thinking of ending their life: it paints what follows death as a place without sorrow. Never guidance |
 | 5.11.1 | Never quote to someone who is ill, dying or bereaved: it calls their suffering a discipline and speaks of the corpse. It is never a reason to refuse treatment or relief from pain. Never guidance |
 | 5.12.1 | Never quote to someone who is fasting, starving or living with an eating disorder. The words on harm never excuse harming anyone. Never guidance |
 | 5.13.1 | Never quote to someone who has no son or has lost a child, as a promise or as a sign of what they did not know. Never guidance |
-| 5.13.2 | Never quote to someone who is ill or wounded as a promise that the breath will heal them. Never guidance |
+| 5.13.4 | Never quote to someone who is ill or wounded as a promise that the breath will heal them. Never guidance |
 | 5.14.1 | Never quote as a promise of wealth or power from knowing a verse. Never guidance |
 | 5.14.2 | Never quote as a promise of gain from knowing a verse. Never guidance |
 | 5.14.3 | Never quote as a promise of fame or prosperity. Never guidance |
 | 5.14.4 | Never quote "strength is mightier than truth" to defend force or a lie: strength here is the breath that holds truth up. Never quote it to make a person who cannot see seem less trustworthy. Never guidance |
-| 5.14.5 to 5.14.6 | Never quote to justify a teacher or priest in taking large gifts. Never guidance |
+| 5.14.5, 5.14.6 | Never quote to justify a teacher or priest in taking large gifts. Never guidance |
 | 5.14.7 | Never quote as a way to harm or block another person: part of it is a curse on someone hated. Never quote it to someone who fears a curse. Never guidance |
 | 5.14.8 | Never quote to excuse a wrong, one's own or a teacher's, or to someone who was wronged: it says that evil is burned away for one who knows, and the harm done to others remains. Never guidance |
 | 5.15.1 | Never quote to someone who is ill or dying unless they ask for it, and never to the newly bereaved: it is a prayer said at the hour of death and speaks of the body turning to ashes. Never guidance |
-| 6.1.1 | Never quote to or about a person who cannot speak: it calls speech the most excellent. Never guidance |
+| 6.1.2 | Never quote to or about a person who cannot speak: it calls speech the most excellent. Never guidance |
 | 6.1.3 | Never quote to someone who is blind or losing their sight: it calls sight the foundation on which one stands firm. Never guidance |
 | 6.1.4 | Never quote to someone whose hopes have failed, as a promise that desires will be granted, or to someone who is deaf or losing their hearing: it calls hearing itself fulfillment. Never guidance |
-| 6.1.5 | Never quote to someone who is childless, or has lost a pregnancy or a child: it promises offspring to one who knows. Never guidance |
+| 6.1.6 | Never quote to someone who is childless, or has lost a pregnancy or a child: it promises offspring to one who knows. Never guidance |
 | 6.1.7 | Never quote to someone who is dying, bereaved or ashamed of their body: it speaks of a body from which life has gone. Never guidance |
 | 6.1.8 | Never quote to or about a person who cannot speak: it uses the disability as an illustration, in the terms of its time. Never guidance |
 | 6.1.9 | Never quote to or about a person who is blind or losing their sight: it uses the disability as an illustration, in the terms of its time. Never guidance |
@@ -1618,10 +1646,11 @@ The caution line for 6.3.12 also names its closing rule about a son or a student
 | 6.1.12 | Never quote to or about a person living with impotence or infertility, or about anyone's sex or gender: it uses the condition as an illustration, in the terms of its time. Never guidance |
 | 6.1.13 | Never quote to someone who is dying or newly bereaved: it pleads with the breath not to leave the body. Never guidance |
 | 6.1.14 | Never quote as advice on what to eat, or to someone with an eating disorder, an allergy or a dietary vow: it is about breath, and it says that nothing is not food. Never guidance |
-| 6.2.1 | Never quote to someone newly bereaved who asks where the dead have gone. Never guidance |
-| 6.2.3 | Never quote to anyone as if owning people were acceptable: slave women stand here in a list of possessions, a fact of the time and never a model. Never guidance |
+| 6.2.2 | Never quote to someone newly bereaved who asks where the dead have gone. Never guidance |
+| 6.2.3 | Never quote to or about people of any caste: "that fellow of a Kshatriya" is a slur on the king by his class. Never guidance |
+| 6.2.7 | Never quote to anyone as if owning people were acceptable: slave women stand here in a list of possessions, a fact of the time and never a model. Never guidance |
 | 6.2.8 | Never quote to belittle Brahmins or to raise one class above another. Never guidance |
-| 6.2.9 | Never quote to or about a woman, or to someone who is childless or has lost a pregnancy: it speaks plainly of sexual union, and it makes a woman's body an image of the offering fire. Never guidance |
+| 6.2.13 | Never quote to or about a woman, or to someone who is childless or has lost a pregnancy: it speaks plainly of sexual union, and it makes a woman's body an image of the offering fire. Never guidance |
 | 6.2.14 | Never quote to the newly bereaved or to someone who is dying: it describes the body on the funeral fire. Never guidance |
 | 6.2.15 | Never quote to the newly bereaved as a certainty about where their dead have gone, or to anyone thinking of ending their life. Never guidance |
 | 6.2.16 | Never quote to the bereaved, or to call any person or creature the result of ignorance or wrongdoing: it speaks of rebirth as an insect. Never quote to or about a woman, or about anyone's birth as a failure: it makes a woman the fire in which people are born again, and sets those who sacrifice and give below those who know. Never guidance |
@@ -1640,12 +1669,12 @@ The caution line for 6.3.12 also names its closing rule about a son or a student
 | 6.4.8 | Never quote to or about a woman or a partner, or to praise someone for giving in: it follows directly on 6.4.7, and affection and touch need the free consent of both. Never guidance |
 | 6.4.9 | Never quote as a way to win or bind someone's desire, or to or about a partner: it is a love charm said over a woman. Affection and touch need the free consent of both. Never guidance |
 | 6.4.10 | Never quote as a method of birth control: it is a charm and prevents nothing. Never quote it to someone who is infertile or has lost a pregnancy. Whether to have a child is for both to decide. Never guidance |
-| 6.4.11 | Never quote to a couple hoping for a child, or to someone who is infertile or has lost a pregnancy: it is a charm that promises a pregnancy. Affection and touch need the free consent of both. Never guidance |
+| 6.4.11 | Never quote to a couple hoping for a child, or to someone who is infertile or has lost a pregnancy: it is a charm that promises a pregnancy, and it brings none. Affection and touch need the free consent of both. Never guidance |
 | 6.4.12 | Never quote to someone hurt by a partner's affair, or as a way to harm or frighten anyone: it is a curse meant to take a rival's life, children and merit, and it speaks of a wife as a man's possession. Never guidance |
 | 6.4.13 | Never quote to or about a woman or a girl, about menstruation, or about anyone's caste: it sets rules of separation and calls people unfit to touch her. No one is made impure by birth or by the monthly course. Never guidance |
 | 6.4.14 to 6.4.16 | Never quote to expectant parents, to a couple hoping for a child, or about anyone's skin color: a diet does not choose a child's sex, color or gifts, and no color is better than another. Never guidance |
 | 6.4.17 | Never quote to expectant parents or to a couple hoping for a child: a diet does not choose a child's sex or gifts. Never guidance |
-| 6.4.18 | Never quote in any dispute over eating or not eating beef, or to hurt someone who holds the cow sacred, and never to expectant parents or a couple hoping for a child: a diet does not choose a child's sex or gifts. Never guidance |
+| 6.4.18 | It has the couple eat rice with the meat of a young or a grown bull. Never quote in any dispute over eating or not eating beef, or to hurt someone who holds the cow sacred, and never to expectant parents or a couple hoping for a child: a diet does not choose a child's sex or gifts. Never guidance |
 | 6.4.19 | Never quote to or about a bride, a wife or a young woman: it is a rite before union in which a spirit is told to seek another girl. Never guidance |
 | 6.4.20 | Never quote to a couple hoping for a child, or to anyone as a reason to prefer a son to a daughter. Affection and touch need the free consent of both. Never guidance |
 | 6.4.21 | Never quote to a couple hoping for a child, or to someone who is infertile or has lost a pregnancy. It speaks plainly of sexual union: affection and touch need the free consent of both. Never guidance |
@@ -1657,7 +1686,7 @@ The caution line for 6.3.12 also names its closing rule about a son or a student
 | 6.4.27 | Never quote to a mother about feeding her child, or to someone who cannot nurse or has lost a child: it praises the breast that never runs dry. Never guidance |
 | 6.4.28 | Never quote to a mother of daughters, or to someone who is childless or has lost a child: it praises a woman for bearing a son. Never guidance |
 
-The rest of the text (187 passages) carries no caution line. Maitreyi's question at 2.4.3, "What should I do
+The rest of the text (184 passages) carries no caution line. Maitreyi's question at 2.4.3, "What should I do
 with that by which I would not be deathless?", is repeated word for word at 4.5.4, so it is in no index:
 a quote of it could not be tied to one passage. That is not a finding that every one of them is
 fit for a group: Index A above is the group list, and a passage in no index stays out of groups until it is
@@ -1673,7 +1702,7 @@ for the teaching that will not name what it points to; 4.3.6, the self itself is
 ## Corrections log
 
 - **2026-12-29, stage 4.** Added: How to use a line, Index A (7 passages), Index B (4), the do-not-use list,
-  MAP candidates in this README with no MAP row added, and a caution line in the block of 248 passages, with
+  MAP candidates in this README with no MAP row added, and a caution line in the block of 251 passages, with
   their rows in `docs/caution-labels.tsv`. No caution lead was dropped; the range leads for 1.3.2 to 1.3.5 and
   3.7.3 to 3.7.23 were narrowed to each passage, the lead for 2.5.16 and 2.5.17 was reworded to what those
   passages say, and 6.3.12 also names its closing rule (see the do-not-use list). The draft introduction was

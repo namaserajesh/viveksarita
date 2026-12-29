@@ -288,6 +288,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 762, page image read twice independently on 2026-12-24 (leaf n90; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ, कथꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 115, page image read twice independently on 2026-12-24: differs in words, reading भवान्पुरानुशिष्टानवोचदिति for भवान्पुरानुशिष्टानवोच इति.
 
+**Do not use in groups:** Never quote to or about people of any caste: "that fellow of a Kshatriya" is a slur on the king by his class. Readable, never guidance.
+
 ## 6.2.4
 
 स होवाच तथा नस्त्वं तात जानीथा  
@@ -914,7 +916,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 803, page image read twice independently on 2026-12-24 (leaf n131; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मुखꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 118, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to a couple hoping for a child, or to someone who is infertile or has lost a pregnancy: it is a charm that promises a pregnancy. Affection and touch need the free consent of both. Readable, never guidance.
+**Do not use in groups:** Never quote to a couple hoping for a child, or to someone who is infertile or has lost a pregnancy: it is a charm that promises a pregnancy, and it brings none. Affection and touch need the free consent of both. Readable, never guidance.
 
 ## 6.4.12
 
@@ -1030,7 +1032,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 807, page image read twice independently on 2026-12-24 (leaf n135; see README.md), the two reads agreeing on every letter. The print writes ꣳ in माꣳसौदनं (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 119, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote in any dispute over eating or not eating beef, or to hurt someone who holds the cow sacred, and never to expectant parents or a couple hoping for a child: a diet does not choose a child's sex or gifts. Readable, never guidance.
+**Do not use in groups:** It has the couple eat rice with the meat of a young or a grown bull. Never quote in any dispute over eating or not eating beef, or to hurt someone who holds the cow sacred, and never to expectant parents or a couple hoping for a child: a diet does not choose a child's sex or gifts. Readable, never guidance.
 
 ## 6.4.19
 

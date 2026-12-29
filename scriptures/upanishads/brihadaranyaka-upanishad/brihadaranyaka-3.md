@@ -373,7 +373,7 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 394 and 395, page image read twice independently on 2026-12-24 (leaves n61 and n62; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 92, page image read twice independently on 2026-12-24: differs in words, reading पतञ्चलस्य for पतञ्जलस्य.
 
-**Do not use in groups:** Never quote to someone with a mental illness, or to that person's family: the daughter is said to be seized by a spirit. Readable, never guidance.
+**Do not use in groups:** Never quote to someone with a mental illness, or to that person's family: the daughter is said to be seized by a spirit. Illness of the mind is not the work of a spirit, and it needs a doctor. Readable, never guidance.
 
 ## 3.3.2
 
@@ -502,7 +502,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 422 and 423, page image read twice independently on 2026-12-24 (leaves n89 and n90; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यदिदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 93, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone, above all a woman or a student, to stop them from asking questions: she questions him again in 3.8. Readable, never guidance.
+**Do not use in groups:** Never quote to someone, above all a woman or a student, to stop them from asking questions, or as a threat: Gargi is told not to ask too far, or her head may fall off. She questions him again in 3.8. Readable, never guidance.
 
 ## 3.7.1
 
@@ -539,7 +539,7 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 426 and 427, page image read twice independently on 2026-12-24 (leaves n93 and n94; see README.md), the two reads agreeing on every letter. The print writes ꣳ in याज्ञिकाꣳश्च, लोकꣳ, सूत्रमविद्वाꣳस्तं (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 93 and 94, page image read twice independently on 2026-12-24: differs in words, reading पतञ्चल for पतञ्जल in every form of the name; लोकवित्स for लोकवित्स देववित्स.
 
-**Do not use in groups:** Never quote to someone with a mental illness, or to that person's family (the wife is said to be seized by a spirit), or as a threat to someone who does not know an answer. Readable, never guidance.
+**Do not use in groups:** Never quote to someone with a mental illness, or to that person's family (the wife is said to be seized by a spirit), or as a threat to someone who does not know an answer. Illness of the mind is not the work of a spirit, and it needs a doctor. Readable, never guidance.
 
 ## 3.7.2
 
@@ -673,7 +673,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 433 and 434, page image read twice independently on 2026-12-24 (leaves n100 and n101; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 94, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside the directions, that the directions does not know it, and that it controls the directions from inside. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside the directions, that the directions do not know it, and that it controls the directions from inside. Readable, never guidance.
 
 ## 3.7.11
 
@@ -688,7 +688,7 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 434, page image read twice independently on 2026-12-24 (leaf n101; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तिष्ठꣳश्चन्द्रतारकादन्तरो, चन्द्रतारकꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 94, page image read twice independently on 2026-12-24: differs in words, reading यश्चन्द्रतारकामन्तरो for यश्चन्द्रतारकमन्तरो.
 
-**Do not use in groups:** Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside the moon and the stars, that the moon and the stars does not know it, and that it controls the moon and the stars from inside. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside the moon and the stars, that the moon and the stars do not know it, and that it controls the moon and the stars from inside. Readable, never guidance.
 
 ## 3.7.12
 
@@ -748,7 +748,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 435, page image read twice independently on 2026-12-24 (leaf n102; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 95, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside all beings, that all beings does not know it, and that it controls all beings from inside. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who fears that their thoughts, speech or body are controlled by another, or to excuse harm that someone has done: it says that the self stands inside all beings, that none of these beings knows it, and that it controls all beings from inside. Readable, never guidance.
 
 ## 3.7.16
 
@@ -1211,7 +1211,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 463 and 464, page image read twice independently on 2026-12-24 (leaves n130 and n131; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in यस्यायतनꣳ, परायणꣳ, पुरुषꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 97, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to a woman, or to anyone about women: it names women only as the source of desire, and could be used to shame or blame them. Readable, never guidance.
+**Do not use in groups:** Never quote to a woman, or to anyone about women: it names women only as the deity of desire, and could be used to shame or blame them. Readable, never guidance.
 
 ## 3.9.12
 
