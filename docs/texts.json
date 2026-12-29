@@ -1299,7 +1299,7 @@
    "url": "scriptures/paingala-upanishad",
    "pigment": "paingala",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by adhyaya and passage: 4.15 is passage 15 of the fourth adhyaya of the 1921 Adyar print. The 1925 Nirnaya Sagar print leaves the first two adhyayas unnumbered and counts the others differently, so quote the Sanskrit with the number.",
    "blurb": "The whole Paingala Upanishad: Yajnavalkya teaches Paingala how the world and the living being arise, the bodies and states, the great sayings, and how the knower lives.",
    "aliases": [
@@ -1329,7 +1329,7 @@
    "url": "scriptures/shukarahasya-upanishad",
    "pigment": "shukarahasya",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by passage number: 22 is the twenty-second of the 53 passages of the 1921 Adyar print. The 1925 Nirnaya Sagar print starts its count twice and leaves the middle part mostly unnumbered, so quote the Sanskrit with the number.",
    "blurb": "The whole Shukarahasya Upanishad: Shiva teaches Shuka the four great sayings, the rite for repeating them and what they mean, and Shuka gives up all he has and goes.",
    "aliases": [
@@ -1393,7 +1393,7 @@
    "url": "scriptures/maitrayani-upanishad",
    "pigment": "maitrayani",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by prapathaka and passage: 2.4 is passage 4 of the second prapathaka of the 1921 Adyar print, and 4.3.6 is verse 6 inside passage 3 of the fourth. The 1925 Nirnaya Sagar print has a fifth prapathaka and numbers the fourth differently, so quote the Sanskrit with the number.",
    "blurb": "The whole Maitrayani Upanishad: a king asks what one gains by enjoying desires, and is taught of the self that moves the body, the elemental self that wanders, and the stilling of thought.",
    "aliases": [
@@ -1426,7 +1426,7 @@
    "url": "scriptures/subala-upanishad",
    "pigment": "subala",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by khanda and passage: 9.15 is passage 15 of the ninth khanda of the 1921 Adyar print. The 1925 Nirnaya Sagar print has the same sixteen khandas but no numbers inside them, so quote the Sanskrit with the number.",
    "blurb": "The whole Subala Upanishad: what was there at first, the one self that moves in every sense, Narayana as the inner self of all beings, and the seedless that the knower becomes.",
    "aliases": [

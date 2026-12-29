@@ -5,8 +5,8 @@ The *Paingala Upanishad*: 74 passages in four adhyayas, prose and verse mixed, a
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
-not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are
+listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft waiting for approval. The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text पैङ्गलोपनिषत्, so the registry's Devanagari title is पैङ्गलोपनिषत्. The 1925 print
@@ -17,18 +17,34 @@ line that names the text, which ends with इत्युपनिषत् insi
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (draft, waiting for approval)
 
-> Paingala serves Yajnavalkya for twelve years and then asks about aloneness (1.1). The first chapter begins with
-> being, one only, which is Brahman (1.2), and describes the unfolding of the world from root nature through the
-> elements, until the Lord enters the bodies and becomes a living being (1.3 to 1.12). The second explains the three
-> bodies and five sheaths (2.2 to 2.4), then waking, dream, deep sleep, fainting and death (2.11 to 2.15), and ends
-> with inquiry as the way out of bondage (2.18). The third takes up the great sayings (3.2, 3.3), hearing, reflection,
-> deep meditation and samadhi (3.4), and liberation while living and without the body (3.5, 3.11). The fourth
-> describes the knower: the chariot (4.3, 4.4), life while begun karma lasts (4.6), the knower's death and the rites
-> that are not needed (4.7 to 4.10), and the oneness of the living self and the highest self (4.15). It sets
-> meditation above long discipline and study (4.21 to 4.23), says that the thought "Mine" binds and the thought "Not
-> mine" frees (4.26), and closes with the fruits of study and two verses on Vishnu's highest place (4.29 to 4.31).
+> The Paingala Upanishad is a dialogue in which Yajnavalkya teaches Paingala what the self is and how the knower lives (1.1, 4.1). Paingala comes to Yajnavalkya and, after twelve years of serving him, asks to be taught the aloneness that
+> is the highest secret (1.1). The first adhyaya (chapter) begins with being alone, which is Brahman (1.2), and
+> describes the unfolding of the world from root nature through the covering, projecting and gross powers and
+> the five elements, until the Lord enters the individual body and, deluded by maya (the power that makes the world appear), becomes a living being
+> (1.3 to 1.12).
+>
+> The second adhyaya explains the gross, subtle and causal bodies and the five sheaths (2.2 to 2.4), the city
+> of eight (2.5), and Vishva, Taijasa and Prajna, who identify with waking, dream and deep sleep (2.6 to
+> 2.10). Then come the five states: waking, dream, deep sleep, fainting and death (2.11 to 2.15), the living
+> being taking another body (2.16), the wish for liberation arising at the end of many births (2.17), and
+> inquiry as the way out of bondage (2.18).
+>
+> The third adhyaya takes up the great sayings and what the words That and You state (3.1 to 3.3), hearing,
+> reflection, deep meditation and samadhi (deep stillness of thought) (3.4), and liberation while living (3.5). It then dissolves the
+> elements and the bodies back into the highest self (3.6 to 3.8), meditates on the self the size of a thumb,
+> like a lamp inside a jar (3.9, 3.10), and ends with liberation without the body and what alone remains
+> (3.11, 3.12).
+>
+> The fourth adhyaya describes the knower: Paingala asks about the knower's work and way of abiding (4.1), the
+> chariot is told (4.3 to 4.5), life goes on while begun karma (action and its fruit) lasts (4.6), and the knower's death needs no
+> impurity, fire rite, rice ball or shraddha (the rite for the dead) (4.7 to 4.10). Serving the teacher (4.11), nothing to be done for
+> the yogi satisfied with knowledge (4.13), and the oneness of the living self and the highest self, as water
+> poured into water (4.15), follow. Meditation is set above thousands of years of discipline and above the end
+> of the scriptures (4.21 to 4.23); rites and journeys go on until one finds the real (4.24); the thought
+> "Mine" binds and the thought "Not mine" frees (4.25, 4.26). The close gives the fruits of daily study (4.29)
+> and two verses on Vishnu's highest place (4.30, 4.31). It also gives the knower's death place as the house of a dog-cooker, an insulting caste name (4.7), and promises that daily study purifies a person by fire, air and sun (4.29); studying a text does not purify a person in that way, and that promise is not true.
 
 ## Numbering
 
@@ -329,6 +345,87 @@ Places marked as uncertain:
 - 4.19: the comparison with space is incomplete in the Sanskrit; it was left brief.
 - 4.23: अक्षरतन्मात्रः was taken as the imperishable alone; the imperishable could also be the syllable (Om).
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Paingala teaches how the
+   living being arises and how the knower lives, and it rests on the Upanishads' own belief about karma,
+   rebirth and liberation; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`paingala.md`](paingala.md), copy the Sanskrit exactly, and give the reference and our meaning in the same
+   message. Quote only the line the row gives, unless the row says otherwise.
+2. Format: `Paingala 4.15: "यथा जले जलं क्षिप्तं क्षीरे क्षीरं घृते घृतम्" (as water poured into water, milk
+   into milk, ghee into ghee).`
+3. Hard lines apply: a line supports the point and never labels a person. Twelve years of serving the teacher
+   (1.1) and long service (2.17, 4.11) are never a demand for obedience from someone mistreated or exploited
+   by a teacher. The knower's death and the rites not needed (4.7 to 4.10) speak only of a renouncer who has
+   become Brahman, never of a family's dead; 4.7 also carries an insulting caste name.
+4. Never hand "Mine" binds and "Not mine" frees (4.25, 4.26) to someone grieving a person or a home, as if
+   their attachment were the fault, and never hand the fruits of study (4.29) to someone guilty of or harmed
+   by violence, theft, drink or sexual wrong, as if reciting a text wiped the harm away.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Tired from roaming, the bird folds its wings toward its nest | **2.13** | भ्रमविश्रान्तशकुनिः पक्षौ संहृत्य नीडाभिमुखं यथा गच्छति | The state that has thought as its one instrument is deep sleep. As a bird, tired from roaming, folds its wings and goes toward its nest, so the living being too, tired from its dealings in the spread-out world of waking and dream, enters not knowing and enjoys its own bliss. Quote these words only; the passage defines deep sleep, in which the living being enters not knowing and enjoys its own bliss. An image for rest, never advice about sleep and never a word to someone who is ill or grieving. |
+| Hearing, reflection, deep meditation and samadhi defined | **3.4** | ध्यातृध्याने विहाय निवातस्थितदीपवद्ध्येयैकगोचरं चित्तं समाधिर्भवति | Inquiry into the meaning of the sayings You are that and I am Brahman is hearing. Dwelling single-mindedly (by reasoning) on the meaning that was heard is reflection. Setting thought in one unbroken stream on the reality, the meaning that hearing and reflection have freed from doubt, is deep meditation. Thought that has left aside the meditator and the meditating, and has the object of meditation as its only field, like a lamp standing in a windless place, is samadhi. Quote the closing words only; the passage first defines hearing, reflection and deep meditation. Samadhi here is thought like a lamp in a windless place. |
+| Know the self as the rider, the body as the chariot | **4.3** | आत्मानं रथिनं विद्धि शरीरं रथमेव तु | Know the self as the rider in the chariot and the body as the chariot; know the intellect as the charioteer and the mind as the reins. Quote the first line only; the second line knows the intellect as the charioteer and the mind as the reins. |
+| Water into water, milk into milk, ghee into ghee | **4.15** | यथा जले जलं क्षिप्तं क्षीरे क्षीरं घृते घृतम् | As water poured into water, milk into milk, ghee into ghee is without difference, so it would be with the living self and the highest self. Quote the first line only; the second line says so it would be with the living self and the highest self. |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Bondage from lack of inquiry, liberation from inquiry | **2.18** | अविचारकृतो बन्धो विचारान्मोक्षो भवति | Bondage is made by lack of inquiry; from inquiry comes liberation. Therefore one should always inquire. Through false attribution and its removal, one's own nature can be made certain. Therefore one should always inquire into the world, the living being and the highest self. When the state of being a living being and the state of being a world are set aside, Brahman alone remains, not different from the inward (self). Quote these words only, for oneself; the passage goes on to say one should always inquire into the world, the living being and the highest self. Never to call another person bound for not inquiring. |
+| I alone am the supreme, the all | **4.14** | अहमेव परं सर्वमिति पश्येत् परं सुखम् | Having made the heart stainless, and having also thought on what is free from ill, one should see: I alone am the supreme, the all. (That is) the supreme happiness. Quote the second line only, for oneself; the first line makes the heart stainless and thinks on what is free from ill. Never to someone in mania or who believes they are God. |
+| Even a thousand years does not reach the end of the scriptures | **4.22** | अपि वर्षसहस्रायुः शास्त्रान्तं नाधिगच्छति | This is knowledge, this is to be known: one wishes to know all of that. Even one with a life of a thousand years does not reach the end of the scriptures. Quote the second line only, for oneself; the first line wishes to know all of what is knowledge and what is to be known. Never to belittle study or to leave it. |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in
+its block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out
+of guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
+above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
+"Not yet done", each tested against its passage; no lead was dropped.
+
+| Passages | Why |
+|---|---|
+| 1.1 | Never quote to someone mistreated or exploited by a teacher: "after twelve years of serving him" would be used to demand service. Never guidance |
+| 1.12 | Never quote to someone in distress over a birth, an illness or a death: "as if born and dead" belongs to a teaching on the self and would sound like a denial of their loss. Never guidance |
+| 2.2 | Never quote to someone ashamed of their body or ill in body: it calls the body "the home of many faults" as part of an analysis, not as a judgment on anyone. Never guidance |
+| 2.10 | Never quote to someone in distress over a birth, an illness or a death: "as if born and dead" belongs to a teaching on the self and would sound like a denial of their loss. Never guidance |
+| 2.11 | Never quote to someone bereaved, ill or suffering: "it alone enjoys the fruit earned by karma" would sound as if they, or the person they lost, were to blame. Never guidance |
+| 2.14 | Never quote to someone who faints or has seizures, or to those caring for them: fainting "like death" would frighten and is not medical knowledge. Never guidance |
+| 2.15 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of the fear of death and of casting off the body. Never guidance |
+| 2.16 | Never quote to someone who is dying, bereaved or thinking of ending their life: it ties the dead person's onward path to their past karma and says there is no rest. Never guidance |
+| 2.17 | Never quote to someone mistreated or exploited by a teacher: "by long service" would be used to demand obedience. Never guidance |
+| 3.8 | Never quote to tell anyone that this practice is closed to them by birth: the line names the Brahmin, and it has been used to shut others out. Never guidance |
+| 3.11 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the body as entry into liberation, and only for one already liberated while living. Never guidance |
+| 4.2 | Never quote to a grieving family as a promise about their dead, or to press anyone toward religious life for their family's sake: it speaks of carrying generations of the family across. Never guidance |
+| 4.6 | Never quote to someone who has lost their home: "has no home" is said in praise of the liberated knower and would hurt them. Never guidance |
+| 4.7 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of giving up the body as the way to aloneness. Never quote it to or about anyone by caste: श्वपच is an insulting caste name. Never guidance |
+| 4.8 | Never quote to the bereaved or as advice on how to treat a body. Never quote it to a woman to say that renunciation is closed to her: the verse speaks of whose body is treated so, and says nothing on who may go forth. Never guidance |
+| 4.9 | Never quote to a grieving family who are performing, or were unable to perform, the rites for their dead: it speaks only of a renouncer who has become Brahman. Never guidance |
+| 4.10 | Never quote to a grieving family or near a cremation: it speaks only of the knower, and its image of burning would hurt. Never guidance |
+| 4.11 | Never quote to someone mistreated or exploited by a teacher or a teacher's family: serving the teacher, and the teacher's wife and sons as the teacher, would be used to demand obedience. Never guidance |
+| 4.13 | Never quote to someone neglecting duties, treatment or people who depend on them, or to belittle another's study of the Vedas: "nothing to be done" is said only of the satisfied knower. Never guidance |
+| 4.19 | Never quote to someone who is dying, bereaved or thinking of ending their life: "by whatever death" is said of the knower only and must never sound like leave to die. Never guidance |
+| 4.23 | Never quote to someone facing a serious illness or a recent death: "life is unsteady" is a spur to a seeker and would hurt them. Never quote it to belittle someone's study: "leaving the nets of the scriptures" is said to a seeker who is to meditate on the truth. Never guidance |
+| 4.24 | Never quote to mock someone's rites or pilgrimage: endless rites, purity, murmured prayer, sacrifice and journeys to the sacred fords go on as long as one does not find the real. Never guidance |
+| 4.25 | Never quote to someone grieving a person, or who has lost a home or property: it makes "Mine" the word of bondage and would sound as if their attachment were the fault. Never guidance |
+| 4.26 | Never quote to someone grieving a person, or who has lost a home or property: "With (the thought) Mine a creature is bound" would sound as if their attachment were the fault. Never guidance |
+| 4.28 | Never quote to someone who is hungry or poor, or to tell a person of another path that they cannot be liberated: it speaks of striking space with fists and pounding husks, tormented by hunger. Never guidance |
+| 4.29 | Never quote to someone guilty of or harmed by violence, theft, drink or sexual wrong: it would sound as if reciting a text wipes the harm away. Never quote it to the anxious or grieving as a promise of reward. Studying a text does not purify a person by fire, air or sun and does not wipe away harm done; that promise is not true. Never guidance |
+
+No caution lead was dropped: each lead under "Not yet done" was tested against its passage and held. The rest
+of the text carries no caution.
+
+**MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 2.13,
+the bird folding its wings, for rest after roaming; 3.4, samadhi like a lamp in a windless place; 4.3, the
+self as rider and the body as chariot; 4.15, water into water, for the oneness of the living and highest self.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-23, ingest.** Two readers transcribed the 74 passages from the page images of the 1921 Adyar print, each
@@ -354,62 +451,18 @@ Places marked as uncertain:
   declared). English changed as well in 1.3 and 2.3. The caution lead for 4.8 follows its new line. No Sanskrit letter
   and no status changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (4 passages), Index B (3), the do-not-use list,
+  MAP candidates in this README with no MAP row added, and a caution line in the block of 26 passages, with
+  their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against the passage. The
+  draft introduction was reviewed sentence by sentence and rewritten; it is still a draft waiting for
+  approval. In `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit
+  or status was changed; the one English punctuation change in 3.4 is fresh main f34d8be, verified 2026-12-29
+  and carried in.
+
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **1.1:** Never quote to someone mistreated or exploited by a teacher: "after twelve years of serving him" would be
-    used to demand service.
-  - **1.12:** Never quote to someone in distress over a birth, an illness or a death: "as if born and dead" belongs to
-    a teaching on the self and would sound like a denial of their loss.
-  - **2.2:** Never quote to someone ashamed of their body or ill in body: it calls the body "the home of many faults"
-    as part of an analysis, not as a judgment on anyone.
-  - **2.10:** Never quote to someone in distress over a birth, an illness or a death: "as if born and dead" belongs to
-    a teaching on the self and would sound like a denial of their loss.
-  - **2.11:** Never quote to someone bereaved, ill or suffering: "it alone enjoys the fruit earned by karma" would
-    sound as if they, or the person they lost, were to blame.
-  - **2.14:** Never quote to someone who faints or has seizures, or to those caring for them: "like death" would
-    frighten and is not medical knowledge.
-  - **2.15:** Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of the fear of
-    death and of casting off the body.
-  - **2.16:** Never quote to someone who is dying, bereaved or thinking of ending their life: it ties the dead
-    person's onward path to their past karma and says there is no rest.
-  - **2.17:** Never quote to someone mistreated or exploited by a teacher: "by long service" would be used to demand
-    obedience.
-  - **3.8:** Never quote to tell anyone that this practice is closed to them by birth: the line names the Brahmin, and
-    it has been used to shut others out.
-  - **3.11:** Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the
-    body as entry into liberation, and only for one already liberated while living.
-  - **4.2:** Never quote to a grieving family as a promise about their dead, or to press anyone toward religious life
-    for their family's sake.
-  - **4.6:** Never quote to someone who has lost their home: "has no home" is said in praise of the liberated knower
-    and would hurt them.
-  - **4.7:** Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of giving up
-    the body as the way to aloneness. Never quote it to or about anyone by caste: श्वपच is an insulting caste name.
-  - **4.8:** Never quote to the bereaved or as advice on how to treat a body. Never quote it to a woman to say that
-    renunciation is closed to her: the verse speaks of whose body is treated so, and says nothing on who may go forth.
-  - **4.9:** Never quote to a grieving family who are performing, or were unable to perform, the rites for their dead:
-    it speaks only of a renouncer who has become Brahman.
-  - **4.10:** Never quote to a grieving family or near a cremation: it speaks only of the knower, and its image of
-    burning would hurt.
-  - **4.11:** Never quote to someone mistreated or exploited by a teacher or a teacher's family: it would be used to
-    demand obedience.
-  - **4.13:** Never quote to someone neglecting duties, treatment or people who depend on them, or to belittle
-    another's study of the Vedas: "nothing to be done" is said only of the satisfied knower.
-  - **4.19:** Never quote to someone who is dying, bereaved or thinking of ending their life: "by whatever death" is
-    said of the knower only and must never sound like leave to die.
-  - **4.23:** Never quote to someone facing a serious illness or a recent death: "life is unsteady" is a spur to a
-    seeker and would hurt them. Never quote it to belittle someone's study: "leaving the nets of the scriptures" is
-    said to a seeker who is to meditate on the truth.
-  - **4.24:** Never quote to mock someone's rites or pilgrimage.
-  - **4.25:** Never quote to someone grieving a person, or who has lost a home or property: it makes "Mine" the word
-    of bondage and would sound as if their attachment were the fault.
-  - **4.26:** Never quote to someone grieving a person, or who has lost a home or property: "With (the thought) Mine a
-    creature is bound" would sound as if their attachment were the fault.
-  - **4.28:** Never quote to someone who is hungry or poor, or to tell a person of another path that they cannot be
-    liberated.
-  - **4.29:** Never quote to someone guilty of or harmed by violence, theft, drink or sexual wrong: it would sound as
-    if reciting a text wipes the harm away. Never quote it to the anxious or grieving as a promise of reward.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
+- **Introduction:** the draft above waits for approval after a cross review.
+- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

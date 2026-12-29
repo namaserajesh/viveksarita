@@ -19,6 +19,8 @@ EN (ours): Breath is Brahman: so Kaushitaki used to say. Of this breath, which i
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 167, page image read twice independently on 2026-12-24 (leaf n179; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed pp. 124 and 125, page image read twice independently on 2026-12-24: differs in words: it reads मनो भूतं for मनो दूतं; it reads वाक्यंपरिवेष्टृ चक्षुः for वाक्परिवेष्ट्री चक्षुर्गात्रं श्रोत्रं संश्रावयितृ यो ह वा एतस्य प्राणस्य ब्रह्मणो मनो दूतं वेद दूतवान्भवति यश्चक्षुर्गोप्तृ गोप्तृमान्भवति यः; it lacks संश्रावयितृमान्भवति यो वाचं परिवेष्ट्रीं परिवेष्ट्रीमान्भवति between संश्रावयितृ and तस्मै; it reads अयाचमानाय for अयाचमाना; it reads याचितो for याचतो; it reads भवत्यन्यतरस्त्वेवैनमुपमन्त्रयन्ते for भवत्यनन्तरस्त्वेवैनमुपमन्त्रयन्ते.
 
+**Do not use in groups:** Never quote to someone who is poor, hungry, ill or otherwise in need of help: it praises the one who never asks and could shame a person out of asking for what they need. Readable, never guidance.
+
 ## 2.2
 
 प्राणो ब्रह्मेति ह स्माह पैङ्ग्यस्तस्य  
@@ -34,6 +36,8 @@ EN (ours): Breath is Brahman: so Paingya used to say. Of this breath, which is B
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 167, page image read twice independently on 2026-12-24 (leaf n179; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed pp. 124 and 125, page image read twice independently on 2026-12-24: differs in words, reading याचितो for याचतो; भवत्यन्यतरस्त्वेवैनमुपमन्त्रयन्ते for भवत्यनन्तरस्त्वेवैनमुपमन्त्रयन्ते.
+
+**Do not use in groups:** Never quote to someone who is poor, hungry, ill or otherwise in need of help: its hidden teaching, one should not ask, could shame a person out of asking for what they need. Readable, never guidance.
 
 ## 2.3
 
@@ -54,6 +58,8 @@ EN (ours): Now, then, the securing of a single treasure. One who sets the mind o
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed pp. 167 and 168, page image read twice independently on 2026-12-24 (leaves n179 and n180; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed pp. 126 and 127, page image read twice independently on 2026-12-24: differs in words, reading परिसमूह्य for परिसमुह्य; जान्वावाच्य for जान्वाच्य; मे तस्मादिदमवरुन्धा तस्यै for मेऽमुष्मादिदमवरुन्द्धां तस्यै; मे तस्मादिदमवरुन्धा तस्यै for मेऽमुष्मादिदमवरुन्द्धां तस्यै; मे तस्मादिदमवरुन्धा तस्यै for मेऽमुष्मादिदमवरुन्द्धां तस्यै; मे तस्मादिदमवरुन्धा तस्यै for मेऽ मुष्मादिदमवरुन्द्धां तस्यै; मे तस्मादिदमवरुन्धा तस्यै for मेऽमुष्मादिदमवरुन्द्धां तस्यै; मे तस्मादिदमवरुन्धा तस्यै for मेऽमुष्मादिदमवरुन्द्धां तस्यै; वाचंयतोऽभिप्रवृज्यार्थं for वाचंयमोऽभिप्रवृज्यार्थं; प्रहिणुयाल्लभेतेहैव for प्रहिणुयाल्लभते हैव.
 
+**Do not use in groups:** Never quote to someone short of money, in debt, or longing for what another person has: it promises that a rite will bring a wanted thing from someone else. A rite does not bring a wanted thing from another person; that promise is not true. Readable, never guidance.
+
 ## 2.4
 
 अथातो दैवस्मरो यस्य प्रियो बुभूषे  
@@ -68,6 +74,8 @@ EN (ours): Now, then, the longing that belongs to the gods. Whoever it is that o
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 168, page image read twice independently on 2026-12-24 (leaf n180; see README.md), the two reads agreeing on every letter. The print has जुम्यसौ (in the formula on the mind), a slip of type; जुहोम्यसौ is stored, with the witness. Witness: the 1921 Adyar print, printed pp. 127 and 128, page image read twice independently on 2026-12-24: differs in words, reading दैवं स्म वो for दैवस्मरो; बभूषे for बुभूषे; यस्यैव येषां for यस्यै वा एषां; वाचंयतोऽभिप्रवृज्य for वाचंयमोऽभिप्रवृज्य; वाताद्वाऽसंभाषणस्तिष्ठेत् प्रियो for वाताद्वा संभाषमाणस्तिष्ठेत्प्रियो; स्मरन्तीहैव भवति स्मरन्तीहैव स्यात् for स्मरन्ति हैवास्य.
+
+**Do not use in groups:** Never quote to someone in love, rejected, or separated from a partner, nor to anyone who is following or pressing another person: it is a rite for making another person long for one, and it speaks of seeking touch. Affection and touch need the other's free consent. A rite does not make another person long for one; that promise is not true. Readable, never guidance.
 
 ## 2.5
 
@@ -100,6 +108,8 @@ EN (ours): The uktha is Brahman: so Shushkabhringara used to say. One should med
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 168, page image read twice independently on 2026-12-24 (leaf n180; see README.md), the two reads agreeing on every letter. The print has भूतनां, a slip of type; भूतानां is stored, with the witness. Witness: the 1921 Adyar print, printed pp. 128 and 129, page image read twice independently on 2026-12-24: differs in words, reading अथ कथं for उक्थं; शुष्कभृङ्गारमृगित्युपासीत for ह स्माह शुष्कभृङ्गारस्तदृगित्युपासीत; तथैवैवंविद्वान् सर्वेषां for तथो एवैवं विद्वान्सर्वेषां; तदेतदैष्टकं for तमेतमैष्टकं; कर्म यमात्मानमध्वर्युः for कर्ममयमात्मानमध्वर्युः; तस्मिन् यद्धर्ममयं for तस्मिन्यजुर्मयं; प्रभवति for प्रवयति; तद्धर्ममयं for यजुर्मयं; त्वम्मयं for ऋङ्मयं; होतर्मयं for होता ऋङ्मयं; एव स्यान्नैतदात्मा for एवास्यात्यैतदात्मा.
 
+**Do not use in groups:** Never quote as a promise of rank or fame, or to say that one person stands above others: it promises honor, joining and bowing for being the best. Readable, never guidance.
+
 ## 2.7
 
 अथातः सर्वजितः कौषीतकेस्त्रीण्युपासनानि भवन्ति  
@@ -112,6 +122,8 @@ EN (ours): Now, then, the three meditations of Kaushitaki, who conquers all. Hav
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 168, page image read twice independently on 2026-12-24 (leaf n180; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 131, page image read twice independently on 2026-12-24: differs in words, reading कौषीतकिस्त्रीण्युपासनानि for कौषीतकेस्त्रीण्युपासनानि; प्रसिच्योद्यन्तमादित्यमुपतिष्ठेत् for प्रसिच्योद्यन्तमादित्यमुपतिष्ठेत.
+
+**Do not use in groups:** Never quote to someone who has done harm to another person, as if a rite could clear it without making amends: it asks the sun to remove and gather in evil. The sun does not remove a person's evil; that claim is not true. Readable, never guidance.
 
 ## 2.8
 
@@ -127,6 +139,8 @@ EN (ours): Now, month after month, on the day of the new moon, one should stand 
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed pp. 168 and 169, page image read twice independently on 2026-12-24 (leaves n180 and n181; see README.md), the two reads agreeing on every letter. The print has पशुभिराप्ययस्वेति, a slip of type; पशुभिराप्याययस्वेति is stored, with the witness; आप्यायस्वेति would be nearer to the print. Witness: the 1921 Adyar print, printed p. 131, page image read twice independently on 2026-12-24: differs in words: it reads दृश्यमानमुपतिष्ठेतैतयैवर्ता for दृश्यमानमुपतिष्ठेतैतयैवावृता; it reads हरिततृणाभ्यां वा वृत्तः स्यात् for हरिततृणाभ्यामथ वाक् प्रत्यस्यति; it reads स्वसीमं for सुसीमं; it reads हृदयमसि चन्द्रमसि for हृदयमधिचन्द्रमसि; it reads शृतं for श्रितम्; it reads तेनामृतत्वमस्येशानं for तेनामृतत्वस्येशानं; it reads रुहमिति for रुदमिति; it reads नजातपुत्रस्याथ जातपुत्रस्य ह for न जातपुत्रस्याथाजातपुत्रस्याह; it reads यं समेत्तातु for आप्यायस्व समेतु; it lacks ते between समेतु and सन्ते; it reads सस्वयन्तु for समुयन्तु; it reads राजा for वाजा; it reads यमात्या for यमादित्या; it adds प्राणेन प्रजया पशुभिराप्याययिष्ठा योऽस्मान् द्वेष्टि यं च वयं द्विष्मः तस्य before प्राणेन.
+
+**Do not use in groups:** Never quote to a parent who has lost a child or fears for one, or to someone without children or without a son: it promises that offspring do not die before one who performs a rite. Readable, never guidance.
 
 ## 2.9
 
@@ -146,6 +160,8 @@ EN (ours): Now, on the day of the full moon, one should stand in worship before 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 169, page image read twice independently on 2026-12-24 (leaf n181; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed pp. 132 and 133, page image read twice independently on 2026-12-24: differs in words, reading पञ्चममुखोऽसि for पञ्चमुखोऽसि; राज्ञोत्थितेन for राज्ञोऽत्सि तेन; मामन्ववादं कुरु for मामन्नादं कुरु; विशोत्थितेनैव for विशोत्सि तेनैव; मामन्ववादं कुरु for मामन्नादं कुरु; पक्षिणोत्थितेन for पक्षिणोऽत्सि तेन; मामन्ववादं कुरु for मामन्नादं कुरु; लोकमुत्थि for लोकमत्सि; मामन्ववादं कुरु for मामन्नादं कुरु; पञ्चममुखं for पञ्चमं मुखं; भूतान्युत्थितेन for भूतान्यत्सि तेन; मामन्ववादं कुरु for मामन्नादं कुरु; पशुभिररक्षिष्ठा for पशुभिरवक्षेष्ठा; पशुभिरपक्षीयस्वेति for पशुभिरवक्षीयस्वेति.
 
+**Do not use in groups:** Never quote to anyone in a quarrel: it wishes that an enemy's life, children and animals waste away. Never quote it as if it approved of rulers or the privileged living off the people, or to someone who feels used in that way. Never quote to or about anyone by caste: it calls the Brahmin the mouth that eats kings, and the king the mouth that eats the people. Readable, never guidance.
+
 ## 2.10
 
 अथ संवेश्यन्जायायै हृदयमभिमृशेत् ॥ यत्ते सुसीमे  
@@ -156,6 +172,8 @@ EN (ours): Now, when about to lie down (with her), one should touch the heart of
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 169, page image read twice independently on 2026-12-24 (leaf n181; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed pp. 132 and 133, page image read twice independently on 2026-12-24: differs in words, reading संवेश्य नु जायायै for संवेश्यन्जायायै; स्वसीमे for सुसीमे; हृदयो for हृदये; रुहम् इति for रुदमिति.
+
+**Do not use in groups:** Never quote to a parent who has lost a child or fears for one, or to a couple without children: it promises that offspring do not die before one who performs a rite. Never quote to a wife or a couple in difficulty: it speaks of a husband touching his wife as they lie down. No rite keeps offspring from dying before a parent; that promise is not true. Readable, never guidance.
 
 ## 2.11
 
@@ -173,6 +191,8 @@ EN (ours): Now, coming back after being away, one touches his son's head, (sayin
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 169, page image read twice independently on 2026-12-24 (leaf n181; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed pp. 133 and 134, page image read twice independently on 2026-12-24: differs in words, reading प्रोष्यायनः पुत्रस्य for प्रोष्यायन्पुत्रस्य; पुत्र माविध स for पुत्रनामासि स; नामास्य गृह्णाति for नामास्य गृह्णाति अश्मा भव परशुर्भव हिरण्यमस्तृतं भव तेजो वै पुत्रनामासि स जीव शरदः शतम् असाविति नामास्य गृह्णाति येन प्रजापतिः प्रजाः पर्यगृह्णीतारिष्ट्यै तेन त्वा परिगृह्णाम्यसावित्यथास्य दक्षिणे कर्णे जपति अस्मे प्रयन्धि मघवन्नृजीषिन्नितीन्द्रश्रेष्ठानि द्रविणानि धेहीति; त्रिर्मूर्धानमभिजिघ्रेत् गवा for त्रिरस्य मूर्धानमभिजिघ्रेद्गवा; त्रिर्मूर्धानमभिहिंकुर्यात् for त्रिरस्य मूर्धानमभिहिंकुर्यात्.
+
+**Do not use in groups:** Never quote to a parent who has lost a child, to someone without children, or to a family as a reason to prefer sons: it blesses a living son with a hundred years and names no daughter. A blessing does not give a son a hundred years; that promise is not true. Readable, never guidance.
 
 ## 2.12
 
@@ -208,6 +228,8 @@ EN (ours): This Brahman indeed shines when one speaks with speech. Then it dies 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed pp. 169 and 170, page image read twice independently on 2026-12-24 (leaves n181 and n182; see README.md), the two reads agreeing on every letter. The print has यन्न वलति, a slip of type; यन्न वदति is stored, with the witness. The print has यच्छोत्रेण, a slip of type; यच्छ्रोत्रेण is stored, the word as it stands in 2.14; the witness lacks the sentence. The print has तुस्तूर्षमाणो, a slip of type; तुस्तूर्षमाणौ is stored, the dual that the two mountains need, an ending the witness has too. Witness: the 1921 Adyar print, printed pp. 134 and 135, page image read twice independently on 2026-12-24: differs in words, reading प्राणः for प्राण एतद्वै ब्रह्म दीप्यते यच्छ्रोत्रेण शृणोत्यथैतन्म्रियते यन्न शृणोति तस्य मन एव तेजो गच्छति प्राणं प्राण; कॢप्ता for सृप्ता; पर्वतावभिप्रवर्तयातां for पर्वतावभिप्रवर्तेयातां; तस्त्वर्षमाणौ for तुस्तूर्षमाणौ; त्रीणि वीयाताम् अथ for स्तृण्वीयातामथ; एनं सर्वे for एवं सर्वे.
 
+**Do not use in groups:** Never quote to anyone in a quarrel or full of anger, to someone who feels cursed or hated, or to the bereaved: it says that the enemies of one who knows this die around that person, and it could be heard as a wish for death or as the reason for one. Readable, never guidance.
+
 ## 2.14
 
 अथातो निःश्रेयसादानं एता ह वै देवता अहंश्रेयसे विव-  
@@ -225,6 +247,8 @@ EN (ours): Now, then, the winning of the highest good. These deities, disputing 
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 170, page image read twice independently on 2026-12-24 (leaf n182; see README.md), the two reads agreeing on every letter. The print has एवाथैतघ्छ्रोत्रं, a slip of type; एवाथैतच्छ्रोत्रं is stored, with the witness. Witness: the 1921 Adyar print, printed pp. 136 and 137, page image read twice independently on 2026-12-24: differs in words: it reads सर्वा ह for एता ह; it reads अस्माच्छरीरादुच्चक्रुषुः तद्दारुभूतं for अस्माच्छरीरादुच्चक्रमुस्तद्दारुभूतं; it reads शिष्ये अथ हैनद्वाक्प्रविवेश for शिष्येथैतद्वाक्प्रविवेश; it reads एव अथ हैनच्चक्षुः for एवाथैतच्चक्षुः; it reads एव अथ हैनच्छ्रोत्रं for एवाथैतच्छ्रोत्रं; it reads एव अथ हैनन्मनः for एवाथैतन्मनः; it reads एव अथ हैनत् प्राणः for एवाथैतत्प्राणः; it reads विजित्य for विचिन्त्य; it reads स्वर्जयः तथो for स्वर्ययुस्तथो; it lacks न between वायुप्रतिष्ठाकाशात्मा and स्वरेति; it reads सद्भवति for तद्भवति; it reads यदमृतो for यदमृता.
+
+**Do not use in groups:** Never quote to someone who is dying or gravely ill, to those at the side of a person who cannot move or speak, or to the bereaved: it describes a body lying like wood until the breath comes back, and the going out of the body at death. Never quote it to anyone who speaks of wanting to die. Readable, never guidance.
 
 ## 2.15
 
@@ -252,3 +276,5 @@ EN (ours): Now, then, the (rite) of father and son, which people also call the h
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 170, page image read twice independently on 2026-12-24 (leaf n182; see README.md), the two reads agreeing on every letter. The print has ययुर्वै, a slip of type; यद्युवै is stored, with the witness. Witness: the 1921 Adyar print, printed pp. 138 and 139, page image read twice independently on 2026-12-24: differs in words: it reads पितापुत्रो यं for पितापुत्रीयं; it reads न नवैस्तृणैरागारं for नवैस्तृणैरगारं; it reads संप्रच्छन्नं ह्यत for संप्रच्छन्नः श्येत; it reads उपरिष्टादभिनिष्पद्येत for उपरिष्टादभिनिपद्यत; it reads चक्षुर्मे for प्राणं मे त्वयि दधानीति पिता प्राणं ते मयि दध इति पुत्रश्चक्षुर्मे; it reads पुत्रः इत्या for पुत्र इत्यां; it reads इत्यास्ते for इत्यां ते; it reads दक्षिणाप्राक् प्राङ् परिक्रामति for दक्षिणावृदुपनिष्क्रामति; it reads पिता न मन्त्रयति for पितानुमन्त्रयते; it reads वसनात्तनु for वसनान्तेन; it reads स्वयं ह्येकतः for स यद्यगदः; it reads वसेत परि वा for वसेत्परिवा; it reads व्रजेयुः यद्युवै for व्रजेद्यद्युवै; it reads प्रयुज्यादेवैनं for प्रेयाद्यदेवैनं; it lacks तथा समापयितव्यो भवति after भवति.
+
+**Do not use in groups:** Never quote to someone who is dying or to that person's family, or to a parent and child who are estranged: it has a sick father give over speech, breath, mind and all his powers to his son, and says that if he recovers he should live under the son's lordship or leave home. Never quote to a family as a reason to pass over daughters. Readable, never guidance.

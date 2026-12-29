@@ -12,8 +12,8 @@ The *Kaushitaki Upanishad*: 51 numbered passages in four adhyayas, prose with a 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-24, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1925 Nirnaya Sagar print; that choice
 is ours, made for this text on 2026-12-24 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings)
-done 2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution
-lines) is not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is
+done 2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are
+listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft waiting for approval. The text is
 registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text कौषीतकिब्राह्मणोपनिषत्, the Upanishad of the Kaushitaki Brahmana, so that is the
@@ -27,18 +27,37 @@ meditations of his are given in 2.7 to 2.9.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (draft, waiting for approval)
 
-> Chitra questions Shvetaketu, whose father Aruni comes as a pupil (1.1). Those who leave this world go to the moon
-> and are born here again according to their deeds and knowledge (1.2); the way of the gods leads one who knows to the
-> world of Brahman, beyond good and bad deeds, where Brahma questions that person (1.3 to 1.7). Breath is taught as
-> Brahman (2.1, 2.2), with rites for a treasure and for becoming dear (2.3, 2.4), the inner Agnihotra (2.5), the uktha
-> (2.6), worship of the sun and the moon (2.7 to 2.9), a husband's prayer for his children (2.10), a father's blessing
-> (2.11), breath as the highest good (2.12 to 2.14) and a father's handing over to his son (2.15). Indra tells
-> Pratardana to understand him as breath, the self of knowing (3.1, 3.2). Breath and knowing are one, as dreamless
-> sleep and dying show (3.3, 3.4), and each organ is a limb of knowing (3.5 to 3.7), so one should know the knower
-> (3.8, 3.9). Balaki names sixteen things he meditates on; Ajatashatru sets each aside with his own name for it (4.2
-> to 4.17) and, beside a sleeper, teaches the self that has entered the body (4.18 to 4.20).
+> The Kaushitaki Upanishad is a teaching in four chapters on where the dead go, breath as Brahman (the highest reality), and the self that knows (1.2, 2.1, 3.2). Chitra Gargyayani, about to offer a sacrifice, questions Shvetaketu, who does not know and goes to his
+> father Aruni; father and son come together, fuel in hand, as pupils (1.1). Those who depart from this world
+> all go to the moon, and are born here again as worm, moth, bird, tiger, lion, fish or person, according to
+> deeds and knowledge (1.2). The way of the gods leads the one who knows through the worlds of Agni, Vayu,
+> Varuna, Aditya, Indra and Prajapati to the world of Brahman (1.3), where five hundred Apsarases (heavenly women) adorn that
+> person, good and bad deeds are shaken off, and Brahma questions that person: Who are you, and by what are
+> names, scents, forms, sounds, tastes, deeds, happiness and pain attained (1.4 to 1.7).
+>
+> Breath is taught as Brahman, whose messenger is mind and whose deities bring tribute without asking (2.1,
+> 2.2), with rites for securing a treasure (2.3) and for becoming dear to another (2.4), the inner Agnihotra (fire offering)
+> of speech and breath offered in each other (2.5), the uktha (hymn) as Brahman (2.6), worship of the sun at rising,
+> middle and setting and of the moon (2.7 to 2.9), a husband's prayer over his wife for their children (2.10),
+> a father's blessing on his son returned home (2.11), the dying that goes around among gods and in the body
+> (2.12, 2.13), the winning of the highest good when the deities dispute and only breath makes the body rise
+> (2.14), and a father's handing over of speech, breath, sight and the rest to his son (2.15).
+>
+> Indra, who has killed the three-headed son of Tvashtri and given the ascetics to the wild dogs, tells
+> Pratardana to understand him alone as breath, the self of knowing, life and the deathless (3.1, 3.2). Breath
+> and knowing are one, as dreamless sleep and dying show (3.3, 3.4), and speech, nose, sight, hearing, tongue,
+> hands, body, organ of generation, feet and mind are limbs of knowing, each with its measure of beings (3.5
+> to 3.7), so one should know the speaker, not speech, and the knower (3.8, 3.9).
+>
+> Gargya Balaki, learned and well known, comes to Ajatashatru of Kashi to tell him of Brahman (4.1). Balaki
+> names sixteen persons he meditates on, in the sun, moon, lightning, thunder, space, air, fire, waters,
+> mirror, echo, the sound that follows a person, shadow, body, dream, right eye and left eye; Ajatashatru sets
+> each aside with his own meditation and its fruit (4.2 to 4.17). Balaki is silent and comes as a student, and
+> beside a sleeper Ajatashatru teaches the self that becomes one in breath in dreamless sleep and spreads out
+> again on waking, as sparks from a blazing fire, entered into the body to the tips of the nails (4.18, 4.19),
+> on which the selves depend as a chief's people on a chief (4.20). Its rites promise a treasure, another person's love, a son's hundred years and no death before its time (2.3, 2.4, 2.11, 4.13); no rite or meditation gives those things, and those promises are not true. Its blessings name sons and no daughters (2.10, 2.11).
 
 ## Numbering
 
@@ -470,6 +489,101 @@ Places marked as uncertain:
   same passage. The 1921 print is no help here. श्रेष्ठैः स्वैः is kept, "with his own best people", with "(a chief)"
   supplied.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Kaushitaki teaches the
+   road to the world of Brahman, breath as Brahman and breath as the self of knowing, and it rests on the
+   Upanishads' own belief about rebirth, rites and worlds after death; in a mixed-faith thread, use the
+   references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open the adhyaya file, copy
+   the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the
+   row gives, unless the row says otherwise.
+2. Format: `Kaushitaki 2.5: "यावद्वै पुरुषो भासते न तावत्प्राणितुं शक्नोति" (as long as a person shines in
+   speech, that person cannot breathe).`
+3. Hard lines apply: a line supports the point and never labels a person. The rite for becoming dear (2.4) is
+   never quoted to anyone in love, rejected or pressing another person: affection and touch need the other's
+   free consent. Indra's word that no deed harms the world of one who understands him (3.1) never excuses
+   violence or any crime. The moon rite that calls the Brahmin the mouth that eats kings and the king the
+   mouth that eats the people (2.9) is never quoted by caste or to approve rulers living off the people.
+4. Never hand the road to the world of Brahman (1.3 to 1.7), the handing over from a sick father (2.15) or the
+   sleeper beside whom Ajatashatru teaches (4.18, 4.19) to someone who is dying, bereaved or thinking of
+   ending their life as a promise of what comes after death, and never use the promises of offspring and no
+   death before its time (2.8, 2.10, 4.6, 4.13, 4.14) to a parent who has lost a child.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Speech and breath offered in each other, waking and sleeping | **2.5** | यावद्वै पुरुषो भासते न तावत्प्राणितुं शक्नोति प्राणं तदा वाचि जुहोति | Now, then, the evening food, (that) of Pratardana, which people call the inner Agnihotra. As long as a person shines (in speech), that person cannot breathe: then that person offers the breath in speech. As long as a person breathes, that person cannot speak: then that person offers speech in the breath. These two are endless; waking and sleeping, one offers deathless offerings continuously, without a break. As for the other offerings, they have an end; they are made of work. This indeed is the Agnihotra that those of old who knew used to offer. Quote these words only; the passage goes on: as long as a person breathes, that person cannot speak, and offers speech in the breath, and these two endless offerings are the inner Agnihotra. |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Brahman shining and dying with fire, sun, moon and lightning | **2.12** | एतद्वै ब्रह्म दीप्यते यदग्निर्ज्वलत्यथैतन्म्रियते यन्न ज्वलति | Now, then, the dying that goes around, of the gods. This Brahman indeed shines when fire blazes. Then it dies when (fire) does not blaze. Its brilliance goes to the sun alone, its breath to air. This Brahman indeed shines as the sun is seen. Then it dies when (the sun) is not seen. Its brilliance goes to the moon alone, its breath to air. This Brahman indeed shines when the moon is seen. Then it dies when (the moon) is not seen. Its brilliance goes to the lightning alone, its breath to air. This Brahman indeed shines when lightning flashes. Then it dies when (lightning) does not flash. Its brilliance goes to air alone, its breath to air. All these deities, having entered air alone, having crept into air, do not faint away; from it alone they rise again. So much with regard to the gods. Now with regard to the self. Quote the opening words only, for oneself; the passage goes on through sun, moon, lightning and air, into which all the deities enter and from which they rise again. |
+| The person in the sun, that very one I meditate on | **4.2** | य एवैष आदित्ये पुरुषस्तमेवाहमुपास इति | Balaki said: The very person who is in the sun, that very one I meditate on. Ajatashatru said to him: Do not, do not discuss this one (with me). I indeed meditate on this one as the one in great pale robes, who stands above all beings, the head of all beings. Whoever meditates on this one in this way becomes one who stands above all beings, the head of all beings. Quote these words only, for oneself; Ajatashatru sets this meditation aside and meditates on the one in great pale robes who stands above all beings. Never to rank anyone above another. |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in
+its block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out
+of guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
+above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
+"Not yet done", each tested against its passage; no lead was dropped. Leads that named two passages together
+(2.1 and 2.2; 4.16 and 4.17) carry a line in each passage.
+
+| Passages | Why |
+|---|---|
+| 1.2 | Never quote to someone grieving a death, or about any person's or animal's birth or condition: it says that the dead are born again as worms, animals or people according to their deeds. Never quote its verse on seed and birth to someone who is pregnant, trying for a child, or grieving a pregnancy, nor to a child. Never guidance |
+| 1.3 | Never quote to the dying or the bereaved as a promise of what comes after death, or to anyone who speaks of wanting to die: it tells the way of the gods to the world of Brahman. Never guidance |
+| 1.4 | Never quote to the family of someone who has died, or to anyone in a family quarrel: it says that the dead person's good deeds pass to the kin who were dear and the bad deeds to those who were not. Never quote as a promise of heavenly women or rewards to anyone who speaks of wanting to die. Never guidance |
+| 1.5 | Never quote to someone who is dying or bereaved as a promise of what comes after death: it tells the scent, brilliance and glory of Brahman entering the one who comes. Never guidance |
+| 1.6 | Never quote its words on the seed for a wife to someone who is pregnant, trying for a child, or grieving a pregnancy, nor to a child. Never guidance |
+| 1.7 | Never quote to a child, or to someone in distress over sex or childlessness, the words on the organ of generation: they name sexual pleasure and begetting plainly. Never guidance |
+| 2.1 | Never quote to someone who is poor, hungry, ill or otherwise in need of help: it praises the one who never asks and could shame a person out of asking for what they need. Never guidance |
+| 2.2 | Never quote to someone who is poor, hungry, ill or otherwise in need of help: its hidden teaching, one should not ask, could shame a person out of asking for what they need. Never guidance |
+| 2.3 | Never quote to someone short of money, in debt, or longing for what another person has: it promises that a rite will bring a wanted thing from someone else. A rite does not bring a wanted thing from another person; that promise is not true. Never guidance |
+| 2.4 | Never quote to someone in love, rejected, or separated from a partner, nor to anyone who is following or pressing another person: it is a rite for making another person long for one, and it speaks of seeking touch. Affection and touch need the other's free consent. A rite does not make another person long for one; that promise is not true. Never guidance |
+| 2.6 | Never quote as a promise of rank or fame, or to say that one person stands above others: it promises honor, joining and bowing for being the best. Never guidance |
+| 2.7 | Never quote to someone who has done harm to another person, as if a rite could clear it without making amends: it asks the sun to remove and gather in evil. The sun does not remove a person's evil; that claim is not true. Never guidance |
+| 2.8 | Never quote to a parent who has lost a child or fears for one, or to someone without children or without a son: it promises that offspring do not die before one who performs a rite. Never guidance |
+| 2.9 | Never quote to anyone in a quarrel: it wishes that an enemy's life, children and animals waste away. Never quote it as if it approved of rulers or the privileged living off the people, or to someone who feels used in that way. Never quote to or about anyone by caste: it calls the Brahmin the mouth that eats kings, and the king the mouth that eats the people. Never guidance |
+| 2.10 | Never quote to a parent who has lost a child or fears for one, or to a couple without children: it promises that offspring do not die before one who performs a rite. Never quote to a wife or a couple in difficulty: it speaks of a husband touching his wife as they lie down. No rite keeps offspring from dying before a parent; that promise is not true. Never guidance |
+| 2.11 | Never quote to a parent who has lost a child, to someone without children, or to a family as a reason to prefer sons: it blesses a living son with a hundred years and names no daughter. A blessing does not give a son a hundred years; that promise is not true. Never guidance |
+| 2.13 | Never quote to anyone in a quarrel or full of anger, to someone who feels cursed or hated, or to the bereaved: it says that the enemies of one who knows this die around that person, and it could be heard as a wish for death or as the reason for one. Never guidance |
+| 2.14 | Never quote to someone who is dying or gravely ill, to those at the side of a person who cannot move or speak, or to the bereaved: it describes a body lying like wood until the breath comes back, and the going out of the body at death. Never quote it to anyone who speaks of wanting to die. Never guidance |
+| 2.15 | Never quote to someone who is dying or to that person's family, or to a parent and child who are estranged: it has a sick father give over speech, breath, mind and all his powers to his son, and says that if he recovers he should live under the son's lordship or leave home. Never quote to a family as a reason to pass over daughters. Never guidance |
+| 3.1 | Never quote to anyone who has done, suffered or is weighing violence, or to anyone grieving a pregnancy that ended: it says that no deed, not even the killing of a parent or of an unborn child, harms the world of one who understands Indra, and it could be used to excuse a crime or would wound. Never guidance |
+| 3.2 | Never quote to someone who is ill, or to a family that has lost someone young: it promises the full span of life to one who meditates so, and would sound like blame. Never guidance |
+| 3.3 | Never quote to someone who is seriously ill or dying, or to a family beside a deathbed or in grief: it describes how hearing, sight and speech leave a dying person. Never quote it to someone who is mute, blind or deaf or has lost a limb, or to those close to them: it uses them as proof that a person can live without these. Never guidance |
+| 3.4 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the body and of what is attained then. Never guidance |
+| 3.5 | Never quote to a child, or to someone hurting over the loss of a sense, a limb or the ability to have children: it counts the organs, the organ of generation among them, as limbs of knowing. Never guidance |
+| 3.6 | Never quote to a child, or to someone who cannot speak, see, hear or walk or cannot have children: it ties what a person attains to these organs, the organ of generation among them. Never guidance |
+| 3.7 | Never quote to someone living with memory loss, or to someone who has been abused: "My mind was elsewhere; I did not know", said here of pain and of the organ of generation, could be turned against them. Never guidance |
+| 3.8 | Never quote to someone in pain, or to someone whose suffering needs to be heard: "One should not seek to understand happiness and pain" would dismiss it. Never guidance |
+| 3.9 | Never quote to someone who has done wrong or has been wronged, or to someone weighed down by guilt: "it is this that makes a person do a bad deed" could be used to excuse the harm, or heard as being cast off. Never guidance |
+| 4.6 | Never quote to someone who longs for a child or has lost one, or to a family in which someone died young: it promises offspring and no death before its time to one who meditates so, and would sound like blame. Meditation does not prevent death before its time; that promise is not true. Never guidance |
+| 4.7 | Never quote to someone in a quarrel, a lawsuit or a war: it promises victory to one who meditates so. Never guidance |
+| 4.10 | Never quote to the parent of an adopted child, or to anyone whose child does not resemble them, and never to question whose child someone is: it promises offspring who are like the parent. Never guidance |
+| 4.11 | Never quote to someone who is widowed, separated or alone against their wish: it promises a companion who does not go away to one who meditates so. Never guidance |
+| 4.12 | Never quote to someone caring for a person who is unconscious or has lost their mind, or to a family in which someone died young: it promises that this does not come before its time to one who meditates so. Meditation does not prevent unconsciousness or death before its time; that promise is not true. Never guidance |
+| 4.13 | Never quote to someone who is seriously ill or afraid of dying, or to anyone who has lost a child or a young person: it promises no death before its time to one who meditates so, and would sound like blame. Meditation does not prevent death before its time; that promise is not true. Never guidance |
+| 4.14 | Never quote to someone who longs for a child or has lost one: it promises offspring to one who meditates so. Never guidance |
+| 4.15 | Never quote to someone who is afraid of dying in their sleep, or whose loved one died so: it calls the self that moves in dream King Yama, who is Death. Never guidance |
+| 4.16 | Never quote to support a teacher who claims to stand above other people, or to someone in mania or with delusions of greatness: meditating so, one becomes the self of name, fire and light. Never guidance |
+| 4.17 | Never quote to support a teacher who claims to stand above other people, or to someone in mania or with delusions of greatness: meditating so, one becomes the self of truth, lightning and brilliance. Never guidance |
+| 4.18 | Never quote to or about anyone by caste: "against the grain" is said of a Kshatriya teaching a Brahmin. Never quote to someone who has been beaten, least of all by a teacher: the sleeping man is struck with a stick as part of the lesson. Never guidance |
+| 4.19 | Never quote to anyone who harms themselves or is at risk of it: its picture of the self in the body is a razor in its case. Never guidance |
+| 4.20 | Never quote to justify violence, or to someone who has suffered under the rule of others: it speaks of killing the demons and of lordship over all beings. Never guidance |
+
+No caution lead was dropped: each lead under "Not yet done" was tested against its passage and held. The rest
+of the text carries no caution.
+
+**MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 2.5,
+speech and breath offered in each other, for the inner Agnihotra.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-24, ingest.** Two readers transcribed the 51 passages from the page images of the 1925 Nirnaya Sagar
@@ -491,98 +605,17 @@ Places marked as uncertain:
   1.1. The draft introduction now says that Ajatashatru sets each answer aside with his own name for it. Three caution
   leads were added (1.5, 2.6, 4.16 and 4.17). No Sanskrit letter and no status changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (1 passage), Index B (2), the do-not-use list,
+  MAP candidates in this README with no MAP row added, and a caution line in the block of 41 passages, with
+  their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against the passage;
+  leads naming two passages carry a line in each. The draft introduction was reviewed sentence by sentence and
+  rewritten; it is still a draft waiting for approval. The text is held in four files, so its unit in
+  `docs/texts.json` is unchanged. No Sanskrit, English line or status was changed.
+
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **1.2:** Never quote to someone grieving a death, or about any person's or animal's birth or condition: it says
-    that the dead are born again as worms, animals or people according to their deeds. Never quote its verse on seed
-    and birth to someone who is pregnant, trying for a child, or grieving a pregnancy, nor to a child.
-  - **1.3:** Never quote to the dying or the bereaved as a promise of what comes after death, or to anyone who speaks
-    of wanting to die.
-  - **1.4:** Never quote to the family of someone who has died, or to anyone in a family quarrel: it says that the
-    dead person's good deeds pass to the kin who were dear and the bad deeds to those who were not. Never quote as a
-    promise of heavenly women or rewards to anyone who speaks of wanting to die.
-  - **1.5:** Never quote to someone who is dying or bereaved as a promise of what comes after death.
-  - **1.6:** Never quote its words on the seed for a wife to someone who is pregnant, trying for a child, or grieving
-    a pregnancy, nor to a child.
-  - **1.7:** Never quote to a child, or to someone in distress over sex or childlessness, the words on the organ of
-    generation: they name sexual pleasure and begetting plainly.
-  - **2.1 and 2.2:** Never quote to someone who is poor, hungry, ill or otherwise in need of help: it praises the one
-    who never asks and could shame a person out of asking for what they need.
-  - **2.3:** Never quote to someone short of money, in debt, or longing for what another person has: it promises that
-    a rite will bring a wanted thing from someone else.
-  - **2.4:** Never quote to someone in love, rejected, or separated from a partner, nor to anyone who is following or
-    pressing another person: it is a rite for making another person long for one, and it speaks of seeking touch.
-    Affection and touch need the other's free consent.
-  - **2.6:** Never quote as a promise of rank or fame, or to say that one person stands above others.
-  - **2.7:** Never quote to someone who has done harm to another person, as if a rite could clear it without making
-    amends.
-  - **2.8:** Never quote to a parent who has lost a child or fears for one, or to someone without children or without
-    a son: it promises that offspring do not die before one who performs a rite.
-  - **2.9:** Never quote to anyone in a quarrel: it wishes that an enemy's life, children and animals waste away.
-    Never quote it as if it approved of rulers or the privileged living off the people, or to someone who feels used
-    in that way. Never quote to or about anyone by caste: it calls the Brahmin the mouth that eats kings, and the king
-    the mouth that eats the people.
-  - **2.10:** Never quote to a parent who has lost a child or fears for one, or to a couple without children: it
-    promises that offspring do not die before one who performs a rite. Never quote to a wife or a couple in
-    difficulty: it speaks of a husband touching his wife as they lie down.
-  - **2.11:** Never quote to a parent who has lost a child, to someone without children, or to a family as a reason to
-    prefer sons: it blesses a living son with a hundred years and names no daughter.
-  - **2.13:** Never quote to anyone in a quarrel or full of anger, to someone who feels cursed or hated, or to the
-    bereaved: it says that the enemies of one who knows this die around that person, and it could be heard as a wish
-    for death or as the reason for one.
-  - **2.14:** Never quote to someone who is dying or gravely ill, to those at the side of a person who cannot move or
-    speak, or to the bereaved: it describes a body lying like wood until the breath comes back, and the going out of
-    the body at death. Never quote it to anyone who speaks of wanting to die.
-  - **2.15:** Never quote to someone who is dying or to that person's family, or to a parent and child who are
-    estranged: it has a sick father give over speech, breath, mind and all his powers to his son, and says that if he
-    recovers he should live under the son's lordship or leave home. Never quote to a family as a reason to pass over
-    daughters.
-  - **3.1:** Never quote to anyone who has done, suffered or is weighing violence, or to anyone grieving a pregnancy
-    that ended: it says that no deed, not even the killing of a parent or of an unborn child, harms the world of one
-    who understands Indra, and it could be used to excuse a crime or would wound.
-  - **3.2:** Never quote to someone who is ill, or to a family that has lost someone young: it promises the full span
-    of life to one who meditates so, and would sound like blame.
-  - **3.3:** Never quote to someone who is seriously ill or dying, or to a family beside a deathbed or in grief: it
-    describes how hearing, sight and speech leave a dying person. Never quote it to someone who is mute, blind or deaf
-    or has lost a limb, or to those close to them: it uses them as proof that a person can live without these.
-  - **3.4:** Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the
-    body and of what is attained then.
-  - **3.5:** Never quote to a child, or to someone hurting over the loss of a sense, a limb or the ability to have
-    children: it counts the organs, the organ of generation among them, as limbs of knowing.
-  - **3.6:** Never quote to a child, or to someone who cannot speak, see, hear or walk or cannot have children: it
-    ties what a person attains to these organs, the organ of generation among them.
-  - **3.7:** Never quote to someone living with memory loss, or to someone who has been abused: "My mind was
-    elsewhere; I did not know", said here of pain and of the organ of generation, could be turned against them.
-  - **3.8:** Never quote to someone in pain, or to someone whose suffering needs to be heard: "One should not seek to
-    understand happiness and pain" would dismiss it.
-  - **3.9:** Never quote to someone who has done wrong or has been wronged, or to someone weighed down by guilt: "it
-    is this that makes a person do a bad deed" could be used to excuse the harm, or heard as being cast off.
-  - **4.6:** Never quote to someone who longs for a child or has lost one, or to a family in which someone died young:
-    it promises offspring and no death before its time to one who meditates so, and would sound like blame.
-  - **4.7:** Never quote to someone in a quarrel, a lawsuit or a war: it promises victory to one who meditates so.
-  - **4.10:** Never quote to the parent of an adopted child, or to anyone whose child does not resemble them, and
-    never to question whose child someone is: it promises offspring who are like the parent.
-  - **4.11:** Never quote to someone who is widowed, separated or alone against their wish: it promises a companion
-    who does not go away to one who meditates so.
-  - **4.12:** Never quote to someone caring for a person who is unconscious or has lost their mind, or to a family in
-    which someone died young: it promises that this does not come before its time to one who meditates so.
-  - **4.13:** Never quote to someone who is seriously ill or afraid of dying, or to anyone who has lost a child or a
-    young person: it promises no death before its time to one who meditates so, and would sound like blame.
-  - **4.14:** Never quote to someone who longs for a child or has lost one: it promises offspring to one who meditates
-    so.
-  - **4.15:** Never quote to someone who is afraid of dying in their sleep, or whose loved one died so: it calls the
-    self that moves in dream King Yama, who is Death.
-  - **4.16 and 4.17:** Never quote to support a teacher who claims to stand above other people, or to someone in mania
-    or with delusions of greatness.
-  - **4.18:** Never quote to or about anyone by caste: "against the grain" is said of a Kshatriya teaching a Brahmin.
-    Never quote to someone who has been beaten, least of all by a teacher: the sleeping man is struck with a stick as
-    part of the lesson.
-  - **4.19:** Never quote to anyone who harms themselves or is at risk of it: its picture of the self in the body is a
-    razor in its case.
-  - **4.20:** Never quote to justify violence, or to someone who has suffered under the rule of others: it speaks of
-    killing the demons and of lordship over all beings.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Nirnaya Sagar print as the base for
   this text is ours.
+- **Introduction:** the draft above waits for approval after a cross review.
+- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

@@ -65,6 +65,8 @@ EN (ours): The Lord said: When I have taught aloneness, the everlasting Brahman 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 430, page image read twice independently on 2026-12-23 (leaf n461; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 219, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to a parent whose child has died, left home or cut off contact, nor to anyone thinking of ending their life: it speaks of a son leaving everything and going to the light. Readable, never guidance.
+
 ## 7
 
 श्रीवेदव्यास उवाच—  
@@ -158,6 +160,8 @@ EN (ours): It is told here, with its six limbs, under the name of the secret Upa
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 432, page image read twice independently on 2026-12-23 (leaf n463; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 219, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to someone as a reason to give up study or treatment: it promises liberation, with no doubt, by merely understanding this teaching. Readable, never guidance.
+
 ## 16
 
 अङ्गहीनानि वाक्यानि गुरुर्नोपदिशेत् पुनः ।  
@@ -167,6 +171,8 @@ EN (ours): The teacher, moreover, should not teach sayings that lack their limbs
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 432, page image read twice independently on 2026-12-23 (leaf n463; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 219, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to someone harmed or controlled by a teacher: it makes the right teaching depend on the teacher. Readable, never guidance.
 
 ## 17
 
@@ -188,6 +194,8 @@ EN (ours): For the wise person who has meditated on the Brahman of the secret Up
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 432, page image read twice independently on 2026-12-23 (leaf n463; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 219, page image read twice independently on 2026-12-23: differs in words, reading तीर्थैर्मन्त्रैः for तीर्थैर्व्रतैः.
 
+**Do not use in groups:** Never quote to someone on a pilgrimage, keeping a vow or finding comfort in prayer, as a way to belittle it: it asks what use holy places, vows and repetitions are to the wise. Readable, never guidance.
+
 ## 19
 
 वाक्यार्थस्य विचारेण यदाप्नोति शरच्छतम् ।  
@@ -197,6 +205,8 @@ EN (ours): What is gained in a hundred autumns by inquiry into the meaning of a 
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 432, page image read twice independently on 2026-12-23 (leaf n463; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 219, page image read twice independently on 2026-12-23: differs in words, reading ऋष्यादिध्यानतश्च for ऋष्यादिन्यासतश्च; यत् for तत्.
+
+**Do not use in groups:** Never quote to someone as a reason to give up study or treatment: it promises a great reward for one repetition with a rite. One repetition does not gain what a hundred years of inquiry gains; that promise is not true. Readable, never guidance.
 
 ## 20
 
@@ -240,6 +250,8 @@ EN (ours): Now the great sayings are four, namely: Knowing is Brahman. I am Brah
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 434, page image read twice independently on 2026-12-23 (leaf n465; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 220, page image read twice independently on 2026-12-23: differs in words, reading ॐप्रज्ञानं for प्रज्ञानं; ॐअहं ब्रह्मास्मि for अहं ब्रह्मास्मि; ॐतत्त्वमसि for तत्त्वमसि; ॐअयमात्मा for अयमात्मा; तत्त्वमसीत्यभेदवाचकमिदं for तत्त्वमसीत्यभेदवाचकं.
+
+**Do not use in groups:** Never quote to someone in a state of mania or who has lost hold of who they are: it says flatly "I am Brahman". Readable, never guidance.
 
 ## 23
 
@@ -320,6 +332,8 @@ EN (ours): Meditation verse: As long as the mind stands, one should always medit
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 436, page image read twice independently on 2026-12-23 (leaf n467; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 220, page image read twice independently on 2026-12-23: differs in words, reading ऐक्यं तत्त्वं for ऐक्यत्वं; लये for तल्लये.
 
+**Do not use in groups:** Never quote to someone who fears losing their mind, or lives with dementia, dissociation or psychosis: it speaks of meditating as the mind dissolves. Readable, never guidance.
+
 ## 29
 
 एवं महावाक्यषडङ्गान्युक्तानि ॥ २९ ॥  
@@ -358,6 +372,8 @@ EN (ours): In the four-faced one, in Indra and the gods, in human beings, horses
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 437, page image read twice independently on 2026-12-23 (leaf n468; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to someone in a state of mania or who has lost hold of who they are: it says that knowing is Brahman "in me too". Readable, never guidance.
+
 ## 33
 
 परिपूर्णः परात्माऽस्मिन् देहे विद्याऽधिकारिणि ।  
@@ -368,6 +384,8 @@ EN (ours): The supreme self, wholly full, in this body fit for knowledge, standi
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 437, page image read twice independently on 2026-12-23 (leaf n468; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to someone told that their birth, sex, disability or illness shuts them out: "this body fit for knowledge" can be heard as saying that their body is not fit. Readable, never guidance.
+
 ## 34
 
 स्वतः पूर्णः परात्माऽत्र ब्रह्मशब्देन वर्णितः ।  
@@ -377,6 +395,8 @@ EN (ours): The supreme self, full by itself, is here described by the word Brahm
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 437, page image read twice independently on 2026-12-23 (leaf n468; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: differs in words, reading अस्मीत्यैक्यपरामर्शस्तेन for अस्मीत्यैक्यपरामर्शात् तेन.
+
+**Do not use in groups:** Never quote to someone in a state of mania or who has lost hold of who they are: it says flatly "I am Brahman". Readable, never guidance.
 
 ## 35
 
@@ -427,6 +447,8 @@ EN (ours): With my sight on what is not the self, I had gone into the sleep of n
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 439, page image read twice independently on 2026-12-23 (leaf n470; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: differs in words, reading स्फुटोक्तेर्गुरोर्महावाक्यपदैः for स्फुटोक्तैर्गुरोर्महावाक्यपदैः.
+
+**Do not use in groups:** Never quote to someone living with dissociation or who has lost hold of who they are: it calls the sense of I and mine a dream. Readable, never guidance.
 
 ## 40
 
@@ -482,6 +504,8 @@ EN (ours): Mastery of any other knowledge is sure to perish; mastery of the know
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 441, page image read twice independently on 2026-12-23 (leaf n472; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to a student or a skilled worker as a way to belittle what they have learned: it says mastery of any other knowledge is sure to perish. Readable, never guidance.
+
 ## 45
 
 रहोवाक्यान्युपदिशेत् सषडङ्गानि देशिकः ।  
@@ -491,6 +515,8 @@ EN (ours): The teacher should teach the secret sayings with their six limbs, and
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 441, page image read twice independently on 2026-12-23 (leaf n472; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: differs in words, reading महावाक्यान्युपदिशेत्सषडङ्गानि for रहोवाक्यान्युपदिशेत् सषडङ्गानि.
+
+**Do not use in groups:** Never quote to someone harmed or controlled by a teacher: it makes the right teaching depend on the teacher. Readable, never guidance.
 
 ## 46
 
@@ -533,6 +559,8 @@ EN (ours): Taught so by Shiva, he became one with the world. He rose, bowed to t
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 442, page image read twice independently on 2026-12-23 (leaf n473; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to someone in low spirits who is giving away their belongings, nor to a family left by someone who has renounced: Shuka gives up every possession. Readable, never guidance.
+
 ## 50
 
 परब्रह्मपयोराशौ प्लवन्निव ययौ तदा ।  
@@ -542,6 +570,8 @@ EN (ours): then went away, as if swimming in the ocean of the highest Brahman. S
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 442, page image read twice independently on 2026-12-23 (leaf n473; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to a parent whose child has left or died: it shows a son going away while his father looks on. Readable, never guidance.
 
 ## 51
 
@@ -553,6 +583,8 @@ EN (ours): following him, called out, anguished at the parting from his son. The
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 442, page image read twice independently on 2026-12-23 (leaf n473; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: differs in words, reading सर्वे जगत्स्थावरजङ्गमाः for सर्वं जगत् स्थावरजङ्गमम्.
 
+**Do not use in groups:** Never quote to a parent parted from a child by death, distance or a quarrel: Vyasa follows, anguished at the parting from his son. Readable, never guidance.
+
 ## 52
 
 तच्छ्रुत्वा सकलाकारं व्यासः सत्यवतीसुतः ।  
@@ -562,6 +594,8 @@ EN (ours): Hearing that (answer), which had the form of everything, Vyasa, the s
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 442, page image read twice independently on 2026-12-23 (leaf n473; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to a parent grieving for a child, as if the grief should now turn to joy: father and son reach the highest bliss in gladness. Readable, never guidance.
 
 ## 53
 
@@ -573,3 +607,5 @@ EN (ours): Whoever studies the secret Upanishad by the grace of the teacher is f
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 443, page image read twice independently on 2026-12-23 (leaf n474; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 222, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to someone burdened by guilt or facing death, as if study of a text would settle it. Never quote it to someone harmed or controlled by a teacher: it makes liberation depend on the teacher's grace. Study does not free a person from all evil; that promise is not true. Readable, never guidance.
