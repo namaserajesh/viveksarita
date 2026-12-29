@@ -33,6 +33,7 @@ _PROSE = 'prose, no meter'
 _ARYA = 'arya meter, counted by morae (Niti Shataka; both reads of the 1874 print agree)'
 _REFRAIN = 'the refrain चरैवेति added to an 8-syllable line pair (16 + 4)'
 METER = {
+    ('Garuda Niti-sara', '108.27', 20): 'the first line of a long meter verse counts 20 syllables against 21 in its other three lines, as the Khemraj print sets it on folio 69; the Jivananda print of 1890 differs in words there and is also short. The base reading is kept',
     ('Vedic', 'Aitareya Brahmana 7.15, verse 3', 20): _REFRAIN,
     ('Vedic', 'Aitareya Brahmana 7.15, verse 4', 20): _REFRAIN,
     ('Vedic', 'Aitareya Brahmana 7.15, verse 5', 20): _REFRAIN,

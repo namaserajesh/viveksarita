@@ -13,6 +13,7 @@ never to use in a group.
 | Niti | [Vidura Niti](niti/vidura-niti/README.md) | 558 | Mahabharata critical edition 5.33 to 5.40 |
 | Niti | [Krishna Niti](niti/krishna-niti/README.md) | 570 (a selection) | Krishna's counsel in the Mahabharata (Sabha, Udyoga, Karna, Stri and Shanti Parvas), critical edition |
 | Niti | [Niti Shataka](niti/niti-shataka/README.md) | 110 (Reading Room) | Bhartrihari, Telang's 1874 numbering, 1 to 110 straight through (`Niti Shataka 27`) |
+| Niti | [Garuda Purana Niti-sara](niti/garuda-niti-sara/README.md) | 29 (chapter 108 only; unreleased, no meanings yet) | Garuda Purana, Achara kanda, chapter.verse in the Khemraj print (`Garuda Niti-sara 108.1`; the 1890 print has 28 verses in the chapter) |
 | Niti | [Arthashastra](niti/arthashastra/README.md) | 2 (a selection) | Kangle book.chapter.paragraph (`Arthashastra 9.4.26`) |
 | Ramayana | [Ramayana selection](ramayana/README.md) | 323 (a selection) | Valmiki, vulgate kanda.sarga.verse with critical-edition cross-references |
 | Vedanta | [Yoga Vasistha](vedanta/yoga-vasistha/README.md) | 195 (a selection) | Vulgate book.sarga.verse (`Yoga Vasistha 2.6.4`; book 6 as `6.1.S.V` and `6.2.S.V`), with Moksopaya cross-references |
@@ -154,6 +155,7 @@ The whole Akshi, Adhyatma, Pranagnihotra, Mudgala, Paingala and Shukarahasya Upa
 The whole Muktika, Maitrayani and Subala Upanishads (2026-12-24, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Kaushitaki, Annapurna and Maha Upanishads (2026-12-24, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 Thirteen Shaiva Upanishads, each the whole text (Akshamalika, Atharvashikha, Atharvashiras, Kalagnirudra, Ganapati, Jabali, Dakshinamurti, Panchabrahma, Rudrahridaya, Rudrakshajabala, Sharabha, Brihajjabala and Bhasmajabala; 2026-12-27, unreleased), are in the `reading` layer, with no `Guide: yes` lines yet.
+The Garuda Purana Niti-sara, chapter 108 only (2026-12-29, unreleased), is in the `reading` layer, with no `Guide: yes` lines yet.
 Every other text keeps the default rule.
 
 ## Edition lines
@@ -242,6 +244,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Meghaduta selection (2026-11-29; Nandargikar 1894, read twice, the second blind) | 0 | 0 | 0 | 5 |
 | Abhijnana Shakuntala selection (2026-11-29; Nirnaya Sagar 1922, read twice, the second blind) | 1 (5.7: a misprint corrected) | 0 | 0 | 13 |
 | Malavikagnimitra selection (2026-11-29; Sri Vani Vilas 1908, read twice, the second blind) | 0 | 0 | 0 | 3 |
+| Garuda Purana Niti-sara, chapter 108 only (2026-12-29; the Khemraj print, folio 69, read twice separately by the same agent, not independent readers, the Jivananda print of 1890 read once, unreleased) | 28 (12 with a recorded witness variant and the base kept) | 0 | 1 (108.28: absent in the witness, and the base print sets a parenthetical passage and a question mark in it) | 0 |
 
 The earlier print checks (the 1905 Chanakya print) were single reads, so they count as `witness-checked`.
 The `doubtful` and `single-source` verses are the work list for print checks; contributors with access to a printed edition can help (see CONTRIBUTING.md).
