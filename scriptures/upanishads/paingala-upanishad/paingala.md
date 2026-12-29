@@ -397,7 +397,7 @@ Check: base: the 1921 Adyar print, printed p. 204, page image read twice indepen
 वस्तुन्येकतानतया चेतःस्थापनं निदिध्यासनं भवति । ध्यातृध्याने  
 विहाय निवातस्थितदीपवद्ध्येयैकगोचरं चित्तं समाधिर्भवति ॥ ४ ॥  
 
-EN (ours): Inquiry into the meaning of the sayings You are that and I am Brahman is hearing. Dwelling single-mindedly, (by reasoning), on the meaning that was heard is reflection. Setting thought in one unbroken stream on the reality, the meaning that hearing and reflection have freed from doubt, is deep meditation. Thought that has left aside the meditator and the meditating, and has the object of meditation as its only field, like a lamp standing in a windless place, is samadhi.
+EN (ours): Inquiry into the meaning of the sayings You are that and I am Brahman is hearing. Dwelling single-mindedly (by reasoning) on the meaning that was heard is reflection. Setting thought in one unbroken stream on the reality, the meaning that hearing and reflection have freed from doubt, is deep meditation. Thought that has left aside the meditator and the meditating, and has the object of meditation as its only field, like a lamp standing in a windless place, is samadhi.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 205, page image read twice independently on 2026-12-23 (leaf n238; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 365 and 366, page image read twice independently on 2026-12-23: differs in words, reading वस्तुन्येकतानवत्तया for वस्तुन्येकतानतया.

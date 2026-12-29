@@ -18,7 +18,7 @@ Check: base: Varma 1916, printed p. 1, page image read twice independently on 20
 कालस्वभावो नियतिर्यदृच्छा भूतानि योनिः पुरुष इति चिन्त्या ।  
 संयोग एषां नत्वात्मभावादात्माप्यनीशः सुखदुःखहेतोः ॥ २ ॥  
 
-EN (ours): Should time, or the nature of things, or necessity, or chance, or the elements, or the womb, or the person be thought of as the cause? But not their union either, since there is the self; and the self too is not master, since there is a cause of pleasure and pain.
+EN (ours): Should time, or the nature of things, or necessity, or chance, or the elements, or the womb, or the person be thought of as the cause? But their union is not (the cause) either, since there is the self; and the self too is not master, since there is a cause of pleasure and pain.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 3, page image read twice independently on 2026-12-14 (spacing only (नत्वात्मभावा- joined in A and in B note; stored joined)). Witness: Nirnaya printed p. 121: reads कालः स्वभावो and चिन्त्यम् for base कालस्वभावो and चिन्त्या; otherwise agrees.
@@ -112,6 +112,8 @@ EN (ours): Knowing God, all bonds fall away; with afflictions worn out, birth an
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 19, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words.
+
+**Do not use in groups:** an end of birth and death, and lordship over all "at the breaking of the body": to someone dying or bereaved it reads as a promise about what follows death, and to someone in crisis as an invitation. Readable, never guidance.
 
 ## 1.12
 

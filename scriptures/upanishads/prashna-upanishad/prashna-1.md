@@ -196,7 +196,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 248, page image read twice in
 तेषामसौ विरजो ब्रह्मलोको न येषु  
 जिह्ममनृतं न माया चेति ॥ १६ ॥  
 
-EN (ours): Theirs is that stainless world of Brahma, those in whom there is no crookedness, no untruth and no deceit.
+EN (ours): That stainless world of Brahma belongs to those in whom there is no crookedness, no untruth and no deceit.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 249, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 248), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 267), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 181-182: agrees. Basu PDF 173: prints तेषामसो for तेषामसौ, a likely misprint (its gloss has असौ); otherwise agrees.

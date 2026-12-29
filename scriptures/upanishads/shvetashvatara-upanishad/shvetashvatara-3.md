@@ -23,6 +23,8 @@ EN (ours): Rudra is one only; they allow no second. He rules all worlds by his p
 Status: witness-checked
 Check: base: Varma 1916, printed p. 44, page image read twice independently on 2026-12-14 (marks (A इमाँल्लोकान् and प्रत्यङ्जनास्तिष्ठति, B इमाल्लोकान् and प्रत्यङ्जनांस्तिष्ठति; candrabindu from A and witness, anusvara from B and witness)). Witness: Nirnaya printed p. 123: agrees, including इमाँल्लोकान् and प्रत्यङ्जनांस्तिष्ठति.
 
+**Do not use in groups:** Rudra "is wrathful at the end of time": never a threat against anyone, and never an explanation of a death or a disaster. Readable, never guidance.
+
 ## 3.3
 
 विश्वतश्चक्षुरुत विश्वतोमुखो विश्वतोबाहुरुत विश्वतस्पात् ।  
@@ -38,7 +40,7 @@ Check: base: Varma 1916, printed p. 45, page image read twice independently on 2
 यो देवानां प्रभवश्चोद्भवश्च विश्वाधिपो रुद्रो महर्षिः ।  
 हिरण्यगर्भं जनयामास पूर्वं स नो बुद्ध्या शुभया संयुनक्तु ॥४॥  
 
-EN (ours): He who is the source and origin of the gods, Rudra the great seer, lord of all, who first gave birth to Hiranyagarbha: may he join us with good understanding.
+EN (ours): He who is the source and origin of the gods, Rudra the great seer, lord of all, who first gave birth to Hiranyagarbha: may he join us with a good mind.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 46, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words.
@@ -63,6 +65,8 @@ EN (ours): The arrow you hold in your hand to shoot, O dweller in the mountains:
 Status: witness-checked
 Check: base: Varma 1916, printed p. 48, page image read twice independently on 2026-12-14 (marks (A गिरिशंत and हिँसीः, B गिरिशन्त and हिंसीः; गिरिशन्त from B and witness, हिँसीः from A and witness)). Witness: Nirnaya printed p. 123: reads गिरिशन्त and हिँसीः; otherwise agrees.
 
+**Do not use in groups:** the arrow in Rudra's hand and "do not harm person or world": a prayer to Rudra, never a threat against anyone, and never an explanation of a harm that came to them. Readable, never guidance.
+
 ## 3.7
 
 ततः परं ब्रह्म परं बृहन्तं यथा निकायं सर्वभूतेषु गूढम् ।  
@@ -82,6 +86,8 @@ EN (ours): I know this great Person, sun-colored, beyond darkness. Knowing him a
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 49, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words.
+
+**Do not use in groups:** "one passes beyond death; there is no other path": said to someone dying or bereaved it reads as a promise of escape from death, and said to someone on another path it puts their faith down. Readable, never guidance.
 
 ## 3.9
 
@@ -103,6 +109,8 @@ EN (ours): What is beyond this is formless and free of suffering; those who know
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 51, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words (दुःखमेवापियन्ति joined).
+
+**Do not use in groups:** those who know it become immortal, "and others go to sorrow indeed": never pointed at someone who does not share the belief, or at someone in sorrow as if not knowing had caused it. Readable, never guidance.
 
 ## 3.11
 
@@ -193,6 +201,8 @@ EN (ours): Without hands or feet he grasps and hastens; without eyes he sees, wi
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 58, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words.
+
+**Do not use in groups:** "without hands or feet", "without eyes he sees" and "without ears he hears" are said of the great Person: to someone who is blind or deaf or has lost a limb they can make light of the loss. Readable, never guidance.
 
 ## 3.20
 

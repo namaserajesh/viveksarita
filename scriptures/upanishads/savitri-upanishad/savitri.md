@@ -102,6 +102,8 @@ EN (ours): Who is Savitar, who is Savitri? Man himself is Savitar, woman is Savi
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 456, page image read twice independently on 2026-12-23 (leaf n487; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 450 and 451, page image read twice independently on 2026-12-23: differs in words, reading स पुरुषस्ते for तत् पुरुषस्ते.
 
+**Do not use in groups:** makes man Savitar and woman Savitri, one pair with the other eight: quoted to someone single, divorced, widowed or in an unhappy marriage, or to press anyone toward marriage or against whom they love, it turns an image into a rule for their life. Readable, never guidance.
+
 ## 10
 
 तस्या एव प्रथमः पादो भूस्तत्सवितुर्वरेण्यमित्यग्निर्वै  
@@ -134,6 +136,8 @@ EN (ours): This is her third foot: svah, who may urge our thoughts forward. Both
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 457, page image read twice independently on 2026-12-23 (leaf n488; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 451, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** says of the third foot that woman and man bring forth offspring: said to someone who has no child, has lost a child or a pregnancy, or does not want children, it wounds and presses. Readable, never guidance.
+
 ## 13
 
 यो वा एतां सावित्रीमेवं वेद स पुनर्मृत्युं जयति ॥ १३ ॥  
@@ -142,6 +146,8 @@ EN (ours): One who indeed knows this Savitri in this way conquers repeated death
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 458, page image read twice independently on 2026-12-23 (leaf n489; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 451, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** promises that one who knows this Savitri in this way conquers repeated death: said to someone dying or gravely ill, or to the bereaved, it reads as a promise about death. Readable, never guidance.
 
 ## 14
 
@@ -163,6 +169,8 @@ EN (ours): Of Bala and Atibala the seer is the person Viraj. The meter is Gayatr
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 458 and 459, page image read twice independently on 2026-12-23 (leaves n489 and n490; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 451, page image read twice independently on 2026-12-23: differs in words, reading क्लामित्यादिषडङ्गन्यासः for क्लामित्यादिषडङ्गम्; अमृतकरतलार्द्रौ for अमृतकरतलाग्रौ; सर्वक्षुद्भ्रमोपनाशिनि for सर्वक्षुच्छ्रमोपनाशिनी; नो जाते for नर्जाते; प्रचुर्यः for प्रचुर्या; प्रचोदयादात्मिके for प्रचोदयात्मिके.
 
+**Do not use in groups:** gives the mantra of Bala and Atibala for driving away hunger and the like, and calls Bala destroyer of all hunger and weariness: said to someone hungry, poor, fasting, ill or struggling with eating, it can be heard as a way to do without food or rest. Readable, never guidance.
+
 ## 15
 
 एवं विद्वान् कृतकृत्यो भवति सावित्र्या एव सलोकतां  
@@ -172,3 +180,5 @@ EN (ours): One who knows this way becomes a person who has done what was to be d
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 459, page image read twice independently on 2026-12-23 (leaf n490; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 451, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** says one who knows this way has done what was to be done and wins the same world as Savitri herself: said to someone dying, or to the bereaved, it reads as a promise about the world after death. Readable, never guidance.

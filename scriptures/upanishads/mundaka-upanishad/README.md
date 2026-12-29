@@ -21,8 +21,8 @@ MAP rows under existing situations only. The caution lines for that list are in 
 verses; no guide line has been added. Stage 5 (a fresh-context review) done 2026-12-22, its fixes applied the same day (see the
 corrections log). On 2026-12-24 every Check line and status was rewritten from two new reads of a clearer scan of the
 base print and a second read of each witness (see Verification). The introduction below was approved by Rajesh Namase on
-2026-12-22. The text is registered in `docs/texts.json` with `released: false`: not released, not promoted, and no
-cover yet.
+2026-12-22. The text is registered in `docs/texts.json` and
+released to the public site on 2026-12-29 (Rajesh Namase, 2026-12-29); it has no painted cover.
 
 **Name.** The print titles only the commentary (मुण्डकोपनिषद्भाष्यम्) and never the Upanishad on its own, so the
 registry carries no Devanagari title for it (`sa: null`) until a print that names it is read.
@@ -38,8 +38,7 @@ guide-layer copies, as with the Katha and Isha Upanishads; the verses here are s
 
 ## Introduction (approved by Rajesh Namase, 2026-12-22)
 
-*Written 2026-12-15 for the text's Reading Room page. It goes live when the text is
-released.*
+*Written 2026-12-15 for the text's Reading Room page. Live since 2026-12-29.*
 
 > The Mundaka Upanishad begins with a question from a man who has plenty. Shaunaka, a householder of great
 > means, comes to Angiras in the proper way and asks: what is it that, once known, makes all this known
@@ -423,6 +422,8 @@ their copies there, so their blocks here are not proposed.
   2.1.2, 2.1.5, 2.1.7, 2.2.2, 2.2.4, 2.2.6, 3.1.4, 3.1.5, 3.1.7, 3.1.8, 3.1.10, 3.2.1, 3.2.5 and 3.2.7 to 3.2.10,
   partly to stand further from the old translations. Rudrahridaya 38 changed with 2.2.4. No Sanskrit letter and no
   status changed.
+- **2026-12-29, released.** Rajesh Namase, 2026-12-29: "Go", on the question to put the Mundaka, Mandukya and Prashna on
+  the live site.
 
 ## Not yet done
 
@@ -431,6 +432,4 @@ their copies there, so their blocks here are not proposed.
   commentary would help. The base's word is kept, and the sense is the same in all three.
 - **Three small points of layout** where the stored lines differ from the clear scan: the print's hyphens after यान्यपश्यं
   (1.2.1) and रागा (1.2.9), and अन्तःशरीरे set as one word (3.1.5). No Sanskrit line was changed on 2026-12-24.
-- **Release:** the introduction above is approved (Rajesh Namase, 2026-12-22; its sentence on 2.2.3, 2026-12-24); release is
-  then a change of `released` to true in `docs/texts.json`, and only on his word.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).

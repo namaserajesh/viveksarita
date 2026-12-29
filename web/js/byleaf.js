@@ -1,6 +1,6 @@
 // Leaf by leaf: a chapter read one verse at a time, the way a pothi is read, one leaf and then the next.
-// The screen is the text's cloth wrap; on it lies the leaf, paper with ruled margins, the string hole on
-// the thread at the left and the leaf's number at the right, and under it the edges of the leaves still
+// The screen is the text's cloth wrap; on it lies the leaf, paper with ruled margins, the string hole punched
+// through at the left and the leaf's number at the right, and under it the edges of the leaves still
 // to read. The arrow keys, a swipe, the two buttons or the thread along the foot turn the leaves: the
 // leaf lifts over its top edge, as a pothi leaf does. The last leaf closes the chapter and offers the
 // next one. Every word shown is taken from the chapter page itself: nothing is fetched, nothing is changed.
@@ -85,10 +85,11 @@ export function pothi(o) {
   larger.addEventListener('click', () => { setSize(sizeAt + 1); keepSize(); });
   setSize(sizeAt);
 
-  // A leaf of the book: the string hole on the thread in the left margin, the words between the two ruled
+  // A leaf of the book: the string hole punched in the left margin, the words between the two ruled
   // margins, and in the right margin the book's short name and the leaf's number, as a manuscript carries them.
   function sheet(cls, folio, short, ...words) {
     return el('article', { class: 'byleaf-leaf surface-leaf' + cls },
+      el('div', { class: 'byleaf-paper', 'aria-hidden': 'true' }),
       el('span', { class: 'byleaf-hole', 'aria-hidden': 'true' }),
       el('div', { class: 'byleaf-body' }, ...words),
       el('div', { class: 'byleaf-margin', 'aria-hidden': 'true' },

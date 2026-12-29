@@ -44,6 +44,8 @@ EN (ours): From food beings are born, all that dwell on earth; then by food they
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 50-53, page image read twice independently on 2026-12-14 (Base printed pp. 50-53. A and B differ at one letter: A सर्वे, B सर्वं; B stored, as witness reads. A placed this verse in 2.1 and the prose in 2.2; division follows base colophons.). Witness: Nirnaya Sagar 1925, printed p. 23. Witness reads पृथिवीं for पृथिवीँ and अन्नं for अन्नँ (twice); otherwise agrees, including सर्वं.
 
+**Do not use in groups:** private counsel only: food is called "the cure of all", never a reason to stop or put off treatment, and never said to someone who must refuse a food or has an eating disorder; quote only the birth and life of beings from food, as Index B does.
+
 ## 2.3
 
 प्राणं देवा अनु प्राणन्ति । मनुष्याः पशवश्च ये।  
@@ -63,6 +65,8 @@ EN (ours): After breath the gods breathe, and people and cattle. Breath is the l
 
 Status: print-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 53-55, page image read twice independently on 2026-12-14 (Base printed pp. 53-55. A and B match in every letter (danda spacing only).). Witness: Nirnaya Sagar 1925, printed p. 23. Witness agrees in words; it separates ऋग्दक्षिणः पक्षः where base joins ऋग्दक्षिणःपक्षः.
+
+**Do not use in groups:** "those who worship breath as Brahman reach their full span of life": never a promise to someone ill or old, never a reason to stop or put off treatment, and never a judgment on someone who died young. Readable, never guidance.
 
 ## 2.4
 
@@ -122,6 +126,8 @@ EN (ours): One who knows Brahman as not being becomes (as if) not being; one who
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 60-69, page image read on 2026-12-14 and read again on 2026-12-22 (Base printed pp. 60-69. No A read present at ingest (read-A-part2 missing); B alone then, checked against witness. Second read on 2026-12-22, mantra chunks on printed pp. 60, 61, 63, 64 and 67 to 69, agrees with the stored text in every word, including गच्छती३, समश्नुता ३ उ, इदँ and किंच, and no danda after सत्यं चानृतं च; status stays witness-checked.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads गच्छति ३ for गच्छती३, इदं for इदँ, किं च for किंच (twice), and sets a danda after सत्यं चानृतं च where base has none; otherwise agrees.
 
+**Do not use in groups:** "becomes (as if) not being", said of knowing Brahman as not being: never to someone who does not believe, or who feels they do not exist or do not matter. Readable, never guidance.
+
 ## 2.7
 
 असद्वा इदमग्र आसीत् । ततो वै सदजाय-  
@@ -140,6 +146,8 @@ EN (ours): In the beginning this was non being; from it being was born. It made 
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 69-71, page image read on 2026-12-14 and read again on 2026-12-22 (Base printed pp. 69-71. No A read present at ingest; B alone then, checked against witness. Second read on 2026-12-22 agrees with the stored text in every word, including आत्मानँ, रसँ, ह्येवाऽऽनन्दयाति and तत्त्वेव; a transcriber note that stood in the Sanskrit after रसँ ह्येवायं लब्ध्वाऽऽनन्दी भवति is not in the print and was removed on 2026-12-22; status stays witness-checked.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads आत्मानं for आत्मानँ, रसं for रसँ, ह्येवानन्दयाति for ह्येवाऽऽनन्दयाति; otherwise agrees, including तत्त्वेव.
+
+**Do not use in groups:** private counsel only: fear comes when one makes even a small gap in it, so quote the fearless resting place alone, as Index B does, and never tell a frightened or anxious person that their fear comes from not knowing God.
 
 ## 2.8
 
@@ -182,6 +190,8 @@ EN (ours): From fear of it the wind blows; from fear the sun rises; from fear of
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 72-82, page image read on 2026-12-14 and read again on 2026-12-22 (Base printed pp. 72-82. No A read present at ingest; B alone then, checked against witness. Second read on 2026-12-22, mantra chunks on printed pp. 72 to 75, 77, 81 and 82, agrees with the stored text in every word, including भीषास्माद् at the second occurrence, मीमाँसा, इन्द्रस्याऽऽनन्दः, शतमाजानजानां, एतमन्नमयम् and एतमानन्दमयम्; status stays witness-checked.). Witness: Nirnaya Sagar 1925, printed p. 24-25. Witness reads भीषाऽस्माद् for base भीषास्माद् (second occurrence), मीमांसा for मीमाँसा, इन्द्रस्यानन्दः and शतमिन्द्रस्यानन्दाः for इन्द्रस्याऽऽनन्दः and शतमिन्द्रस्याऽऽनन्दाः, and separates शतम् आजानजानां, एतम् अन्नमयम् and एतम् आनन्दमयम् where base joins them; otherwise agrees.
 
+**Do not use in groups:** the reckoning of bliss begins with a young, strong, learned person owning the whole earth full of wealth, and ranks bliss a hundredfold at a time: never a measure of anyone's life, age, strength or wealth. Readable, never guidance.
+
 ## 2.9
 
 यतो वाचो निवर्तन्ते । अप्राप्य मनसा सह ।  
@@ -195,3 +205,5 @@ EN (ours): One who knows the bliss of Brahman, from which words turn back with t
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 82-84, page image read on 2026-12-14 and read again on 2026-12-22 (Base printed pp. 82-84. No A read present at ingest; B alone then, checked against witness. Second read on 2026-12-22 agrees with the stored text in every word, including एतँ, किमहँसाधु and आत्मानँस्पृणुते at the second occurrence; status stays witness-checked.). Witness: Nirnaya Sagar 1925, printed p. 25. Witness reads एतं for एतँ, किमहं साधु for किमहँसाधु, आत्मानं for आत्मानँ (twice, second separated from स्पृणुते); otherwise agrees.
+
+**Do not use in groups:** the knower is not tormented by "why did I not do good, why did I do evil": never tell someone that a wrong they did does not matter, or use it to quiet a person who was wronged. Readable, never guidance.

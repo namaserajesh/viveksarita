@@ -82,6 +82,8 @@ EN (ours): Holding the body even with its three parts raised, restraining the se
 Status: witness-checked
 Check: base: Varma 1916, printed p. 35, page image read twice independently on 2026-12-14 (spacing only (A ब्रह्मोडु पेन split, B ब्रह्मोडुपेन joined; B and witness stored)). Witness: Nirnaya printed p. 122: agrees, including ब्रह्मोडुपेन joined.
 
+**Do not use in groups:** holding the body even, restraining the senses with the mind in the heart, to cross fearful streams: a practice instruction as a yoga text states it, not a method to try from this page. Readable, never guidance.
+
 ## 2.9
 
 प्राणान्प्रपीड्येह संयुक्तचेष्टः क्षीणे प्राणे नासिकयो-  
@@ -91,6 +93,8 @@ EN (ours): Holding back the breaths here with restrained movement, when the brea
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 36, page image read twice independently on 2026-12-14 (spacing only (danda attached in A, spaced in B; A stored)). Witness: Nirnaya printed p. 122: reads स युक्तचेष्टः for base संयुक्तचेष्टः and नासिकयोच्छ्वसीत joined; otherwise agrees.
+
+**Do not use in groups:** holding back the breaths and breathing out through the nostrils, holding the mind as a chariot with unruly horses: breath practice is not a method to try from this page, least of all with a heart, lung or panic condition, or in pregnancy. Readable, never guidance.
 
 ## 2.10
 
@@ -112,6 +116,8 @@ EN (ours): Mist, smoke, sun, fire, wind, fireflies, lightning, crystal and moon:
 Status: witness-checked
 Check: base: Varma 1916, printed p. 37, page image read twice independently on 2026-12-14 (letters (A नीहारधूमार्कानलानिलानां, B नीहारधूमार्कानिलानलानां; A and witness stored)). Witness: Nirnaya printed p. 122: reads खद्योतविद्युत्स्फटिकाशनीनाम् for base खद्योतविद्युत्स्फटिकशशीनाम्; agrees on नीहारधूमार्कानलानिलानां.
 
+**Do not use in groups:** mist, smoke, fireflies, lightning and other forms said to come first in yoga: never an explanation of lights or shapes someone sees, and never a reason to stop or put off treatment. Readable, never guidance.
+
 ## 2.12
 
 पृथ्व्यप्तेजोऽनिलखे समुत्थिते पञ्चात्मके योगगुणे प्रवृत्ते ।  
@@ -122,6 +128,8 @@ EN (ours): When earth, water, fire, wind and space have arisen and the fivefold 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 38, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 122: reads पृथ्व्याप्यतेजोऽनिलखे for base पृथ्व्यप्तेजोऽनिलखे; otherwise agrees.
 
+**Do not use in groups:** "no sickness, old age or death" for one who has gained a body made of yoga's fire: the text's praise of yoga, never a reason to stop or put off treatment. Readable, never guidance.
+
 ## 2.13
 
 लघुत्वमारोग्यमलोलुपत्वं वर्णप्रसादं स्वरसौष्ठवं च ।  
@@ -131,6 +139,8 @@ EN (ours): Lightness, health, freedom from greed, clear complexion, sweet voice,
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 39, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 122: agrees in words.
+
+**Do not use in groups:** lightness, health, clear complexion, sweet voice, pleasant smell and scant urine and stool called the first signs of yoga: never a measure of anyone's health, and never a reason to stop or put off treatment. Readable, never guidance.
 
 ## 2.14
 

@@ -5,8 +5,8 @@ The *Atmabodha Upanishad*: 39 numbered passages in two khandas: eight in the fir
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
-not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29: Index A (3 passages), Index B (2), the do-not-use list and 31 caution lines, with MAP candidates listed below and no MAP rows yet. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the
+Corrections log). The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** The base print heads the text आत्मबोधोपनिषत्, and that is the registry's Devanagari title. The text calls
@@ -18,17 +18,19 @@ Atmaprabodha are two names of this one text.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
-> The first section teaches the pranava, Om, and the mantra: Om, homage to Narayana, whose meditator goes to Vaikuntha
-> (1.1). It speaks of the lotus in the city of Brahman (1.2), names Vishnu and the one Narayana who stands in all
-> beings (1.3, 1.4), and says that one who sees difference here goes from death to death (1.5). Knowing is Brahman
-> (1.6), and by the knowing self one becomes deathless (1.7). It ends with a prayer for honor in a true, unharmed
-> world, and names the deathless state (1.8). The second section speaks in the first person. Ten verses say what the
-> self is: nondual, the witness, without parts, bliss (2.1 to 2.10). Then come reasons and images. The world still
-> appears, like a snake seen in a rope (2.11, 2.12). Longing for objects ends in the bliss of Brahman (2.16, 2.17).
-> Birth, hunger and dullness belong to the three bodies, and not to the self (2.22 to 2.25). A little awareness
-> destroys great ignorance (2.29). Whoever meditates on this Upanishad does not return again (2.31).
+> The first section teaches the syllable Om, called the pranava, and the mantra: Om, homage to Narayana. One who
+> meditates on it goes to Vaikuntha, Vishnu's heaven (1.1). The section speaks of the city of Brahman, the lotus,
+> bright as a lamp (1.2), names Vishnu and the one Narayana who stands in all beings (1.3, 1.4), and says that one who
+> sees difference here goes from death to death (1.5). Knowing is Brahman (1.6), and by the knowing self someone rose
+> up from this world and became deathless (1.7). The section ends with a prayer for honor in a true, unharmed world,
+> and names the deathless state (1.8). The second section speaks in the first person, in the voice of one who knows
+> the self as Brahman. Ten verses say what that self is: nondual, the witness, without parts, bliss (2.1 to 2.10).
+> Then come reasons and images. The world still appears, like a snake seen in a rope (2.11, 2.12). Longing for objects
+> ends in the bliss of Brahman (2.16, 2.17). Caste and family, hunger and dullness belong to the gross, subtle and
+> causal bodies, and not to the self (2.22 to 2.25). Even a very small awareness can destroy great ignorance (2.29).
+> Whoever meditates on this Upanishad for a muhurta, 48 minutes, does not return again (2.31).
 
 ## Numbering
 
@@ -233,6 +235,69 @@ Places marked as uncertain:
 - 2.21: आनन्दबुद्धि read as "bliss and understanding"; "the understanding of bliss" is possible.
 - 2.31: अज्ञानाद्भाति सत्यवत् has no subject; "it" is left open and explained in the note.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Atmabodha teaches Om, homage to Narayana and the self as nondual, and it rests on the Upanishads' own belief; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`atmabodha.md`](atmabodha.md),
+   copy the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
+   gives, unless the row says otherwise.
+2. Format: `Atmabodha 1.6: "प्रज्ञानं ब्रह्म" (Knowing is Brahman).`
+3. Hard lines apply: a line supports the point and never labels a person. Passage 1.5 says that one who sees difference goes "from death to death"; never point it at someone who disagrees or follows another path.
+4. **From 2.1 to 2.31 the voice is mostly "I", and it means the one self.** Never hand any of those passages to someone in mania or psychosis or who believes they are God, and never use them to deny a loss, drop a duty or excuse a wrong. Never hand a passage on death, heaven, pain or no return to someone who is grieving, ill or in crisis as if it were a promise or a cure. The passages that read worst that way are in the do-not-use list below.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| One Narayana standing in all beings (a group that shares the tradition) | **1.4** | सर्वभूतस्थमेकं नारायणं कारणपुरुषमकारणं परं ब्रह्मोम् | The one Narayana who stands in all beings, the person who is the cause and is without a cause, the supreme Brahman, Om. The whole passage. It names Narayana, so rule 0 above covers who should hear it; never quote it to rank one god over another |
+| A talk on knowing and Brahman | **1.6** | प्रज्ञानं ब्रह्म | In the middle of the lotus of the heart, all of that is led by knowing and rests on what leads by knowing. The world is led by knowing; knowing is its support. Knowing is Brahman. Quote these words only; the rest of the passage speaks of the lotus of the heart and of the world led by knowing. Never aim "knowing" at a person as a measure of their worth |
+| A small beginning in learning, in a talk on study | **2.29** | स्वल्पोऽपि बोधो महतीमविद्यां नाशयेत्तथा | so even a very small awareness can destroy great ignorance. As in the three times the snake is not in the rope, so in me ... Quote the first half only; the second half begins the snake and rope image that runs into 2.30. Never aim "great ignorance" at a person or at another path |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| An image for meditation: a gleam like lightning, bright as a lamp | **1.2** | अथ यदिदं ब्रह्मपुरं पुण्डरीकं तस्मात्तटिदाभमात्रं दीपवत्प्रकाशम् | Now, as for this city of Brahman, the lotus: it is therefore just a gleam like lightning, bright as a lamp. The whole passage. The city of Brahman is the body and the lotus the heart (see the note on 1.2); it is an image, never health advice |
+| Discouraged at how little I understand so far | **2.28** | स्वल्पाऽपि दीपकणिका बहुलं नाशयेत्तमः | (so) I, being other than the inert, do not touch the faults of the inert, because of (my) light. Even a very small speck of a lamp can destroy much darkness; ... Quote the second half only; the first half says "I do not touch the faults of the inert", said of the one self. The text does not say how long the darkness takes to go |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 1.1 | Release and Vaikuntha promised for a mantra: to someone ill, dying or grieving, a promise or a cure. Never guidance |
+| 1.3 | Vishnu devoted to Brahmins, said four times: ranks people by caste and birth. Never guidance |
+| 1.5 | Not sinking in meditation, and "from death to death" for seeing difference: denies grief or low spirits, and threatens anyone who disagrees. Never guidance |
+| 1.7, 1.8 | Winning all that was desired in a heavenly world, honor in an unharmed world, the deathless state: promises about death to someone grieving, dying or thinking of ending their life. Never guidance |
+| 2.1 to 2.10 | Ten verses of "I am", said of the one self: to someone in mania or psychosis, or who believes they are God, they can feed the delusion. 2.2 also sweeps away command and prohibition, which is never leave to drop duties or ignore the law, and 2.3 says the self does not age, which is not the body. Never guidance |
+| 2.13 | "The universe is not": to someone who feels unreal or cut off from the world, it can deepen the feeling. Never guidance |
+| 2.14 | All living creatures imagined in an "I" that pervades the universe: to someone who feels unreal, worthless or cut off, it can deepen the feeling, and it can feed a delusion of being God. Never guidance |
+| 2.16 | Poverty used as the unwanted thing in an image of craving: makes light of poverty and debt. Never guidance |
+| 2.17 | Poison given up on seeing nectar: the image itself can harm someone thinking of harming themselves. Never guidance |
+| 2.18, 2.19 | The pot perishes, the body perishes, the witness does not; no bondage, liberation, treatise or teacher: denies a death that is grieved, and is never leave to drop a duty. Never guidance |
+| 2.20 | "Let the mind be struck by desires", said of one who does not take the mind for the self: heard as leave to act on every desire, or as a word on mental distress. Never guidance |
+| 2.21 | No pain for one full of bliss: denies the pain of someone ill, grieving or depressed. Never guidance |
+| 2.22 to 2.24 | Being a Brahmin, family, beauty and birth, then hunger, blindness and deafness, set down as belonging to the bodies and not the self: wounds anyone shamed over caste, family or looks, brushes aside blindness, deafness and hunger, and 2.22 is never leave to drop a duty. Never guidance |
+| 2.25 | "They are not mine, for I am eternal": the same risk as 2.1 to 2.10, and it brushes aside illness. Never guidance |
+| 2.26 | Blocked sight and darkness as images of delusion: wounds someone blind or depressed. Never guidance |
+| 2.27 | "There is no Brahman" laid to ignorance: a taunt at someone who does not believe. Never guidance |
+| 2.30 | The universe from the sense of I to the body is not, in the self: deepens feeling unreal or cut off from the body. "There is no untruth in me" is never an excuse for a lie. Never guidance |
+| 2.31 | No pain in the self, and no return for a short meditation: denies pain and promises about death. Never guidance |
+
+The rest of the text (1.2, 1.4, 1.6, 2.11, 2.12, 2.15, 2.28, 2.29) carries no caution line. Of these, 2.11, 2.12 and 2.15 are in no index: 2.15 runs on into the passage after it, and 2.11 and 2.12 speak in the first person of knowing the self as nondual while the world still appears.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
+**MAP candidates.** No rows are added to `MAP.md` yet. Candidates for a later change, from the indexes above:
+
+- Knowing the self: Atmabodha 1.6 (Index A), Atmabodha 1.2 (Index B).
+- A small beginning in learning or practice: Atmabodha 2.29 (Index A), Atmabodha 2.28 (Index B).
+- One in all beings, for a group that shares the tradition: Atmabodha 1.4 (Index A).
+
 ## Corrections log
 
 - **2026-12-23, ingest.** Two readers transcribed the 39 passages from the page images of the 1921 Adyar print, each
@@ -254,68 +319,15 @@ Places marked as uncertain:
   place, time and thing). Notes changed at 1.3, 1.8, 2.9, 2.13 and 2.24, and a caution lead was added for 1.3. No
   Sanskrit letter and no status changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (2), the do-not-use list, MAP candidates (no MAP rows), and a caution line in the block of 31 passages, with their rows in `docs/caution-labels.tsv`. Every caution lead under Not yet done was tested against its passage; no lead was dropped. The introduction stays a draft, waiting for approval. In `docs/texts.json` the unit is now `parts`, since the text is held in one file. No Sanskrit, English line or status was changed, and no `Guide: yes` line, release or cover was added.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
+
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **1.1:** Never quote to someone ill, dying or grieving as a promise or a cure: it promises release and Vishnu's
-    heaven for uttering a mantra.
-  - **1.3:** Never quote to anyone about their caste, or to rank people by birth: it says that Vishnu is devoted to
-    Brahmins.
-  - **1.5:** Never quote to someone grieving, dying or in low spirits: it says that a person who meditates does not
-    sink, and that one who sees difference goes from death to death. Never quote it to someone who disagrees: "goes
-    from death to death" would stand as a threat against them.
-  - **1.7:** Never quote to someone grieving, dying or thinking of ending their life: it speaks of leaving this world
-    and winning all that was desired in a heavenly one.
-  - **1.8:** Never quote to someone grieving, dying or thinking of ending their life: it is a prayer for a place of
-    honor in an unharmed, unfailing world.
-  - **2.1:** Never quote to someone in mania or psychosis, or who believes they are God: "I am only the real thing" is
-    said by one who knows the self as Brahman, and can feed a delusion.
-  - **2.2:** Never quote to someone looking for leave to drop their duties or ignore the law: the freedom from rules
-    is said by one who knows the self. Never quote it to someone in mania or psychosis, or who believes they are God:
-    "I am the supreme" is said by one who knows the self as Brahman, and can feed a delusion.
-  - **2.3:** Never quote to someone who is old, ill or dying: the self that does not age is meant, and not the body.
-    Never quote it to someone in mania or psychosis, or who believes they are God: "I stand firm in my own greatness"
-    is said by one who knows the self as Brahman, and can feed a delusion.
-  - **2.4:** Never quote to someone in mania or psychosis, or who believes they are God: "I am imperishable" is said
-    by one who knows the self as Brahman, and can feed a delusion.
-  - **2.5:** Never quote to someone in mania or psychosis, or who believes they are God: "I am the one in whose belly
-    the many worlds take shape" is said by one who knows the self as Brahman, and can feed a delusion.
-  - **2.6:** Never quote to someone in mania or psychosis, or who believes they are God: "I am one, I am whole" is
-    said by one who knows the self as Brahman, and can feed a delusion.
-  - **2.7:** Never quote to someone in mania or psychosis, or who believes they are God: "I pervade all" is said by
-    one who knows the self as Brahman, and can feed a delusion.
-  - **2.8:** Never quote to someone in mania or psychosis, or who believes they are God: "I am to be worshiped" is
-    said by one who knows the self as Brahman, and can feed a delusion.
-  - **2.9:** Never quote to someone in mania or psychosis, or who believes they are God: "I have no beginning" is said
-    by one who knows the self as Brahman, and can feed a delusion.
-  - **2.10:** Never quote to someone in mania or psychosis, or who believes they are God: "I am the supreme truth made
-    clear" is said by one who knows the self as Brahman, and can feed a delusion.
-  - **2.14:** Never quote to someone who feels unreal, worthless or cut off from others: it calls all living creatures
-    imagined, from the standpoint of the one self.
-  - **2.16:** Never quote to someone in poverty or in debt: it uses poverty as the thing no one would want.
-  - **2.17:** Never quote to someone thinking of harming themselves: it speaks of poison, though as a thing to be
-    given up.
-  - **2.18:** Never quote to someone grieving a death or thinking of ending their life: the broken pot stands for the
-    body.
-  - **2.19:** Never quote to someone grieving a death, dying or thinking of ending their life: it makes the perishing
-    of the body a small thing beside the witness.
-  - **2.20:** Never quote to someone in mental distress, or looking for leave to act on every desire: "let the mind be
-    struck by desires" is said by one who no longer takes the mind for the self.
-  - **2.21:** Never quote to someone in pain, ill, grieving or depressed: it says there is no pain for one who knows
-    the self, and must not be used to deny theirs.
-  - **2.22:** Never quote to someone shamed or excluded over caste, family or looks, or to someone looking for leave
-    to drop their duties: the first half is said by one who knows the self.
-  - **2.23:** Never quote to someone who is blind, deaf, hungry, or shamed over caste or body: it says such things do
-    not belong to the self, and must not be used to brush theirs aside.
-  - **2.24:** Never quote to someone who is blind, deaf or hungry: it continues the list of 2.23.
-  - **2.26:** Never quote to someone who is blind or depressed: it uses blocked sight and darkness as images of
-    delusion.
-  - **2.27:** Never quote to someone who does not believe, as a taunt: it lays the denial of Brahman to ignorance.
-  - **2.30:** Never quote to someone who feels unreal or cut off from their body: it says that the body and the sense
-    of I are not there in the self.
-  - **2.31:** Never quote to someone in pain, ill or grieving, or thinking of ending their life: it denies pain in the
-    self, and promises no return for a short meditation.
+- **MAP rows:** none yet; the candidates are listed above, under MAP candidates.
+
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.

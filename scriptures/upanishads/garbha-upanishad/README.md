@@ -5,8 +5,8 @@ The *Garbha Upanishad*: 22 numbered passages, prose with seven verses (1 and 12 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
-not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29: Index A (3 passages), Index B (2), the do-not-use list and 16 caution lines, with MAP candidates listed below and no MAP rows yet. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the
+Corrections log). The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text गर्भोपनिषत् (the 1925 print adds ॥ १७ ॥, its number in that book, and closes it
@@ -18,17 +18,19 @@ liberation; the name stands again in the commentary's closing line, गर्भ
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
-> The Garbha Upanishad asks what a body is and follows it into birth. It opens with a verse of headings: made of five,
-> resting on six, with seven bodily elements (1). The five are earth, water, fire, air and space, each with its work
-> (2 to 3). It turns to the organs (4), the six tastes (5), the seven notes (6) and the chain from juice to semen (7).
-> Then it describes growth in the womb month by month (8), gives an old account of how sex, disability and twins arise
-> (9), and has the unborn reflect on Om (10). In the ninth month it remembers its former birth and deeds (11). It
-> laments its many births (12 to 13), says it will turn to the yoga of Sankhya, to the great Lord and to Narayana (14
-> to 16), and burns alone for its deeds (17). At birth it forgets (18). The close names three fires in the body (19),
-> likens the body to a sacrifice (20), lists its measures (21) and calls itself the Paippalada treatise on liberation
-> (22).
+> The Garbha Upanishad (garbha means embryo) asks what a body is (1, 19) and follows it through the womb into birth
+> (8, 18). It opens with a verse of headings: made of five, resting on six, with seven bodily elements (1). The five
+> are earth, water, fire, air and space, each with its work (2 to 3). It turns to the organs (4), the six tastes (5),
+> the seven notes (6) and the chain from juice to semen (7). Then it describes growth in the womb month by month (8)
+> and gives an old account of how sex, disability and twins arise (9). None of this is medical fact, and the causes it
+> names for sex, disability and twins are wrong. It has the unborn reflect on Om (10) and, in the ninth month,
+> remember its former birth and deeds (11). The unborn then speaks as "I". It has seen thousands of wombs and is sunk
+> in a sea of suffering (12, 13). If it gets free of the womb, it says, it will turn to the yoga of Sankhya, to the
+> great Lord and to Narayana (14 to 16), and it burns alone for what it did for its people (17). Once born, it forgets
+> (18). The close names three fires in the body (19), likens the body to a sacrifice (20), lists its measures (21) and
+> calls itself the Paippalada treatise on liberation (22).
 
 ## Numbering
 
@@ -211,6 +213,64 @@ Places marked as uncertain:
 - 21: the last sentence is terse; taken with the commentary, "just two" being the measure of urine and feces and of
   what is drunk. The words "just two" could also belong to the fat.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Garbha is an old account of the body, the womb and birth inside the Upanishads' own belief about former births and deeds; it is not medical knowledge, and in a mixed-faith thread the references in `../../../sayings/` are the ones to use instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`garbha.md`](garbha.md),
+   copy the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
+   gives, unless the row says otherwise.
+2. Format: `Garbha 3: "पृथिवी धारणे आपः पिण्डीकरणे" (earth is for holding, water for binding into a mass).`
+3. Hard lines apply: a line supports the point and never labels a person. Nothing in this text is quoted as medical fact, as advice in pregnancy, or as an argument about when life begins; its counts and lists are an old account, kept as the text has it.
+4. **Never hand any passage on the womb, the unborn or birth (7 to 18) to someone who is pregnant, trying to conceive, afraid of childbirth, or grieving a miscarriage, stillbirth, abortion or a child lost in birth,** and never quote 9 to anyone with a disability or their parents, or to an intersex, transgender or nonbinary person, or to a parent of twins: what it lays to the parents' seed and state of mind is false and wounding. Never hand 13, a cry with no way out, to someone in despair or thinking of ending their life. The passages that read worst that way are in the do-not-use list below.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| A talk on the five elements in the body, as this text lists them | **2** | यत् कठिनं सा पृथिवी यद्द्रवं तदापः यदुष्णं तत्तेजः यत् सञ्चरति स वायुः यत् सुषिरं तदाकाशमित्युच्यते | Why (is it called) made of five? (Because it is) earth, water, fire, air and space. In this body made of five, what is earth, what is water, what is fire, what is air, what is space? In this body made of five, what is hard is earth, what is liquid is water, what is hot is fire, what moves about is air, what is hollow is called space. Quote the last part only; the passage first asks why the body is called made of five and what each element is. An old list of what is hard, liquid, hot, moving and hollow, never a statement about anyone's body or health |
+| What each of the five is for, in the same old list | **3** | तत्र पृथिवी धारणे आपः पिण्डीकरणे तेजो रूपदर्शने वायुर्गमने आकाशमवकाशप्रदाने | Of these, earth is for holding, water for binding into a mass, fire for showing form, air for moving, space for giving room. The whole passage. Holding, binding, showing form, moving and giving room are the text's own account, never physiology and never advice |
+| The seven notes, named in order | **6** | षड्जर्षभगान्धारपञ्चममध्यमधैवतनिषादाश्चेतीष्टानिष्टशब्दसंज्ञाः प्रतिविधाः सप्तविधा भवन्ति | Shadja, Rishabha, Gandhara, Panchama, Madhyama, Dhaivata and Nishada: these, named as wished-for and unwished-for sounds, each in its kind, are of seven kinds. The whole passage. It names Shadja, Rishabha, Gandhara, Panchama, Madhyama, Dhaivata and Nishada as wished-for and unwished-for sounds; never use "unwished-for" of anyone's voice or music |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Attention to taste: the six tastes, named | **5** | मधुराम्ललवणतिक्तकटुकषायरसान् विन्दत इति | Why (is it called) resting on six? (Because) it finds the sweet, sour, salty, bitter, pungent and astringent tastes. Quote these words only; the passage first asks why the body is called resting on six. A list of sweet, sour, salty, bitter, pungent and astringent, never diet or health advice |
+| The fire of the belly that cooks what is eaten and drunk | **19** | कोष्ठाग्निर्नामाशितपीतलेह्यचोष्यं पाचयति | Why (is it called) the body? (Because of) the fire of knowledge, the fire of seeing and the fire of the belly. Of these, the one called the fire of the belly cooks what is eaten, drunk, licked and sucked; (it) brings about the seeing of forms and the rest. Quote these words only; the passage names three fires, of knowledge, of seeing and of the belly, and goes on to the seeing of forms. An old account of digestion, never medical or diet advice and never a remark on anyone's eating or weight |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 1 | "Three impurities" in what a body is: shames someone ashamed of their body or ill in it. Never guidance |
+| 4 | The generative organ, joy and discharge named: never to a child or as a remark on a body. Never guidance |
+| 7 | An old account of conception, fluids and union: wounds someone struggling to conceive, and is never medical fact. Never guidance |
+| 8 | Growth in the womb counted month by month, and when the living being joins: wounds in pregnancy, infertility and pregnancy loss, and is never medical fact or an argument about when life begins. Never guidance |
+| 9 | Sex, disability and twins laid to the parents' seed and state of mind: false and wounding to anyone with a disability or their parents, to an intersex, transgender or nonbinary person, to a parent of twins, and in pregnancy or infertility. Never guidance |
+| 10, 11 | The unborn reflecting on Om, remembering a former birth and its deeds: wounds in pregnancy, infertility and pregnancy loss, and 11 can be heard by someone ill or disabled as blame earned before birth. Never guidance |
+| 12 | Words given to the unborn, of wombs and breasts: wounds in pregnancy, infertility and pregnancy loss, and is never a remark on a woman's body. Never guidance |
+| 13 | A cry with no way out, sunk in a sea of suffering: deepens despair, depression and fresh grief. Never guidance |
+| 14 to 16 | Getting free of the womb, to Sankhya yoga, the great Lord and Narayana: the womb as a place to escape wounds in pregnancy and pregnancy grief. Never guidance |
+| 17 | Burning alone for deeds done for one's people, who are gone: wounds a caregiver, the estranged or abandoned, and the bereaved. Never guidance |
+| 18 | Pressed hard at the door of the womb and born in great suffering: wounds in pregnancy, fear of childbirth, a hard birth and a child lost in birth. Never guidance |
+| 20 | Old counts of joints, sinews and hairs, and the intellect set as wife: never medical fact, and never a married woman's place. Never guidance |
+| 21 | Organs, fat and waste weighed out in old measures: wounds someone ill or anxious about body or weight, and is never medical fact. Never guidance |
+
+The rest of the text (2, 3, 5, 6, 19, 22) carries no caution line. Of these, 22, the closing line that names the text the Paippalada treatise on liberation, is in no index. No passage on the womb, the unborn or birth is in either index.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
+**MAP candidates.** No rows are added to `MAP.md` yet. Candidates for a later change, from the indexes above:
+
+- The five elements and the seven notes, as old lists for discussion: Garbha 2, Garbha 3 and Garbha 6 (Index A).
+- Taste and digestion, for one's own reading and never as health advice: Garbha 5 and Garbha 19 (Index B).
+- No candidate from the passages on the womb, the unborn or birth (7 to 18).
+
 ## Corrections log
 
 - **2026-12-23, ingest.** Two readers transcribed the 22 passages from the page images of the 1921 Adyar print, each
@@ -231,39 +291,15 @@ Places marked as uncertain:
   changed at 1, 6, 7, 9, 10, 11, 14, 20 and 21, and the draft introduction with 14. No Sanskrit letter and no status
   changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (2), the do-not-use list, MAP candidates (no MAP rows), and a caution line in the block of 16 passages, with their rows in `docs/caution-labels.tsv`. Every caution lead under Not yet done was tested against its passage; no lead was dropped. The introduction stays a draft, waiting for approval. In `docs/texts.json` the unit is now `parts`, since the text is held in one file. No Sanskrit, English line or status was changed, and no `Guide: yes` line, release or cover was added.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
+
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **1:** Never quote to someone ashamed of their body or ill in it: it counts impurities as part of what a body is.
-  - **4:** Never quote to a child, or to anyone as a remark on their body: it names the sexual organ and excretion.
-  - **7:** Never quote to someone struggling to conceive, or to anyone as medical fact: it is an old account of
-    conception, bodily fluids and sexual union.
-  - **8:** Never quote to someone who is pregnant, trying to conceive, or grieving a miscarriage, stillbirth or
-    abortion: it counts out the months of growth and says when life joins the body. Never quote it to anyone as
-    medical fact or as an argument about when life begins.
-  - **9:** Never quote to anyone with a disability or their parents, to an intersex, transgender or nonbinary person,
-    to a parent of twins, or to anyone pregnant or infertile: it lays disability and sex to the parents' seed and
-    state of mind, which is false and wounding.
-  - **10:** Never quote to someone who is pregnant, trying to conceive, or grieving a miscarriage, stillbirth or
-    abortion: it speaks of the unborn as aware and thinking.
-  - **11:** Never quote to someone who is pregnant, trying to conceive, or grieving a miscarriage, stillbirth or
-    abortion: it speaks of the unborn as remembering and carrying evil deeds. Never quote it to someone who is ill,
-    disabled or suffering, as if they had earned it before birth.
-  - **12:** Never quote to someone who is pregnant, trying to conceive, or grieving a miscarriage, stillbirth or
-    abortion: these are words given to the unborn. Never quote it to anyone as a remark on a woman's body.
-  - **13:** Never quote to someone in despair, depressed, suicidal or newly bereaved: it is a cry with no way out, and
-    the turn comes only in the verses after it.
-  - **14 to 16:** Never quote to someone who is pregnant or grieving a pregnancy: the womb is spoken of as a place to
-    escape.
-  - **17:** Never quote to a caregiver, to someone estranged from or abandoned by family, or to the bereaved: it says
-    one burns alone for what was done for others.
-  - **18:** Never quote to someone who is pregnant, afraid of childbirth, or who has had a hard birth or lost a child
-    in birth: it dwells on the pain of being born.
-  - **20:** Never quote to anyone as medical fact: the counts of joints, sinews and hairs belong to an old list. Never
-    quote it to a married woman as a description of her place: the wife here is a figure for the intellect.
-  - **21:** Never quote to someone who is ill or anxious about their body or weight, or to anyone as medical fact: it
-    weighs out organs, fat and waste.
+- **MAP rows:** none yet; the candidates are listed above, under MAP candidates.
+
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.

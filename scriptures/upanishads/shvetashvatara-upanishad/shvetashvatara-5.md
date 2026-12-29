@@ -18,7 +18,7 @@ Check: base: Varma 1916, printed p. 81, page image read twice independently on 2
 सर्वाः । ऋषिं प्रसूतं कपिलं यस्तमग्रे ज्ञानैर्बिभर्ति जायमानं च  
 पश्येत् ॥ २ ॥  
 
-EN (ours): He who alone rules over every source, all forms and all sources, who nourishes with all knowledge the seer Kapila, born at the beginning, and saw him being born.
+EN (ours): He who alone rules over every source, all forms and all sources, who nourishes with (every kind of) knowledge the seer Kapila, born at the beginning, and saw him being born.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 82, page image read twice independently on 2026-12-14 (letters (B and witness ज्ञानैर्बिभर्ति, A ज्ञानैर्विभर्ति; B stored)). Witness: Nirnaya printed p. 125: agrees in words.
@@ -73,6 +73,8 @@ EN (ours): The one joined with the qualities, who does work for its fruit and en
 Status: witness-checked
 Check: base: Varma 1916, printed p. 86, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: reads न चोपभोक्ता for base स चोपभोक्ता; otherwise agrees in words.
 
+**Do not use in groups:** ties the body and the life a person has to their own deeds and qualities: said to someone ill, disabled, poor or bereaved it can be heard as blame for their suffering. Readable, never guidance.
+
 ## 5.8
 
 अङ्गुष्ठमात्रो रवितुल्यरूपः संकल्पाहंकारसमन्वितो यः ।  
@@ -103,6 +105,8 @@ EN (ours): It is neither woman nor man nor neuter; whatever body it takes, by th
 Status: witness-checked
 Check: base: Varma 1916, printed p. 89, page image read twice independently on 2026-12-14 (letters (B and witness यद्यच्छरीरम्, A यच्छरीरम्; B stored; both reads रक्ष्यते)). Witness: Nirnaya printed p. 125: reads युज्यते for base रक्ष्यते; agrees in यद्यच्छरीरम्.
 
+**Do not use in groups:** "neither woman nor man nor neuter" is said of the living self: never a ruling on anyone's sex or gender, and never a word to mock a person with. Readable, never guidance.
+
 ## 5.11
 
 संकल्पनस्पर्शनदृष्टिमोहैर्ग्रासाम्बुवृष्ट्यात्मविवृद्धिजन्म । कर्मा-  
@@ -113,6 +117,8 @@ EN (ours): By resolve, touch, sight and delusion, and by showers of food and wat
 Status: witness-checked
 Check: base: Varma 1916, printed p. 90, page image read twice independently on 2026-12-14 (letters (A ग्रासाम्बुवृष्ट्या चात्मविवृद्धिजन्म, B ग्रासाम्बुवृष्ट्यात्मविवृद्धजन्म; witness supports no च and विवृद्धिजन्म; stored so)). Witness: Nirnaya printed p. 125: reads ग्रासांबुवृष्ट्यात्मविवृद्धिजन्म (anusvara spelling) and अभिसंपद्यते for base अभिसंप्रपद्यते; agrees that no च stands before आत्मविवृद्धि-.
 
+**Do not use in groups:** ties the body and the life a person has to their own deeds and qualities: said to someone ill, disabled, poor or bereaved it can be heard as blame for their suffering. Readable, never guidance.
+
 ## 5.12
 
 स्थूलानि सूक्ष्माणि बहूनि चैव रूपाणि देही स्वगुणैर्वृणोति ।  
@@ -122,6 +128,8 @@ EN (ours): The embodied one chooses many forms, gross and fine, by its own quali
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 92, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: agrees in words.
+
+**Do not use in groups:** ties the body and the life a person has to their own deeds and qualities: said to someone ill, disabled, poor or bereaved it can be heard as blame for their suffering. Readable, never guidance.
 
 ## 5.13
 
@@ -142,3 +150,5 @@ EN (ours): Those who know Shiva, grasped by the heart, called the one without a 
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 93, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: agrees in words.
+
+**Do not use in groups:** those who know him "have cast off the body": never said to someone who is suicidal, dying or bereaved, for whom it can sound like a call to leave life. Readable, never guidance.

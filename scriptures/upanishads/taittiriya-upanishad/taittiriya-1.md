@@ -75,10 +75,13 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 9-12, pag
 मां ब्रह्मचारिणः । धातरायन्तु सर्वतः स्वाहा ।  
 प्रतिवेशोऽसि प्रमा भाहि प्रमा पद्यस्व ॥ ३ ॥ ॥ ४ ॥  
 
-EN (ours): May the one who is the bull of the sacred verses, who has every form, who rose from the verses, from the immortal, may that Indra fill me with wisdom. May I, god, become a holder of the immortal. May my body be fit; may my tongue be sweetest; may I hear much with my ears. You are the sheath of Brahman, covered by wisdom; keep safe what I have learned. She brings and spreads, and quickly makes for me, for my own self, clothes and cows, and food and drink always: then bring me that prosperity, woolly (with goats and sheep), along with cattle: svaha. May students of the sacred come to me: svaha. May students come to me from every side: svaha. May students come forward to me: svaha. May students master themselves: svaha. May students be calm: svaha. May I be famed among people: svaha. May I be better than the very rich: svaha. May I enter you, blessed one: svaha. Blessed one, enter me: svaha. In you of a thousand branches, blessed one, I cleanse myself: svaha. As waters flow downward, as months go to the year, so, maker, may students come to me from every side: svaha. You are a resting house close by; shine on me; give yourself to me.
+EN (ours): May the one who is the bull of the sacred verses, who has every form, who rose from the verses, from the immortal, may that Indra fill me with wisdom. May I, god, become a holder of the immortal. May my body be fit; may my tongue be sweetest; may I hear much with my ears. You are the sheath of Brahman, covered by wisdom; keep safe what I have learned. She (prosperity) brings and spreads, and quickly makes for me, for my own self, clothes and cows, and food and drink always: then bring me that prosperity, woolly (with goats and sheep), along with cattle: svaha. May students of the sacred come to me: svaha. May students come to me from every side: svaha. May students come forward to me: svaha. May students master themselves: svaha. May students be calm: svaha. May I be famed among people: svaha. May I be better than the very rich: svaha. May I enter you, blessed one: svaha. Blessed one, enter me: svaha. In you of a thousand branches, blessed one, I cleanse myself: svaha. As waters flow downward, as months go to the year, so, maker, may students come to me from every side: svaha. You are a resting house close by; shine on me; give yourself to me.
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 12-15, page image read twice independently on 2026-12-14 (marks/spacing only (भूरि विश्रुवम् split as A and witness)). Witness: Nirnaya printed p. 20: कुर्वाणा चीरमात्मनः, वासांसि, अन्नपाने, यशो जने, श्रेयान् वस्यसो, निभगाहं, यथापः, and प्र मा पाहि प्र मा पद्यस्व for base प्रमा भाहि प्रमा पद्यस्व (recorded, base kept, both reads agree); otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ वितन्वाना शमायन्तु ब्रह्मचारिणः स्वाहा धातरायन्तु-सर्वतः स्वाहैकं च ] ॥ इति चतुर्थोऽनुवाकः ॥ ४ ॥, not stored (re-read 2026-12-15, two independent reads).
+
+**Do not use in groups:** a teacher's prayer for students, clothes, cows, food, prosperity and fame, and to be better than the very rich: never quote it as a promise that reciting it brings students or wealth. Readable, never guidance.
+
 ## 1.5
 
 भूर्भुवः सुवरिति वा एतास्तिस्रो व्याहृतयः ।  
@@ -122,6 +125,9 @@ EN (ours): In the space within the heart there is a person made of mind, immorta
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 18-20, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 21: यत्रासौ, शीर्षकपाले, श्रोत्रपतिविज्ञानपतिः for base श्रोत्रपतिर्विज्ञानपतिः; otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ वायावमृतमेकं च । ] इति षष्ठोऽनुवाकः ॥ ६ ॥, not stored (re-read 2026-12-15, two independent reads).
+
+**Do not use in groups:** one who knows splits "the two halves of the skull" and goes to fire, air, sun and Brahman: never an instruction to injure the head or body, and never said to someone in crisis as a way out of life. Readable, never guidance.
+
 ## 1.7
 
 पृथिव्यन्तरिक्षं द्यौर्दिशोऽवान्तरदिशः । अग्नि-  
@@ -171,6 +177,9 @@ EN (ours): Right conduct, and study and teaching; truth, and study and teaching;
 
 Status: print-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 23-24, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 21: ऋतं च etc. split, स्वाध्यायप्रवचने without hyphen, तपोनित्यः joined; agrees in words. The print closes the anuvaka with the bracketed pratika colophon [ प्रजा च स्वाध्यायप्रवचने च षट् च । ] इति नवमोऽनुवाकः ॥ ९ ॥, not stored (re-read 2026-12-15, two independent reads).
+
+**Do not use in groups:** private counsel only: the duties of a student of that time, children, begetting and offspring among them, so quote study and teaching alone, as Index B does, and never press anyone to marry or have children.
+
 ## 1.10
 
 अहं वृक्षस्य रेरिवा । कीर्तिः पृष्ठं गिरेरिव । ऊर्ध्व-  
@@ -182,6 +191,9 @@ EN (ours): I am the mover of the tree. My fame is like a mountain top. Pure and 
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 25, page image read twice independently on 2026-12-14 (marks/spacing (A द्रविणँ सवर्चसम् stored, witness split agrees; B joins)). Witness: Nirnaya printed p. 22: द्रविणं सवर्चसम् anusvara spelling; otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ अहँ षट् । ] इति दशमोऽनुवाकः ॥ १० ॥, not stored (re-read 2026-12-15, two independent reads).
+
+**Do not use in groups:** "I am the mover of the tree" and "I am wise, immortal, undecaying" are Trishanku's recitation, said of the self that is known: to someone in mania or psychosis, or who believes they are God, they can feed the delusion. Readable, never guidance.
+
 ## 1.11
 
 वेदमनूच्याऽऽचार्योऽन्तेवासिनमनुशास्ति ।  
@@ -214,6 +226,9 @@ EN (ours): Having taught the Veda, the teacher instructs the departing student: 
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 26-29, page image read twice independently on 2026-12-14 (marks/spacing (A अस्माकँ सुचरितानि split stored, witness agrees; B joins)). Witness: Nirnaya printed p. 22: वेदमनूच्याचार्यो, अस्माकं, श्रेयांसो, संमर्शिनः, संविंदा spellings, नो इतराणि three times, and त्वयाऽऽसनेन न प्रश्वसितव्यम् with न for base त्वयाऽऽसनेन प्रश्वसितव्यम् (recorded, base kept, both reads agree); otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ स्वाध्यायप्रवचनाभ्यां न प्रमदितव्यं तानि त्वयोपास्यानि स्यात्तेषु वर्तेरन् सप्त च । ] इत्येकादशोऽनुवाकः ॥ ११ ॥, not stored (re-read 2026-12-15, two independent reads).
+
+**Do not use in groups:** the teacher's parting duties, not cutting off the family line and giving brahmins a seat and the judging of conduct among them: never press anyone to marry, have children, give money or obey a parent who harms them, and never rank people by birth. In Index B for giving with faith, as private counsel only.
+
 ## 1.12
 
 शन्नो मित्रः शं वरुणः । शन्नो भवत्वर्यमा ।  
