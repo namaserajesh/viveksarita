@@ -28,23 +28,25 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> This is a short prose text on the syllable Om and on how to meditate with it (1.1 to 3.5). Three seers ask the sage
-> Atharvan which meditation comes first, who the one is who meditates, and who is to be meditated on (1.1). Om, he
-> answers, is the meditation, and this syllable is the highest Brahman, the highest reality (1.2). It has three
-> measures, the sounds a, u and m, and a half measure at its end; each is matched with a world, a Veda, gods and a
-> fire (1.3 to 1.6), and with colors and a deity (1.7). The text then explains the names of the syllable by words of
-> like sound (1.10 to 2.5). It carries one across all sufferings and fears, he says, so it is the syllable that
-> carries across (2.1); the gods enter into it, so it is Vishnu (2.2); and it makes all things grow great, so it is
-> Brahman (2.3). We do not promise that a syllable ends suffering: someone in pain or fear needs help from people as
-> well.
+> The Atharvashikha Upanishad is a short prose text on the syllable Om and on how to meditate with it (1.1 to 3.5).
+> Paippalada, Angiras and Sanatkumara ask Atharvan which meditation is to be used at the beginning, what that
+> meditation is, who the one is who meditates, and who is to be meditated on (1.1). Om, he answers, is the meditation,
+> and this syllable is the highest Brahman, the highest reality (1.2). It has three measures, the sounds a, u and m,
+> and a half measure at its end; each is matched with a world, a Veda (one of the four oldest sacred collections),
+> gods and a fire (1.3 to 1.6), and with colors and a deity (1.7). The text then explains the names of the syllable by
+> words of like sound (1.10 to 2.5). It carries one across all sufferings and fears, he says, so it is the syllable
+> that carries across (2.1); the gods enter into it, so it is Vishnu (2.2); and it makes all things grow great, so it
+> is Brahman (2.3). That is not true as a promise: a syllable does not end suffering, and someone in pain or fear
+> needs help from people as well.
 >
 > The last part ties the measures to states of the mind: waking, dream, deep sleep and a fourth (3.1). It says that
 > one who knows becomes Brahman oneself (3.2), and answers the last questions: the meditation is Vishnu, the one who
-> meditates is Rudra, and the one to be meditated on is Ishana, the Lord (3.3). Shiva alone is to be meditated on, it
-> says, all else being given up, and holding him still for one moment or longer brings the fruit of a hundred and
-> seventy-four rites (3.4). That is praise, and no measure of what meditation gives. The close promises freedom from
-> being born again to a "twice-born" person who studies the text (3.5). The word means a man of the three upper
-> classes, so the promise leaves out everyone else; we do not share that limit, and we do not promise the result.
+> meditates is Rudra, and the one to be meditated on is Ishana, the Lord (3.3). It says that Shiva alone is to be
+> meditated on, all else being given up, and that one who holds him still for one moment or longer gains the whole
+> fruit of a hundred and seventy-four rites (3.4). That is praise, and it is not true as a measure of what meditation
+> gives. The close says twice that a "twice-born" person who studies the text is fully freed from dwelling in the
+> womb, which means from being born again (3.5). The word means a man of the three upper castes, so the promise leaves
+> out everyone else; we do not share that limit, and we do not promise the result.
 
 ## Numbering
 
@@ -312,7 +314,8 @@ all the breaths" and is covered by rule 4.
 ## Not yet done
 
 - **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
+  second reader has yet checked the indexes.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

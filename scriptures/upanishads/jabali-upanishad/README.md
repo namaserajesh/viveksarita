@@ -23,21 +23,24 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> This short text is a talk in question and answer about the soul, its Lord and the wearing of ash (1 to 23).
-> Paippaladi asks the sage Jabali for the secret of the highest reality: what the living being is, what the bound
-> creature is, who the Lord is, and what the means to liberation is (1, 2). "Well asked", says Jabali (3). Paippaladi
-> then asks where he has it from, and Jabali names the line: from the six-faced one, a name of the god Skanda, who had
-> it from Ishana, a name of Shiva, by meditating on him (4 to 9).
+> The Jabali Upanishad is a short talk in question and answer about the soul, its Lord and the wearing of ash (1 to
+> 23). Paippaladi asks Jabali for the secret of the highest reality: what the reality is, what the living being is,
+> what the bound creature is, who the Lord is, and what the means to liberation is (1, 2). "Well asked", says Jabali
+> (3). Paippaladi then asks where he has it from, and Jabali names the line: from the six-faced one, who had it from
+> Ishana, whose name means the Lord, by meditating on him (4 to 9).
 >
 > The answer is that Pashupati, the lord of bound creatures, when the sense of "I" has entered him, is himself the
 > living being that goes round through birth and death; the all-knowing Lord of all is Pashupati (11). Living beings
-> are called "bound creatures" with a word that also means cattle, and the text draws the picture out: cattle have no
-> discernment, are sent about by others, bear every pain and are tied by their masters, and as cattle have masters, so
-> living beings have the Lord (13, 15). The picture is of the soul; it never means that any person or group is like
-> cattle or may be owned. The knowledge of this is said to come by the wearing of ash alone (17). The text gives the
-> mantras and the places for the three lines of ash (19), their measure (20), and what each line stands for (21).
-> Whoever wears them, it says, is purified of great sins and lesser sins and is not born again (19, 22). We do not
-> promise that: ash gives no knowledge by itself, undoes no wrong, and settles nothing about what follows death.
+> are called "bound creatures" with a word that also means cattle, and the text draws the picture out: cattle eat
+> grass, have no discernment, are sent about by others, are put to plowing and other work, bear every pain and are
+> tied by their masters, and as cattle have masters, so living beings have the Lord (12 to 15). The picture is of the
+> soul; it never means that any person or group is like cattle or may be owned. The knowledge of this is said to come
+> by the wearing of ash alone (17). The text gives the mantras (sacred words) and the places for the three lines of
+> ash, one mantra asking for no harm to our child, and calls this the vow of Shambhu, a name of Shiva, for one who
+> longs not to be born again (19). It gives the measure of the lines (20) and what each line stands for (21). Whoever
+> knows this and wears them, it says, is purified of great sins and lesser sins, has studied all the Vedas (the oldest
+> sacred collections), has bathed in all the sacred fords and does not return again (22). That is not true: ash gives
+> no knowledge by itself, purifies no one of a sin, undoes no wrong, and settles nothing about what follows death.
 
 ## Numbering
 
@@ -279,7 +282,8 @@ alone").
 ## Not yet done
 
 - **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
+  second reader has yet checked the indexes.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

@@ -23,29 +23,37 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> This text praises Rudra, a name of Shiva, as the one behind all the gods and all things (1 to 70). The gods go to
-> the heavenly world and ask him who he is (1). He alone was at first, is and will be, he answers, and there is no one
-> apart from him (2); he is the lasting and the passing, male and not male, and women too, water and fire, the
-> perishable and the imperishable (4). The gods do not see him because of his own light, so they meditate on him and
-> praise him with raised arms (6). In a long row of salutations they bow to him as Brahma, Vishnu, Uma and other gods,
-> as the worlds, the elements, the sun, time, death and the deathless (6 to 39). He is peace, thriving and
-> contentment, and Brahman, the highest reality (40). All the deities stand in the heart, and he is in the heart,
-> beyond the three measures of the syllable Om (43).
+> The Atharvashiras Upanishad praises Rudra, a name of Shiva, as the one behind all the gods and all things (1 to 70).
+> The gods go to the heavenly world and ask him who he is (1). He alone was at first, is and will be, he answers, and
+> there is no one apart from him (2); he is the lasting and the passing, male and not male, and women too, water and
+> fire, the perishable and the imperishable (4). He says that he satisfies Brahmins with Brahminhood (5); that is a
+> word of caste, and it ranks no one here. The gods do not see him because of his own light, so they meditate on him
+> and praise him with raised arms (6). In a long row of salutations they bow to him as Brahma, Vishnu, Uma and other
+> gods, as the worlds, the elements, the sun, time, death and the deathless (6 to 39). He is peace, thriving and
+> contentment, and Brahman, the highest reality (40). The speakers say that they drank soma, the drink of the rite,
+> and became deathless (41), and that the syllable swallows the person by its own light (42). Neither is true of a
+> body: no drink keeps death away. All the deities stand in the heart, and he is in the heart, beyond the three
+> measures of the syllable Om (43).
 >
 > Next the names of that syllable and of Rudra are listed (44) and explained one by one, by words of like sound (45 to
-> 60). Om is all-pervading as oil is in ground sesame (47); Rudra is Mahadeva, "the great god", because he is exalted
-> in the knowledge of the self and in yoga (60). Verses say that he is born and will be born, with faces everywhere
-> (61), and that the wise who see him within themselves have lasting peace, and no one else (64). Oneness in him is
-> said to come when one has cut off thirst, the root of the net of causes, and has set the mind in him (66). The
-> Pashupata vow, a vow of the worshipers of Shiva as lord of creatures, is to touch the limbs with ash while saying
-> that fire, air, water, earth and sky are ash (67).
+> 60). Om is said to raise the whole body upward (45), to be all-pervading as oil is in ground sesame (47), to carry
+> one across birth, old age and death (49) and to preside over the bodies of others (50). That is praise, and it is
+> not true of a body: no syllable lifts or rules one, or keeps age and death away. Rudra is the devourer who devours
+> all the worlds and creates them (59), and he is Mahadeva, "the great god", because he is exalted in the knowledge of
+> the self and in yoga (60). Verses say that he is born and will be born, with faces everywhere (61), and that the
+> wise who see him within themselves have lasting peace, and no one else (64). Deep meditation on him is said to bring
+> peace forever (65), which we do not promise, and oneness in him is said to come when one has cut off thirst, the
+> root of the net of causes, and has set the mind in him (66). The Pashupata vow, a vow of the worshipers of Shiva as
+> lord of creatures, is to rub on ash and touch the limbs with it, saying that fire, air, water, earth, the sky, the
+> mind and the eyes are ash (67). The ash is a sign of the vow, and it heals nothing.
 >
-> The close promises much to a Brahmin who studies the text: to be purified by fire, air, sun and truth, to purify ten
-> generations before and ten after, and at the third murmuring to enter into God himself (68). That is the text's own
-> belief and not ours: no recitation undoes a wrong or decides what becomes of the dead, and the promise names
-> Brahmins only, a limit of its age that we do not share. The text ends with homage to Rudra in fire, waters and
-> plants (69) and with a prayer that the breath may guard the head of Atharvan, and food, fortune, knowledge and the
-> mind (70).
+> The close promises much to a Brahmin who studies the text: to be purified by fire, air, the sun and truth, to have
+> studied all the Vedas (the oldest sacred collections) and bathed in all the sacred fords, to purify ten before and
+> ten after, at the second murmuring to gain lordship over the hosts, and at the third to enter into the god himself
+> (68). That is not true as a promise: no recitation purifies a person, undoes a wrong, gives lordship over anyone or
+> decides what becomes of the dead. The promise names Brahmins only, a limit of caste from its age that we do not
+> share. The text ends with homage to Rudra in fire, waters and plants (69) and with a prayer that the breath may
+> guard the head of Atharvan, and fortune, food, knowledge, liberation and the mind (70).
 
 ## Numbering
 
@@ -450,7 +458,8 @@ swallower), 55 and 64 ("no second", "no one else") and 65 (peace forever).
 ## Not yet done
 
 - **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
+  second reader has yet checked the indexes.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

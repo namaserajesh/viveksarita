@@ -23,23 +23,26 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> This text is about Dakshinamurti, Shiva who faces south, pictured as a teacher beneath a banyan tree (1 to 34).
-> Seers ask the long-lived sage Markandeya by what he lives long and what makes him glad (1), and he answers: by the
-> knowledge of the truth of Shiva (2). They ask what that knowledge is and what belongs to it, the god, the mantras,
-> the offering, the time and the place (3). It is that by which Shiva, who faces south, becomes directly evident (4).
-> Mantras follow, spelled out word by word, with verses that picture him (6 to 20): he holds a string of beads, a jar
-> of nectar and a book, or the vina, a stringed instrument, the moon is on his crest, and sages sit around him (9, 11,
-> 14, 16). One mantra asks for intelligence and wisdom (8), another for knowledge (13).
+> The Dakshinamurti Upanishad is about Dakshinamurti, Shiva who faces south, pictured as a teacher beneath a banyan
+> tree (1 to 34). Seers ask the long-lived sage Markandeya by what he lives long and what makes him glad (1), and he
+> answers: by the knowledge of the truth of Shiva (2). They ask what that knowledge is and what belongs to it: the
+> god, the mantras (sacred words), the firm abiding, the means, the equipment, the offering, the time and the place
+> (3). It is that by which Shiva, who faces south, becomes directly evident (4). Mantras follow, spelled out word by
+> word, with verses that picture him (6 to 20): he holds a string of beads, a jar of nectar and a book, or the vina, a
+> stringed instrument, the moon is on his crest, and sages sit around him (9, 11, 14, 16). One mantra asks for
+> intelligence and wisdom (8), another for knowledge (13).
 >
-> Then outward worship is turned inward. To abide in the thought "I am that" is the firm abiding (21); thought flowing
-> to that one in a single stream is the equipment (23); the movements of the limbs, offered up, are the food offering
-> (24); the time is the three abodes, which the text does not explain (25). Asked again (27), Markandeya speaks in
-> pictures: a lamp of knowing, with dispassion for oil and devotion for a wick (28), and the god who rises of himself
-> when delusion has lost its substance (29). The old story of Markandeya, the boy whom Shiva saved from Yama, the god
-> of death, is read as a picture: discernment is overtaken by delusion and brought back to life (30, 31). The first
-> part of the name, dakshina, is explained as insight (32). The text ends with the promise that whoever studies it is
-> freed from all sins (34). We do not promise that, nor that any knowledge makes a life long (2): a long life is no
-> sign of wisdom, an early death no sign of its lack, and study undoes no wrong.
+> Then those questions are answered one by one. To abide in the thought "I am that" for as long as life lasts is the
+> firm abiding (21); repeating the mantra without any difference from that one is the means (22); thought flowing to
+> that one in a single stream is the equipment (23); the movements of the limbs, offered up, are the offering (24);
+> the time is the three abodes (25), and the place is the spot at the end of the twelve (26). The text explains
+> neither of these two. Asked again (27), Markandeya speaks in pictures: a lamp of knowing, with dispassion for oil
+> and devotion for a wick (28), and the god who rises of himself when delusion has lost its substance (29). In another
+> picture the son of Mrikandu, called discernment, is overtaken by the son of the sun, who is delusion, and the god
+> brings him to life (30, 31). Insight is called dakshina, and so he is called the one who faces dakshina (32).
+> Virinchi, a name of the creator, is said to have gained the power to create by meditating on him (33). The text ends
+> with the promise that whoever studies it is freed from all sins (34). That is not true: study undoes no wrong. Nor
+> does any knowledge make a life long (2): a long life is no sign of wisdom, and an early death no sign of its lack.
 
 ## Numbering
 
@@ -333,7 +336,8 @@ wished for) are covered by rule 4.
 ## Not yet done
 
 - **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
+  second reader has yet checked the indexes.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

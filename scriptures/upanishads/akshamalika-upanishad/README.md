@@ -22,23 +22,27 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> This short text teaches how a string of prayer beads is made, blessed and used (1 to 16). Prajapati, the lord of
-> creatures, asks Guha, the son of Shiva, what kinds of string there are, how one is put together and what its fruit
-> is (1). Guha names ten kinds of bead, among them coral, pearl, sandalwood and rudraksha, and three threads, of gold,
-> silver and copper (2). Each part stands for something: the inner thread is Brahman, the highest reality, the face of
-> the bead is the goddess Sarasvati, and its hole is knowledge (3). The string is bathed, among other things with the
-> five products of the cow, scented, and worshiped with rice and flowers (4).
+> The Akshamalika Upanishad is a short text on how a string of prayer beads is made, blessed and used (1 to 16).
+> Prajapati, the lord of creatures, asks the blessed Guha what kinds of string there are, how one is put together,
+> what its letters are, which deity presides over it and what its fruit is (1). Guha names ten kinds of bead, among
+> them coral, pearl, sandalwood and rudraksha (a seed used for beads), and three threads, of gold, silver and copper
+> (2). Each part stands for something: the inner thread is Brahman, the highest reality, the face of the bead is the
+> goddess Sarasvati, and its hole is knowledge (3). The string is purified and bathed with the five products of the
+> cow, urine and dung among them, and with scented water, and is worshiped with rice and flowers (4). That is for the
+> string, never for a person to drink or put on the body.
 >
 > Then each letter of the alphabet is called into its own bead, fifty beads and a crest jewel (5). Many of these calls
 > name powers: to take away poison, fever and all diseases and to destroy death, but also to bring persons under
 > control, to cause hatred and to drive away (5). These are formulas of ritual magic, and they are not true as
-> promises: no letter, bead or mantra cures an illness or a poisoning, and none gives power over another person.
-> Homage goes to the gods of earth, of the space between and of heaven (6 to 8), to the mantras (9), to the gods
-> Brahma, Vishnu and Rudra (10), to the followers of Shiva, of Vishnu and of the goddess Shakti together (12) and to
-> the powers of Death (13). The string is touched a hundred and eight times (14) and praised as a goddess, the mother
-> of mantras (15). At the end the text says that one who studies it morning and evening becomes free of sin, and that
-> a mantra murmured with the string gives accomplishment at once (16). We do not promise that: no recitation undoes a
-> wrong or makes a wish come true.
+> promises: no letter, bead or mantra (sacred words) cures a fever, an illness or a poisoning or keeps death away, and
+> none gives power over another person. A poisoning needs a doctor at once. Homage goes to the gods of earth, of the
+> space between and of heaven (6 to 8), to the mantras and the knowledges (9), to the gods Brahma, Vishnu and Rudra, a
+> name of Shiva (10), to the principles of Samkhya, a school of thought (11), to the followers of Shiva, of Vishnu and
+> of the goddess Shakti together (12) and to the powers of Death (13). The string is touched a hundred and eight times
+> (14) and praised as a goddess, the mother of mantras, who brings all under control, brings everything to a
+> standstill and drives away (15). At the end the text says that one who studies it morning and evening becomes free
+> of sin, and that a mantra murmured with the string gives accomplishment at once (16). None of that is true as a
+> promise: no recitation undoes a wrong, makes a wish come true or gives power over anyone.
 
 ## Numbering
 
@@ -305,7 +309,8 @@ for a caution as well, and none was added. The cow products in 4 are covered by 
 ## Not yet done
 
 - **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
+  second reader has yet checked the indexes.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

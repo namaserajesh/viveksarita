@@ -23,24 +23,30 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> This text is a hymn to Ganapati, the god Ganesha, with his mantra, a picture of him for meditation and a list of
-> rewards (1 to 19). The speaker greets him (1) and calls him the sole maker, the sole upholder and the sole one who
-> takes away, all this, which is Brahman, the highest reality, and the self (2). The speaker says that the words are
-> right and true (3) and asks for protection on every side, for the one who speaks, the one who hears and the student
-> (4). Ganapati is made of speech, consciousness and bliss (5). The world is born from him and returns into him, and
-> he is Brahma, Vishnu, Rudra and the other gods (6). His seed syllable, a short sound that stands for him, is built
-> up letter by letter (7, 8), and a verse on the pattern of the Gayatri, the old prayer to the sun, asks him to urge
-> us forward (10). For meditation he is pictured one-tusked and four-handed, with noose and goad, freedom from fear
-> and the giving of boons, a mouse on his banner, clothed in red, compassionate to devotees (11 to 14).
+> The Ganapati Upanishad is a hymn to Ganapati, the god Ganesha, with his mantra (sacred words), a picture of him for
+> meditation and a list of rewards (1 to 19). The speaker greets him (1) and calls him the sole maker, the sole
+> upholder and the sole one who takes away, all this, which is Brahman, the highest reality, and the self (2). The
+> speaker says that the words are right and true (3) and asks for protection on every side, for the one who speaks,
+> the one who hears and the student (4). Ganapati is called made of speech, consciousness, bliss and Brahman (5). The
+> world, it says, is born from him, stands through him and returns into him, and he is Brahma, Vishnu, Rudra and other
+> gods (6). His seed syllable, a short sound that stands for him, is built up letter by letter (7, 8), its seer, its
+> meter and its deity are named (9), and a verse asks him to urge us forward (10). For meditation he is pictured
+> one-tusked and four-handed, with noose and goad, freedom from fear and the giving of boons, a mouse on his banner,
+> clothed in red, compassionate to devotees (11 to 14).
 >
-> The rest is about rewards. Study is said to bring happiness on every side, to let no obstacle hold one back and to
-> free one from the five great sins (16). The text is not to be given to one who is not a student, and whoever gives
-> it away out of delusion becomes more sinful (17). Rites with durva grass, parched grain or a thousand sweet balls
-> are said to bring wealth like that of Vaishravana, the god of riches, then fame, wisdom and whatever is wished for;
-> murmuring it while fasting is said to bring knowledge, and having eight Brahmins learn it, the luster of the sun
-> (18). One who knows this becomes a knower of all, it ends (19). None of this is promised by us: no recitation, fast
-> or offering brings wealth, success in studies or a cure, and none undoes a wrong. That the teaching goes to Brahmins
-> is the rule of its age, and birth shuts no one out of it here.
+> Homage to him as the destroyer of obstacles and the son of Shiva follows (15), and the rest is about rewards. Study
+> is said to bring happiness on every side, to let no obstacle hold one back, to free one from the five great sins and
+> the lesser ones, and to give dharma (right conduct), wealth, desire and liberation (16). The text is not to be given
+> to one who is not a student, and whoever gives it away out of delusion becomes more sinful (17). A thousand
+> repetitions are said to bring about whatever one desires. Worship with durva (a grass) is said to make one like
+> Vaishravana, the god of riches, with parched grain to bring fame and wisdom, and with a thousand sweet balls the
+> fruit wished for; murmuring it while fasting is said to bring knowledge, murmuring it at an eclipse of the sun, in a
+> great river or near an image to make the mantra succeed, and having eight Brahmins learn it to bring the luster of
+> the sun (18). One who knows this becomes a knower of all, it ends (19). None of this is true as a promise: no
+> recitation, fast or offering brings wealth, success in studies or a cure, and none undoes a wrong. A fast can harm
+> someone who is ill, looking at an eclipse can harm the eyes, and a great river is dangerous. That only a student may
+> be given the text (17) and that Brahmins learn it (18) are rules of its age, and neither birth nor standing shuts
+> anyone out of it here.
 
 ## Numbering
 
@@ -302,7 +308,8 @@ sentence that pictures him; they are in no index.
 ## Not yet done
 
 - **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
+  second reader has yet checked the indexes.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
