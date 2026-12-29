@@ -14,8 +14,7 @@ The *Maha Upanishad*: 549 passages in six adhyayas, 538 of verse and eleven of p
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-24, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-24 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
-not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text महोपनिषत्, "the great Upanishad", so the registry's Devanagari title is महोपनिषत्.
@@ -28,18 +27,23 @@ fifth adhyayas.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (draft, waiting for approval)
 
-> Narayana is alone at first, and from his meditation come persons, elements, Shiva and Brahma (1.2 to 1.9). Shuka,
-> certain but without rest, is sent to King Janaka, who tests him and teaches the marks of one liberated while living
-> (2.1 to 2.77). Nidagha tells Ribhu that nothing in the world lasts and asks to be awakened (3.1 to 3.57). Ribhu
-> names four gatekeepers of liberation: stillness, inquiry, contentment and the company of good people (4.2). The
-> world is made of mind (4.50), thought alone is the round of birth and death (4.66), and the mind is stilled by
-> giving up what one longs for and by having no intention (4.88 to 4.91). Seven steps of ignorance and seven stages of
-> knowledge follow (5.8 to 5.35), then the conquest and the washing of the mind (5.75 to 5.88), three egos (5.89 to
-> 5.96) and how consciousness becomes mind, living beings and Brahma, who fashions creatures (5.118 to 5.163). The
-> sixth adhyaya teaches evenness (6.1 to 6.4), four certainties (6.54 to 6.60) and life in the world without
-> attachment (6.63 to 6.71); for those of noble conduct the earth itself is family (6.72).
+> The Maha Upanishad is a long teaching that begins with Narayana alone and then gives Janaka's teaching to Shuka and Ribhu's teaching to Nidagha on the marks of one liberated while living and the stilling of the mind (1.2, 2.36, 3.1 to 3.3). Narayana is alone at first (1.2), and from his meditation come fourteen persons and the elements (1.4 and
+> 1.5), a three-eyed person with a trident in his hand (1.7), and four-faced Brahma in a golden egg (1.8).
+> Shuka, who reached what is true as soon as he was born (2.1) but did not come to trust within himself (2.13),
+> is sent by his father Vyasa to King Janaka (2.16 to 2.18), who tests him and teaches the marks of one
+> liberated while living (2.22 to 2.77). Nidagha comes home from bathing at the sacred fords and tells Ribhu
+> the inquiry that has appeared in his mind (3.1 to 3.3): nothing in the world lasts, and he asks how this pain
+> is stilled (3.4 to 3.57). Ribhu answers from the fourth adhyaya (chapter) on (4.1). He names four gatekeepers of liberation:
+> stillness, inquiry, contentment and the company of good people (4.2). The universe is made of mind (4.50),
+> thought alone is the round of birth and death (4.66), and the mind is stilled by giving up what one longs for
+> and by having no intention (4.88 to 4.91). Seven steps of ignorance and seven stages of knowledge follow
+> (5.1, 5.8 to 5.36), then the conquest and the washing of the mind (5.75 to 5.88), three egos (5.89 to 5.96)
+> and how consciousness, slightly ruffled, becomes mind, living beings and Brahma, who fashions scriptures
+> (5.118 to 5.163). The sixth adhyaya teaches evenness (6.1 to 6.4), four certainties (6.54 to 6.60) and life
+> in the world without attachment (6.63 to 6.71); for those of noble conduct the earth itself is family
+> (6.72). Nidagha's lament calls women flames of the fire of wrongdoing, fuel of the fires of hell, nets and bait for men (3.43 to 3.48), and speaks of the body with disgust (3.27 to 3.32). Its close promises that daily study purifies a Brahmin by fire, air and sun (6.83); studying a text does not purify a person in that way, and that promise is not true.
 
 ## Numbering
 
@@ -1403,8 +1407,278 @@ Places marked as uncertain:
 - 6.75: यत्नोपविहरार्थम् is an odd form, explained from the commentary; मनोनाशवशानुगम् is translated as printed,
   against the different sense of Yoga Vasistha 5.21.15.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Maha is a teaching on the
+   self and liberation, and it rests on the Upanishads' own belief about rebirth and worlds after death; in a
+   mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open the adhyaya file, copy
+   the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the
+   row gives, unless the row says otherwise.
+2. Format: `Maha 6.72: "उदारचरितानां तु वसुधैव कुटुम्बकम्" (for those of noble conduct the earth itself is family).`
+3. Hard lines apply: a line supports the point and never labels a person. Much of this text is in the
+   do-not-use list below, among it Nidagha's lament on the body, old age and women (3.27 to 3.48), the passages
+   that call other schools error (4.74) or scorn another god (6.20), and the many lines on cutting or slaying
+   the mind (4.91 to 4.94, 6.27, 6.33), which are never about harming oneself or another. The verses on women
+   in 3.39 to 3.48 and 6.23 speak in the terms of their age and are never guidance about any woman.
+4. Never hand a passage on death, grief or liberation without the body to someone who is grieving, ill or in
+   crisis as if their pain did not matter, and never use "I am Brahman" (2.11, 4.72) or "I alone am
+   everything" (6.60) to rank one person's knowing or worship over another's.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| The best giving up is the giving up of latent impressions without remainder | **2.39** | अशेषेण परित्यागो वासनाया य उत्तमः | The best giving up, the giving up of latent impressions without remainder, is called liberation by the good. That alone is the stainless way. Quote the first line only; the second calls it liberation and the stainless way. Janaka says it to Shuka, and it is never a reason to drop a duty to others. |
+| They shine through friendliness and the other good qualities, even and gentle | **4.19** | आकृत्यैव विराजन्ते मैत्र्यादिगुणवृत्तिभिः | They shine by their very form, through the movements of friendliness and the other good qualities: even, of one taste, gentle, always good in their ways. Quote the first line only; the second calls them even, of one taste, gentle and always good in their ways. |
+| Like the ocean they keep their bounds, and their hearts are clear | **4.20** | अब्धिवद्धृतमर्यादा भवन्ति विशदाशयाः | Like the ocean they keep their bounds, and their hearts are clear. The great, like the sun, never leave their set course. Quote the first line only; the second says that the great, like the sun, never leave their set course. |
+| As the moment, the scripture, the place and ease allow, inquire until there is rest in the self | **4.39** | यथाक्षणं यथाशास्त्रं यथादेशं यथासुखम् | As the moment, the scripture, the place and ease allow, with the company of the good as far as it can be had, the wise person should inquire into this course of the path to liberation until there is rest in the self. Quote the first line only; the verse adds the company of the good as far as it can be had, and inquiry until there is rest in the self. |
+| Thought alone is the round of birth and death; freed of afflictions, it is called the end of worldly existence | **4.66** | चित्तमेव हि संसारो रागादिक्लेशदूषितम् | For thought alone is the round of birth and death, spoiled by passion and the other afflictions. That same (thought), freed of them, is called the end of worldly existence. Quote the first line only; the second says that the same thought, freed of passion and the other afflictions, is called the end of worldly existence. Never quote it to someone ill or suffering as if their suffering were only their thinking. |
+| Steadiness, friendliness, contentment, gentleness and kind speech stay with the wise | **6.30** | धृतिर्मैत्री मनस्तुष्टिर्मृदुता मृदुभाषता | steadiness, friendliness, contentment of mind, gentleness and kind speech stay with the wise person who is free of grasping and rejecting and of latent impression. Quote the first line only; the second says they stay with the wise person who is free of grasping and rejecting and of latent impression. |
+| For those of noble conduct the earth itself is family | **6.72** | उदारचरितानां तु वसुधैव कुटुम्बकम् | But for those of noble conduct the earth itself is family. Freed from dwelling on worldly existence, without old age and death, Quote the first line only; the second speaks of one freed from dwelling on worldly existence, without old age and death, and that stays out of the quote. |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Alone, he would find no delight | **1.3** | स एकाकी न रमेत | Alone, he would find no delight. Quote the whole short passage, for oneself; it is said of Narayana, alone at first in 1.2. |
+| How did this great show arise, and how is it stilled? | **2.15** | संसाराडम्बरमिदं कथमभ्युत्थितं मुने | Sage, how did this great show of the round of birth and death arise? And how is it stilled? How large is it, whose is it, and when (does it end)? Tell me. Quote the first line only, for oneself; Shuka asks it of his father Vyasa, and the second line asks how large it is, whose it is, and when it ends. |
+| Restlessness is the mind's property, as heat is fire's property | **4.98** | चञ्चलत्वं मनोधर्मो वह्नेर्धर्मो यथोष्णता | For nowhere is a mind seen without restlessness. Restlessness is the mind's property, as heat is fire's property. Quote the second line only, for oneself; the first says that nowhere is a mind seen without restlessness. Never quote it to someone with anxiety as a reproach. |
+| Only the mind is able to hold the mind firmly in check | **4.104** | मन एव समर्थं हि मनसो दृढनिग्रहे | For only the mind is able to hold the mind firmly in check. Who that is not a king would be able for the work of holding a king in check? Quote the first line only, for oneself; the second asks who that is not a king would be able for the work of holding a king in check. Never quote it to press anyone to master distressing thoughts by force. |
+| At work with neither wish nor unwillingness, knowing stays unstained, like a lotus leaf | **5.173** | यस्य नेच्छा तथाऽनिच्छा ज्ञस्य कर्मणि तिष्ठतः | The wise person who stays at work with neither wish nor unwillingness keeps a knowing that nothing stains, as water leaves a lotus leaf untouched. Quote the first line only, for oneself; the second compares the wise person's knowing to a lotus leaf that water leaves untouched. |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its
+block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of
+guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
+above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
+"Not yet done", each tested against its passage. No lead was dropped. Three leads were reworded to what their
+passage says: 2.11 no longer adds "after long inquiry", which that verse does not say; 3.7 now names houses
+with wives who have borne children, as the verse does; and 4.41 no longer adds "rest in the fourth", which
+that verse does not say.
+
+| Passages | Why |
+|---|---|
+| 2.11 | Never quote to someone in mania or psychosis, or who believes they are God: "I am Brahman alone" is Shuka's settled certainty, beyond the reach of words. Never guidance |
+| 2.17 | Never quote to a young person at odds with a parent or a teacher: it could be used to excuse contempt for them. Never guidance |
+| 2.22 | Never quote to excuse a teacher, a parent or an employer who humbles or ignores someone "to test them": the disregard here is one king's trial of one sage. Never guidance |
+| 2.25 | Never quote to a woman, or to anyone who has been treated as an object, as a picture of what women are: women are listed here with foods and enjoyments as part of a king's test. Never guidance |
+| 2.38 | Never quote to someone to whom the world already feels unreal: it says that the seen is not. Never guidance |
+| 2.40 | Never quote to someone who is expecting a child, has just had one or has lost one: it calls birth a harm, and means only being born again. Never guidance |
+| 2.42 | Never quote to someone whom depression has left without pleasure in anything: it speaks of freedom, and their loss of pleasure is an illness that needs care. Never guidance |
+| 2.43 | Never quote to someone in fresh grief or pain: it would sound like a reproach for feeling it. Never guidance |
+| 2.46 | Never quote to someone living with depression, numbness or exhaustion, or to the family of someone who has lost awareness: "as if in deep sleep" is an image of a liberated person's evenness. Never guidance |
+| 2.47 | Never quote to someone hurt by the coldness of a parent, a partner or a child: "fondness gone" would seem to praise it. Never guidance |
+| 2.49 | Never quote to someone looking for an excuse to do harm, or to someone who has been wronged: it could be used to say that right and wrong do not matter. Never guidance |
+| 2.51 | Never quote to someone hurt by the coldness of a parent, a partner or a child: "fondness is gone" would seem to praise it. Never guidance |
+| 2.52 | Never quote to someone looking for an excuse to do harm: the giving up of right and wrong is within, and only in one who is liberated. Never guidance |
+| 2.54 | Never quote to someone who goes hungry, is given bad food or suffers from an eating disorder: it would make light of what they bear. Never guidance |
+| 2.55 | Never quote to someone who is old and failing, dying, bereaved, poor or struck by misfortune: it calls these pleasing, and only for one who is liberated. Never guidance |
+| 2.56 | Never quote to someone bereaved or thinking of ending their life, or to someone looking for an excuse to do harm: it speaks of giving up death and birth, right and wrong, in thought alone. Never guidance |
+| 2.57 | Never quote to someone in grief: it would sound like a reproach for grieving. Never guidance |
+| 2.59 | Never quote to someone bereaved or to new parents: it asks for the same mind at a birth and at a death. Never guidance |
+| 2.63 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the body as entry into liberation, and only for one already liberated while living. Never guidance |
+| 2.64 | Never quote to someone who feels that they do not exist, or who is dying, bereaved or thinking of ending their life: "not I, and not another" is said of one liberated without the body. Never guidance |
+| 2.70 | Never quote to someone held captive, abused or ill: "bound by one's own intention" would put the blame on them. Never guidance |
+| 2.71 | Never quote to someone whom depression has left without delight in anything: it praises the lack of delight in all that is seen, and theirs may be an illness that needs care. Never guidance |
+| 2.76 | Never quote to someone thinking of ending their life, or to someone bereaved: the lamp that goes out without oil is an image of a sage's stilling, and could be heard as praise of dying. No one stays in samadhi for thousands of years; that claim is not true. Never guidance |
+| 2.77 | Never quote to someone thinking of ending their life, or to someone bereaved: the drop lost in the ocean is an image of a sage's oneness, and could be heard as praise of dying. Never guidance |
+| 3.4 | Never quote to anyone who is bereaved, dying, or expecting or mourning a child: it says that all are born only to die. Never guidance |
+| 3.6 | Never quote to anyone who is depressed: the loss of delight in everything is told here as the start of a search, and it may be an illness that needs care. Never guidance |
+| 3.7 | Never quote to a mother, a new parent, a wife, or anyone hoping for a child: it likens houses with wives who have borne children to houses of fierce misfortunes. Never guidance |
+| 3.9 | Never quote to anyone who is dying or seriously ill, or to someone newly bereaved: it says that life leaves without warning. Never guidance |
+| 3.10 | Never quote to someone tired of life or thinking of ending it: it calls the span of life a cause of weariness. Never guidance |
+| 3.11 | Never quote to anyone who is seriously ill or newly bereaved: it says that no trust can be placed in living on. Never guidance |
+| 3.12 | Never quote to anyone who feels their life is worthless, or about someone ill or disabled: it gives the name of life only to a life that reaches the goal. Never guidance |
+| 3.13 | Never quote to or about anyone with dementia, a brain injury or an intellectual disability, or to their family: it measures life by the power to reflect. Never guidance |
+| 3.14 | Never quote to an old person, or to anyone as a verdict on their life: it calls everyone who is not freed from rebirth an old donkey. Never guidance |
+| 3.15 | Never quote to anyone in despair or in constant pain: it calls the mind and the body a burden. Never guidance |
+| 3.16 | Never quote to anyone suffering from anxiety or depression: it lays every torment of the mind to ego, and it could be heard as blame. Never guidance |
+| 3.21 | Never quote to anyone living with a mental illness: the cure meant here is a spiritual practice, and it takes the place of no treatment. Never guidance |
+| 3.26 | Never quote to anyone who is ill or has an anxiety disorder: the sickness and the mantra are figures of speech, and it cures no illness. Never guidance |
+| 3.27 | Never quote to anyone who is ashamed of their body, or who is ill, disabled or struggling with eating: it calls the body low and pitiable. Never guidance |
+| 3.28 | Never quote to anyone who is ill, who neglects or harms their body, or who has thoughts of suicide: it says it does not matter what becomes of the body. Never guidance |
+| 3.29 | Never quote to anyone who is ashamed of or hates their body, or who has thoughts of suicide: it says the body is not dear. Never guidance |
+| 3.30 | Never quote to anyone who is ashamed of their looks or hates their body: it describes the face as frightful. Never guidance |
+| 3.31 | Never quote to anyone who is ill, disfigured, grieving a death or ashamed of their body: it denies the body all loveliness. Never guidance |
+| 3.32 | Never quote to anyone who is seriously ill or newly bereaved: it says that the body cannot be trusted to last. Never guidance |
+| 3.33 | Never quote to a child, or to anyone who was beaten or abused in childhood: it speaks of fear of parents and teachers as simply how childhood is. Never guidance |
+| 3.34 | Never quote to anyone who has suffered sexual violence, and never as an excuse for it: it speaks of being overpowered by force, and it says that lust leaves one helpless. Never guidance |
+| 3.35 | Never quote to an old person, or to anyone with a tremor, dementia or a mental illness, or to their family: it describes them being laughed at at home. Never guidance |
+| 3.36 | Never quote to an old person: it describes old age as wretched and full of fault. Never guidance |
+| 3.37 | Never quote to anyone who is newly bereaved, or at a happy event: it says that time destroys every happiness. Never guidance |
+| 3.38 | Never quote to anyone who is newly bereaved: it pictures death as a greed that swallows everything. Never guidance |
+| 3.39 | Never quote to or about any woman or girl, or to anyone ashamed of their body: it speaks of a woman as a puppet of flesh with nothing beautiful in her. Never guidance |
+| 3.40 | Never quote to or about any woman or girl, or to anyone with an eye injury or ashamed of their looks: it takes a face apart to deny its beauty. Never guidance |
+| 3.41 | Never quote to or about any woman or girl: it runs on into 3.42, which speaks of a woman's dead body. Never guidance |
+| 3.42 | Never quote to or about any woman or girl, or to anyone bereaved or with an illness of the breast: it describes a woman's corpse eaten by dogs. Never guidance |
+| 3.43 | Never quote to or about any woman or girl, least of all to one who has been harmed by a man: it lays a man's ruin on women. Never guidance |
+| 3.44 | Never quote to or about any woman or girl: it calls women fuel for the fires of hell. Never guidance |
+| 3.45 | Never quote to or about any woman or girl: it calls women nets set to trap men. The word for the hunter, किरात, is also the name of a forest people, so never use it to slight them. Never guidance |
+| 3.46 | Never quote to or about any woman or girl: it calls a woman bait on a hook. Never guidance |
+| 3.47 | Never quote to or about any woman or girl, or in a quarrel or a separation: it calls a woman a casket of faults and a chain. Never guidance |
+| 3.48 | Never quote to a married person, to a wife whose husband has left or may leave, or to any woman: it praises giving up a wife as the way to happiness. Never guidance |
+| 3.50 | Never quote to anyone who is newly bereaved: it says that everything, however lasting it seems, perishes. Never guidance |
+| 3.51 | Never quote to a devotee of Vishnu, Shiva or Brahma as a slight on their god: it is a seeker's lament that every form passes. Never guidance |
+| 3.52 | Never quote to a devotee as a slight on their god, or to anyone newly bereaved: it says that gods and creatures alike run to destruction. Never guidance |
+| 3.53 | Never quote to anyone who has lost a child or is newly bereaved: it speaks of birth and death as a moment. Never guidance |
+| 3.54 | Never quote to anyone with thoughts of suicide or self-harm, or to their family: it makes light of poison. Never guidance |
+| 3.55 | Never quote to anyone with thoughts of suicide or self-harm, or to their family: it speaks of poison as the smaller harm because it takes only one life. Never guidance |
+| 3.57 | Never quote to someone who has withdrawn from speech or company in depression: it pictures sitting silent and still as a painted figure. Never guidance |
+| 4.8 | Never quote to anyone who is deaf, blind or unable to speak: it uses them as an image of withdrawal from the world. Never guidance |
+| 4.18 | Never quote to anyone in grief or depression as a reproach: it praises those who do not droop in misfortune. Never guidance |
+| 4.22 | Never quote to shut anyone out because of birth, caste or people: अनार्य here means ignoble conduct. Never quote it to anyone frightened of dying. Never guidance |
+| 4.23 | Never quote to anyone who is ashamed of or hates their body: it says the body is not beautiful. Never guidance |
+| 4.25 | Never quote to someone in mania or psychosis, or who believes they are God: "I am Brahman" is the knowledge of a sage reached by teacher, scripture and experience. Never guidance |
+| 4.25.1 | Never quote to anyone with thoughts of suicide or self-harm, to anyone who has suffered torture, burns or violence, to anyone in pain, or to anyone who is deaf or unable to speak: it speaks of wounds, burning and beheading as things to be borne like pleasures. It is a picture of dispassion, and no one is told to do these things. Never guidance |
+| 4.27 | Never quote to anyone who feels that the world or they themselves are not real: it could deepen the distress of that state. Never guidance |
+| 4.28 | Never quote to anyone who is lonely or in need of help as a reason to do without friends and family: it speaks only of reaching the highest place. Never guidance |
+| 4.29 | Never quote to anyone in grief or depression as a reproach: it could be heard as saying that thoughts at peace would not suffer. Never guidance |
+| 4.30 | Never quote to anyone whose mother harmed or left them: it takes trust in a mother for granted. Never guidance |
+| 4.32 | Never quote to anyone in grief or depression as a reproach: it could be heard as saying that one should feel nothing. Never guidance |
+| 4.33 | Never quote to anyone who is newly bereaved, or to a soldier or anyone shaken by war: it could be heard as saying that one should stay unmoved by death and battle. Never guidance |
+| 4.38 | Never quote to a woman to tell her to stay at home or to be content with her lot: the wife in the inner rooms is only an image for the intellect. Never guidance |
+| 4.41 | Never quote to anyone as a reason to neglect duties or to excuse a wrong done: it speaks only of a person who stays just as they are, like the ocean without Mandara. Never guidance |
+| 4.44 | Never quote to anyone frightened by thoughts of the end of the world, or newly bereaved: it says that all that is seen perishes. Never guidance |
+| 4.65 | Never quote to someone who feels that the world is unreal: it says that the world is made of error. Never guidance |
+| 4.67 | Never quote to someone who is ill, in pain or disabled, or who has an eating disorder: it says that the body is a body because the mind dwells on it. Never guidance |
+| 4.72 | Never quote to someone in mania or psychosis, or who believes they are God: it opens with "I am Brahman". Never guidance |
+| 4.74 | Never quote to a follower of ritual, yoga, Samkhya or another school as a verdict on their path, because it calls all of them error. Never guidance |
+| 4.76 | Never quote to someone in mania or psychosis, or who believes they are God: it says that the one who understands is Shiva, Hari and Brahma. Never guidance |
+| 4.77 | Never quote to someone being pressed to submit to a teacher or guru, because it can be turned into a claim that nothing is possible without that teacher's favor. Never guidance |
+| 4.78 | Never quote as a reason to drop one's duties, or to someone trying to force the raising of "the power": it describes a yogi in whom this has already come about. Never guidance |
+| 4.79 | Never quote to someone living with anxiety: it could be heard as saying that their fear is their own fault. Never guidance |
+| 4.80 | Never quote to a person who is blind or losing their sight, because it uses blindness as its picture of ignorance. Never guidance |
+| 4.81 | Never quote to someone who is dying, gravely ill or bereaved as a promise that death will not come: "deathless" is said of one who knows Brahman. Never guidance |
+| 4.85 | Never quote to someone in mania or psychosis, or who believes they are God: it says that the knower of Brahman is Shiva himself. Never guidance |
+| 4.88 | Never quote to someone living with a mental illness, or in place of medical care, because it speaks of a disease of the mind and offers giving things up as the cure. Never guidance |
+| 4.89 | Never quote to someone struggling with addiction, loss or low self-worth, because it heaps shame on a person who finds giving up hard. Never guidance |
+| 4.91 | Never quote to someone who may harm themselves or who lives with a mental illness: it speaks of cutting the mind. Never guidance |
+| 4.93 | Never quote to someone who is thinking of harming themselves or is in mental distress, because it tells the hearer to slay the mind. Never guidance |
+| 4.94 | Never quote to someone who may harm themselves or who lives with a mental illness: it speaks of cutting the mind. Never guidance |
+| 4.96 | Never quote to someone who has lived through a storm, a flood or a fire, or who lives with dementia: it says that for one "without mind" there is no harm in them. Never guidance |
+| 4.106 | Never quote to someone who needs help, with an illness, an addiction or thoughts of suicide: "It is not brought across by anyone else" could be heard as saying that no one can help them. Never guidance |
+| 4.108 | Never quote to someone thinking of ending their life: "having given up existence" is said of latent impressions, never of living. Never guidance |
+| 4.109 | Never quote to someone living with a mental illness or dementia, to their family, or to someone thinking of ending their life: "the perishing of the mind" is the letting go of reliance. Never guidance |
+| 4.110 | Never quote to or about someone with dementia, a brain injury or an intellectual disability: it speaks of "those whose knowing is lost". Never guidance |
+| 4.118 | Never quote to someone who is grieving or dying, or who has lost a child, because it says that nothing is born and nothing dies. Never guidance |
+| 4.123 | Never quote to someone who is ill, in pain or disabled, or who has an eating disorder, because it can sound as if their suffering were only a way of thinking. Never guidance |
+| 4.124 | Never quote to someone who is ill or in pain, or who feels cut off from their own body, because it denies the pain and the body. Never guidance |
+| 4.125 | Never quote to someone who is ill, dying or in distress about their body, because it sets the body aside as not oneself. Never guidance |
+| 4.127 | Never quote to a parent who has lost a child or fears for one, because it calls the words my son a conjurer's show. Never guidance |
+| 4.128 | Never quote to someone who is weeping or grieving, because it rebukes the tears as ignorance. Never guidance |
+| 4.129 | Never quote to someone who is ill, disabled, ashamed of their body or living with an eating disorder, because it calls the body dull and unclean. Never guidance |
+| 5.3 | Never quote to excuse the anger or desire of a teacher or holy person, or to someone harmed by one: it speaks of those who never move from their own nature, and gives no one leave to do harm. Never guidance |
+| 5.6 | Never quote to someone who cannot sleep, or to the family of someone unconscious: the state meant is one without dullness (5.7). Never guidance |
+| 5.35 | Never quote to someone who is thinking of ending their life, because it speaks of a liberation without the body as something higher. Never guidance |
+| 5.37 | Never quote to someone in fresh grief or pain: it describes those liberated while living, and would sound like a reproach. Never guidance |
+| 5.39 | Never quote to anyone because of their birth, caste, community or country, because it names people called mlecchas together with animals. Never quote to or about someone with an intellectual disability, or to their family: it keeps the stages for those who have intellect. Never guidance |
+| 5.40 | Never quote to someone who is dying or thinking of ending their life, because it treats having a body or none as the same. Never guidance |
+| 5.44 | Never quote to someone who feels unreal or cut off from themselves or from others: it speaks of a place reached through stages of practice. Never guidance |
+| 5.50 | Never quote to someone who cannot sleep, or to the family of someone unconscious: the state meant is one without dullness. Never guidance |
+| 5.51 | Never quote to someone living with depression, numbness or dementia, or to their family: the state without mind is a wakeful stillness, and the verse itself shuts out dullness. Never guidance |
+| 5.52 | Never quote to someone who feels that the world is unreal, or that life is empty: "empty" is said of what the mind adds, and the next verse turns to what shines when it is gone. Never guidance |
+| 5.53 | Never quote to someone living with dementia, or to their family: what melts away is intention and delusion, and what is left shines. Never guidance |
+| 5.54 | Never quote to someone who feels that the world or their own life is unreal, or who sees or hears what others do not. Never guidance |
+| 5.58 | Never quote to someone who feels that the world is unreal: "has not arisen" is said of the world as a thing apart from Brahman. Never guidance |
+| 5.60 | Never quote to someone living with depression, dementia or another illness of the mind, or to their family: the state of no thought is a clearness reached by inquiry, never a loss. Never guidance |
+| 5.61 | Never quote to someone living with dementia or another illness of the mind, or to their family: "without mind" names a peace reached by inquiry. Never guidance |
+| 5.64 | Never quote to someone who has lost the taste for life, for food or for company: the loss of savor here is a ripe freedom, never low spirits. Never guidance |
+| 5.69 | Never quote to someone in mania or psychosis, who believes they are God, or who feels that they do not exist: it is the insight of one long practiced in inquiry. Never guidance |
+| 5.71 | Never quote to someone who has been robbed, cheated or abused, or who is being pressed to stay close to a person who harms them: the thief is only a comparison for enjoyment. Never guidance |
+| 5.74 | Never quote to someone who has been held captive or in prison, or who goes hungry: the king is only a comparison for the mind. Never guidance |
+| 5.75 | Never quote to someone who hurts themselves, has an eating disorder or is tormented by their own thoughts: it is a picture of effort, never an instruction to strain or punish the body. Never guidance |
+| 5.76 | Never quote to someone who lives in fear of hell, or who is struggling with an addiction or with shame about the body: the hell and the elephants are pictures of a mind that is not mastered. Never guidance |
+| 5.78 | Never quote to someone frightened of spirits, or living with hallucinations or intrusive thoughts: the vetalas are only a comparison. Never guidance |
+| 5.80 | Never quote to a woman, or about one, as a picture of her role: the fond woman, the father and the friend are comparisons for the mind. Never guidance |
+| 5.81 | Never quote to someone thinking of ending their life, or to someone who has lost a parent: what gives itself up is the mind at the end of its work, never a person. Never guidance |
+| 5.83 | Never quote to someone who feels dirty or spoiled, who washes compulsively, or who has been called impure for their birth: the mud is on the mind, and the verse says it washes off. Never guidance |
+| 5.84 | Never quote to someone who hurts themselves or is at war with their body: what is cut down is the pull of the senses, never the body. Never guidance |
+| 5.85 | Never quote to someone who is grieving or caring for another person, or as a reason to stop caring for people: the reliance meant is the grasping at things. Never guidance |
+| 5.88 | Never quote to someone who has failed or fallen ill in spite of real effort: it encourages a seeker and does not say that those who fail did not try. Never guidance |
+| 5.89 | Never quote to someone in mania or psychosis, or who believes they are God: it is one of the two egos that 5.95 accepts on the way and 5.96 then gives up. Never guidance |
+| 5.90 | Never quote to someone who feels cut off from the world or from other people: "apart from everything" is said of the self that is free of the body. Never guidance |
+| 5.92 | Never quote to someone ashamed of their body, disabled or ill: what is called worthless is the view that one is only the body, never the body or the person. Never guidance |
+| 5.93 | Never quote to someone who feels worthless, or about a person's rank or fall in life: what is called evil is the view of 5.92, never a person. Never guidance |
+| 5.97 | Never quote to someone thinking of ending their life, or living with depression, dementia or another illness of the mind, or to their family: the perishing of the mind is a stillness reached by practice, never an ending of oneself. Never guidance |
+| 5.105 | Never quote to someone who fears hell, who has been taught such a saying, or who has taught or repeated it in good faith: it is a warning to teachers to wait until a student is ready. Never use it to brand a person, for their birth, gender or schooling, as unfit to be taught. Never guidance |
+| 5.108 | Never quote to someone who feels that the world is unreal, or to brush aside a real loss or injury: it speaks from the side of the highest reality. Never guidance |
+| 5.110 | Never quote to someone who has been attacked or is angry, as a reason to answer violence with violence: the weapon is a comparison for a teaching that removes ignorance. Never guidance |
+| 5.111 | Never quote to someone thinking of ending their life, of taking poison or of revenge, and never as advice about poison: these are comparisons for ignorance removed by teaching. Never guidance |
+| 5.115 | Never quote to someone who may harm themselves or another person: "How do I kill this?" is said of ignorance alone. Never guidance |
+| 5.116 | Never quote to someone who is ill, or to their family, as if their illness came from ignorance or could be thought away: the sickness here is ignorance itself. Never guidance |
+| 5.117 | Never quote to someone who is pregnant, has just given birth or has lost a child: the pains of birth are those of being born again and again. Never guidance |
+| 5.127 | Never quote to someone in despair, or about a person's caste, rank or fall in life: the lowness is that of consciousness bound to a body, and it is said of every living being. Never guidance |
+| 5.128 | Never quote to someone who is abused, held captive or struggling with an addiction, as if they had chosen it: "by its own wish" is said of thought, never of a person's suffering. Never guidance |
+| 5.133 | Never quote to someone who needs hope, in illness, danger or grief: the hope meant is the craving for things. Never guidance |
+| 5.134 | Never quote to someone living with anxiety, or to someone in grief, as a reproach: it describes any mind that needs lifting, and the next words lift it. Never guidance |
+| 5.139 | Never quote to anyone, or about anyone, to suggest that birth or caste ranks people: the list sets gods, people, plants and mountains side by side as states of consciousness. Never guidance |
+| 5.140 | Never quote to someone who is grieving, as a guess at what a dead person has become. Never guidance |
+| 5.143 | Never quote to someone who is grieving, dying or seriously ill, or in fear for their life: it pictures death as a hand that strikes without rest. Never guidance |
+| 5.165 | Never quote to someone who has lost a loved one, or to a parent of a newborn: it says that nothing is born and nothing dies. Never guidance |
+| 5.166 | Never quote to someone who feels that the world is unreal, because it can deepen the fear. Never guidance |
+| 5.167 | Never quote to a parent, least of all one who has lost a child or longs for one: it calls a son a portion of ignorance and leaves no room for joy or sorrow. Never guidance |
+| 5.168 | Never quote to someone newly married, expecting a child or glad of a growing family: it says that pain fits there, not delight. Never guidance |
+| 5.170 | Never quote to someone in fresh grief or after a great loss: it asks them to let what is lost go without a backward look. Never guidance |
+| 5.174 | Never quote to someone whom depression has left without pleasure in anything: it makes the loss of taste for things a sign of having crossed over. Never guidance |
+| 5.184 | Never quote to someone living with intrusive thoughts, a mental illness or a sense that the world is unreal: "what is hard in just this?" would sound like a reproach. Never guidance |
+| 5.186 | Never quote to someone who has been called impure for their birth, caste or body: it speaks of an inborn stain, which here is intention and the like in every living being. Never guidance |
+| 6.2 | Never quote to someone looking for an excuse to do harm or to deny what they did: "I am no doer" is a thought for one's own meditation, and it frees no one from answering for their acts. Never guidance |
+| 6.11 | Never quote to someone in mania or psychosis, or who believes they are God: "There is nothing in which I am not" is a meditation on the self of all. Never guidance |
+| 6.13 | Never quote to someone in grief, or to someone old or ill: it says that grief and old age do not exist. Never guidance |
+| 6.14 | Never quote to someone who is ill: the fever here is the mind's, and it could sound like blame. Never guidance |
+| 6.15 | Never quote to someone who is dying or in danger: it speaks of a person's last birth. Never guidance |
+| 6.20 | Never quote to someone about the god they worship or the faith they hold: it can sound like scorn. Never guidance |
+| 6.21 | Never quote to someone who hurts themselves or is at war with their body: the enemies to be struck down are the senses' pull, never the body. Never guidance |
+| 6.22 | Never quote to someone who is ill, or ashamed of their body: it calls the body an error and all that is seen impure. Never guidance |
+| 6.23 | Never quote to a woman, or to anyone about a wife or a partner: it speaks of women as what strikes a man down. Never quote to someone old who looks back with regret. Never guidance |
+| 6.24 | Never quote to someone who is depressed or without hope: it sees pain standing over every happiness. Never guidance |
+| 6.25 | Never quote to someone near death or in mourning, or to someone who feels worthless: it says that people like the speaker do not count. Never guidance |
+| 6.26 | Never quote to someone who is depressed or in pain: it asks how happiness could be reached at all. Never guidance |
+| 6.27 | Never quote to someone who may harm themselves or who lives with a mental illness: it speaks of striking down the mind. Never guidance |
+| 6.29 | Never quote to someone without hope: "freedom from hope" is freedom from expecting things. Never guidance |
+| 6.31 | Never quote to someone of a forest or tribal community as if it described them: the Sanskrit takes a woman of the Shabara people as its image for thirst. Never guidance |
+| 6.33 | Never quote to someone who may harm themselves or who lives with a mental illness: it speaks of cutting down the mind. Never guidance |
+| 6.34 | Never quote to someone to whom the world already feels unreal: it asks them to be certain that it is. Never guidance |
+| 6.36 | Never quote to someone who has lost the sense of who they are: it asks for the thought "Not I". Never guidance |
+| 6.39 | Never quote to someone struggling with an addiction, or in need of help: "by no one" sounds like a verdict that no help exists. Never guidance |
+| 6.44 | Never quote to someone who is dying or who may harm themselves: it praises leaving the body. Never guidance |
+| 6.46 | Never quote to someone as a claim about caste: the best of Brahmins here is whoever is liberated. Never guidance |
+| 6.49 | Never quote to someone living with depression, numbness or dissociation: it praises moving about "as if in deep sleep". Never guidance |
+| 6.55 | Never quote to someone mourning a parent: it counts the thought of being one's parents' child as bondage. Never guidance |
+| 6.57 | Never quote to someone in mania or psychosis, or who believes they are God: "I am indeed everything" is a certainty taught to a student. Never guidance |
+| 6.58 | Never quote to someone who feels that they or the world are not real: it says that they are the void. Never guidance |
+| 6.60 | Never quote to someone who is depressed, as if the right view would have kept them from despair. Never quote to someone in mania or psychosis, or who believes they are God: "I alone am everything" is a certainty taught to a student. Never guidance |
+| 6.67 | Never quote to someone without hope: "every hope given up" is freedom from expecting things. Never guidance |
+| 6.68 | Never quote to someone looking for an excuse to do harm or to deny what they did, or as praise of pretense. Never guidance |
+| 6.71 | Never quote to someone keeping away from a relative who harms them, or mourning one: it calls telling kin from others the thinking of small minds. Never guidance |
+| 6.75 | Never quote to someone who may harm themselves or who lives with a mental illness: it speaks of the perishing of the mind. Never guidance |
+| 6.76 | Never quote to someone who is ill or holding on to hope: it says that hope leaves the mind empty. Never guidance |
+| 6.77 | Never quote to someone worn down by daily work: it asks why they are not ashamed of doing the same things each day. Never guidance |
+| 6.78 | Never quote to someone in mania or psychosis, or who believes they are God: "the self of all" is said of consciousness, not of one person above others. Never guidance |
+| 6.79 | Never quote to someone in mania or psychosis, or who believes they are God: "I am consciousness" is said here of every creature alike. Never guidance |
+| 6.81 | Never quote to someone in mania or psychosis, or who believes they are God: it speaks of awareness itself, "the great". Never guidance |
+| 6.83 | Never quote to someone who was kept from study by caste or gender, as if the text were closed to them, and never as a promised reward: it speaks of a Brahmin, and of fruits won by murmuring. Daily study does not purify a person by fire, air or sun and does not make the unlearned learned; that promise is not true. Never guidance |
+
+The rest of the text (349 passages) carries no caution line. That is not a finding that every one of them is
+fit for a group: Index A above is the group list, and a passage in no index stays out of groups until it is
+chosen for one.
+
+**MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above:
+2.39, giving up latent impressions without remainder, for what liberation is here; 4.39, inquiry as the moment and place
+allow, for practice fitted to a life; 6.72, the earth itself is family, for noble conduct toward all.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (7 passages), Index B (5), the do-not-use list,
+  MAP candidates in this README with no MAP row added, and a caution line in the block of 200 passages, with
+  their rows in `docs/caution-labels.tsv`. No caution lead was dropped; the leads for 2.11, 3.7 and 4.41 were reworded to their verses (see
+  the do-not-use list). The draft introduction was
+  reviewed sentence by sentence against the passages it names and rewritten where a sentence was unsupported,
+  overstated or unclear; it still waits for approval. No Sanskrit, English line or status was changed.
 - **2026-12-24, ingest.** Two readers transcribed the 549 passages from the page images of the 1921 Adyar print, each
   without seeing the other's work. The script comparison found three differences of a single letter, in 4.25, 5.147
   and 5.148, each looked at again on the enlarged page image (see Edition and conventions).
@@ -1432,384 +1706,8 @@ Places marked as uncertain:
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **2.11:** Never quote to someone in mania or psychosis, or who believes they are God: "I am Brahman alone" is the
-    certainty of a sage after long inquiry.
-  - **2.17:** Never quote to a young person at odds with a parent or a teacher: it could be used to excuse contempt
-    for them.
-  - **2.22:** Never quote to excuse a teacher, a parent or an employer who humbles or ignores someone "to test them":
-    the disregard here is one king's trial of one sage.
-  - **2.25:** Never quote to a woman, or to anyone who has been treated as an object, as a picture of what women are:
-    women are listed here with foods and enjoyments as part of a king's test.
-  - **2.38:** Never quote to someone to whom the world already feels unreal: it says that the seen is not.
-  - **2.40:** Never quote to someone who is expecting a child, has just had one or has lost one: it calls birth a
-    harm, and means only being born again.
-  - **2.42:** Never quote to someone whom depression has left without pleasure in anything: it speaks of freedom, and
-    their loss of pleasure is an illness that needs care.
-  - **2.43:** Never quote to someone in fresh grief or pain: it would sound like a reproach for feeling it.
-  - **2.46:** Never quote to someone living with depression, numbness or exhaustion, or to the family of someone who
-    has lost awareness: "as if in deep sleep" is an image of a liberated person's evenness.
-  - **2.47:** Never quote to someone hurt by the coldness of a parent, a partner or a child: "fondness gone" would
-    seem to praise it.
-  - **2.49:** Never quote to someone looking for an excuse to do harm, or to someone who has been wronged: it could be
-    used to say that right and wrong do not matter.
-  - **2.51:** Never quote to someone hurt by the coldness of a parent, a partner or a child: "fondness is gone" would
-    seem to praise it.
-  - **2.52:** Never quote to someone looking for an excuse to do harm: the giving up of right and wrong is within, and
-    only in one who is liberated.
-  - **2.54:** Never quote to someone who goes hungry, is given bad food or suffers from an eating disorder: it would
-    make light of what they bear.
-  - **2.55:** Never quote to someone who is old and failing, dying, bereaved, poor or struck by misfortune: it calls
-    these pleasing, and only for one who is liberated.
-  - **2.56:** Never quote to someone bereaved or thinking of ending their life, or to someone looking for an excuse to
-    do harm: it speaks of giving up death and birth, right and wrong, in thought alone.
-  - **2.57:** Never quote to someone in grief: it would sound like a reproach for grieving.
-  - **2.59:** Never quote to someone bereaved or to new parents: it asks for the same mind at a birth and at a death.
-  - **2.63:** Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the
-    body as entry into liberation, and only for one already liberated while living.
-  - **2.64:** Never quote to someone who feels that they do not exist, or who is dying, bereaved or thinking of ending
-    their life: "not I, and not another" is said of one liberated without the body.
-  - **2.70:** Never quote to someone held captive, abused or ill: "bound by one's own intention" would put the blame
-    on them.
-  - **2.71:** Never quote to someone whom depression has left without delight in anything: it praises the lack of
-    delight in all that is seen, and theirs may be an illness that needs care.
-  - **2.76:** Never quote to someone thinking of ending their life, or to someone bereaved: the lamp that goes out
-    without oil is an image of a sage's stilling, and could be heard as praise of dying.
-  - **2.77:** Never quote to someone thinking of ending their life, or to someone bereaved: the drop lost in the ocean
-    is an image of a sage's oneness, and could be heard as praise of dying.
-  - **3.4:** Never quote to anyone who is bereaved, dying, or expecting or mourning a child: it says that all are born
-    only to die.
-  - **3.6:** Never quote to anyone who is depressed: the loss of delight in everything is told here as the start of a
-    search, and it may be an illness that needs care.
-  - **3.7:** Never quote to a mother, a new parent, a wife, or anyone hoping for a child: it likens a home with
-    children to a house of misfortune.
-  - **3.9:** Never quote to anyone who is dying or seriously ill, or to someone newly bereaved: it says that life
-    leaves without warning.
-  - **3.10:** Never quote to someone tired of life or thinking of ending it: it calls the span of life a cause of
-    weariness.
-  - **3.11:** Never quote to anyone who is seriously ill or newly bereaved: it says that no trust can be placed in
-    living on.
-  - **3.12:** Never quote to anyone who feels their life is worthless, or about someone ill or disabled: it gives the
-    name of life only to a life that reaches the goal.
-  - **3.13:** Never quote to or about anyone with dementia, a brain injury or an intellectual disability, or to their
-    family: it measures life by the power to reflect.
-  - **3.14:** Never quote to an old person, or to anyone as a verdict on their life: it calls everyone who is not
-    freed from rebirth an old donkey.
-  - **3.15:** Never quote to anyone in despair or in constant pain: it calls the mind and the body a burden.
-  - **3.16:** Never quote to anyone suffering from anxiety or depression: it lays every torment of the mind to ego,
-    and it could be heard as blame.
-  - **3.21:** Never quote to anyone living with a mental illness: the cure meant here is a spiritual practice, and it
-    takes the place of no treatment.
-  - **3.26:** Never quote to anyone who is ill or has an anxiety disorder: the sickness and the mantra are figures of
-    speech, and it cures no illness.
-  - **3.27:** Never quote to anyone who is ashamed of their body, or who is ill, disabled or struggling with eating:
-    it calls the body low and pitiable.
-  - **3.28:** Never quote to anyone who is ill, who neglects or harms their body, or who has thoughts of suicide: it
-    says it does not matter what becomes of the body.
-  - **3.29:** Never quote to anyone who is ashamed of or hates their body, or who has thoughts of suicide: it says the
-    body is not dear.
-  - **3.30:** Never quote to anyone who is ashamed of their looks or hates their body: it describes the face as
-    frightful.
-  - **3.31:** Never quote to anyone who is ill, disfigured, grieving a death or ashamed of their body: it denies the
-    body all loveliness.
-  - **3.32:** Never quote to anyone who is seriously ill or newly bereaved: it says that the body cannot be trusted to
-    last.
-  - **3.33:** Never quote to a child, or to anyone who was beaten or abused in childhood: it speaks of fear of parents
-    and teachers as simply how childhood is.
-  - **3.34:** Never quote to anyone who has suffered sexual violence, and never as an excuse for it: it speaks of
-    being overpowered by force, and it says that lust leaves one helpless.
-  - **3.35:** Never quote to an old person, or to anyone with a tremor, dementia or a mental illness, or to their
-    family: it describes them being laughed at at home.
-  - **3.36:** Never quote to an old person: it describes old age as wretched and full of fault.
-  - **3.37:** Never quote to anyone who is newly bereaved, or at a happy event: it says that time destroys every
-    happiness.
-  - **3.38:** Never quote to anyone who is newly bereaved: it pictures death as a greed that swallows everything.
-  - **3.39:** Never quote to or about any woman or girl, or to anyone ashamed of their body: it speaks of a woman as a
-    puppet of flesh with nothing beautiful in her.
-  - **3.40:** Never quote to or about any woman or girl, or to anyone with an eye injury or ashamed of their looks: it
-    takes a face apart to deny its beauty.
-  - **3.41:** Never quote to or about any woman or girl: it runs on into 3.42, which speaks of a woman's dead body.
-  - **3.42:** Never quote to or about any woman or girl, or to anyone bereaved or with an illness of the breast: it
-    describes a woman's corpse eaten by dogs.
-  - **3.43:** Never quote to or about any woman or girl, least of all to one who has been harmed by a man: it lays a
-    man's ruin on women.
-  - **3.44:** Never quote to or about any woman or girl: it calls women fuel for the fires of hell.
-  - **3.45:** Never quote to or about any woman or girl: it calls women nets set to trap men. The word for the hunter,
-    किरात, is also the name of a forest people, so never use it to slight them.
-  - **3.46:** Never quote to or about any woman or girl: it calls a woman bait on a hook.
-  - **3.47:** Never quote to or about any woman or girl, or in a quarrel or a separation: it calls a woman a casket of
-    faults and a chain.
-  - **3.48:** Never quote to a married person, to a wife whose husband has left or may leave, or to any woman: it
-    praises giving up a wife as the way to happiness.
-  - **3.50:** Never quote to anyone who is newly bereaved: it says that everything, however lasting it seems,
-    perishes.
-  - **3.51:** Never quote to a devotee of Vishnu, Shiva or Brahma as a slight on their god: it is a seeker's lament
-    that every form passes.
-  - **3.52:** Never quote to a devotee as a slight on their god, or to anyone newly bereaved: it says that gods and
-    creatures alike run to destruction.
-  - **3.53:** Never quote to anyone who has lost a child or is newly bereaved: it speaks of birth and death as a
-    moment.
-  - **3.54:** Never quote to anyone with thoughts of suicide or self-harm, or to their family: it makes light of
-    poison.
-  - **3.55:** Never quote to anyone with thoughts of suicide or self-harm, or to their family: it speaks of poison as
-    the smaller harm because it takes only one life.
-  - **3.57:** Never quote to someone who has withdrawn from speech or company in depression: it pictures sitting
-    silent and still as a painted figure.
-  - **4.8:** Never quote to anyone who is deaf, blind or unable to speak: it uses them as an image of withdrawal from
-    the world.
-  - **4.18:** Never quote to anyone in grief or depression as a reproach: it praises those who do not droop in
-    misfortune.
-  - **4.22:** Never quote to shut anyone out because of birth, caste or people: अनार्य here means ignoble conduct.
-    Never quote it to anyone frightened of dying.
-  - **4.23:** Never quote to anyone who is ashamed of or hates their body: it says the body is not beautiful.
-  - **4.25:** Never quote to someone in mania or psychosis, or who believes they are God: "I am Brahman" is the
-    knowledge of a sage reached by teacher, scripture and experience.
-  - **4.25.1:** Never quote to anyone with thoughts of suicide or self-harm, to anyone who has suffered torture, burns
-    or violence, to anyone in pain, or to anyone who is deaf or unable to speak: it speaks of wounds, burning and
-    beheading as things to be borne like pleasures. It is a picture of dispassion, and no one is told to do these
-    things.
-  - **4.27:** Never quote to anyone who feels that the world or they themselves are not real: it could deepen the
-    distress of that state.
-  - **4.28:** Never quote to anyone who is lonely or in need of help as a reason to do without friends and family: it
-    speaks only of reaching the highest place.
-  - **4.29:** Never quote to anyone in grief or depression as a reproach: it could be heard as saying that thoughts at
-    peace would not suffer.
-  - **4.30:** Never quote to anyone whose mother harmed or left them: it takes trust in a mother for granted.
-  - **4.32:** Never quote to anyone in grief or depression as a reproach: it could be heard as saying that one should
-    feel nothing.
-  - **4.33:** Never quote to anyone who is newly bereaved, or to a soldier or anyone shaken by war: it could be heard
-    as saying that one should stay unmoved by death and battle.
-  - **4.38:** Never quote to a woman to tell her to stay at home or to be content with her lot: the wife in the inner
-    rooms is only an image for the intellect.
-  - **4.41:** Never quote to anyone as a reason to neglect duties or to excuse a wrong done: it speaks only of a
-    person who has already found rest in the fourth.
-  - **4.44:** Never quote to anyone frightened by thoughts of the end of the world, or newly bereaved: it says that
-    all that is seen perishes.
-  - **4.65:** Never quote to someone who feels that the world is unreal: it says that the world is made of error.
-  - **4.67:** Never quote to someone who is ill, in pain or disabled, or who has an eating disorder: it says that the
-    body is a body because the mind dwells on it.
-  - **4.72:** Never quote to someone in mania or psychosis, or who believes they are God: it opens with "I am
-    Brahman".
-  - **4.74:** Never quote to a follower of ritual, yoga, Samkhya or another school as a verdict on their path, because
-    it calls all of them error.
-  - **4.76:** Never quote to someone in mania or psychosis, or who believes they are God: it says that the one who
-    understands is Shiva, Hari and Brahma.
-  - **4.77:** Never quote to someone being pressed to submit to a teacher or guru, because it can be turned into a
-    claim that nothing is possible without that teacher's favor.
-  - **4.78:** Never quote as a reason to drop one's duties, or to someone trying to force the raising of "the power":
-    it describes a yogi in whom this has already come about.
-  - **4.79:** Never quote to someone living with anxiety: it could be heard as saying that their fear is their own
-    fault.
-  - **4.80:** Never quote to a person who is blind or losing their sight, because it uses blindness as its picture of
-    ignorance.
-  - **4.81:** Never quote to someone who is dying, gravely ill or bereaved as a promise that death will not come:
-    "deathless" is said of one who knows Brahman.
-  - **4.85:** Never quote to someone in mania or psychosis, or who believes they are God: it says that the knower of
-    Brahman is Shiva himself.
-  - **4.88:** Never quote to someone living with a mental illness, or in place of medical care, because it speaks of a
-    disease of the mind and offers giving things up as the cure.
-  - **4.89:** Never quote to someone struggling with addiction, loss or low self-worth, because it heaps shame on a
-    person who finds giving up hard.
-  - **4.91:** Never quote to someone who may harm themselves or who lives with a mental illness: it speaks of cutting
-    the mind.
-  - **4.93:** Never quote to someone who is thinking of harming themselves or is in mental distress, because it tells
-    the hearer to slay the mind.
-  - **4.94:** Never quote to someone who may harm themselves or who lives with a mental illness: it speaks of cutting
-    the mind.
-  - **4.96:** Never quote to someone who has lived through a storm, a flood or a fire, or who lives with dementia: it
-    says that for one "without mind" there is no harm in them.
-  - **4.106:** Never quote to someone who needs help, with an illness, an addiction or thoughts of suicide: "It is not
-    brought across by anyone else" could be heard as saying that no one can help them.
-  - **4.108:** Never quote to someone thinking of ending their life: "having given up existence" is said of latent
-    impressions, never of living.
-  - **4.109:** Never quote to someone living with a mental illness or dementia, to their family, or to someone
-    thinking of ending their life: "the perishing of the mind" is the letting go of reliance.
-  - **4.110:** Never quote to or about someone with dementia, a brain injury or an intellectual disability: it speaks
-    of "those whose knowing is lost".
-  - **4.118:** Never quote to someone who is grieving or dying, or who has lost a child, because it says that nothing
-    is born and nothing dies.
-  - **4.123:** Never quote to someone who is ill, in pain or disabled, or who has an eating disorder, because it can
-    sound as if their suffering were only a way of thinking.
-  - **4.124:** Never quote to someone who is ill or in pain, or who feels cut off from their own body, because it
-    denies the pain and the body.
-  - **4.125:** Never quote to someone who is ill, dying or in distress about their body, because it sets the body
-    aside as not oneself.
-  - **4.127:** Never quote to a parent who has lost a child or fears for one, because it calls the words my son a
-    conjurer's show.
-  - **4.128:** Never quote to someone who is weeping or grieving, because it rebukes the tears as ignorance.
-  - **4.129:** Never quote to someone who is ill, disabled, ashamed of their body or living with an eating disorder,
-    because it calls the body dull and unclean.
-  - **5.3:** Never quote to excuse the anger or desire of a teacher or holy person, or to someone harmed by one: it
-    speaks of those who never move from their own nature, and gives no one leave to do harm.
-  - **5.6:** Never quote to someone who cannot sleep, or to the family of someone unconscious: the state meant is one
-    without dullness (5.7).
-  - **5.35:** Never quote to someone who is thinking of ending their life, because it speaks of a liberation without
-    the body as something higher.
-  - **5.37:** Never quote to someone in fresh grief or pain: it describes those liberated while living, and would
-    sound like a reproach.
-  - **5.39:** Never quote to anyone because of their birth, caste, community or country, because it names people
-    called mlecchas together with animals. Never quote to or about someone with an intellectual disability, or to
-    their family: it keeps the stages for those who have intellect.
-  - **5.40:** Never quote to someone who is dying or thinking of ending their life, because it treats having a body or
-    none as the same.
-  - **5.44:** Never quote to someone who feels unreal or cut off from themselves or from others: it speaks of a place
-    reached through stages of practice.
-  - **5.50:** Never quote to someone who cannot sleep, or to the family of someone unconscious: the state meant is one
-    without dullness.
-  - **5.51:** Never quote to someone living with depression, numbness or dementia, or to their family: the state
-    without mind is a wakeful stillness, and the verse itself shuts out dullness.
-  - **5.52:** Never quote to someone who feels that the world is unreal, or that life is empty: "empty" is said of
-    what the mind adds, and the next verse turns to what shines when it is gone.
-  - **5.53:** Never quote to someone living with dementia, or to their family: what melts away is intention and
-    delusion, and what is left shines.
-  - **5.54:** Never quote to someone who feels that the world or their own life is unreal, or who sees or hears what
-    others do not.
-  - **5.58:** Never quote to someone who feels that the world is unreal: "has not arisen" is said of the world as a
-    thing apart from Brahman.
-  - **5.60:** Never quote to someone living with depression, dementia or another illness of the mind, or to their
-    family: the state of no thought is a clearness reached by inquiry, never a loss.
-  - **5.61:** Never quote to someone living with dementia or another illness of the mind, or to their family: "without
-    mind" names a peace reached by inquiry.
-  - **5.64:** Never quote to someone who has lost the taste for life, for food or for company: the loss of savor here
-    is a ripe freedom, never low spirits.
-  - **5.69:** Never quote to someone in mania or psychosis, who believes they are God, or who feels that they do not
-    exist: it is the insight of one long practiced in inquiry.
-  - **5.71:** Never quote to someone who has been robbed, cheated or abused, or who is being pressed to stay close to
-    a person who harms them: the thief is only a comparison for enjoyment.
-  - **5.74:** Never quote to someone who has been held captive or in prison, or who goes hungry: the king is only a
-    comparison for the mind.
-  - **5.75:** Never quote to someone who hurts themselves, has an eating disorder or is tormented by their own
-    thoughts: it is a picture of effort, never an instruction to strain or punish the body.
-  - **5.76:** Never quote to someone who lives in fear of hell, or who is struggling with an addiction or with shame
-    about the body: the hell and the elephants are pictures of a mind that is not mastered.
-  - **5.78:** Never quote to someone frightened of spirits, or living with hallucinations or intrusive thoughts: the
-    vetalas are only a comparison.
-  - **5.80:** Never quote to a woman, or about one, as a picture of her role: the fond woman, the father and the
-    friend are comparisons for the mind.
-  - **5.81:** Never quote to someone thinking of ending their life, or to someone who has lost a parent: what gives
-    itself up is the mind at the end of its work, never a person.
-  - **5.83:** Never quote to someone who feels dirty or spoiled, who washes compulsively, or who has been called
-    impure for their birth: the mud is on the mind, and the verse says it washes off.
-  - **5.84:** Never quote to someone who hurts themselves or is at war with their body: what is cut down is the pull
-    of the senses, never the body.
-  - **5.85:** Never quote to someone who is grieving or caring for another person, or as a reason to stop caring for
-    people: the reliance meant is the grasping at things.
-  - **5.88:** Never quote to someone who has failed or fallen ill in spite of real effort: it encourages a seeker and
-    does not say that those who fail did not try.
-  - **5.89:** Never quote to someone in mania or psychosis, or who believes they are God: it is one of the two egos
-    that 5.95 accepts on the way and 5.96 then gives up.
-  - **5.90:** Never quote to someone who feels cut off from the world or from other people: "apart from everything" is
-    said of the self that is free of the body.
-  - **5.92:** Never quote to someone ashamed of their body, disabled or ill: what is called worthless is the view that
-    one is only the body, never the body or the person.
-  - **5.93:** Never quote to someone who feels worthless, or about a person's rank or fall in life: what is called
-    evil is the view of 5.92, never a person.
-  - **5.97:** Never quote to someone thinking of ending their life, or living with depression, dementia or another
-    illness of the mind, or to their family: the perishing of the mind is a stillness reached by practice, never an
-    ending of oneself.
-  - **5.105:** Never quote to someone who fears hell, who has been taught such a saying, or who has taught or repeated
-    it in good faith: it is a warning to teachers to wait until a student is ready. Never use it to brand a person,
-    for their birth, gender or schooling, as unfit to be taught.
-  - **5.108:** Never quote to someone who feels that the world is unreal, or to brush aside a real loss or injury: it
-    speaks from the side of the highest reality.
-  - **5.110:** Never quote to someone who has been attacked or is angry, as a reason to answer violence with violence:
-    the weapon is a comparison for a teaching that removes ignorance.
-  - **5.111:** Never quote to someone thinking of ending their life, of taking poison or of revenge, and never as
-    advice about poison: these are comparisons for ignorance removed by teaching.
-  - **5.115:** Never quote to someone who may harm themselves or another person: "How do I kill this?" is said of
-    ignorance alone.
-  - **5.116:** Never quote to someone who is ill, or to their family, as if their illness came from ignorance or could
-    be thought away: the sickness here is ignorance itself.
-  - **5.117:** Never quote to someone who is pregnant, has just given birth or has lost a child: the pains of birth
-    are those of being born again and again.
-  - **5.127:** Never quote to someone in despair, or about a person's caste, rank or fall in life: the lowness is that
-    of consciousness bound to a body, and it is said of every living being.
-  - **5.128:** Never quote to someone who is abused, held captive or struggling with an addiction, as if they had
-    chosen it: "by its own wish" is said of thought, never of a person's suffering.
-  - **5.133:** Never quote to someone who needs hope, in illness, danger or grief: the hope meant is the craving for
-    things.
-  - **5.134:** Never quote to someone living with anxiety, or to someone in grief, as a reproach: it describes any
-    mind that needs lifting, and the next words lift it.
-  - **5.139:** Never quote to anyone, or about anyone, to suggest that birth or caste ranks people: the list sets
-    gods, people, plants and mountains side by side as states of consciousness.
-  - **5.140:** Never quote to someone who is grieving, as a guess at what a dead person has become.
-  - **5.143:** Never quote to someone who is grieving, dying or seriously ill, or in fear for their life: it pictures
-    death as a hand that strikes without rest.
-  - **5.165:** Never quote to someone who has lost a loved one, or to a parent of a newborn: it says that nothing is
-    born and nothing dies.
-  - **5.166:** Never quote to someone who feels that the world is unreal, because it can deepen the fear.
-  - **5.167:** Never quote to a parent, least of all one who has lost a child or longs for one: it calls a son a
-    portion of ignorance and leaves no room for joy or sorrow.
-  - **5.168:** Never quote to someone newly married, expecting a child or glad of a growing family: it says that pain
-    fits there, not delight.
-  - **5.170:** Never quote to someone in fresh grief or after a great loss: it asks them to let what is lost go
-    without a backward look.
-  - **5.174:** Never quote to someone whom depression has left without pleasure in anything: it makes the loss of
-    taste for things a sign of having crossed over.
-  - **5.184:** Never quote to someone living with intrusive thoughts, a mental illness or a sense that the world is
-    unreal: "what is hard in just this?" would sound like a reproach.
-  - **5.186:** Never quote to someone who has been called impure for their birth, caste or body: it speaks of an
-    inborn stain, which here is intention and the like in every living being.
-  - **6.2:** Never quote to someone looking for an excuse to do harm or to deny what they did: "I am no doer" is a
-    thought for one's own meditation, and it frees no one from answering for their acts.
-  - **6.11:** Never quote to someone in mania or psychosis, or who believes they are God: "There is nothing in which I
-    am not" is a meditation on the self of all.
-  - **6.13:** Never quote to someone in grief, or to someone old or ill: it says that grief and old age do not exist.
-  - **6.14:** Never quote to someone who is ill: the fever here is the mind's, and it could sound like blame.
-  - **6.15:** Never quote to someone who is dying or in danger: it speaks of a person's last birth.
-  - **6.20:** Never quote to someone about the god they worship or the faith they hold: it can sound like scorn.
-  - **6.21:** Never quote to someone who hurts themselves or is at war with their body: the enemies to be struck down
-    are the senses' pull, never the body.
-  - **6.22:** Never quote to someone who is ill, or ashamed of their body: it calls the body an error and all that is
-    seen impure.
-  - **6.23:** Never quote to a woman, or to anyone about a wife or a partner: it speaks of women as what strikes a man
-    down. Never quote to someone old who looks back with regret.
-  - **6.24:** Never quote to someone who is depressed or without hope: it sees pain standing over every happiness.
-  - **6.25:** Never quote to someone near death or in mourning, or to someone who feels worthless: it says that people
-    like the speaker do not count.
-  - **6.26:** Never quote to someone who is depressed or in pain: it asks how happiness could be reached at all.
-  - **6.27:** Never quote to someone who may harm themselves or who lives with a mental illness: it speaks of striking
-    down the mind.
-  - **6.29:** Never quote to someone without hope: "freedom from hope" is freedom from expecting things.
-  - **6.31:** Never quote to someone of a forest or tribal community as if it described them: the Sanskrit takes a
-    woman of the Shabara people as its image for thirst.
-  - **6.33:** Never quote to someone who may harm themselves or who lives with a mental illness: it speaks of cutting
-    down the mind.
-  - **6.34:** Never quote to someone to whom the world already feels unreal: it asks them to be certain that it is.
-  - **6.36:** Never quote to someone who has lost the sense of who they are: it asks for the thought "Not I".
-  - **6.39:** Never quote to someone struggling with an addiction, or in need of help: "by no one" sounds like a
-    verdict that no help exists.
-  - **6.44:** Never quote to someone who is dying or who may harm themselves: it praises leaving the body.
-  - **6.46:** Never quote to someone as a claim about caste: the best of Brahmins here is whoever is liberated.
-  - **6.49:** Never quote to someone living with depression, numbness or dissociation: it praises moving about "as if
-    in deep sleep".
-  - **6.55:** Never quote to someone mourning a parent: it counts the thought of being one's parents' child as
-    bondage.
-  - **6.57:** Never quote to someone in mania or psychosis, or who believes they are God: "I am indeed everything" is
-    a certainty taught to a student.
-  - **6.58:** Never quote to someone who feels that they or the world are not real: it says that they are the void.
-  - **6.60:** Never quote to someone who is depressed, as if the right view would have kept them from despair. Never
-    quote to someone in mania or psychosis, or who believes they are God: "I alone am everything" is a certainty
-    taught to a student.
-  - **6.67:** Never quote to someone without hope: "every hope given up" is freedom from expecting things.
-  - **6.68:** Never quote to someone looking for an excuse to do harm or to deny what they did, or as praise of
-    pretense.
-  - **6.71:** Never quote to someone keeping away from a relative who harms them, or mourning one: it calls telling
-    kin from others the thinking of small minds.
-  - **6.75:** Never quote to someone who may harm themselves or who lives with a mental illness: it speaks of the
-    perishing of the mind.
-  - **6.76:** Never quote to someone who is ill or holding on to hope: it says that hope leaves the mind empty.
-  - **6.77:** Never quote to someone worn down by daily work: it asks why they are not ashamed of doing the same
-    things each day.
-  - **6.78:** Never quote to someone in mania or psychosis, or who believes they are God: "the self of all" is said of
-    consciousness, not of one person above others.
-  - **6.79:** Never quote to someone in mania or psychosis, or who believes they are God: "I am consciousness" is said
-    here of every creature alike.
-  - **6.81:** Never quote to someone in mania or psychosis, or who believes they are God: it speaks of awareness
-    itself, "the great".
-  - **6.83:** Never quote to someone who was kept from study by caste or gender, as if the text were closed to them,
-    and never as a promised reward: it speaks of a Brahmin, and of fruits won by murmuring.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
+- **Introduction:** the draft above waits for approval after a cross review.
+- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).
