@@ -5,6 +5,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Thirteen Upanishads released, 297 passages: Aitareya, Amritabindu, Vajrasuchika, Niralamba, Sarvasara, Atma, Atmabodha,
+  Ekakshara, Garbha, Mantrika, Shariraka, Surya and Savitri. Their base prints are confirmed (Rajesh Namase, 2026-12-29).
+  They are in the reading section, with no guide lines. The Taittiriya and the Shvetashvatara stay unreleased while their
+  letters are read again from the page images.
 - Indexes and 102 caution lines for the ten unreleased Vaishnava Upanishads, and introductions rewritten so that every
   sentence stands on a passage (GitHub issue #235, batch D13). The introductions stay drafts until a second reader has
   checked them. No Sanskrit, English line or status changed.

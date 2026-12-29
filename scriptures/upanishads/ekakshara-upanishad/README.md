@@ -4,10 +4,12 @@ The *Ekakshara Upanishad*: 13 numbered verses, all stored in one file, [`ekaksha
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
-made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
+made for this text on 2026-12-23 (see Edition and conventions), and is
+confirmed (Rajesh Namase, 2026-12-29). Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29: Index A (1 passage), Index B (2), the do-not-use list and 12 caution lines, with MAP candidates listed below and no MAP rows yet. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the
 Corrections log). The text is registered
-in `docs/texts.json` with `released: false`.
+in `docs/texts.json` and released to the
+public site on 2026-12-29.
 
 **Name.** Both prints head the text एकाक्षरोपनिषत् (the 1925 print adds ॥ ७२ ॥, its number in that book, and closes it
 इत्येकाक्षरोपनिषत्समाप्ता), so the registry's Devanagari title is एकाक्षरोपनिषत्. The 1921 print closes with
@@ -249,11 +251,12 @@ The rest of the text is verse 8 alone, which carries no caution line and is the 
 - **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
   caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
   after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
+- **2026-12-29, base print and release.** Rajesh Namase, 2026-12-29, confirmed the base print. Released to
+  the public site with twelve other Upanishads.
 
 ## Not yet done
 
 - **MAP rows:** none yet; the candidates are listed above, under MAP candidates.
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
-  is ours.
+- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
