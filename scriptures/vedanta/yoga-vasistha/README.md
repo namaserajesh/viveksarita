@@ -374,8 +374,8 @@ the best places to look if more candidates are wanted.
 
 | Status | Count |
 |---|---|
-| print-checked | 190 |
-| witness-checked | 12 |
+| print-checked | 193 |
+| witness-checked | 9 |
 | single-source | 0 |
 | doubtful | 0 |
 
@@ -386,16 +386,18 @@ image of the base print (books 1 to 5: the 1937 Nirnaya Sagar Part I; book 6: th
 only to find the page, and compared with the Sanskrit Wikisource page of the sarga. Where the two differ the print's
 reading is stored and the Wikisource reading recorded on the Check line. A second reader then transcribed every page
 image blind, from the verse number and leaf alone, and a script compared the two reads: 181 agree letter for letter and
-are `print-checked`. Of the 9 that differed, a third look at the page image settled 2 in the second reader's favor
-(2.14.27 संसारश्चिरवेतालो, 6.1.53.6 शृणोतु; both corrected and `print-checked`) and found 4 where the print itself
-looks misprinted (2.14.37, 5.9.27, 5.10.24, 5.64.12: our reading kept, `doubtful`); 5.9.27 also gained हृतं for हतं, wrongly:
-the page has हतं and पश्यामि, seen on 2026-12-29 when a sample was read again, and the verse is corrected and `print-checked`.
+are `print-checked`. Of the 9 that differed, a third look at the page image settled 6.1.53.6 as शृणोतु, and accepted readings
+of the second reader in 2.14.27, 2.14.37, 5.9.27, 5.10.24 and 5.64.12 that were wrong (see the next paragraph).
 5.50.16 (व or ब in a stacked conjunct) and 6.1.57.10 (a first line that belongs to verse 9, read once) stay
 `witness-checked`, as do the five passages of 2026-11-16. 6.1.120.20 was `doubtful`: both reads give the print's
-दुखदः, and the meter wants दुःखदः. On 2026-11-29 a second print (the 1896 Bombay print, see Sources) settled all five
-`doubtful` verses, each page image read twice independently: it agrees with our text in 2.14.37, 5.9.27, 5.10.24 and 5.64.12,
-so the 1937 print's readings there are its misprints, and it reads दुःखदः in 6.1.120.20, which was corrected. All five are now
-`witness-checked`.
+दुखदः, and the meter wants दुःखदः. On 2026-11-29 a second print (the 1896 Bombay print, see Sources), each page image
+read twice independently, gave दुःखदः there, which was corrected; the verse is `witness-checked`.
+
+**Read again on 2026-12-29.** A fresh reader transcribed the verses once more from the page images, blind, and every
+difference was settled by a direct look at the page, beside the same letters elsewhere on it. Two stored words were wrong
+and are corrected: 2.14.27 संसारश्चिर° to संसारचिर°, and 5.9.27 हृतं हृतमिदं to हतं हतमिदं. Three misprints that the
+second reader of 2026-11-29 had reported in the 1937 print (2.14.37, 5.10.24, 5.64.12) are not on the page: it reads as
+stored, and these verses and 5.9.27 are now `print-checked`. No English line changed.
 
 Dropped at the print reading (10), because the Sanskrit under the number does not say what the selection's gist (taken
 from Mitra's English) says: 1.22.11 (the gist is 1.22.12), 2.5.6 ("tomorrow" is Mitra's; the words say the present
