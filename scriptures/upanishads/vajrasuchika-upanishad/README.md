@@ -7,8 +7,8 @@ reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review) done
 2026-12-23, its fixes applied the same day (see the Corrections log). Stage 4 (indexes and caution lines) done
-2026-12-29; no MAP row is added, and MAP candidates are listed below. The introduction below is a draft waiting for
-approval. The text is registered in `docs/texts.json` with `released: false`.
+2026-12-29; no MAP row is added, and MAP candidates are listed below. The introduction below is approved after cross review (see the
+Corrections log). The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text वज्रसूचिकोपनिषत् (the 1925 print adds ॥ ३८ ॥, its number in that book, and closes
 it इति वज्रसूच्युपनिषत्समाप्ता), so the registry's Devanagari title is वज्रसूचिकोपनिषत्.
@@ -16,7 +16,7 @@ it इति वज्रसूच्युपनिषत्समाप्त�
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Vajrasuchika, the diamond needle, calls itself a teaching that splits ignorance open (1). It names the four
 > classes, Brahmin, Kshatriya, Vaishya and Shudra, and reports the saying of the Veda and the smritis, the remembered
@@ -213,8 +213,8 @@ private counsel.
   reworded: 2.
 - **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
-  base text. English changed in 7 (action that has begun to bear fruit) and 9 (the six states). Notes changed at 9. No
-  Sanskrit letter and no status changed.
+  base text. English changed in 5 (the spelling Vasistha only), 7 (action that has begun to bear fruit) and 9 (the six
+  states). Notes changed at 9. No Sanskrit letter and no status changed.
 
 - **2026-12-29, stage 4.** Added: How to use a line, Index A (0 passages), Index B (1), the do-not-use list, MAP
   candidates in this README with no MAP row added, and a caution line in the block of 9 passages (1, 2, 3, 4, 5, 6, 7,
@@ -222,11 +222,13 @@ private counsel.
   Two sentences of the draft introduction were given their passage numbers, so every sentence stands on a named
   passage. In `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit, English
   line or status was changed.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
-- **Introduction:** the draft above waits for Rajesh Namase's approval.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

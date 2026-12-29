@@ -8,7 +8,8 @@ is ours, made for this text on 2026-12-23 (see Edition and conventions), and is 
 done 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review of the
 text, the statuses and every English line) done 2026-12-23, its fixes applied the same day (see the Corrections log).
 Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. The
-introduction below is a draft waiting for approval. The text is registered in `docs/texts.json` with `released:
+introduction below is approved after cross review (see the
+Corrections log). The text is registered in `docs/texts.json` with `released:
 false`.
 
 **Name.** The base print heads the text ब्रह्मबिन्दूपनिषत् ॥ १२ ॥ (the twelfth in its book) and closes it
@@ -19,7 +20,7 @@ Adyar print heads it अमृतबिन्दूपनिषत्. The libra
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The text begins with the mind, pure or impure (1), and says that the mind alone is the cause of bondage and
 > liberation (2). The mind is to be made free of objects and held back in the heart until it goes to the state beyond
@@ -247,6 +248,9 @@ for study that begins with words.
   the passage. The draft introduction was checked sentence by sentence, and every sentence stands on a named passage.
   In `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit, English line or
   status was changed.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 
 ## Not yet done
 
@@ -256,5 +260,4 @@ Stage 5, the fresh-context review, was done on 2026-12-23 (see the Corrections l
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Nirnaya Sagar print as the base for
   this text is ours.
-- **Introduction:** the draft above waits for Rajesh Namase's approval.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

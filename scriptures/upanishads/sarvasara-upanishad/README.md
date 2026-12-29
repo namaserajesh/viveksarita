@@ -7,8 +7,8 @@ reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review) done
 2026-12-23, its fixes applied the same day (see the Corrections log). Stage 4 (indexes and caution lines) done
-2026-12-29; no MAP row is added, and MAP candidates are listed below. The introduction below is a draft waiting for
-approval. The text is registered in `docs/texts.json` with `released: false`.
+2026-12-29; no MAP row is added, and MAP candidates are listed below. The introduction below is approved after cross review (see the
+Corrections log). The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text सर्वसारोपनिषत् (the 1925 print adds ॥ ३५ ॥, its number in that book), so the
 registry's Devanagari title is सर्वसारोपनिषत्.
@@ -16,7 +16,7 @@ registry's Devanagari title is सर्वसारोपनिषत्.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Sarvasara asks what a set of teaching words mean (1) and explains them. Bondage is the claim that the body and
 > other things are the self, and liberation is the ceasing of that claim (2); ignorance brings the claim about and
@@ -247,11 +247,13 @@ the thread in gems, for the inner ruler.
   passage. The draft introduction was checked sentence by sentence, and every sentence stands on a named passage. In
   `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit, English line or
   status was changed.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
-- **Introduction:** the draft above waits for Rajesh Namase's approval.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).
