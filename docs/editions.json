@@ -748,7 +748,7 @@
     "The Samanya Vedanta Upanishads with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1921 (archive.org wg1243), Skanda printed pp. 508 to 511, read once",
     "The Samanya Vedanta Upanishads with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1921 (archive.org wg1243), Kaushitaki printed pp. 111 to 166, read twice"
    ],
-   "changes": "Since 2026-12-23 the base of the whole Kaivalya, Amritabindu and Skanda Upanishads (scriptures/upanishads/kaivalya-upanishad/, amritabindu-upanishad/ and skanda-upanishad/), their passages read twice from the page images (printed pp. 127 to 129 and 307); see each text's corrections log. The same print is read as a witness for the Taittiriya, Shvetashvatara, Aitareya, Vajrasuchika, Niralamba and Sarvasara. Since 2026-12-24 also the base of the whole Kaushitaki Upanishad (scriptures/upanishads/kaushitaki-upanishad/), read twice from the page images (printed pp. 165 to 175); see its corrections log. Since 2026-12-24 also the witness of the whole Brihadaranyaka Upanishad (printed pp. 75 to 121, read twice) and the base of its 3.1.3 and the end of 3.1.2, where two pages of the 1910 print are missing in every scan found. Since 2026-12-27 also the witness of thirteen Shaiva Upanishads (Akshamalika, Atharvashikha, Atharvashiras, Kalagnirudra, Ganapati, Jabali, Dakshinamurti, Panchabrahma, Rudrahridaya, Rudrakshajabala, Sharabha, Brihajjabala and Bhasmajabala), read twice.",
+   "changes": "Since 2026-12-23 the base of the whole Kaivalya, Amritabindu and Skanda Upanishads (scriptures/upanishads/kaivalya-upanishad/, amritabindu-upanishad/ and skanda-upanishad/), their passages read twice from the page images (printed pp. 127 to 129 and 307); see each text's corrections log. The same print is read as a witness for the Taittiriya, Shvetashvatara, Aitareya, Vajrasuchika, Niralamba and Sarvasara. Since 2026-12-24 also the base of the whole Kaushitaki Upanishad (scriptures/upanishads/kaushitaki-upanishad/), read twice from the page images (printed pp. 165 to 175); see its corrections log. Since 2026-12-24 also the witness of the whole Brihadaranyaka Upanishad (printed pp. 75 to 121, read twice) and the base of its 3.1.3 and the end of 3.1.2, where two pages of the 1910 print are missing in every scan found. Since 2026-12-27 also the witness of thirteen Shaiva Upanishads (Akshamalika, Atharvashikha, Atharvashiras, Kalagnirudra, Ganapati, Jabali, Dakshinamurti, Panchabrahma, Rudrahridaya, Rudrakshajabala, Sharabha, Brihajjabala and Bhasmajabala), read twice. Since 2026-12-29 also the witness of ten Vaishnava Upanishads (Narayana, Vasudeva, Avyakta, Tarasara, Gopala Tapini, Krishna, Hayagriva, Dattatreya, Garuda and Kalisantarana), read twice.",
    "log": "scriptures/upanishads/kaivalya-upanishad/README.md",
    "note": "Printed in 1925 (Shaka 1847 on its title page); public domain as a work published before 1930."
   },
@@ -791,6 +791,24 @@
    "changes": "Since 2026-12-27 the base of the whole Akshamalika, Atharvashikha, Atharvashiras, Kalagnirudra, Ganapati, Jabali, Dakshinamurti, Panchabrahma, Rudrahridaya, Rudrakshajabala, Sharabha, Brihajjabala and Bhasmajabala Upanishads (scriptures/upanishads/), the Upanishad text only, read twice from the page images (Akshamalika printed pp. 1 to 9; Atharvashikha printed pp. 10 to 19; Atharvashiras printed pp. 20 to 37; Kalagnirudra printed pp. 39 to 44; Ganapati printed pp. 58 to 64; Jabali printed pp. 65 to 68; Dakshinamurti printed pp. 70 to 78; Panchabrahma printed pp. 79 to 86; Rudrahridaya printed pp. 148 to 155; Rudrakshajabala printed pp. 156 to 164; Sharabha printed pp. 166 to 174; Brihajjabala printed pp. 87 to 127; Bhasmajabala printed pp. 129 to 146); printed pp. 120 and 121 are missing in this scan and were read in a second scan of the same print, archive.org in.ernet.dli.2015.345350. The commentary is not stored. The same print, in the scan wg1244, was read once as a witness for the Kaivalya. See each text's corrections log.",
    "log": "scriptures/upanishads/akshamalika-upanishad/README.md",
    "note": "Printed in 1925 (its title pages carry the year in English and in Sanskrit); public domain as a work published before 1930."
+  },
+  {
+   "id": "adyar-vaishnava-upanishads-1923",
+   "title": "The Vaishnava-Upanishads with the commentary of Sri Upanishad-Brahma-Yogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1923",
+   "host": "a scan on the Internet Archive (item wg1248), read from the page images",
+   "url": "https://archive.org/details/wg1248",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-27",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "The Vaishnava-Upanishads, ed. A. Mahadeva Sastri (Adyar Library, Madras, 1923); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Narayana printed pp. 135 to 136, Vasudeva printed pp. 349 to 351, Avyakta printed pp. 423 to 426, Tarasara printed pp. 507 to 508, Gopala Tapini printed pp. 514 to 521, Krishna printed pp. 521 to 523, Hayagriva printed pp. 539 to 541, Dattatreya printed pp. 541 to 543, Garuda printed pp. 543 to 546, Kalisantarana printed p. 546, read twice"
+   ],
+   "changes": "Since 2026-12-29 the base of the whole Narayana, Vasudeva, Avyakta, Tarasara, Gopala Tapini, Krishna, Hayagriva, Dattatreya, Garuda and Kalisantarana Upanishads (scriptures/upanishads/), the Upanishad text only, read twice from the page images (Narayana printed pp. 167 to 173; Vasudeva printed pp. 375 to 382; Avyakta printed pp. 1 to 15; Tarasara printed pp. 78 to 85; Gopala Tapini printed pp. 41 to 77; Krishna printed pp. 21 to 31; Hayagriva printed pp. 383 to 389; Dattatreya printed pp. 159 to 166; Garuda printed pp. 32 to 40; Kalisantarana printed pp. 16 to 19). The commentary is not stored. See each text's corrections log.",
+   "log": "scriptures/upanishads/narayana-upanishad/README.md",
+   "note": "Printed in 1923 (its title pages carry the year in English and in Sanskrit); public domain as a work published before 1930."
   },
   {
    "id": "vani-vilas-sankara-works-6-1910",

@@ -77,6 +77,16 @@ never to use in a group.
 | Upanishads | [Sharabha Upanishad](upanishads/sharabha-upanishad/README.md) | 39 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Sharabha 20`) |
 | Upanishads | [Brihajjabala Upanishad](upanishads/brihajjabala-upanishad/README.md) | 178 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | brahmana.passage (`Brihajjabala 4.18`) |
 | Upanishads | [Bhasmajabala Upanishad](upanishads/bhasmajabala-upanishad/README.md) | 41 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.passage (`Bhasmajabala 2.10`) |
+| Upanishads | [Narayana Upanishad](upanishads/narayana-upanishad/README.md) | 5 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Narayana 3`) |
+| Upanishads | [Vasudeva Upanishad](upanishads/vasudeva-upanishad/README.md) | 28 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Vasudeva 15`) |
+| Upanishads | [Avyakta Upanishad](upanishads/avyakta-upanishad/README.md) | 21 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | khanda.passage (`Avyakta 4.2`) |
+| Upanishads | [Tarasara Upanishad](upanishads/tarasara-upanishad/README.md) | 26 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | khanda.passage (`Tarasara 3.1`) |
+| Upanishads | [Gopala Tapini Upanishad](upanishads/gopala-tapini-upanishad/README.md) | 117 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | part.passage (`Gopala Tapini 2.10`) |
+| Upanishads | [Krishna Upanishad](upanishads/krishna-upanishad/README.md) | 27 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Krishna 14`) |
+| Upanishads | [Hayagriva Upanishad](upanishads/hayagriva-upanishad/README.md) | 20 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Hayagriva 11`) |
+| Upanishads | [Dattatreya Upanishad](upanishads/dattatreya-upanishad/README.md) | 9 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | khanda.passage (`Dattatreya 1.5`) |
+| Upanishads | [Garuda Upanishad](upanishads/garuda-upanishad/README.md) | 25 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Garuda 13`) |
+| Upanishads | [Kalisantarana Upanishad](upanishads/kalisantarana-upanishad/README.md) | 3 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage (`Kalisantarana 2`) |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and
@@ -154,6 +164,7 @@ The whole Akshi, Adhyatma, Pranagnihotra, Mudgala, Paingala and Shukarahasya Upa
 The whole Muktika, Maitrayani and Subala Upanishads (2026-12-24, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Kaushitaki, Annapurna and Maha Upanishads (2026-12-24, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 Thirteen Shaiva Upanishads, each the whole text (Akshamalika, Atharvashikha, Atharvashiras, Kalagnirudra, Ganapati, Jabali, Dakshinamurti, Panchabrahma, Rudrahridaya, Rudrakshajabala, Sharabha, Brihajjabala and Bhasmajabala; 2026-12-27, unreleased), are in the `reading` layer, with no `Guide: yes` lines yet.
+Ten Vaishnava Upanishads, each the whole text (Narayana, Vasudeva, Avyakta, Tarasara, Gopala Tapini, Krishna, Hayagriva, Dattatreya, Garuda and Kalisantarana; 2026-12-29, unreleased), are in the `reading` layer, with no `Guide: yes` lines yet.
 Every other text keeps the default rule.
 
 ## Edition lines
@@ -229,6 +240,16 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Sharabha Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 14 (a recorded witness variant with the base kept) | 0 | 0 | 25 (both reads match) |
 | Brihajjabala Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 61 (a recorded witness variant with the base kept) | 0 | 0 | 117 (both reads match) |
 | Bhasmajabala Upanishad (whole text, 2026-12-27; the 1925 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 15 (a recorded witness variant with the base kept) | 0 | 0 | 26 (both reads match) |
+| Narayana Upanishad (whole text, 2026-12-29; the 1923 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 5 (a recorded witness variant with the base kept) | 0 | 0 | 0 (both reads match) |
+| Vasudeva Upanishad (whole text, 2026-12-29; the 1923 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 8 (a recorded witness variant with the base kept) | 0 | 0 | 20 (both reads match) |
+| Avyakta Upanishad (whole text, 2026-12-29; the 1923 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 12 (a recorded witness variant with the base kept) | 0 | 0 | 9 (both reads match) |
+| Tarasara Upanishad (whole text, 2026-12-29; the 1923 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 8 (a recorded witness variant with the base kept) | 0 | 0 | 18 (both reads match) |
+| Gopala Tapini Upanishad (whole text, 2026-12-29; the 1923 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 64 (a recorded witness variant with the base kept) | 0 | 0 | 53 (both reads match) |
+| Krishna Upanishad (whole text, 2026-12-29; the 1923 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 10 (a recorded witness variant with the base kept) | 1 (all but its last words not in the witness) | 0 | 16 (both reads match) |
+| Hayagriva Upanishad (whole text, 2026-12-29; the 1923 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 13 (a recorded witness variant with the base kept) | 0 | 0 | 7 (both reads match) |
+| Dattatreya Upanishad (whole text, 2026-12-29; the 1923 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 5 (a recorded witness variant with the base kept) | 0 | 0 | 4 (both reads match) |
+| Garuda Upanishad (whole text, 2026-12-29; the 1923 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 19 (a recorded witness variant with the base kept) | 0 | 0 | 6 (both reads match) |
+| Kalisantarana Upanishad (whole text, 2026-12-29; the 1923 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 3 (a recorded witness variant with the base kept) | 0 | 0 | 0 (both reads match) |
 | Niti Shataka (2026-11-22; Telang's 1874 print read twice, the 1922 Nirnaya Sagar print compared) | 3 (4, 71, 100: a misprint corrected, confirmed by the 1922 print) | 0 | 0 | 107 (both reads of the whole verse agree with the 1874 print) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Sarvadarshanasangraha, chapter 1 (2026-11-22) | 11 (a worn letter or a type slip settled by a third look and the 1889 print; 1.6, 1.p9 and 1.p10 settled 2026-11-29 by the Anandashrama print and its manuscript notes) | 0 | 0 | 22 (both reads of the 1858 page match and the 1889 print agrees; 1.p7 added 2026-11-29) |
