@@ -258,4 +258,4 @@ the thread in gems, for the inner ruler.
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
+- **Cover:** painted (2026-12-29): one light behind sheath within sheath.

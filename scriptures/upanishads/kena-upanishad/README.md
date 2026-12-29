@@ -146,7 +146,7 @@ step (plan v2, sections 4 and 7.2).
   this copy in the `changes` of `basu-upanishads-1911` in `docs/editions.json`, kept out until then because the public
   Sources page prints that field.
 - **Curation for the Guide:** choosing verses for guidance beyond 1.7 and 2.3, with Index A or B rows and cautions, as a separate step.
-- **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
+- **Cover:** painted (2026-12-02): the gods before the shining presence.
 - **Madhva's readings:** whether दहरमेवापि, the च in 2.1 and इतीति in 4.4 are readings of the Madhva tradition or of
   this edition alone is open, as for the 1911 print's योगक्षेमान् in Katha 1.2.2 (`../../vedic/README.md`).
 

@@ -270,4 +270,4 @@ The rest of the text (1, 2, 4, 6, 7, 14, 15, 16, 17, 19, 20) carries no caution 
 - **MAP rows:** none yet; the candidates are listed above, under MAP candidates.
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
+- **Cover:** painted (2026-12-29): earth, water, fire, wind and space around one person.

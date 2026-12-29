@@ -227,4 +227,4 @@ place of Vishnu, so these five are in no index.
 Stage 5, the fresh-context review, was done on 2026-12-23 (see the Corrections log). Still open:
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
+- **Cover:** painted (2026-12-29): the body as the house of a god (10).

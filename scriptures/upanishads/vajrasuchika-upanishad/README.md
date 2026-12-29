@@ -233,4 +233,4 @@ private counsel.
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
+- **Cover:** painted (2026-12-29): people of every walk of life as equals around one lamp.

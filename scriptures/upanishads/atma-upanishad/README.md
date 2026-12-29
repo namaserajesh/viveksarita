@@ -324,4 +324,4 @@ established, for what shines when knowledge is there.
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
+- **Cover:** painted (2026-12-29): a child at play, wood carried by the stream.

@@ -22,10 +22,12 @@ verses; no guide line has been added. Stage 5 (a fresh-context review) done 2026
 corrections log). On 2026-12-24 every Check line and status was rewritten from two new reads of a clearer scan of the
 base print and a second read of each witness (see Verification). The introduction below was approved by Rajesh Namase on
 2026-12-22. The text is registered in `docs/texts.json` and
-released to the public site on 2026-12-29 (Rajesh Namase, 2026-12-29); it has no painted cover.
+released to the public site on 2026-12-29 (Rajesh Namase, 2026-12-29).
 
-**Name.** The print titles only the commentary (मुण्डकोपनिषद्भाष्यम्) and never the Upanishad on its own, so the
-registry carries no Devanagari title for it (`sa: null`) until a print that names it is read.
+**Name.** The print titles only the commentary (मुण्डकोपनिषद्भाष्यम्) and never the Upanishad on its own. The
+1925 Nirnaya Sagar print of the 108 Upanishads (archive.org `Ishadi108Upanishads1925INirnaySagarPress`) does: it heads the
+text मुण्डकोपनिषत् (printed p. 14, leaf n26) and closes it इति मुण्डकोपनिषत्समाप्ता (printed p. 18, leaf n30), page images
+read on 2026-12-29. So the registry's Devanagari title is मुण्डकोपनिषत् (asked for by Rajesh Namase, 2026-12-29).
 
 **Layer.** Registered in the `reading` layer, so no verse is offered as guidance until a verse is chosen for the Guide
 with a `Guide: yes` line.
@@ -432,4 +434,4 @@ their copies there, so their blocks here are not proposed.
   commentary would help. The base's word is kept, and the sense is the same in all three.
 - **Three small points of layout** where the stored lines differ from the clear scan: the print's hyphens after यान्यपश्यं
   (1.2.1) and रागा (1.2.9), and अन्तःशरीरे set as one word (3.1.5). No Sanskrit line was changed on 2026-12-24.
-- **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
+- **Cover:** painted (2026-12-29): sparks from a blazing fire (2.1.1).
