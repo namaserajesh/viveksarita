@@ -6,8 +6,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ### Added
 - Garuda Purana Niti-sara, chapter 108 only (GitHub issue #234, batch C1), stages 1 and 2, unreleased: 29 verses
-  from the Khemraj print (colophon Samvat 1963, Shaka 1828), folio 69, read twice separately by the same agent, not
-  independent readers, and compared verse by verse with the Jivananda print of 1890 (printed pp. 266 to 268), which
+  from the Khemraj print (colophon Samvat 1963, Shaka 1828), folio 69, read twice by one agent, not
+  independent readers, then read afresh by a reviewer on 2026-12-29, who found wrong letters in ten verses and
+  unmarked changes of spelling or word division in nine more, all corrected to the page, and compared verse by
+  verse with the Jivananda print of 1890 (printed pp. 266 to 268), which
   has 28 verses in the chapter. 28 verses are witness-checked and 108.28 is doubtful. No meanings, indexes or
   caution lines yet, and no Chanakya parallel is named, since no pre-1930 Chanakya print was opened. The batch B1
   sample verse and folio for this chapter were wrong; the correction is in the text's corrections log.

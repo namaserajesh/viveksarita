@@ -244,7 +244,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Meghaduta selection (2026-11-29; Nandargikar 1894, read twice, the second blind) | 0 | 0 | 0 | 5 |
 | Abhijnana Shakuntala selection (2026-11-29; Nirnaya Sagar 1922, read twice, the second blind) | 1 (5.7: a misprint corrected) | 0 | 0 | 13 |
 | Malavikagnimitra selection (2026-11-29; Sri Vani Vilas 1908, read twice, the second blind) | 0 | 0 | 0 | 3 |
-| Garuda Purana Niti-sara, chapter 108 only (2026-12-29; the Khemraj print, folio 69, read twice separately by the same agent, not independent readers, the Jivananda print of 1890 read once, unreleased) | 28 (12 with a recorded witness variant and the base kept) | 0 | 1 (108.28: absent in the witness, and the base print sets a parenthetical passage and a question mark in it) | 0 |
+| Garuda Purana Niti-sara, chapter 108 only (2026-12-29; the Khemraj print, folio 69, read twice separately by the same agent, not independent readers, the Jivananda print of 1890 read once, then read afresh by a reviewer on 2026-12-29 and corrected to the page, unreleased) | 28 (10 with a recorded witness variant and the base kept) | 0 | 1 (108.28: absent in the witness, and the base print sets a parenthetical passage and a question mark in it) | 0 |
 
 The earlier print checks (the 1905 Chanakya print) were single reads, so they count as `witness-checked`.
 The `doubtful` and `single-source` verses are the work list for print checks; contributors with access to a printed edition can help (see CONTRIBUTING.md).
