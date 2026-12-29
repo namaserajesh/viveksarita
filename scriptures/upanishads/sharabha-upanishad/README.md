@@ -6,9 +6,10 @@ The *Sharabha Upanishad*: 39 numbered passages, verse between a prose opening an
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-27 from page images read on 2026-12-24, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text शरभोपनिषत्, so that is the registry's Devanagari title, and the library's English
 title follows it. The 1925 Nirnaya Sagar print adds ॥ ५२ ॥, its number in that book, and closes the text इति
@@ -22,12 +23,23 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Paippalada asks which of Brahma, Vishnu and Rudra should be meditated on (1). Brahma names the highest Lord, the
-> father of the gods (3 to 5), who as Sharabha killed Nrisimha and tore Vishnu with his claws (6 to 8). The gods
-> praise Rudra's deeds, with a refrain of homage (9 to 15), and ask forgiveness; Shiva grants their prayer and gives
-> Vishnu his grace (16 to 19). Verses on the self (21), maya (24) and Vishnu (25 to 28) follow. The name Sharabha is
-> explained (30). Shiva alone is eternal and alone to be meditated on, and the other gods are to be given up (33, 34).
-> The text says who may receive it (35 to 38) and what its study brings (39).
+> This text praises Shiva as the highest of the gods. Paippalada asks Brahma, the creator, which of Brahma, Vishnu and
+> Rudra is the greater one, who should be meditated on (1). Rudra is another name of Shiva. Brahma answers that the
+> highest Lord made him, gave him the Vedas and is the father of the gods (3 to 5). Then come stories of Shiva's
+> strength. In the form named Sharabha he killed Nrisimha, the man-lion form of Vishnu (6). He tore Vishnu with his
+> claws "out of compassion" (8), drank the burning poison halahala (11), received Vishnu's eye in worship and gave him
+> the discus (12), bound Vishnu with serpents (13), and turned to ash the forms of Vishnu from the fish to the dwarf
+> (15). These are the text's own claims of rank, told from the side of Shiva's worshipers. To a worshiper of Vishnu
+> they are painful, and we do not repeat them as true or as fair.
+>
+> The gods then ask for forgiveness (16), and Shiva grants their prayer and protects all creatures (18). The rest is
+> calmer in part: one who knows the bliss of Brahman, the highest reality, fears nothing (20), the self is smaller
+> than the small and greater than the great (21), and Vishnu too is praised, as the self of beings (27), and asked to
+> be gracious (28). But the text goes back to ranking: none is equal to Shiva (32), all other gods are to be given up
+> (33), and he alone is to be meditated on (34). It is not to be given to just anyone, and one who denies is named
+> beside the ungrateful and the evil (35). At the end it promises that a "twice-born person", a man of the three upper
+> classes, who studies it is freed from births and purified of drink, theft and killing (39). We do not promise that,
+> and we do not share the limit by birth: no reading undoes a killing.
 
 ## Numbering
 
@@ -250,6 +262,82 @@ Places marked as uncertain:
 - 37: ब्रह्मकर्मोक्तधीमते is an odd compound; the line gives its parts.
 - 38: यतो नैव as printed leaves a second negative hanging; the other print's यत्नेनैव is smoother.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Sharabha Upanishad praises Shiva
+   as the highest god, above Vishnu and Brahma, and it rests on the Upanishads' own belief; in a mixed-faith thread,
+   use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`sharabha.md`](sharabha.md),
+   copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it out), and give the reference and our
+   meaning in the same message. Quote only the words the row gives. The meaning beside them is the part of our own
+   line that goes with those words.
+2. Format: `Sharabha 18: "शङ्करो भगवानाद्यो ररक्ष सकलाः प्रजाः" (Shankara, the blessed one, the first, protected all creatures).`
+3. Hard lines apply: a line supports the point and never labels a person. Never use this text in a talk between
+   worshipers of Shiva and of Vishnu to settle who is higher; for what the two share, use Rudrahridaya 5 or Skanda 8
+   instead.
+4. **The stories of killing, tearing and burning are never an example.** Harm done "out of compassion" (8) must never
+   excuse harm to a person, and the eye given in worship (12) is never something to copy.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| A closing word among worshipers of Shiva: the god who looks after everyone | **18** | शङ्करो भगवानाद्यो ररक्ष सकलाः प्रजाः | Shankara, the blessed one, the first, protected all creatures. The second half of the verse only. Say it as praise, never as a promise to someone in danger |
+| A prayer to Vishnu in a mixed group of Hindu worshipers | **28** | स मे विष्णुः प्रसीदतु | may that Vishnu be gracious to me. The last words only. The numbers before them stand for the words of the sacrifice, and a group will not follow them |
+| Offering a piece of work or a meal, among people who know the Gita | **29** | ब्रह्मार्पणं ब्रह्म हविर्ब्रह्माग्नौ ब्रह्मणा हुतम् । ब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना | The offering is Brahman, the oblation is Brahman, poured by Brahman into the fire that is Brahman; one who is absorbed in Brahman in action will reach Brahman. The whole verse. It is Gita 4.24; name the Gita when you quote it |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| I look for something great and pass over what is near | **21** | अणोरणीयान् महतो महीयानात्माऽस्य जन्तोर्निहितो गुहायाम् | Smaller than the small, greater than the great, the self is set in the cave of this creature('s heart). The first half of the verse only. Katha 1.2.20 and Shvetashvatara 3.20 have it too, with small differences |
+| Words and thinking do not get me any further | **20** | यतो वाचो निवर्तन्ते अप्राप्य मनसा सह | from which words turn back with the mind, not reaching it. The first half of the verse only. Taittiriya 2.9 has it too. The rest, "fears nothing ever", is no measure for someone who is afraid |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here. The table is made from the caution lines in the verse file by a script, so the two agree.
+
+| Passages | Why |
+|---|---|
+| 3 | Says that the highest Lord can be reached "only by one who has done many deeds of merit" and that the gods do not know him "out of delusion": to someone who feels far from God, or who worships another god, it calls that a lack of merit or a blindness. Never guidance |
+| 5 | Makes Shiva "the begetter even of me and of Vishnu" and "the best and the most excellent": to a worshiper of Vishnu it puts their god down. It is one side's claim of rank. Never guidance |
+| 6 | Tells that Shiva as Sharabha "killed Nrisimha, the slayer of the world": to a worshiper of Vishnu it says that the god they pray to was an evil that had to be killed. It is one side's story. Never guidance |
+| 7 | Shows Vishnu carried off by the feet while the gods beg "Do not kill Vishnu": it humbles the god of other worshipers, and to someone who has seen such violence it can bring it back. Never guidance |
+| 8 | Says that "out of compassion the blessed one tore Vishnu with sharp claws": to someone hurt by a parent, a partner or a teacher who called it love it wounds, and it can sound like an excuse. Harm is not compassion. Never guidance |
+| 9 | Says that Rudra alone "is to be meditated on by all, for every attainment" and praises him as "the slayer of the fifth face of Brahma": it leaves no room for anyone else's prayer, praises a killing, and promises what no meditation gives. Never guidance |
+| 10 | Praises the one who "turns the whole world to ash": to someone who has lost a home or a person to fire or war it wounds. It is a picture of a god, never of a power to wish for. Never guidance |
+| 11 | Tells of the killing of Kala, who is Death, and of Apasmriti, whose name is also a word for epilepsy, and of a drink of burning poison: to someone with epilepsy it makes the illness a demon, to someone dying it promises what does not come, and to someone in crisis the poison is a danger to name. Never guidance |
+| 12 | Praises worship "with Vishnu's eye", an eye given as an offering, which left the god "greatly pleased": to someone who harms themselves, or who thinks that God asks for their body, it is dangerous. No worship asks for an injury. Never guidance |
+| 13 | Praises the one who "bound Vishnu with a bond of serpents": to a worshiper of Vishnu it humbles their god, and to someone who was bound or held by force it can bring that back. Never guidance |
+| 14 | Says that Shiva "by mere play burned the three cities" and that all the gods "came to be bound creatures": the burning of cities is no play to someone who has lived through war or fire, and the second part puts every other god below. Never guidance |
+| 15 | Says that Shiva "turned to ash the fish, the tortoise and the rest", forms in which others worship Vishnu, "distressed and tormented": it is an insult to their faith, told as praise. Never guidance |
+| 17 | Says that the highest Lord "took away sufferings of many kinds", those of birth, death and old age among them: to someone in pain, old or bereaved it can sound as if their suffering should be gone, or were a lack of faith. That is not promised by us. Never guidance |
+| 19, 24, 25 | Places Vishnu below Shiva, as one who seeks his feet, is deluded by his maya or came from a part of Brahma: to a worshiper of Vishnu it puts their god down. It is one side's claim of rank. Never guidance |
+| 26 | Says that in time the world "goes to destruction" and "everything other than that is false": to someone in despair, or for whom the world feels unreal, it can make that worse, and to someone bereaved it calls false what they have lost. Never guidance |
+| 31 | Says that "the gods are deluded, through the sense of mine": to someone who prays to one of them it calls their god blind. Never guidance |
+| 32 to 34 | Says that none is equal to Shiva and that all other gods are to be given up, since he alone is to be meditated on: to someone of another faith or another form of worship it says that their prayer is worth nothing. Never use it to move someone away from the god they pray to. Never guidance |
+| 35 | Names "one who denies" beside "one who is ungrateful" and "one evil in nature": to someone who doubts or does not believe it is an insult. A lack of belief is not a bad character. Never guidance |
+| 38 | Says that the teaching goes "only to one devoted to oneself" and "is always to be guarded": to someone under a teacher who asks for personal devotion and for silence it can help to keep them there. Secrets that protect a teacher are a warning sign. Never guidance |
+| 39 | Promises "a twice-born person" who studies this freedom from drinking, theft, "killing a Brahmin" and "going to the teacher's bed": it leaves out everyone else by birth, and to someone wronged by such acts it says that a reading wiped them out. "Fully freed from dwelling in the womb" and not returning again are no word for someone pregnant, dying, or thinking of ending their life. Never guidance |
+
+The rest of the text (1, 2, 4, 16, 18, 20 to 23, 27 to 30, 36, 37) carries no caution. Of it, 18, 28, 29 are in Index
+A and 20, 21 in Index B. 1, 2 and 4 open the text, 16 is the plea for forgiveness, 22 and 23 describe Shiva, 27
+praises Vishnu, 30 explains the name Sharabha, and 36 and 37 say who may receive the teaching; they are in no index.
+
+**Leads tested.** The leads in 3, 6, 7, 8, 11 to 15, 17, 19, 24 to 26, 31 to 35 and 39 held and none was dropped.
+Added on reading every passage: 5 (begetter of Vishnu), 9 (Rudra alone, and a slaying), 10 (the world turned to ash)
+and 38 (devotion to the teacher and secrecy). 20 says that the knower fears nothing; the note in Index B covers it.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- Offering one's work: Sharabha 29 (Index A); Gita 4.24 is the source to list first.
+- Where words stop: Sharabha 20 (Index B), beside Taittiriya 2.9.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-24, ingest.** Two readers transcribed the 39 passages from the page images of the 1925 Adyar print, each
@@ -268,49 +356,19 @@ Places marked as uncertain:
   base text. English changed in 3 ("lord", singular), 21 (its opening words, together with Shvetashvatara 3.20) and 28
   (the offering is made in Vishnu, the sacrifice). Notes changed at 3, 19, 28 and 30. No Sanskrit letter and no status
   changed.
+- **2026-12-29, stage 4.** Every passage was read for cautions, not only the leads. Added: How to use a line, Index A
+  (3 lines), Index B (2 lines), the do-not-use list, MAP candidates (no MAP row), and a caution line in the block of
+  24 passages (3, 5 to 15, 17, 19, 24 to 26, 31 to 35, 38, 39), with their rows in `docs/caution-labels.tsv`. No
+  Sanskrit, English line or status was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
+  opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
+  ours.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **3:** Never quote to someone who feels cut off from God or is in despair over their life: it says only those with
-    many good deeds can reach him.
-  - **6:** Never quote to a devotee of Vishnu, or to set one faith's god below another's: it says that Shiva killed
-    Vishnu's man-lion form.
-  - **7:** Never quote to a devotee of Vishnu, or to set one faith's god below another's: it shows Vishnu carried off
-    and pleaded for.
-  - **8:** Never quote to a devotee of Vishnu, or to set one faith's god below another's: it says that Vishnu was torn
-    out of compassion (for the gods, says the commentary). Never quote it to someone who has been hurt, as if harm
-    were kindness.
-  - **11:** Never quote to someone who has epilepsy or failing memory, or to their family: Apasmriti, loss of memory,
-    is also linked with the old name for epilepsy, and here it is a demon to be killed.
-  - **12:** Never quote to anyone who might harm their own body as an act of devotion: it praises the offering of an
-    eye.
-  - **13:** Never quote to a devotee of Vishnu, or to set one faith's god below another's: it says that Shiva bound
-    Vishnu.
-  - **14:** Never quote to a devotee of Vishnu, or to set one faith's god below another's: by the bare grammar it can
-    be read as saying that Vishnu was burned, and it calls all the gods bound creatures.
-  - **15:** Never quote to a devotee of Vishnu, or to set one faith's god below another's: it says that Shiva burned
-    Vishnu's descents to ash.
-  - **17:** Never quote to someone who is ill, dying or bereaved as a promise that their suffering will be taken away.
-  - **19:** Never quote to a devotee of Vishnu, or to set one faith's god below another's: Vishnu seeks Shiva's feet.
-  - **24:** Never quote to a devotee of Vishnu, or to set one faith's god below another's: Vishnu is deluded by
-    Shiva's maya.
-  - **25:** Never quote to a devotee of Vishnu, or to set one faith's god below another's: Vishnu is born from a part
-    of the speaker.
-  - **26:** Never quote to someone bereaved or seriously ill, or to someone who feels that nothing is real: it says
-    that everything passes and is false.
-  - **31:** Never quote to a devotee of Vishnu, or to set one faith's god below another's: the gods are said to be
-    deluded.
-  - **32:** Never quote to a devotee of Vishnu, or to set one faith's god below another's: it ranks Hari under Shiva.
-  - **33:** Never quote to a devotee of Vishnu, or to set one faith's god below another's: it tells the hearer to give
-    up all other gods. Never quote it to press someone to leave their own worship.
-  - **34:** Never quote to press someone to leave their own worship: it says Shiva alone is to be meditated on.
-  - **35:** Never quote at someone who doubts or has no religious faith: it sets one who denies beside the ungrateful
-    and the evil.
-  - **39:** Never quote as leave to do wrong, or to tell someone who was harmed that the wrong is wiped away: it
-    promises release from killing, theft and sexual wrong for study. Never quote it to someone who is pregnant or has
-    lost a child, since it counts the womb as a place to be freed from, or in any talk of caste.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
   is ours.

@@ -5,9 +5,10 @@ The *Rudrahridaya Upanishad*: 51 numbered passages, all in verse, in one file, [
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-27 from page images read on 2026-12-24, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text रुद्रहृदयोपनिषत्, "the Upanishad of Rudra's heart", so that is the registry's
 Devanagari title, and the library's English title follows it. The 1925 Nirnaya Sagar print adds ॥ ८८ ॥, its number in
@@ -20,12 +21,24 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Shuka asks his father Vyasa which god is in all the gods (1, 2). Vyasa answers that Rudra has the nature of all the
-> gods, and that Uma, Vishnu and Brahma are not apart from him (3 to 15). A litany bows to Rudra and Uma as pairs,
-> such as sun and shadow (17 to 23). Then come Brahman, the ground of all (26, 27), the lower and the higher knowledge
-> (28 to 32), and freedom through knowledge, not action (34 to 37). The self is the arrow and Shiva the target (38,
-> 39). The living being and Shiva are held apart only through maya, for consciousness is one (41 to 46). One who knows
-> this goes nowhere and becomes Brahman (49 to 51).
+> This is a short verse text on Rudra, a name of the god Shiva, and on the one consciousness that it finds in Shiva
+> and in every living being. Shuka bows to his father Vyasa and asks which god is in all the gods (1). Vyasa answers
+> that Rudra has the nature of all the gods, and all the gods have the nature of Shiva (3). Those who bow to Govinda,
+> a name of Vishnu, bow to Shankara, a name of Shiva (5). The other side of this is hard: those who do not know Rudra,
+> it says, do not know Vishnu either (6). Then Rudra and the goddess Uma, his wife, are greeted as pairs: man and
+> woman, sun and shadow, day and night, scent and flower (17 to 23). Some of these pairs give the woman the lesser
+> part, as people of that time saw it. The text says that calling Rudra's name frees one from all sins (16), and even
+> that a killer of a Brahmin is freed by this mantra in the middle of water (25). We do not promise that: no word
+> undoes a killing, and nobody should go into deep water for it.
+>
+> From 26 the text turns to knowledge. The highest Brahman, the highest reality, is the ground of all and out of the
+> range of speech and mind (26). Two kinds of knowledge are named, a lower one, the Vedas and the studies that go with
+> them, and a higher one by which the self is reached (28 to 30). The round of birth and death, it says, ends only
+> through knowledge and never through action (35). Three old pictures explain this. The syllable is the bow, the self
+> the arrow and Brahman the target (38). Two birds stand together in one body, and only one of them eats the fruit of
+> its deeds (41). The space in a pot and the space in a hut are one space (43). So consciousness is always one (45),
+> and the one who knows it does not grieve (46). The hard part is that last step: people who know a great deal still
+> grieve, and grief is no sign of a failed faith or a poor understanding.
 
 ## Numbering
 
@@ -226,6 +239,78 @@ Places marked as uncertain:
 - 43: परमौ, the dual "the highest two", and कल्पितौ twice are translated as they stand.
 - 45: जडरूपतः can close the first clause or open the next; it is taken with the first, with "(only)" supplied.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Rudrahridaya Upanishad teaches
+   that all the gods are in Rudra and that the self and Shiva are one consciousness, and it rests on the Upanishads'
+   own belief; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`rudrahridaya.md`](rudrahridaya.md), copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it
+   out), and give the reference and our meaning in the same message. Quote only the words the row gives. The meaning
+   beside them is the part of our own line that goes with those words.
+2. Format: `Rudrahridaya 5: "ये नमस्यन्ति गोविन्दं ते नमस्यन्ति शंकरम् । येऽर्चयन्ति हरिं भक्त्या तेऽर्चयन्ति वृषध्वजम्" (Those who bow to Govinda bow to Shankara. Those who worship Hari with devotion worship the one whose banner is the bull).`
+3. Hard lines apply: a line supports the point and never labels a person. 5 honors Vishnu and Shiva together, while 4,
+   12 and 14 give Vishnu the lower place; quote the first for what the two share, and never the others to rank one god
+   over another.
+4. **The text speaks of the one self, not of any single person, and it is no treatment.** Never hand "I am the ground
+   of the whole world" (47) to someone in mania or psychosis. Never use 46 or 47 to tell a grieving person that they
+   should be past grief.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Worshipers of Vishnu and of Shiva in one family | **5** | ये नमस्यन्ति गोविन्दं ते नमस्यन्ति शंकरम् । येऽर्चयन्ति हरिं भक्त्या तेऽर्चयन्ति वृषध्वजम् | Those who bow to Govinda bow to Shankara. Those who worship Hari with devotion worship the one whose banner is the bull. The whole verse. Govinda and Hari are Vishnu; Shankara and the one with the bull banner are Shiva. Never go on to 6, which turns it into a reproach |
+| Three gods, and the question whether they are rivals | **13** | अस्य त्रैलोक्यवृक्षस्य भूमौ विटपशाखिनः । अग्रं मध्यं तथा मूलं विष्णुब्रह्ममहेश्वराः | Of this tree of the three worlds, with its boughs and branches on the earth, the top, the middle and the root are Vishnu, Brahma and Maheshvara. The whole verse. One tree with three parts; Maheshvara is Shiva |
+| A greeting to Shiva and the goddess together, among their worshipers | **22** | रुद्रो गन्ध उमा पुष्पं तस्मै तस्यै नमो नमः | Rudra is the scent, Uma is the flower: to him, to her, we bow, we bow. The second half of the verse only. A pair where neither is anything without the other |
+| Someone asks what the highest is, beyond any one name | **26** | सर्वाधिष्ठानमद्वन्द्वं परं ब्रह्म सनातनम् । सच्चिदानन्दरूपं तदवाङ्मनसगोचरम् | The ground of all, free of pairs, is the highest Brahman, everlasting. Its form is being, consciousness and bliss; it is out of the range of speech and mind. The whole verse. A mark of the tradition's own teaching, not a point to win a debate with |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Settling to one practice instead of trying many | **38** | धनुस्तारं शरो ह्यात्मा ब्रह्म तल्लक्ष्यमुच्यते । अप्रमत्तेन वेद्धव्यं | The syllable that carries across is the bow, the self is the arrow, and Brahman is called the target. It is to be hit by one who does not waver. The verse without its last three words. तार, "that which carries across", is the syllable Om. Mundaka 2.2.4 has the same picture |
+| Busy with what I do and get, I forget the one who looks on | **41** | द्वौ सुपर्णौ शरीरेऽस्मिन् जीवेशाख्यौ सह स्थितौ | Two birds, named the living being and the Lord, stand together in this body. The first half of the verse only. Mundaka 3.1.1 has the fuller picture. Never turn the second half on someone who suffers, as if they had earned it |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here. The table is made from the caution lines in the verse file by a script, so the two agree.
+
+| Passages | Why |
+|---|---|
+| 6 | Says that "those who do not know Rudra do not know Keshava": to someone who worships Vishnu alone it says that they do not know their own god, and "those who hate" turns a difference of worship into an accusation. Never guidance |
+| 8 | Sorts all there is into two, "everything male is Ishana" and everything female Uma: to an intersex or transgender person it can sound as if there were no place for them, and it is never a rule for what men and women should be. Never guidance |
+| 16 | Says that one who calls "Revered Rudra, Rudra, Rudra" is "freed from all sins": to someone who did or suffered a wrong it can sound as if a name wiped the deed out. That is not promised by us, and a wrong still has to be made good. Never guidance |
+| 19 | Greets Rudra as the sun and says that "Uma is the shadow": taken as a word about husbands and wives it makes the woman the shadow of the man. It is praise of a divine pair in the terms of its time. Never guidance |
+| 25 | Says that a "killer of a Brahmin", uttering the mantra "in the middle of water, is freed from all sins": to the family of someone killed it wounds, and to someone who did harm it can sound like leave. It is never a practice to try: deep water is a danger, above all to someone thinking of ending their life. Never guidance |
+| 34 | Says that all things appear "as if true", "like the snake in a rope": to someone for whom the world feels unreal, or who sees or hears what others do not, it can make that worse, and to someone in real danger it can sound as if the danger were imagined. Never guidance |
+| 35 | Says that the round of birth and death is destroyed "only through knowledge, never through action": to someone whose life is work and care for others it can sound as if what they do were worth nothing. It speaks of liberation alone, and it is no reason to put a teacher beyond question. Never guidance |
+| 46, 47 | Says that one who knows the oneness of consciousness is free of grief: to someone bereaved or in depression it can sound as if grief were a lack of understanding. That the sage is the ground of the whole world is said of the one self; to someone in mania or psychosis it can feed the delusion. Never guidance |
+| 48 | Says that those "whose faults have worn away" see the witness within, and that others, "covered over by maya, do not": to someone who sees nothing in meditation, or does not share the faith, it calls that a fault of their own. Never guidance |
+| 51 | Says that one who knows "becomes Brahman itself": to someone who believes they are God it can feed the delusion. It is said of the one self, not of any one person. Never guidance |
+
+The rest of the text (1 to 5, 7, 9 to 15, 17, 18, 20 to 24, 26 to 33, 36 to 45, 49, 50) carries no caution. Of it, 5,
+13, 22, 26 are in Index A and 38, 41 in Index B. 1 and 2 are the question, 3, 4, 7, 9 to 12, 14 and 15 match the gods
+with each other and with the self, 17, 18, 20, 21, 23 and 24 are greetings to the divine pair, 27 to 33, 36, 37, 39
+and 40 teach the higher knowledge, and 42 to 45, 49 and 50 reason about the oneness of consciousness; they are in no
+index.
+
+**Leads tested.** The leads in 16, 19, 25, 34, 35, 46 and 47 held and none was dropped; 46 and 47 share one caution.
+Added on reading every passage: 6 (a reproach to worshipers of Vishnu), 8 (all things sorted as male or female), 48
+(others called deluded) and 51 (becoming Brahman). 4, 12 and 14 place Vishnu below Shiva without a hard word, and rule
+3 covers them.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- Worshipers of Vishnu and of Shiva together, for a group that shares the tradition: Rudrahridaya 5 and 13 (Index A).
+- One aim in practice: Rudrahridaya 38 (Index B), beside Mundaka 2.2.4.
+- The one who looks on: Rudrahridaya 41 (Index B), beside Mundaka 3.1.1.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-24, ingest.** Two readers transcribed the 51 passages from the page images of the 1925 Adyar print, each
@@ -243,24 +328,19 @@ Places marked as uncertain:
   base text. No English line changed; notes changed at 31, 40 and 45. No Sanskrit letter and no status changed.
 - **2026-12-27, English of one line.** In 38 "(in its target)" is now marked as supplied, together with Mundaka 2.2.4,
   which has the same verse.
+- **2026-12-29, stage 4.** Every passage was read for cautions, not only the leads. Added: How to use a line, Index A
+  (4 lines), Index B (2 lines), the do-not-use list, MAP candidates (no MAP row), and a caution line in the block of
+  11 passages (6, 8, 16, 19, 25, 34, 35, 46 to 48, 51), with their rows in `docs/caution-labels.tsv`. No Sanskrit,
+  English line or status was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
+  opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
+  ours.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **16:** Never quote to someone burdened by guilt or by harm done to others, as a promise that saying a name
-    removes it.
-  - **19:** Never quote to tell a woman that she is second to a man or his shadow: it pairs Rudra with the sun and Uma
-    with the shadow.
-  - **25:** Never quote to anyone who has caused a death, or to someone grieving a killing, because it promises
-    release from that sin for reciting in water; nor to someone hurt by caste, because it sets the killing of a
-    Brahmin apart.
-  - **34:** Never quote to someone who feels that nothing is real: it says that the whole world only appears as if
-    true, like a snake seen in a rope.
-  - **35:** Never quote to someone who is leaving duties, work or treatment undone: it says that action never brings
-    release.
-  - **46:** Never quote to someone in fresh grief, because it says that one who knows does not grieve.
-  - **47:** Never quote to someone in fresh grief, because it makes freedom from grief the mark of a sage.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
   is ours.

@@ -25,6 +25,8 @@ EN (ours): He said: Having taken up (the ash) with the five Brahman mantras that
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 120, page image read twice independently on 2026-12-24 (leaf n144 of the second scan, archive.org `in.ernet.dli.2015.345350`; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 182 and 183, page image read twice independently on 2026-12-24: differs in words: it reads संमृज्य for संसृज्य; it reads त्र्यम्बकमिति for त्र्यम्बकं यजामह इति; it lacks मन्त्रेण between इति and शिरोललाटवक्षःस्कन्धेषु; it lacks त्रिपुण्ड्रं between शिरोललाटवक्षःस्कन्धेषु and धृत्वा.
 
+**Do not use in groups:** says that wearing ash purifies and frees: to someone burdened by guilt it can take the place of making amends, and to someone who was wronged it can sound as if a mark set it right. This is not promised by us. Readable, never guidance.
+
 ## 7.3
 
 जनको ह वैदेहः स होवाच याज्ञवल्क्यं भस्मधारणात् किं  
@@ -46,6 +48,8 @@ EN (ours): He said: From the wearing of that ash alone liberation comes. From th
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 120, page image read twice independently on 2026-12-24 (leaf n144 of the second scan, archive.org `in.ernet.dli.2015.345350`; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 183, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that "from the wearing of that ash alone liberation comes" and that such a person "does not return again": to someone dying, bereaved or thinking of ending their life it can make not coming back sound like the thing to wish for. It is not promised by us. Readable, never guidance.
+
 ## 7.5
 
 जनको ह वैदेहः स होवाच याज्ञवल्क्यं भस्मधारणात् किं  
@@ -66,6 +70,8 @@ EN (ours): (He said:) On this, those called paramahamsas, Samvartaka, Aruni, Shv
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 121, page image read twice independently on 2026-12-24 (leaf n145 of the second scan, archive.org `in.ernet.dli.2015.345350`; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 183, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that wearing ash purifies and frees: to someone burdened by guilt it can take the place of making amends, and to someone who was wronged it can sound as if a mark set it right. This is not promised by us. Readable, never guidance.
 
 ## 7.7
 
@@ -154,6 +160,8 @@ EN (ours): He said: The rule of the tripundra cannot be told by me. This is the 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 122, page image read twice independently on 2026-12-24 (leaf n137; see README.md), the two reads agreeing on every letter. The print has वंक्तुं, a slip of type; वक्तुं is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 183, page image read twice independently on 2026-12-24: differs in words, reading शक्य इति for शक्यमिति; विष्णुस्तृस्तीया for विष्णुस्तृतीया; भस्मज्योतिरिति स for भस्मज्योतिः स.
 
+**Do not use in groups:** says that "one who lies on a bed of ash" gains union with Shiva and "does not return again", and that ash equals bathing in every sacred place: to someone dying, bereaved or thinking of ending their life it can sound like a call, and lying on ash harms the skin and the breath. None of it is promised by us. Readable, never guidance.
+
 ## 7.15
 
 अथ कालाग्निरुद्रं भगवन्तं सनत्कुमारः पप्रच्छाधीहि भगवन्  
@@ -192,3 +200,5 @@ EN (ours): When that rudraksha is made an object of speech, the fruit that one g
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed pp. 123 and 124, page image read twice independently on 2026-12-24 (leaves n138 and n139; see README.md), the two reads agreeing on every letter. The print has वंक्तुं, a slip of type; वक्तुं is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed pp. 183 and 184, page image read twice independently on 2026-12-24: differs in words: it reads द्विसहस्रगोप्रत्रानफलं for द्विसहस्रगोप्रदानफलं; it lacks the second द्वादश after श्रोत्रयोः.
+
+**Do not use in groups:** promises "the fruit of giving a crore of cows" for a bead worn on the head: to someone poor or in trouble it can work as pressure to buy. The figures are praise and are not true as a measure of anything. Readable, never guidance.

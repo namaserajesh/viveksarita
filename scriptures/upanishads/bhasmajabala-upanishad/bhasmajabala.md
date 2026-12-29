@@ -73,6 +73,8 @@ EN (ours): One should gather the ash with (the mantra) Do not (harm) us in our c
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 131, page image read twice independently on 2026-12-24 (leaf n146; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 487 to 489, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** tells how the whole body is dusted with ash that "at once chastises all evil": to someone with a wound, broken skin or a burn, or with a newborn, it is dangerous as advice, since ash can carry infection. It is a rite and heals nothing. Readable, never guidance.
+
 ## 1.6
 
 ततः शेषस्य भस्मनो विनियोगः । तर्जनीमध्यमानामि-  
@@ -92,6 +94,8 @@ EN (ours): Then (comes) the use of the ash that is left. One should gather the a
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed pp. 131 and 132, page image read twice independently on 2026-12-24 (leaves n146 and n147; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 487 to 489, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** ends with the ash being washed off into water, to "drink it (in the water)": to someone ill, or looking for a remedy, it is dangerous as advice. Water with ash in it is no medicine. Readable, never guidance.
+
 ## 1.7
 
 एतन्मध्याह्नसायाह्नेषु त्रिकालेषु विधिभस्मधारणमप्रमादेन  
@@ -101,6 +105,8 @@ EN (ours): This wearing of ash by the rule is to be done without carelessness at
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 132, page image read twice independently on 2026-12-24 (leaf n147; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 487 to 489, page image read twice independently on 2026-12-24: differs in words, reading विधिवद्भस्मधारणमप्रमादेन for विधिभस्मधारणमप्रमादेन.
+
+**Do not use in groups:** says that "through carelessness one becomes fallen": to someone anxious about missed prayers or rites it feeds the fear. To forget a rite is no fall. Readable, never guidance.
 
 ## 1.8
 
@@ -115,6 +121,8 @@ EN (ours): For Brahmins this alone is the duty, this alone is the duty. Without 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed pp. 132 and 133, page image read twice independently on 2026-12-24 (leaves n147 and n148; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 487 to 489, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that "for Brahmins this alone is the duty" and forbids food, water and prayer to one who has not worn ash: it is set for one class only, which wounds someone shut out over caste, and to someone anxious about rites or with an eating disorder a ban on food and water is dangerous. Readable, never guidance.
+
 ## 1.9
 
 अकृत्वा प्रमादेनैतदष्टोत्तरशतं जलमध्ये स्थित्वा गायत्रीं  
@@ -126,6 +134,8 @@ EN (ours): One who through carelessness has not done this becomes pure by standi
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 133, page image read twice independently on 2026-12-24 (leaf n148; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 487 to 489, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** sets "standing in the middle of water" and a fast as a penance and says that otherwise Indra "throws the ascetics down to the wild dogs": to someone who fasts to punish the body, or who is anxious about missed rites, it is dangerous, and it is a threat. Readable, never guidance.
 
 ## 1.10
 
@@ -154,6 +164,8 @@ EN (ours): One who uses this in the morning becomes purified of the sin done at 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed pp. 133 and 134, page image read twice independently on 2026-12-24 (leaves n148 and n149; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 487 to 489, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that one is "purified of killing a mother" and "purified of killing a father", and promises "the full span of life" and "increase of wealth": to a family that lost someone to a killing it wounds, and to someone ill or in need it raises a false hope. Ash undoes no killing, and none of this is promised by us. Readable, never guidance.
+
 ## 2.1
 
 अथ भुसुण्डो जाबालो महादेवं साम्बं प्रणम्य पुनः पप्रच्छ  
@@ -165,6 +177,8 @@ EN (ours): Now Bhusunda Jabala bowed to Mahadeva with Amba and asked again: What
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 134, page image read twice independently on 2026-12-24 (leaf n149; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** asks what "Brahmins must do", so that the rules that follow are set for one class: to someone told that worship is not for their birth it wounds. Nobody's birth shuts them out. Readable, never guidance.
 
 ## 2.2
 
@@ -198,6 +212,8 @@ EN (ours): One should worship the linga of Shiva at the three twilights, sit on 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed pp. 135 and 136, page image read twice independently on 2026-12-24 (leaves n150 and n151; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** places Shiva above Vishnu and Brahma, as the one who made them or before whom they join their palms: to a worshiper of Vishnu it puts their god down. It is one side's claim of rank. Readable, never guidance.
+
 ## 2.4
 
 षडक्षरोऽष्टाक्षरो वा शैवो मन्त्रो जपनीयः । ओमित्यग्रे  
@@ -224,6 +240,8 @@ EN (ours): I am Soma, Brahman. I am Soma, the purifier. I am Soma, who flows cle
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 137, page image read twice independently on 2026-12-24 (leaf n152; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** places Shiva above Vishnu and Brahma, as the one who made them or before whom they join their palms: to a worshiper of Vishnu it puts their god down. It is one side's claim of rank. Readable, never guidance.
 
 ## 2.6
 
@@ -257,6 +275,8 @@ EN (ours): Knowing me alone, one goes to deathlessness and crosses sorrow. Knowi
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 137, page image read twice independently on 2026-12-24 (leaf n152; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says "Knowing me alone, one goes to deathlessness and crosses sorrow": to someone grieving or in pain it can sound as if a truer faith would have ended it, and to someone dying it reads as a promise nobody can make. Readable, never guidance.
 
 ## 2.9
 
@@ -323,6 +343,8 @@ EN (ours): Knowing me in this way, one is freed from the bond of the round of bi
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 139, page image read twice independently on 2026-12-24 (leaf n154; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: differs in words: it has न पुनरावर्तन्ते once for the twice printed here.
 
+**Do not use in groups:** calls people "bound creatures", in Sanskrit the word for cattle, and says of those who reach the god "They do not return again": to someone made to feel less than human it wounds, and to someone dying, bereaved or thinking of ending their life not coming back can sound like the thing to wish for. Readable, never guidance.
+
 ## 2.15
 
 त्रिशूलायां काशीमधिश्रित्य त्यक्तासवोऽपि मय्येव संविशन्ति ।  
@@ -334,6 +356,8 @@ EN (ours): Having settled in Kashi, on the trident, even those who have (only) g
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 139, page image read twice independently on 2026-12-24 (leaf n154; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: differs in words, reading त्रिशूलगां for त्रिशूलायां.
+
+**Do not use in groups:** says that those who "have (only) given up their breath" in Kashi "enter into me alone": to someone thinking of ending their life it can sound like an invitation, and to a family whose dead died elsewhere as if those were lost. No place makes a death better, and this is not promised by us. Readable, never guidance.
 
 ## 2.16
 
@@ -347,6 +371,8 @@ EN (ours): There one must never stray from truth, nor there from the dusting and
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 140, page image read twice independently on 2026-12-24 (leaf n155; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: differs in words, reading रुद्राद्याक्षधारणात्तथा for रुद्राक्षधारणात्तथा.
 
+**Do not use in groups:** private counsel only. It tells the people of Kashi never to stray from truth, but it goes on to forbid that one should "void excrement inside a house of the gods": to someone ill or frail who cannot control the bowels it shames the body for what it cannot help. Readable, never guidance.
+
 ## 2.17
 
 न तत्त्याज्यं न तत्त्याज्यं मोचकोऽहमविमुक्ते निवसताम् ।  
@@ -356,6 +382,8 @@ EN (ours): That is not to be given up, that is not to be given up. I am the libe
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 140, page image read twice independently on 2026-12-24 (leaf n155; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: differs in words, reading नाविमुक्तात्परमं स्थानम् for नाविमुक्तात् परं स्थानं; नाविमुक्तात्परमं स्थानम् for नाविमुक्तात् परं स्थानम्.
+
+**Do not use in groups:** says that "there is no place higher than Avimukta", the holy part of Kashi: to someone dying far from there, or to a bereaved family, it can sound as if their place were worth less. No place makes a life or a death worth more. Readable, never guidance.
 
 ## 2.18
 
@@ -398,6 +426,8 @@ EN (ours): Worshiped there, I am worshiped in person. Whoever worships (me) full
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 141, page image read twice independently on 2026-12-24 (leaf n156; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: differs in words, reading स्नपनपयस्त्रिः for स्नपनं पयस्त्रिः.
 
+**Do not use in groups:** says that one who "drinks that same bathing liquid three times is freed of great sins" and "does not come to sorrow": to someone ill it is no safe drink and no remedy, and to someone who was wronged it says that a rite wiped it out. This is not promised by us. Readable, never guidance.
+
 ## 2.21
 
 तदनभ्यर्च्य नाश्नीयात् फलमन्नमन्यद्वा । यदश्नीयाद्रेतोभक्षी  
@@ -414,6 +444,8 @@ EN (ours): Without having worshiped that, one should not eat fruit, food or anyt
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 142, page image read twice independently on 2026-12-24 (leaf n157; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** compares one who eats or drinks before worship to "an eater of seed" and "a drinker of pus", and says that such a one "undergoes torment" when dead: to someone with an eating disorder, or anxious about rites, it is dangerous, and it is a threat. Readable, never guidance.
+
 ## 2.22
 
 कापिलेन पयसाऽभिषिच्य रुद्रसूक्तेन मामेव शिवलिङ्गरूपिणं  
@@ -427,6 +459,8 @@ EN (ours): One who bathes me alone, in the form of the linga of Shiva, with the 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed pp. 142 and 143, page image read twice independently on 2026-12-24 (leaves n157 and n158; see README.md), the two reads agreeing on every letter. The print has दध्नाऽाभिषिच्य, a slip of type; दध्नाऽभिषिच्य is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that bathing the linga purifies one of "killing a Brahmin", "killing any living being" and "going to a teacher's wife": to a family that lost someone to a killing, or to someone betrayed or abused, it says that milk and honey set it right. This is not promised by us. Readable, never guidance.
+
 ## 2.23
 
 क्षीरादिभिरेतैरभिषिच्य सर्वानवाप्नोति कामान् । इत्येकैकं  
@@ -437,6 +471,8 @@ EN (ours): Bathing (me) with these, milk and the rest, one gains all wishes. Eac
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 143, page image read twice independently on 2026-12-24 (leaf n158; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: differs in words, reading महान्प्रस्थशतं for महाप्रस्थशतं; महान्प्रस्थशतमानैः for महाप्रस्थशतमानैः.
+
+**Do not use in groups:** says that by such bathing "one gains all wishes", and asks for hundreds of measures of milk and the like: to someone poor or in need it raises a false hope and can work as pressure to give. Neither wishes nor freedom are for sale. Readable, never guidance.
 
 ## 2.24
 
@@ -469,6 +505,8 @@ EN (ours): Having bathed (me) with hundreds of great prasthas of unbroken rice g
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed pp. 143 and 144, page image read twice independently on 2026-12-24 (leaves n158 and n159; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** ties one world after death after another to the amount of grain given: to someone poor, dying or bereaved it can sound as if heaven were bought. "That person does not return again" is no word for someone thinking of ending their life. None of this is promised by us. Readable, never guidance.
+
 ## 2.26
 
 लिङ्गरूपिणं मां संपूज्य चिन्तयन्ति योगिनः सिद्धाः  
@@ -496,6 +534,8 @@ EN (ours): There the hosts, fierce of face, of many faces, holding many weapons,
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 145, page image read twice independently on 2026-12-24 (leaf n160; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: differs in words, reading वेदाश्चतुर्मूर्तिधराः for देवाश्चतुर्मूर्तिधराः.
 
+**Do not use in groups:** places Shiva above Vishnu and Brahma, as the one who made them or before whom they join their palms: to a worshiper of Vishnu it puts their god down. It is one side's claim of rank. Readable, never guidance.
+
 ## 2.28
 
 दक्षिणायां दिशि मुक्तिस्थानं तन्मुक्तिमण्डपसंज्ञितम् ।  
@@ -515,6 +555,8 @@ EN (ours): In the southern direction is the place of liberation; it is named the
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 145, page image read twice independently on 2026-12-24 (leaf n160; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** tells how Shiva frees "the Shaivas who have given up the corpse in Kashi" and adds "for others this is not": to a family whose dead died elsewhere, or in another faith, it shuts them out, and to someone thinking of ending their life it can sound like an invitation. This is not promised by us. Readable, never guidance.
+
 ## 2.29
 
 मुमुक्षवः काश्यामेवासीना वीर्यवन्तो विद्यावन्तो विज्ञानमयं  
@@ -529,6 +571,8 @@ EN (ours): Those who long for liberation, seated in Kashi itself, strong, posses
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed pp. 145 and 146, page image read twice independently on 2026-12-24 (leaves n160 and n161; see README.md), the two reads agreeing on every letter. The print has पश्ंयति, a slip of type; पश्यति is stored, with the witness. The print has पश्ंयन्ति, a slip of type; पश्यन्ति is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: differs in words, reading यन्मृत्युर्नावपश्यति for यं मृत्युर्नावपश्यति; तत्तेज प्लुष्टविड्भावं for तत्तेजःप्लुष्टविड्भावं.
+
+**Do not use in groups:** says of those who sit in Kashi and long for liberation that "their bonds given up, they are dissolved in me alone": to someone dying, bereaved or thinking of ending their life it can sound like a call to die. Readable, never guidance.
 
 ## 2.30
 
@@ -545,3 +589,5 @@ EN (ours): And the others, who void excrement in Kashi, who delight in taking gi
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 146, page image read twice independently on 2026-12-24 (leaf n161; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: differs in words, reading व्रतास्त्यक्तग्रहयागास्त्य for व्रतास्त्यक्तगृहयागास्त्य (inside a long compound).
+
+**Do not use in groups:** threatens those who break the rules of Kashi, or "void excrement" there, with torments after death and "pits of blazing fire": to someone dying, ill, unable to control the bowels or afraid of punishment after death it is cruel. We do not repeat it as true. Readable, never guidance.

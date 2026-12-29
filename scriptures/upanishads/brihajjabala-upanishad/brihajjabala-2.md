@@ -133,6 +133,8 @@ EN (ours): And the world, burned by fire again and again, has been turned to ash
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 93, page image read twice independently on 2026-12-24 (leaf n110; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 177, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that the world has been "burned by fire again and again" and "turned to ash": to someone who lost a home or a person to fire, or who has just come from a cremation, it wounds. Readable, never guidance.
+
 ## 2.14
 
 यश्चेत्थं भस्मसद्भावं ज्ञात्वाऽभिस्नाति भस्मना ।  
@@ -173,6 +175,8 @@ EN (ours): Therefore such flooding with nectar is for good people, for conquest 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 95, page image read twice independently on 2026-12-24 (leaf n112; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 177, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** asks "how could there be death?" once the nectar of Shiva and Shakti is gained: to someone dying, gravely ill or bereaved it sounds like a promise or a denial. Death comes, and it speaks of liberation alone. Readable, never guidance.
+
 ## 2.18
 
 यो वेद गहनं गुह्यं पावनं च ततोदितम् ।  
@@ -182,6 +186,8 @@ EN (ours): Whoever knows what is deep, secret and purifying, spread and risen, h
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 95, page image read twice independently on 2026-12-24 (leaf n112; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 177, page image read twice independently on 2026-12-24: differs in words, reading तथोदितम् for ततोदितम्.
+
+**Do not use in groups:** says that one who knows the rite "is not born again": to someone dying, bereaved or thinking of ending their life it can make being gone sound like the fruit to wish for, and it is not promised by us. Readable, never guidance.
 
 ## 2.19
 
@@ -193,3 +199,5 @@ EN (ours): Whoever, having burned the body with the fire of Shiva, floods it by 
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 96, page image read twice independently on 2026-12-24 (leaf n113; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 177, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** speaks of "having burned the body with the fire of Shiva" to become deathless: to someone who harms themselves or thinks of ending their life it is dangerous. It is an inner picture of yoga and never something to do. Readable, never guidance.

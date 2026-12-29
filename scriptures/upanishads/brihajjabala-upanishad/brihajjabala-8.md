@@ -23,6 +23,8 @@ EN (ours): He said: Whoever studies this Brihajjabala daily becomes purified by 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 124, page image read twice independently on 2026-12-24 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 184, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that one who studies this daily "becomes purified by all": to someone who was wronged it can sound as if the wrongdoer needed only to read, and to someone burdened by guilt it takes the place of making amends. This is not promised by us. Readable, never guidance.
+
 ## 8.3
 
 य एतद्बृहज्जाबालं नित्यमधीते सोऽग्निं स्तम्भयति स वायुं  
@@ -35,6 +37,8 @@ EN (ours): Whoever studies this Brihajjabala daily holds fire still. That person
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 125, page image read twice independently on 2026-12-24 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 184, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that one who studies this "holds fire still", "holds water still" and "holds poison still": to someone poisoned, bitten, or in danger from fire or water it can cost a life. This is not true: get help at once. Readable, never guidance.
+
 ## 8.4
 
 य एतद्बृहज्जाबालं नित्यमधीते स मृत्युं तरति स पाप्मानं  
@@ -45,6 +49,8 @@ EN (ours): Whoever studies this Brihajjabala daily crosses over death. That pers
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 125, page image read twice independently on 2026-12-24 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 184, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that one who studies this "crosses over the killing of an unborn child" and "all killing": to someone who lost or ended a pregnancy it sets them among killers, and to a family that lost someone to a killing it says that a reading settles it. This is not promised by us. Readable, never guidance.
 
 ## 8.5
 
@@ -57,6 +63,8 @@ EN (ours): Whoever studies this Brihajjabala daily wins the world of bhuh. That 
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 125, page image read twice independently on 2026-12-24 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 184, page image read twice independently on 2026-12-24: differs in words: it sets तपोलोकं before जनोलोकं, not after it.
+
+**Do not use in groups:** says that daily study "wins all the worlds": to someone dying or bereaved it reads as a promise of heaven that nobody can make, and it can sound as if those who did not study were shut out. Readable, never guidance.
 
 ## 8.6
 
@@ -84,6 +92,8 @@ EN (ours): One hundred of the uninitiated is equal to a single initiated one. On
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 126, page image read twice independently on 2026-12-24 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 184, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** counts a hundred of the uninitiated as "equal to a single initiated one", and a hundred householders as one forest dweller: to someone without the sacred thread, or who lives with a family, it says that they are worth a hundredth of another. No person is. Readable, never guidance.
+
 ## 8.8
 
 तद्वा एतत् परं धाम बृहज्जाबालोपनिषज्जपशीलस्य यत्र न  
@@ -97,6 +107,8 @@ EN (ours): This, indeed, is the supreme abode of one given to murmuring the Brih
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed pp. 126 and 127, page image read twice independently on 2026-12-24 (leaves n141 and n142; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 184, page image read twice independently on 2026-12-24: differs in words, reading बृहज्जाबालोपनीषज्जपशीलस्य for बृहज्जाबालोपनिषज्जपशीलस्य.
+
+**Do not use in groups:** tells of an abode "where death does not enter, where sorrows do not enter", from which yogis "do not turn back": to someone thinking of ending their life it can sound like a call to go there, and to someone dying or bereaved like a promise nobody can make. Readable, never guidance.
 
 ## 8.9
 

@@ -23,6 +23,8 @@ EN (ours): Now, having rubbed (the ash) with the pranava, and then the mantra ha
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 104, page image read twice independently on 2026-12-24 (leaf n121; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** tells how ash or what comes from the cow is put on the body or made ready for it: to someone with a wound, broken skin, a burn or a newborn child it is a danger if taken as advice, since it can carry infection. It is a rite and heals nothing. Readable, never guidance.
+
 ## 4.3
 
 ईशाद्यैः पञ्चभिर्मन्त्रैस्तनुं क्रमादुद्धूलयेत् । ईशानेति शिरोदेशं  
@@ -35,6 +37,8 @@ EN (ours): With the five mantras that begin with Ishana one should dust the body
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 104, page image read twice independently on 2026-12-24 (leaf n121; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: differs in words: it reads ईशानाद्यैः for ईशाद्यैः; it reads गुह्यकं वामदेवतः for गुह्यं वामेन; it adds तु after प्रणवेन.
 
+**Do not use in groups:** tells how ash or what comes from the cow is put on the body or made ready for it: to someone with a wound, broken skin, a burn or a newborn child it is a danger if taken as advice, since it can carry infection. It is a rite and heals nothing. Readable, never guidance.
+
 ## 4.4
 
 तत्र श्लोका भवन्ति—  
@@ -46,6 +50,8 @@ EN (ours): On this there are verses: Having taken a fistful of ash over which th
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 104, page image read twice independently on 2026-12-24 (leaf n121; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** tells how ash or what comes from the cow is put on the body or made ready for it: to someone with a wound, broken skin, a burn or a newborn child it is a danger if taken as advice, since it can carry infection. It is a rite and heals nothing. Readable, never guidance.
+
 ## 4.5
 
 तन्मन्त्रेणैव कर्तव्यं विधिस्नानं समाचरेत् ।  
@@ -56,6 +62,8 @@ EN (ours): It is to be done with that very mantra. (Then) one should perform the
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 105, page image read twice independently on 2026-12-24 (leaf n122; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** tells how ash or what comes from the cow is put on the body or made ready for it: to someone with a wound, broken skin, a burn or a newborn child it is a danger if taken as advice, since it can carry infection. It is a rite and heals nothing. Readable, never guidance.
+
 ## 4.6
 
 मुखे चतुर्थवक्त्रेण अघोरेणाष्टधा हृदि ।  
@@ -65,6 +73,8 @@ EN (ours): on the face with the fourth face, with Aghora eight times on the hear
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 105, page image read twice independently on 2026-12-24 (leaf n122; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** tells how ash or what comes from the cow is put on the body or made ready for it: to someone with a wound, broken skin, a burn or a newborn child it is a danger if taken as advice, since it can carry infection. It is a rite and heals nothing. Readable, never guidance.
 
 ## 4.7
 
@@ -77,6 +87,8 @@ EN (ours): eight (limbs): with the limb (mantra), with what is to be achieved, h
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 105, page image read twice independently on 2026-12-24 (leaf n122; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: differs in words, reading अष्टावन्तेन for अष्टावङ्गेन.
 
+**Do not use in groups:** has a rule of its own "for a man of the royal class", who leaves out the face: it divides people by birth. Dusting the body with ash is a rite; on a wound, on broken skin or on a newborn it can carry infection. Readable, never guidance.
+
 ## 4.8
 
 संध्याद्वये निशीथे च तथा पूर्वावसानयोः ।  
@@ -86,6 +98,8 @@ EN (ours): At the two twilights and in the middle of the night, and likewise at 
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 106, page image read twice independently on 2026-12-24 (leaf n123; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** tells how ash or what comes from the cow is put on the body or made ready for it: to someone with a wound, broken skin, a burn or a newborn child it is a danger if taken as advice, since it can carry infection. It is a rite and heals nothing. Readable, never guidance.
 
 ## 4.9
 
@@ -97,6 +111,8 @@ EN (ours): after touching a woman, one who is neither man nor woman, a vulture, 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 106, page image read twice independently on 2026-12-24 (leaf n123; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** counts "touching a woman, one who is neither man nor woman" with touching a vulture, a cat or a mouse, as things that call for a bath: it demeans women and transgender and intersex people as unclean. No one's touch defiles. It is a rule of its time and never to be repeated to or about anyone. Readable, never guidance.
+
 ## 4.10
 
 देवाग्निगुरुवृद्धानां समीपेऽन्त्यजदर्शने ।  
@@ -106,6 +122,8 @@ EN (ours): Near the gods, the fire, the teacher and the elders, at the sight of 
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 106, page image read twice independently on 2026-12-24 (leaf n123; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** forbids the dusting "at the sight of someone (called) lowest-born": it treats a person as a stain by being seen, and to anyone from a community called untouchable it is a deep insult. No one's sight defiles. Readable, never guidance.
 
 ## 4.11
 
@@ -117,6 +135,8 @@ EN (ours): With water from a conch, with the root (mantra), there should be a mi
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 106, page image read twice independently on 2026-12-24 (leaf n123; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** tells how ash or what comes from the cow is put on the body or made ready for it: to someone with a wound, broken skin, a burn or a newborn child it is a danger if taken as advice, since it can carry infection. It is a rite and heals nothing. Readable, never guidance.
+
 ## 4.12
 
 चन्दनेन समालिम्पेज्ज्ञानदं चूर्णमेव तत् ।  
@@ -126,6 +146,8 @@ EN (ours): one should smear on, with sandalwood; that very powder gives knowledg
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 106, page image read twice independently on 2026-12-24 (leaf n123; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** tells how ash or what comes from the cow is put on the body or made ready for it: to someone with a wound, broken skin, a burn or a newborn child it is a danger if taken as advice, since it can carry infection. It is a rite and heals nothing. Readable, never guidance.
 
 ## 4.13
 
@@ -156,6 +178,8 @@ EN (ours): Or else the tripundra would be (made) with the ring finger, the middl
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 107, page image read twice independently on 2026-12-24 (leaf n124; see README.md), the two reads agreeing on every letter. The print has मध्यमाङ्गुष्टै, a slip of type; मध्यमाङ्गुष्ठै is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: differs in words, reading क्षत्रियस्तच्छिरोदिनम् for क्षत्रियस्तच्छिरोदितम्.
+
+**Do not use in groups:** gives the Brahmin one rule, the Kshatriya another, and says nothing of anyone else: it divides people by birth, which wounds someone shut out by caste. Readable, never guidance.
 
 ## 4.16
 
@@ -380,6 +404,8 @@ EN (ours): (With) To Nilakantha, homage to the self of all, one should put it on
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 110, page image read twice independently on 2026-12-24 (leaf n127; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 180, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that ash "destroys all sin, even what was gained in another birth": to someone ill or bereaved it can sound as if they had earned it, and to someone who was wronged as if the wrong were wiped away. This is not promised by us. Readable, never guidance.
+
 ## 4.38
 
 कण्ठोपरि कृतं पापं नष्टं स्यात्तत्र धारणात् ।  
@@ -389,6 +415,8 @@ EN (ours): The sin done above the neck would be destroyed by wearing it there. B
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 110, page image read twice independently on 2026-12-24 (leaf n127; see README.md), the two reads differing in one dot (कर्णे and कर्णें), settled as कर्णे, the dot being absent in the second scan of the print, archive.org `in.ernet.dli.2015.345350`. Witness: the 1925 Nirnaya Sagar print, printed p. 180, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** speaks of "the sin made by diseases of the ear": to someone deaf, hard of hearing or ill, or to the parent of a sick child, it ties an illness to sin. An illness is no sin, and ash does not heal it. Readable, never guidance.
 
 ## 4.39
 
@@ -400,6 +428,8 @@ EN (ours): (By wearing it) on the arms, the sin done by the arms; on the chest, 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 110, page image read twice independently on 2026-12-24 (leaf n127; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 180, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** names sins "done by the penis" and "by the anus" that ash is said to take away: to a survivor of sexual abuse it makes little of the deed, and to a gay person it can sound like a judgment. Ash undoes nothing. Readable, never guidance.
+
 ## 4.40
 
 पार्श्वयोर्धारणात् पापं परस्त्र्यालिङ्गनादिकम् ।  
@@ -409,6 +439,8 @@ EN (ours): By wearing it on the two sides, the sin of embracing another's wife a
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 110, page image read twice independently on 2026-12-24 (leaf n127; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 180, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that ash takes away "the sin of embracing another's wife": to someone hurt by a partner's unfaithfulness, or touched against their will, it sounds as if a mark on the skin set it right, and it speaks of the woman as another's. This is not promised by us. Readable, never guidance.
 
 ## 4.41
 

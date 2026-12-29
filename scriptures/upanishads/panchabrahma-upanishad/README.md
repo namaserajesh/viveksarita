@@ -6,9 +6,10 @@ The *Panchabrahma Upanishad*: 41 numbered passages, verse after a short prose op
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-27 from page images read on 2026-12-24, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text पञ्चब्रह्मोपनिषत्, so that is the registry's Devanagari title, and the library's
 English title follows it. The 1925 Nirnaya Sagar print adds ॥ ९६ ॥, its number in that book, and closes the text इति
@@ -23,12 +24,24 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Paippalada is asked what was in the beginning and gives the five names of Shiva (1), which are then described one by
-> one (5 to 22). The first four have each a Veda, fire and a color (5 to 17); Ishana is the witness of the intellect,
-> with space as its self (19 to 21). The gods, deluded by maya, do not know him (24). All that is seen and heard has
-> the five as its self, and one who dissolves it in the self knows: I am that (26 to 28). The mantra of five syllables
-> is to be murmured (30). As with clay, copper and iron, the effect is only the cause (35 to 37), which is pure
-> consciousness (39). Shiva is the witness in the heart (40, 41).
+> This short text is about five names of the god Shiva, which it calls the five Brahmans (26). Brahman is the
+> Upanishads' word for the highest reality. It opens with questions to the sage Paippalada: what was there in the
+> beginning, and what was born? He answers with the names Sadyojata, Aghora, Vamadeva, Tatpurusha and Ishana (1). Then
+> Mahesha, the great Lord, who is Shiva, speaks (4). Each name is matched with other things, among them an element:
+> Sadyojata with earth, Aghora with water, Vamadeva with fire, Tatpurusha with air and Ishana with space (5 to 20).
+> The text also says that these names give the fruit of every wish, good fortune and lordship, and it calls one of
+> them a medicine for all ailments (6, 9, 13, 17). That is praise and it is not true as a promise: a name heals no
+> illness and brings no wealth.
+>
+> Beyond the five is one who shines by his own light and through no other cause (22, 23), and all the gods, the text
+> says, are deluded and do not know him (24). Whatever is seen and heard has the five as its self (26). The one who
+> knows is to think "I am that", and such a person is called deathless and liberated (28, 29). The mantra of five
+> syllables, which begins with na and ends with ya, is to be murmured (30). The last part gives reasons. From one lump
+> of clay all that is made of clay is understood, since the thing made is not different from what it is made of (35);
+> in the same way the cause of everything is one, and difference is only a false appearance (37 to 39). That teaching
+> is about the one cause, and it does not make the differences between people's lives, or a wrong done to someone,
+> unreal. The text ends in the heart: the small space within it is Shiva (40), who stands there as the witness of all,
+> without distinction (41).
 
 ## Numbering
 
@@ -225,6 +238,72 @@ Places marked as uncertain:
   "his".
 - 34: a clause without a main sentence; "(That)" is supplied.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Panchabrahma Upanishad teaches
+   five names of Shiva and the one cause behind them, and it rests on the Upanishads' own belief; in a mixed-faith
+   thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`panchabrahma.md`](panchabrahma.md), copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it
+   out), and give the reference and our meaning in the same message. Quote only the words the row gives. The meaning
+   beside them is the part of our own line that goes with those words.
+2. Format: `Panchabrahma 3: "तस्मै नमो महादेवाय महारुद्राय" (To him be homage, to Mahadeva, to Maharudra).`
+3. Hard lines apply: a line supports the point and never labels a person. The text places Shiva above all the gods
+   (18, 24); never use it to rank one person's god over another's.
+4. **The names are no medicine and no source of money.** Never offer a name, a mantra or a color of this text to
+   someone who is ill or in need. Never use the lines on oneness (37 to 39) to tell a person that their pain, or a
+   wrong done to them, is not real.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Opening a reading among worshipers of Shiva | **3** | तस्मै नमो महादेवाय महारुद्राय | To him be homage, to Mahadeva, to Maharudra. The whole passage. Both names are of Shiva: the great god, and the great Rudra |
+| A talk on cause and effect: what stays the same in all the things made from one stuff | **35** | एकेनैव तु पिण्डेन मृत्तिकायाश्च गौतम । विज्ञातं मृण्मयं सर्वं मृदभिन्नं हि कार्यकम् | By just one lump of clay, Gautama, all that is made of clay is understood, for the effect is not different from clay. The whole verse. Chandogya 6.1.4 has the same picture. It is about things and their cause, never about people being all alike |
+| Someone asks where Shiva is to be looked for, among people who worship him | **40** | पुण्डरीकं तु तन्मध्ये आकाशो दहरोऽस्ति तत् । स शिवः सच्चिदानन्दः | a lotus, and in the middle of it a small space: that is Shiva, being, consciousness and bliss. Quote these words only. The lotus is the heart, inside the "city of Brahman", which is the body |
+| The one presence within everyone, in a group that shares the tradition | **41** | अयं हृदि स्थितः साक्षी सर्वेषामविशेषतः | This one stands in the heart as the witness of all, without distinction. The first half of the verse only. "Without distinction" says that no one is left out |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| I collect facts and still miss what they rest on | **34** | यस्य श्रवणमात्रेणाश्रुतमेव श्रुतं भवेत् । अमतं च मतं ज्ञातमविज्ञातं च | by the mere hearing of which even the unheard would become heard, and the unthought thought, and what is not understood known. The verse without the name Shakala. It points to one cause behind many things; it does not make study needless |
+| Before a practice: turning to what sees my thoughts | **19** | ईशानं परमं विद्यात् प्रेरकं बुद्धिसाक्षिणम् | One should know Ishana as the highest, the impeller, the witness of the intellect. The first half of the verse only. ईशान is "the ruler", a name of Shiva |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here. The table is made from the caution lines in the verse file by a script, so the two agree.
+
+| Passages | Why |
+|---|---|
+| 6 | Says that the name Sadyojata "gives the fruit of everything wished for": to someone longing for a child, a cure, a partner or money it raises a false hope. No name does this, and it is not promised by us. Never guidance |
+| 8, 9 | Praises the name Aghora as a power that destroys all evils, quells the wicked and gives all lordship: to someone who was harmed it can sound as if a name would have protected them, and to someone in a quarrel it can feed the wish to crush the other side. A name does neither. Never guidance |
+| 13 | Calls the name Vamadeva "the giver of every good fortune to people, the giver of the fruit of all deeds": to someone poor, ill or unlucky it raises a false hope, and it can sound as if their lack were a lack of devotion. This is not promised by us. Never guidance |
+| 17 | Calls the name Tatpurusha "the medicine for all ailments of mind and body" and says "it grants desires": this is not true, and to someone with an illness of the body or the mind it can delay real help. A person who is ill needs a doctor. Never guidance |
+| 24 | Says that "all the gods do not know Mahadeva" and that they are "deluded by the maya of Shambhu": to someone who prays to another god it calls that god blind. It is praise from within one faith. Never guidance |
+| 25 | Says "That Brahman I am, the highest place": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It is said of the one self, not of any one person. Never guidance |
+| 28, 29 | Says that one who knows this becomes Brahman and deathless, and is liberated without a doubt: to someone dying or bereaved it reads as a promise about death that nobody can make, and to someone who believes they are God or cannot die it can feed the delusion. Never guidance |
+| 39 | Says that "difference is everywhere only a false appearance": to someone treated unjustly, or who is told that their pain is not real, it wounds, and to someone for whom the world feels unreal it can make that worse. It speaks of the one cause behind things, not of people's lives. Never guidance |
+
+The rest of the text (1 to 5, 7, 10 to 12, 14 to 16, 18 to 23, 26, 27, 30 to 38, 40, 41) carries no caution. Of it, 3,
+35, 40, 41 are in Index A and 19, 34 in Index B. 2, 4 and 5 lead into the teaching, 7, 10 to 12, 14 to 16, 18 and 20
+to 23 describe the five names and the one beyond them, 26, 27 and 30 to 33 tell how to know and to murmur them, and 36
+to 38 carry the reasoning on; they are in no index.
+
+**Leads tested.** The leads in 6, 8, 9, 13, 17 and 39 held and none was dropped; 8 and 9 share one caution, since the
+sentence runs on. Added on reading every passage: 24 (the gods called deluded), 25 ("I am" Brahman) and 28 and 29
+(deathless and liberated). 38 calls speech of difference false; it was looked at with 39 and is covered by rule 4.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- One stuff in many things: Panchabrahma 35 (Index A), beside Chandogya 6.1.4.
+- Looking for the divine within, for a group that shares the tradition: Panchabrahma 40 and 41 (Index A).
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-24, ingest.** Two readers transcribed the 41 passages from the page images of the 1925 Adyar print, each
@@ -241,18 +320,19 @@ Places marked as uncertain:
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   base text. English changed in 28 and 29 ("becomes" and "knows" for "would become" and "would know"). No Sanskrit
   letter and no status changed.
+- **2026-12-29, stage 4.** Every passage was read for cautions, not only the leads. Added: How to use a line, Index A
+  (4 lines), Index B (2 lines), the do-not-use list, MAP candidates (no MAP row), and a caution line in the block of
+  10 passages (6, 8, 9, 13, 17, 24, 25, 28, 29, 39), with their rows in `docs/caution-labels.tsv`. No Sanskrit,
+  English line or status was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
+  opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
+  ours.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **6:** Never quote as a promise that a mantra will bring what someone wishes for.
-  - **8 and 9:** Never quote to someone who was harmed, as if the wrong were wiped away or would not come again.
-  - **13:** Never quote as a promise of good fortune to someone who is poor or in trouble. Never quote to someone who
-    is suffering, as if they had earned it: it speaks of the fruit of all deeds.
-  - **17:** Never quote to someone who is ill, in body or mind, or to those who care for them: it calls a mantra the
-    medicine for all ailments.
-  - **39:** Never quote to someone who feels that nothing around them is real: it calls difference a false appearance.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
   is ours.

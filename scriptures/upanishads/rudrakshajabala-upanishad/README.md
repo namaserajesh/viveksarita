@@ -6,9 +6,10 @@ one file, [`rudrakshajabala.md`](rudrakshajabala.md).
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-27 from page images read on 2026-12-24, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text रुद्राक्षजाबालोपनिषत्, so that is the registry's Devanagari title, and the
 library's English title follows it. The text calls itself by the same name in 49 (रुद्राक्षजाबालोपनिषदं). The 1925
@@ -22,12 +23,22 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Bhusunda asks how the rudraksha beads arose and what comes from wearing them (1). Kalagnirudra says they grew from
-> the drops that fell from his eyes (2, 4, 5) and tells their merit (6 to 8). He sorts them by size (8, 9), gives each
-> of the four classes its color (10 to 12), and tells good beads from bad (13 to 17). Then come the numbers, places
-> and mantras for wearing them (17 to 25), and the beads of one to fourteen faces with their deities and fruits (27 to
-> 42). Foods to avoid (43) and special days (44) follow. Sanatkumara and other sages ask again, and the name is
-> explained as Rudra's eye (46, 47). The end promises fruits for wearing the beads (48) and for study (49).
+> This text is about the rudraksha, the rough brown seed that worshipers of Shiva wear as beads. The word means "the
+> eye of Rudra", and Rudra is a name of Shiva. The sage Bhusunda asks Kalagnirudra, who is Rudra as the fire of time,
+> how the beads arose and what comes from wearing them (1). The answer is a story: he closed his eyes for the slaying
+> of the demons of the three cities, drops of water fell from them, and trees grew where the teardrops fell (2, 4, 5).
+> Then the text sorts the beads. It gives their sizes (8, 9), says which are good and which to avoid (13 to 17), and
+> tells how many to wear and where (17 to 22) and with which mantras (23 to 25). It names a deity for each bead of one
+> to fourteen faces, the lines that run down the seed (27 to 42).
+>
+> The text makes large promises for the beads. Wearing one brings merit counted in crores, tens of millions (6 to 8).
+> A bead drives away the sin of killing a man (31), gives prosperity and health (32, 34), intelligence and knowledge
+> (33, 35), and takes away every disease (42). None of this is true as a promise: a seed cures nothing, undoes no
+> killing and brings no money, and a costly bead does no more than a cheap one. There is a second hard part. The text
+> says that the trees were born in four classes by Shiva's command, sorts the beads by color into the same four, and
+> gives each class of people its own (10 to 12). We do not share that ranking. At the end the sages ask once more, the
+> name is explained again (46, 47), and great fruits are promised for wearing the beads (48) and for studying the text
+> (49).
 
 ## Numbering
 
@@ -240,6 +251,79 @@ Places marked as uncertain:
 - 44: पूर्णेषु दिवसेषु, "on full days", is not explained.
 - 49: राक्षोघ्नं मृत्युतारकम् has no noun near it; "(this)" is supplied.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Rudrakshajabala Upanishad teaches
+   the wearing of rudraksha beads by worshipers of Shiva, and it rests on the Upanishads' own belief; in a mixed-faith
+   thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`rudrakshajabala.md`](rudrakshajabala.md), copy the Sanskrit exactly (a hyphen at a line end is the print's; leave
+   it out), and give the reference and our meaning in the same message. Quote only the words the row gives. The
+   meaning beside them is the part of our own line that goes with those words.
+2. Format: `Rudrakshajabala 47: "रुद्रस्य नयनादुत्पन्ना रुद्राक्षा इति लोके ख्यायन्ते" (The rudrakshas arose from Rudra's eye: so they are known in the world).`
+3. Hard lines apply: a line supports the point and never labels a person. 10 to 12 sort beads and people by class;
+   never use them to tell anyone what they may wear.
+4. **Never use this text to sell a bead or to treat an illness.** Do not hand its figures and promises to anyone who
+   is ill, in debt or in need, and never set a bead in the place of a doctor. A string on a small child, or one worn
+   in sleep (21), can choke; the text does not say so.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Someone asks what the word rudraksha means | **47** | रुद्रस्य नयनादुत्पन्ना रुद्राक्षा इति लोके ख्यायन्ते | The rudrakshas arose from Rudra's eye: so they are known in the world. Quote this sentence only. अक्ष is "eye" here. It is a story about a name, not a fact about a tree |
+| Worshipers of Brahma, Vishnu and Shiva, and a bead that one of them wears | **45** | रुद्राक्षमूलं तद्ब्रह्मा तन्नाळं विष्णुरेव च । तन्मुखं रुद्र इत्याहुस्तद्बिन्दुः सर्वदेवताः | The root of the rudraksha is Brahma, and its stalk is Vishnu. Its face is Rudra, they say. Its dot is all the deities. The whole verse. It finds all the gods in one seed; it promises nothing to the wearer |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Tempted to shade the truth while I keep up my outward practice | **36** | तद्धारणादिमे प्रीता भवेयुः सत्यवादिनः | From wearing it, these would be pleased with one who speaks the truth. The second half of the verse only. "These" are the eight Vasus and Ganga. Read it for its last word: the sign counts for little without the truth |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here. The table is made from the caution lines in the verse file by a script, so the two agree.
+
+| Passages | Why |
+|---|---|
+| 2 | Speaks of "the slaying of (the demons of) the three cities" and promises the fruit of giving ten cows "by merely uttering their name": to someone in need it raises a false hope, and it can be used to sell beads. No word and no seed does this. Never guidance |
+| 6 | Says that a bead "takes away the sin of devotees, done by day and by night": to someone who was wronged it can sound as if the wrongdoer needed only to wear a seed, and to someone burdened by guilt it takes the place of making amends. This is not promised by us. Never guidance |
+| 7, 8 | Counts the merit of wearing a bead and murmuring on it in crores: to someone poor or in trouble it can work as pressure to buy. The figures are praise and are not true as a measure of anything. Never guidance |
+| 10, 12 | Sorts beads and people by the four classes and gives each class its own: to someone told what their birth allows them it wounds. Nobody's birth decides what they may wear. Never guidance |
+| 11 | Ties a color to each class, white to Brahmins and black to Shudras: to someone hurt over caste or over the color of their skin it wounds. No color is above another. Never guidance |
+| 22 | Calls three hundred beads the lowest and says that "a thousand is declared the highest": to someone short of money it can sound as if devotion were measured by what one can buy. Never guidance |
+| 27 | Says that one who wears a one-faced bead and has conquered the senses "dissolves into the highest reality": such beads are sold at a high price on words like these, and to someone dying or thinking of ending their life "dissolves" can sound like a call. No bead frees anyone. Never guidance |
+| 31 | Says that the five-faced bead "drives away even the killing of a man": to a family that lost someone to a killing it wounds, and to someone who did harm it can sound like leave. This is not true: nothing worn on the body undoes a killing. Never guidance |
+| 32, 34 | Promises great prosperity and great health from wearing a bead: to someone ill it can delay real help, and to someone poor it raises a false hope. This is not true: a seed heals nothing and earns nothing. Never guidance |
+| 33, 35 | Promises intelligence, understanding or knowledge from wearing a bead: to a student who struggles, or to the parents of a child who learns slowly, it raises a false hope and can work as pressure to buy. No bead gives knowledge. Never guidance |
+| 38 | Names Yama, the god of death, as the deity of the ten-faced bead: to someone dying, bereaved or afraid of death it frightens. The calm that it promises "there is no doubt" about is not promised by us. Never guidance |
+| 39 | Says of the eleven-faced bead that its deity "always increases good fortune": to someone poor, unlucky or longing for a marriage it raises a false hope. This is not promised by us. Never guidance |
+| 41 | Says that the thirteen-faced bead "gives what is desired" and that Kamadeva, the god of desire, becomes gracious: to someone longing for a cure, a child, a partner or money it raises a false hope. No bead wins another person or grants a wish. Never guidance |
+| 42 | Says that the fourteen-faced bead "takes away every disease, and one would always gain health": to someone ill, or to those who care for them, it is dangerous. This is not true: an illness needs a doctor. Never guidance |
+| 43 | Lists liquor, meat, garlic, onion and "the village pig" as "what is not to be eaten": it is a rule for wearers of the beads, and turned on others it shames people and whole communities for their food. Never guidance |
+| 44 | Says that one who wears a bead on certain days "is at once freed from all sins": to someone who was wronged it can sound as if the wrong were wiped away, and to someone burdened by guilt it takes the place of making amends. This is not promised by us. Never guidance |
+| 48 | Promises "the fruit of giving a crore of cows" and more for a bead worn in the right place: to someone poor or in trouble it can work as pressure to buy. The figures are praise and are not true as a measure of anything. Never guidance |
+| 49 | Names "a Brahmin who studies this", says that one is purified "of talking with the fallen", and wipes away "killing a Brahmin, drinking liquor, stealing gold": it tells some that speaking with them defiles, and those who were wronged that a recitation undoes it. "Carries across death" and not returning again are no word for someone gravely ill or thinking of ending their life. None of this is promised by us. Never guidance |
+
+The rest of the text (1, 3 to 5, 9, 13 to 21, 23 to 26, 28 to 30, 36, 37, 40, 45 to 47) carries no caution. Of it, 45,
+47 are in Index A and 36 in Index B. 1, 3 and 26 are questions, 4 and 5 tell of the teardrops, 9 and 13 to 21 describe
+the beads and where to wear them, 23 to 25 give the mantras, 28 to 30, 37 and 40 name deities who are pleased with the
+wearer, and 46 brings the sages together; they are in no index.
+
+**Leads tested.** The leads in 6, 7, 8, 10, 11, 12, 31, 32, 34, 38, 41 to 44, 48 and 49 held and none was dropped.
+Added on reading every passage: 2 (merit for saying the name), 22 (more beads, more merit), 27 (dissolving), 33 and 35
+(intelligence and knowledge) and 39 (good fortune). 21 has the beads worn asleep; rule 4 covers the danger.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- An outward sign and a truthful tongue: Rudrakshajabala 36 (Index B).
+- The gods together in one sign, for a group that shares the tradition: Rudrakshajabala 45 (Index A).
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-24, ingest.** Two readers transcribed the 49 passages from the page images of the 1925 Adyar print, each
@@ -256,39 +340,19 @@ Places marked as uncertain:
   reported 23 points. A fresh reader checked each against the Sanskrit and the commentary printed with the base text.
   English changed in 8, 9, 25 and 38, in wording only; 19 and 40 joined the list of uncertain places, and caution
   leads were added for 7, 8 and 41. No Sanskrit letter and no status changed.
+- **2026-12-29, stage 4.** Every passage was read for cautions, not only the leads. Added: How to use a line, Index A
+  (2 lines), Index B (1 line), the do-not-use list, MAP candidates (no MAP row), and a caution line in the block of 22
+  passages (2, 6 to 8, 10 to 12, 22, 27, 31 to 35, 38, 39, 41 to 44, 48, 49), with their rows in
+  `docs/caution-labels.tsv`. No Sanskrit, English line or status was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
+  opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
+  ours.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **6:** Never quote as leave to do harm, or to someone who has been wronged: it says that wearing a bead takes away
-    sin.
-  - **7 and 8:** Never quote to sell beads, or to press anyone in need to buy or wear them: they promise great merit
-    for wearing a bead and murmuring on it.
-  - **10:** Never quote to tell anyone which beads their birth or caste allows them, or that it ranks them: it sorts
-    beads and people by the four classes in the terms of its time.
-  - **11:** Never quote to tie skin color or worth to caste: it sorts beads by the four classes in the terms of its
-    time.
-  - **12:** Never quote to tell anyone which beads their birth or caste allows them, or that it ranks them: it sorts
-    beads and people by the four classes in the terms of its time.
-  - **31:** Never quote as leave to do harm, or to someone who has lost a person to killing: it says that a bead
-    drives away the sin of killing.
-  - **32:** Never quote to someone who is ill, or in place of medical care: it promises health from wearing a bead.
-  - **34:** Never quote to someone who is ill, or in place of medical care: it promises health from wearing a bead.
-  - **38:** Never quote to someone who is dying, bereaved or afraid of death: it names the god of death.
-  - **41:** Never quote to someone longing for a cure, a child, a partner or money: "gives what is desired" is
-    praise of a bead and would raise false hope.
-  - **42:** Never quote to someone who is ill, or in place of medical care: it says that a bead takes away every
-    disease.
-  - **43:** Never quote to shame people for what they eat, or to set one community's food above another's: it is a
-    rule for wearers of the beads.
-  - **44:** Never quote as leave to do harm, or to someone who has been wronged: it says that wearing a bead frees
-    from all sins at once.
-  - **48:** Never quote to sell beads, or to press anyone in need to buy or wear them: it promises great rewards for
-    wearing a bead.
-  - **49:** Never quote to tell anyone that speaking with them defiles, or that their birth shuts them out; and never
-    as leave to do harm, to someone wronged by such acts, or to someone dying or thinking of ending their life: it
-    speaks of "the fallen", wipes away grave sins by recitation, and praises not returning again.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
   is ours.
