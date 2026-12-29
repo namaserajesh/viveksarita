@@ -23,13 +23,13 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> This text is about the rudraksha, the rough brown seed that worshipers of Shiva wear as beads. The word means "the
-> eye of Rudra", and Rudra is a name of Shiva. The sage Bhusunda asks Kalagnirudra, who is Rudra as the fire of time,
-> how the beads arose and what comes from wearing them (1). The answer is a story: he closed his eyes for the slaying
-> of the demons of the three cities, drops of water fell from them, and trees grew where the teardrops fell (2, 4, 5).
-> Then the text sorts the beads. It gives their sizes (8, 9), says which are good and which to avoid (13 to 17), and
-> tells how many to wear and where (17 to 22) and with which mantras (23 to 25). It names a deity for each bead of one
-> to fourteen faces, the lines that run down the seed (27 to 42).
+> The Rudrakshajabala Upanishad is about the rudraksha, the rough brown seed that worshipers of Shiva wear as beads.
+> The word means "the eye of Rudra", and Rudra is a name of Shiva. Bhusunda asks Kalagnirudra, whose name means Rudra
+> as the fire of time, how the beads arose and what comes from wearing them (1). The answer is a story: he closed his
+> eyes for the slaying of the demons of the three cities, drops of water fell from them, and trees grew where the
+> teardrops fell (2, 4, 5). Then the text sorts the beads. It gives their sizes (8, 9), says which are good and which
+> to avoid (13 to 17), and tells how many to wear and where (17 to 22) and with which mantras, sacred words (23 to
+> 25). It names a deity for each bead of one to fourteen faces, the lines that run down the seed (27 to 42).
 >
 > The text makes large promises for the beads. Wearing one brings merit counted in crores, tens of millions (6 to 8).
 > A bead drives away the sin of killing a man (31), gives prosperity and health (32, 34), intelligence and knowledge

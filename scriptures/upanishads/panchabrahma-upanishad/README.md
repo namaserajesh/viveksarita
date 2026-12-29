@@ -24,24 +24,24 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> This short text is about five names of the god Shiva, which it calls the five Brahmans (26). Brahman is the
-> Upanishads' word for the highest reality. It opens with questions to the sage Paippalada: what was there in the
-> beginning, and what was born? He answers with the names Sadyojata, Aghora, Vamadeva, Tatpurusha and Ishana (1). Then
-> Mahesha, the great Lord, who is Shiva, speaks (4). Each name is matched with other things, among them an element:
-> Sadyojata with earth, Aghora with water, Vamadeva with fire, Tatpurusha with air and Ishana with space (5 to 20).
-> The text also says that these names give the fruit of every wish, good fortune and lordship, and it calls one of
-> them a medicine for all ailments (6, 9, 13, 17). That is praise and it is not true as a promise: a name heals no
-> illness and brings no wealth.
+> The Panchabrahma Upanishad is a short text about five names of the god Shiva, which it calls the five Brahmans (26).
+> Brahman is the Upanishads' word for the highest reality. It opens with questions to Paippalada: what was there in
+> the beginning, and what was born? He answers with the names Sadyojata, Aghora, Vamadeva, Tatpurusha and Ishana (1).
+> Then Mahesha, the great Lord, who is Shiva, speaks (4). Each name is matched with other things, among them an
+> element: Sadyojata with earth, Aghora with water, Vamadeva with fire, Tatpurusha with air and Ishana with space (5
+> to 20). The text also says that these names give the fruit of every wish, good fortune and lordship, and it calls
+> one of them a medicine for all ailments (6, 9, 13, 17). That is praise and it is not true as a promise: a name heals
+> no illness and brings no wealth.
 >
 > Beyond the five is one who shines by his own light and through no other cause (22, 23), and all the gods, the text
 > says, are deluded and do not know him (24). Whatever is seen and heard has the five as its self (26). The one who
-> knows is to think "I am that", and such a person is called deathless and liberated (28, 29). The mantra of five
-> syllables, which begins with na and ends with ya, is to be murmured (30). The last part gives reasons. From one lump
-> of clay all that is made of clay is understood, since the thing made is not different from what it is made of (35);
-> in the same way the cause of everything is one, and difference is only a false appearance (37 to 39). That teaching
-> is about the one cause, and it does not make the differences between people's lives, or a wrong done to someone,
-> unreal. The text ends in the heart: the small space within it is Shiva (40), who stands there as the witness of all,
-> without distinction (41).
+> knows is to think "I am that", and such a person is called deathless and liberated (28, 29). The mantra (sacred
+> words) of five syllables, which begins with na and ends with ya, is to be murmured (30). The last part gives
+> reasons. From one lump of clay all that is made of clay is understood, since the thing made is not different from
+> what it is made of (35); in the same way the cause of everything is one, and difference is only a false appearance
+> (37 to 39). That teaching is about the one cause, and it does not make the differences between people's lives, or a
+> wrong done to someone, unreal. The text ends in the heart: the small space within it is Shiva (40), who stands there
+> as the witness of all, without distinction (41).
 
 ## Numbering
 

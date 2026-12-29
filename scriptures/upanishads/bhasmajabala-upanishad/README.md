@@ -28,13 +28,13 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> This prose text is about ash, the worship of Shiva and the city of Kashi, which is Varanasi. The sage Bhusunda
-> Jabala bows to Mahadeva, who is Shiva, and asks for the rule of the tripundra, the three lines of ash (1.1). Part 1
-> tells how the ash is made from cow dung, blessed, and put on the body with a mantra for each place (1.3 to 1.6).
-> Brahmins, it says, must wear it three times a day and may not eat or pray without it, and one who leaves it off
-> falls into fault and has to stand in water and fast (1.7 to 1.9). This is a duty set for one class, and we put it on
-> nobody. The text says that ash purifies one of theft and of killing a mother or father (1.11). We do not promise
-> that: no rite undoes a killing.
+> The Bhasmajabala Upanishad is a prose text about ash, the worship of Shiva and the city of Kashi, which is Varanasi.
+> Bhusunda Jabala bows to Mahadeva, who is Shiva, and asks for the rule of the tripundra, the three lines of ash
+> (1.1). Part 1 tells how the ash is made from cow dung, blessed, and put on the body with a mantra (sacred words) for
+> each place (1.3 to 1.6). Brahmins, it says, must wear it three times a day and may not eat or pray without it, and
+> one who leaves it off falls into fault and has to stand in water and fast (1.7 to 1.9). This is a duty set for one
+> caste, and we put it on nobody. The text says that ash purifies one of theft and of killing a mother or father
+> (1.11). That is not true: no rite undoes a killing.
 >
 > In part 2 Shiva speaks of himself. He describes the daily worship (2.2 to 2.4) and says that he is Soma, the self
 > within all, the one in whom all is founded (2.5 to 2.11). Then he turns to Kashi. Those who die there enter into him

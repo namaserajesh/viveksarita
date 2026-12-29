@@ -23,14 +23,14 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> This text praises Shiva as the highest of the gods. Paippalada asks Brahma, the creator, which of Brahma, Vishnu and
-> Rudra is the greater one, who should be meditated on (1). Rudra is another name of Shiva. Brahma answers that the
-> highest Lord made him, gave him the Vedas and is the father of the gods (3 to 5). Then come stories of Shiva's
-> strength. In the form named Sharabha he killed Nrisimha, the man-lion form of Vishnu (6). He tore Vishnu with his
-> claws "out of compassion" (8), drank the burning poison halahala (11), received Vishnu's eye in worship and gave him
-> the discus (12), bound Vishnu with serpents (13), and turned to ash the forms of Vishnu from the fish to the dwarf
-> (15). These are the text's own claims of rank, told from the side of Shiva's worshipers. To a worshiper of Vishnu
-> they are painful, and we do not repeat them as true or as fair.
+> The Sharabha Upanishad praises Shiva as the highest of the gods. Paippalada asks Brahma, the creator, which of
+> Brahma, Vishnu and Rudra is the greater one, who should be meditated on (1). Rudra is another name of Shiva. Brahma
+> answers that the highest Lord made him, gave him the Vedas and is the father of the gods (3 to 5). Then come stories
+> of Shiva's strength. In the form named Sharabha he killed Nrisimha, the man-lion form of Vishnu (6). He tore Vishnu
+> with his claws "out of compassion" (8), drank the burning poison halahala (11), received Vishnu's eye in worship and
+> gave him the discus (12), bound Vishnu with serpents (13), and turned to ash the forms of Vishnu from the fish to
+> the dwarf (15). These are the text's own claims of rank, told from the side of Shiva's worshipers. To a worshiper of
+> Vishnu they are painful, and we do not repeat them as true or as fair.
 >
 > The gods then ask for forgiveness (16), and Shiva grants their prayer and protects all creatures (18). The rest is
 > calmer in part: one who knows the bliss of Brahman, the highest reality, fears nothing (20), the self is smaller
@@ -38,8 +38,8 @@ Guide with a `Guide: yes` line.
 > be gracious (28). But the text goes back to ranking: none is equal to Shiva (32), all other gods are to be given up
 > (33), and he alone is to be meditated on (34). It is not to be given to just anyone, and one who denies is named
 > beside the ungrateful and the evil (35). At the end it promises that a "twice-born person", a man of the three upper
-> classes, who studies it is freed from births and purified of drink, theft and killing (39). We do not promise that,
-> and we do not share the limit by birth: no reading undoes a killing.
+> castes, who studies it is freed from births and purified of drink, theft and killing (39). That is not true: no
+> reading undoes a killing. We do not promise an end to births, and we do not share the limit by birth.
 
 ## Numbering
 

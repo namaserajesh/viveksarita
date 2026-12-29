@@ -21,15 +21,15 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> This is a short verse text on Rudra, a name of the god Shiva, and on the one consciousness that it finds in Shiva
-> and in every living being. Shuka bows to his father Vyasa and asks which god is in all the gods (1). Vyasa answers
-> that Rudra has the nature of all the gods, and all the gods have the nature of Shiva (3). Those who bow to Govinda,
-> a name of Vishnu, bow to Shankara, a name of Shiva (5). The other side of this is hard: those who do not know Rudra,
-> it says, do not know Vishnu either (6). Then Rudra and the goddess Uma, his wife, are greeted as pairs: man and
-> woman, sun and shadow, day and night, scent and flower (17 to 23). Some of these pairs give the woman the lesser
-> part, as people of that time saw it. The text says that calling Rudra's name frees one from all sins (16), and even
-> that a killer of a Brahmin is freed by this mantra in the middle of water (25). We do not promise that: no word
-> undoes a killing, and nobody should go into deep water for it.
+> The Rudrahridaya Upanishad is a short verse text on Rudra, a name of the god Shiva, and on the one consciousness
+> that it finds in Shiva and in every living being. Shuka bows to his father Vyasa and asks which god is in all the
+> gods (1). Vyasa answers that Rudra has the nature of all the gods, and all the gods have the nature of Shiva (3).
+> Those who bow to Govinda, a name of Vishnu, bow to Shankara, a name of Shiva (5). The other side of this is hard:
+> those who do not know Rudra, it says, do not know Vishnu either (6). Then Rudra and the goddess Uma, his wife, are
+> greeted as pairs: man and woman, sun and shadow, day and night, scent and flower (17 to 23). Some of these pairs
+> give the woman the lesser part, as people of that time saw it. The text says that calling Rudra's name frees one
+> from all sins (16), and even that a killer of a Brahmin is freed by this mantra in the middle of water (25). That is
+> not true: no word undoes a killing, and nobody should go into deep water for it.
 >
 > From 26 the text turns to knowledge. The highest Brahman, the highest reality, is the ground of all and out of the
 > range of speech and mind (26). Two kinds of knowledge are named, a lower one, the Vedas and the studies that go with

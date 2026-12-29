@@ -34,13 +34,14 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> This is a long text about ash: how worshipers of Shiva make it, what it stands for, and how they wear it. The sage
-> Bhusunda asks Kalagnirudra, who is Rudra or Shiva as the fire of time, for this teaching (1.3 to 1.9). Ash has five
-> names, and one of them, vibhuti, also means splendor or power (1.15). The world, it says, is made of fire and soma,
-> the drink of the gods and a name of the moon, and ash is the strength of fire (2.3 to 2.13). Part 3 tells how ash is
-> made from cow dung, with a fast, a fire and many mantras (3.2 to 3.38). Part 4 gives the bath of ash, which means
-> dusting the body with it (4.1 to 4.12), and the tripundra, three lines drawn on the body (4.13 to 4.41). This is a
-> rite and no treatment: ash, dung and urine can carry infection and do not belong on a wound or on a newborn child.
+> The Brihajjabala Upanishad is a long text about ash: how worshipers of Shiva make it, what it stands for, and how
+> they wear it. Bhusunda asks Kalagnirudra, whose name means Rudra as the fire of time, and Rudra is a name of Shiva,
+> for this teaching (1.3 to 1.9). Ash has five names, and one of them, vibhuti, also means splendor or power (1.15).
+> The world, it says, is made of fire and soma, the drink of the gods and a name of the moon, and ash is the strength
+> of fire (2.3 to 2.13). Part 3 tells how ash is made from cow dung, with a fast, a fire and many mantras, sacred
+> words (3.2 to 3.38). Part 4 gives the bath of ash, which means dusting the body with it (4.1 to 4.12), and the
+> tripundra, three lines drawn on the body (4.13 to 4.41). This is a rite and no treatment: ash, dung and urine can
+> carry infection and do not belong on a wound or on a newborn child.
 >
 > Much of the text is hard to read today. It gives different ash to different classes of people and stages of life
 > (5.3 to 5.7). It counts touching a woman, or a person who is neither man nor woman, among the things that call for a
