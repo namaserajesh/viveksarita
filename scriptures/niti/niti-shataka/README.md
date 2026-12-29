@@ -180,7 +180,8 @@ with the stored text. It found places where both earlier readers had written the
 | 106 line c | वह्ने- | वन्हे-, an old order of the type | वह्ने- kept |
 
 The print's footnotes confirm its readings in 6, 22 and 85. No English line changes: 85 already had "knocked down". In
-99 the print sets हृदय with its old type for हृ, which is the same letter.
+99 the print sets हृदय with its old type for हृ, which is the same letter. In 22 a dot stands over शत्रुजने,
+which the sense does not want; it is taken as a stray mark.
 
 **Status counts (2026-12-29):** print-checked 103, witness-checked 7 (4, 57, 63, 71, 77, 100, 106), single-source 0,
 doubtful 0.
