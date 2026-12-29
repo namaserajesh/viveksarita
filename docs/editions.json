@@ -362,24 +362,45 @@
   },
   {
    "id": "mr-wikibooks-dasbodh",
-   "title": "Dasbodh, dashakas 11 and 12",
+   "title": "Dasbodh, dashakas 4, 11, 12 and 20",
    "host": "Marathi Wikibooks",
    "url": "https://mr.wikibooks.org/",
    "permalink": "https://mr.wikibooks.org/w/index.php?oldid={rev}",
    "revisions": [
     36658,
-    36664
+    36664,
+    36660,
+    35998
    ],
-   "retrieved": "2026-11-20",
+   "retrieved": "2026-11-20 and 2026-12-27",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "attribution": "Dasbodh, dashakas 11 and 12, from Marathi Wikibooks, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
+   "attribution": "Dasbodh, dashakas 4, 11, 12 and 20, from Marathi Wikibooks, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
    "witnesses": [
     "S. S. Dev's edition, 6th printing, Shaka 1847 (archive.org; the verse text is public domain), read twice from the page images",
     "Shri Dasbodh, Bhat ani Mandali, Pune, 1915 (archive.org; public domain mark)"
    ],
    "changes": "Copied by script, line for line; differences from the Dev print and the corrections made are listed in the text's notes. Each correction is also noted in the Check line of the verse it touches.",
    "log": "scriptures/marathi-saints/dasbodh/README.md#corrections-log"
+  },
+  {
+   "id": "dev-dasbodh-1925",
+   "title": "Dasbodh of Samarth Ramdas, S. S. Dev's edition, 6th printing, Shaka 1847 (1925/26)",
+   "host": "a scan on the Internet Archive (item ksu.k1776.shrimatdasbodhap0000unse), read from the page images",
+   "url": "https://archive.org/details/ksu.k1776.shrimatdasbodhap0000unse",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-29",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Dasbodh 6.1, from S. S. Dev's edition (6th printing, Shaka 1847); the verse text is public domain, credited by choice; scan on the Internet Archive, item ksu.k1776.shrimatdasbodhap0000unse.",
+   "witnesses": [
+    "Shri Dasbodh, Bhat ani Mandali, Pune, 1915 (archive.org; public domain mark), printed pp. 130 to 132, read once",
+    "Marathi Wikibooks, dashaka 6 (revision 36010, CC BY-SA 4.0; compared only: it is in a modernized spelling and does not follow this print)"
+   ],
+   "changes": "The base of samasa 6.1 (printed pp. 193 to 195), the verse text only, read twice from the page images with matching results and kept as printed; the closing number mark of each ovi is rewritten in the library's form. The editor's footnotes are not stored. The same print is the witness for the other samasas.",
+   "log": "scriptures/marathi-saints/dasbodh/README.md#sources-and-rights",
+   "note": "Printed in 1925 or 1926; the poem is of the 17th century, and only its verse text is stored."
   },
   {
    "id": "panini-office-brihadaranyaka-1916",

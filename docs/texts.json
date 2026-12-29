@@ -2098,7 +2098,7 @@
    "icon": null,
    "unit": "samasas",
    "numbering": "Cited by dashaka, samasa and ovi, as on the Marathi Wikibooks pages: 12.10.39 is dashaka 12, samasa 10, ovi 39.",
-   "blurb": "Samarth Ramdas’s Marathi teaching on effort, conduct and leading people: a selection of three samasas.",
+   "blurb": "Samarth Ramdas’s Marathi teaching on effort, conduct, leading people, devotion and the search for God: a selection of eight samasas.",
    "aliases": [
     "dasbodh",
     "dasbodha",
@@ -2107,7 +2107,8 @@
    "layer": "guide",
    "released": true,
    "editions": [
-    "mr-wikibooks-dasbodh"
+    "mr-wikibooks-dasbodh",
+    "dev-dasbodh-1925"
    ],
    "cover": {
     "master": "dasbodh",
