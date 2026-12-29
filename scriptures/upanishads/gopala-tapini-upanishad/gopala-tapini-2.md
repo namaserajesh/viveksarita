@@ -11,7 +11,7 @@ The 68 passages of part 2 of the Gopala Tapini Upanishad, from the 1923 Adyar pr
 EN (ours): Once the women of Vraja, full of desire, having stayed the night, spoke to Krishna, Gopala, the Lord of all. Krishna spoke to them. (The women said:) Alms are to be given to a certain Brahmin. (To whom?) To Durvasas.
 
 Status: witness-checked  
-Check: base: the 1923 Adyar print, printed p. 58, page image read twice independently on 2026-12-27 (leaf n83; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: differs in words, reading कृष्ण for कृष्णः before अमुकस्मै.
+Check: base: the 1923 Adyar print, printed p. 58, page image read twice independently on 2026-12-27 (leaf n83; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: differs in words: it has ॐ before एकदा; it reads कृष्ण for कृष्णः before अमुकस्मै.
 
 ## 2.2
 
@@ -55,7 +55,7 @@ Check: base: the 1923 Adyar print, printed p. 60, page image read twice independ
 कथं कृष्णो ब्रह्मचारी कथं दूर्वाशनो मुनिः । तां हि मुख्यां विधाय  
 पूर्वमनुकृत्वा तूष्णीमासुः ॥ ५ ॥  
 
-EN (ours): Among them the best, Gandharvi, (having considered it) with them, said this to him: How is Krishna a (chaste) student? How is the sage one who eats (only) durva grass? The others, having first made her their head and followed her, kept silent.
+EN (ours): Among them the best, Gandharvi, (having considered it) with them, said this to him: How is Krishna a (chaste) student? How is the sage one who eats (only) durva grass? (The others,) having first made her their head and followed her, kept silent.
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 60, page image read twice independently on 2026-12-27 (leaf n85; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: differs in words: it has तं twice before हि वै; it reads दुर्वासनो for दूर्वाशनो.
@@ -431,7 +431,7 @@ Check: base: the 1923 Adyar print, printed p. 70, page image read twice independ
 स होवाचाब्जयोनिश्चतुर्भिर्देवैः कथमेको देवः स्यात् ।  
 एकमक्षरं यद्विश्रुतमनेकाक्षरं कथं संभूतम् ॥ ३९ ॥  
 
-EN (ours): The lotus-born one said: How can the one god be with four gods? The one syllable that is widely heard of, how did it come to be of many syllables?
+EN (ours): The lotus-born one said: How can the one God be with four gods? The one syllable that is widely heard of, how did it come to be of many syllables?
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 70, page image read twice independently on 2026-12-27 (leaf n95; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 519, page image read twice independently on 2026-12-27: agrees in words.
@@ -454,7 +454,7 @@ Check: base: the 1923 Adyar print, printed p. 71, page image read twice independ
 सत्तामात्रं चित्स्वरूपं प्रकाशं व्यापकं तथा ।  
 एकमेवाद्वयं ब्रह्म मायया च चतुष्टयम् ॥ ४१ ॥  
 
-EN (ours): Being alone, whose own nature is consciousness, light, and likewise pervading: Brahman is one only, nondual, and by maya it is fourfold.
+EN (ours): Nothing but being, whose own nature is consciousness, light, and likewise pervading: Brahman is one only, nondual, and by maya it is fourfold.
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 71, page image read twice independently on 2026-12-27 (leaf n96; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 519, page image read twice independently on 2026-12-27: agrees in words.
@@ -485,7 +485,7 @@ Check: base: the 1923 Adyar print, printed p. 71, page image read twice independ
 व्रजस्त्रीजनसंभूतश्रुतिभ्यो ब्रह्मसंगतः ।  
 प्रणवत्वेन प्रकृतित्वं वदन्ति ब्रह्मवादिनः ॥ ४४ ॥  
 
-EN (ours): Rukmini, whose self is Krishna, the maker of the world, is root nature. From the revealed texts that came to be among the women of Vraja, through union with Brahman, those who speak of Brahman declare (her) to be nature, since she is the pranava.
+EN (ours): Rukmini, whose self is Krishna, the maker of the world, is root nature. From the revealed texts that came to be among the women of Vraja, through union with Brahman, those who speak of Brahman declare (her) to be nature, since (she) is the pranava.
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 71, page image read twice independently on 2026-12-27 (leaf n96; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 519, page image read twice independently on 2026-12-27: differs in words, reading मूलप्रकृती for मूलप्रकृति; व्रजस्त्रीजनसंभूतः श्रुतिभ्यो for व्रजस्त्रीजनसंभूतश्रुतिभ्यो; ज्ञानसंगतः for ब्रह्मसंगतः.
@@ -536,7 +536,7 @@ Check: base: the 1923 Adyar print, printed p. 72, page image read twice independ
 हिरण्मयं सौम्यतनुं स्वभक्तायाभयप्रदम् ।  
 ध्यायेन्मनसि मां नित्यं वेणुशृङ्गधरं तु वा ॥ ४९ ॥  
 
-EN (ours): golden, of gentle body, giving freedom from fear to his devotee: so one should always meditate on me in the mind, or else as holding the flute and the horn.
+EN (ours): golden, of gentle body, giving freedom from fear to my own devotee: so one should always meditate on me in the mind, or else as holding the flute and the horn.
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 72, page image read twice independently on 2026-12-27 (leaf n97; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 520, page image read twice independently on 2026-12-27: agrees in words.
@@ -715,7 +715,7 @@ Check: base: the 1923 Adyar print, printed p. 75, page image read twice independ
 EN (ours): Om, to the self of breath: Om, that, the real, bhuh, bhuvah, suvah: to that one, the self of breath, homage, homage. Om, to the revered Krishna, to Govinda, to Gopijanavallabha: Om, that, the real, bhuh, bhuvah, suvah: to that one homage, homage. Om, to the self of the down-breath: Om, that, the real, bhuh, bhuvah, suvah: to that one, the self of the down-breath, homage, homage. Om, to the revered Krishna, to Aniruddha: Om, that, the real, bhuh, bhuvah, suvah: to that one homage, homage. Om, to the self of the through-breath: Om, that, the real, bhuh, bhuvah, suvah: to that one, the self of the through-breath, homage, homage. Om, to the revered Krishna, to Rama: Om, that, the real, bhuh, bhuvah, suvah: to that one homage, homage. Om, to the self of the up-breath: Om, that, the real, bhuh, bhuvah, suvah: to that one, the self of the up-breath, homage, homage. Om, to the revered Krishna, to the son of Devaki: Om, that, the real, bhuh, bhuvah, suvah: to that one homage, homage. Om, to the self of the even breath: Om, that, the real, bhuh, bhuvah, suvah: to that one, the self of the even breath, homage, homage. Om, to the revered Gopala, to his very own nature: Om, that, the real, bhuh, bhuvah, suvah: to that one homage, homage. Om, he who is the self of primal matter, Gopala: Om, that, the real, bhuh, bhuvah, suvah: to that one homage, homage. Om, he who is the self of the senses, Gopala: Om, that, the real, bhuh, bhuvah, suvah: to that one homage, homage. Om, he who is the self of the elements, Gopala: Om, that, the real, bhuh, bhuvah, suvah: to that one homage, homage. Om, he who is the highest person, Gopala: Om, that, the real, bhuh, bhuvah, suvah: to that one homage, homage. Om, he who is Brahman, Brahman indeed with nothing beyond it: Om, that, the real, bhuh, bhuvah, suvah: to that one homage, homage. Om, he who is the self of all beings, Gopala: Om, that, the real, bhuh, bhuvah, suvah: to that one homage, homage. Om, (he who is) waking, dream, deep sleep, the fourth and what is beyond the fourth, the inner controller, Gopala: Om, that, the real, bhuh, bhuvah, suvah: to that one homage, homage.
 
 Status: witness-checked  
-Check: base: the 1923 Adyar print, printed pp. 75 and 76, page image read twice independently on 2026-12-27 (leaves n100 and n101; see README.md), the two reads differing in one word (अपानात्मने and उदानात्मने), settled on the enlarged page image as वा अपानात्मने. Witness: the 1925 Nirnaya Sagar print, printed pp. 520 and 521, page image read twice independently on 2026-12-27: differs in words: it lacks वै (or वा) after सुवस्तस्मै in the five sentences on the breaths and in the one to Govinda; it reads ब्रह्म परं for ब्रह्मापरं.
+Check: base: the 1923 Adyar print, printed pp. 75 and 76, page image read twice independently on 2026-12-27 (leaves n100 and n101; see README.md), the two reads differing in one letter (वा and षा before अपानात्मने), settled as वा: the letter has a stroke across it on the page and looks like ष, but वा stands clear before उदानात्मने. Witness: the 1925 Nirnaya Sagar print, printed pp. 520 and 521, page image read twice independently on 2026-12-27: differs in words: it lacks वै (or वा) after सुवस्तस्मै in the five sentences on the breaths and in the one to Govinda; it reads ब्रह्म परं for ब्रह्मापरं.
 
 ## 2.65
 

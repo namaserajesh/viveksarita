@@ -7,8 +7,8 @@ The *Hayagriva Upanishad*: 20 numbered passages, prose with verses (3 to 5, the 
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is
-registered in `docs/texts.json` with `released: false`.
+rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
+The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text हयग्रीवोपनिषत्, and that is the registry's Devanagari title, which the English
 title follows: Hayagriva, "the horse-necked", is Vishnu with the head of a horse. The 1925 Nirnaya Sagar print adds ॥
@@ -58,11 +58,12 @@ words of 15, the four verses of 15 to 18 are numbered 1 to 4 again, and 19 and 2
   the passages (the first is हयग्रीवमन्त्रमहिमा), his footnotes of variant readings, and Upanishad Brahmayogin's
   commentary with its closing line (इति श्रीमदीशाद्यष्टोत्तरशतोपनिषच्छास्त्रविवरणे and so on); and, from the 1925
   Nirnaya Sagar print, the verse between its heading and its chant (स्वज्ञोऽपि यत्प्रसादेन and so on), the chant
-  before and after the text (ॐ भद्रं कर्णेभिरिति शान्तिः), the words हरिः ॐ तत्सत् at the end and its closing line
-  (इति श्रीहयग्रीवोपनिषत्समाप्ता).
+  before and after the text (ॐ भद्रं कर्णेभिरिति शान्तिः), the words हरिः ॐ before the text, हरिः ॐ तत्सत् at the end
+  and its closing line (इति श्रीहयग्रीवोपनिषत्समाप्ता).
 - **The seed syllable:** the base print has ह्लौं (6 to 9 and 11) and ह्लूं (6). A footnote says that some of its
-  manuscripts have s for l throughout. The 1925 Nirnaya Sagar print has ल्हौ, ल्हौं and ल्हू, and sets ह्सौ or ह्सौं
-  after them in round brackets; in 9 it spells the syllable out with h, s and m, where the base print has h, l and u.
+  manuscripts have s for l throughout, and the commentary on 9 has s, which the editor corrects to l in brackets. The
+  1925 Nirnaya Sagar print has ल्हौ, ल्हौं and ल्हू, and sets ह्सौ or ह्सौं after them in round brackets; in 9 it
+  spells the syllable out with h, s and m, where the base print has h, l and u.
 - **A count that does not come out:** the commentary calls the mantra of 11 one of seventeen syllables; as printed it
   has sixteen by our count. The mantras of 7 and 8 have the twenty-nine and thirty-four syllables that the commentary
   gives them.
@@ -121,7 +122,8 @@ in parentheses are supplied.
 **Words shared with other stored texts.** The request in 1 opens like Kaivalya 1 (अधीहि भगवन् ब्रह्मविद्यां
 वरिष्ठाम्), and अचिरात् सर्वपापं व्यपोह्य stands there too, with the same English for these words. The two sentences
 on purifying in 12, अगम्यागमनात् पूतो भवति and पतितसंभाषणात् पूतो भवति, are those of Surya 8, with nearly the same
-English. The four great sayings of 13 are those of Shukarahasya 22, with the same English.
+English. The four great sayings of 13 are those of Shukarahasya 22, with the same English. The sentence on the killing
+of a Brahmin and other sins is the same in Hayagriva 12 and Dattatreya 3.1, with the same English.
 
 Notes on single lines:
 
@@ -145,13 +147,14 @@ Notes on single lines:
   counts twenty-nine syllables, which is the sum here.
 - **8:** For the meaning of the words see 7. The commentary writes the mantra out and counts thirty-four syllables,
   which is the sum here.
-- **9:** The commentary: h is the word That, l is the word You, u is their oneness ("are"), and the Om heard over each
-  is the fourth of the fourth. सारस्वत "the gift of Sarasvati" is learning and speech; the commentary takes it as the
-  knowledge of Brahman without qualities, and wealth as lordship. संपत्सारस्वतौ, it notes, has a masculine ending
-  where a neuter is due. "(That person)" is one who knows the mantra's meaning, says the commentary. विदेहमुक्ति is as
-  in Muktika 1.1.43.
-- **10:** अमृतं कुरु कुरु could also be "make nectar, make (it)"; the commentary supplies the one who worships with
-  the one syllable of Hayagriva as the one to be made deathless, and the line follows it. श्री is "prosperity" here.
+- **9:** The commentary: h is the word That, l is the word You, u is their oneness ("are"). For l the commentary as
+  printed has s, with l set after it in square brackets by the editor (स[ल]कारः), so it knew the syllable with s, as
+  the 1925 print has it; and the Om heard over each is the fourth of the fourth. सारस्वत "the gift of Sarasvati" is
+  learning and speech; the commentary takes it as the knowledge of Brahman without qualities, and wealth as lordship.
+  संपत्सारस्वतौ, it notes, has a masculine ending where a neuter is due. "(That person)" is one who knows the mantra's
+  meaning, says the commentary. वैदेही मुक्ति is worded as in Muktika 1.1.43.
+- **10:** अमृतं कुरु कुरु could also be "make nectar, make (it)"; the commentary supplies the one who meditates on the
+  one syllable of Hayagriva as the one to be made deathless, and the line follows it. श्री is "prosperity" here.
 - **11:** साम्राज्य is "empire", the state of a supreme ruler. The commentary calls this a mantra of seventeen
   syllables; as printed it has sixteen by our count.
 - **12:** The two sentences on purifying are those of Surya 8, with its English fitted to "that person". पतित "the
@@ -184,7 +187,7 @@ Notes on single lines:
   अमुष्य ओम्. The prayer is also in the last book of the Taittiriya Aranyaka, the Mahanarayana (section 9 in the text
   consulted), which has अमुष्य ओम् too.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain:
 
 - 9: सारस्वत is the gift of speech and learning by the word, knowledge of Brahman by the commentary; the line keeps
   the word.
@@ -211,11 +214,14 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   both prints: two slips corrected and two forms kept as printed.
 - **2026-12-29, registration.** The files were built and read through once, and the text registered as unreleased in
   the `reading` layer.
+- **2026-12-29, fresh review.** Reviewers who had not worked on the text read every passage, the statuses and the
+  commentary printed with the base text. English changed in 6 and 10, in wording only. The note on 9 now says that the
+  commentary as printed has s, corrected by the editor to l; a caution lead was added for 13.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
+  and the fresh review, for whoever writes that list:
   - **1:** Never quote to anyone burdened by guilt: it promises that all evil is soon put away by a teaching.
   - **9:** Never quote to someone in debt, out of work or failing at studies: it promises wealth, learning and power
     over kings from murmuring one syllable.
@@ -224,11 +230,12 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   - **12:** Never quote to anyone who has been sexually abused or who has harmed another, to the family of someone
     killed, to an outcast person, or to the dying: it says forbidden sexual acts and killing are wiped away by knowing
     mantras, and that talk with some people makes one impure.
+  - **13:** Never quote to someone in a state of mania or who has lost hold of who they are: it says flatly "I am
+    Brahman".
   - **17:** Never quote to a person who has lost speech, stammers or cannot speak, or to the parent of such a child:
     it is a prayer for beautiful speech and can sound like a taunt.
   - **20:** Never quote to a person losing their memory or hearing, or to their family: it is a prayer that nothing
     heard be forgotten.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

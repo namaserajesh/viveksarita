@@ -8,7 +8,7 @@ The whole text, 26 passages in three khandas, from the 1923 Adyar print (see REA
 सर्वेषां भूतानां ब्रह्मसदनम् । अविमुक्तं वै कुरुक्षेत्रं देवानां देवयजनं  
 सर्वेषां भूतानां ब्रह्मसदनम् ॥ १ ॥  
 
-EN (ours): Brihaspati said to Yajnavalkya: (What is) the Kurukshetra (so well known), the gods' place of sacrifice to the gods, the seat of Brahman for all beings? (Yajnavalkya said:) Avimukta is indeed Kurukshetra, the gods' place of sacrifice to the gods, the seat of Brahman for all beings.
+EN (ours): Brihaspati said to Yajnavalkya: That Kurukshetra (so well known) is the gods' place of sacrifice to the gods, the seat of Brahman for all beings. Avimukta is indeed Kurukshetra, the gods' place of sacrifice to the gods, the seat of Brahman for all beings.
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 78, page image read twice independently on 2026-12-27 (leaf n103; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 507, page image read twice independently on 2026-12-27: differs in words: it lacks here the sentence अविमुक्तं वै कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम्, which it has in 1.2.
@@ -110,7 +110,7 @@ Check: base: the 1923 Adyar print, printed p. 82, page image read twice independ
 नादो महाप्रभुर्ज्ञेयो भरतः शङ्खनामकः ।  
 कलायाः पुरुषः साक्षाल्लक्ष्मणो धरणीधरः ॥ ४ ॥  
 
-EN (ours): Resonance should be known as the great lord, Bharata, who has the name of the conch. From the part (came) the person himself, Lakshmana, the bearer of the earth.
+EN (ours): Resonance should be known as the great master, Bharata, who has the name of the conch. From the part (came) the person himself, Lakshmana, the bearer of the earth.
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 82, page image read twice independently on 2026-12-27 (leaf n107; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 507, page image read twice independently on 2026-12-27: agrees in words.
@@ -162,7 +162,7 @@ Check: base: the 1923 Adyar print, printed p. 83, page image read twice independ
 ॐ यो ह वै श्रीपरमात्मा नारायणः स भगवानकारवाच्यो  
 जाम्बवान् भूर्भुवः सुवस्तस्मै वै नमो नमः ॥ २ ॥  
 
-EN (ours): Yajnavalkya said: Om. That highest self Narayana who is Jambavan, stated by the letter a, is the blessed one; bhuh, bhuvah, suvah: to that one homage, homage.
+EN (ours): Yajnavalkya said: Om. He who is the revered highest self Narayana is the blessed one, Jambavan, stated by the letter a; bhuh, bhuvah, suvah: to that one homage, homage.
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 83, page image read twice independently on 2026-12-27 (leaf n108; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 508, page image read twice independently on 2026-12-27: agrees in words.
@@ -173,7 +173,7 @@ Check: base: the 1923 Adyar print, printed p. 83, page image read twice independ
 श्रीपरमात्मा नारायणः स भगवानुकारवाच्य उपेन्द्रस्वरूपो हरि-  
 नायको भूर्भुवः सुवस्तस्मै वै नमो नमः ॥ ३ ॥  
 
-EN (ours): Om. That highest self Narayana who is the leader of the monkeys, whose own nature is Upendra, stated by the letter u, is the blessed one; bhuh, bhuvah, suvah: to that one homage, homage.
+EN (ours): Om. He who is the revered highest self Narayana is the blessed one, the leader of the monkeys, whose own nature is Upendra, stated by the letter u; bhuh, bhuvah, suvah: to that one homage, homage.
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed pp. 83 and 84, page image read twice independently on 2026-12-27 (leaves n108 and n109; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 508, page image read twice independently on 2026-12-27: agrees in words.
@@ -184,7 +184,7 @@ Check: base: the 1923 Adyar print, printed pp. 83 and 84, page image read twice 
 परमात्मा नारायणः स भगवान् मकारवाच्यः शिवस्वरूपो हनूमान्  
 भूर्भुवः सुवस्तस्मै वै नमो नमः ॥ ४ ॥  
 
-EN (ours): Om. That highest self Narayana who is Hanuman, whose own nature is Shiva, stated by the letter m, is the blessed one; bhuh, bhuvah, suvah: to that one homage, homage.
+EN (ours): Om. He who is the highest self Narayana is the blessed one, Hanuman, whose own nature is Shiva, stated by the letter m; bhuh, bhuvah, suvah: to that one homage, homage.
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 84, page image read twice independently on 2026-12-27 (leaf n109; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 508, page image read twice independently on 2026-12-27: agrees in words.
@@ -195,7 +195,7 @@ Check: base: the 1923 Adyar print, printed p. 84, page image read twice independ
 नारायणः स भगवान् बिन्दुस्वरूपः शत्रुघ्नो भूर्भुवः सुवस्तस्मै वै  
 नमो नमः ॥ ५ ॥  
 
-EN (ours): Om. That highest self Narayana who is Shatrughna, whose own nature is the dot, is the blessed one; bhuh, bhuvah, suvah: to that one homage, homage.
+EN (ours): Om. He who is the revered highest self Narayana is the blessed one, Shatrughna, whose own nature is the dot; bhuh, bhuvah, suvah: to that one homage, homage.
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 84, page image read twice independently on 2026-12-27 (leaf n109; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 508, page image read twice independently on 2026-12-27: agrees in words.
@@ -205,7 +205,7 @@ Check: base: the 1923 Adyar print, printed p. 84, page image read twice independ
 ॐ यो ह वै श्रीपरमात्मा नारायणः स  
 भगवान् नादस्वरूपो भरतो भूर्भुवः सुवस्तस्मै वै नमो नमः ॥ ६ ॥  
 
-EN (ours): Om. That highest self Narayana who is Bharata, whose own nature is resonance, is the blessed one; bhuh, bhuvah, suvah: to that one homage, homage.
+EN (ours): Om. He who is the revered highest self Narayana is the blessed one, Bharata, whose own nature is resonance; bhuh, bhuvah, suvah: to that one homage, homage.
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 84, page image read twice independently on 2026-12-27 (leaf n109; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 508, page image read twice independently on 2026-12-27: agrees in words.
@@ -215,7 +215,7 @@ Check: base: the 1923 Adyar print, printed p. 84, page image read twice independ
 ॐ यो ह वै श्रीपरमात्मा नारायणः स भगवान् कलास्वरूपो लक्ष्मणो  
 भूर्भुवः सुवस्तस्मै वै नमो नमः ॥ ७ ॥  
 
-EN (ours): Om. That highest self Narayana who is Lakshmana, whose own nature is the part, is the blessed one; bhuh, bhuvah, suvah: to that one homage, homage.
+EN (ours): Om. He who is the revered highest self Narayana is the blessed one, Lakshmana, whose own nature is the part; bhuh, bhuvah, suvah: to that one homage, homage.
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 84, page image read twice independently on 2026-12-27 (leaf n109; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 508, page image read twice independently on 2026-12-27: agrees in words.
@@ -226,7 +226,7 @@ Check: base: the 1923 Adyar print, printed p. 84, page image read twice independ
 नारायणः स भगवान् कलाऽतीता भगवती सीता चित्स्वरूपा भूर्भुवः  
 सुवस्तस्मै वै नमो नमः ॥ ८ ॥  
 
-EN (ours): Om. That highest self Narayana who is what is beyond the part, the blessed lady Sita, whose own nature is consciousness, is the blessed one; bhuh, bhuvah, suvah: to that one homage, homage.
+EN (ours): Om. He who is the revered highest self Narayana is the blessed one, what is beyond the part, the blessed lady Sita, whose own nature is consciousness; bhuh, bhuvah, suvah: to that one homage, homage.
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 84, page image read twice independently on 2026-12-27 (leaf n109; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 508, page image read twice independently on 2026-12-27: differs in words: it adds after this mantra a short key in prose, यथा प्रथममन्त्रोक्तावाद्यन्तौ तथा सर्वमन्त्रेषु द्रष्टव्यम्, and then the middle words of the mantras 3.3 to 3.8 once more.
@@ -238,7 +238,7 @@ Check: base: the 1923 Adyar print, printed p. 84, page image read twice independ
 बुद्धमुक्तसत्यपरमानन्दानन्ताद्वयपरिपूर्णः परमात्मा ब्रह्मैवाहं रामोऽस्मि  
 भूर्भुवः सुवस्तस्मै वै नमो नमः ॥ ९ ॥  
 
-EN (ours): Om. That highest self Narayana who is what is beyond that, the highest person, the ancient Purushottama, ever pure, awakened, free, true, the highest bliss, endless, without a second, completely full, is the blessed one; I am the highest self, Brahman alone; I am Rama; bhuh, bhuvah, suvah: to that one homage, homage.
+EN (ours): Om. He who is the revered highest self Narayana is the blessed one, what is beyond that, the highest person, the ancient Purushottama, ever pure, awakened, free, true, the highest bliss, endless, without a second, completely full; I am the highest self, Brahman alone; I am Rama; bhuh, bhuvah, suvah: to that one homage, homage.
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 84, page image read twice independently on 2026-12-27 (leaf n109; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 508, page image read twice independently on 2026-12-27: differs in words: it reads सत्यपरमानन्ताद्वयपरिपूर्णः for सत्यपरमानन्दानन्ताद्वयपरिपूर्णः; it lacks वै between सुवस्तस्मै and नमो.
@@ -252,7 +252,7 @@ Check: base: the 1923 Adyar print, printed p. 84, page image read twice independ
 भवति प्रणवानामयुतं जप्तं भवति दशपूर्वान् दशोत्तरान् पुनाति ।  
 नारायणपदमवाप्नोति य एवं वेद ॥ १० ॥  
 
-EN (ours): Whoever studies this eightfold mantra becomes purified by fire. That person becomes purified by air. That person becomes purified by the sun. That person becomes purified by Sthanu. That person becomes known by all the gods. By that person the fruits of murmuring the histories, the Puranas and the Rudra (hymns) hundreds of thousands of times are (won). By remembering the eight-syllabled (mantra) of the revered Narayana, the Gayatri has been murmured a hundred thousand times. The pranava has been murmured ten thousand times. That person purifies ten before and ten after. Whoever knows this reaches the place of Narayana.
+EN (ours): Whoever studies this eightfold mantra becomes purified by fire. That person becomes purified by air. That person becomes purified by the sun. That person becomes purified by Sthanu. That person becomes known by all the gods. By that person the fruits of murmuring the histories, the Puranas and the Rudra (hymns) hundreds of thousands of times are (won). By remembering the eight-syllabled (mantra) of the revered Narayana, the Gayatri has been murmured a hundred thousand times. The syllable Om has been murmured ten thousand times. That person purifies ten before and ten after. Whoever knows this reaches the place of Narayana.
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 85, page image read twice independently on 2026-12-27 (leaf n110; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 508, page image read twice independently on 2026-12-27: agrees in words.

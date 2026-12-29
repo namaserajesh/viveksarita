@@ -15,7 +15,7 @@ The whole text, 5 passages, from the 1923 Adyar print (see README.md). Every pas
 EN (ours): Now the person, Narayana, indeed desired: Let me create creatures. From Narayana are born breath, mind and all the senses, space, air, fire, water and the earth that holds everything. From Narayana Brahma is born. From Narayana Rudra is born. From Narayana Indra is born. From Narayana Prajapati is born. From Narayana (are born) the twelve Adityas, the Rudras, the Vasus and all the meters. From Narayana alone they arise, from Narayana they go on, in Narayana they dissolve. This is the head of the Rigveda that one studies.
 
 Status: witness-checked  
-Check: base: the 1923 Adyar print, printed p. 167, page image read twice independently on 2026-12-27 (leaf n192; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed pp. 135 and 136, page image read twice independently on 2026-12-27: differs in words, reading छन्दासि for छन्दांसि.
+Check: base: the 1923 Adyar print, printed p. 167, page image read twice independently on 2026-12-27 (leaf n192; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed pp. 135 and 136, page image read twice independently on 2026-12-27: differs in words: it has ॐ before अथ; it reads छन्दासि for छन्दांसि.
 
 ## 2
 
@@ -27,7 +27,7 @@ Check: base: the 1923 Adyar print, printed p. 167, page image read twice indepen
 देव एको नारायणो न द्वितीयोऽस्ति कश्चित् । य एवं वेद स  
 विष्णुरेव भवति स विष्णुरेव भवति । एतद्यजुर्वेदशिरोऽधीते ॥ २ ॥  
 
-EN (ours): Now, Narayana is eternal. Brahma is Narayana. And Shiva is Narayana. And Shakra is Narayana. And time is Narayana. And the directions are Narayana. And the directions between are Narayana. And above is Narayana. And below is Narayana. And inside and outside is Narayana. Narayana alone is all this, what has been and what is to be. Without blemish, stainless, free of imagining, beyond telling, pure, the one God is Narayana; there is no second at all. Whoever knows this becomes Vishnu himself, becomes Vishnu himself. This is the head of the Yajurveda that one studies.
+EN (ours): Now, Narayana is eternal. Brahma is Narayana. And Shiva is Narayana. And Shakra is Narayana. And time is Narayana. And the directions are Narayana. And the directions between are Narayana. And above is Narayana. And below is Narayana. And inside and outside is Narayana. Narayana alone is all this, whatever has been and whatever is to be. Without blemish, stainless, free of imagining, beyond telling, pure, the one God is Narayana; there is no second at all. Whoever knows this becomes Vishnu himself, becomes Vishnu himself. This is the head of the Yajurveda that one studies.
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 169, page image read twice independently on 2026-12-27 (leaf n194; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 136, page image read twice independently on 2026-12-27: differs in words, reading एतद्यजुर्वेदशिरोऽधोते for एतद्यजुर्वेदशिरोऽधीते.
@@ -41,7 +41,7 @@ Check: base: the 1923 Adyar print, printed p. 169, page image read twice indepen
 प्राजापत्यं रायस्पोषं गौपत्यं ततोऽमृतत्वमश्नुते ततोऽमृतत्वमश्नुत  
 इति । एतत्सामवेदशिरोऽधीते ॥ ३ ॥  
 
-EN (ours): One should say Om first, namah after that, narayanaya after that again. Om is one syllable. Namah is two syllables. Narayanaya is five syllables. This indeed is the eight-syllabled word of Narayana. Whoever indeed studies the eight-syllabled word of Narayana goes, speaking no denial, to the full span of life, finds the state of Prajapati, increase of wealth, lordship of cattle, and then attains deathlessness, then attains deathlessness. This is the head of the Samaveda that one studies.
+EN (ours): One should say Om first, namah after it, narayanaya after that. Om is one syllable. Namah is two syllables. Narayanaya is five syllables. This indeed is the eight-syllabled word of Narayana. Whoever indeed studies the eight-syllabled word of Narayana goes, speaking no denial, to the full span of life, finds the state of Prajapati, increase of wealth, lordship of cattle, and then attains deathlessness, then attains deathlessness. This is the head of the Samaveda that one studies.
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 170, page image read twice independently on 2026-12-27 (leaf n195; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print has नारायणास्याष्टाक्षरं, a slip of type; नारायणस्याष्टाक्षरं is stored, with the witness and the commentary. Witness: the 1925 Nirnaya Sagar print, printed p. 136, page image read twice independently on 2026-12-27: agrees in words.
@@ -58,7 +58,7 @@ Check: base: the 1923 Adyar print, printed p. 170, page image read twice indepen
 EN (ours): The inner bliss, Brahman, the person, whose own form is the pranava: the letter a, the letter u, the letter m. (It) brought these together as one: this very Om. By uttering it a yogi is freed from the bondage of birth, of the round of birth and death. One who meditates on the mantra: Om, homage to Narayana, will go to the dwelling of Vaikuntha. This is that lotus (of the heart), a solid mass of understanding; it is therefore just a gleam like lightning. Devoted to Brahmins is the son of Devaki; devoted to Brahmins is Madhusudana. The one Narayana indeed, who stands in all beings, the person who is the cause and is without a cause, the supreme Brahman, Om. This is the head of the Atharvaveda that one studies.
 
 Status: witness-checked  
-Check: base: the 1923 Adyar print, printed p. 171, page image read twice independently on 2026-12-27 (leaf n196; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 136, page image read twice independently on 2026-12-27: differs in words: it reads ता अनेकधा समभवत् for तानेकधा समभवत्; it reads वैकुण्ठभुवनं for वैकुण्ठभवनं; it adds ब्रह्मण्यः पुण्डरीकाक्षो ब्रह्मण्यो विष्णुरच्युत after मधुसूदनः.
+Check: base: the 1923 Adyar print, printed p. 171, page image read twice independently on 2026-12-27 (leaf n196; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 136, page image read twice independently on 2026-12-27: differs in words: it reads ता अनेकधा समभवत् for तानेकधा समभवत्; it reads वैकुण्ठभुवनं for वैकुण्ठभवनं; it reads तस्मात्तडिदाभमात्रम् for तस्मात्तटिदाभमात्रम्; it adds ब्रह्मण्यः पुण्डरीकाक्षो ब्रह्मण्यो विष्णुरच्युत after मधुसूदनः.
 
 ## 5
 

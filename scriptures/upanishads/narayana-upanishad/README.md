@@ -7,8 +7,8 @@ The *Narayana Upanishad*: 5 passages in prose, with half a verse set into 4, in 
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is
-registered in `docs/texts.json` with `released: false`.
+rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
+The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text नारायणोपनिषत्, and that is the registry's Devanagari title, which the English
 title follows. The 1925 Nirnaya Sagar print adds ॥ १८ ॥, its number in that book, and closes the text इति
@@ -40,8 +40,9 @@ the text at the same places, numbers 1 to 4 as here and leaves 5 without a numbe
 - **Base:** the text as printed in the 1923 Adyar print (below), the Upanishad's text set in larger type above the
   commentary, printed pp. 167, 169 to 171 and 173. It is chosen as the base because it is the print with the
   commentary, whose glosses settle doubtful words, and the two reads of it agree on every letter. The 1925 Nirnaya
-  Sagar print has the whole text too, with six differences in words, two of them plain slips; it has the better form
-  of the one word corrected here (3), and it prints the whole verse of which 4 has only half.
+  Sagar print has the whole text too, with eight differences in words, two of them plain slips and one the ॐ it sets
+  before the text; it has the better form of the one word corrected here (3), and it prints the whole verse of which 4
+  has only half.
 - **The scan.** Read from archive.org `wg1248`, leaves n192, n194 to n196 and n198 (leaf = printed page plus 25). Both
   readers opened the title page first.
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-27), by two readers working
@@ -59,7 +60,8 @@ the text at the same places, numbers 1 to 4 as here and leaves 5 without a numbe
   (इति प्रथमः खण्डः and so on), the editor's topic headings above the passages (the first is नारायणात्
   सर्वचेतनाचेतनजन्म), his footnotes of variant readings, and Upanishad Brahmayogin's commentary with its closing line;
   and, from the 1925 Nirnaya Sagar print, the verse between its heading and its chant (मायातत्कार्यमखिलं and so on),
-  the chant before and after the text (ॐ सहनाववत्विति शान्तिः) and its closing line (इति नारायणोपनिषत्समाप्ता).
+  the chant before and after the text (ॐ सहनाववत्विति शान्तिः), the ॐ that opens 1 (it is on the Check line) and its
+  closing line (इति नारायणोपनिषत्समाप्ता).
 - **What only one print has:** the second half of the verse in 4, ब्रह्मण्यः पुण्डरीकाक्षो ब्रह्मण्यो विष्णुरच्युत, is
   in the 1925 Nirnaya Sagar print and in Atmabodha 1.3; the base print gives it only in a footnote, as the reading of
   the printed book.
@@ -75,7 +77,9 @@ the text at the same places, numbers 1 to 4 as here and leaves 5 without a numbe
 | Base text | *The Vaishnava-Upanishads* with the commentary of Sri Upanishad-Brahma-Yogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1923 (edition `adyar-vaishnava-upanishads-1923`), this text on printed pp. 167, 169 to 171 and 173, read from the page images of archive.org `wg1248` (leaves n192, n194 to n196 and n198) | Public domain (published 1923); the Sanskrit is copied from the page images, never from OCR or an e-text |
 | Witness | *Ishadyashtottarashatopanishadah* (the 108 Upanishads in one volume), ed. Vasudev Laxman Shastri Panshikar, third edition, Nirnaya Sagar Press, Bombay, 1925, archive.org `Ishadi108Upanishads1925INirnaySagarPress`, this text on printed pp. 135 and 136 (leaves n147 and n148; leaf = printed page plus 12), page images read twice independently on 2026-12-27 | Public domain by the library's pre-1930 rule; compared, its readings recorded and never adopted but for the slips of type named above |
 
-No e-text was used for the text, and none was opened by the readers.
+No e-text was used for the text, and none was opened by the readers. The place in the Aitareya Brahmana that the note
+on 4 names was read on the page image of Theodor Aufrecht's edition (Bonn, 1879, printed p. 154, archive.org
+`india.history.resource.85703`), for the reference only.
 
 ## Verification
 
@@ -111,12 +115,13 @@ telling"; विज्ञानघन is "a solid mass of understanding"; श्
 Mundaka 2.1.3, with the same English; Kaivalya 15 has them with ज्योतिरापश्च पृथ्वी. The words Let me create creatures
 (प्रजाः सृजेयेति) in 1 also stand in Krishna 27, with the same English. The words यद्भूतं यच्च भव्यम् in 2 are those
 of Shvetashvatara 3.15 and Subala 6.7, which say of the person (पुरुष एवेदं सर्वम्) what is said here of Narayana. In
-3 the words from अनपब्रुवः to गौपत्यं stand in Bhasmajabala 1.11, with the same English. Bhasmajabala 2.4 builds the
-mantra of Shiva in the same way, with Om first and namah after it. Most of 4 is also Atmabodha 1.1 to 1.4: the inner
-bliss, the three letters, the mantra and the dwelling of Vaikuntha (1.1), the gleam like lightning (1.2), the verse
-ब्रह्मण्यो देवकीपुत्रो (1.3, which has all four quarters) and the one Narayana in all beings (1.4). The English
-follows the lines there where the words are the same. The two sentences on morning and evening in 5 are those of
-Ganapati 16, in the other order, and of Akshamalika 16.
+3 the words from अनपब्रुवः to गौपत्यं stand in Bhasmajabala 1.11, with the same English. Tarasara 1.5 counts the
+syllables of the same mantra in the same way and calls it, too, the eight-syllabled one of Narayana. Bhasmajabala 2.4
+builds the mantra of Shiva in the same way, with Om first and namah after it. Most of 4 is also Atmabodha 1.1 to 1.4:
+the inner bliss, the three letters, the mantra and the dwelling of Vaikuntha (1.1), the gleam like lightning (1.2),
+the verse ब्रह्मण्यो देवकीपुत्रो (1.3, which has all four quarters) and the one Narayana in all beings (1.4). The
+English follows the lines there where the words are the same. The two sentences on morning and evening in 5 are those
+of Ganapati 16, in the other order, and of Akshamalika 16.
 
 Notes on single lines:
 
@@ -135,24 +140,27 @@ Notes on single lines:
   ill fame", गौपत्यं as rule over the whole earth, and प्राजापत्यं as the world of Brahma after death; it gives these
   fruits to one who murmurs the mantra with desire, and deathlessness, through knowledge, to one without desire.
 - **4:** Most of this passage stands in Atmabodha 1.1 to 1.4 and carries its words. तानेकधा समभवत्: तान् is an object,
-  so the verb is taken as "brought together", with "(It)", the pranava or Brahman, supplied; the commentary quotes the
-  words and says only that this is the name Om of Brahman. The 1925 print has ता अनेकधा, "in many ways". "(of the
-  heart)" is from the commentary, for which the dwelling of Vaikuntha is this very lotus of the heart. ब्रह्मण्य is
-  "devoted to Brahmins", as in Atmabodha 1.3; the commentary explains it as the one whose own self is those who know
-  Brahman. The print has only the first half of the verse of Atmabodha 1.3; its footnote and the 1925 print give the
-  second half. अथर्व is the Atharvaveda.
+  so the verb is taken as "brought together", with "(It)", the pranava or Brahman, supplied; the commentary first
+  divides the letters into fifteen measures and then quotes the words as the name Om of Brahman, which points to "in
+  many ways", the sense of the 1925 print's ता अनेकधा. The line reads तान् एकधा, and follows the older form of the
+  sentence in Aitareya Brahmana 5.32, which has समभरत्, "brought together" (printed p. 154 of the edition of Theodor
+  Aufrecht, Bonn, 1879). "(of the heart)" is from the commentary, for which the dwelling of Vaikuntha is this very
+  lotus of the heart. ब्रह्मण्य is "devoted to Brahmins", as in Atmabodha 1.3; the commentary explains it as the one
+  whose own self is those who know Brahman. The print has only the first half of the verse of Atmabodha 1.3; its
+  footnote and the 1925 print give the second half. "Supreme" for परं is the word of Atmabodha 1.4; elsewhere in this
+  group it is "highest". अथर्व is the Atharvaveda.
 - **5:** Much of this stands in Ganapati 16 and carries its words. पापोऽपापः is read with the commentary: even one who
   has done great wrong becomes free of sin. The commentary gives the fruits after the midday study to one who recites
   the text, and again to one who "knows this"; the line puts य एवं वेद first because English needs it there. The
   commentary also explains the words इत्युपनिषत्, which neither print has.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain:
 
 - 3: अनपब्रुवः and गौपत्यं. The commentary's glosses (without ill fame; rule over the whole earth) differ from the
   stored line for the same words in Bhasmajabala 1.11. The stored words were kept and the glosses put in the note.
 - 4: तानेकधा समभवत्: an object with a verb that normally has none. Chosen: (It) brought these together as one. One
-  could also read: these came together as one. The 1925 print has ता अनेकधा, "in many ways", which points the other
-  way.
+  could also read: these came together as one. The 1925 print has ता अनेकधा, "in many ways", and the commentary points
+  that way too; the older sentence, in Aitareya Brahmana 5.32, supports the line.
 
 ## Corrections log
 
@@ -166,17 +174,21 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   both prints: one slip corrected, named with its ground on its Check line.
 - **2026-12-29, registration.** The files were built and read through once, and the text registered as unreleased in
   the `reading` layer.
+- **2026-12-29, fresh review.** Reviewers who had not worked on the text read every passage, the statuses and the
+  commentary printed with the base text. English changed in 2 and 3, in wording only, after the same words in other
+  stored texts. The note on 4 now gives the commentary's division of the letters and the older form of the sentence.
+  Two more readings of the witness, ॐ before 1 and तस्मात्तडिदाभमात्रम् in 4, are on the Check lines.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
+  and the fresh review, for whoever writes that list:
   - **3:** Never quote to someone who is ill, dying, bereaved or in money trouble as a promise that the mantra brings
     long life or wealth: it would raise false hope.
-  - **4:** Never quote to a dying or grieving person as a promise about where someone goes after death.
+  - **4:** Never quote to a dying or grieving person as a promise about where someone goes after death. Never quote to
+    someone shut out or ranked lower because of caste: it calls the Lord devoted to Brahmins.
   - **5:** Never quote to someone weighed down by guilt, or to someone they have wronged, as a promise that reciting a
     text wipes the deed out: it makes light of the harm and of making it good.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

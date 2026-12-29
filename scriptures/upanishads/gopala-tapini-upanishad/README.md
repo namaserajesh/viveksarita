@@ -5,15 +5,15 @@ The *Gopala Tapini Upanishad*: 117 numbered passages in two parts, prose and ver
 
 | Part | File | Passages | Print-checked | Witness-checked |
 |---|---|---|---|---|
-| 1 | [`gopala-tapini-1.md`](gopala-tapini-1.md) | 49 | 26 | 23 |
+| 1 | [`gopala-tapini-1.md`](gopala-tapini-1.md) | 49 | 24 | 25 |
 | 2 | [`gopala-tapini-2.md`](gopala-tapini-2.md) | 68 | 27 | 41 |
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images read on 2026-12-27, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is
-registered in `docs/texts.json` with `released: false`.
+rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
+The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** The base print heads the whole text गोपालतापिन्युपनिषत्, and its two parts गोपालपूर्वतापिनी and
 गोपालोत्तरतापिनी, "the earlier" and "the later" Tapini of Gopala. That one title is the registry's Devanagari title,
@@ -30,8 +30,8 @@ Guide with a `Guide: yes` line.
 > the form to meditate on (1.7 to 1.10), the five-part mantra (1.11 to 1.13) and worship at the seat (1.17 to 1.24).
 > He tells how he created the world from the syllables (1.25), praises Govinda (1.33 to 1.45) and names Krishna the
 > highest God (1.49). In the second part Durvasas tells the women of Vraja that the self is not the enjoyer (2.6 to
-> 2.11). Gandharvi asks about Gopala, and he repeats what Narayana taught Brahma: Mathura and its forms (2.19 to
-> 2.28), Om as the four (2.39 to 2.45), the form to meditate on (2.46 to 2.60) and mantras of homage (2.64 to 2.66).
+> 2.11). Gandharvi asks about Gopala, and the sage repeats what Narayana taught Brahma: Mathura and its forms (2.19 to
+> 2.28), Om as the four (2.39 to 2.45), the form to meditate on (2.46 to 2.60) and mantras of homage (2.64 and 2.66).
 
 ## Numbering
 
@@ -56,8 +56,9 @@ leaves long pieces without one, among them the whole prose of 2.1 to 2.26, so it
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-27), by two readers working
   separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
   reads match on every letter of 115 of the 117 passages. The other two: 1.29, the two reads differing in one
-  conjunct, settled on the enlarged page image as चरमपदाद्व्योमेति; 2.64, the two reads differing in one word
-  (अपानात्मने and उदानात्मने), settled on the enlarged page image as वा अपानात्मने.
+  conjunct, settled on the enlarged page image as चरमपदाद्व्योमेति; 2.64, the two reads differing in one letter (वा
+  and षा before अपानात्मने), settled as वा: the letter has a stroke across it on the page and looks like ष, but वा
+  stands clear before उदानात्मने.
 - **Slips of type corrected,** each named, with its ground, on its Check line: 1.7 गोपवेषमभ्राभं, printed
   गोपवेपमभ्राभं; 1.9 गोपगोपीगवावीतं, printed गोपगीपीगवावीतं; 1.18 यथावद्व्यालिख्य, printed यथावद्व्यालिख्या; 1.38
   पार्थसारथये, printed पार्थंसारथये; 2.43 अर्धमात्रात्मकः, printed अर्धंमात्रात्मकः. A letter is corrected only where
@@ -72,11 +73,12 @@ leaves long pieces without one, among them the whole prose of 2.1 to 2.26, so it
   footnotes of variant readings, and Upanishad Brahmayogin's commentary with its closing line; and, from the 1925
   Nirnaya Sagar print, the verse between the heading and the chant of the first part (श्रीमत्पञ्चपदागारं and so on),
   the verse it sets before our 1.1 (गोपालतापनं कृष्णं and so on, a list of names, given on the Check line of 1.1), the
-  chant before and after the first part and after the second (ॐ भद्रं कर्णेभिरिति शान्तिः), the words हरिः ॐ तत्सत्
-  after the second and तत्सत् after the first, and its two closing lines (इति गोपालपूर्वतापिन्युपनिषत्समाप्ता, इति
-  गोपालोत्तरतापिन्युपनिषत्समाप्ता).
-- **What only one print has:** the 1925 Nirnaya Sagar print lacks ता ऊचुः in 2.4, one of the two ब्रह्म संपद्यते in
-  1.12 and, in six sentences of 2.64, the word वै (or वा) after सुवस्तस्मै.
+  words हरिः ॐ at the beginning (named on the same line), the chant before and after the first part and after the
+  second (ॐ भद्रं कर्णेभिरिति शान्तिः), the words हरिः ॐ तत्सत् after the second and तत्सत् after the first, and its
+  two closing lines (इति गोपालपूर्वतापिन्युपनिषत्समाप्ता, इति गोपालोत्तरतापिन्युपनिषत्समाप्ता).
+- **What only one print has:** the 1925 Nirnaya Sagar print lacks ॐ at the head of 1.2, one of the two ब्रह्म संपद्यते
+  in 1.12, ता ऊचुः and वयं in 2.4, वो in 2.12, ओं before तत् सद्गोपालोऽहमेव in 2.30 and, in six sentences of 2.64, the
+  word वै (or वा) after सुवस्तस्मै. It has ॐ before 2.1 and a second तं in 2.5, which the base print lacks.
 - **A reading changed by the editor:** a footnote to 2.3 says that all his sources have प्रयुज्यान्नं ज्ञात्वादात्, as
   the 1925 print does, and that he printed प्रयुज्यानुज्ञां त्वदात् to agree with the commentary.
 - **Forms kept as printed, though another is probably meant:** सा in 2.17 (स in the 1925 print), and the English has
@@ -84,9 +86,11 @@ leaves long pieces without one, among them the whole prose of 2.1 to 2.26, so it
   gives क्षरोत्तरं. The irregular एकादशमिति and द्वादशमिति, "the eleventh" and "the twelfth", in 2.26 are kept too.
 - **Two names that look alike in English:** वासुदेव is Krishna and वसुदेव his father, who is given as "Vasudeva (the
   father)" in 1.18; राम is Balarama in the second part, and in 1.37 a name of Krishna beside रमा, Lakshmi.
-- **Two spellings of one place, kept as printed:** the editor's headings have मधुरा, the text मथुरा; the text has
-  बृन्दावन with ब.
+- **Two spellings of one place, kept as printed:** two of the editor's headings (before 2.19 and 2.21) have मधुरा, the
+  other headings and the text मथुरा; the text has बृन्दावन with ब.
 - **The number at the end of a passage** in the Sanskrit is the print's, without the part: 1.7 and 2.7 both end ॥ ७ ॥.
+- **A stray mark:** in 1.34 the print shows a mark over श्व of विश्वाय, like a worn repha. It is not stored, and the
+  Check line names it.
 
 ## Sources and rights
 
@@ -102,8 +106,8 @@ were looked up in texts on Sanskrit Wikisource, for the reference only.
 
 | Status | Count |
 |---|---|
-| print-checked | 53 (both reads match letter for letter, and the witness does not differ in words) |
-| witness-checked | 64 (the witness differs in words, with the base kept and the reading on the Check line; or, in 1.29, 1.38 and 2.43, the print has a slip of type or its two reads differed in a letter, settled on the page) |
+| print-checked | 51 (both reads match letter for letter, and the witness does not differ in words) |
+| witness-checked | 66 (the witness differs in words, with the base kept and the reading on the Check line; or, in 1.29, 1.38 and 2.43, the print has a slip of type or its two reads differed in a letter, settled on the page) |
 | single-source | 0 |
 | doubtful | 0 |
 
@@ -114,10 +118,11 @@ readers of the witness transcribed it separately. Their two transcriptions agree
 ब and व, which that print does not keep apart in every place. The page or pages named for the witness are those of its
 own passage that holds the words, so two neighboring passages here can name the same page turn.
 
-**Passages where the witness differs in words, the base kept:** 1.1, 1.5, 1.7, 1.9, 1.11, 1.12, 1.13, 1.14, 1.15,
-1.16, 1.18, 1.19, 1.21, 1.22, 1.24, 1.25, 1.26, 1.30, 1.33, 1.34, 1.47, 2.1, 2.2, 2.3, 2.4, 2.5, 2.8, 2.9, 2.10, 2.11,
-2.12, 2.13, 2.14, 2.16, 2.17, 2.19, 2.23, 2.26, 2.27, 2.28, 2.29, 2.30, 2.32, 2.33, 2.35, 2.36, 2.40, 2.44, 2.45,
-2.47, 2.51, 2.53, 2.54, 2.56, 2.57, 2.61, 2.62, 2.63, 2.64, 2.67, 2.68. Each reading is on that passage's Check line.
+**Passages where the witness differs in words, the base kept:** 1.1, 1.2, 1.5, 1.7, 1.9, 1.11, 1.12, 1.13, 1.14, 1.15,
+1.16, 1.18, 1.19, 1.21, 1.22, 1.24, 1.25, 1.26, 1.30, 1.33, 1.34, 1.35, 1.47, 2.1, 2.2, 2.3, 2.4, 2.5, 2.8, 2.9, 2.10,
+2.11, 2.12, 2.13, 2.14, 2.16, 2.17, 2.19, 2.23, 2.26, 2.27, 2.28, 2.29, 2.30, 2.32, 2.33, 2.35, 2.36, 2.40, 2.44,
+2.45, 2.47, 2.51, 2.53, 2.54, 2.56, 2.57, 2.61, 2.62, 2.63, 2.64, 2.67, 2.68. Each reading is on that passage's Check
+line.
 
 ## Meanings
 
@@ -132,25 +137,26 @@ is "lord (small letter)"; प्रभु is "master"; आवर्तयेत�
 "limiting condition"; सिद्धि is "accomplishment"; चन्द्रध्वज is "the one whose banner is the moon (Shiva)"; हैरण्य,
 हैरण्यगर्भ is "the son of the golden one (Brahma), the son of Hiranyagarbha (Brahma)"; वल्लवी is "cowherd woman";
 विग्रह is "body"; व्याहृति is "utterance"; वसुदेव is "Vasudeva (the father)"; क्लेश is "affliction"; श्री before a
-name is "the revered"; भोक्तृ, अभोक्तृ is "enjoyer; one who does not enjoy"; मूर्ति is "form"; प्रतिमा is "image";
-अब्जयोनि is "the lotus-born one"; विधि (विधे) is "Ordainer"; सौर्या is "daughter of the sun"; रौद्र is "the one (born
-of a portion) of Rudra"; सकाम्य, निष्काम्य is "with (the fruit of) desire, without (the fruit of) desire"; प्रकृति,
-मूलप्रकृति is "nature, root nature"; प्रधान is "primal matter"; महत्, अहंकार, तन्मात्र, भूत is "the great, the sense
-of I, subtle element, element"; अन्तर्धान is "hiddenness; hidden things (63, plural)"; स्वपद is "its own place";
-ब्रह्मवादिन् is "those who speak of Brahman"; अन्तर्यामिन् is "the inner controller"; अपान, व्यान, उदान, समान is
-"down-breath, through-breath, up-breath, even breath"; विश्व, तैजस, प्राज्ञ is "Vishva, Taijasa, Prajna"; अर्धमात्रा
-is "half measure"; तापत्रय is "the three burnings"; नित्य, सनातन is "eternal, everlasting"; ओत, प्रोत is "woven, warp
-and weft"; भावयेत् is "should hold oneself in mind as"; कूटस्थ is "immovable"; आतपत्र, ध्वज, केयूर, किरीट, कुण्डल is
-"parasol, banner, armlet, crown, earring"; मुसल is "club"; साक्षात् is "plainly"; सोऽहम् is "I am that"; तपस् is
-"discipline". The library's shared choices hold for आत्मन् "self", प्राण "breath", पुरुष "person". Words in
-parentheses are supplied.
+name is "the revered"; दिव्य is "heavenly"; भोक्तृ, अभोक्तृ is "enjoyer; one who does not enjoy"; मूर्ति is "form";
+प्रतिमा is "image"; अब्जयोनि is "the lotus-born one"; विधि (विधे) is "Ordainer"; सौर्या is "daughter of the sun";
+रौद्र is "the one (born of a portion) of Rudra"; सकाम्य, निष्काम्य is "with (the fruit of) desire, without (the fruit
+of) desire"; प्रकृति, मूलप्रकृति is "nature, root nature"; प्रधान is "primal matter"; महत्, अहंकार, तन्मात्र, भूत is
+"the great, the sense of I, subtle element, element"; अन्तर्धान is "hiddenness; hidden things (2.63, plural)"; स्वपद
+is "its own place"; ब्रह्मवादिन् is "those who speak of Brahman"; अन्तर्यामिन् is "the inner controller"; अपान, व्यान,
+उदान, समान is "down-breath, through-breath, up-breath, even breath"; विश्व, तैजस, प्राज्ञ is "Vishva, Taijasa,
+Prajna"; अर्धमात्रा is "half measure"; तापत्रय is "the three burnings"; नित्य, सनातन is "eternal, everlasting"; ओत,
+प्रोत is "woven, warp and weft"; भावयेत् is "should hold oneself in mind as"; कूटस्थ is "immovable"; आतपत्र, ध्वज,
+केयूर, किरीट, कुण्डल is "parasol, banner, armlet, crown, earring"; मुसल is "club"; साक्षात् is "plainly"; सोऽहम् is "I
+am that"; तपस् is "discipline". The library's shared choices hold for आत्मन् "self", प्राण "breath", पुरुष "person".
+Words in parentheses are supplied.
 
-**Words shared with other stored texts.** 1.19 is built like Katha 2.2.12, and the first half of 1.20 is that of
-Shvetashvatara 6.13, with the same English, and stands in Katha 2.2.13 too. In both verses the wise serve him there on
-the seat, where the Katha has them see the self within. 1.22 is nearly Shvetashvatara 6.18, with Krishna named in it.
-1.27 is also Skanda 14, Paingala 4.30 and Tarasara 3.11, with the same English; it opens the closing verses of Subala
-6.7 and Muktika 2.2.77. 1.48 is the first half of Isha 4, with the same English. The two birds of 2.13 are those of
-Mundaka 3.1.1. The words यत्र सर्वमात्मैवाभूत् in 2.11 are close to Brihadaranyaka 2.4.14. In 2.17 the words
+**Words shared with other stored texts.** 1.19 is built like Katha 2.2.12, with an end like that of Katha 2.2.13. The
+first half of 1.20 is that of Shvetashvatara 6.13, with the same English, and stands in Katha 2.2.13 too; its last
+words are those of Katha 2.2.12 and Shvetashvatara 6.12. In both verses the wise serve him there on the seat, where
+the Katha has them see the self within. 1.22 is nearly Shvetashvatara 6.18, with Krishna named in it. 1.27 is also
+Skanda 14, Paingala 4.30, Brihajjabala 8.9 and Tarasara 3.11, with the same English; it opens the closing verses of
+Subala 6.7 and Muktika 2.2.77. 1.48 is the first half of Isha 4, with the same English. The two birds of 2.13 are
+those of Mundaka 3.1.1. The words यत्र सर्वमात्मैवाभूत् in 2.11 are close to Brihadaranyaka 2.4.14. In 2.17 the words
 कामप्रश्नमेव वव्रे and हास्मै ददौ, on the boon, stand in Brihadaranyaka 4.3.1. The run of words from अजरः to
 ब्रह्माभयं हि वै in 2.40 is close to Brihadaranyaka 4.4.25, with two of them in the other order. 2.65 is
 Shvetashvatara 6.11, with the same English.
@@ -196,10 +202,10 @@ Notes on single lines:
 - **1.12:** The five things are the five limbs, one to each part of the mantra. तद्रूपतया is "by being of that form";
   the commentary understands the form of the whole cosmos (वैराज) with these five limbs. The repetition marks a close,
   though the first of the six sections of the print runs on to 1.16.
-- **1.13:** बृहन् भानव्या is a coded word; the commentary says it stands for svaha, who is the wife of Agni
-  (बृहद्भानु, "of great light", is a name of fire). "(then)" and "(svaha)" are from the commentary, and so is "again
-  and again": it reads असकृत्. Divided as सकृत् the words would say "once". The mantra words mean "to Krishna, to
-  Govinda, to the beloved of the cowherd women".
+- **1.13:** बृहन् भानव्य is a coded word; the commentary says it stands for svaha, who is the wife of Agni (बृहद्भानु,
+  "of great light", is a name of fire). "(then)" and "(svaha)" are from the commentary, and so is "again and again":
+  it reads असकृत्, the अ supplied by the editor in brackets. Divided as सकृत् the words would say "once". The mantra
+  words mean "to Krishna, to Govinda, to the beloved of the cowherd women".
 - **1.14:** The answer to the third question of 1.6. उपाधि is "limiting condition", as elsewhere in the library:
   whatever this world or the next has to offer. मनःकल्पन is the shaping of the mind on him. नैष्कर्म्य has the
   library's "being without works"; the commentary says it is knowledge.
@@ -222,10 +228,11 @@ Notes on single lines:
   वसुदेव, the father of Krishna. Partha is Arjuna. "Everything" is, by the commentary, the four aims of human life.
   The repetition marks a close, though the second section of the print runs on to 1.24.
 - **1.19:** Built like Katha 2.2.12, and worded like it where the words are the same (वशी "who rules", धीराः "the
-  wise", नेतरेषाम् "and no one else"). पीठग is "on the seat" described in 1.18. सिद्धि is "accomplishment".
-- **1.20:** The first half is that of Shvetashvatara 6.13 and carries its English. The second half follows Katha
-  2.2.13, with "serve him with devotion, there on the seat" and "happiness" in place of the words there; that passage
-  has the same first half with a doubtful reading.
+  wise", नेतरेषाम् "and no one else"). पीठग is "on the seat" described in 1.18. सिद्धि is "accomplishment". Its last
+  words are built like those of Katha 2.2.13 (शान्तिः शाश्वती).
+- **1.20:** The first half is that of Shvetashvatara 6.13 and carries its English. The second half ends in the words
+  of Katha 2.2.12 and Shvetashvatara 6.12 (तेषां सुखं शाश्वतं नेतरेषाम्), with "serve him with devotion, there on the
+  seat" in place of seeing him within. Katha 2.2.13 has the same first half with a doubtful reading.
 - **1.21:** एतत्, "this", is by the commentary the seat or diagram of 1.18 as Vishnu's highest place. आत्मपदम् is "his
   own place"; the commentary explains it as his own nature, and "the place of the self" is also possible.
 - **1.22:** Nearly Shvetashvatara 6.18, and carries its English where the words are the same ("first made Brahma",
@@ -239,10 +246,10 @@ Notes on single lines:
 - **1.25:** Brahma tells how he created the world from the mantra. ब्रह्मसवनम् is explained by the commentary as the
   time (समय) of Brahma, and परार्धान्ते as "at the end of the night": "(the night)" is from there. कोपदेष्टा is taken
   with the commentary as क उपदेष्टा, "who is the teacher", joined irregularly. पुनस्ते: ते is left untranslated; the
-  commentary passes over it, and supplies "he appeared". k, l, i and the dot are the sounds of klim. पृथिवीतः is
-  पृथिवी with ईतः, "from the i". "From Krishna" is from the word Krishnaya; the commentary derives air from the word
-  Govindaya, "the next" from Gopijanavallabhaya, and "the one after that" from svaha. Surabhi is the wish-granting
-  cow. The repetitions close the third section.
+  commentary does not repeat it and has विश्वम् in its place ("as I wished to create the universe"), and supplies "he
+  appeared". k, l, i and the dot are the sounds of klim. पृथिवीतः is पृथिवी with ईतः, "from the i". "From Krishna" is
+  from the word Krishnaya; the commentary derives air from the word Govindaya, "the next" from Gopijanavallabhaya, and
+  "the one after that" from svaha. Surabhi is the wish-granting cow. The repetitions close the third section.
 - **1.26:** चन्द्रध्वज, "whose banner is the moon", is Shiva, who wears the moon on his head (commentary). ओंकारालिक
   is by the commentary enclosed by Om on both sides. अभ्यानत् is hard: the commentary explains अभि as "before the
   eyes" and आनत् as "brought", with the highest self as object; "(the highest self)" is from there. The verb is past
@@ -287,9 +294,9 @@ Notes on single lines:
   and "(in the mantra)" is from there; "savor him" is also possible (see 1.5). ॐ तत्सत् are, by the commentary, the
   three words that name that place.
 - **2.1:** The speakers are not named. The commentary gives अमुकस्मै ... दातव्यम् to the women and takes दुर्वाससः as
-  an irregular form for the dative, the answer to an unspoken "to whom"; both supplied phrases follow it. It also
-  explains the name as दूर्वाशिन्, "eater of durva grass" (see 2.4). शर्वरीमुषित्वा is "having stayed the night"; the
-  text does not say where.
+  an irregular form for the dative, the answer to an unspoken "to whom"; both supplied phrases follow it. A manuscript
+  named in the footnote gives the answer to Krishna (ता उवाच श्रीकृष्णः). It also explains the name as दूर्वाशिन्,
+  "eater of durva grass" (see 2.4). शर्वरीमुषित्वा is "having stayed the night"; the text does not say where.
 - **2.2:** The speakers, "to the sage" and "the Yamuna" are supplied from the commentary. ब्रह्मचारिन् is "student",
   the word the library keeps; here it means one who has never broken chastity, and "chaste" comes from the commentary
   (अस्खलितब्रह्मचारी). कृष्णेति is explained there as an irregular form for कृष्ण इति. यं मां स्मृत्वा, "remembering
@@ -297,12 +304,12 @@ Notes on single lines:
   it as "all rivers", which fits the plural verb भवन्ति.
 - **2.3:** रौद्र, "of Rudra", is Durvasas; "born of a portion" is from the commentary (रुद्रांशजम्). सौर्या, "daughter
   of the sun", is the Yamuna (commentary: सूर्यजत्वात्). "Food", "what remained" and "to go" are also from there: he
-  gave what he left to those entitled to it. The repeated हि वै only fills the narrative and has no English word here.
-  The editor's footnote says all his sources read प्रयुज्यान्नं ज्ञात्वादात् and that he printed प्रयुज्यानुज्ञां
-  त्वदात् to agree with the commentary.
+  gave what he left to those entitled to it. The repeated हि वै has no English word here; the commentary explains it
+  once, as "certainly" and "so it is remembered". The editor's footnote says all his sources read प्रयुज्यान्नं
+  ज्ञात्वादात् and that he printed प्रयुज्यानुज्ञां त्वदात् to agree with the commentary.
 - **2.4:** दूर्वाशिन् is "eater of durva grass"; the commentary adds "or one who takes no food". It is also a play on
-  the name Durvasas, and the manuscripts of the footnote read दूर्वासिनम्. "Only" and "the river" are supplied from
-  the commentary. "The daughter of the sun" is the Yamuna, as in 2.3.
+  the name Durvasas, and the manuscripts of the footnote read दूर्वासिनम्. "The river" is supplied from the commentary
+  (यमुना); "only" is ours, for the sense. "The daughter of the sun" is the Yamuna, as in 2.3.
 - **2.5:** Gandharvi is a name of Radha. एवम् ("thus") points to the question that follows; "having considered it" is
   from the commentary (एवं विचार्य), which also makes the silent ones "the other women". "Chaste" and "only" are as in
   2.2 and 2.4. The question is a real one: Krishna has been with the women, and the sage has just eaten a full meal.
@@ -344,10 +351,10 @@ Notes on single lines:
 - **2.20:** The subject of the first sentence is the city, as in 2.19, and the supplied words are those of 2.19. भजन
   is "devoted service".
 - **2.21:** The Sanskrit only sets each name beside its forest (वन, "forest"). The supplied words follow the
-  commentary, which explains every name: Madhu is a demon who lived there, काम्य, "the desirable one", is a god who
-  gives what is desired, Shrivana is where Shri is gracious to one who practices discipline, Lohavana is where a demon
-  named Loha gained perfection, Vrindavana (printed बृन्दावन) is the forest of Vrinda. It does not say who or what
-  Bahula is.
+  commentary, which goes through every name: Madhu is a demon who lived there, काम्य, "the desirable one", is a god
+  who gives what is desired, Shrivana is where Shri is gracious to one who practices discipline, Lohavana is where a
+  demon named Loha gained perfection, Vrindavana (printed बृन्दावन) is the forest of Vrinda. It does not say who or
+  what Bahula is.
 - **2.22:** तेष्वेव गगनेषु is "in those very skies"; the commentary explains तत्र as "in the twelve forests", from
   which "forests" is supplied.
 - **2.23:** The commentary confirms that the eight names are lingas and that the twenty-four are others beside them.
@@ -357,11 +364,14 @@ Notes on single lines:
   both here as one of the two and in 2.21 as one of the twelve; the text does not explain this.
 - **2.25:** Rama is Balarama, the elder brother of Krishna, son of Rohini (see 2.42). मूर्ति is "form", the shape in
   which a god is present and worshiped. "Called" is from the commentary (रामाद्याख्या).
-- **2.26:** मथुरासु is plural in form, as names of cities often are. The names of the twelve forms are given in 2.63.
-  The sons of Brahma are Sanaka and the others, and "its own place" is the place of Vishnu (commentary). एकादशमिति and
-  द्वादशमिति are irregular for the feminine ordinals (the other print has एकादशीति, द्वादशीति), but the commentary
-  repeats the first, so they are kept as readings. The three burnings are those that concern oneself, beings and the
-  gods (Mudgala 4.2).
+- **2.26:** मथुरासु is plural in form, as names of cities often are. 2.63 names the forms again, in a list that does
+  not match this one at every place. The commentary here names them Raudri, Brahmi, Daivi, Manavi, the destroyer of
+  obstacles, Kamya, Arsha (of the seers), Gandharvi, Gauh, the hidden one, the one gone to its own place, the one on
+  the earth and the one in the waters: thirteen as printed, though it calls them twelve. The sons of Brahma are Sanaka
+  and the others, and "its own place" is the place of Vishnu (commentary). एकादशमिति and द्वादशमिति are irregular for
+  the feminine ordinals (the other print has एकादशीति, द्वादशीति), but the commentary repeats the first, so they are
+  kept as readings. For the second it has द्वादशधाम, "having twelve abodes". The three burnings are those that concern
+  oneself, beings and the gods (Mudgala 4.2).
 - **2.27:** The verse has no main verb and runs on into 2.28. "Gods, humans and others stay there" is supplied from
   the commentary (देवमनुष्यादयः तिष्ठन्ति). मुसल, "club", is the weapon of Balarama; the commentary calls these the
   weapons of Krishna and Baladeva.
@@ -397,17 +407,19 @@ Notes on single lines:
   himself (masculine अक्षरः); the text plays on both. The commentary says the syllable is covered by the elements as a
   lump of clay is covered by pots and dishes. The run of words from "free of old age" follows the stored wording of
   Brihadaranyaka 4.4.25.
-- **2.41:** सत्तामात्रम् is "being alone", nothing but being. अद्वय is "nondual".
+- **2.41:** सत्तामात्रम् is "nothing but being", as in Maha 4.13; it is "being alone" elsewhere in the library. अद्वय
+  is "nondual".
 - **2.42:** The son of Rohini is Rama (Balarama). Vishva, Taijasa and Prajna (2.43) are the self in waking, dream and
   deep sleep, matched with the letters of Om as in the Mandukya.
 - **2.43:** The print has अर्धंमात्रात्मकः, with a stray dot, corrected here to अर्धमात्रात्मकः, as in the 1925 print;
-  अर्धमात्रा is "the half measure" of Om. The commentary: Krishna is beyond the three states and the one who oversees
-  them, so he is the fourth, Brahman itself.
+  अर्धमात्रा is "the half measure" of Om. The commentary: Krishna is beyond the three states, and beyond those who
+  oversee them, so he is the fourth, Brahman itself.
 - **2.44:** मूलप्रकृति is printed without an ending and is kept, since it can be read as one compound with रुक्मिणी;
   the commentary has मूलप्रकृतिः, "root nature", and the other print मूलप्रकृती. The second half is hard. The
   commentary takes the revealed texts (श्रुति) as having come to be among the women of Vraja, and "her" as Rukmini,
-  who is also the woman of Vraja in the form of Radha; "her" and "she" are supplied from it. ब्रह्मसंगतः is taken as
-  "through union with Brahman".
+  who is also the woman of Vraja in the form of Radha; "her" and "she" are supplied from it. It says that Rukmini is
+  what the dot of Om stands for, which is why she is called the pranava. ब्रह्मसंगतः is taken as "through union with
+  Brahman".
 - **2.45:** "Born of the syllable Om" means that he is what Om means (commentary). Klim is the seed syllable of
   Krishna.
 - **2.46:** Verses 2.46 to 2.49 are one long sentence that ends "so one should always meditate on me in the mind"
@@ -424,7 +436,8 @@ Notes on single lines:
   "attended by the eight guardians". मानस is "mind" and also the name of a lake, which suits a lotus.
 - **2.52:** The verse explains the banners, parasols and feet of 2.46. "The staff of the parasol" is from the
   commentary (छत्रदण्डो मेरुः). The last quarter is terse and the commentary passes over it; अथोर्ध्वं is taken as
-  "and then what is above".
+  "and then what is above". A footnote of the 1925 print gives अधोर्ध्वं, "below and above", which would suit the two
+  feet of 2.46; a footnote of the base print gives चार्णवं, "and the ocean", for चरणं.
 - **2.53:** The verse explains the Shrivatsa mark of 2.47, and the commentary says nothing on it. "My" is supplied.
   The other print has श्रीवत्सस्य स्वरूपं तु, "the own nature of the Shrivatsa".
 - **2.54:** The verse explains the Kaustubha of 2.47. The commentary: sun and the rest depend on that light for what
@@ -458,8 +471,9 @@ Notes on single lines:
   Brihadaranyaka: down-breath, through-breath, up-breath, even breath (अपान, व्यान, उदान, समान). Rama is Balarama.
   देवकीनन्दन is "son of Devaki", literally "joy of Devaki". भूतात्मा is "the self of the elements" after primal matter
   and the senses, and सर्वभूतात्मा "the self of all beings". ब्रह्मापरम् is read as ब्रह्म with अपरम्, "with nothing
-  beyond it"; the other print has ब्रह्म परम्, "the highest Brahman". The commentary gives this passage as the mantras
-  with which Brahma and his sons worship.
+  beyond it", near to the other print's ब्रह्म परम्, "the highest Brahman". अपर beside ब्रह्म more often means "lower"
+  (Prashna 5.2), and then the words would say "he who is the lower Brahman is Brahman indeed"; the commentary is
+  silent. The commentary gives this passage as the mantras with which Brahma and his sons worship.
 - **2.65:** The same verse as Shvetashvatara 6.11, with its stored English word for word; the commentary points there
   too.
 - **2.66:** Aditya and Surya are both names of the sun and are kept as names. Knowledge (विद्या) is addressed as a
@@ -467,11 +481,12 @@ Notes on single lines:
   this as the way the Rudras worship.
 - **2.67:** "He" is Narayana. कर्तृत्वम् also depends on दत्त्वा, as the commentary takes it: he gave Brahma both the
   hymn and the work of creating.
-- **2.68:** Durvasas is the speaker. The supplied words follow the commentary: Narayana told Brahma, Brahma told
-  Sanaka and the others and Narada, and the sage heard it from them. गच्छध्वम् is plural, so it is said to all the
-  women; अन्तिकम् is "near to" (your homes). इति marks the end of the Upanishad (commentary).
+- **2.68:** Durvasas is the speaker. The commentary quotes ब्रह्मणे, "to Brahma", as the 1925 print has it; the line
+  follows the printed ब्रह्मणः, "from Brahma". The supplied words follow the commentary: Narayana told Brahma, Brahma
+  told Sanaka and the others and Narada, and the sage heard it from them. गच्छध्वम् is plural, so it is said to all
+  the women; अन्तिकम् is "near to" (your homes). इति marks the end of the Upanishad (commentary).
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain:
 
 - 1.5: विद्याकलापीप्रेरकः and सकलम् each allow two senses; the commentary's were chosen (its second one for the first
   word). रसति as "sounds" follows the commentary against the more usual "savors".
@@ -480,8 +495,8 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   again".
 - 1.18: सब्रह्माणम्, and the order of the rings around the seat, are uncertain; the commentary was followed for the
   first and the text's own order kept for the second.
-- 1.25: ब्रह्मसवनम्, परार्धान्ते, कोपदेष्टा and the word ते are all uncertain; the commentary was followed, and ते
-  left untranslated.
+- 1.25: ब्रह्मसवनम्, परार्धान्ते, कोपदेष्टा and the word ते are all uncertain; the commentary was followed, and ते,
+  for which it has विश्वम्, is left untranslated.
 - 1.26: अभ्यानत् is hard; taken with the commentary as "brings before the eyes".
 - 1.33: सततम् may go with "seated" or with "praise"; "praise" was chosen.
 - 2.13: अहंसंभूतः (commentary, born of the thought I) or अहं संभूतः (I am born); the commentary is followed.
@@ -500,6 +515,7 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
 - 2.59: क्षीरोत्तरम् is given as printed, surpassing milk; both prints have it. A footnote of the 1925 print gives
   क्षरोत्तरम्, which would suit a verse of this kind better.
 - 2.62: सपदानुगाः, with their followers, kept against the variant स्वपदानुगाः.
+- 2.64: ब्रह्मापरम्, "with nothing beyond it" or "the lower Brahman".
 
 ## Corrections log
 
@@ -507,22 +523,31 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   without seeing the other's work. The script comparison found a difference in 1.29 and 2.64; each place was looked at
   again on the enlarged page image on 2026-12-27 (see Edition and conventions).
 - **2026-12-27, witness.** The 1925 Nirnaya Sagar print was read twice independently from its page images on
-  2026-12-27 and compared by script: 61 passages differ in words (listed under Verification) and the rest only in
+  2026-12-27 and compared by script: 63 passages differ in words (listed under Verification) and the rest only in
   spelling, sandhi, word division and dandas.
 - **2026-12-27, meanings.** English lines written.
 - **2026-12-27, doubtful words.** Every word that looked like a slip of type was looked at again on the page images of
   both prints: five slips corrected and three forms kept as printed.
 - **2026-12-29, registration.** The files were built and read through once, and the text registered as unreleased in
   the `reading` layer.
+- **2026-12-29, fresh review.** Reviewers who had not worked on the text read every passage, the statuses and the
+  commentary printed with the base text. English changed in 1.9, 1.14, 1.38, 1.47, 2.5, 2.39, 2.41, 2.44 and 2.49. 1.2
+  and 1.35 became witness-checked: the witness lacks ॐ in 1.2 and has a stray dot in 1.35. The ॐ of the witness at 2.1
+  and a stray mark of the print in 1.34 are on the Check lines, the Check line of 2.64 now names the letter in which
+  the two reads differed, many notes on the second part were completed, and caution leads were added.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
+  and the fresh review, for whoever writes that list:
   - **1.3:** Never quote to someone who is dying or in mourning as a promise that death can be kept away: death's fear
     of Govinda is a teaching about God, and it does not say that a devotee will not die.
   - **1.5:** Never quote to someone who carries guilt for harm done as if the name alone settled it, nor to a dying
     person as a promise of not dying: "deathless" means release from birth and death.
+  - **1.13, 1.19, 1.20:** Never quote to someone of another faith or another form of worship as if lasting happiness
+    were closed to them: this is praise spoken to devotees.
+  - **1.14:** Never quote to someone in despair, or to someone leaving work or family duties undone, as a reason to
+    expect nothing or do nothing: it speaks of devotion that asks for no reward.
   - **1.18:** Never quote to someone who hopes to gain a wish, money, a cure or another person's love by a rite: it
     promises "everything" for a worship that needs a teacher.
   - **1.41:** Never quote to someone who carries guilt for harm done, as if praise alone wiped it out, nor to a parent
@@ -536,13 +561,20 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   - **2.1:** Never quote to a woman or girl, as praise or as teasing, since it speaks of women full of desire after a
     night: it is the frame of a sacred story, and out of place it reads as a sexual remark.
   - **2.2:** Never quote to anyone near deep or fast water, or to a child: it says rivers become fordable by
-    remembering Krishna, and that is a story, never a guide to safety.
+    remembering Krishna, and that is a story, never a guide to safety. Nor to someone who carries guilt for harm done,
+    or to someone they harmed: it says the impure become pure by remembering, and remembering does not repair a wrong.
+    Nor to someone called impure for birth, body or illness.
+  - **2.6 to 2.15:** Never quote to someone hurt or deceived by a teacher, a partner or anyone who claims holiness,
+    nor to excuse one's own conduct: it says that the self is not the enjoyer, and it does not say that a person who
+    acts is free of blame.
   - **2.26:** Never quote to someone who is dying, pregnant or grieving: it calls womb, birth, old age and death a
     sorrow to be crossed, and it promises to worshipers a crossing over death that must not be read as a promise that
     a sick person will live.
-  - **2.30:** Never quote to someone in a mental health crisis who believes they are a god: it tells the one who
-    meditates to think, I am Gopala, and that can feed the belief.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
+  - **2.30, 2.35 and 2.40:** Never quote to someone in a mental health crisis who believes they are a god or cannot
+    die: these passages say, I am Gopala, and, I am undying, and that can feed the belief. Nor 2.40 to someone who is
+    dying or in mourning, as a promise about the body.
+  - **2.37:** Never quote to someone thinking of leaving a family or duties, or to the family they left, as a promise
+    that devotion makes up for it; nor to call anyone swallowed by the Kali age.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

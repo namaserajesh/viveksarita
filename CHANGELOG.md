@@ -9,10 +9,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   passages), Vasudeva (28), Avyakta (21), Tarasara (26), Gopala Tapini (117), Krishna (27), Hayagriva (20), Dattatreya
   (9), Garuda (25) and Kalisantarana (3), 281 passages in all, in the `reading` layer. The base is the 1923 Adyar
   Library volume of the Vaishnava-Upanishads, the witness the 1925 Nirnaya Sagar volume of the 108 Upanishads, each
-  read twice and independently from page images. 133 passages are print-checked, 147 witness-checked, each differing
+  read twice and independently from page images. 131 passages are print-checked, 149 witness-checked, each differing
   reading on its Check line, and 1 single-source: the last section of the Krishna, of which the witness has only the
-  closing words. 12 slips of type in the base are corrected, each named. Every passage has our own one-line English.
-  Introductions are drafts; indexes, cautions and the fresh review are not done.
+  closing words. 13 slips of type in the base are corrected, each named. Every passage has our own one-line English.
+  Introductions are drafts. A fresh review of every passage is applied; indexes and caution lines are not done.
 - Kaivalya and Skanda Upanishads released (Rajesh Namase, 2026-12-27): approved introductions and base print, how to
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 

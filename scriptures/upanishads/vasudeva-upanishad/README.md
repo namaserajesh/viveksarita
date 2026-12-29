@@ -7,8 +7,8 @@ The *Vasudeva Upanishad*: 28 numbered passages, prose with verses set among it (
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is
-registered in `docs/texts.json` with `released: false`.
+rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
+The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text वासुदेवोपनिषत्, and that is the registry's Devanagari title, which the English
 title follows: Vasudeva is Krishna, who answers Narada's question. The 1925 Nirnaya Sagar print adds ॥ ५९ ॥, its
@@ -59,8 +59,8 @@ whole text as one paragraph without a number, on pp. 349 to 351, so every Check 
   commentary with its closing line (इति श्रीमदीशाद्यष्टोत्तरशतोपनिषच्छास्त्रविवरणे and so on); and, from the 1925
   Nirnaya Sagar print, the verse between its heading and its chant (यत्सर्वहृदयागारं and so on), the chant before and
   after the text (ॐ आप्यायन्त्विति शान्तिः), and its closing line (इति वासुदेवोपनिषत्समाप्ता).
-- **What only one print has:** the 1925 Nirnaya Sagar print adds तानेकधा समभवत् at the end of 8; a footnote of the
-  base print gives the same words from the printed book and one manuscript.
+- **What only one print has:** the 1925 Nirnaya Sagar print adds तानेकधा समभवत्, the words of Narayana 4, at the end
+  of 8; a footnote of the base print gives the same words from the printed book and one manuscript.
 - **Forms kept as printed, though another is probably meant:** उकार, without its case ending, between अकार and मकार in
   8, where the 1925 print has उकारो.
 - **Quoted openings:** 4 and 24 name Vedic mantras by their first words. The notes give the places in the Rigveda.
@@ -110,8 +110,8 @@ Words in parentheses are supplied.
 **Words shared with other stored texts.** The first line of the verse in 13, on the tongue of fire, is the second line
 of Maha 1.13, with the same English; Maha 1.14 goes on with the words that the commentary supplies here. The first
 image of 18, oil in sesame seeds, opens Shvetashvatara 1.15 too, and so does fire, there in the fire sticks and here
-in wood; the wording is different. The words स सर्वेषु तीर्थेषु स्नातो भवति in 26 stand in Paingala 4.29 and Maha
-6.83, with the same English.
+in wood; the wording is different. The words स सर्वेषु तीर्थेषु स्नातो भवति in 26 stand in Paingala 4.29, Maha 6.83
+and Kalagnirudra 9, with the same English. The whole of 28 is Kalagnirudra 10, with the same English.
 
 Notes on single lines:
 
@@ -181,10 +181,10 @@ Notes on single lines:
 - **26:** The print has वा, "or", after "studies" with nothing before it; "(does this)" is supplied for the other
   half. The commentary calls this the fruit of the knowledge and passage 28 the fruit of study alone. The sentence on
   the sacred fords has the wording of Paingala 4.29. The commentary calls union with Vishnu aloneness.
-- **28:** "(only)" is from the commentary: one who only studies the text also becomes so, by stages. The print's वा,
-  "or", sets this person beside the one of passage 26.
+- **28:** The passage is word for word Kalagnirudra 10, with the same English. "Even" gives वा; the commentary says
+  that one who only studies the text also becomes so, by stages.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain:
 
 - 5: the place of इति त्रिवारमभिमन्त्र्य. The line follows the printed order; the commentary's reading (the verse is
   the mantra said three times) and the editor's preferred order are in the note.
@@ -208,20 +208,22 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   both prints: one slip corrected and one form kept as printed.
 - **2026-12-29, registration.** The files were built and read through once, and the text registered as unreleased in
   the `reading` layer.
+- **2026-12-29, fresh review.** Reviewers who had not worked on the text read every passage, the statuses and the
+  commentary printed with the base text. English changed in 28, which is word for word Kalagnirudra 10; the lead on
+  guilt now covers 28 too.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
+  and the fresh review, for whoever writes that list:
   - **3:** Never quote to someone weighed down by guilt, or to someone they have wronged, as a promise that wearing a
     mark wipes the deed out: it makes light of the harm and of making it good.
   - **20:** Never quote to a married person, or to someone troubled about sexual desire, as a rule for living: it
     describes an ascetic.
   - **22:** Never quote to someone who has been shut out, or told they rank lower, because of caste: it lays the mark
     down for Brahmins.
-  - **26:** Never quote to someone weighed down by guilt, or to someone they have wronged, as a promise that a rite or
-    a text wipes the deed out: it makes light of the harm and of making it good.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
+  - **26, 28:** Never quote to someone weighed down by guilt, or to someone they have wronged, as a promise that a
+    rite or a text wipes the deed out: it makes light of the harm and of making it good.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

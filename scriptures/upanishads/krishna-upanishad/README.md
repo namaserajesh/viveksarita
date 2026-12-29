@@ -7,8 +7,8 @@ in prose (27), in one file, [`krishna.md`](krishna.md).
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is
-registered in `docs/texts.json` with `released: false`.
+rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
+The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text कृष्णोपनिषत्, and that is the registry's Devanagari title, which the English title
 follows. The 1925 Nirnaya Sagar print adds ॥ १०० ॥, its number in that book, and closes the text इति
@@ -22,10 +22,10 @@ Guide with a `Guide: yes` line.
 
 > Forest sages wish to embrace Rama, and he promises it for his descent as Krishna (1 to 2). The text then says what
 > each person and thing around Krishna is: his parents and maya (3 to 6), the cowherd women and cows as Rig verses,
-> Gokula as Vaikuntha (7 to 9), his maya (10 to 12), his enemies as hatred, envy and pride, and his friends as calm
-> and truth (13 to 16), his play and the things he carries (17 to 24). All this is neither different from him nor not
-> different (25), and Vaikuntha has come to earth (26). A second section, almost only in the base print, describes
-> Shesha and his descents (27).
+> Gokula as Vaikuntha (7 to 9), his maya (10 to 12), his wives as Rig verses and Upanishads (13), his enemies as
+> hatred, envy and pride, and those dear to him as compassion, calm and truth (14 to 16), his play and the things he
+> carries (17 to 24). All this is neither different from him nor not different (25), and Vaikuntha has come to earth
+> (26). A second section, almost only in the base print, describes Shesha and his descents (27).
 
 ## Numbering
 
@@ -57,7 +57,8 @@ Sagar print agrees with these numbers to 24, and its 25 holds our 25 and 26.
   कृष्णावतारप्रतिज्ञा), his footnotes of variant readings, and Upanishad Brahmayogin's commentary with its closing
   line (इति श्रीमदीशाद्यष्टोत्तरशतोपनिषच्छास्त्रविवरणे and so on); and, from the 1925 Nirnaya Sagar print, the verse
   between its heading and its chant (यो रामः कृष्णतामेत्य and so on), the chant before and after the text (ॐ भद्रं
-  कर्णेभिरिति शान्तिः), the words हरिः ॐ तत्सत् at the end and its closing line (इति कृष्णोपनिषत्समाप्ता).
+  कर्णेभिरिति शान्तिः), the words हरिः ॐ before the text, हरिः ॐ तत्सत् at the end and its closing line (इति
+  कृष्णोपनिषत्समाप्ता).
 - **What only one print has:** 27 is in the base print almost alone. Its footnote says that the section was found in
   two manuscripts only (अ, अ १), and the commentary ends before it. The 1925 Nirnaya Sagar print has only its last
   words, from सर्वतीर्थफलं लभते to इत्युपनिषत्, straight after the verse that is our 26. The passage is therefore
@@ -110,18 +111,19 @@ wind) in 27"; चातुर्वर्ण्यधर्म is "the duties of
 ब्रह्म "Brahman". Words in parentheses are supplied.
 
 **Words shared with other stored texts.** The wish प्रजाः सृजेयेति in 27, said of Sankarshana, stands in Narayana 1,
-said of Narayana, with the same English. The two sentences on study by day and by night in 27 are those of Ganapati 16
-and Akshamalika 16 on evening and morning, with other words for the time of study.
+said of Narayana, with the same English. The two sentences on study by day and by night in 27 are those of Narayana 5,
+Ganapati 16, Akshamalika 16 and Rudrakshajabala 49 on evening and morning, with other words for the time of study.
 
 Notes on single lines:
 
 - **1:** The Sanskrit is rough, and the line follows the commentary. नोऽवद्यम् is न with अवद्यम्, "without fault",
   said of Rama's form. For गण्यन्ते the commentary says that the sages, and Brahma and others too, hold the descents
-  to be the Lord's way of bringing the ignorant to himself; "(as we count them)" is a short form of that. The
-  speakers, in parentheses, are from the commentary. आलिङ्गथ is present in form and is spoken of a coming birth.
-  अवतराः is explained as अवतारान्, "descents", and गृह्णामः as गृह्णीमः; both are old or irregular forms.
-  अन्योन्यविग्रहम् is "bodies suited to one another". The commentary adds that Rama had vowed himself to one wife, and
-  so put the embrace off to another birth. The bracketed (नो) of the print only repeats "us".
+  to be the Lord's way of bringing the ignorant to himself; the words in parentheses are from there, and गण्यन्ते,
+  "are counted", is explained as चिन्त्यन्ते, "are thought of". The speakers, in parentheses, are from the commentary.
+  आलिङ्गथ is present in form and is spoken of a coming birth. अवतराः is explained as अवतारान्, "descents", and
+  गृह्णामः as गृह्णीमः; both are old or irregular forms. अन्योन्यविग्रहम् is "bodies suited to one another". The
+  commentary adds that Rama had vowed himself to one wife, and so put the embrace off to another birth. The bracketed
+  (नो) of the print only repeats "us".
 - **2:** "The others" are, by the commentary, the Vasus, the Adityas and other gods, and the sages. अङ्गसङ्ग is the
   touch or closeness of limbs asked for in 1.
 - **3:** "(and said)" is supplied. From here the text names what each person and thing around Krishna is. Nanda and
@@ -138,8 +140,8 @@ Notes on single lines:
   Rama here is Balarama, the brother of Krishna.
 - **7:** "They" are, by the commentary, the Vedas, the gods and the sages. The print has बृन्दावन.
 - **8:** The horn is one that cowherds blow. स्वघः is taken as सु with अघ, "very evil", which is also the name of the
-  demon Agha of 15: the commentary has "the demon becomes Agha", and he perishes when the Lord's name is remembered.
-  The manuscripts differ here (सखा, सघा, सघो).
+  demon Agha of 15: the commentary has "the demon, from thinness of devotion to the Lord, becomes agha (evil, or
+  Agha), and perishes when the Lord's name is remembered". The manuscripts differ here (सखा, सघा, सघो).
 - **9:** Vaikuntha is the heaven of Vishnu. तापस is "ascetic", as in Brihadaranyaka 4.3.22. The commentary: by the
   sight of the Lord, or by remembering his name, the Kali age is put to shame.
 - **10:** कुहक is "trick, conjuring". The commentary explains it as his resolve (अध्यवसाय); the line keeps the plain
@@ -177,9 +179,9 @@ Notes on single lines:
 - **23:** Kalika is the goddess Kali. The commentary takes the second half as "whose bow is Sharnga, and whose food is
   maya and the time of autumn and the other seasons": he swallows maya and its works. The words could also be read
   "the bow Sharnga is his own maya".
-- **24:** The commentary takes the lotus stalk as the egg of the world, born of the waters. The Bhandira is a great
-  banyan tree at Vrindavana. In 16 Sudama is calm, here Narada; the commentary says that this one is Kuchela, the poor
-  friend.
+- **24:** The commentary takes the lotus stalk as the egg of ignorance, the seed of countless worlds. The Bhandira is
+  a great banyan tree at Vrindavana. In 16 Sudama is calm, here Narada; the commentary says that this one is Kuchela,
+  the poor friend.
 - **25:** Vrinda is the goddess of Vrindavana, whom the commentary calls Lakshmi. तस्मात् can be "therefore" or "from
   him"; the commentary has "from him", with "all this" as the subject. The commentary explains सर्वजन्तुप्रकाशिनी as
   showing that no creature exists apart from the Lord; the line keeps the plain sense.
@@ -191,16 +193,18 @@ Notes on single lines:
   Lakshmana, the brother of Rama; the son of Rohini is Balarama, called वासुदेव as the son of वसुदेव. The one born in
   the fourth (Kali) age in a family of Brahmins is not named; a footnote gives another reading, "born of a Brahmin
   woman as a paramahamsa". अहंकार is "the sense of I" as a name and "pride" of the wind. ध्रीयमाणः and आवार्यमाणः are
-  passive in form and are taken as active, "holding" and "covering", since they have objects. तेनैव is taken with
-  रूपेण, "in that very form"; "together with him" (the Blessed one, Vishnu) is also possible. धर्म is "duty" here, and
-  "dharma" in धर्मशास्त्र. निचखान is "dug in, buried". The sentences on study by day and by night are worded like
-  Akshamalika and Ganapati.
+  passive in form and are taken as active, "holding" and "covering", since they have objects. विप्रीयमाणः, also with
+  an object, is "delighting (the Blessed one)" the first time and "delighting in (the treatises)" the second. तेनैव is
+  taken with रूपेण, "in that very form"; "together with him" (the Blessed one, Vishnu) is also possible. धर्म is
+  "duty" here, and "dharma" in धर्मशास्त्र. निचखान is "dug in, buried". The sentences on study by day and by night are
+  worded like Akshamalika and Ganapati.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain:
 
 - 1: broken Sanskrit; the speakers, "without fault" and the sense of गण्यन्ते follow the commentary.
 - 5: सुता and जप्येन च are taken as the commentary takes them.
-- 8: स्वघोऽसुरः is uncertain and the manuscripts differ; taken as the demon Agha, "sheer evil".
+- 8: स्वघोऽसुरः is uncertain and the manuscripts differ; taken as "sheer evil", with the name of the demon Agha in
+  parentheses.
 - 11: the second half has no verb; completed from the commentary.
 - 14: जयः is not explained; taken as "the victor" with Mushtika.
 - 19, 21: accusatives without a verb; completed from the commentary.
@@ -217,11 +221,14 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
 - **2026-12-27, meanings.** English lines written.
 - **2026-12-29, registration.** The files were built and read through once, and the text registered as unreleased in
   the `reading` layer.
+- **2026-12-29, fresh review.** Reviewers who had not worked on the text read every passage, the statuses and the
+  commentary printed with the base text. English changed in 1, 2, 8, 17, 21 and 27, for the most part after the
+  commentary printed with the text; the notes on these passages and on 24 were completed.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
+  and the fresh review, for whoever writes that list:
   - **1:** Never quote to a child or a young person, to anyone who has been touched against their will, or to anyone
     who is asking about their own body or gender: it speaks of embracing God and of being made women, as a picture of
     devotion.
@@ -234,7 +241,6 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   - **27:** Never quote to people of another faith or of none (it says that all heretics were buried), to anyone hurt
     by caste (it speaks of the duties of the four classes), to someone who carries guilt for harm done as if a name
     wiped it out, or to someone who thinks of ending their life ("freed from the bond of the body").
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

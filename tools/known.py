@@ -1373,6 +1373,7 @@ METER = {
     ('Garuda', '24', 25): _PROSE,
     ('Garuda', '24', 27): _PROSE,
     ('Garuda', '24', 29): _PROSE,
+    ('Garuda', '25', 20): _PROSE,
     # Kalisantarana
     ('Kalisantarana', '2', 5): _PROSE,
     ('Kalisantarana', '2', 18): _PROSE,

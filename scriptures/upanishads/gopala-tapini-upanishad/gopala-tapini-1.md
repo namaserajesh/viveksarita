@@ -10,7 +10,7 @@ The 49 passages of part 1 of the Gopala Tapini Upanishad, from the 1923 Adyar pr
 EN (ours): Homage to Krishna, whose form is being, consciousness and bliss, who makes (his devotees) free of affliction, who is to be known through the Vedanta, the teacher, the witness of the intellect.
 
 Status: witness-checked  
-Check: base: the 1923 Adyar print, printed p. 41, page image read twice independently on 2026-12-27 (leaf n66; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 514, page image read twice independently on 2026-12-27: differs in words: it adds before this verse another, गोपालतापनं कृष्णं याज्ञवल्क्यं वराहकम् । शाट्यायनी हयग्रीवं दत्तात्रेयं च गारुडम्, with the number 1; it reads कृष्णायाक्लिष्टकर्मणे for कृष्णायाक्लिष्टकारिणे.
+Check: base: the 1923 Adyar print, printed p. 41, page image read twice independently on 2026-12-27 (leaf n66; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 514, page image read twice independently on 2026-12-27: differs in words: it adds before this verse another, गोपालतापनं कृष्णं याज्ञवल्क्यं वराहकम् । शाट्यायनी हयग्रीवं दत्तात्रेयं च गारुडम्, with the number 1; it sets हरिः ॐ before this verse; it reads कृष्णायाक्लिष्टकर्मणे for कृष्णायाक्लिष्टकारिणे.
 
 ## 1.2
 
@@ -20,8 +20,8 @@ Check: base: the 1923 Adyar print, printed p. 41, page image read twice independ
 
 EN (ours): Om. The sages said to the Brahmin (Brahma): Who is the highest God? Of what is death afraid? By understanding whom does everything become understood? By what does this universe go round (in birth and death)?
 
-Status: print-checked  
-Check: base: the 1923 Adyar print, printed p. 42, page image read twice independently on 2026-12-27 (leaf n67; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 514, page image read twice independently on 2026-12-27: agrees in words.
+Status: witness-checked  
+Check: base: the 1923 Adyar print, printed p. 42, page image read twice independently on 2026-12-27 (leaf n67; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 514, page image read twice independently on 2026-12-27: differs in words: it lacks ॐ here (it has हरिः ॐ before the verse of 1.1).
 
 ## 1.3
 
@@ -90,7 +90,7 @@ Check: base: the 1923 Adyar print, printed p. 44, page image read twice independ
 गोपगोपीगवावीतं सुरद्रुमतलाश्रयम् ।  
 दिव्यालंकरणोपेतं रत्नपङ्कजमध्यगम् ॥ ९ ॥  
 
-EN (ours): surrounded by cowherds, cowherd women and cows, resting at the foot of the tree of the gods, wearing divine ornaments, standing in the middle of a jeweled lotus,
+EN (ours): surrounded by cowherds, cowherd women and cows, resting at the foot of the tree of the gods, wearing heavenly ornaments, standing in the middle of a jeweled lotus,
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 44, page image read twice independently on 2026-12-27 (leaf n69; see README.md), the two reads agreeing on every letter. The print has गोपगीपीगवावीतं, a slip of type; गोपगोपीगवावीतं is stored, with the commentary and the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 514, page image read twice independently on 2026-12-27: differs in words, reading सुरद्रुमतलाश्रितम् for सुरद्रुमतलाश्रयम्.
@@ -143,7 +143,7 @@ Check: base: the 1923 Adyar print, printed p. 45, page image read twice independ
 भक्तिरस्य भजनम् । तदिहामुत्रोपाधिनैराश्येनामुष्मिन् मनः-  
 कल्पनम् । एतदेव च नैष्कर्म्यम् ॥ १४ ॥  
 
-EN (ours): Devotion is the devoted service of him. It is the fixing of the mind on that one, with no hope left for any limiting condition here or hereafter. And this itself is being without works.
+EN (ours): Devotion is the devoted service of him. It is the fixing of the mind on that one, with no expectation of any limiting condition here or hereafter. And this itself is being without works.
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 46, page image read twice independently on 2026-12-27 (leaf n71; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 514 and 515, page image read twice independently on 2026-12-27: differs in words, reading एतदिहामुत्रोपाधिनैराश्येन for तदिहामुत्रोपाधिनैराश्येन.
@@ -359,7 +359,7 @@ Check: base: the 1923 Adyar print, printed p. 55, page image read twice independ
 EN (ours): Om. Homage to the one whose form is the universe, the cause of the universe's continuing and ending, the Lord of the universe, the universe itself: to Govinda homage, homage.
 
 Status: witness-checked  
-Check: base: the 1923 Adyar print, printed p. 55, page image read twice independently on 2026-12-27 (leaf n80; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 516, page image read twice independently on 2026-12-27: differs in words, reading विश्वस्वरूपाय for विश्वरूपाय.
+Check: base: the 1923 Adyar print, printed p. 55, page image read twice independently on 2026-12-27 (leaf n80; see README.md), the two reads agreeing on every letter. The print shows a stray mark over श्व, like a worn repha (विर्श्वाय); विश्वाय is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 516, page image read twice independently on 2026-12-27: differs in words, reading विश्वस्वरूपाय for विश्वरूपाय.
 
 ## 1.35
 
@@ -368,8 +368,8 @@ Check: base: the 1923 Adyar print, printed p. 55, page image read twice independ
 
 EN (ours): Homage to the one whose form is understanding, whose form is the highest bliss, to Krishna, the lord of the cowherd women: to Govinda homage, homage.
 
-Status: print-checked  
-Check: base: the 1923 Adyar print, printed p. 55, page image read twice independently on 2026-12-27 (leaf n80; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 516, page image read twice independently on 2026-12-27: agrees in words.
+Status: witness-checked  
+Check: base: the 1923 Adyar print, printed p. 55, page image read twice independently on 2026-12-27 (leaf n80; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 516, page image read twice independently on 2026-12-27: differs in words, reading परमानंन्दरूपिणे for परमानन्दरूपिणे.
 
 ## 1.36
 
@@ -396,7 +396,7 @@ Check: base: the 1923 Adyar print, printed p. 56, page image read twice independ
 कंसवंशविनाशाय केशिचाणूरघातिने ।  
 वृषभध्वजवन्द्याय पार्थसारथये नमः ॥ ३८ ॥  
 
-EN (ours): To the destroyer of the line of Kamsa, the slayer of Keshin and Chanura, the one to be praised by him whose banner is the bull, the charioteer of Partha: homage.
+EN (ours): To the destroyer of the line of Kamsa, the slayer of Keshin and Chanura, the one to be revered by him whose banner is the bull, the charioteer of Partha: homage.
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 56, page image read twice independently on 2026-12-27 (leaf n81; see README.md), the two reads agreeing on every letter. The print has पार्थंसारथये, a slip of type; पार्थसारथये is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 516, page image read twice independently on 2026-12-27: agrees in words.
@@ -486,7 +486,7 @@ Check: base: the 1923 Adyar print, printed p. 57, page image read twice independ
 अमुं पञ्चपदं मनुमावर्तयेद्यः  
 स यात्यनायासतः केवलं तत्पदं तत् ॥ ४७ ॥  
 
-EN (ours): Whoever repeats this five-part mantra goes without effort to that place, alone, that very one.
+EN (ours): Whoever repeats this five-part mantra goes without effort to that place which stands alone, that very one.
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 57, page image read twice independently on 2026-12-27 (leaf n82; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 516, page image read twice independently on 2026-12-27: differs in words, reading मनुमार्तयेयेद्यः for मनुमावर्तयेद्यः.

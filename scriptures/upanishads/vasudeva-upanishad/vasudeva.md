@@ -284,7 +284,7 @@ Check: base: the 1923 Adyar print, printed p. 381, page image read twice indepen
 
 यस्त्वेतद्वाऽधीते सोऽप्येवमेव भवतीत्यों सत्यमित्युपनिषत् ॥ २८ ॥  
 
-EN (ours): But one who (only) studies this, that person too becomes just so. Om, truth. This is the Upanishad.
+EN (ours): But whoever even studies this, that person too becomes just so. Om. (This is) the truth. This is the Upanishad.
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 382, page image read twice independently on 2026-12-27 (leaf n407; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 349 to 351, page image read twice independently on 2026-12-27: agrees in words.

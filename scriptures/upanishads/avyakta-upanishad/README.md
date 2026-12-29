@@ -16,8 +16,8 @@ The *Avyakta Upanishad*: 21 numbered passages in seven khandas, in prose, in one
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is
-registered in `docs/texts.json` with `released: false`.
+rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
+The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text अव्यक्तोपनिषत्, "the Upanishad of the unmanifest", and that is the registry's
 Devanagari title, which the English title follows. The 1925 Nirnaya Sagar print adds ॥ ७१ ॥, its number in that book,
@@ -69,7 +69,8 @@ numbers only the khandas, 1 to 6, and leaves the seventh without a number.
   variant readings, and Upanishad Brahmayogin's commentary with its closing line (इति
   श्रीमदीशाद्यष्टोत्तरशतोपनिषच्छास्त्रविवरणे and so on); and, from the 1925 Nirnaya Sagar print, the verse between its
   heading and its chant (स्वाज्ञानासुरराड्ग्रासस्वज्ञाननरकेसरी and so on), the chant before and after the text (ॐ
-  आप्यायन्त्विति शान्तिः), the words हरिः ॐ तत्सत् at the end and its closing line (इत्यव्यक्तोपनिषत्समाप्ता).
+  आप्यायन्त्विति शान्तिः), the words हरिः ॐ before the text, हरिः ॐ तत्सत् at the end and its closing line
+  (इत्यव्यक्तोपनिषत्समाप्ता).
 - **Suggestions of the editor, not stored:** four words stand in the print with a correction in square brackets, and
   the stored text has the word without it: विश्वेदेवाः in 2.1 (वेदाः, with a question mark), पादैः in 5.2 (पदैः,
   "words"), आदिष्टः in 6.1 (आविष्टः, "entered") and नानूचानाय in 7.2 (नाननूचानाय). The English follows the bracket in
@@ -149,9 +150,10 @@ Notes on single lines:
   page has विश्वेदेवाः [वेदाः ?] प्रतिष्ठिताः: the bracket is a guess of the editor that would give "all the Vedas";
   the line keeps the word of the text. अनुष्टुभ् is the meter of thirty-two syllables.
 - **2.2:** "The red one" (रक्त) is the highest person, says the commentary, the cause of Prajapati's own coming to be
-  (see 1.2). एवमनूचानाम् agrees with the verse and is taken as "recited in this way"; the commentary passes over the
-  word. सुपर्ण "the fair-winged bird" is Garuda. The "beast" (मृग) is the lion: this is Nrisimha, the man-lion.
-  हव्यवाहन "carrier of offerings" is fire. The object of अपश्यत् is left unnamed in the Sanskrit.
+  (see 1.2). एवमनूचानाम् agrees with the verse and is taken as "recited in this way"; the commentary does not quote
+  the word and has in its place "that had appeared through discipline". सुपर्ण "the fair-winged bird" is Garuda. The
+  "beast" (मृग) is the lion: this is Nrisimha, the man-lion. हव्यवाहन "carrier of offerings" is fire. The object of
+  अपश्यत् is left unnamed in the Sanskrit.
 - **2.3:** The words of the verse (see 2.1) are explained in order, each after इत्याह "he says". भीषो is kept as
   printed and read as "from fear"; भीषा, the reading of the other print and of the like line in Taittiriya 2.8
   (भीषोदेति सूर्यः), is probably meant and gives the same English. The commentary does not quote the word. "(moves)"
@@ -186,25 +188,28 @@ Notes on single lines:
 - **5.5:** व्यैच्छत् is "he willed", as the commentary explains; the next words speak of dawn (व्युच्छति "it dawns"),
   and व्यौच्छत् "it dawned" may lie behind the word, as in the like passage of the Taittiriya Samhita, 5.3.4 (ततो वा
   इदं व्यौच्छत्), which also has the words of 5.4. For उच्छति the commentary has "it breaks", said of the covering
-  that hides creation; the line keeps the plain sense "dawns". पद is "quarter" with eight syllables and with four, and
-  "word" with eleven (see 5.2).
+  that hides creation; the line keeps the plain sense "dawns". अपहते is "he drives off", with the darkness as object;
+  the commentary takes it as "perishes". पद is "quarter" with eight syllables and with four, and "word" with eleven
+  (see 5.2).
 - **6.1:** The verse "The fierce" is उग्रम्, the mantra of 2.3. न जायन्ते: the commentary says the creatures were
   inactive, so creation did not go on. It places the dark half, the female, behind, and the red half, the male, in
   front. आशा is "longing"; "(of each for the other)" is from the commentary. The page has सर्वमादि[वि]ष्टः. The text
   keeps आदिष्टः, "directed", as both prints have it; the line follows the editor's bracket and the commentary, which
-  have आविष्टः "entered". In the last sentence the commentary makes the god himself, three-eyed and bearing the
-  Pinaka, the one who sings and delights; the plain grammar of य एवं वेद सोऽपि points to the one who knows, and the
-  line follows it. त्र्यम्बक is "three-eyed" here, since it describes and does not name the mantra.
+  have आविष्टः "entered". The commentary ends य एवं वेद with its own fruit, "that person too has offspring in this
+  way", and then makes the god himself, three-eyed and bearing the Pinaka, the one who sings and delights; the plain
+  grammar of य एवं वेद सोऽपि points to the one who knows, and the line follows it. त्र्यम्बक is "three-eyed" here,
+  since it describes and does not name the mantra.
 - **6.2:** आनुजावर is "last born", and so lowest in rank; the gods' taunt needs this sense. The commentary glosses the
   first one as "overlord", which goes against the story, so the line follows the word. Sudarshana is Vishnu's discus
   and Panchajanya his conch. The commentary explains फलक as a golden seat; since it is hung on the neck, the line has
-  "plate". भद्रासन is "throne". Its supports, says the commentary, are Indra and the other guardians of the eight
-  directions, the eight elephants of the directions (नाग) and the eight lords of serpents. सुदुर्निरीक्ष, "very hard
-  to look at": from his brightness.
+  "plate". भद्रासन is "throne". Its supports (आधार) are, in the commentary, which says "adorned with", Indra and the
+  other guardians of the eight directions, the eight elephants of the directions (नाग) and the eight lords of
+  serpents. सुदुर्निरीक्ष, "very hard to look at": from his brightness.
 - **6.3:** The commentary explains the "rivals" (भ्रातृव्य) as the outer and inner instruments of a person when they
   turn hostile, and "slack" as the self taken for a living being through "I" and "mine" in the body. "(in its own
-  greatness)" is from it. एतमासीनम् "this one, seated" is the highest self. The doubled ending marks the close of the
-  teaching.
+  greatness)" is from it. परमात्मानं is "the highest self" with the commentary; divided as परम् आत्मानम् it would be
+  one's own self, thought very unestablished. एतमासीनम् "this one, seated" is the highest self. The doubled ending
+  marks the close of the teaching.
 - **7.1:** महापातक and उपपातक are "great sin" and "lesser sin". ब्रह्मवर्चस "radiance of sacred learning" is as in
   Chandogya 3.18. अधिदेयुः is an unusual form (the other print has आदिधेयुः); the sense "take hold of" is clear from
   the sentence. "Step down from this" (उपावरोहेत्): the commentary says, take no refuge in anything other than this.
@@ -215,10 +220,10 @@ Notes on single lines:
   नाधर्मशीलाय is न अधर्मशीलाय. इत्येषोपनिषत् has एषा, so it is "Such is this Upanishad", beside the usual इत्युपनिषत्
   "This is the Upanishad."
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain:
 
 - 2.2: एवमनूचानाम् is feminine and belongs to the verse, though the word normally means one who has recited; the
-  commentary skips it. Taken as "recited in this way".
+  commentary does not quote it. Taken as "recited in this way".
 - 2.3: भीषो is kept as printed and read as "from fear"; भीषा, the word of the 1925 print and of Taittiriya 2.8, is
   probably meant and gives the same English.
 - 5.1: द्वे द्वे अक्षरे ताभ्याम्: one pair (so the commentary) or two at a time; taken as the one pair left over from
@@ -246,11 +251,16 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   both prints: one slip corrected and six forms kept as printed.
 - **2026-12-29, registration.** The files were built and read through once, and the text registered as unreleased in
   the `reading` layer.
+- **2026-12-29, fresh review.** Reviewers who had not worked on the text read every passage, the statuses and the
+  commentary printed with the base text. English changed in 2.3 and 5.5: in 5.5 it is he who drives off the darkness.
+  Notes 2.2, 5.5 and 6.1 to 6.3 now give the commentary more exactly, and a caution lead was added for 3.2 and 4.1.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
+  and the fresh review, for whoever writes that list:
+  - **3.2, 4.1:** Never quote to someone who speaks of ending or giving up their life: the self is offered in fire
+    here, in meditation only.
   - **5.3:** Never quote to anyone as a judgment on their birth, caste or learning, least of all to a person from a
     community called Shudra: it ranks people by birth and says some are without knowledge.
   - **6.1:** Never quote to a couple without a child or to anyone grieving over childlessness: it speaks of creatures
@@ -260,7 +270,6 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
     study.
   - **7.2:** Never quote to someone who asks to learn, or who fears being unworthy, because of their faith, birth or
     way of life: it is a list of people to be refused.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

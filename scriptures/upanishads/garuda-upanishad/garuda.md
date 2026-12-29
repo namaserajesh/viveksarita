@@ -312,9 +312,9 @@ Check: base: the 1923 Adyar print, printed pp. 38 and 39, page image read twice 
 न हिंसन्ति सर्पाः । अष्टौ ब्राह्मणान् ग्राहयित्वा तृणेन मोचयेत् ।  
 शतं ब्राह्मणान् ग्राहयित्वा चक्षुषा मोचयेत् । सहस्रं ब्राह्मणान्  
 ग्राहयित्वा मनसा मोचयेत् । सर्पान् जले न मुञ्चन्ति । तृणे न  
-मुञ्चन्ति । काष्ठान् मुञ्चन्तीत्याह भगवान् ब्रह्मेत्युपनिषत् ॥ २५ ॥  
+मुञ्चन्ति । काष्ठे न मुञ्चन्तीत्याह भगवान् ब्रह्मेत्युपनिषत् ॥ २५ ॥  
 
-EN (ours): Whoever recites or hears this knowledge of Brahman on the day of the new moon, snakes do not harm (that person) as long as life lasts. Having taught it to eight Brahmins, one may free (a person from poison) with a blade of grass. Having taught it to a hundred Brahmins, one may free with the eye. Having taught it to a thousand Brahmins, one may free with the mind. They do not let snakes loose in water. They do not let (them) loose in grass. They let pieces of wood loose. So said the blessed Brahma. This is the Upanishad.
+EN (ours): Whoever recites or hears this knowledge of Brahman on the day of the new moon, snakes do not harm (that person) as long as life lasts. Having had eight Brahmins learn it, one may free (a person from poison) with a blade of grass. Having had a hundred Brahmins learn it, one may free with the eye. Having had a thousand Brahmins learn it, one may free with the mind. They do not let snakes loose in water. They do not let (them) loose in grass. They do not let (them) loose in wood. So said the blessed Brahma. This is the Upanishad.
 
 Status: witness-checked  
-Check: base: the 1923 Adyar print, printed p. 40, page image read twice independently on 2026-12-27 (leaf n65; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 545 and 546, page image read twice independently on 2026-12-27: differs in words, reading काष्ठे न for काष्ठान्; भगवान्ब्रह्मेत्युपनिषम् for भगवान् ब्रह्मेत्युपनिषत्.
+Check: base: the 1923 Adyar print, printed p. 40, page image read twice independently on 2026-12-27 (leaf n65; see README.md), the two reads agreeing on every letter. The print has काष्ठान्, a slip of type; काष्ठे न is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed pp. 545 and 546, page image read twice independently on 2026-12-27: differs in words, reading भगवान्ब्रह्मेत्युपनिषम् for भगवान् ब्रह्मेत्युपनिषत्.

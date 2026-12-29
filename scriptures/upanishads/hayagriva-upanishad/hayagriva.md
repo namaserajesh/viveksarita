@@ -63,7 +63,7 @@ Check: base: the 1923 Adyar print, printed p. 384, page image read twice indepen
 शङ्खचक्रमहामुद्रापुस्तकाढ्यं चतुर्भुजम् ।  
 संपूर्णचन्द्रसंकाशं हयग्रीवमुपास्महे ॥ ६ ॥  
 
-EN (ours): The seers are Brahma, Atri, Ravi, Savitar and Bhargava. The meters are Gayatri, Trishtubh and Anushtubh. The deity is the revered Hayagriva, the highest self. Hlaum is the seed syllable. I am that is the power. Hlum is the pin. The use is for enjoyment and liberation. The placing on the limbs is with the letters a, u and m. The meditation: We meditate on Hayagriva, rich in conch, discus, great gesture and book, four-armed, like the full moon.
+EN (ours): The seers are Brahma, Atri, Ravi, Savitar and Bhargava. The meters are Gayatri, Trishtubh and Anushtubh. The deity is the revered Hayagriva, the highest self. Hlaum is the seed syllable. The words I am that are the power. Hlum is the pin. The use is for enjoyment and liberation. The placing on the limbs is with the letters a, u and m. The meditation: We meditate on Hayagriva, rich in conch, discus, great gesture and book, four-armed, like the full moon.
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 384, page image read twice independently on 2026-12-27 (leaf n409; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 540, page image read twice independently on 2026-12-27: differs in words, reading ल्हौ ( ह्सौ ) for ह्लौं; ल्हू ( ह्सौ ) for ह्लूं.
@@ -115,7 +115,7 @@ Check: base: the 1923 Adyar print, printed pp. 385 and 386, page image read twic
 अमृतं कुरु कुरु स्वाहा । तज्जापकानां वाक्सिद्धिः श्रीसिद्धि-  
 रष्टाङ्गयोगसिद्धिश्च भवति ॥ १० ॥  
 
-EN (ours): Make (the worshiper) deathless, make (so), svaha. Those who murmur it come to have accomplishment in speech, accomplishment in prosperity and accomplishment in the yoga of eight limbs.
+EN (ours): Make (the one who meditates) deathless, make (so), svaha. Those who murmur it come to have accomplishment in speech, accomplishment in prosperity and accomplishment in the yoga of eight limbs.
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 387, page image read twice independently on 2026-12-27 (leaf n412; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 540, page image read twice independently on 2026-12-27: agrees in words.

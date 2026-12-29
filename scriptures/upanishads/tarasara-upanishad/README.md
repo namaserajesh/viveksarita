@@ -13,8 +13,8 @@ in one file, [`tarasara.md`](tarasara.md):
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is
-registered in `docs/texts.json` with `released: false`.
+rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
+The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text तारसारोपनिषत्, "the essence of the taraka", the mantra that carries across, and
 that is the registry's Devanagari title, which the English title follows. The 1925 Nirnaya Sagar print adds ॥ ९४ ॥,
@@ -63,7 +63,8 @@ our 3.2 to 3.9.
   footnotes of variant readings, and Upanishad Brahmayogin's commentary with its closing line (इति
   श्रीमदीशाद्यष्टोत्तरशतोपनिषच्छास्त्रविवरणे and so on); and, from the 1925 Nirnaya Sagar print, the verse between its
   heading and its chant (यन्नारायणतारार्थसत्यज्ञानसुखाकृति and so on), the chant before and after the text (ॐ पूर्णमद
-  इति शान्तिः), the words हरिः ॐ तत्सत् at the end and its closing line (इति तारसारोपनिषत्समाप्ता).
+  इति शान्तिः), the words हरिः ॐ before the text, हरिः ॐ तत्सत् at the end and its closing line (इति
+  तारसारोपनिषत्समाप्ता).
 - **What only one print has:** the 1925 Nirnaya Sagar print adds पादः in 1.6 and 2.7, as both prints have it in 3.13,
   and वेद in 1.5. After 3.8 it sets a short key in prose that says how the first mantra's beginning and end serve for
   all, and gives the middle words of the mantras once more.
@@ -117,18 +118,21 @@ for आत्मन् "self", प्राण "breath", पुरुष "person
 
 **Words shared with other stored texts.** The first words of 2.6 are those of Mandukya 1, ओमित्येतदक्षरमिदं सर्वम् to
 भूतं, with the same English; the rest of the sentence is different. The run of fruits in 3.10 is close to Paingala
-4.29 and Maha 6.83, with the same English where the words are the same. 3.11 is also Gopala Tapini 1.27, Skanda 14 and
-Paingala 4.30, and 3.12 is Paingala 4.31 and opens Skanda 15; both verses stand together in Subala 6.7 and Muktika
-2.2.77. The English is the same in all these places.
+4.29, Atharvashiras 68 and Maha 6.83, with the same English where the words are the same. The frame of the eight
+mantras, 3.2 to 3.9, is like that of Atharvashiras 6. 3.11 is also Gopala Tapini 1.27, Skanda 14, Paingala 4.30 and
+Brihajjabala 8.9, and 3.12 is Paingala 4.31 and opens Skanda 15 and Brihajjabala 8.10; both verses stand together in
+Subala 6.7 and Muktika 2.2.77. The English is the same in all these places.
 
 Notes on single lines:
 
-- **1.1:** The first sentence is a question and the second the answer, as the commentary reads them; the speaker of
-  the second is from it, and so is "(so well known)", its gloss on यदनु. The commentary takes this field inwardly: the
-  "gods" are the senses, Kurukshetra is the body, and Avimukta is the place between the eyebrows where Brahman is
-  found, never parted from (अविमुक्त). ब्रह्मसदन is glossed as the place where Brahman is reached. A footnote says the
-  sentence beginning अविमुक्तम् was set here to follow the commentary; the manuscripts have it in 1.2, before अत्र हि.
-  The commentary printed for 1.1 to 1.3 is brought over from the same author's work on the Jabala Upanishad.
+- **1.1:** The commentary reads the first sentence as a question of Brihaspati and the second as Yajnavalkya's answer;
+  the text has no question word and names no second speaker, and 1.3 makes Yajnavalkya the one who agrees, so the line
+  gives both sentences to Brihaspati. "(so well known)" is the commentary's gloss on यदनु. The commentary takes this
+  field inwardly: the "gods" are the senses, Kurukshetra is the body, and Avimukta is Brahman, whose nature is freed
+  from ignorance, desire and works, and the place between the eyebrows where it is found. ब्रह्मसदन is glossed as the
+  place where Brahman is reached. A footnote says the sentence beginning अविमुक्तम् was set here to follow the
+  commentary; the manuscripts have it in 1.2, before अत्र हि. The commentary printed for 1.1 to 1.3 is brought over
+  from the same author's work on the Jabala Upanishad.
 - **1.2:** तारक is "that which carries across" (from the root तॄ, to cross); it is kept as a name, "the taraka".
   "Leave" (विमुञ्चेत्) plays on Avimukta, "the not left". The commentary takes the one not to be left as the inward
   self or the Lord, to be held to until knowledge of Brahman alone arises.
@@ -159,10 +163,9 @@ Notes on single lines:
   वेद has no end in the Sanskrit; the words in parentheses are the commentary's. "Creation", it says, stands for all
   five acts of the Lord.
 - **2.7:** As in 1.6; "(quarter)" is from 3.13.
-- **3.2:** One frame serves all eight mantras, 3.2 to 3.9. श्री before परमात्मा ("the revered") is left out of the
-  frame; 3.4 does not have it. वाच्य is "stated by", what a word means. भूर्भुवः सुवः are the three utterances: earth,
-  the space between, heaven. The commentary: the highest self, which remains alone, takes the form of Jambavan and the
-  others.
+- **3.2:** One frame serves all eight mantras, 3.2 to 3.9. श्री before परमात्मा is "the revered"; 3.4 does not have
+  it. वाच्य is "stated by", what a word means. भूर्भुवः सुवः are the three utterances: earth, the space between,
+  heaven. The commentary: the highest self, which remains alone, takes the form of Jambavan and the others.
 - **3.3:** For हरिनायक see 2.2.
 - **3.4:** The print has परमात्मा without श्री here, and spells हनूमान्.
 - **3.9:** The commentary takes "I am" with all of परमात्मा ब्रह्मैवाहं रामोऽस्मि. "What is beyond that" is beyond the
@@ -174,12 +177,12 @@ Notes on single lines:
 - **3.12:** The same verse as in Skanda 15 and Paingala 4.31, with the same English. It is Rigveda 1.22.21.
 - **3.13:** The commentary: the third section is so called because it holds the essence of the head of the Samaveda.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain:
 
-- 1.1: the two sentences are the same but for यदनु and अविमुक्तं वै; read as question and answer with the commentary,
-  though no question word stands in the text.
-- 1.3: who speaks. The grammar (Yajnavalkya) is followed against the commentary (Brihaspati), which was written for
-  the Jabala wording.
+- 1.1: the two sentences are the same but for यदनु and अविमुक्तं वै; both are given to Brihaspati, since no question
+  word and no second speaker stand in the text. The commentary reads them as question and answer.
+- 1.3: who speaks. The grammar (Yajnavalkya, who agrees with 1.1 and 1.2) is followed against the commentary
+  (Brihaspati), which was written for the Jabala wording.
 - 1.5: प्रकृति is "nature" by the word and the living being by the commentary; the line keeps the word.
 - 2.2: हरिनायक as the leader of the monkeys, Sugriva, is our reading from the other names; the commentary is silent.
 - 2.6: भव्यम् and भविष्यत् both look to the future; taken as "what is" and "what will be".
@@ -194,16 +197,23 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
 - **2026-12-27, meanings.** English lines written.
 - **2026-12-29, registration.** The files were built and read through once, and the text registered as unreleased in
   the `reading` layer.
+- **2026-12-29, fresh review.** Reviewers who had not worked on the text read every passage, the statuses and the
+  commentary printed with the base text. English changed in 1.1, 2.4, 3.2 to 3.9 and 3.10. In 1.1 both sentences are
+  given to Brihaspati, with whom Yajnavalkya agrees in 1.3; in 3.2 to 3.9 "the blessed one" is joined with Jambavan
+  and the others, as in Atharvashiras 6. Caution leads were added for 1.5 and 3.9.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
+  and the fresh review, for whoever writes that list:
   - **1.2:** Never quote to a dying person, to their family or to the bereaved: it speaks of the breath departing and
     ties release to one place and one teaching at the moment of death.
+  - **1.5:** Never quote to a dying person or to their family as a promise of not dying: "deathless" means release
+    from birth and death.
+  - **3.9:** Never quote to someone in a mental health crisis who believes they are a god: the mantra says, I am Rama,
+    and that can feed the belief.
   - **3.10:** Never quote to anyone burdened by guilt or grieving their dead: it promises purity, and the purifying of
     ten generations before and after, through study of a mantra.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

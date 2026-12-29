@@ -7,8 +7,8 @@ The *Garuda Upanishad*: 25 numbered passages, prose mantras with nine verses in 
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is
-registered in `docs/texts.json` with `released: false`.
+rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
+The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text गरुडोपनिषत्, and that is the registry's Devanagari title, which the English title
 follows. The 1925 Nirnaya Sagar print closes the text इति श्रीगारुडोपनिषत्समाप्ता; its heading gives the number ॥ १०३
@@ -22,9 +22,10 @@ Guide with a `Guide: yes` line.
 
 > The text hands down a mantra knowledge against poison, taught by Brahma and passed on to Bharadvaja's students (1).
 > It gives the seer, meter and use, and the placing on the hands (2 to 4), then a meditation on Garuda, whose
-> ornaments are the great serpents (5). Mantras call on him to destroy poison (6 to 10), and he is praised as a bird
-> made of the Veda (11). One spell is then repeated against each great serpent in turn, and against spiders, scorpions
-> and other creatures (12 to 24). It closes with the powers promised to one who recites, hears or teaches it (25).
+> ornaments are the great serpents (5). Mantras call on him to destroy poison (6 to 8, 10), and he is praised as a
+> bird made of the Veda (11). One spell (9, 12) is then repeated against each great serpent in turn (13 to 22), and
+> against spiders, scorpions and other creatures (23 to 24). It closes with the powers promised to one who recites,
+> hears or teaches it (25).
 
 ## Numbering
 
@@ -37,9 +38,8 @@ without a number.
 - **Base:** the text as printed in the 1923 Adyar print (below), the Upanishad's text set in larger type above the
   commentary, printed pp. 32 to 40. It is chosen as the base because it numbers all 25 passages, while the 1925
   Nirnaya Sagar print numbers only the verses of 5, and because its words construe better in places: तक्षकः and
-  नागाभरणभूषितम् in 5 and the full sentence on Takshaka in 15. The 1925 Nirnaya Sagar print is the better one in 25,
-  where its काष्ठे न is probably right, and has the right word in the two places in 5 where the base print has a slip
-  of type.
+  नागाभरणभूषितम् in 5 and the full sentence on Takshaka in 15. The 1925 Nirnaya Sagar print has the right words in the
+  three places where the base print has a slip of type, two in 5 and one in 25.
 - **The scan.** Read from archive.org `wg1248`, leaves n57 to n65 (leaf = printed page plus 25). Both readers opened
   the title page first.
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-27), by two readers working
@@ -47,8 +47,9 @@ without a number.
   reads match on every letter of 24 of the 25 passages. The other: 5, the two reads differing on the word ध्यानम्, a
   label set in the margin of the print, which is not stored.
 - **Slips of type corrected,** each named, with its ground, on its Check line: 5 पौण्ड्रकालिकनागाभ्यां, printed
-  पाण्ड्रकालिकनागाभ्यां; 5 कुङ्कुमारुणमाकण्ठं, printed कुङ्कुमारुणमाकन्थं. A letter is corrected only where the
-  print's letters cannot be read as they stand. Everything else is the base print's, odd forms included.
+  पाण्ड्रकालिकनागाभ्यां; 5 कुङ्कुमारुणमाकण्ठं, printed कुङ्कुमारुणमाकन्थं; 25 काष्ठे न, printed काष्ठान्. A letter is
+  corrected only where the print's letters cannot be read as they stand. Everything else is the base print's, odd
+  forms included.
 - **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
   Check line names every reading that differs in words.
 - **Line breaks** follow the print. A hyphen at a line end is the print's.
@@ -59,14 +60,13 @@ without a number.
   readings, and Upanishad Brahmayogin's commentary with its closing line (इति
   श्रीमदीशाद्यष्टोत्तरशतोपनिषच्छास्त्रविवरणे and so on); and, from the 1925 Nirnaya Sagar print, the verse between its
   heading and its chant (विषं ब्रह्मातिरिक्तं and so on), the chant before and after the text (ॐ भद्रं कर्णेभिरिति
-  शान्तिः), the words हरिः ॐ तत्सत् at the end and its closing line (इति श्रीगारुडोपनिषत्समाप्ता).
+  शान्तिः), the word हरिः before the first ॐ, हरिः ॐ तत्सत् at the end and its closing line (इति
+  श्रीगारुडोपनिषत्समाप्ता).
 - **What only one print has:** पौर्णमास्यां, "on the full moon day", before पुरोवाच in 12 is only in the 1925 Nirnaya
   Sagar print. A footnote of the base print says that 22 is only in the printed book and not in the manuscripts; the
   1925 print has it.
 - **Small words the prints spell differently throughout:** तत्कारि मत्कारि here, तत्कारी मत्कारी in the 1925 print, in
   9 and in 12 to 23; a footnote to 9 gives the same from the printed book.
-- **A form kept as printed, though another is probably meant:** काष्ठान् मुञ्चन्ति in 25, "they let pieces of wood
-  loose", where the 1925 print has काष्ठे न मुञ्चन्ति. The English follows the printed words.
 - **Words we could not settle:** घ्रणासानां in 24, the same in both prints, is no known word and is kept as a name;
   who moves in स चरति (9 and 12 to 23) is not said.
 
@@ -116,8 +116,8 @@ hold for आत्मन् "self", ब्रह्म "Brahman". Words in paren
 **Words shared with other stored texts.** The placing on the hands in 3 has the frame of Shukarahasya 23 and 25, from
 the thumbs to the palms and backs of the hands, and its last words, एवं हृदयादिन्यासः, stand there too, with the same
 English. 4 is the last line of Shukarahasya 25, with the same English; it stands in Shukarahasya 20, 23 and 27 too.
-The words अष्टौ ब्राह्मणान् ग्राहयित्वा in 25 stand in Akshi 1.1 and, with सम्यक्, in Ganapati 18, where the English
-is "had eight Brahmins learn it".
+The words अष्टौ ब्राह्मणान् ग्राहयित्वा in 25 stand in Akshi 1.1 and, with सम्यक्, in Ganapati 18, with the same
+English.
 
 Notes on single lines:
 
@@ -147,9 +147,10 @@ Notes on single lines:
   it means "throw (it) off".
 - **9:** The frame of passages 9 to 24 is worded here and carried through. The commentary does not explain it. स चरति,
   "he moves", names no one: it may be the serpent or Garuda. तत्कारि मत्कारि is taken as "doer of that, doer of mine",
-  with the feminine words that follow; the 1925 print has तत्कारी मत्कारी. The feminine words fit the knowledge
-  (विद्या) of passage 1, and "(She is)" is supplied for it. ब्रह्मणा can be "by Brahman", "by the sacred word" or "by
-  Brahma". ते can be "for you" or "your".
+  with the feminine words that follow. By its short i the form is one of address ("you doer of that"); the 1925 print
+  has the nominatives तत्कारी मत्कारी, and the line follows that sense. That print also writes सचरति as one word
+  throughout. The feminine words fit the knowledge (विद्या) of passage 1, and "(She is)" is supplied for it. ब्रह्मणा
+  can be "by Brahman", "by the sacred word" or "by Brahma". ते can be "for you" or "your".
 - **10:** आवेशय is "make enter", with no object in the Sanskrit; passage 6 has आविश, "enter". The words are close to
   those of passage 6, which has "marked by" (आलक्षित) for "adorned with" (अलंकृत).
 - **11:** Garuda praised as a bird made of the Veda. The words belong to the Yajurveda: Taittiriya Samhita 4.1.10,
@@ -181,13 +182,13 @@ Notes on single lines:
   and is kept as a name. कालानल is "the fire of time", as in passage 3, though among houses, caves and anthills it may
   mean a deadly fire. Vetalas, kushmandas, pishachas, rakshasas and yakshas are kinds of spirits and demons. The
   commentary says only that this passage gathers up all the rest.
-- **25:** ग्राहयित्वा, "having made to grasp", is "having taught". "(a person from poison)" is supplied; the
-  commentary speaks only of leaving behind the fear of poison. काष्ठान् मुञ्चन्ति, "they let pieces of wood loose", is
-  kept and translated as printed, though it breaks the pattern of the two sentences before it. The 1925 print has
-  काष्ठे न मुञ्चन्ति, "they do not let (them) loose in wood", which matches them and is probably meant; the commentary
-  does not quote the words. Who "they" are is not said.
+- **25:** ग्राहयित्वा, "having made to grasp", is "having had (them) learn it", as in Akshi 1.1 and Ganapati 18. "(a
+  person from poison)" is supplied; the commentary speaks only of leaving behind the fear of poison. The print has
+  काष्ठान् मुञ्चन्ति, a slip of type, corrected here to काष्ठे न मुञ्चन्ति, "they do not let (them) loose in wood", as
+  in the 1925 print: काष्ठ is neuter, so काष्ठान् is no regular form, and the two sentences before it have जले न and
+  तृणे न. The commentary does not quote the words. Who "they" are is not said.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain:
 
 - 3, 5, 6: विष्णुवल्लभ and हरिवल्लभ. The usual sense is "dear to"; the commentary's "whose lord is" was followed in
   all three places.
@@ -196,8 +197,8 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
 - 11: धिष्णियाः शफा यजूंषि नाम. The line goes against the commentary and pairs the words in their plain order.
 - 24: घ्रणासानां is kept as a name; it may stand for घोणस, a viper. Both prints agree on the letters, so it is not
   listed as a slip.
-- 25: काष्ठान् मुञ्चन्ति is kept and translated as printed, "They let pieces of wood loose"; the 1925 print's काष्ठे न
-  मुञ्चन्ति is probably meant. Who lets the snakes loose is not said.
+- 25: काष्ठे न is stored for the print's काष्ठान्, with the 1925 print (see the note). Who lets the snakes loose is
+  not said.
 
 ## Corrections log
 
@@ -209,23 +210,28 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   spelling, sandhi, word division and dandas.
 - **2026-12-27, meanings.** English lines written.
 - **2026-12-27, doubtful words.** Every word that looked like a slip of type was looked at again on the page images of
-  both prints: two slips corrected and one form kept as printed.
+  both prints: three slips corrected, each named with its ground on its Check line.
 - **2026-12-29, registration.** The files were built and read through once, and the text registered as unreleased in
   the `reading` layer.
+- **2026-12-29, fresh review.** Reviewers who had not worked on the text read every passage, the statuses and the
+  commentary printed with the base text. English changed in 25. There काष्ठान्, kept at first, is now counted as a
+  slip of type and corrected to काष्ठे न with the witness. The notes on 9 and 25 were completed and a caution lead was
+  added for 24.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
+  and the fresh review, for whoever writes that list:
   - **1 and 2:** Never quote to anyone bitten, stung or poisoned, or to those caring for such a person: a mantra is no
     treatment, and they need a doctor or a hospital at once.
   - **5 to 10:** Never quote to anyone bitten, stung or poisoned, or to those caring for such a person: a mantra is no
     treatment, and they need a doctor or a hospital at once.
   - **12 to 24:** Never quote to anyone bitten, stung or poisoned, or to those caring for such a person: a mantra is
     no treatment, and they need a doctor or a hospital at once.
+  - **24:** Also never quote to anyone with a wound, a boil or a sore, who needs treatment, or to someone who believes
+    that spirits are after them: it names wounds, sores and many kinds of spirits as poisons that a spell destroys.
   - **25:** Never quote to anyone bitten, stung or poisoned, or to those caring for such a person: a mantra is no
     treatment, and they need a doctor or a hospital at once. Never quote to anyone near snakes as a promise of safety.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

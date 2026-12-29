@@ -13,8 +13,8 @@ The *Dattatreya Upanishad*: 9 passages in three khandas, prose with one verse, i
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is
-registered in `docs/texts.json` with `released: false`.
+rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
+The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text दत्तात्रेयोपनिषत्, and that is the registry's Devanagari title, which the English
 title follows. The 1925 Nirnaya Sagar print adds ॥ १०५ ॥, its number in that book, and closes the text इति
@@ -61,8 +61,8 @@ but the end of the verse in 1.7.
   the passages (the first is दत्तात्रेयध्यानम्), his footnotes of variant readings, and Upanishad Brahmayogin's
   commentary with its closing line (इति श्रीमदीशाद्यष्टोत्तरशतोपनिषच्छास्त्रविवरणे and so on); and, from the 1925
   Nirnaya Sagar print, the verse between its heading and its chant (दत्तात्रेयीब्रह्मविद्यासंवेद्यानन्दविग्रहम् and so
-  on), the chant before and after the text (ॐ भद्रं कर्णेभिरिति शान्तिः), the words हरिः ॐ तत्सत् at the end and its
-  closing line (इति दत्तात्रेयोपनिषत्समाप्ता).
+  on), the chant before and after the text (ॐ भद्रं कर्णेभिरिति शान्तिः), the word हरिः before the first ॐ, हरिः ॐ
+  तत्सत् at the end and its closing line (इति दत्तात्रेयोपनिषत्समाप्ता).
 - **A suggestion of the editor, not stored:** in 1.3 the print has षट्क[ष्ठ]म्. The stored text has षट्कम्, as both
   prints have it, and the English follows the bracket, षष्ठम्, "sixth".
 - **What only one print has:** in 1.3 the 1925 print lacks प्रथमम् । श्रीमिति and the sentence सर्वसंपद्वृद्धिकरी
@@ -115,7 +115,9 @@ is "ten million". The library's shared choices hold for आत्मन् "self
 "person". Words in parentheses are supplied.
 
 **Words shared with other stored texts.** The words स पङ्क्तिपावनो भवति in 3.1 stand in Paingala 4.29, with the same
-English. The run of fruits there and here is alike in kind and different in its numbers.
+English. The run of fruits there and here is alike in kind and different in its numbers. The sentence on the killing
+of a Brahmin and other sins is the same in Hayagriva 12 and Dattatreya 3.1, with the same English. The Gayatri
+murmured a hundred thousand times stands in Atharvashiras 68 and Tarasara 3.10 with जप्तं.
 
 Notes on single lines:
 
@@ -126,10 +128,10 @@ Notes on single lines:
   (commentary: प्रत्यहम्). विवक्षित, "meant to be told", is "taught". सद्वदति: the commentary has Brahma say that
   Brahman alone is the real (सत्).
 - **1.2:** Two syllables that look alike in plain letters are marked in parentheses: दम् with a short vowel and दाम्
-  with a long one. The commentary: the hamsa (literally a wild goose or swan) is the inward self, the long one is the
-  highest Brahman, the long syllable says their oneness, and what stands in the seed is Brahman. A manuscript of the
-  footnote has ह्रस्वम्, "the short one", for हंसः. बीज is "seed syllable" and also "seed", and the text plays on
-  both. The mantras of this Upanishad have द्रम् and द्राम् from 1.3 on; here both prints have no r.
+  with a long one. The commentary: the swan is the inward self, the long one is the highest Brahman, the long syllable
+  says their oneness, and what stands in the seed is Brahman. A manuscript of the footnote has ह्रस्वम्, "the short
+  one", for हंसः. बीज is "seed syllable" and also "seed", and the text plays on both. The mantras of this Upanishad
+  have द्रम् and द्राम् from 1.3 on; here both prints have no r.
 - **1.3:** The page has षट्क[ष्ठ]म्. The text keeps षट्कम्, "a group of six", as both prints have it; the line follows
   the editor's bracket, षष्ठम्, "sixth". Dram here has the long vowel (द्राम्).
 - **1.4:** The mantra means: homage to Dattatreya. The syllables are counted, so नमः stays "namah". द्रम् has a short
@@ -151,10 +153,10 @@ Notes on single lines:
   of Brahman; the commentary says only "turned away from all sins".
 - **2.1:** This is the garland mantra of Dattatreya (commentary: मालामनु), a long string of epithets and calls; the
   commentary adds nothing more on it. Anasuya and Atri are his mother and father. An avadhuta is one who has shaken
-  off all ties. The calls name the acts of ritual magic (bringing under control, drawing near, making hostile, driving
-  away, holding still, killing), and the text turns to nourishing and healing after them. साध्य is "what is to be
-  won", also the person a rite is aimed at. ग्रह is "seizing spirit" and also "planet". पल्लव, "sprout", is the word
-  that closes a mantra, such as svaha. विभूति is "splendor".
+  off all ties. The calls name the acts of ritual magic (bringing under control, drawing others near, making hostile,
+  driving away, making others still, killing), and the text turns to nourishing and healing after them. साध्य is "what
+  is to be won", also the person a rite is aimed at. ग्रह is "seizing spirit" and also "planet". पल्लव, "sprout", is
+  the word that closes a mantra, such as svaha. विभूति is "splendor".
 - **3.1:** The first words, य एवं वेद, have no main clause; "so it is for" is supplied. Dram has the long vowel. The
   list of fruits uses the library's fixed wording. The gift of a person's weight (तुलापुरुष) is the gift of gold or
   goods equal to the giver on a scale. प्रपापानतः is read as "by the drinking at water booths", the free water stalls
@@ -163,7 +165,7 @@ Notes on single lines:
   and what is not". The commentary explains the Brahmin as one who stands firm in Brahman, says that the student is to
   be taught this Upanishad, and calls the endless fruit liberation.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain:
 
 - 1.1: महासाम्राज्यम् taken with Narayana, as the commentary does; it could also belong to the question.
 - 1.1: सद्वदति, says: (It is) the real, with the commentary; it could be read as speaks the truth.
@@ -188,11 +190,14 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   both prints: one form kept as printed.
 - **2026-12-29, registration.** The files were built and read through once, and the text registered as unreleased in
   the `reading` layer.
+- **2026-12-29, fresh review.** Reviewers who had not worked on the text read every passage, the statuses and the
+  commentary printed with the base text. English changed in 1.2, 2.1 and 3.1: the calls in 2.1 to draw near and make
+  still are said of others; in 3.1 "the syllable Om" is worded as in Tarasara 3.10.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
+  and the fresh review, for whoever writes that list:
   - **1.1:** Never quote to someone in a mental health crisis who believes they are a god or a saint: it tells people
     to say, I am Datta, and that can feed the belief.
   - **1.2:** Never quote to someone who is pregnant or has lost a pregnancy: it names the womb among the things one
@@ -210,7 +215,6 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   - **3.1:** Never quote to someone carrying guilt for a death or a crime, or to someone who has harmed others: it
     says that study frees a person of every sin, killing included, and that may replace neither justice nor making
     amends. Never quote it to someone hurt by talk of caste.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.
