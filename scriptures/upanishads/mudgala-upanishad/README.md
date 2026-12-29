@@ -19,23 +19,28 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (draft, waiting for approval)
 
-> The Mudgala Upanishad explains the settled meaning of the Purusha Sukta, the hymn of the person (1.1). The
-> first khanda goes through the hymn by the opening words of its verses and says what they teach: Vishnu's
-> pervading of place and time, his gift of liberation, his fourfold form, the arising of nature and of the
-> person from Hari, and creation as a sacrifice (1.1 to 1.9).
+> The Mudgala Upanishad explains the settled meaning of the Purusha Sukta, the hymn of the person, Rigveda 10.90
+> (1.1). The first khanda, or section, goes through the hymn by the opening words of its verses and says what
+> they teach: Vishnu's pervading of place and time, his gift of liberation, his fourfold form, the arising of
+> nature and of the person from Hari, who is Vishnu, and creation as a sacrifice (1.1 to 1.9).
 >
-> In the second khanda Vasudeva teaches Indra the supreme secret by means of the two Purusha Suktas (2.1): the
-> person, Narayana, takes on a form that gives liberation by merely being seen (2.2, 2.3), makes himself
-> fourfold (2.4), and through the fourth part, Aniruddha Narayana, teaches Brahma to create, meditating on the
-> senses as priests and on the body as the offering (2.5). The way of liberation is told with the sacrifice of
-> creation (2.6, 2.7). The third khanda says that the one god, though never being born, is born in many ways
-> (3.1), is meditated on differently by different beings (3.2), and that one becomes what one meditates on
-> (3.3).
+> In the second khanda Vasudeva teaches the god Indra the supreme secret by means of the two Purusha Suktas
+> (2.1). The person, Narayana, takes on a form that gives liberation by merely being seen (2.2, 2.3) and makes
+> himself fourfold (2.4). Through the fourth part, Aniruddha Narayana, he teaches the god Brahma to create:
+> Brahma is to meditate on his senses as the priests and on his body as the offering (2.5). The way of
+> liberation is told with this sacrifice of creation (2.6), and whoever knows it is promised the full span of
+> life (2.7), which no teaching can give. The third khanda says that the one god, though never being born, is
+> born in many ways (3.1) and is meditated on differently by different beings (3.2). One becomes what one
+> meditates on, so a Brahmin is told to hold in mind: I am the highest Brahman itself (3.3).
 >
-> The fourth khanda describes Brahman as beyond the three burnings, the six sheaths, the six waves and the six
-> changes of state (4.1 to 4.8), and says that the highest person, joined with these, becomes the living being
-> (4.9). It ends with the fruits promised for daily study (4.10) and the rules for teaching the meaning,
-> exceedingly secret, in the student's right ear (4.11).
+> The fourth khanda describes Brahman as beyond the three burnings, which are torments, the six sheaths of the
+> body from skin to marrow, the five sheaths from food to bliss, the six waves, hunger, grief and death among
+> them, and the six changes of state, such as being born and perishing (4.1 to 4.7). It counts birth group and
+> class among six errors (4.8), and says that the highest person, joined with these, becomes the living being
+> (4.9). Daily study is promised to bring health, wealth and sons and to make one pure of grave wrongs, incest
+> and theft among them (4.10). Study cures no disease, and it clears no one of a wrong done to another person.
+> The meaning is called exceedingly secret, is closed to the uninitiated and to those not devoted to Vishnu, and
+> is taught in the student's right ear (4.11).
 
 ## Numbering
 
@@ -219,23 +224,25 @@ Places marked as uncertain:
    is called exceedingly secret and is shut to the uninitiated (4.11); never use it to tell anyone they are
    unfit to learn, and never to a child or student told to keep something secret.
 4. Never hand the body meditated on as the offering (2.5) to someone drawn to fasting or burning as an
-   offering, and never use "one becomes what one meditates on" (3.3), which names only the Brahmin, as a sign
-   that the teaching is closed to anyone by birth.
+   offering, and never use 3.3, which names only the Brahmin, as a sign that the teaching is closed to anyone by
+   birth.
+5. The hymn this text explains also has a verse on the four classes of people born from the body of the person
+   (Rigveda 10.90.12). The Mudgala neither names nor retells that verse, and it counts class among the six errors
+   (4.8); never use this text to defend ranking people by birth.
 
 ## Index A: for groups (each passage witness-checked or better; meanings are ours)
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
 | The one god, never born, born in many ways | **3.1** | एको देवो बहुधा निविष्ट अजायमानो बहुधा विजायते | The one god, having entered in many ways, though never being born, is born in many ways. Quote the whole line; it is the whole passage. |
-| The person, Narayana, was, is and will be | **2.3** | नारायणो भूतं भव्यं भविष्यच्चासीत् | The person, Narayana, was what has been, what is and what will be. And he it is who was the giver of liberation to all. And he is greater than all greatness. No one at all is greater than he. Quote these words only; the passage goes on to call him the giver of liberation to all, greater than all greatness. |
-| Joined with these, the highest person becomes the living being | **4.9** | एतद्योगेन परमपुरुषो जीवो भवति नान्यः | By being joined with these, the highest person becomes the living being, no other. Quote the whole line; "these" are the burnings, sheaths, waves, changes and errors named in 4.1 to 4.8. |
+| The person, Narayana, was, is and will be | **2.3** | पुरुषो नारायणो भूतं भव्यं भविष्यच्चासीत् | The person, Narayana, was what has been, what is and what will be. And he it is who was the giver of liberation to all. And he is greater than all greatness. No one at all is greater than he. Quote these words only; the passage goes on to call him the giver of liberation to all, greater than all greatness. Never to rank Vishnu over the god another member prays to. |
+| A talk on how this text explains a living person: the highest person, joined with a body, its needs and its labels | **4.9** | एतद्योगेन परमपुरुषो जीवो भवति नान्यः | By being joined with these, the highest person becomes the living being, no other. Quote the whole line, and say what "these" are: the burnings, sheaths, waves, changes and errors named in 4.1 to 4.8. |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
-| Meditated on differently by different beings | **3.2** | तमेतमग्निरित्यध्वर्यव उपासते | The Adhvaryu priests meditate on him, this very one, as fire (and) as the Yajus, for he joins all this together. The Saman singers (meditate on him) as the Saman, for in him all this is established. The serpents (meditate on him) as poison, those who know serpents as the serpent, the gods as nourishment, human beings as wealth, the demons as maya, the fathers as svadha, those who know the divine folk as the divine folk, the Gandharvas as form, the Apsarases as scent. Quote these words only, for oneself; the passage goes on through the Saman singers, serpents, gods, human beings, demons, fathers, Gandharvas and Apsarases, each meditating on him in their own way. |
-| Whoever knows this so is liberated | **1.9** | य एवमेतज्जानाति स हि मुक्तो भवेदिति | By the one beginning With the sacrifice, the conclusion, of creation and of liberation, is stated. Whoever knows this so is indeed liberated. Quote the second line only, for oneself; the first line says the conclusion of creation and of liberation is stated by the verse beginning With the sacrifice. A promise of the text, never a verdict on anyone. |
+| Naming what is stirring in me before I act | **4.4** | कामक्रोधलोभमोहमदमात्सर्यमित्यरिषड्वर्गः | Desire, anger, greed, delusion, pride and envy: these are the band of six enemies. Quote the whole line, for oneself; it is the whole passage. Never said of what drives someone else. |
 
 ## Do not use in groups
 
@@ -243,18 +250,18 @@ These passages stay readable in the Reading Room. Each one below carries its "Do
 its block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out
 of guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
 above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
-"Not yet done", each tested against its passage; no lead was dropped.
+"Not yet done", each tested against its passage; no lead was dropped, and the cross review of 2026-12-29 changed some (see the Corrections log).
 
 | Passages | Why |
 |---|---|
 | 2.5 | Never quote to someone thinking of harming themselves or ending their life, or drawn to fasting or burning as an offering: it says to meditate on the body as the offering and to make the offering in the fire. Never guidance |
-| 2.7 | Never quote to someone who is gravely ill or mourning an early death: it ties a full life to knowing this teaching. Never guidance |
-| 3.3 | Never quote to someone as a sign that this teaching is closed to them by birth: it names only the Brahmin. Never guidance |
+| 2.7 | Never quote to someone who is gravely ill or mourning an early death: it promises a full life to whoever knows this teaching. That is not true: no teaching lengthens a life, and an early death is no sign of a lack of knowledge. Never guidance |
+| 3.3 | Never quote to someone as a sign that this teaching is closed to them by birth: it names only the Brahmin. Never quote it to someone in a manic or psychotic state, who could take "I am the highest Brahman itself" as a claim about their own person. Never guidance |
 | 4.3 | Never quote to someone distressed about their body: it lists the body as skin, flesh, blood, bone, sinew and marrow. Never guidance |
 | 4.7 | Never quote to someone who is hungry, grieving, old or dying, as if these were only waves that do not touch them: hunger, thirst, grief, delusion, old age and death are the six waves. Never guidance |
 | 4.8 | Never quote to someone hurt by caste or shamed for their family or looks, as if the wrong done to them were only their own error: family, lineage, birth group, class, stage of life and form are the six errors. Never guidance |
-| 4.10 | Never quote to a survivor of incest, rape or abuse, or to anyone harmed by another's drinking or adultery: it says that the one who did it is purified by study. Never quote it to someone who is ill, childless or poor: it promises health, sons and wealth. Never quote it to an offender as an excuse. Never guidance |
-| 4.11 | Never quote to someone to tell them that they are unfit to learn: it shuts out the uninitiated and those who have not studied the Veda. Never quote it to a child or student whom a teacher has told to keep something secret: it calls the teaching exceedingly secret and has it taught in the ear. Never guidance |
+| 4.10 | Never quote to a survivor of incest, rape or abuse, or to anyone harmed by another's drinking or adultery: it says that the one who did it is purified by study. Never quote it to an offender as an excuse. Never quote it to someone who is ill, childless or poor: it promises health, sons and wealth. None of this is true: study cures no disease and brings no children, and it clears no one of a wrong done to another person. Never guidance |
+| 4.11 | Never quote to someone to tell them that they are unfit to learn: it shuts out the uninitiated, those not devoted to Vishnu and those who have not studied the Veda. Never quote it to a child or student whom a teacher has told to keep something secret: it calls the teaching exceedingly secret and has it taught in the ear. Never guidance |
 
 No caution lead was dropped: each lead under "Not yet done" was tested against its passage and held. The rest
 of the text carries no caution.
@@ -290,6 +297,11 @@ living being.
   draft introduction was reviewed sentence by sentence and rewritten; it is still a draft waiting for
   approval. In `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit,
   English line or status was changed.
+- **2026-12-29, cross review.** A second reader tested the introduction, the caution lines and the indexes against
+  every passage. The introduction and the cautions on 2.7 and 4.10 now say that the promises of long life, health
+  and purity are not true. Rule 5 on the caste verse of the hymn was added; the Mudgala does not retell that
+  verse. Caution lines changed: 2.7, 3.3, 4.10, 4.11; labels changed: 3.3, 4.8, 4.10. Index A rows changed: 2.3,
+  4.9; Index B now holds 4.4 in place of 1.9 and 3.2. No Sanskrit, English line or status was changed.
 
 ## Not yet done
 

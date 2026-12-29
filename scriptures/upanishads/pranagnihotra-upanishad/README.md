@@ -20,21 +20,25 @@ Guide with a `Guide: yes` line.
 ## Introduction (draft, waiting for approval)
 
 > The Pranagnihotra Upanishad turns a meal into a sacrifice offered to the breaths. It opens by promising to
-> explain the sacrifice in the body, by which the round of births ends in this very body even without the
-> Agnihotra and even without Samkhya (1).
+> explain the sacrifice in the body, by which the round of births ends in this very body, even without the
+> Agnihotra, the daily offering into the fire, and even without Samkhya, the way of discriminating knowledge
+> (1).
 >
-> Food is set on the ground and verses to the herbs and to the lord of food are spoken over it (2 to 6); food
-> taken by flesh-eating spirits is asked to be made free from fear (7), the one who moves within all beings is
-> praised (8), and the waters are asked to purify (9). Offerings are made to the five breaths, with set
-> fingers (10, 11), and into the fires (12); water is sipped and touched to the heart (13, 14), and the meal
-> closes with praise and sprinkling (15, 16).
+> Food is set on the ground, and verses to the herbs and to the lord of food are spoken over it (2 to 6). One of
+> them is a charm that ties on a herb and asks it to bring life and drive away harmful spirits (5); it is no
+> treatment for any illness. Ishana, a name of Shiva, is asked to make kindly the food that fire, the Rudras or
+> flesh-eating spirits have taken (7). The one who moves within beings is praised as Brahma, Rudra, Vishnu and
+> Brahman (8), and the waters are asked to purify food held impure and bad deeds (9). Offerings are made to the
+> five breaths, with set fingers (10, 11), and into the fires (12). Water is sipped (13); then, with water in
+> the left hand, one touches the heart and wishes all beings freedom from fear (14). The meal closes with praise
+> and sprinkling (15, 16).
 >
-> From there the text turns inward. There are four fires, standing in the head, the mouth, the heart and the
-> navel (18, 19), with the atonements below and the cool-rayed one whose work is begetting (20). A long list
-> of questions asks who and what the parts of this sacrifice are (21), and the answers name the self as the
-> sacrificer, the intellect as the wife, the syllable Om as the post, giving up as the gift to the priests,
-> and death as the closing bath (22). The end promises liberation in a single birth to one who has died in
-> Varanasi, or to a Brahmin who reads this (23).
+> From there the text turns inward. Four fires stand in the head, the mouth, the heart and the navel (18, 19);
+> three atonements lie below, and the moon is the lord whose work is begetting (20). A long list of questions
+> asks who and what the parts of this sacrifice are (21). The answers name the self as the sacrificer, the
+> intellect as the wife, the syllable Om as the post, and giving up as the gift to the priests; the closing bath
+> comes from death, and all the deities are placed together in this body (22). The end promises liberation in a
+> single birth to one who has died in Varanasi, or to a Brahmin who reads this (23).
 
 ## Numbering
 
@@ -242,15 +246,14 @@ Places marked as uncertain:
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| The one who moves within beings, in the cave | **8** | अन्तश्चरसि भूतेषु गुहायां विश्वतोमुखः | You move within beings, in the cave, facing every way. You are the sacrifice, you are Brahma, you are Rudra, you are Vishnu, you are the vashat call, the waters, light, essence, the deathless, Brahman, bhuh, bhuvah, suvah, Om: homage. Quote the first line only; the passage goes on to name the sacrifice, Brahma, Rudra, Vishnu, the vashat call, the waters, light, essence, the deathless and Brahman. |
-| You are Vishva, you are Vaishvanara, holding what has every form | **15** | विश्वोऽसि वैश्वानरो विश्वरूपं त्वया धार्यते जायमानम् | You are Vishva, you are Vaishvanara. By you what has every form is held as it is born. All the offerings (go to) you, the all, where you are Brahma, the deathless. Quote the first line only; the second line says all the offerings go to you, the all, where you are Brahma, the deathless. |
+| A prayer before a shared meal, to the one who moves within all of us | **8** | अन्तश्चरसि भूतेषु गुहायां विश्वतोमुखः | You move within beings, in the cave, facing every way. You are the sacrifice, you are Brahma, you are Rudra, you are Vishnu, you are the vashat call, the waters, light, essence, the deathless, Brahman, bhuh, bhuvah, suvah, Om: homage. Quote the first line only; the passage goes on to name the sacrifice, Brahma, Rudra, Vishnu, the vashat call, the waters, light, essence, the deathless and Brahman. "You" is the one praised, never a person in the group. |
+| A prayer at the close of a shared meal, to the fire that holds everything born | **15** | विश्वोऽसि वैश्वानरो विश्वरूपं त्वया धार्यते जायमानम् | You are Vishva, you are Vaishvanara. By you what has every form is held as it is born. All the offerings (go to) you, the all, where you are Brahma, the deathless. Quote the first line only; the second line says all the offerings go to you, the all, where you are Brahma, the deathless. "You" is the one praised, never a person in the group; Vaishvanara, "belonging to all people", is a name of fire. |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
-| Lord of food, give us food full of strength | **6** | अन्नपतेऽन्नस्य नो धेह्यनमीवस्य शुष्मिणः | Lord of food, give us food that is free of disease and full of strength. Carry the giver on and on. Give vigor to us, to the two-footed and the four-footed. Quote the first line only, for oneself; the passage goes on to ask vigor for the two-footed and the four-footed. A prayer over food, never a promise about health. |
-| Food set on the ground, verses spoken over it | **2** | स्वेन विधिनाऽन्नं भूमौ निक्षिप्य | Having set the food down on the ground by one's own rule, one speaks mantras over it: with the three (verses that begin) The herbs whose king is Soma, and with the two (that begin) Lord of food. Quote these words only, for oneself; the passage names the three verses to the herbs and the two to the lord of food that are spoken over it. |
+| A prayer over my own food | **6** | अन्नपतेऽन्नस्य नो धेह्यनमीवस्य शुष्मिणः | Lord of food, give us food that is free of disease and full of strength. Carry the giver on and on. Give vigor to us, to the two-footed and the four-footed. Quote the first line only, for oneself; the passage goes on to ask vigor for the two-footed and the four-footed. A prayer over food, never a promise about health. |
 
 ## Do not use in groups
 
@@ -258,7 +261,7 @@ These passages stay readable in the Reading Room. Each one below carries its "Do
 its block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out
 of guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
 above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
-"Not yet done", each tested against its passage; no lead was dropped. The lead for 9 said the same
+"Not yet done", each tested against its passage; no lead was dropped, and the cross review of 2026-12-29 changed some (see the Corrections log). The lead for 9 said the same
 eating-disorder caution holds for 10 to 13, with their set fingers and counted offerings; those four passages
 carry their own lines below.
 
@@ -266,8 +269,8 @@ carry their own lines below.
 |---|---|
 | 1 | Never quote to anyone whose own rites or worship would be belittled by it: it says the round of births ends even without the Agnihotra. Never quote it to anyone thinking of ending their life: "the round of births comes to an end" speaks of release and gives no praise to dying. Never guidance |
 | 3 | Never quote to anyone ill as if it were a cure: it is a prayer to healing herbs and no substitute for treatment. Never guidance |
-| 4 | Never quote to anyone ill as if it were a cure: it is a prayer to herbs that bear fruit and flower and no substitute for treatment. Never guidance |
-| 5 | Never quote to anyone ill or to their family as if it were a cure: it is a charm that promises life from a herb tied on, and it blames harmful spirits. Never guidance |
+| 4 | Never quote to anyone ill as if it were a cure: it is a prayer to herbs of every kind and no substitute for treatment. Never guidance |
+| 5 | Never quote to anyone ill or to their family as if it were a cure: it is a charm that asks a herb tied on the body to bring life and to drive away harmful spirits. A herb tied on treats nothing, and illness does not come from spirits; an ill person needs a doctor. Never guidance |
 | 7 | Never quote to anyone frightened of spirits, or anxious about whether food is safe: it speaks of food taken by flesh-eating spirits. Never guidance |
 | 9 | Never quote to anyone shamed about food, eating, poverty, or caste and ideas of purity: it treats some food and some givers as impure. Never quote it to anyone with an eating disorder: its impure food can feed fear of food. Never guidance |
 | 10 | Never quote to anyone with an eating disorder, or anxious about whether food is safe: the counted offerings to the five breaths can feed fear of food. Never guidance |
@@ -277,8 +280,8 @@ carry their own lines below.
 | 14 | Never quote to anyone in real danger or living with abuse: "for me there is no fear at any time" could be heard as telling them not to fear. Never quote it to anyone with panic or anxiety as if fear were a failing. Never guidance |
 | 19 | Never quote to anyone ill or aging as a statement about health: the fire that drives off old age and the belly fire are images of a rite, with no medical meaning. Never guidance |
 | 20 | Never quote to anyone grieving over childlessness or a lost pregnancy: it speaks of a power whose work is begetting. Never guidance |
-| 22 | Never quote to anyone dying, gravely ill, bereaved or thinking of ending their life: it makes death the closing bath of the sacrifice. Never quote it to a woman as a statement of her place: the wife here is a role in the rite. Never guidance |
-| 23 | Never quote to anyone dying, bereaved or thinking of ending their life: it promises liberation to one who dies in Varanasi. Never quote it to anyone made to feel shut out by birth: it names only the Brahmin as the reader. Never guidance |
+| 22 | Never quote to anyone dying, gravely ill, bereaved or thinking of ending their life: it has the closing bath of the sacrifice come from death. Never quote it to a woman as a statement of her place: the wife here is a role in the rite. Never guidance |
+| 23 | Never quote to anyone dying, bereaved or thinking of ending their life: it promises liberation to one who dies in Varanasi, which is never a reason to stop treatment or to seek death. Never quote it to anyone made to feel shut out by birth: it names only the Brahmin as the reader. Never guidance |
 
 No caution lead was dropped: each lead under "Not yet done" was tested against its passage and held, and the
 lead for 9 was carried to 10 to 13 as it directed. The rest of the text carries no caution.
@@ -316,6 +319,10 @@ form.
   lead for 9 was carried to 10 to 13 as it directed. The draft introduction was reviewed sentence by sentence
   and rewritten; it is still a draft waiting for approval. In `docs/texts.json` the unit is set to `parts`,
   since the text is held in one file. No Sanskrit, English line or status was changed.
+- **2026-12-29, cross review.** A second reader tested the introduction, the caution lines and the indexes against
+  every passage. The introduction was corrected at 7, 14 and 22, and it and the caution on 5 now say that the herb
+  charm is no treatment. Caution lines changed: 4, 5, 22, 23; labels changed: 9, 22, 23. Index rows changed: 6, 8,
+  15; dropped: 2. No Sanskrit, English line or status was changed.
 
 ## Not yet done
 

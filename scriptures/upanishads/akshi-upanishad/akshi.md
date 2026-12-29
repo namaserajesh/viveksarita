@@ -23,7 +23,7 @@ EN (ours): Now the venerable Samkriti went to the world of Aditya. He bowed to A
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 1 and 2, page image read twice independently on 2026-12-23 (leaves n34 and n35; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed pp. 442 and 443, page image read twice independently on 2026-12-23: differs in words: it lacks उष्णो भगवान् शुचिरूपः between गमय and हंसो; it reads हिरण्मयं for इरामयं; it reads पुरुषः for प्राणः; it reads श्रीसूर्यायादित्यायाक्षितेजसेऽहोवाहिनि वाहिनि for श्रीसूर्यायादित्यायाक्षितेजसेऽहोवाहिनी वाहिनी वा; it reads श्रीसूर्यनारायणः for सूर्यनारायणः.
 
-**Do not use in groups:** Never quote to anyone with an eye disease, with failing sight or blind, or to their family: it promises freedom from eye disease and blindness for daily recitation, and it is no treatment. Never quote it to anyone made to feel shut out by birth: it names only the Brahmin as the reciter. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone with an eye disease, with failing sight or blind, or to their family: it promises that daily study keeps the reciter free of eye disease and the family free of blindness. That is not true: no recitation prevents or treats an eye disease, and anyone who has one needs an eye doctor. Never quote it to anyone made to feel shut out by birth: it names only the Brahmin as the reciter. Readable, never guidance.
 
 ## 2.1
 
@@ -57,7 +57,7 @@ EN (ours): They know yoga as non-perceiving, the wearing away of thought, with n
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 3, page image read twice independently on 2026-12-23 (leaf n36; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 443, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to anyone who is depressed or has lost interest in life and work: "having no taste, do not do it" could be heard as advice to give up. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone who is depressed or has lost interest in life and work: "do not do it", said of work one has no taste for, could be heard as advice to give up. Readable, never guidance.
 
 ## 2.4
 
@@ -89,7 +89,7 @@ EN (ours): They do gentle deeds that distress no one else. They are always afrai
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 4, page image read twice independently on 2026-12-23 (leaf n37; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 443, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to anyone anxious or tormented by guilt: being always afraid of wrongdoing could be heard as a virtue. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone anxious or tormented by guilt: it praises being always afraid of wrongdoing, which could feed their fear. Readable, never guidance.
 
 ## 2.7
 
@@ -243,7 +243,7 @@ EN (ours): I am not the doer and not the enjoyer, not the one afflicted and not 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 6, page image read twice independently on 2026-12-23 (leaf n39; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 444, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to anyone who has been harmed, or who has harmed another: "not the one afflicted, not the one who afflicts" could be heard as denying the hurt or excusing it. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone who has been harmed, or who has harmed another: "not the one afflicted and not the one who afflicts" could be heard as denying the hurt or excusing it. Readable, never guidance.
 
 ## 2.22
 
@@ -438,7 +438,7 @@ EN (ours): Without a knot, with doubts stilled, liberated while living, not dwel
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 9, page image read twice independently on 2026-12-23 (leaf n42; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 444, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to anyone thinking of ending their life or feeling empty: "blown out" is an image of peace while living, and could be heard as praise of being gone. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone thinking of ending their life or feeling empty: "blown out although not blown out" is an image of peace while living, and could be heard as praise of being gone. Readable, never guidance.
 
 ## 2.40
 
@@ -516,7 +516,7 @@ EN (ours): a body of supreme bliss, I am Vasudeva, Om. Since all this is pain, i
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 10, page image read twice independently on 2026-12-23 (leaf n43; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 445, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to anyone who is depressed, grieving or thinking of ending their life: "all this is pain, in its beginning, middle and end" could confirm despair. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone who is depressed, grieving or thinking of ending their life: "all this is pain, in its beginning, middle and end" could confirm despair. Never quote it to someone in a manic or psychotic state, who could take "I am Vasudeva" as a claim about their own person. Readable, never guidance.
 
 ## 2.47
 
@@ -539,3 +539,5 @@ EN (ours): bliss, stainless, pure, out of the range of mind and speech, a solid 
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 10, page image read twice independently on 2026-12-23 (leaf n43; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 445, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to someone in a manic or psychotic state, who could take "I am Brahman" as a claim about their own person: it is a thought for a meditator to dwell on. Readable, never guidance.

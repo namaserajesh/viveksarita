@@ -18,24 +18,28 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (draft, waiting for approval)
 
-> The Akshi Upanishad has two khandas. In the first, the venerable Samkriti goes to the world of Aditya and
-> praises the sun with the Chakshushmati knowledge, a prayer for sight; the sun is pleased and promises that
-> the Brahmin who studies it every day gets no disease of the eye (1.1). In the second Samkriti asks for the
-> knowledge of Brahman, and Aditya promises that merely by understanding it he will be liberated while living
-> (2.1).
+> The Akshi Upanishad has two khandas, or sections. In the first, the venerable Samkriti goes to the world of
+> Aditya, the sun, and praises him with the Chakshushmati knowledge, a prayer for sight. The sun is pleased and
+> promises that the Brahmin who studies it every day gets no disease of the eye, and that no one in that family
+> is blind (1.1). That promise is not true: no prayer prevents or treats an eye disease, and anyone who has one
+> needs an eye doctor. In the second khanda Samkriti asks for the knowledge of Brahman, and Aditya promises that
+> merely by understanding it he will be liberated while living (2.1).
 >
-> The teaching opens: see everything as one, unborn, at peace, and stay at your ease (2.2); yoga is
-> non-perceiving, the wearing away of thought (2.3). Then come seven stages of yoga. The first is a life of
-> gentle deeds, kind words, serving good people and study (2.4 to 2.9). The second, inquiry, is learning with
-> the best of the learned and casting off pride, envy, greed and delusion (2.10 to 2.14). The third,
-> non-contact, is common and best: not clinging to things, and then silence beyond words and meanings (2.15 to
-> 2.29). In the fourth the world is seen as like a dream (2.30 to 2.32). The fifth is named the state of deep
-> sleep (2.33 to 2.36). The sixth, named the fourth (turya), is liberation while living (2.37 to 2.39), and
-> the seventh is liberation without the body (2.40, 2.41).
+> The teaching opens: see everything as one, unborn, at peace, and stay at your ease (2.2). Yoga is called
+> non-perceiving, the mind no longer taking up objects, and the wearing away of thought (2.3). Then come seven
+> stages of yoga. The first is a life of gentle deeds, kind words, serving good people and study (2.4 to 2.9).
+> The second, inquiry, is learning with the best of the learned and casting off pride, envy, greed and delusion
+> (2.10 to 2.14). The third, non-contact, is of two kinds (2.15 to 2.29). The common kind holds the thought that
+> I am not the doer: the Lord is, or my own earlier karma, the deeds of the past (2.21 to 2.25). The best kind
+> puts even that thought away and is silence (2.26). In the fourth stage the world is seen as like a dream (2.30
+> to 2.32). The fifth is named the state of deep sleep, though one is awake within (2.32 to 2.36). The sixth is
+> named turya, "the fourth", the state beyond waking, dream and deep sleep, and it is liberation while living
+> (2.37 to 2.39). The seventh is liberation without the body (2.40, 2.41).
 >
-> The close gives up following the world, the body and the scriptures (2.41, 2.42) and meditates on the sounds
-> of Om, a, u and m, dissolving everything into the self that is consciousness, ending in the words: I am
-> Brahman (2.42 to 2.48).
+> The close says to give up following the world, the body and the scriptures (2.41, 2.42). It joins the sounds
+> of Om, a, u and m, to the self in waking, dream and deep sleep (2.42 to 2.44), and has everything dissolved
+> into the self that is consciousness (2.45). It gives the meditator two sayings: I am Vasudeva (2.46), and, as
+> its last words, I am Brahman (2.48).
 
 ## Numbering
 
@@ -268,16 +272,16 @@ Places marked as uncertain:
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| Seeing everything as one, and staying at ease | **2.2** | सर्वमेकमजं शान्तमनन्तं ध्रुवमव्ययम् | See everything as one, unborn, at peace, endless, constant, undecaying, its form the consciousness that is truly so. Be at peace and stay at your ease. Quote the first line only; the second line says to be at peace and stay at your ease. |
+| Seeing everything as one, and staying at ease | **2.2** | सर्वमेकमजं शान्तमनन्तं ध्रुवमव्ययम् । पश्य भूतार्थचिद्रूपं शान्त आस्स्व यथासुखम् | See everything as one, unborn, at peace, endless, constant, undecaying, its form the consciousness that is truly so. Be at peace and stay at your ease. Quote the whole passage. Never a way to hush someone who is upset. |
 | Not speaking of others' sore points | **2.5** | नोदाहरति मर्माणि पुण्यकर्माणि सेवते | They always hold back from coarse, dull doings. They do not speak of (others') sore points. They do deeds of merit. Quote the second line only; the first line holds back from coarse, dull doings. |
 | Words suited to the place and the time | **2.7** | देशकालोपपन्नानि वचनान्यभिभाषते | They speak words that hold affection and warmth, pleasant and fitting, suited to the place and the time. Quote the second line only; the first line speaks of words holding affection and warmth, pleasant and fitting. |
-| Casting off pride, envy, greed and delusion like a snake its skin | **2.13** | त्यजत्यहिरिव त्वचम् | Excess of pride, self-importance, envy, greed and delusion, even when taken on only slightly and outwardly, they cast off as a snake casts off its skin. Quote these words only; the passage names excess of pride, self-importance, envy, greed and delusion, even taken on only slightly and outwardly. |
+| Casting off pride, envy, greed and delusion like a snake its skin | **2.13** | मदाभिमानमात्सर्यलोभमोहातिशायिताम् । बहिरप्यास्थितामीषत्त्यजत्यहिरिव त्वचम् | Excess of pride, self-importance, envy, greed and delusion, even when taken on only slightly and outwardly, they cast off as a snake casts off its skin. Quote the whole passage. Said of oneself or of people in general, never of a member. |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
-| Deciding what should be done, as the master of a house knows the house | **2.12** | कार्याकार्यविनिर्णयम् जानात्यधिगतश्राव्यो गृहं गृहपतिर्यथा | Knowing how things are divided from one another, and having learned what is to be heard, they know how to decide what should be done and what should not, as the master of a house knows the house. Quote these words only, for oneself; the passage begins with knowing how things are divided from one another. |
+| Deciding what should be done, as the master of a house knows the house | **2.12** | कार्याकार्यविनिर्णयम् । जानात्यधिगतश्राव्यो गृहं गृहपतिर्यथा | Knowing how things are divided from one another, and having learned what is to be heard, they know how to decide what should be done and what should not, as the master of a house knows the house. Quote these words only, for oneself; the passage begins with knowing how things are divided from one another. |
 | Seeing evenly everywhere | **2.30** | समं सर्वत्र पश्यन्ति चतुर्थीं भूमिकां गताः | When ignorance has been worn away through practice of the three stages, those who have reached the fourth stage see evenly everywhere. Quote the second line only, for oneself; the first line says ignorance has been worn away through practice of the three stages, and the seeing belongs to the fourth stage, never a claim about oneself. |
 
 ## Do not use in groups
@@ -286,27 +290,28 @@ These passages stay readable in the Reading Room. Each one below carries its "Do
 its block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out
 of guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
 above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
-"Not yet done", each tested against its passage; no lead was dropped.
+"Not yet done", each tested against its passage; no lead was dropped, and the cross review of 2026-12-29 changed some (see the Corrections log).
 
 | Passages | Why |
 |---|---|
-| 1.1 | Never quote to anyone with an eye disease, with failing sight or blind, or to their family: it promises freedom from eye disease and blindness for daily recitation, and it is no treatment. Never quote it to anyone made to feel shut out by birth: it names only the Brahmin as the reciter. Never guidance |
-| 2.3 | Never quote to anyone who is depressed or has lost interest in life and work: "having no taste, do not do it" could be heard as advice to give up. Never guidance |
-| 2.6 | Never quote to anyone anxious or tormented by guilt: being always afraid of wrongdoing could be heard as a virtue. Never guidance |
+| 1.1 | Never quote to anyone with an eye disease, with failing sight or blind, or to their family: it promises that daily study keeps the reciter free of eye disease and the family free of blindness. That is not true: no recitation prevents or treats an eye disease, and anyone who has one needs an eye doctor. Never quote it to anyone made to feel shut out by birth: it names only the Brahmin as the reciter. Never guidance |
+| 2.3 | Never quote to anyone who is depressed or has lost interest in life and work: "do not do it", said of work one has no taste for, could be heard as advice to give up. Never guidance |
+| 2.6 | Never quote to anyone anxious or tormented by guilt: it praises being always afraid of wrongdoing, which could feed their fear. Never guidance |
 | 2.17 | Never quote to anyone lonely or withdrawing from people, nor to an old person as a picture of their days: it speaks of wearing out a long life on a bed or seat of rock in the forest. Never guidance |
-| 2.21 | Never quote to anyone who has been harmed, or who has harmed another: "not the one afflicted, not the one who afflicts" could be heard as denying the hurt or excusing it. Never guidance |
+| 2.21 | Never quote to anyone who has been harmed, or who has harmed another: "not the one afflicted and not the one who afflicts" could be heard as denying the hurt or excusing it. Never guidance |
 | 2.22 | Never quote to anyone who is suffering, ill, bereaved or abused: it can be heard as saying their pain was earned by past deeds or willed by God. Never quote it to anyone looking to escape blame for a harm they did. Never guidance |
 | 2.23 | Never quote to anyone who is grieving, separated, ill or in mental distress: it calls every meeting a road to parting and calls cares a sickness. Never guidance |
 | 2.24 | Never quote to anyone who is dying, gravely ill or newly bereaved: it speaks of time counting off all things. Never guidance |
 | 2.25 | Never quote to anyone suffering, or to anyone excusing a harm they did: taken alone, it lays every event on God or on past deeds. Never guidance |
 | 2.31 | Never quote to anyone who feels the world is unreal, or whose real suffering would be waved away by it: it says the world is seen as like a dream. Never guidance |
 | 2.36 | Never quote to anyone exhausted, ill or depressed: looking drowsy and tired out is no sign of a high state in them, and no reason to skip help. Never guidance |
-| 2.39 | Never quote to anyone thinking of ending their life or feeling empty: "blown out" is an image of peace while living, and could be heard as praise of being gone. Never guidance |
+| 2.39 | Never quote to anyone thinking of ending their life or feeling empty: "blown out although not blown out" is an image of peace while living, and could be heard as praise of being gone. Never guidance |
 | 2.40 | Never quote to anyone gravely ill, bereaved or thinking of ending their life: liberation "without the body" could be heard as praise of dying. Never guidance |
 | 2.41 | Never quote to anyone who neglects or harms their body, who is neglecting food, sleep or medical care, or who is withdrawing from people: it speaks of giving up the world's ways and the body's. Never guidance |
 | 2.42 | Never quote to anyone leaving their studies, duties or treatment on the strength of a quotation: taken alone it says to give up following the scriptures. Never guidance |
-| 2.46 | Never quote to anyone who is depressed, grieving or thinking of ending their life: "all this is pain, in its beginning, middle and end" could confirm despair. Never guidance |
+| 2.46 | Never quote to anyone who is depressed, grieving or thinking of ending their life: "all this is pain, in its beginning, middle and end" could confirm despair. Never quote it to someone in a manic or psychotic state, who could take "I am Vasudeva" as a claim about their own person. Never guidance |
 | 2.47 | Never quote to anyone in despair, or to anyone about to leave their family, work or treatment: "give up everything" could be taken as advice. Never guidance |
+| 2.48 | Never quote to someone in a manic or psychotic state, who could take "I am Brahman" as a claim about their own person: it is a thought for a meditator to dwell on. Never guidance |
 
 No caution lead was dropped: each lead under "Not yet done" was tested against its passage and held. The rest
 of the text carries no caution.
@@ -345,6 +350,11 @@ words suited to place and time; 2.13, casting off pride and envy like a snake it
   their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against the passage. The
   draft introduction was reviewed sentence by sentence and rewritten; it is still a draft waiting for
   approval. In `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit,
+  English line or status was changed.
+- **2026-12-29, cross review.** A second reader tested the introduction, the caution lines and the indexes against
+  every passage. The introduction and the caution on 1.1 now say that the promise about eye disease is not true,
+  and the introduction names the Lord (2.21 to 2.25) and Vasudeva (2.46). Caution lines changed: 1.1, 2.3, 2.6,
+  2.21, 2.39, 2.46; added: 2.48, so 18 passages carry one. Index lines changed: 2.2, 2.12, 2.13. No Sanskrit,
   English line or status was changed.
 
 ## Not yet done

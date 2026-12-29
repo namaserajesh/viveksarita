@@ -19,23 +19,29 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (draft, waiting for approval)
 
-> The Adhyatma Upanishad opens with one unborn self within the body, set in the cave: earth, waters, fire,
-> air, space, mind, intellect, ego, the thinking mind, the unmanifest, the imperishable and death are its
-> body, and none of them knows it; it is the inner self of all beings, Narayana (1.1).
+> The Adhyatma Upanishad opens with the one unborn self, always within the body, in a hidden place it calls the
+> cave. Earth, water, fire, air, space, mind, intellect, ego and even death are its body, and none of them knows
+> it. It is the inner self of all beings, the one god, Narayana (1.1).
 >
-> Verses then teach how to remove the sense of I and mine from what is not the self (2.1 to 2.11), how latent
-> impressions wear away (2.12, 2.13), and that in firm abiding in Brahman one must never be careless (2.14,
-> 2.15). The limiting adjuncts, from Brahma down to a tuft of grass, are merely false, and in the one reality
-> there is no difference (2.19 to 2.27). Dispassion, awakening, withdrawal and peace follow one another (2.28,
-> 2.29). The words "That" and "You" are explained (2.30 to 2.32), and hearing, reflection, deep meditation and
-> samadhi are defined (2.33 to 2.35); samadhi then dissolves the store of karma and gives direct awakening
-> (2.36 to 2.40). Then come the limits of dispassion, awakening and withdrawal (2.41, 2.42) and the person
-> liberated while living (2.42 to 2.48).
+> The verses then teach how to remove the sense of I and mine from what is not the self, such as the body and
+> the senses (2.1 to 2.11). One of them calls the body impure and compares it to a Chandala, a person whom the
+> caste order treated as an outcast (2.6). That comparison is an insult, and no person and no body is impure.
+> Latent impressions, the traces that the past leaves in the mind, wear away (2.12, 2.13), and in firm abiding
+> in Brahman one must never be careless (2.14, 2.15). From the god Brahma down to a tuft of grass, the limiting
+> adjuncts, which make the one self seem many, are merely false, and in the one reality there is no difference
+> (2.19 to 2.27). Dispassion leads to awakening, awakening to withdrawal, and withdrawal to peace (2.28, 2.29).
+> The words "That" and "You", from the saying "You are that", are explained (2.30 to 2.32). Hearing, reflection,
+> deep meditation and samadhi are defined; in samadhi the mind is like a lamp where there is no wind (2.33 to
+> 2.35). Samadhi dissolves the store of karma, the deeds of the past, and then the sentence, known before only
+> indirectly, gives direct awakening (2.36 to 2.40). Then come the limits of dispassion, awakening and
+> withdrawal (2.41, 2.42) and the person liberated while living (2.42 to 2.48).
 >
-> A discussion of karma first grants that karma which has begun to bear fruit remains (2.49, 2.53, 2.54), then
-> denies that it can be supposed of the unborn self (2.55 to 2.60). Brahman is described (2.61 to 2.64), one
-> who has known the self speaks (2.65 to 2.70), and a line of teachers, from Apantaratama to Rama, closes the
-> text (2.71).
+> A discussion of karma follows. Karma that has begun to bear fruit runs its course, like an arrow already let
+> go (2.49, 2.53, 2.54); stored karma dissolves through knowledge, and karma to come does not touch the one who
+> knows (2.50, 2.51). Then even begun karma is denied for one who stands as the self (2.55 to 2.60). Brahman is
+> described (2.61 to 2.64). One who has known the self speaks, saying among other things "I am Hari" and "I am
+> Sadashiva", names of Vishnu and Shiva (2.65 to 2.70). A line of teachers, from Apantaratama to Rama, who gave
+> the knowledge to all beings, closes the text (2.71).
 
 ## Numbering
 
@@ -306,18 +312,17 @@ Places marked as uncertain:
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| Freed from the grip of the ego, spotless like the moon | **2.11** | अहंकारग्रहान्मुक्तः स्वरूपमुपपद्यते | Freed from the grip of the ego, one comes to one's own nature, spotless like the moon, full, constant bliss, shining by one's own light. Quote the first line only; the second line says spotless like the moon, full, constant bliss, shining by one's own light. |
-| From Brahma down to a tuft of grass, the adjuncts are false | **2.19** | ब्रह्मादिस्तम्बपर्यन्तं मृषामात्रा उपाधयः | From Brahma down to a tuft of grass, the limiting adjuncts are merely false. So one should see one's own self as full, standing as the one self. Quote the first line only; the second line says to see one's own self as full, standing as the one self. Brahma here is the first of creatures, never a rank for anyone now. |
-| Dispassion, awakening, withdrawal and peace | **2.28** | वैराग्यस्य फलं बोधो बोधस्योपरतिः फलम् | The fruit of dispassion is awakening; the fruit of awakening is withdrawal. The peace that comes from experiencing one's own bliss: this itself is the fruit of withdrawal. Quote the first line only; the second line calls the peace from experiencing one's own bliss the fruit of withdrawal. |
-| In the ocean of Brahman, what is to be given up or taken up | **2.67** | किं हेयं किमुपादेयं किमन्यत् किं विलक्षणम् | In the great ocean of Brahman, full of the nectar of unbroken bliss, what is to be given up? What is to be taken up? What is other? What is distinct? Quote the first line only; the second line sets the questions in the great ocean of Brahman, full of the nectar of unbroken bliss. The questions are the knower's, never a word to someone who has lost what they had. |
+| Letting go of the ego, and coming to one's own nature | **2.11** | अहंकारग्रहान्मुक्तः स्वरूपमुपपद्यते | Freed from the grip of the ego, one comes to one's own nature, spotless like the moon, full, constant bliss, shining by one's own light. Quote the first line only; the second line says spotless like the moon, full, constant bliss, shining by one's own light. |
+| A talk on the one self in all beings, from the highest to the smallest | **2.19** | ब्रह्मादिस्तम्बपर्यन्तं मृषामात्रा उपाधयः | From Brahma down to a tuft of grass, the limiting adjuncts are merely false. So one should see one's own self as full, standing as the one self. Quote the first line only; the second line says to see one's own self as full, standing as the one self. Limiting adjuncts are what makes the one self seem many; Brahma here is the god, not Brahman. Never a word to someone whose body or suffering would be waved away by it. |
+| What letting go leads to: dispassion, awakening, withdrawal | **2.28** | वैराग्यस्य फलं बोधो बोधस्योपरतिः फलम् | The fruit of dispassion is awakening; the fruit of awakening is withdrawal. The peace that comes from experiencing one's own bliss: this itself is the fruit of withdrawal. Quote the first line only; the second line calls the peace from experiencing one's own bliss the fruit of withdrawal. |
+| In the ocean of Brahman, what is to be given up or taken up | **2.67** | किं हेयं किमुपादेयं किमन्यत् किं विलक्षणम् । अखण्डानन्दपीयूषपूर्णब्रह्ममहार्णवे | In the great ocean of Brahman, full of the nectar of unbroken bliss, what is to be given up? What is to be taken up? What is other? What is distinct? Quote the whole passage. The questions are the knower's, never a word to someone who has lost what they had. |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
-| Maya covering even a wise person who turns away, like waterweed | **2.15** | यथाऽपकृष्टं शैवालं क्षणमात्रं न तिष्ठति | As waterweed drawn aside does not stay so even for a moment, so maya covers even a wise person who has turned away (from abiding in Brahman). Quote the first line only, for oneself; the second line says maya covers even a wise person who has turned away from abiding in Brahman. |
+| Maya covering even a wise person who turns away, like waterweed | **2.15** | यथाऽपकृष्टं शैवालं क्षणमात्रं न तिष्ठति । आवृणोति तथा माया प्राज्ञं वाऽपि पराङ्मुखम् | As waterweed drawn aside does not stay so even for a moment, so maya covers even a wise person who has turned away (from abiding in Brahman). Quote the whole passage, for oneself: a reason to keep up the practice, never a verdict on someone else. |
 | Imagining has the thinking mind as its root | **2.26** | चित्तमूलो विकल्पोऽयं चित्ताभावे न कश्चन | This imagining has the thinking mind as its root; when the thinking mind is absent there is none. So settle the thinking mind in the supreme self, whose form is inward. Quote the first line only, for oneself; the second line says to settle the thinking mind in the supreme self. Never a word about another person's thoughts. |
-| The appearance of the world, like a city in a mirror | **2.10** | यत्रैष जगदाभासो दर्पणान्तःपुरं यथा | Knowing: I am that Brahman in which there is this appearance of the world, like a city within a mirror, be one who has done what was to be done, sinless one. Quote the first line only, for oneself; the second line says: knowing I am that Brahman, be one who has done what was to be done. Never to someone who feels the world is unreal. |
 
 ## Do not use in groups
 
@@ -325,30 +330,33 @@ These passages stay readable in the Reading Room. Each one below carries its "Do
 its block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out
 of guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
 above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
-"Not yet done", each tested against its passage; no lead was dropped.
+"Not yet done", each tested against its passage; no lead was dropped, and the cross review of 2026-12-29 changed some (see the Corrections log).
 
 | Passages | Why |
 |---|---|
-| 1.1 | Never quote the member on death to someone who is dying or newly bereaved, as if it explained their loss: it speaks of the self within all things. Never guidance |
+| 1.1 | Never quote "Death is its body" to someone who is dying or newly bereaved, as if it explained their loss: it speaks of the self within all things. Never guidance |
 | 2.3 | Never quote this to someone who is ill, or who is neglecting food, sleep or medical care: "having given up following the body" could be heard as advice to stop looking after it. Never quote it to someone as a reason to drop family duties or withdraw from people. Never guidance |
-| 2.4 | Never quote "the mind perishes" to someone in mental distress or living with memory loss: it speaks of a yogi's absorption in the self. Never guidance |
-| 2.5 | Never quote this to someone who sleeps badly or is worn out, as if sleep were a fault: it gives no opening to sleep, talk of the world or forgetting the self. Never guidance |
-| 2.6 | Never quote this to or about anyone from a community that has been called untouchable: the comparison of the body to a Chandala insults them. Never quote it to a parent, a pregnant woman, or anyone ashamed of their body or harming it. Never guidance |
+| 2.4 | Never quote "a yogi's mind perishes" to someone in mental distress or living with memory loss: it speaks of absorption in the self. Never guidance |
+| 2.5 | Never quote this to someone who sleeps badly or is worn out, as if sleep were a fault: it gives no opening to sleep, talk of the world or forgetting the self, and the body needs its sleep. Never guidance |
+| 2.6 | Never quote this to or about anyone from a community that has been called untouchable: the comparison of the body to a Chandala insults them. Never quote it to a parent, a pregnant woman, or anyone ashamed of their body or harming it: it calls the body impure from birth. Both are wrong: no person, no birth and no body is impure. Never guidance |
 | 2.7 | Never quote "be silent always" to someone who has been abused or wronged and needs to speak, or to someone who is withdrawn: it speaks of a sage's absorption in the supreme self. Never guidance |
 | 2.8 | Never quote this to someone who is ill, ashamed of their body, or having thoughts of ending their life: "the egg of the body be cast off" could be heard as a call to die. Never guidance |
 | 2.9 | Never quote "be alone always" to someone who is lonely, isolated or grieving: it speaks of the self freed from what is not the self. Never guidance |
+| 2.10 | Never quote this to someone who feels that the world is unreal: it calls the world an appearance, like a city within a mirror. Never quote it to someone in a manic or psychotic state, who could take "I am that Brahman" as a claim about their own person: it speaks of the one self. Never guidance |
 | 2.14 | Never quote "carelessness is death" to someone bereaved by an accident, or to someone who blames themselves for a death: it speaks only of lapses in abiding in Brahman. Never guidance |
 | 2.16 | Never quote this to someone who is lonely, bereaved or near death: "aloneness" here is the freedom of the self, and could be heard as abandonment. Never guidance |
 | 2.18 | Never quote "with indifference" to someone who is neglecting themselves or numb from depression: it speaks of no longer taking the ego and the rest as the self. Never guidance |
 | 2.20 | Never quote this to someone in a manic or psychotic state, who could take "oneself is Brahma, oneself is Vishnu" as a claim about their own person: it speaks of the one self. Never guidance |
+| 2.21 | Never quote this to someone in a manic or psychotic state, who could take "one is oneself the supreme Brahman" as a claim about their own person: it speaks of the one self. Never guidance |
+| 2.22 | Never quote this to someone who feels that the world is unreal, or whose real suffering would be waved away by it: it calls the universe an imagining, "as good as unreal". Never guidance |
 | 2.37 | Never quote this to someone who is ill, disabled or suffering, as if their trouble came from a store of old karma: it speaks of karmas stored up in the beginningless round of births going to dissolution. Never guidance |
-| 2.39 | Never quote this to excuse a teacher or anyone else who has harmed people, as if samadhi cancelled what they did: it speaks of the heap of karma called merit and sin being pulled up root and all. Never guidance |
+| 2.39 | Never quote this to excuse a teacher or anyone else who has harmed people, as if samadhi cancelled what they did: a person stays answerable for what they do. Never guidance |
 | 2.45 | Never quote this to someone who feels cut off from their own body or from the world, as if that distress were liberation: it describes a person who knows the self. Never guidance |
 | 2.47 | Never quote this to someone who is being abused, bullied or attacked: it describes a liberated person and does not ask anyone to put up with cruelty. Never guidance |
-| 2.49 | Never quote this to someone who is ill, disabled, abused or bereaved, as if their suffering were the fruit of their own deeds: it speaks of karma that has begun to bear fruit. Never guidance |
-| 2.50 | Never quote this to excuse a teacher or anyone else who has harmed people, as if knowledge cancelled what they did: it speaks of stored karma going to dissolution through the knowledge I am Brahman. Never guidance |
+| 2.49 | Never quote this to someone who is ill, disabled, abused or bereaved: it ties everything a person goes through, suffering included, to earlier action, and to them it would sound like blame. Never guidance |
+| 2.50 | Never quote this to excuse a teacher or anyone else who has harmed people, as if knowledge cancelled what they did: a person stays answerable for what they do. Never guidance |
 | 2.51 | Never quote this to excuse a teacher or anyone else who harms people, as if their deeds could not touch them: a person stays answerable for what they do. Never guidance |
-| 2.53 | Never quote this to someone who is ill or suffering, as if their pain were a debt that must run its course: it speaks of karma giving its own fruit, like an arrow let go at a target. Never guidance |
+| 2.53 | Never quote this to someone who is ill or suffering: it says that karma once begun must give its fruit, and to them it would make their pain sound like a debt that has to be paid. Never guidance |
 | 2.54 | Never quote this to someone who has caused harm by accident or mistake, or to those they harmed: an arrow released at a tiger does not stop at the thought of a cow. Never guidance |
 | 2.55 | Never quote "I am ageless, I am undying" to someone who is dying or bereaved, or in reply to a fear of illness: it speaks of the self, and the body does age and die. Never guidance |
 | 2.56 | Never quote this to someone who is ill or in pain, as if their body did not matter: it denies only that the body is the self. Never guidance |
@@ -396,6 +404,12 @@ up, for the knower's questions.
   draft introduction was reviewed sentence by sentence and rewritten; it is still a draft waiting for
   approval. In `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit,
   English line or status was changed.
+- **2026-12-29, cross review.** A second reader tested the introduction, the caution lines and the indexes against
+  every passage. The introduction now names the comparison with a Chandala (2.6) and says that it is wrong, gives
+  the direct awakening to the sentence (2.40), and names Hari and Sadashiva (2.69, 2.70). Caution lines changed:
+  1.1, 2.4, 2.5, 2.6, 2.39, 2.49, 2.50, 2.53; label changed: 2.59; added: 2.10, 2.21, 2.22, so 33 passages carry
+  one. Index rows changed: 2.11, 2.15, 2.19, 2.28, 2.67; dropped: 2.10. No Sanskrit, English line or status was
+  changed.
 
 ## Not yet done
 

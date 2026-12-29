@@ -47,7 +47,7 @@ EN (ours): Those that bear fruit and those without fruit, those without flowers 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 218, page image read twice independently on 2026-12-23 (leaf n251; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to anyone ill as if it were a cure: it is a prayer to herbs that bear fruit and flower and no substitute for treatment. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone ill as if it were a cure: it is a prayer to herbs of every kind and no substitute for treatment. Readable, never guidance.
 
 ## 5
 
@@ -59,7 +59,7 @@ EN (ours): Life-giving, one that does no harm: I bind the herbs on for you. May 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 218, page image read twice independently on 2026-12-23 (leaf n251; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words, reading बध्नाम्योषधिम् for बध्नाम्योषधीः.
 
-**Do not use in groups:** Never quote to anyone ill or to their family as if it were a cure: it is a charm that promises life from a herb tied on, and it blames harmful spirits. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone ill or to their family as if it were a cure: it is a charm that asks a herb tied on the body to bring life and to drive away harmful spirits. A herb tied on treats nothing, and illness does not come from spirits; an ill person needs a doctor. Readable, never guidance.
 
 ## 6
 
@@ -278,7 +278,7 @@ EN (ours): Of this sacrifice in the body, which is not adorned with a post and a
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 223 and 224, page image read twice independently on 2026-12-23 (leaves n256 and n257; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 513 and 514, page image read twice independently on 2026-12-23: differs in words: it reads नासिकोत्तरवेदिः for नासिकाऽन्तर्वेदिः; it reads सव्यहस्त for सव्य; it adds भूतानि before गुणा; it reads बुद्धीन्द्रियाणि for इन्द्रियाणि; it reads सर्वा ह्यस्मिन्देवताः for सर्वाण्यस्मिन् देवता.
 
-**Do not use in groups:** Never quote to anyone dying, gravely ill, bereaved or thinking of ending their life: it makes death the closing bath of the sacrifice. Never quote it to a woman as a statement of her place: the wife here is a role in the rite. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone dying, gravely ill, bereaved or thinking of ending their life: it has the closing bath of the sacrifice come from death. Never quote it to a woman as a statement of her place: the wife here is a role in the rite. Readable, never guidance.
 
 ## 23
 
@@ -290,4 +290,4 @@ EN (ours): Whether one has died in Varanasi or a Brahmin reads this, in a single
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 224, page image read twice independently on 2026-12-23 (leaf n257; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 514, page image read twice independently on 2026-12-23: differs in words, reading ब्रह्म यः for ब्राह्मणः; प्राप्नुयादिति मोक्षं च प्राप्नुयादित्युपनिषत् for प्राप्नुयादित्युपनिषत्.
 
-**Do not use in groups:** Never quote to anyone dying, bereaved or thinking of ending their life: it promises liberation to one who dies in Varanasi. Never quote it to anyone made to feel shut out by birth: it names only the Brahmin as the reader. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone dying, bereaved or thinking of ending their life: it promises liberation to one who dies in Varanasi, which is never a reason to stop treatment or to seek death. Never quote it to anyone made to feel shut out by birth: it names only the Brahmin as the reader. Readable, never guidance.

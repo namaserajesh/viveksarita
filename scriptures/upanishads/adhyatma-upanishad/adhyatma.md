@@ -24,7 +24,7 @@ EN (ours): The one unborn is always within the body, set in the cave. The earth 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 12 and 13, page image read twice independently on 2026-12-23 (leaves n45 and n46; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 445, page image read twice independently on 2026-12-23: differs in words, reading मृत्युमन्तरे for मृन्युमन्तरे.
 
-**Do not use in groups:** Never quote the member on death to someone who is dying or newly bereaved, as if it explained their loss: it speaks of the self within all things. Readable, never guidance.
+**Do not use in groups:** Never quote "Death is its body" to someone who is dying or newly bereaved, as if it explained their loss: it speaks of the self within all things. Readable, never guidance.
 
 ## 2.1
 
@@ -68,7 +68,7 @@ EN (ours): By constant abiding in their own self alone, a yogi's mind perishes, 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 14, page image read twice independently on 2026-12-23 (leaf n47; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 445, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote "the mind perishes" to someone in mental distress or living with memory loss: it speaks of a yogi's absorption in the self. Readable, never guidance.
+**Do not use in groups:** Never quote "a yogi's mind perishes" to someone in mental distress or living with memory loss: it speaks of absorption in the self. Readable, never guidance.
 
 ## 2.5
 
@@ -80,7 +80,7 @@ EN (ours): Giving no opening anywhere to sleep, to talk of the world, to sound a
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 14, page image read twice independently on 2026-12-23 (leaf n47; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 445, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote this to someone who sleeps badly or is worn out, as if sleep were a fault: it gives no opening to sleep, talk of the world or forgetting the self. Readable, never guidance.
+**Do not use in groups:** Never quote this to someone who sleeps badly or is worn out, as if sleep were a fault: it gives no opening to sleep, talk of the world or forgetting the self, and the body needs its sleep. Readable, never guidance.
 
 ## 2.6
 
@@ -92,7 +92,7 @@ EN (ours): The body, risen from the impurity of mother and father, made of impur
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 14, page image read twice independently on 2026-12-23 (leaf n47; see README.md), the two reads agreeing on every letter. The print sets a single danda after the number; the usual double danda is written. Witness: the 1925 Nirnaya Sagar print, printed p. 445, page image read twice independently on 2026-12-23: differs in words, reading ब्रह्मभूय for ब्रह्मीभूय.
 
-**Do not use in groups:** Never quote this to or about anyone from a community that has been called untouchable: the comparison of the body to a Chandala insults them. Never quote it to a parent, a pregnant woman, or anyone ashamed of their body or harming it. Readable, never guidance.
+**Do not use in groups:** Never quote this to or about anyone from a community that has been called untouchable: the comparison of the body to a Chandala insults them. Never quote it to a parent, a pregnant woman, or anyone ashamed of their body or harming it: it calls the body impure from birth. Both are wrong: no person, no birth and no body is impure. Readable, never guidance.
 
 ## 2.7
 
@@ -139,6 +139,8 @@ EN (ours): Knowing: I am that Brahman in which there is this appearance of the w
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 15, page image read twice independently on 2026-12-23 (leaf n48; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 446, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote this to someone who feels that the world is unreal: it calls the world an appearance, like a city within a mirror. Never quote it to someone in a manic or psychotic state, who could take "I am that Brahman" as a claim about their own person: it speaks of the one self. Readable, never guidance.
 
 ## 2.11
 
@@ -258,6 +260,8 @@ EN (ours): By casting off every apparent thing laid upon one's own self, one is 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 17, page image read twice independently on 2026-12-23 (leaf n50; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 446, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote this to someone in a manic or psychotic state, who could take "one is oneself the supreme Brahman" as a claim about their own person: it speaks of the one self. Readable, never guidance.
+
 ## 2.22
 
 असत्कल्पो विकल्पोऽयं विश्वमित्येकवस्तुनि ।  
@@ -267,6 +271,8 @@ EN (ours): This imagining, the universe, in the one reality, is as good as unrea
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 17, page image read twice independently on 2026-12-23 (leaf n50; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 446, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote this to someone who feels that the world is unreal, or whose real suffering would be waved away by it: it calls the universe an imagining, "as good as unreal". Readable, never guidance.
 
 ## 2.23
 
@@ -440,7 +446,7 @@ EN (ours): When by this the net of latent impressions has been dissolved without
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 20, page image read twice independently on 2026-12-23 (leaf n53; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote this to excuse a teacher or anyone else who has harmed people, as if samadhi cancelled what they did: it speaks of the heap of karma called merit and sin being pulled up root and all. Readable, never guidance.
+**Do not use in groups:** Never quote this to excuse a teacher or anyone else who has harmed people, as if samadhi cancelled what they did: a person stays answerable for what they do. Readable, never guidance.
 
 ## 2.40
 
@@ -546,7 +552,7 @@ EN (ours): As long as there is experience of happiness and the rest, karma that 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 22, page image read twice independently on 2026-12-23 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote this to someone who is ill, disabled, abused or bereaved, as if their suffering were the fruit of their own deeds: it speaks of karma that has begun to bear fruit. Readable, never guidance.
+**Do not use in groups:** Never quote this to someone who is ill, disabled, abused or bereaved: it ties everything a person goes through, suffering included, to earlier action, and to them it would sound like blame. Readable, never guidance.
 
 ## 2.50
 
@@ -558,7 +564,7 @@ EN (ours): Through the knowledge, I am Brahman, stored karma, earned over a hund
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 22, page image read twice independently on 2026-12-23 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote this to excuse a teacher or anyone else who has harmed people, as if knowledge cancelled what they did: it speaks of stored karma going to dissolution through the knowledge I am Brahman. Readable, never guidance.
+**Do not use in groups:** Never quote this to excuse a teacher or anyone else who has harmed people, as if knowledge cancelled what they did: a person stays answerable for what they do. Readable, never guidance.
 
 ## 2.51
 
@@ -592,7 +598,7 @@ EN (ours): Karma that began before the rising of knowledge does not perish throu
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 22, page image read twice independently on 2026-12-23 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote this to someone who is ill or suffering, as if their pain were a debt that must run its course: it speaks of karma giving its own fruit, like an arrow let go at a target. Readable, never guidance.
+**Do not use in groups:** Never quote this to someone who is ill or suffering: it says that karma once begun must give its fruit, and to them it would make their pain sound like a debt that has to be paid. Readable, never guidance.
 
 ## 2.54
 

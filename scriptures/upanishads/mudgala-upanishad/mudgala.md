@@ -176,7 +176,7 @@ EN (ours): Whoever knows this sacrifice of creation, and the way of liberation, 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 383, page image read twice independently on 2026-12-23 (leaf n414; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 351 and 352, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to someone who is gravely ill or mourning an early death: it ties a full life to knowing this teaching. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who is gravely ill or mourning an early death: it promises a full life to whoever knows this teaching. That is not true: no teaching lengthens a life, and an early death is no sign of a lack of knowledge. Readable, never guidance.
 
 ## 3.1
 
@@ -211,7 +211,7 @@ EN (ours): In whatever way one meditates on him, just so one becomes. Therefore 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 384, page image read twice independently on 2026-12-23 (leaf n415; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 352, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to someone as a sign that this teaching is closed to them by birth: it names only the Brahmin. Readable, never guidance.
+**Do not use in groups:** Never quote to someone as a sign that this teaching is closed to them by birth: it names only the Brahmin. Never quote it to someone in a manic or psychotic state, who could take "I am the highest Brahman itself" as a claim about their own person. Readable, never guidance.
 
 ## 4.1
 
@@ -325,7 +325,7 @@ EN (ours): Whoever studies this Upanishad daily becomes purified by fire. That p
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 386, page image read twice independently on 2026-12-23 (leaf n417; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 352 and 353, page image read twice independently on 2026-12-23: differs in words, reading वेदिजन्महानात्पूतो for वेदोजन्महानात् पूतो.
 
-**Do not use in groups:** Never quote to a survivor of incest, rape or abuse, or to anyone harmed by another's drinking or adultery: it says that the one who did it is purified by study. Never quote it to someone who is ill, childless or poor: it promises health, sons and wealth. Never quote it to an offender as an excuse. Readable, never guidance.
+**Do not use in groups:** Never quote to a survivor of incest, rape or abuse, or to anyone harmed by another's drinking or adultery: it says that the one who did it is purified by study. Never quote it to an offender as an excuse. Never quote it to someone who is ill, childless or poor: it promises health, sons and wealth. None of this is true: study cures no disease and brings no children, and it clears no one of a wrong done to another person. Readable, never guidance.
 
 ## 4.11
 
@@ -343,4 +343,4 @@ EN (ours): Therefore this meaning of the Purusha Sukta, exceedingly secret, the 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 386 and 387, page image read twice independently on 2026-12-23 (leaves n417 and n418; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 352 and 353, page image read twice independently on 2026-12-23: differs in words, reading तस्मादेतत्पुरुषसूक्तार्थमतिरहस्यं for तस्मादेतत्पुरुषंसूक्तार्थमतिरहस्यं.
 
-**Do not use in groups:** Never quote to someone to tell them that they are unfit to learn: it shuts out the uninitiated and those who have not studied the Veda. Never quote it to a child or student whom a teacher has told to keep something secret: it calls the teaching exceedingly secret and has it taught in the ear. Readable, never guidance.
+**Do not use in groups:** Never quote to someone to tell them that they are unfit to learn: it shuts out the uninitiated, those not devoted to Vishnu and those who have not studied the Veda. Never quote it to a child or student whom a teacher has told to keep something secret: it calls the teaching exceedingly secret and has it taught in the ear. Readable, never guidance.
