@@ -5,6 +5,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Indexes and 102 caution lines for the ten unreleased Vaishnava Upanishads, and introductions rewritten so that every
+  sentence stands on a passage (GitHub issue #235, batch D13). The introductions stay drafts until a second reader has
+  checked them. No Sanskrit, English line or status changed.
+- Mundaka, Mandukya and Prashna Upanishads released (Rajesh Namase, 2026-12-29), 143 passages, with the introductions he
+  approved on 2026-12-22, both indexes, the do-not-use lists and caution lines. They are in the reading section, with no
+  guide lines.
+- Caution lines for the Mundaka (23) and the Prashna (21), so every passage named in their do-not-use
+  lists now says so in its own block (GitHub issue #235, batch D12); the Mandukya had all of its own already. No
+  Sanskrit, English line, status or introduction changed.
 - Indexes, caution lines and introductions for fifteen unreleased Upanishads (GitHub issue #235, batches D1 to D3):
   Aitareya, Taittiriya, Shvetashvatara, Amritabindu, Vajrasuchika, Niralamba, Sarvasara, Atma, Atmabodha, Ekakshara,
   Garbha, Mantrika, Shariraka, Surya and Savitri; 222 caution lines are new. A second reader read every passage
@@ -24,7 +33,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   read twice and independently from page images. 131 passages are print-checked, 149 witness-checked, each differing
   reading on its Check line, and 1 single-source: the last section of the Krishna, of which the witness has only the
   closing words. 14 slips of type in the base are corrected, each named. Every passage has our own one-line English.
-  Introductions are drafts. A fresh review of every passage is applied; indexes and caution lines are not done.
+  A fresh review of every passage is applied.
 - Kaivalya and Skanda Upanishads released (Rajesh Namase, 2026-12-27): approved introductions and base print, how to
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
