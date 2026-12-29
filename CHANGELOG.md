@@ -65,6 +65,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
 ### Fixed
+- Chanakya Niti and Krishna Niti read whole against old prints (Rajesh Namase, 2026-12-29), 913 verses and passages. Forty-three had a wrong
+  letter or word and now follow the print, 23 in the Chanakya Niti and 20 in the Krishna Niti; the two READMEs list each one. Three
+  English lines follow: Chanakya 12.13 (battle, not Krishna's feet, is the festival), Chanakya 16.6 and Krishna Niti 2.13.61. The Check
+  lines of the Chanakya Niti now say what the 1905 print has, with 93 other wordings named and ours kept, and 38 verses of
+  its chapters 16 and 17 are now `witness-checked`. Two keywords were withdrawn, devotion on 12.13 and the good person on 16.6.
 - Released texts read once more, blind, from their printed pages (Rajesh Namase, 2026-12-29: "Check this for past approved
   ones too"). Six verses had a wrong word and now follow the print: Katha 2.1.12 ईशानं, Niti Shataka 6, 22 and 85, Yoga
   Vasistha 2.14.27 and 5.9.27; the English of Katha 2.1.12 follows. Slips of the prints that the earlier

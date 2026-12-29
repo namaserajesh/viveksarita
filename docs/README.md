@@ -13,7 +13,7 @@ Every edge says how we know it:
 | `text` | the files' own structure | 9,001 |
 | `derived` | a fixed rule anyone can rerun | 1,486 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,234 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,454 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,452 |
 
 | Node type | Count |
 |---|---|
@@ -1130,7 +1130,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Delusion | मोह | 56 |
 | Desire and craving | काम | 58 |
 | Detachment | वैराग्य | 109 |
-| Devotion | भक्ति | 127 |
+| Devotion | भक्ति | 126 |
 | Discernment | विवेक | 72 |
 | Discipline | तपस् | 30 |
 | Discipline and punishment | दण्ड | 9 |
@@ -1169,7 +1169,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Speech | वाक् | 77 |
 | The company one keeps | सङ्ग | 47 |
 | The fool | मूर्ख | 29 |
-| The good person | साधु | 33 |
+| The good person | साधु | 32 |
 | The restless mind | मनस् | 53 |
 | The right time | काल | 26 |
 | The teacher | गुरु | 16 |

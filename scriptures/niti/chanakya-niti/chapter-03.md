@@ -9,7 +9,7 @@
 EN (ours): In whose family is there no fault? Who is not afflicted by illness? Who has not met misfortune? Whose happiness lasts without a break?
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n16, one reading): it reads केन पीडिताः for our को न पीडितः; ours kept.
 
 ## 3.2
 आचारः कुलमाख्याति देशमाख्याति भाषणम् ।  
@@ -18,7 +18,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Conduct reveals one's family, speech reveals one's country, a warm welcome reveals affection, and the body reveals one's diet.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n16, one reading): agrees apart from spelling.
 
 ## 3.3
 सुकुले योजयेत्कन्यां पुत्रं विद्यासु योजयेत् ।  
@@ -27,7 +27,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Marry a daughter into a good family, set a son to learning, entangle an enemy in trouble, and engage a friend in righteous deeds.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n16, one reading): it reads सत्कुले for our सुकुले; इष्टं धर्मेण योजयेत् for our मित्रं धर्मे नियोजयेत्; ours kept.
 
 **Do not use in groups:** violence or threat.
 
@@ -38,7 +38,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Between a wicked man and a snake, the snake is better: a snake bites only when its time comes, while a wicked man bites at every step.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. 1905 print read again 2026-12-29 (leaf n17, one reading): it reads दशति for our दंशति; ours kept.
 
 **Do not use in groups:** private counsel only: aimed at a named person it is a personal attack.
 
@@ -58,16 +58,16 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): At the dissolution of the world the oceans are said to break their bounds; the oceans may long to break out, while the good keep their bounds even at the world's end.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n17, one reading): agrees apart from spelling.
 
 ## 3.7
 मूर्खस्तु परिहर्तव्यः प्रत्यक्षो द्विपदः पशुः ।  
-भिद्यते वाक्यशल्येन अदृशं कण्टकं यथा ॥3.7॥  
+भिनत्ति वाक्यशल्येन अदृशं कण्टकं यथा ॥3.7॥  
 
 EN (ours): Shun a fool: he is a two-legged beast in plain sight, and he pierces you with the dart of his words like an unseen thorn.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected: मूर्खस्तु प्रहर्तव्यः → मूर्खस्तु परिहर्तव्यः (1905 Khemraj print and second Wikisource copy both read परिहर्तव्यः).
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected: मूर्खस्तु प्रहर्तव्यः → मूर्खस्तु परिहर्तव्यः (1905 Khemraj print and second Wikisource copy both read परिहर्तव्यः). 1905 print read again 2026-12-29 (leaf n18, two readings, the second by the main session). Corrected 2026-12-29: भिद्यते → भिनत्ति (the 1905 print and the Lahore 1888 print agree; the fool pierces; भिद्यते says he is pierced). It also reads कंटको for our कण्टकं; ours kept.
 
 ## 3.8
 रूपयौवनसम्पन्ना विशालकुलसम्भवाः ।  
@@ -76,7 +76,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. 
 EN (ours): Those blessed with beauty and youth and born in great families do not shine without learning, like kimshuka flowers that have no fragrance.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n18, one reading): it reads निर्गंधा इव किंशुकाः for our निर्गन्धाः किंशुका यथा; ours kept.
 
 ## 3.9
 कोकिलानां स्वरो रूपं स्त्रीणां रूपं पतिव्रतम् ।  
@@ -107,7 +107,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 EN (ours): Industry leaves no room for poverty, prayer none for sin, silence none for quarrels, and wakefulness none for fear.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. 1905 print read again 2026-12-29 (leaf n19, one reading): it reads मौने च for our मौनेन; ours kept.
 
 ## 3.12
 अतिरूपेण वै सीता अतिगर्वेण रावणः ।  
@@ -127,7 +127,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): What load is too heavy for the capable, what place too far for the enterprising, what land foreign to the learned, and who is a stranger to one who speaks kindly?
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n19, one reading): it reads कोऽप्रियः for our कः परः; ours kept.
 
 ## 3.14
 एकेनापि सुवृक्षेण पुष्पितेन सुगन्धिना ।  
@@ -145,7 +145,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Just as a single dry tree set on fire burns the whole forest, so one bad son destroys the whole family.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n20, one reading): agrees apart from spelling.
 
 ## 3.16
 एकेनापि सुपुत्रेण विद्यायुक्तेन साधुना ।  
@@ -154,7 +154,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): One good son who is learned and virtuous delights the whole family, as the moon delights the night.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n20, one reading): agrees apart from spelling.
 
 ## 3.17
 किं जातैर्बहुभिः पुत्रैः शोकसन्तापकारकैः ।  
@@ -163,7 +163,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): What use are many sons who bring grief and torment? Better one son who supports the family, in whom the family finds rest.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n20, one reading): agrees apart from spelling.
 
 ## 3.18
 लालयेत्पञ्चवर्षाणि दशवर्षाणि ताडयेत् ।  
@@ -172,7 +172,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Pamper a son for five years, beat him for ten, and once he reaches sixteen treat him as a friend.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n20, one reading): it reads मित्रत्वमाचरेत् for our मित्रवदाचरेत्; ours kept.
 
 **Do not use in groups:** corporal punishment.
 
@@ -183,7 +183,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): In a calamity, an enemy invasion, a terrible famine, or in company with wicked people, the one who runs away survives.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n21, one reading): it reads यः पलायति जीवति for our यः पलायेत्स जीवति; ours kept.
 
 ## 3.20
 धर्मार्थकाममोक्षेषु यस्यैकोऽपि न विद्यते ।  
@@ -203,4 +203,4 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Where fools are not honored, grain is well stored, and husband and wife do not quarrel, there Lakshmi, prosperity, comes of her own accord.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n21, one reading): it reads दांपत्यकलहो for our दाम्पत्ये कलहो; ours kept.

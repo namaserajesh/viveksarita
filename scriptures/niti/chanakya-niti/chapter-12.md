@@ -11,7 +11,7 @@
 EN (ours): Blessed is the householder's life when the home is joyful, the sons are wise, the wife speaks kindly, there is wealth enough for one's wishes, love for one's own wife and obedient servants, along with hospitality, daily worship of Shiva, sweet food and drink in the house, and constant company of the good.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n68, one reading): agrees apart from spelling.
 
 ## 12.2
 आर्तेषु विप्रेषु दयान्वितश्च  
@@ -30,12 +30,12 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked 2
 दाक्षिण्यं स्वजने दया परजने शाठ्यं सदा दुर्जने  
 प्रीतिः साधुजने स्मयः खलजने विद्वज्जने चार्जवम् ।  
 शौर्यं शत्रुजने क्षमा गुरुजने नारीजने धूर्तता  
-इत्थं ये पुरुषा कलासु कुशलास्तेष्वेव लोकस्थितिः ॥12.3॥  
+इत्थं ये पुरुषाः कलासु कुशलास्तेष्वेव लोकस्थितिः ॥12.3॥  
 
 EN (ours): Courtesy to one's own people, kindness to strangers, constant guile toward the wicked, affection for the good, haughtiness toward the base, candor with the learned, valor against enemies, patience with elders and cunning toward women: the world rests on men skilled in these arts.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n69, two readings, the second by the main session). Corrected 2026-12-29: पुरुषा कलासु → पुरुषाः कलासु (the 1905 print and the Lahore 1888 print agree; the visarga was missing).
 
 **Do not use in groups:** misogyny.
 
@@ -48,7 +48,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Hands that never gave, ears hostile to learning, eyes that never looked upon the good, feet that never went to a holy place, a belly full of ill gotten wealth and a head held high with pride: O jackal, drop this low and contemptible body at once.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n69, one reading): agrees apart from spelling.
 
 ## 12.5
 येषां श्रीमद्यशोदासुतपदकमले नास्ति भक्तिर्नराणां  
@@ -59,7 +59,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Shame on them, shame on them, shame on them, the drum keeps saying at the kirtan, about men who have no devotion to the lotus feet of Yashoda's son, whose tongues take no delight in praising the beloved of the cowherd girls, and whose ears do not eagerly attend to the charming tales of Krishna's play.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n70, one reading): agrees apart from spelling.
 
 **Do not use in groups:** religion-specific.
 
@@ -72,7 +72,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): If the karira bush has no leaves, is spring at fault? If the owl cannot see by day, is the sun to blame? If no rain falls into the chataka bird's mouth, is the cloud to blame? Who can erase what fate wrote on the forehead long ago?
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n70, one reading): it reads करीर for our करील; वर्षं नैव पतेत्तु for our वर्षा नैव पतन्ति; ours kept.
 
 ## 12.7
 सत्सङ्गाद्भवति हि साधुता खलानां  
@@ -83,7 +83,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Good company makes the wicked good, while bad company does not make the good wicked; the earth takes on the scent of flowers, yet flowers never take on the smell of earth.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Corrected: हि साधुना खलानां → हि साधुता खलानां (typo; second Wikisource copy reads साधुता).
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n71, one reading): it reads खलनां (a slip of the type) for our खलानां; ours kept. Corrected: हि साधुना खलानां → हि साधुता खलानां (typo; second Wikisource copy reads साधुता).
 
 ## 12.8
 साधूनां दर्शनं पुण्यं तीर्थभूता हि साधवः ।  
@@ -92,7 +92,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Seeing holy people is meritorious, for holy people are themselves places of pilgrimage; a pilgrimage bears fruit in time, while meeting the holy bears fruit at once.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n71, one reading): agrees apart from spelling.
 
 ## 12.9
 विप्रास्मिन्नगरे महान्कथय कस्तालद्रुमाणां गणः  
@@ -103,10 +103,10 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Brahmin, who is great in this town? The cluster of palm trees. Who is generous? The washerman, who takes the clothes in the morning and gives them back at night. Who is clever? Everyone, at stealing other people's money and wives. Then how do you live here, friend? I live the way a worm lives in poison.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n71, one reading): agrees apart from spelling.
 
 ## 12.10
-न विप्रपादोदककर्दमाणि  
+न विप्रपादोदककर्दमानि  
 न वेदशास्त्रध्वनिगर्जितानि  ।  
 स्वाहास्वधाकारविवर्जितानि  
 श्मशानतुल्यानि गृहाणि तानि ॥12.10॥  
@@ -114,7 +114,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Houses never muddied by water from washing brahmins' feet, never ringing with recitation of the Vedas and scriptures, and empty of the calls of svaha and svadha are like cremation grounds.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n72, two readings, the second by the main session). Corrected 2026-12-29: कर्दमाणि → कर्दमानि (the 1905 print and the Lahore 1888 print agree; spelling).
 
 **Do not use in groups:** religion-specific.
 
@@ -125,7 +125,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Truth is my mother, knowledge my father, dharma my brother, compassion my friend, peace my wife and forbearance my son: these six are my family.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n72, one reading): agrees apart from spelling.
 
 ## 12.12
 अनित्यानि शरीराणि विभवो नैव शाश्वतः ।  
@@ -134,27 +134,27 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Bodies do not last, wealth is not permanent, and death is always close at hand; so one should store up dharma.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n73, one reading): agrees apart from spelling.
 
 ## 12.13
 निमन्त्रणोत्सवा विप्रा गावो नवतृणोत्सवाः ।  
-पत्युत्साहयुता भार्या अहं कृष्णचरणोत्सवः ॥12.13॥  
+पत्युत्साहयुता भार्या अहं कृष्ण रणोत्सवः ॥12.13॥  
 
-EN (ours): Brahmins delight in invitations to feasts, cows in fresh grass, a wife in her husband's zeal, and I delight in the feet of Krishna.
+EN (ours): Brahmins delight in invitations to feasts, cows in fresh grass, a wife in her husband's zeal, and for me, Krishna, battle is the festival.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected 2026-11-15: निमन्त्रोत्सवा → निमन्त्रणोत्सवा (1905 print; flagged by a syllable count).
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected 2026-11-15: निमन्त्रोत्सवा → निमन्त्रणोत्सवा (1905 print; flagged by a syllable count). 1905 print read again 2026-12-29 (leaf n73, two readings, the second by the main session). Corrected 2026-12-29: अहं कृष्णचरणोत्सवः → अहं कृष्ण रणोत्सवः (the 1905 print and the Lahore 1888 print agree; our line had nine syllables; the 1905 commentary reads battle itself as the festival).
 
 **Do not use in groups:** religion-specific.
 
 ## 12.14
-मातृवत्परदारेषु परद्रव्याणि लोष्ठवत् ।  
+मातृवत्परदारेषु परद्रव्याणि लोष्टवत् ।  
 आत्मवत्सर्वभूतानि यः पश्यति स पण्डितः ॥12.14॥  
 
 EN (ours): One who sees other men's wives as his mother, other people's property as a clod of earth, and all beings as himself is truly wise.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected: परद्रव्येषु लोष्ट्रवत् / आत्मवत्सर्वभूतेषु → परद्रव्याणि लोष्ठवत् । / आत्मवत्सर्वभूतानि (1905 Khemraj print and second Wikisource copy both read परद्रव्याणि लोष्ठवत् / आत्मवत्सर्वभूतानि).
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected: परद्रव्येषु लोष्ट्रवत् / आत्मवत्सर्वभूतेषु → परद्रव्याणि लोष्ठवत् । / आत्मवत्सर्वभूतानि (1905 Khemraj print and second Wikisource copy both read परद्रव्याणि and आत्मवत्सर्वभूतानि). 1905 print read again 2026-12-29 (leaf n73, two readings, the second by the main session). Corrected 2026-12-29: लोष्ठवत् → लोष्टवत् (the 1905 print and the Lahore 1888 print agree; spelling; an earlier note here quoted the print wrongly). It also reads मातृवत्परदारांश्च for our मातृवत्परदारेषु; स पश्यति for our स पण्डितः; ours kept.
 
 ## 12.15
 धर्मे तत्परता मुखे मधुरता दाने समुत्साहता  
@@ -165,7 +165,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. 
 EN (ours): Devotion to dharma, sweetness of speech, eagerness to give, honesty toward friends, humility before the teacher, great depth of mind, purity of conduct, delight in merit, mastery of the scriptures, beauty of form and devotion to Shiva: all of these are in you, O Raghava.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Corrected: चित्तेऽतिमभीरता → चित्तेऽतिगम्भीरता (typo; second Wikisource copy reads गम्भीरता).
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n74, one reading): it reads विनयिता for our विनयता; विज्ञातृता for our विज्ञानता; ours kept. Corrected: चित्तेऽतिमभीरता → चित्तेऽतिगम्भीरता (typo; second Wikisource copy reads गम्भीरता).
 
 **Do not use in groups:** religion-specific.
 
@@ -189,7 +189,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked 2
 EN (ours): Learning is a friend abroad, a wife is a friend at home, medicine is a friend to the sick, and dharma is a friend to the dead.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n75, one reading): agrees apart from spelling.
 
 ## 12.18
 विनयं राजपुत्रेभ्यः पण्डितेभ्यः सुभाषितम् ।  
@@ -198,7 +198,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Learn good manners from princes, fine speech from scholars, lying from gamblers, and deceit from women.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n75, one reading): agrees apart from spelling.
 
 **Do not use in groups:** misogyny.
 
@@ -220,7 +220,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): A wise person should not worry about food and should think only of dharma, for a person's food is born along with him at birth.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n75, one reading): agrees apart from spelling.
 
 ## 12.21
 धनधान्यप्रयोगेषु विद्यासङ्ग्रहणे तथा ।  
@@ -229,7 +229,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): One who drops all shyness in dealings over money and grain, in gathering knowledge, in eating, and in business will be happy (repeats 7.2).
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Note: repeats 7.2.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n76, one reading): agrees apart from spelling. Note: repeats 7.2.
 
 ## 12.22
 जलबिन्दुनिपातेन क्रमशः पूर्यते घटः ।  
@@ -247,4 +247,4 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 EN (ours): A wicked person stays wicked even in old age, just as the indravaruni gourd never turns sweet even when fully ripe.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n76, one reading): agrees apart from spelling.

@@ -54,25 +54,25 @@ Check: small differences from the critical edition (spelling, one word or an end
 
 ## 5.29.4abcd (vulgate 5.29.4)
 न त्वं धर्मं विचरं सञ्जयेह  
-मत्तश्च जानामि युधिष्ठिराच्च  
+मत्तश्च जानासि युधिष्ठिराच्च  
 अथो कस्मात्सञ्जय पाण्डवस्य  
 उत्साहिनः पूरयतः स्वकर्म ॥5.29.4abcd॥  
 
 EN (ours): You do not know dharma better than I do, Sanjaya, or than Yudhishthira; why then, Sanjaya, of the Pandava, who is energetic and carries out his own duty,
 
 Status: witness-checked  
-Check: the base wording differs from the critical edition in at least one line; base reading kept; line 1 opens न त्वं धर्मं विचरं (you, not ranging over dharma) and line 2 has जानामि (I know), where the critical edition reads tattvaṃ dharmaṃ vicaran (ranging over the truth of dharma) and jānāsi (you know); corrected सज्जय -> सञ्जय (typo; CE).
+Check: the base wording differs from the critical edition in at least one line; base reading kept; line 1 opens न त्वं धर्मं विचरं (you, not ranging over dharma), where the critical edition reads tattvaṃ dharmaṃ vicaran (ranging over the truth of dharma); corrected सज्जय -> सञ्जय (typo; CE); corrected 2026-12-29 जानामि -> जानासि (Kumbakonam print, Udyoga 1907, leaf n47, two readings; the critical edition agrees).
 
 ## 5.29.4ef+5ab (vulgate 5.29.5)
 यथाख्यातमावसतः कुटुम्बे  
-पुरा कस्मान्साधुविलोपमात्थ ।  
+पुरा कस्मात्साधुविलोपमात्थ ।  
 अस्मिन्विधौ वर्तमाने यथाव-  
 दुच्चावचा मतयो ब्राह्मणानाम् ॥5.29.4ef+5ab॥  
 
 EN (ours): and who has lived with his family as the rules prescribe, did you speak just now as if he were giving up what is right? On this rule, as it stands, the views of Brahmins vary widely.
 
 Status: witness-checked  
-Check: small differences from the critical edition (spelling, one word or an ending); corrected आवमतः -> आवसतः (corrupt word; the critical edition reads āvasataḥ, and the commentary on the same Wikisource page glosses it "आवसतः अधितिष्टतः").
+Check: small differences from the critical edition (spelling, one word or an ending); corrected आवमतः -> आवसतः (corrupt word; the critical edition reads āvasataḥ, and the commentary on the same Wikisource page glosses it "आवसतः अधितिष्टतः"); corrected 2026-12-29 कस्मान्साधु -> कस्मात्साधु (Kumbakonam print, Udyoga 1907, leaf n48, two readings; a wrong letter).
 
 ## 5.29.5cdef (vulgate 5.29.6)
 कर्मणाऽऽहुः सिद्धिमेके परत्र  
@@ -166,12 +166,12 @@ Check: agrees with the critical edition.
 एतानि सर्वाण्युपसेवमानो  
 यो देवराज्यं मघवान्प्राप मुख्यम् ।  
 बृहस्पतिर्ब्रह्मचर्यं चचार  
-समीहितः संशितात्मा यथावत् ॥5.29.12ef+13ab॥  
+समाहितः संशितात्मा यथावत् ॥5.29.12ef+13ab॥  
 
 EN (ours): By practicing all these, Maghavan won the chief place, kingship over the gods. Brihaspati kept a celibate discipline as he should, intent and resolute,
 
 Status: witness-checked  
-Check: small differences from the critical edition (spelling, one word or an ending); corrected संशिमात्मा -> संशितात्मा (typo; CE).
+Check: small differences from the critical edition (spelling, one word or an ending); corrected संशिमात्मा -> संशितात्मा (typo; CE); corrected 2026-12-29 समीहितः -> समाहितः (Kumbakonam print, Udyoga 1907, leaf n48, two readings; a wrong vowel).
 
 ## 5.29.13cd+14ab (vulgate 5.29.15)
 हित्वा सुखं प्रतिरुध्येन्द्रियाणि  
@@ -465,7 +465,7 @@ Check: small differences from the critical edition (spelling, one word or an end
 **Do not use in groups:** an accusation against named persons; aimed at a member it becomes a personal attack.
 
 ## 5.29.33 (vulgate 5.29.39)
-दुःशासनः प्रतिलोम्यान्निनाय  
+दुःशासनः प्रातिलोम्यान्निनाय  
 सभामध्ये श्वशुराणां च कृष्णाम् ।  
 सा तत्र नीता करुणं व्यपेक्ष्य  
 नान्यं क्षत्तुर्नाथमवाप किंचित् ॥5.29.33॥  
@@ -473,7 +473,7 @@ Check: small differences from the critical edition (spelling, one word or an end
 EN (ours): Duhshasana dragged Krishnaa (Draupadi), against all decency, into the hall before her fathers-in-law; brought there, she looked about for pity and found no protector at all apart from the Steward (Vidura).
 
 Status: witness-checked  
-Check: the base wording differs from the critical edition in at least one line; base reading kept.
+Check: the base wording differs from the critical edition in at least one line; base reading kept; corrected 2026-12-29 प्रतिलोम्यान् -> प्रातिलोम्यान् (Kumbakonam print, Udyoga 1907, leaf n50, two readings; a wrong vowel).
 
 **Do not use in groups:** the dragging of Draupadi into the hall; never quote.
 
@@ -492,14 +492,14 @@ Check: the base wording differs from the critical edition in at least one line; 
 
 ## 5.29.35abcd (vulgate 5.29.41)
 अबुद्ध्वा त्वं धर्ममेतं सभाया-  
-अथेच्छसे पाण्डवस्योपदेष्टुम् ।  
+मथेच्छसे पाण्डवस्योपदेष्टुम् ।  
 कृष्णा त्वेतत्कर्म चकार शुद्धं  
 सुदुष्करं तत्र सभां समेत्य ॥5.29.35abcd॥  
 
 EN (ours): You did not grasp this point of dharma in the hall, and now you want to instruct the Pandava; yet Krishnaa, coming into the hall, did a pure and very difficult deed there,
 
 Status: witness-checked  
-Check: the base wording differs from the critical edition in at least one line; base reading kept.
+Check: the base wording differs from the critical edition in at least one line; base reading kept; corrected 2026-12-29 सभाया- अथेच्छसे -> सभायामथेच्छसे (Kumbakonam print, Udyoga 1907, leaf n50, two readings; the म् was lost at the line end).
 
 **Do not use in groups:** an accusation against named persons; aimed at a member it becomes a personal attack.
 

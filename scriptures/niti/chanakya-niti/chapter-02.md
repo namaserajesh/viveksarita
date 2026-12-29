@@ -9,7 +9,7 @@
 EN (ours): Lying, rashness, deceit, foolishness, excessive greed, uncleanliness, and cruelty are the faults born in women's nature.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n10, one reading): agrees apart from spelling.
 
 **Do not use in groups:** misogyny.
 
@@ -20,7 +20,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Having food and the strength to digest it, sexual vigor and a beautiful woman, wealth and the power to give it away: these are the fruit of no small austerity.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n11, one reading): agrees apart from spelling.
 
 **Do not use in groups:** sexual content.
 
@@ -31,7 +31,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): One whose son is obedient, whose wife follows his wishes, and who is content with his wealth has heaven right here on earth.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n11, one reading): agrees apart from spelling.
 
 ## 2.4
 ते पुत्रा ये पितुर्भक्ताः स पिता यस्तु पोषकः ।  
@@ -40,7 +40,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Sons are those devoted to their father; a father is one who provides for them; a friend is one you can trust; a wife is one who gives you peace.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n11, one reading): agrees apart from spelling.
 
 ## 2.5
 परोक्षे कार्यहन्तारं प्रत्यक्षे प्रियवादिनम् ।  
@@ -69,7 +69,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 EN (ours): Do not voice a plan you have thought out in your mind; guard it closely by keeping your counsel, and then put it into action.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. 1905 print read again 2026-12-29 (leaf n12, one reading): it reads कार्यं for our कार्ये; ours kept.
 
 ## 2.8
 कष्टं च खलु मूर्खत्वं कष्टं च खलु यौवनम् ।  
@@ -78,7 +78,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 EN (ours): Foolishness is truly painful, youth too is painful, and more painful than both is living in another man's house.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n12, one reading): agrees apart from spelling.
 
 ## 2.9
 शैले शैले च माणिक्यं मौक्तिकं न गजे गजे ।  
@@ -87,7 +87,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Rubies are not found on every mountain, pearls not in every elephant, sandalwood not in every forest, and good people are not found everywhere.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n13, one reading): it reads शैले शैले न for our शैले शैले च; ours kept.
 
 ## 2.10
 पुत्राश्च विविधैः शीलैर्नियोज्याः सततं बुधैः ।  
@@ -96,7 +96,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The wise should always train their sons in good conduct of every kind; sons who know right conduct and have good character are honored by the family.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n13, one reading): agrees apart from spelling.
 
 ## 2.11
 माता शत्रुः पिता वैरी याभ्यां बाला न पाठिताः ।  
@@ -145,7 +145,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Trees on a riverbank, a woman who lives in another man's house, and kings without ministers surely perish quickly.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n14, one reading): it reads नश्यंत्यसंशयम् for our नश्यन्त्यसंशयः; ours kept.
 
 **Do not use in groups:** misogyny.
 
@@ -156,7 +156,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Learning is the strength of brahmins, an army is the strength of kings, wealth is the strength of vaishyas, and service is the strength of shudras.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n15, one reading): it reads च कनिष्ठिका for our पारिचर्यकम्; ours kept.
 
 **Do not use in groups:** caste.
 
@@ -167,7 +167,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A prostitute leaves a man who has no money, subjects leave a defeated king, birds leave a tree with no fruit, and a guest leaves a house once he has eaten.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n15, one reading): it reads भुक्ता अभ्यागता गृहम् for our भुक्त्वा चाभ्यागतो गृहम्; ours kept.
 
 **Do not use in groups:** sexual content, money-worship or cynicism.
 
@@ -178,7 +178,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Priests leave the patron once they have taken their fee, pupils leave the teacher once they have gained learning, and deer leave a burnt forest.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n15, one reading): agrees apart from spelling.
 
 **Do not use in groups:** caste.
 
@@ -189,7 +189,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A man who befriends someone of bad conduct, of evil looks, who lives in a bad place, or who is wicked, is quickly ruined.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n15, one reading): it reads दुष्टदृष्टि for our दुरादृष्टि; पुंसां स तु for our पुम्भिर्नरः; ours kept.
 
 **Do not use in groups:** private counsel only: aimed at a named person it is a personal attack.
 

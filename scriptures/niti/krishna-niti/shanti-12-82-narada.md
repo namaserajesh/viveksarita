@@ -233,13 +233,13 @@ Status: witness-checked
 Check: the base wording differs from the critical edition in at least one line; base reading kept.
 
 ## 12.82.24 (vulgate 12.81.24)
-सर्व एव गुरुं भारमनङ्वान्वहते समे ।  
+सर्व एव गुरुं भारमनड्वान्वहते समे ।  
 दुर्गे प्रतीतः सुगवो भारं वहति दुर्वहम् ॥12.82.24॥  
 
 EN (ours): Any ox can carry a heavy load on level ground; on rough ground only a proven, good ox carries a load that is hard to carry.
 
 Status: witness-checked  
-Check: small differences from the critical edition (spelling, one word or an ending).
+Check: small differences from the critical edition (spelling, one word or an ending); corrected 2026-12-29 भारमनङ्वान् -> भारमनड्वान् (Kumbakonam print, Shanti 1908, leaf n88, two readings; ox; a wrong letter).
 
 ## 12.82.25 (vulgate 12.81.25)
 भेदाद्विनाशः सङ्घानां सङ्घमुख्योऽसि केशव ।  
@@ -270,12 +270,12 @@ Check: small differences from the critical edition (spelling, one word or an end
 
 ## 12.82.28 (vulgate 12.81.28)
 आयत्यां च तदात्वे च न तेऽस्त्यविदितं प्रभो ।  
-षाङ्गुण्यस्य विधानेन यात्रा यानविधौ तथा ॥12.82.28॥  
+षाड्गुण्यस्य विधानेन यात्रा यानविधौ तथा ॥12.82.28॥  
 
 EN (ours): Nothing is unknown to you, lord, about what comes later and what is here now, about the six measures of policy, or about marching and campaigns.
 
 Status: witness-checked  
-Check: small differences from the critical edition (spelling, one word or an ending).
+Check: small differences from the critical edition (spelling, one word or an ending); corrected 2026-12-29 षाङ्गुण्यस्य -> षाड्गुण्यस्य (Kumbakonam print, Shanti 1908, leaf n88, two readings; the six measures; a wrong letter).
 
 ## 12.82.29 (vulgate 12.81.29)
 यादवाः कुकुरा भोजाः सर्वे चान्धकवृष्णयः ।  

@@ -9,7 +9,7 @@
 EN (ours): Bowing my head to Vishnu, the lord and ruler of the three worlds, I shall set out a collection of the principles of statecraft drawn from many treatises.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n6, read on the page by the main session, knowing our text): agrees apart from spelling.
 
 **Do not use in groups:** religion-specific.
 
@@ -20,7 +20,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The best of men who studies this by the rules of the science learns what should be done and what should not, and what is good and what is bad, as taught in the renowned teachings on duty.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n6, read on the page by the main session, knowing our text): agrees apart from spelling.
 
 ## 1.3
 तदहं सम्प्रवक्ष्यामि लोकानां हितकाम्यया ।  
@@ -29,7 +29,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Wishing for the good of the people, I shall therefore set it out in full; merely by understanding it a person comes to grasp everything.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n6, read on the page by the main session, knowing our text): it reads यस्य विज्ञानमात्रेण for our येन विज्ञातमात्रेण; ours kept.
 
 ## 1.4
 मूर्खशिष्योपदेशेन दुष्टस्त्रीभरणेन च ।  
@@ -38,7 +38,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Even a learned man comes to grief by teaching a foolish pupil, by supporting a wicked woman, and by keeping company with the miserable.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n7, one reading): agrees apart from spelling.
 
 ## 1.5
 दुष्टा भार्या शठं मित्रं भृत्यश्चोत्तरदायकः ।  
@@ -47,7 +47,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A wicked wife, a deceitful friend, a servant who talks back, and living in a house with a snake in it: these are death itself, beyond doubt.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n7, one reading): agrees apart from spelling.
 
 **Do not use in groups:** misogyny.
 
@@ -58,7 +58,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Save money for times of trouble; protect your wife even at the cost of money; and always protect yourself, even at the cost of both wife and money.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n7, one reading): agrees apart from spelling.
 
 **Do not use in groups:** misogyny.
 
@@ -78,7 +78,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Do not make your home in a country where you get no respect, no livelihood, no kinsfolk, and no way to gain learning.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n8, one reading): it reads बान्धवः for our बान्धवाः; ours kept.
 
 ## 1.9
 धनिकः श्रोत्रियो राजा नदी वैद्यस्तु पञ्चमः ।  
@@ -87,7 +87,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Do not stay even one day where these five are absent: a man of wealth, a brahmin learned in the Vedas, a king, a river, and fifth, a physician.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n8, one reading): it reads पंच त्रयन (a slip of the type) for our पञ्च यत्र न; ours kept.
 
 ## 1.10
 लोकयात्रा भयं लज्जा दाक्षिण्यं त्यागशीलता ।  
@@ -105,7 +105,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Servants are known when sent on an errand, relatives when misfortune strikes, a friend in times of adversity, and a wife when wealth is lost.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. 1905 print read again 2026-12-29 (leaf n8, one reading): it reads चापत्तिकाले तु for our चापत्तिकालेषु; ours kept.
 
 ## 1.12
 आतुरे व्यसने प्राप्ते दुर्भिक्षे शत्रुसङ्कटे ।  
@@ -123,7 +123,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 EN (ours): One who abandons what is certain to chase what is uncertain loses the certain, and the uncertain is as good as lost already.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n9, one reading): it reads परिसेवते for our परिषेवते; ours kept.
 
 ## 1.14
 वरयेत्कुलजां प्राज्ञो विरूपामपि कन्यकाम् ।  
@@ -132,7 +132,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A wise man should marry a girl of good family even if she is plain, and should not marry a beautiful girl from a low family; marriage belongs between families of equal standing.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n9, one reading): agrees apart from spelling.
 
 **Do not use in groups:** caste.
 
@@ -143,7 +143,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Never place trust in rivers, in men who carry weapons, in beasts with claws or horns, in women, or in royal families.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n10, one reading): it reads नखिनां च नदीनां च शृंगिणां शस्त्रपाणिनाम् for our नदीनां शस्त्रपाणीनां नखीनां शृङ्गिणां तथा; ours kept.
 
 **Do not use in groups:** misogyny.
 
@@ -165,6 +165,6 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Women are said to have twice a man's appetite, four times his shyness, six times his boldness, and eight times his desire.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n10, one reading): agrees apart from spelling.
 
 **Do not use in groups:** misogyny, sexual content.

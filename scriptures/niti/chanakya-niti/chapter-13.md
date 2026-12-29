@@ -9,7 +9,7 @@
 EN (ours): A man should live even a single moment by pure deeds rather than live a whole aeon by wicked conduct that sets him against both this world and the next.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n77, one reading): agrees apart from spelling.
 
 ## 13.2
 गते शोको न कर्तव्यो भविष्यं नैव चिन्तयेत् ।  
@@ -27,7 +27,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. 
 EN (ours): The gods, good people and a father are pleased by one's true nature; relatives by being offered a bath and drink; the learned by a gift of good words.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n77, one reading): agrees apart from spelling.
 
 ## 13.4
 अहो बत विचित्राणि चरितानि महात्मनाम् ।  
@@ -36,7 +36,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): How strange are the ways of great souls: they count wealth as no more than a straw, yet they bow down under its weight.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n78, one reading): agrees apart from spelling.
 
 ## 13.5
 यस्य स्नेहो भयं तस्य स्नेहो दुःखस्य भाजनम् ।  
@@ -45,7 +45,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Whoever has attachment has fear; attachment is the vessel of sorrow, and all sorrows are rooted in it, so give it up and live in happiness.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n78, one reading): it reads तत्तं for our तानि; ours kept.
 
 ## 13.6
 अनागतविधाता च प्रत्युत्पन्नमतिस्तथा ।  
@@ -54,7 +54,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The one who provides for what has not yet come and the one who thinks quickly when trouble arrives both prosper in happiness, while the one who says "whatever will be, will be" perishes.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n78, one reading): agrees apart from spelling.
 
 ## 13.7
 अनागतविधाता च प्रत्युत्पन्नमतिस्तथा ।  
@@ -63,7 +63,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The one who provides for what has not yet come and the one who thinks quickly when trouble arrives both prosper in happiness, while the one who says "whatever will be, will be" perishes (repeats 13.6 in the source).
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Note: repeats 13.6.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n78, one reading): agrees apart from spelling. Note: repeats 13.6.
 
 ## 13.8
 राज्ञि धर्मिणि धर्मिष्ठाः पापे पापाः समे समाः ।  
@@ -81,7 +81,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 EN (ours): I regard a living person without dharma as dead; one joined to dharma lives long even after death, without doubt.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n79, one reading): agrees apart from spelling.
 
 ## 13.10
 धर्मार्थकाममोक्षाणां यस्यैकोऽपि न विद्यते ।  
@@ -90,7 +90,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): For one who has not even one of the four aims, dharma, wealth, pleasure and liberation, birth is as useless as the teats on a goat's neck.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n79, one reading): it reads यस्य कोऽपि for our यस्यैकोऽपि; ours kept.
 
 ## 13.11
 दह्यमानाः सुतीव्रेण नीचाः परयशोऽग्निना ।  
@@ -99,7 +99,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Low people, scorched by the fierce fire of another's fame and unable to reach that height themselves, resort to slandering him.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n79, one reading): agrees apart from spelling.
 
 ## 13.12
 बन्धाय विषयासङ्गो मुक्त्यै निर्विषयं मनः ।  
@@ -108,16 +108,16 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Attachment to sense objects leads to bondage and a mind free of them leads to liberation; for human beings the mind alone is the cause of both bondage and liberation.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n80, one reading): it reads मुक्तौर् (a slip for मुक्तौ) for our मुक्त्यै; ours kept.
 
 ## 13.13
-देहाभिमाने गलितं ज्ञानेन परमात्मनि ।  
+देहाभिमाने गलिते ज्ञानेन परमात्मनि ।  
 यत्र यत्र मनो याति तत्र तत्र समाधयः ॥13.13॥  
 
 EN (ours): When pride in the body has dissolved through knowledge of the Supreme Self, wherever the mind goes, there it finds samadhi.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n80, two readings, the second by the main session). Corrected 2026-12-29: गलितं → गलिते (the 1905 print and the Lahore 1888 print agree; grammar, with देहाभिमाने). It also reads परमात्मनः for our परमात्मनि; ours kept.
 
 ## 13.14
 ईप्सितं मनसः सर्वं कस्य संपद्यते सुखम् ।  
@@ -126,7 +126,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Who ever obtains every happiness the mind desires? Everything depends on fate, so one should take refuge in contentment.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n80, one reading): agrees apart from spelling.
 
 ## 13.15
 यथा धेनुसहस्रेषु वत्सो गच्छति मातरम् ।  
@@ -135,7 +135,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): As a calf finds its own mother among a thousand cows, so the deed a person has done follows its doer.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n80, one reading): agrees apart from spelling.
 
 ## 13.16
 अनवस्थितकार्यस्य न जने न वने सुखम् ।  
@@ -144,7 +144,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A man whose affairs are unsettled finds no happiness among people or in the forest: people burn him by their company, and the forest by its lack of company.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n81, one reading): agrees apart from spelling.
 
 ## 13.17
 यथा खात्वा खनित्रेण भूतले वारि विन्दति ।  
@@ -157,12 +157,12 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 
 ## 13.18
 कर्मायत्तं फलं पुंसां बुद्धिः कर्मानुसारिणी ।  
-तथापि सुधियश्चार्या सुविचार्यैव कुर्वते ॥13.18॥  
+तथापि सुधियश्चार्याः सुविचार्यैव कुर्वते ॥13.18॥  
 
 EN (ours): A person's results depend on his deeds and his intellect follows his deeds; even so, the wise and noble act only after careful thought.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n81, two readings, the second by the main session). Corrected 2026-12-29: सुधियश्चार्या सु → सुधियश्चार्याः सु (the 1905 print and the Lahore 1888 print agree; the visarga was missing).
 
 ## 13.19
 सन्तोषस्त्रिषु कर्तव्यः स्वदारे भोजने धने ।  
@@ -180,7 +180,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Whoever fails to honor the guru who taught him even one syllable passes through a hundred births as a dog and is then born among chandalas.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n82, one reading): it reads भुक्त्वा for our गत्वा; ours kept.
 
 **Do not use in groups:** caste.
 
@@ -191,4 +191,4 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): At the end of an age Mount Meru may move, and at the end of a kalpa the seven oceans may shift, yet the good never waver from what they have undertaken.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n82, one reading): it reads प्रतिपन्नार्थान (one न) for our प्रतिपन्नार्थान्न; ours kept.

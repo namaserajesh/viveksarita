@@ -9,7 +9,7 @@
 EN (ours): By listening one learns righteousness, by listening one gives up evil thinking, by listening one gains knowledge, and by listening one may attain liberation.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n33, one reading): agrees apart from spelling.
 
 ## 6.2
 पक्षिणां काकश्चाण्डालः पशूनां चैव कुक्कुरः ।  
@@ -40,7 +40,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): A king who travels is honored, a brahmin who travels is honored, a yogi who travels is honored, and a woman who wanders is ruined.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n34, one reading): agrees apart from spelling (printed भ्रमन्सपूज्यते without the dot).
 
 **Do not use in groups:** misogyny.
 
@@ -51,7 +51,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): He who has money has friends, he who has money has relatives; he who has money counts as a man in the world, and he who has money is called learned.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n34, one reading): it reads यस्यार्थः for our यस्यार्थाः; ours kept.
 
 **Do not use in groups:** money-worship or cynicism.
 
@@ -62,7 +62,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): As destiny will have it, so the mind turns, so one's efforts go, and such are the helpers who appear.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n34, one reading): agrees apart from spelling.
 
 ## 6.7
 कालः पचति भूतानि कालः संहरते प्रजाः ।  
@@ -71,7 +71,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Time ripens all beings, time destroys all creatures, time stays awake while others sleep; time cannot be escaped.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n35, one reading): agrees apart from spelling.
 
 ## 6.8
 न पश्यति च जन्मान्धः कामान्धो नैव पश्यति ।  
@@ -80,7 +80,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The man born blind does not see, the one blinded by lust does not see, those drunk with pride do not see, and one bent on gain sees no fault.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n35, one reading): it reads पश्यंति च जन्मान्धाः for our पश्यति च जन्मान्धः; ours kept.
 
 ## 6.9
 स्वयं कर्म करोत्यात्मा स्वयं तत्फलमश्नुते ।  
@@ -89,7 +89,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The self does its own deeds, reaps their fruit itself, wanders through worldly existence by itself, and frees itself from it by itself.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n35, one reading): agrees apart from spelling.
 
 ## 6.10
 राजा राष्ट्रकृतं पापं राज्ञः पापं पुरोहितः ।  
@@ -98,7 +98,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The king bears the sin committed by his kingdom, the royal priest bears the king's sin, a husband bears the sin committed by his wife, and a teacher bears the sin of his pupil.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n36, one reading): agrees apart from spelling.
 
 ## 6.11
 ऋणकर्ता पिता शत्रुर्माता च व्यभिचारिणी ।  
@@ -107,7 +107,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A father who runs up debts is an enemy, and so are an unfaithful mother, a beautiful wife, and an unlearned son.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n36, one reading): agrees apart from spelling.
 
 **Do not use in groups:** misogyny.
 
@@ -118,7 +118,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Win over the greedy with money, the proud with folded hands, the fool by humoring him, and the wise with the plain truth.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n36, one reading): it reads छंदानुवृत्त्या for our छन्दोऽनुवृत्त्या; ours kept.
 
 **Do not use in groups:** money-worship or cynicism.
 
@@ -126,23 +126,23 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 वरं न राज्यं न कुराजराज्यं  
 वरं न मित्रं न कुमित्रमित्रम् ।  
 वरं न शिष्यो न कुशिष्यशिष्यो  
-वरं न दारा न कुदारदारः ॥6.13॥  
+वरं न दारा न कुदारदाराः ॥6.13॥  
 
 EN (ours): Better no kingdom than a bad king's kingdom, better no friend than a bad friend, better no pupil than a bad pupil, and better no wife than a bad wife.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n36, two readings, the second by the main session). Corrected 2026-12-29: कुदारदारः → कुदारदाराः (the 1905 print and the Lahore 1888 print agree; the plural the line needs; both print दारा without the visarga).
 
 ## 6.14
 कुराजराज्येन कुतः प्रजासुखं  
 कुमित्रमित्रेण कुतोऽभिनिर्वृतिः ।  
 कुदारदारैश्च कुतो गृहे रतिः  
-कुशिष्यशिष्यमध्यापयतः कुतो यशः ॥6.14॥  
+कुशिष्यमध्यापयतः कुतो यशः ॥6.14॥  
 
 EN (ours): How can subjects be happy in a bad king's kingdom, how can one find peace with a bad friend, how can there be joy at home with a bad wife, and how can one win fame teaching a bad pupil?
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n37, two readings, the second by the main session). Corrected 2026-12-29: कुशिष्यशिष्यमध्यापयतः → कुशिष्यमध्यापयतः (the 1905 print and the Lahore 1888 print agree; a word was doubled and the line ran two syllables long). It also reads कुतो निवृत्तिः for our कुतोऽभिनिर्वृतिः; ours kept.
 
 ## 6.15
 सिंहादेकं बकादेकं शिक्षेच्चत्वारि कुक्कुटात् ।  
@@ -151,7 +151,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Learn one thing from the lion, one from the heron, four from the rooster, five from the crow, six from the dog, and three from the donkey.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n37, one reading): agrees apart from spelling.
 
 ## 6.16
 प्रभूतं कार्यमल्पं वा यन्नरः कर्तुमिच्छति ।  
@@ -160,7 +160,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Whatever task a man wishes to do, great or small, he should do with all his effort; that is the one thing to learn from the lion.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n37, one reading): agrees apart from spelling.
 
 ## 6.17
 इन्द्रियाणि च संयम्य बकवत्पण्डितो नरः ।  
@@ -178,7 +178,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. 
 EN (ours): Rising early, readiness to fight, sharing with kin, and taking food by one's own effort: learn these four from the rooster.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n38, one reading): it reads भोगं for our भुक्तं; ours kept.
 
 ## 6.19
 गूढमैथुनचारित्वं काले काले च संग्रहम् ।  
@@ -187,18 +187,18 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Mating in secret, storing up from time to time, vigilance, and distrust: learn these five from the crow.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n38, one reading): it reads गूढं च मैथुनं धार्ष्ट्यं for our गूढमैथुनचारित्वं; काले चालयसंग्रहम् for our काले काले च सङ्ग्रहम्; अप्रमादम् for our अप्रमत्तम्; ours kept.
 
 **Do not use in groups:** sexual content.
 
 ## 6.20
-बह्वाशी स्वल्पसन्तुष्टः सनिद्रो लघुचेतनः ।  
+बह्वाशी स्वल्पसन्तुष्टः सुनिद्रो लघुचेतनः ।  
 स्वामिभक्तश्च शूरश्च षडेते श्वानतो गुणाः ॥6.20॥  
 
 EN (ours): Eating much yet content with little, sleeping deeply yet waking easily, loyalty to the master, and courage: these six are the virtues of the dog.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n38, two readings, the second by the main session). Corrected 2026-12-29: सनिद्रो → सुनिद्रो (the 1905 print and the Lahore 1888 print agree; sleeping well, as our meaning has it).
 
 ## 6.21
 सुश्रान्तोऽपि वहेद्भारं शीतोष्णं न च पश्यति ।  
@@ -207,7 +207,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Carry the load though tired, ignore cold and heat, and always graze contentedly: learn these three from the donkey.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n39, one reading): it reads शीतोष्णे न for our शीतोष्णं न; ours kept.
 
 ## 6.22
 य एतान्विंशतिगुणानाचरिष्यति मानवः ।  
@@ -216,4 +216,4 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The man who practices these twenty qualities will be invincible in every situation.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n39, one reading): agrees apart from spelling.

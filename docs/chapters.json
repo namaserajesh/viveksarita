@@ -6783,53 +6783,66 @@
   "title": "Chanakya Niti, chapter 1: प्रथमोऽध्यायः",
   "verses": {
    "101": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. 1905 print read again 2026-12-29 (leaf n8, one reading): it reads चापत्तिकाले तु for our चापत्तिकालेषु; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n8/mode/1up"
    },
    "110": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
    },
    "119": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n9, one reading): it reads परिसेवते for our परिषेवते; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n9/mode/1up"
    },
    "128": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n9, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n9/mode/1up"
    },
    "139": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n10, one reading): it reads नखिनां च नदीनां च शृंगिणां शस्त्रपाणिनाम् for our नदीनां शस्त्रपाणीनां नखीनां शृङ्गिणां तथा; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n10/mode/1up"
    },
    "150": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked. Corrected: अमित्रादपि सद्वृत्तं बालादपि सुभाषितम् → नीचादप्युत्तमां विद्यां स्त्रीरत्नं दुष्कुलादपि (1905 Khemraj print and second Wikisource copy both read this second line)."
    },
    "16": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n6, read on the page by the main session, knowing our text): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n6/mode/1up"
    },
    "161": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n10, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n10/mode/1up"
    },
    "25": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n6, read on the page by the main session, knowing our text): it reads यस्य विज्ञानमात्रेण for our येन विज्ञातमात्रेण; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n6/mode/1up"
    },
    "34": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n7, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n7/mode/1up"
    },
    "43": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n7, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n7/mode/1up"
    },
    "5": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n6, read on the page by the main session, knowing our text): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n6/mode/1up"
    },
    "54": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n7, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n7/mode/1up"
    },
    "65": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 4, leaf n7; two independent reads agree): it reads रक्षेच्छ्रीमतश्च किमापदः, कदाचिच्चलिता and संचितापि (feminine, with लक्ष्मीः); variant संचितापि recorded, संचितोऽपि kept with the second copy. Corrected 2026-11-22: रक्षेच्श्रीमतां कुत आपदः → रक्षेच्छ्रीमतश्च किमापदः, चलते → चलिता (1905 print; the second copy reads रक्षेच्छ्रीमतश्च किमापदः and चलेता).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n7/mode/1up"
    },
    "74": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n8, one reading): it reads बान्धवः for our बान्धवाः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n8/mode/1up"
    },
    "83": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n8, one reading): it reads पंच त्रयन (a slip of the type) for our पञ्च यत्र न; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n8/mode/1up"
    },
    "92": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 5, leaf n8; two independent reads agree with this text). Corrected 2026-11-22: संस्थितिम् → संगतिम् (1905 print, whose commentary reads वहांके लोगोंके साथ संगति न करनी चाहिये; the second copy reads सङ्गतिम्).",
@@ -6862,53 +6875,66 @@
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n14/mode/1up"
    },
    "141": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n14, one reading): it reads नश्यंत्यसंशयम् for our नश्यन्त्यसंशयः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n14/mode/1up"
    },
    "152": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n15, one reading): it reads च कनिष्ठिका for our पारिचर्यकम्; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n15/mode/1up"
    },
    "16": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n11, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n11/mode/1up"
    },
    "163": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n15, one reading): it reads भुक्ता अभ्यागता गृहम् for our भुक्त्वा चाभ्यागतो गृहम्; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n15/mode/1up"
    },
    "174": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n15, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n15/mode/1up"
    },
    "185": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n15, one reading): it reads दुष्टदृष्टि for our दुरादृष्टि; पुंसां स तु for our पुम्भिर्नरः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n15/mode/1up"
    },
    "196": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 13, leaf n16; two independent reads agree with this text, spelled प्रीती before राज्ञि). Corrected 2026-11-22: दिव्या स्त्री → स्त्री दिव्या (word order of the 1905 print and the second copy).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n16/mode/1up"
    },
    "27": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n11, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n11/mode/1up"
    },
    "36": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n11, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n11/mode/1up"
    },
    "45": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
    },
    "5": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n10, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n10/mode/1up"
    },
    "56": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
    },
    "65": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. 1905 print read again 2026-12-29 (leaf n12, one reading): it reads कार्यं for our कार्ये; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n12/mode/1up"
    },
    "74": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n12, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n12/mode/1up"
    },
    "83": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n13, one reading): it reads शैले शैले न for our शैले शैले च; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n13/mode/1up"
    },
    "92": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n13, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n13/mode/1up"
    }
   }
  },
@@ -6921,64 +6947,79 @@
   "title": "Chanakya Niti, chapter 3: तृतीयोऽध्यायः",
   "verses": {
    "103": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. 1905 print read again 2026-12-29 (leaf n19, one reading): it reads मौने च for our मौनेन; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n19/mode/1up"
    },
    "112": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked. Corrected 2026-11-15: व सीता → वै सीता, हत्य्सर्वत्र → ह्यति सर्वत्र (1905 print; flagged by a syllable count)."
    },
    "123": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n19, one reading): it reads कोऽप्रियः for our कः परः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n19/mode/1up"
    },
    "132": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 16, leaf n19; two independent reads agree with this text).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n19/mode/1up"
    },
    "14": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n16, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n16/mode/1up"
    },
    "141": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n20, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n20/mode/1up"
    },
    "150": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n20, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n20/mode/1up"
    },
    "159": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n20, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n20/mode/1up"
    },
    "168": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n20, one reading): it reads मित्रत्वमाचरेत् for our मित्रवदाचरेत्; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n20/mode/1up"
    },
    "179": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n21, one reading): it reads यः पलायति जीवति for our यः पलायेत्स जीवति; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n21/mode/1up"
    },
    "188": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 18, leaf n21; two independent reads agree): it reads यस्य कोपि (no ऐ sign, no avagraha) and जन्म फलं हि मर्त्येषु in the second line, variants recorded; the base wording of those words is kept with the second copy. Corrected 2026-11-22: धर्मार्थकाममोक्षाणां → धर्मार्थकाममोक्षेषु (1905 print and second copy agree).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n21/mode/1up"
    },
    "199": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n21, one reading): it reads दांपत्यकलहो for our दाम्पत्ये कलहो; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n21/mode/1up"
    },
    "23": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n16, one reading): it reads सत्कुले for our सुकुले; इष्टं धर्मेण योजयेत् for our मित्रं धर्मे नियोजयेत्; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n16/mode/1up"
    },
    "34": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. 1905 print read again 2026-12-29 (leaf n17, one reading): it reads दशति for our दंशति; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n17/mode/1up"
    },
    "45": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 14, leaf n17; two independent reads agree with this text). Corrected 2026-11-22: एतदर्थे → एतदर्थं, न ते गच्छन्ति विक्रियाम् → न त्यजन्ति च ते नृपम् (1905 print, whose commentary reads राजाको नहीं छोडते; the second copy agrees, with typos).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n17/mode/1up"
    },
    "5": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n16, one reading): it reads केन पीडिताः for our को न पीडितः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n16/mode/1up"
    },
    "54": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n17, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n17/mode/1up"
    },
    "63": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected: मूर्खस्तु प्रहर्तव्यः → मूर्खस्तु परिहर्तव्यः (1905 Khemraj print and second Wikisource copy both read परिहर्तव्यः)."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected: मूर्खस्तु प्रहर्तव्यः → मूर्खस्तु परिहर्तव्यः (1905 Khemraj print and second Wikisource copy both read परिहर्तव्यः). 1905 print read again 2026-12-29 (leaf n18, two readings, the second by the main session). Corrected 2026-12-29: भिद्यते → भिनत्ति (the 1905 print and the Lahore 1888 print agree; the fool pierces; भिद्यते says he is pierced). It also reads कंटको for our कण्टकं; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n18/mode/1up"
    },
    "72": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n18, one reading): it reads निर्गंधा इव किंशुकाः for our निर्गन्धाः किंशुका यथा; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n18/mode/1up"
    },
    "81": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 15, leaf n18; two independent reads agree with this text).",
@@ -6998,63 +7039,80 @@
   "title": "Chanakya Niti, chapter 4: चतुर्थोऽध्यायः",
   "verses": {
    "108": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n25, one reading): it reads रणम् for our रणः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n25/mode/1up"
    },
    "117": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n25, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n25/mode/1up"
    },
    "128": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n25, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n25/mode/1up"
    },
    "139": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n25, one reading): agrees apart from spelling (द्ररिद्रस्य printed for दरिद्रस्य).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n25/mode/1up"
    },
    "14": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n22, one reading): it reads पुत्रा मित्राणि for our पुत्रमित्राणि; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n22/mode/1up"
    },
    "150": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n26, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n26/mode/1up"
    },
    "161": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 23, leaf n26; two independent reads agree with this text). Corrected 2026-11-22: the base page read अध्वा जरा देहवतां पर्वतानां जलं जरा । असंभोगो जरा स्त्रीणां वाक्शल्यं मनसो जरा; the 1905 print and the second copy agree on मनुष्याणां वाजिनां बन्धनं जरा । अमैथुनं जरा स्त्रीणां वस्त्राणामातपो जरा (the second copy आतपं).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n26/mode/1up"
    },
    "172": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. 1905 print read again 2026-12-29 (leaf n26, one reading): it reads कस्याहं for our कश्चाहं; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n26/mode/1up"
    },
    "181": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n27, one reading): it reads समदर्शिनाम् for our समदर्शिनः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n27/mode/1up"
    },
    "23": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n22, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n22/mode/1up"
    },
    "32": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n22, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n22/mode/1up"
    },
    "41": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n23, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n23/mode/1up"
    },
    "5": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n22, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n22/mode/1up"
    },
    "50": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 20, leaf n23; two independent reads agree with this text). Corrected 2026-11-22: निर्गुणेन शतेन किम् → निर्गुणैश्च शतैर्वरः (1905 print and second copy agree).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n23/mode/1up"
    },
    "59": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n23, one reading): it reads मृतस्तु for our मृतः स; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n23/mode/1up"
    },
    "68": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n23, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n23/mode/1up"
    },
    "81": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n24, one reading): it reads गुर्विणी for our गर्भिणी; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n24/mode/1up"
    },
    "90": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n24, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n24/mode/1up"
    },
    "99": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n24, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n24/mode/1up"
    }
   }
  },
@@ -7067,68 +7125,86 @@
   "title": "Chanakya Niti, chapter 5: पञ्चमोऽध्यायः",
   "verses": {
    "105": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n30, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n30/mode/1up"
    },
    "114": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
    },
    "123": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n30, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n30/mode/1up"
    },
    "132": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n30, one reading): it reads स्वर्गं for our स्वर्गस्; जिताक्षस्य (one who has mastered the senses) for our जिताशस्य; निस्पृहस्य for our निःस्पृहस्य; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n30/mode/1up"
    },
    "143": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n31, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n31/mode/1up"
    },
    "152": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 28, leaf n31; two independent reads agree with this text). Corrected 2026-11-22: तृप्तस्य → तृप्तेषु, समर्थस्य → धनाढ्येषु (1905 print and second copy agree).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n31/mode/1up"
    },
    "16": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n27, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n27/mode/1up"
    },
    "161": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n31, one reading): it reads चान्नसमं (like food) for our धान्यसमं; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n31/mode/1up"
    },
    "170": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n32, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n32/mode/1up"
    },
    "179": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
    },
    "188": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n32, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n32/mode/1up"
    },
    "197": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n32, one reading): agrees apart from spelling (spelled सृगालस्तु).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n32/mode/1up"
    },
    "208": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n33, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n33/mode/1up"
    },
    "217": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n33, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n33/mode/1up"
    },
    "27": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n28, one reading): it reads दृष्ट्वा for our वीक्ष्य; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n28/mode/1up"
    },
    "38": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n28, one reading): it reads शीलैर्यथा बदरिकंटकाः for our शीले यथा बदरकण्टकाः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n28/mode/1up"
    },
    "47": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n28, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n28/mode/1up"
    },
    "5": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n27, one reading): agrees, with the two lines in the other order.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n27/mode/1up"
    },
    "56": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n28, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n28/mode/1up"
    },
    "67": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n29, one reading): it reads आलस्योपहता for our आलस्योपगता; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n29/mode/1up"
    },
    "76": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n29, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n29/mode/1up"
    },
    "85": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
@@ -7148,72 +7224,91 @@
   "title": "Chanakya Niti, chapter 6: षष्ठोऽध्यायः",
   "verses": {
    "103": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n36, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n36/mode/1up"
    },
    "114": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n36, one reading): it reads छंदानुवृत्त्या for our छन्दोऽनुवृत्त्या; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n36/mode/1up"
    },
    "125": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n36, two readings, the second by the main session). Corrected 2026-12-29: कुदारदारः → कुदारदाराः (the 1905 print and the Lahore 1888 print agree; the plural the line needs; both print दारा without the visarga).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n36/mode/1up"
    },
    "136": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n37, two readings, the second by the main session). Corrected 2026-12-29: कुशिष्यशिष्यमध्यापयतः → कुशिष्यमध्यापयतः (the 1905 print and the Lahore 1888 print agree; a word was doubled and the line ran two syllables long). It also reads कुतो निवृत्तिः for our कुतोऽभिनिर्वृतिः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n37/mode/1up"
    },
    "14": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 30, leaf n33; two independent reads agree): it reads काकः पक्षिषु चांडालः पशूनां चैव कुक्कुरः । पापो मुनीनां चांडालः सर्वेषां चैव निंदकः, a third wording (and the base पक्षिणः looks like a slip for the second copy's पक्षिणां); the sense is the same in all three. Settled 2026-11-29 by the Lahore 1888 print (archive.org `zJGf_chanakya-niti-sastram-1888-lahore-gurukul-kangri-collection`, p. 12, leaf n21; two independent reads agree, 2026-11-29): पक्षिणां काकश्चाण्डालः पशूनाञ्चैव कुक्कुरः । मुनीनां पापश्चाण्डालः सर्वचाण्डालो निंदकः, the base wording but for पक्षिणां, चाण्डालः and the split last quarter. Corrected 2026-11-29: पक्षिणः → पक्षिणां and चण्डालः → चाण्डालः twice (Lahore print and second copy agree); सर्वचाण्डालनिन्दकः kept with the second copy, the Lahore print's सर्वचाण्डालो निंदकः recorded; the 1905 wording recorded as another recension.",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n33/mode/1up"
    },
    "147": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n37, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n37/mode/1up"
    },
    "156": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n37, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n37/mode/1up"
    },
    "165": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected: रागद्वेषविवर्जितः । / समदुःखसुखः शान्तः तत्त्वज्ञः साधुरुच्यते → बकवत्पण्डितो नरः । / देशकालबलं ज्ञात्वा सर्वकार्याणि साधयेत् (1905 Khemraj print and second Wikisource copy both give the heron verse that 6.15 announces; the base page had another line)."
    },
    "174": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n38, one reading): it reads भोगं for our भुक्तं; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n38/mode/1up"
    },
    "183": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n38, one reading): it reads गूढं च मैथुनं धार्ष्ट्यं for our गूढमैथुनचारित्वं; काले चालयसंग्रहम् for our काले काले च सङ्ग्रहम्; अप्रमादम् for our अप्रमत्तम्; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n38/mode/1up"
    },
    "194": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n38, two readings, the second by the main session). Corrected 2026-12-29: सनिद्रो → सुनिद्रो (the 1905 print and the Lahore 1888 print agree; sleeping well, as our meaning has it).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n38/mode/1up"
    },
    "203": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n39, one reading): it reads शीतोष्णे न for our शीतोष्णं न; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n39/mode/1up"
    },
    "212": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n39, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n39/mode/1up"
    },
    "25": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 31, leaf n34; two independent reads agree with this text, spelled शुध्यते). Corrected 2026-11-22: कास्यं → कांस्यं (bronze; 1905 print and second copy agree).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n34/mode/1up"
    },
    "36": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n34, one reading): agrees apart from spelling (printed भ्रमन्सपूज्यते without the dot).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n34/mode/1up"
    },
    "47": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n34, one reading): it reads यस्यार्थः for our यस्यार्थाः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n34/mode/1up"
    },
    "5": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n33, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n33/mode/1up"
    },
    "58": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n34, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n34/mode/1up"
    },
    "67": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n35, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n35/mode/1up"
    },
    "76": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n35, one reading): it reads पश्यंति च जन्मान्धाः for our पश्यति च जन्मान्धः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n35/mode/1up"
    },
    "85": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n35, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n35/mode/1up"
    },
    "94": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n36, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n36/mode/1up"
    }
   }
  },
@@ -7226,43 +7321,56 @@
   "title": "Chanakya Niti, chapter 7: सप्तमोऽध्यायः",
   "verses": {
    "108": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n42, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n42/mode/1up"
    },
    "117": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n42, one reading): it reads पुनराश्रयन्तः for our पुनराश्रयन्ते; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n42/mode/1up"
    },
    "128": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n43, one reading): it reads परिस्रव for our परीवाह; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n43/mode/1up"
    },
    "137": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n43, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n43/mode/1up"
    },
    "14": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n40, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n40/mode/1up"
    },
    "148": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Corrected: ब्राहणतर्पणं → ब्राह्मणतर्पणं (typo; second Wikisource copy reads ब्राह्मण)."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n43, one reading): agrees apart from spelling. Corrected: ब्राहणतर्पणं → ब्राह्मणतर्पणं (typo; second Wikisource copy reads ब्राह्मण).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n43/mode/1up"
    },
    "161": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n44, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n44/mode/1up"
    },
    "174": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n44, one reading): it reads करिकपोल for our करिकपाल; लभ्यते for our प्राप्यते; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n44/mode/1up"
    },
    "185": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n44, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n44/mode/1up"
    },
    "194": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n45, one reading): agrees apart from spelling (printed सौचमिन्द्रियनिग्रहः).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n45/mode/1up"
    },
    "203": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n45, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n45/mode/1up"
    },
    "23": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n40, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n40/mode/1up"
    },
    "32": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n40, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n40/mode/1up"
    },
    "41": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 37, leaf n40; two independent reads agree with this text).",
@@ -7276,14 +7384,16 @@
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n41/mode/1up"
    },
    "59": {
-    "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked (agrees with this reading)."
+    "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: read 2026-12-29 (leaf n41, one reading): it reads हस्तिनं तु सहस्रेण for our हस्ती हस्तसहस्रेण; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n41/mode/1up"
    },
    "70": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 38, leaf n41; two independent reads agree): it reads हस्ती ह्यंकुशमात्रेण (हि filling the hiatus), variant recorded; अङ्कुश without हि kept with the second copy. Corrected 2026-11-22: लगुडहस्तेन → लकुटहस्तेन (the same word, a club; the 1905 print and the second copy spell it लकुट).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n41/mode/1up"
    },
    "81": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n41, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n41/mode/1up"
    },
    "90": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked (reads प्रतिलोमेन दुर्बलम्; unresolved variant, do not quote)."
@@ -7303,32 +7413,40 @@
   "title": "Chanakya Niti, chapter 8: अष्टमोऽध्यायः",
   "verses": {
    "103": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n48, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n48/mode/1up"
    },
    "114": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 45, leaf n48; two independent reads agree with this text; the print numbers it 8.11 and sets it before न देवो विद्यते काष्ठे, our 8.11). Corrected 2026-11-22: विष्णुप्रसादतः → विष्णोः प्रसादतः (1905 print and second copy agree).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n48/mode/1up"
    },
    "125": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Note: repeats 8.12 (counted once in other witnesses)."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n48, one reading): agrees apart from spelling. Note: repeats 8.12 (counted once in other witnesses).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n48/mode/1up"
    },
    "136": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked (numbered 8.13 there)."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked (numbered 8.13 there). 1905 print read again 2026-12-29 (leaf n49, two readings, the second by the main session). Corrected 2026-12-29: तृष्णाया परा → तृष्णायाः परो (the 1905 print and the Lahore 1888 print agree; grammar). It also reads दयासमः for our दयापरः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n49/mode/1up"
    },
    "14": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n45, one reading): it reads इक्षूनपः for our इक्षुरापः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n45/mode/1up"
    },
    "145": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n49, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n49/mode/1up"
    },
    "154": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n49, one reading): it reads अभोगेन for our ह्यभोगेन; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n49/mode/1up"
    },
    "163": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Corrected: सन्तोषो ब्राहमणः → सन्तोषी ब्राह्मणः (typo; second Wikisource copy reads संतोषी ब्राह्मणः)."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n50, one reading): it reads संतुष्टो for our सन्तोषी; ours kept. Corrected: सन्तोषो ब्राहमणः → सन्तोषी ब्राह्मणः (typo; second Wikisource copy reads संतोषी ब्राह्मणः).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n50/mode/1up"
    },
    "172": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n50, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n50/mode/1up"
    },
    "181": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 47, leaf n50; two independent reads agree with this text). Corrected 2026-11-22: स पूज्यते → सुपूज्यते (1905 print and second copy agree).",
@@ -7339,43 +7457,51 @@
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n50/mode/1up"
    },
    "199": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n51, one reading): it reads निर्गंधा इव किंशुकाः for our निर्गन्धाः किंशुका यथा; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n51/mode/1up"
    },
    "208": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 48, leaf n51; two independent reads agree with this text). Corrected 2026-11-22: मांसभक्ष्यैः → मांसभक्षैः, र्मुखैश्चाक्षरवर्जितैः → र्मूर्खैश्चाक्षरवर्जितैः, भाराक्रान्ता हि → भाराक्रान्तास्ति (1905 print and second copy agree).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n51/mode/1up"
    },
    "219": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n51, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n51/mode/1up"
    },
    "23": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected 2026-11-15: भक्षयते → भक्ष्यते in line 2 (1905 print; flagged by a syllable count)."
    },
    "32": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n46, one reading): it reads धनमुखे (its commentary reads a cloud, as ours) for our घनमुखे; जीवन् for our जीवान्; पश्यति देव for our पश्य तदेव; गच्छेत्तम् for our गच्छन्तम्; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n46/mode/1up"
    },
    "43": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n46, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n46/mode/1up"
    },
    "5": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n45, one reading): it reads धनं मानं for our धनमानौ; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n45/mode/1up"
    },
    "54": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n47, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n47/mode/1up"
    },
    "65": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked 2026-11-22 (p. 44, leaf n47; two independent reads agree with this text). Corrected 2026-11-22: विषापहम् → विषप्रदम् (1905 print, whose commentary reads भोजनके अन्तमें विषका फल देता है; the second copy agrees).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n47/mode/1up"
    },
    "74": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Corrected: निर्णायकं → निर्नायकं (typo; second Wikisource copy reads निर्नायकं)."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n47, one reading): agrees apart from spelling. Corrected: निर्णायकं → निर्नायकं (typo; second Wikisource copy reads निर्नायकं).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n47/mode/1up"
    },
    "85": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 44, leaf n47; two independent reads agree with this text).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n47/mode/1up"
    },
    "94": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n47, one reading): it reads अग्निहोत्रं for our नाग्निहोत्रं; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n47/mode/1up"
    }
   }
  },
@@ -7388,7 +7514,8 @@
   "title": "Chanakya Niti, chapter 9: नवमोऽध्यायः",
   "verses": {
    "103": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n54, two readings, the second by the main session). Corrected 2026-12-29: गच्छन्ति → गच्छति (the 1905 print and the Lahore 1888 print agree; a singular verb with कालो).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n54/mode/1up"
    },
    "114": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 52, leaf n55; two independent reads agree with this text).",
@@ -7398,39 +7525,48 @@
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked. Corrected: इक्षुदण्दास् → इक्षुदण्डास् (typo; second Wikisource copy reads इक्षुदंडास्)."
    },
    "134": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n56, one reading): it reads शीलयुता for our शीलतया; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n56/mode/1up"
    },
    "14": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n52, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n52/mode/1up"
    },
    "23": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 49, leaf n52; two independent reads agree with this text). Corrected 2026-11-22: विद्वान्धनाढ्यश्च नृपश्चिरायुः → विद्वान्धनी भूपतिदीर्घजीवी (1905 print and second copy agree).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n52/mode/1up"
    },
    "34": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n52, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n52/mode/1up"
    },
    "45": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n53, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n53/mode/1up"
    },
    "5": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n52, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n52/mode/1up"
    },
    "56": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n53, one reading): it reads प्रतिहारश्च for our प्रतिहारी च; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n53/mode/1up"
    },
    "65": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 50, leaf n53; two independent reads agree): its verse reads किटिं (a boar) where ours has वृद्धं, while its own Hindi verse and commentary (leaf n54) list a wasp (बर्रै), as the second copy's बरटि seems to; three readings of the fifth sleeper, not settled. Two more prints, 2026-11-29: the Lahore 1888 print (archive.org `zJGf_chanakya-niti-sastram-1888-lahore-gurukul-kangri-collection`, p. 21, leaf n30; two independent reads) has a word ending in टिं whose first syllable both reads take as वृ or बृ, unsure; the Benares Satyanam Press print (archive.org `ChanakyaNeetiDarpanBenaresSatyanamPress`, p. 54, leaf n53; two independent reads agree) reads बृटि. So no print has our वृद्धं, and the witnesses point to बरटि / बृटि (a wasp, as the 1905 gloss बर्रै) or किटिं; which form is right is still not settled, so the text is unchanged and the meaning is marked uncertain.",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n53/mode/1up"
    },
    "74": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n54, one reading): it reads अर्थाधीताश्च (who study for money) for our अर्धाधीताश्च; शूद्रान्नभोजिनः for our शूद्रान्नभोजनाः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n54/mode/1up"
    },
    "85": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n54, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n54/mode/1up"
    },
    "94": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n54, one reading): it reads फटाटोपो for our घटाटोपो; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n54/mode/1up"
    }
   }
  },
@@ -7443,19 +7579,24 @@
   "title": "Chanakya Niti, chapter 10: दशमोऽध्यायः",
   "verses": {
    "101": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n59, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n59/mode/1up"
    },
    "110": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n59, one reading): it reads वने व्याघ्रगजेंद्रसेविते द्रुमालये for our वनं व्याघ्रगजेन्द्रसेवितं द्रुमालयं; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n59/mode/1up"
    },
    "121": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n59, one reading): it reads वेदाः for our वेदः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n59/mode/1up"
    },
    "134": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n60, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n60/mode/1up"
    },
    "14": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n56, two readings, the second by the main session). Corrected 2026-12-29: वदेद्वाक्यः → वदेद्वाक्यं (the 1905 print and the Lahore 1888 print agree; grammar).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n56/mode/1up"
    },
    "145": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 57, leaf n60; two independent reads agree): it reads प्रभाते दिक्षु दशसु यान्ति का परिदेवना; the second copy reads प्रभाते दिक्षु दशसु का तत्र परिवेदना, ours प्रातर्दश दिशो यान्ति का तत्र परिदेवना; same sense. Settled 2026-11-29 by the Lahore 1888 print (archive.org `zJGf_chanakya-niti-sastram-1888-lahore-gurukul-kangri-collection`, p. 24, leaf n33; two independent reads agree, 2026-11-29): प्रभाते दिक्षु दशसु का तत्र परिदेवना, the second copy's wording (its परिवेदना a slip); first line as ours (printed समारुढा). Corrected 2026-11-29: प्रातर्दश दिशो यान्ति → प्रभाते दिक्षु दशसु (Lahore print and second copy agree); the 1905 print's यान्ति recorded.",
@@ -7465,44 +7606,52 @@
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked (second line reads वने सिंहो मदोन्मत्तो जम्बुकेन निपातितः (a jackal))."
    },
    "163": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n61, one reading): it reads निःसरेत् for our निर्ममे; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n61/mode/1up"
    },
    "176": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n61, one reading): it reads सुराणाममृते च सेविते for our सुधायाममरेषु सत्यां; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n61/mode/1up"
    },
    "187": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n61, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n61/mode/1up"
    },
    "196": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 59, leaf n62; two independent reads agree with this text, spelled वर्द्धन्ते). Corrected 2026-11-22: शोकेन → शाकेन (1905 print, whose commentary reads शाकसे रोग; the second copy agrees).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n62/mode/1up"
    },
    "23": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n57, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n57/mode/1up"
    },
    "32": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 54, leaf n57; two independent reads agree with this text). Corrected 2026-11-22: the half lines किं न भक्षन्ति वायसाः and किं न कुर्वन्ति योषितः swapped into the print's order, and भक्षन्ति → खादन्ति (1905 print and second copy agree).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n57/mode/1up"
    },
    "43": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n57, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n57/mode/1up"
    },
    "5": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 53, leaf n56; two independent reads agree): it reads विद्यारत्नेन यो हीनः, the same words in another order; ours and the second copy read हीनो यः, kept, variant recorded (the second copy differs from ours only by a heading line before the verse).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n56/mode/1up"
    },
    "52": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n57, two readings, the second by the main session). Corrected 2026-12-29: मूर्खानां → मूर्खाणां (1905 print; spelling; the Lahore print has न, as we had).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n57/mode/1up"
    },
    "61": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 55, leaf n58; two independent reads agree with this text). Corrected 2026-11-22: ज्ञानं न शीलं → न चापि शीलं, मर्त्यलोके → मृत्युलोके (1905 print and second copy agree).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n58/mode/1up"
    },
    "72": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n58, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n58/mode/1up"
    },
    "81": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n58, one reading): it reads दर्पणं for our दर्पणः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n58/mode/1up"
    },
    "90": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
@@ -7522,42 +7671,52 @@
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n65/mode/1up"
    },
    "116": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n65, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n65/mode/1up"
    },
    "125": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n66, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n66/mode/1up"
    },
    "134": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n66, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n66/mode/1up"
    },
    "14": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n62, one reading): it reads राज्यम् for our राजान्य; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n62/mode/1up"
    },
    "145": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n66, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n66/mode/1up"
    },
    "154": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n67, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n67/mode/1up"
    },
    "165": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n67, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n67/mode/1up"
    },
    "176": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked 2026-11-22 (p. 64, leaf n67; two independent reads agree with this text). Corrected 2026-11-22: धर्षन्त्यहो → घर्षन्त्यहो (rub; 1905 print, whose commentary reads दोनों पाओंको घिसाकरती हैं; the second copy reads घर्षन्यहो).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n67/mode/1up"
    },
    "23": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n63, one reading): it reads वज्रमात्रा for our वज्रमात्रं; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n63/mode/1up"
    },
    "34": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 60, leaf n63; two independent reads agree): it reads विष्णुस्तिष्ठति मेदिनीम् where ours and the second copy read हरिस्त्यजति मेदिनीम्; variant recorded, base kept (the print's own commentary says विष्णु पृथ्वीको छोड देते हैं, leaves the earth, as ours).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n63/mode/1up"
    },
    "45": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n63, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n63/mode/1up"
    },
    "5": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n62, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n62/mode/1up"
    },
    "56": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected: मदुरत्वमेति → मधुरत्वमेति (typo; second Wikisource copy reads मधुरत्व)."
@@ -7567,10 +7726,12 @@
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n64/mode/1up"
    },
    "78": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n64, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n64/mode/1up"
    },
    "89": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n65, one reading): it reads ते पूज्यंते स्वर्गविष्टपे for our तैः स्वर्गलोके महीयते; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n65/mode/1up"
    },
    "98": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 62, leaf n65; two independent reads agree with this text).",
@@ -7587,22 +7748,28 @@
   "title": "Chanakya Niti, chapter 12: द्वादशोऽध्यायः",
   "verses": {
    "108": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n72, two readings, the second by the main session). Corrected 2026-12-29: कर्दमाणि → कर्दमानि (the 1905 print and the Lahore 1888 print agree; spelling).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n72/mode/1up"
    },
    "121": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n72, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n72/mode/1up"
    },
    "130": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n73, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n73/mode/1up"
    },
    "139": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected 2026-11-15: निमन्त्रोत्सवा → निमन्त्रणोत्सवा (1905 print; flagged by a syllable count)."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected 2026-11-15: निमन्त्रोत्सवा → निमन्त्रणोत्सवा (1905 print; flagged by a syllable count). 1905 print read again 2026-12-29 (leaf n73, two readings, the second by the main session). Corrected 2026-12-29: अहं कृष्णचरणोत्सवः → अहं कृष्ण रणोत्सवः (the 1905 print and the Lahore 1888 print agree; our line had nine syllables; the 1905 commentary reads battle itself as the festival).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n73/mode/1up"
    },
    "150": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected: परद्रव्येषु लोष्ट्रवत् / आत्मवत्सर्वभूतेषु → परद्रव्याणि लोष्ठवत् । / आत्मवत्सर्वभूतानि (1905 Khemraj print and second Wikisource copy both read परद्रव्याणि लोष्ठवत् / आत्मवत्सर्वभूतानि)."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected: परद्रव्येषु लोष्ट्रवत् / आत्मवत्सर्वभूतेषु → परद्रव्याणि लोष्ठवत् । / आत्मवत्सर्वभूतानि (1905 Khemraj print and second Wikisource copy both read परद्रव्याणि and आत्मवत्सर्वभूतानि). 1905 print read again 2026-12-29 (leaf n73, two readings, the second by the main session). Corrected 2026-12-29: लोष्ठवत् → लोष्टवत् (the 1905 print and the Lahore 1888 print agree; spelling; an earlier note here quoted the print wrongly). It also reads मातृवत्परदारांश्च for our मातृवत्परदारेषु; स पश्यति for our स पण्डितः; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n73/mode/1up"
    },
    "159": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Corrected: चित्तेऽतिमभीरता → चित्तेऽतिगम्भीरता (typo; second Wikisource copy reads गम्भीरता)."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n74, one reading): it reads विनयिता for our विनयता; विज्ञातृता for our विज्ञानता; ours kept. Corrected: चित्तेऽतिमभीरता → चित्तेऽतिगम्भीरता (typo; second Wikisource copy reads गम्भीरता).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n74/mode/1up"
    },
    "16": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked 2026-11-22 (p. 65, leaf n68; two independent reads agree with this text, printed लभेद्विजेभ्यः with one द). Meaning revised from the print's commentary: जो दयावान् पुरुष आर्त ब्राह्मणोंको श्रद्धासे थोडाभी दान देता है उस पुरुषको अनन्त होकर वह मिलता है, जो दियाजाता है वह ब्राह्मणोंसे नहीं मिलताहै.",
@@ -7613,50 +7780,63 @@
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n74/mode/1up"
    },
    "185": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n75, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n75/mode/1up"
    },
    "194": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n75, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n75/mode/1up"
    },
    "205": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 72, leaf n75; two independent reads agree with this text). Meaning revised from the print's commentary, which reads आतुरः सर्वक्षेत्रेषु as सब जातिकी स्त्रियोंमें भोगकेलिये व्याकुल (craving women of every kind); the second copy's आर्तः स्त्रीसर्वक्षेत्रेषु points the same way.",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n75/mode/1up"
    },
    "216": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n75, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n75/mode/1up"
    },
    "225": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Note: repeats 7.2."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n76, one reading): agrees apart from spelling. Note: repeats 7.2.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n76/mode/1up"
    },
    "234": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
    },
    "243": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n76, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n76/mode/1up"
    },
    "29": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n69, two readings, the second by the main session). Corrected 2026-12-29: पुरुषा कलासु → पुरुषाः कलासु (the 1905 print and the Lahore 1888 print agree; the visarga was missing).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n69/mode/1up"
    },
    "42": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n69, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n69/mode/1up"
    },
    "5": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n68, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n68/mode/1up"
    },
    "53": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n70, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n70/mode/1up"
    },
    "66": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n70, one reading): it reads करीर for our करील; वर्षं नैव पतेत्तु for our वर्षा नैव पतन्ति; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n70/mode/1up"
    },
    "77": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Corrected: हि साधुना खलानां → हि साधुता खलानां (typo; second Wikisource copy reads साधुता)."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n71, one reading): it reads खलनां (a slip of the type) for our खलानां; ours kept. Corrected: हि साधुना खलानां → हि साधुता खलानां (typo; second Wikisource copy reads साधुता).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n71/mode/1up"
    },
    "88": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n71, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n71/mode/1up"
    },
    "97": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n71, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n71/mode/1up"
    }
   }
  },
@@ -7669,69 +7849,86 @@
   "title": "Chanakya Niti, chapter 13: त्रयोदशोऽध्यायः",
   "verses": {
    "104": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n80, one reading): it reads मुक्तौर् (a slip for मुक्तौ) for our मुक्त्यै; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n80/mode/1up"
    },
    "113": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n80, two readings, the second by the main session). Corrected 2026-12-29: गलितं → गलिते (the 1905 print and the Lahore 1888 print agree; grammar, with देहाभिमाने). It also reads परमात्मनः for our परमात्मनि; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n80/mode/1up"
    },
    "122": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n80, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n80/mode/1up"
    },
    "131": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n80, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n80/mode/1up"
    },
    "14": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected: वर्तमानेन कालेन वर्तयन्ति विचक्षणाः → वर्तमानेन कालेन प्रवर्तन्ते विचक्षणाः (1905 Khemraj print and second Wikisource copy both read प्रवर्तन्ते)."
    },
    "140": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n81, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n81/mode/1up"
    },
    "149": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 78, leaf n81; two independent reads agree): it reads यथा खात्वा खनित्रेण; ours खनित्वा हि खनित्रेण, the second copy यत् खनित्वा खनित्रेण; same sense. Settled 2026-11-29 by the Lahore 1888 print (archive.org `zJGf_chanakya-niti-sastram-1888-lahore-gurukul-kangri-collection`, p. 34, leaf n43; two independent reads agree, 2026-11-29): यथा खात्वा खनित्रेण, as the 1905 print, second line as ours. Corrected 2026-11-29: खनित्वा हि → यथा खात्वा (two prints agree; the second copy's यत् खनित्वा recorded).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n81/mode/1up"
    },
    "158": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n81, two readings, the second by the main session). Corrected 2026-12-29: सुधियश्चार्या सु → सुधियश्चार्याः सु (the 1905 print and the Lahore 1888 print agree; the visarga was missing).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n81/mode/1up"
    },
    "167": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 78, leaf n81; two independent reads agree with this text; the print also repeats 7.4 here, as its 13.19). Note: repeats 7.4.",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n81/mode/1up"
    },
    "176": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n82, one reading): it reads भुक्त्वा for our गत्वा; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n82/mode/1up"
    },
    "187": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n82, one reading): it reads प्रतिपन्नार्थान (one न) for our प्रतिपन्नार्थान्न; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n82/mode/1up"
    },
    "23": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n77, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n77/mode/1up"
    },
    "32": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n78, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n78/mode/1up"
    },
    "41": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n78, one reading): it reads तत्तं for our तानि; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n78/mode/1up"
    },
    "5": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n77, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n77/mode/1up"
    },
    "50": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n78, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n78/mode/1up"
    },
    "59": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Note: repeats 13.6."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n78, one reading): agrees apart from spelling. Note: repeats 13.6.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n78/mode/1up"
    },
    "68": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
    },
    "77": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n79, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n79/mode/1up"
    },
    "86": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n79, one reading): it reads यस्य कोऽपि for our यस्यैकोऽपि; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n79/mode/1up"
    },
    "95": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n79, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n79/mode/1up"
    }
   }
  },
@@ -7744,62 +7941,79 @@
   "title": "Chanakya Niti, chapter 14: चतुर्दशोऽध्यायः",
   "verses": {
    "108": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n85, one reading): it reads मूर्खः सर्पो for our मूर्खाः सर्पा; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n85/mode/1up"
    },
    "119": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n85, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n85/mode/1up"
    },
    "128": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected 2026-11-15: पञ्चदशास्य्भ्यो → पञ्चदशास्येभ्यो (1905 print; flagged by a syllable count)."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected 2026-11-15: पञ्चदशास्य्भ्यो → पञ्चदशास्येभ्यो (1905 print; flagged by a syllable count). 1905 print read again 2026-12-29 (leaf n86, two readings, the second by the main session). Corrected 2026-12-29: चरन्ती निवारय → चरन्तीं निवारय (the 1905 print and the Lahore 1888 print agree; the anusvara was missing).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n86/mode/1up"
    },
    "137": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
    },
    "14": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Corrected: दारिद्र्यदुउखरोगाणि → दारिद्र्यदुःखरोगाणि (typo in the source (दुउख))."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n83, one reading): it reads दारिद्र्यरोगदुःखानि for our दारिद्र्यदुःखरोगाणि; ours kept. Corrected: दारिद्र्यदुउखरोगाणि → दारिद्र्यदुःखरोगाणि (typo in the source (दुउख)).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n83/mode/1up"
    },
    "146": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n86, two readings, the second by the main session). Corrected 2026-12-29: कुणपं कमिनी → कुणपः कामिनी (the 1905 print and the Lahore 1888 print agree; two slips).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n86/mode/1up"
    },
    "157": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n87, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n87/mode/1up"
    },
    "166": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n87, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n87/mode/1up"
    },
    "175": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n87, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n87/mode/1up"
    },
    "184": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n87, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n87/mode/1up"
    },
    "23": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n83, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n83/mode/1up"
    },
    "32": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n83, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n83/mode/1up"
    },
    "41": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n83, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n83/mode/1up"
    },
    "5": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 79, leaf n82; two independent reads agree with this text). Corrected 2026-11-22: रत्नसंज्ञा → रत्नसंख्या (1905 print, whose commentary reads रत्नकी गिनती की है; the second copy, which has the verse at the end of its chapter 13 as 13.21 with अन्नमापः for जलमन्नं, also reads रत्नसंख्या).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n82/mode/1up"
    },
    "50": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n84, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n84/mode/1up"
    },
    "59": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n84, one reading): it reads पश्चात्तापस्थ for our पश्चात्तापस्य; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n84/mode/1up"
    },
    "68": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n84, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n84/mode/1up"
    },
    "77": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n84, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n84/mode/1up"
    },
    "86": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n85, one reading): it reads गंतुं for our कर्तुं; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n85/mode/1up"
    },
    "97": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 82, leaf n85; two independent reads agree with this text). Corrected 2026-11-22: फलप्रदा → फलप्रदाः, तस्मादाहृत्य दातव्या भूमिः पार्थिवसत्तम → सेव्यतां मध्यभागेन राजा वह्निर्गुरुः स्त्रियः (1905 print, whose commentary reads राजा, अग्नि, गुरु और स्त्री इनको मध्यम अवस्थासे सेवना चाहिये; the second copy, where it is 14.10, agrees).",
@@ -7816,64 +8030,80 @@
   "title": "Chanakya Niti, chapter 15: पञ्चदशोऽध्यायः",
   "verses": {
    "109": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n91, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n91/mode/1up"
    },
    "120": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n91, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n91/mode/1up"
    },
    "129": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n91, two readings, the second by the main session). Corrected 2026-12-29: उपरिष्ठाः → उपरिस्थाः (the 1905 print and the Lahore 1888 print agree; spelling).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n91/mode/1up"
    },
    "14": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n88, one reading): it reads एकमेवाक्षरं for our एकमप्यक्षरं; चानृणी for our सोऽनृणी; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n88/mode/1up"
    },
    "140": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n92, one reading): it reads औषधीनाम् for our ओषधीनां; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n92/mode/1up"
    },
    "151": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n92, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n92/mode/1up"
    },
    "162": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Corrected: पर्तिदिवस → प्रतिदिवस (typo; second Wikisource copy reads प्रतिदिवस)."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n92, one reading): it reads पीतोगस्त्येन (names the sage Agastya) for our पीतः क्रुद्धेन; वल्लभोऽन्येन for our वल्लभो येन; वदाहं for our सदाहं; द्विजकुलसदनं नाथ नित्यं for our द्विजकुलनिलयं नाथ युक्तं; ours kept. Corrected: पर्तिदिवस → प्रतिदिवस (typo; second Wikisource copy reads प्रतिदिवस).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n92/mode/1up"
    },
    "175": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n93, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n93/mode/1up"
    },
    "186": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n94, one reading): it has this verse once, as its 15.19, with विदितो गोवर्द्धनोद्धारकः for our सततं गोवर्धनो गीयसे; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n94/mode/1up"
    },
    "199": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked 2026-11-22 (p. 91, leaf n94; the two independent reads agree on all but one letter): the print has this verse once, as 15.19, with the second line तेन त्वं दिवि भूतले च विदितो गोवर्द्धनोद्धारकः (ours and the second copy सततं गोवर्धनो गीयसे) ; in the third line the two reads differ on one letter, कुचयोरग्रेण (read 1) or कुचयोरग्रेन (read 2, a dental न, that is 15.18's अग्रे न तद्गण्यते). The print's commentary glosses it यह कुछभी नहीं गिना जाता (not counted at all), as 15.18 reads. Settled 2026-11-29 by two more prints, each with the verse once, as 15.19: the Lahore 1888 print (archive.org `zJGf_chanakya-niti-sastram-1888-lahore-gurukul-kangri-collection`, p. 40, leaf n49; two independent reads agree, 2026-11-29) reads कुचयोरग्रे न तद्गण्यते with the second line सततं गोबर्द्धनो गीयसे, and the Mathura 1914 print (archive.org `ChanakyaNeetiDarpan1914ShyamKashiPressMathura`, p. 92, leaf n95; two independent reads agree, 2026-11-29) prints कुचयोरग्रेन तद्गण्यते, glossed यह कुछभी नहीं गिनाजाता (not counted at all). So both new prints read अग्रे न, as the 1905 commentary does; the Wikisource अग्रेण is most likely अग्रे न written as one word, where न turns to ण after र (our inference). Corrected 2026-11-29: कुचयोरग्रेण → कुचयोरग्रे न (Lahore and Mathura prints, 1905 commentary); the verse is now word for word 15.18, and the meaning repeats 15.18's, \"[reading uncertain]\" removed. Earlier: कुचयोर्गरेण → कुचयोरग्रेण (typo; second Wikisource copy). The 1905 print's second line विदितो गोवर्द्धनोद्धारकः recorded. Note: repeats 15.18 (the prints count it once).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n94/mode/1up"
    },
    "23": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n88, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n88/mode/1up"
    },
    "34": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n89, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n89/mode/1up"
    },
    "45": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 86, leaf n89; two independent reads agree with this text, printed पुनराश्रयंतेऽतोर्थों). Corrected 2026-11-22: पुत्राश्च दाराश्च → दाराश्च भृत्याश्च, तमर्थवन्तं पुनराश्रयन्ति अर्थो → तं चार्थवन्तं पुनराश्रयन्तेऽतोऽर्थो, मनुषस्य → पुरुषस्य (1905 print; the second copy agrees except ह्यर्थो for अतोऽर्थो).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n89/mode/1up"
    },
    "5": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n88, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n88/mode/1up"
    },
    "58": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n89, one reading): it reads च विनश्यति for our तद्विनश्यति; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n89/mode/1up"
    },
    "67": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n90, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n90/mode/1up"
    },
    "76": {
     "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 87, leaf n90; two independent reads agree with this text, printed यद्विज with one द).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n90/mode/1up"
    },
    "89": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: not checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n90, one reading): it reads लुठति for our लुण्ठति; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n90/mode/1up"
    },
    "98": {
-    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked."
+    "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked. 1905 print read again 2026-12-29 (leaf n90, one reading): it reads विद्या अल्पश्च for our विद्याः स्वल्पश्च; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n90/mode/1up"
    }
   }
  },
@@ -7886,64 +8116,83 @@
   "title": "Chanakya Niti, chapter 16: षोडशोऽध्यायः",
   "verses": {
    "100": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n97, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n97/mode/1up"
    },
    "109": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n98, one reading): it has another verse in this place, अतिक्लेशेन ये अर्था धर्मस्यापि क्रमेण तु । शत्रूणां प्रणिपातेन ते अर्था मा भवंतु मे; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n98/mode/1up"
    },
    "118": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n98, one reading): it reads पूज्यते for our भुज्यते; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n98/mode/1up"
    },
    "129": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n98, one reading): it reads जीवितव्ये च for our जीवितव्येषु; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n98/mode/1up"
    },
    "140": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n98, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n98/mode/1up"
    },
    "149": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n99, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n99/mode/1up"
    },
    "160": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n99, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n99/mode/1up"
    },
    "169": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n99, one reading): it reads किं दरिद्रता for our का दरिद्रता; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n99/mode/1up"
    },
    "178": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n100, one reading): it reads संसारकटुवृक्षस्य for our संसारविषवृक्षस्य; सुस्वादं for our सुस्वादु; सुजने for our सज्जने; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n100/mode/1up"
    },
    "18": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n95, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n95/mode/1up"
    },
    "187": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n100, one reading): it reads बहुजन्मसु चाभ्यस्तं for our जन्म जन्म यदभ्यस्तं; देहमभ्यस्यते for our देही चाभ्यस्यते; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n100/mode/1up"
    },
    "196": {
     "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: checked (reads पुस्तकेषु च या विद्या परहस्तेषु यद्धनम् / उत्पन्नेषु च कार्येषु, same meaning)."
    },
    "29": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n95, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n95/mode/1up"
    },
    "40": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n95, one reading): it reads दुर्गुणेषु for our दुर्गमेषु; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n95/mode/1up"
    },
    "5": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n94, one reading): it reads ऊरुयुगुलं for our ऊरुयुगलं; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n94/mode/1up"
    },
    "53": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n96, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n96/mode/1up"
    },
    "64": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n96, two readings, the second by the main session). Corrected 2026-12-29: उत्तमतां याति → उत्तमतां यान्ति (the 1905 print and the Lahore 1888 print agree; a plural verb with संस्थिताः).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n96/mode/1up"
    },
    "73": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n97, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n97/mode/1up"
    },
    "82": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n97, one reading): it reads परस्तुतगुणौ for our परैरुक्तगुणो; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n97/mode/1up"
    },
    "91": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n97, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n97/mode/1up"
    }
   }
  },
@@ -7956,70 +8205,90 @@
   "title": "Chanakya Niti, chapter 17: सप्तदशोऽध्यायः",
   "verses": {
    "100": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n103, two readings, the second by the main session). Corrected 2026-12-29: पदोदकैः → पादोदकैः (the 1905 print and the Lahore 1888 print agree; a wrong vowel). It also reads उपवासशतैरपि for our नोपवासशतैरपि; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n103/mode/1up"
    },
    "111": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n103, two readings, the second by the main session). Corrected 2026-12-29: पादशेषं → पाद्यशेषं (the 1905 print and the Lahore 1888 print agree; water for the feet, as our meaning has it).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n103/mode/1up"
    },
    "122": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n104, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n104/mode/1up"
    },
    "133": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n104, one reading): agrees apart from spelling (joined as पश्यञ्छक्रस्यापि).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n104/mode/1up"
    },
    "142": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n104, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n104/mode/1up"
    },
    "153": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n105, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n105/mode/1up"
    },
    "16": {
     "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: checked (its Hindi commentary reads the opening as उपकार करनेपर प्रत्युपकार करना चाहिये, repay a favor with a favor)."
    },
    "162": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n105, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n105/mode/1up"
    },
    "171": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n105, one reading): it reads समानि चैतानि नृणां पशूनाम् for our सामान्यमेतत्पशुभिर्नराणाम्; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n105/mode/1up"
    },
    "182": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n106, read on the page by the main session, knowing our text): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n106/mode/1up"
    },
    "193": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n106, read on the page by the main session, knowing our text): it reads ह्यष्टमो for our अष्टमो; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n106/mode/1up"
    },
    "204": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n106, read on the page by the main session, knowing our text): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n106/mode/1up"
    },
    "215": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n107, two readings, the second by the main session). Corrected 2026-12-29: सर्वजन्ता → सर्वजन्तो (the 1905 print and the Lahore 1888 print agree; a wrong vowel).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n107/mode/1up"
    },
    "226": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: does not have this verse, nor does the Lahore 1888 print (both looked at 2026-12-29)."
    },
    "27": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n101, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n101/mode/1up"
    },
    "36": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n101, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n101/mode/1up"
    },
    "47": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n102, two readings, the second by the main session). Corrected 2026-12-29: कुर्यान्न दत्तम् → कुर्यान्नादत्तम् (the 1905 print and the Lahore 1888 print agree; what is not given does not come, as our meaning has it). It also reads सहोदरी for our सहोदरा; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n102/mode/1up"
    },
    "5": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n100, one reading): it reads शोभेत for our शोभन्ते; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n100/mode/1up"
    },
    "56": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n102, two readings, the second by the main session). Corrected 2026-12-29: ब्रह्मचारी व → ब्रह्मचारी च (the 1905 print and the Lahore 1888 print agree; a wrong letter). It also reads व्याधिष्ठो for our व्याधितो; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n102/mode/1up"
    },
    "67": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n102, one reading): agrees apart from spelling.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n102/mode/1up"
    },
    "78": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n103, one reading): it reads मक्षिकाया विषं शिरः for our मक्षिकायास्तु मस्तके; दुर्जनो for our दुर्जने; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n103/mode/1up"
    },
    "89": {
-    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked."
+    "check": "second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n103, one reading): it reads उपोष्य for our ह्युपोष्य; आयुराहरते for our आयुष्यं हरते; ours kept.",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n103/mode/1up"
    }
   }
  },
@@ -8173,7 +8442,7 @@
     "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 2 of this block is not in the critical edition (it is in the CE apparatus). Status single-source: a line outside the critical text (the stricter reading of \"take the lower status\", applied to both builds on 2026-11-15)."
    },
    "24": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected शंम -> शंस (tell) from the Kumbakonam print (Karna 72.2, read twice independently), whose text the base page follows and which the block now matches; the Bombay 1901 print and the critical edition have a different second line.",
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected शंम -> शंस (tell) from the Kumbakonam print (Karna 72.2, read twice independently), whose text the base page follows and which the block now matches; the Bombay 1901 print and the critical edition have a different second line; corrected 2026-12-29 खङ्गं -> खड्गं (Kumbakonam print, Karna, leaf n140, two readings; sword; a wrong letter).",
     "speaker": "सञ्जय उवाच"
    },
    "243": {
@@ -8198,7 +8467,7 @@
     "check": "small differences from the critical edition (spelling, one word or an ending)."
    },
    "318": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept.",
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected 2026-12-29 वलाकस्य -> बलाकस्य (Kumbakonam print, Karna, leaf n142, two readings; the hunter Balaka, as in 8.49.31, 34 and 40).",
     "speaker": "अर्जुन उवाच"
    },
    "328": {
@@ -8334,7 +8603,7 @@
     "check": "not in the critical edition (it is in the CE apparatus as an added passage); never use in Index A."
    },
    "72": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept."
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected 2026-12-29 खङ्गं -> खड्गं (Kumbakonam print, Karna, leaf n141, two readings; sword; a wrong letter)."
    },
    "730": {
     "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected यदा ह्यं -> यदा ह्ययं (a dropped syllable) and सत्वत्तोऽयुक्तं -> स्त्वत्तोऽयुक्तं (धर्मराजस्त्वत्तो split at the line break) from the Kumbakonam print (Karna 72.87, read twice independently), which the block now matches; both fixes give each line its 11 syllables, which the meter check had flagged; the Bombay 1901 print reads वधं ह्ययं पाण्डव धर्मराजस्त्वत्तोऽयुक्तं वेत्स्यते चैवमेषः, close to the critical edition, whose first line says this 'killing' of the king will be understood as coming from Arjuna."
@@ -8343,7 +8612,7 @@
     "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected नृताद्वातृवधाच्च -> नृताद्भ्रातृवधाच्च (typo; CE)."
    },
    "80": {
-    "check": "small differences from the critical edition (spelling, one word or an ending)."
+    "check": "small differences from the critical edition (spelling, one word or an ending); corrected 2026-12-29 खङ्ग -> खड्ग (Kumbakonam print, Karna, leaf n141, two readings; sword; a wrong letter)."
    },
    "89": {
     "check": "not in the critical edition (it is in the CE apparatus as an added passage); never use in Index A.",
@@ -8450,7 +8719,7 @@
     "check": "not in the critical edition (it is in the CE apparatus as an added passage); never use in Index A; the base marks it with quote marks as an added passage; corrected दिव्यास्रबल -> दिव्यास्त्रबल (typo; the CE apparatus line has divyāstra)."
    },
    "349": {
-    "check": "small differences from the critical edition (spelling, one word or an ending)."
+    "check": "small differences from the critical edition (spelling, one word or an ending); corrected 2026-12-29 महाबल -> महाबले (Kumbakonam print, Sabha, leaf n33, two readings; the mighty one is Jarasandha)."
    },
    "358": {
     "check": "the base wording differs from the critical edition in at least one line; base reading kept."
@@ -8546,7 +8815,7 @@
     "check": "small differences from the critical edition (spelling, one word or an ending)."
    },
    "617": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 1 reads अतिबलैर्न युद्व्येदरिभिः सह where the critical edition reads anubalair nopeyād balavattaram."
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 1 reads अतिबलैर्न युध्येदरिभिः सह where the critical edition reads anubalair nopeyād balavattaram; corrected 2026-12-29 युद्व्येत् -> युध्येत् (Kumbakonam print, Sabha, leaf n36, two readings; a broken letter; printed युद्ध्येत्)."
    },
    "626": {
     "check": "small differences from the critical edition (spelling, one word or an ending)."
@@ -8644,7 +8913,7 @@
     "check": "small differences from the critical edition (spelling, one word or an ending)."
    },
    "917": {
-    "check": "the other lines differ from the critical edition in wording; base reading kept; line 3 of this block is not in the critical edition (in the CE apparatus); corrected युयुक्षमाणास् -> मुमुक्षमाणास् (typo; CE, and Ganguli \"desirous of liberating the captive monarchs from thee\")."
+    "check": "the other lines differ from the critical edition in wording; base reading kept; line 3 of this block is not in the critical edition (in the CE apparatus); corrected युयुक्षमाणास् -> मुमुक्षमाणास् (typo; CE, and Ganguli \"desirous of liberating the captive monarchs from thee\"); the Kumbakonam print (Sabha, leaf n43, read 2026-12-29) has युयुक्षमाणास्, so this reading rests on the critical edition."
    },
    "929": {
     "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected युध्वस्व -> युध्यस्व (typo; CE); corrected मुच्छ वा -> मुञ्च वा (typo; CE)."
@@ -8692,7 +8961,7 @@
     "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 1: corrected कामार्थै -> कामार्थे from the Kumbakonam print (Shanti 237.18, read twice independently), which the block now matches; Ganguli \"He has no yearning for objects connected with profit and pleasure\" agrees; the critical edition reads mānārthe."
    },
    "185": {
-    "check": "not in the critical edition, and the GRETIL file has no apparatus line for it; never use in Index A."
+    "check": "not in the critical edition, and the GRETIL file has no apparatus line for it; never use in Index A; corrected 2026-12-29 भक्तिमान्य -> भक्तिमान्स (Kumbakonam print, Shanti 1908, leaf n343, two readings; a wrong letter)."
    },
    "197": {
     "check": "not in the critical edition, and the GRETIL file has no apparatus line for it; never use in Index A."
@@ -8922,7 +9191,7 @@
     "check": "the base wording differs from the critical edition in at least one line; base reading kept."
    },
    "235": {
-    "check": "small differences from the critical edition (spelling, one word or an ending)."
+    "check": "small differences from the critical edition (spelling, one word or an ending); corrected 2026-12-29 भारमनङ्वान् -> भारमनड्वान् (Kumbakonam print, Shanti 1908, leaf n88, two readings; ox; a wrong letter)."
    },
    "244": {
     "check": "agrees with the critical edition."
@@ -8938,7 +9207,7 @@
     "check": "small differences from the critical edition (spelling, one word or an ending); corrected यशस्यमायुष्वं -> यशस्यमायुष्यं (typo; CE)."
    },
    "271": {
-    "check": "small differences from the critical edition (spelling, one word or an ending)."
+    "check": "small differences from the critical edition (spelling, one word or an ending); corrected 2026-12-29 षाङ्गुण्यस्य -> षाड्गुण्यस्य (Kumbakonam print, Shanti 1908, leaf n88, two readings; the six measures; a wrong letter)."
    },
    "280": {
     "check": "small differences from the critical edition (spelling, one word or an ending)."
@@ -9100,7 +9369,7 @@
     "check": "small differences from the critical edition (spelling, one word or an ending)."
    },
    "270": {
-    "check": "small differences from the critical edition (spelling, one word or an ending); corrected पृथक्व -> पृथक्तु (typo; CE)."
+    "check": "small differences from the critical edition (spelling, one word or an ending); corrected पृथक्व -> पृथक्च (typo; at first to पृथक्तु, with the CE); corrected 2026-12-29 पृथक्तु -> पृथक्च (Kumbakonam print, Udyoga 1907, leaf n196, two readings; a wrong letter)."
    },
    "279": {
     "check": "small differences from the critical edition (spelling, one word or an ending)."
@@ -9319,7 +9588,7 @@
     "check": "agrees with the critical edition."
    },
    "49": {
-    "check": "small differences from the critical edition (spelling, one word or an ending)."
+    "check": "small differences from the critical edition (spelling, one word or an ending); corrected 2026-12-29 श्रियां -> श्रिया (Kumbakonam print, Udyoga 1907, leaf n200, two readings; a stray anusvara)."
    },
    "58": {
     "check": "agrees with the critical edition."
@@ -9516,7 +9785,7 @@
     "check": "agrees with the critical edition."
    },
    "165": {
-    "check": "small differences from the critical edition (spelling, one word or an ending); corrected संशिमात्मा -> संशितात्मा (typo; CE)."
+    "check": "small differences from the critical edition (spelling, one word or an ending); corrected संशिमात्मा -> संशितात्मा (typo; CE); corrected 2026-12-29 समीहितः -> समाहितः (Kumbakonam print, Udyoga 1907, leaf n48, two readings; a wrong vowel)."
    },
    "176": {
     "check": "small differences from the critical edition (spelling, one word or an ending); corrected सुख प्रति -> सुखं प्रति (missing anusvara; CE); line 3 has 13 syllables, two over a tristubh quarter, with तथा, which the critical edition lacks; base reading kept."
@@ -9601,13 +9870,13 @@
     "check": "small differences from the critical edition (spelling, one word or an ending)."
    },
    "467": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept."
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected 2026-12-29 प्रतिलोम्यान् -> प्रातिलोम्यान् (Kumbakonam print, Udyoga 1907, leaf n50, two readings; a wrong vowel)."
    },
    "480": {
     "check": "the base wording differs from the critical edition in at least one line; base reading kept."
    },
    "493": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept."
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected 2026-12-29 सभाया- अथेच्छसे -> सभायामथेच्छसे (Kumbakonam print, Udyoga 1907, leaf n50, two readings; the म् was lost at the line end)."
    },
    "506": {
     "check": "agrees with the critical edition."
@@ -9622,7 +9891,7 @@
     "check": "small differences from the critical edition (spelling, one word or an ending)."
    },
    "55": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 1 opens न त्वं धर्मं विचरं (you, not ranging over dharma) and line 2 has जानामि (I know), where the critical edition reads tattvaṃ dharmaṃ vicaran (ranging over the truth of dharma) and jānāsi (you know); corrected सज्जय -> सञ्जय (typo; CE)."
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 1 opens न त्वं धर्मं विचरं (you, not ranging over dharma), where the critical edition reads tattvaṃ dharmaṃ vicaran (ranging over the truth of dharma); corrected सज्जय -> सञ्जय (typo; CE); corrected 2026-12-29 जानामि -> जानासि (Kumbakonam print, Udyoga 1907, leaf n47, two readings; the critical edition agrees)."
    },
    "558": {
     "check": "the base wording differs from the critical edition in at least one line; base reading kept; the base page carries only this one quarter (its row is labeled 46f); the critical edition's 5.29.39 and 40a are not in the base."
@@ -9652,7 +9921,7 @@
     "check": "the other lines differ from the critical edition in wording; base reading kept; lines 3 and 4 of this block are not in the critical edition (in the CE apparatus); the base marks it with quote marks as an added passage; lines 1 and 2 read lions (सिंहा) where the critical edition reads tigers (व्याघ्राः)."
    },
    "66": {
-    "check": "small differences from the critical edition (spelling, one word or an ending); corrected आवमतः -> आवसतः (corrupt word; the critical edition reads āvasataḥ, and the commentary on the same Wikisource page glosses it \"आवसतः अधितिष्टतः\")."
+    "check": "small differences from the critical edition (spelling, one word or an ending); corrected आवमतः -> आवसतः (corrupt word; the critical edition reads āvasataḥ, and the commentary on the same Wikisource page glosses it \"आवसतः अधितिष्टतः\"); corrected 2026-12-29 कस्मान्साधु -> कस्मात्साधु (Kumbakonam print, Udyoga 1907, leaf n48, two readings; a wrong letter)."
    },
    "666": {
     "check": "not in the critical edition, and the GRETIL file has no apparatus line for it; never use in Index A; the base marks it with quote marks as an added passage; a lion version of 5.29.48 inside the base's quote marks; the critical edition has only the tiger version, at vulgate 5.29.57."
@@ -9779,7 +10048,7 @@
     "check": "the base wording differs from the critical edition in at least one line; base reading kept."
    },
    "191": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept; the critical edition reads समर्थां (apt) where the base reads शमार्थं (for peace)."
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; the critical edition reads समर्थां (apt) where the base reads शमार्थं (for peace); corrected 2026-12-29 धर्मरामाम् -> धर्मारामाम् (Kumbakonam print, Udyoga 1907, leaf n162, two readings; a wrong vowel)."
    },
    "202": {
     "check": "agrees with the critical edition."
@@ -9875,7 +10144,7 @@
     "check": "agrees with the critical edition; corrected यत्कृत्य -> सत्कृत्य (typo; CE)."
    },
    "25": {
-    "check": "small differences from the critical edition (spelling, one word or an ending)."
+    "check": "small differences from the critical edition (spelling, one word or an ending); corrected 2026-12-29 धर्मान्ते -> घर्मान्ते (Kumbakonam print, Udyoga 1907, leaf n164, two readings; the end of summer, as our meaning has it)."
    },
    "250": {
     "check": "agrees with the critical edition."
@@ -9893,7 +10162,7 @@
     "check": "agrees with the critical edition."
    },
    "295": {
-    "check": "small differences from the critical edition (spelling, one word or an ending); राथिनो in the base is a misprint, most likely for रथिनो (chariot fighters); left as printed, since no witness gives that exact word."
+    "check": "small differences from the critical edition (spelling, one word or an ending); corrected 2026-12-29 राथिनो -> रथिनो (Kumbakonam print, Udyoga 1907, leaf n165, two readings; chariot fighters; a wrong vowel)."
    },
    "304": {
     "check": "agrees with the critical edition."
@@ -9915,7 +10184,7 @@
     "check": "small differences from the critical edition (spelling, one word or an ending)."
    },
    "349": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept."
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected 2026-12-29 प्राप्तोऽस्मिन् -> प्राप्तेऽस्मिन् (Kumbakonam print, Udyoga 1907, leaf n166, two readings; grammar)."
    },
    "358": {
     "check": "agrees with the critical edition."

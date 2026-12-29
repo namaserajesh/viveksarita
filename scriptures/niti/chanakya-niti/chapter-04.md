@@ -9,7 +9,7 @@
 EN (ours): Lifespan, deeds, wealth, learning, and death: these five are fixed for a being while it is still in the womb.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n22, one reading): agrees apart from spelling.
 
 ## 4.2
 साधुभ्यस्ते निवर्तन्ते पुत्रमित्राणि बान्धवाः ।  
@@ -18,7 +18,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Sons, friends, and relatives turn away from the virtuous; those who stay with them make their family meritorious through that righteousness.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n22, one reading): it reads पुत्रा मित्राणि for our पुत्रमित्राणि; ours kept.
 
 ## 4.3
 दर्शनध्यानसंस्पर्शैर्मत्सी कूर्मी च पक्षिणी ।  
@@ -27,7 +27,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): As the fish, the tortoise, and the bird always rear their young by sight, by thought, and by touch, so the company of good people nurtures us.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n22, one reading): agrees apart from spelling.
 
 ## 4.4
 यावत्स्वस्थो ह्ययं देहो यावन्मृत्युश्च दूरतः ।  
@@ -36,7 +36,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): While this body is healthy and death is far off, do what is good for your own soul; what can anyone do when life is ending?
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n22, one reading): agrees apart from spelling.
 
 ## 4.5
 कामधेनुगुणा विद्या ह्यकाले फलदायिनी ।  
@@ -45,7 +45,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Learning has the virtues of the wish-granting cow, bearing fruit even out of season; abroad it is like a mother, and it is called a hidden treasure.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n23, one reading): agrees apart from spelling.
 
 ## 4.6
 एकोऽपि गुणवान्पुत्रो निर्गुणैश्च शतैर्वरः ।  
@@ -63,7 +63,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Better a son who dies at birth than a fool who lives long; the dead child causes brief grief, while the dullard burns his parents as long as he lives.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n23, one reading): it reads मृतस्तु for our मृतः स; ours kept.
 
 ## 4.8
 कुग्रामवासः कुलहीनसेवा  
@@ -74,7 +74,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Living in a bad village, serving a man of low birth, bad food, a wife with an angry face, a foolish son, and a widowed daughter: these six burn the body without fire.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n23, one reading): agrees apart from spelling.
 
 **Do not use in groups:** caste, misogyny.
 
@@ -85,7 +85,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): What use is a cow that gives no milk and bears no calf? What good is a son who is neither learned nor devoted?
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n24, one reading): it reads गुर्विणी for our गर्भिणी; ours kept.
 
 ## 4.10
 संसारतापदग्धानां त्रयो विश्रान्तिहेतवः ।  
@@ -94,7 +94,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): For those scorched by the heat of worldly life, three things bring rest: children, a wife, and the company of the good.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n24, one reading): agrees apart from spelling.
 
 ## 4.11
 सकृज्जल्पन्ति राजानः सकृज्जल्पन्ति पण्डिताः ।  
@@ -103,7 +103,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Kings speak once, learned men speak once, and daughters are given in marriage once; these three happen only once.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n24, one reading): agrees apart from spelling.
 
 ## 4.12
 एकाकिना तपो द्वाभ्यां पठनं गायनं त्रिभिः ।  
@@ -112,7 +112,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Austerity is best done alone, study by two, singing by three, travel by four, farming by five, and war by many.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n25, one reading): it reads रणम् for our रणः; ours kept.
 
 ## 4.13
 सा भार्या या शुचिर्दक्षा सा भार्या या पतिव्रता ।  
@@ -121,7 +121,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): She is a wife who is pure and capable, she is a wife who is devoted to her husband, she is a wife who loves her husband, and she is a wife who speaks the truth.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n25, one reading): agrees apart from spelling.
 
 **Do not use in groups:** misogyny.
 
@@ -132,7 +132,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The house of a sonless man is empty, every direction is empty to one without kin, the heart of a fool is empty, and poverty is empty of everything.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n25, one reading): agrees apart from spelling.
 
 **Do not use in groups:** insult to a group.
 
@@ -143,7 +143,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Learning not practiced is poison, food not digested is poison, social gatherings are poison to the poor, and a young woman is poison to an old man.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n25, one reading): agrees apart from spelling (द्ररिद्रस्य printed for दरिद्रस्य).
 
 **Do not use in groups:** misogyny.
 
@@ -154,7 +154,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Give up a religion without compassion, a teacher without learning, a wife with an angry face, and relatives without affection.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n26, one reading): agrees apart from spelling.
 
 **Do not use in groups:** misogyny.
 
@@ -176,7 +176,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Reflect again and again: what are the times, who are my friends, what is this place, what are my income and expenses, who am I, and what is my strength?
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. 1905 print read again 2026-12-29 (leaf n26, one reading): it reads कस्याहं for our कश्चाहं; ours kept.
 
 ## 4.19
 अग्निर्देवो द्विजातीनां मुनीनां हृदि दैवतम् ।  
@@ -185,6 +185,6 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 EN (ours): For the twice-born, God is in fire; for sages, God is in the heart; for the dull-witted, God is in images; and for those who see all things alike, God is everywhere.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n27, one reading): it reads समदर्शिनाम् for our समदर्शिनः; ours kept.
 
 **Do not use in groups:** caste, religion-specific.

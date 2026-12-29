@@ -347,13 +347,13 @@ Status: single-source
 Check: not in the critical edition (it is in the CE apparatus as an added passage); never use in Index A; the base marks it with quote marks as an added passage; corrected दिव्यास्रबल -> दिव्यास्त्रबल (typo; the CE apparatus line has divyāstra).
 
 ## 2.13.61 (vulgate 2.14.72)
-न तु शक्यं जरासन्धे जीवमाने महाबल ।  
+न तु शक्यं जरासन्धे जीवमाने महाबले ।  
 राजसूयस्त्वयाऽवाप्तुमेषा राजन्मतिर्मम ॥2.13.61॥  
 
-EN (ours): But while Jarasandha lives, mighty one, you cannot win the Rajasuya: that is my view, king.
+EN (ours): But while the mighty Jarasandha lives, you cannot win the Rajasuya: that is my view, king.
 
 Status: witness-checked  
-Check: small differences from the critical edition (spelling, one word or an ending).
+Check: small differences from the critical edition (spelling, one word or an ending); corrected 2026-12-29 महाबल -> महाबले (Kumbakonam print, Sabha, leaf n33, two readings; the mighty one is Jarasandha).
 
 ## 2.13.62 (vulgate 2.14.73)
 तेन रुद्धा हि राजानः सर्वे जित्वा गिरिव्रजे ।  
@@ -615,13 +615,13 @@ Check: small differences from the critical edition (spelling, one word or an end
 **Do not use in groups:** a plan to finish an enemy by striking his weak points; killing (the last line may go to private counsel only).
 
 ## 2.16.6 (vulgate 2.17.7)
-व्यूढानीकैरतिबलैर्न युद्व्येदरिभिः सह ।  
+व्यूढानीकैरतिबलैर्न युध्येदरिभिः सह ।  
 इति बुद्धिमतां नीतिस्तन्ममापीह रोचते ॥2.16.6॥  
 
 EN (ours): One should not fight openly against very strong enemies with their forces drawn up: that is the policy of the wise, and I like it here too.
 
 Status: witness-checked  
-Check: the base wording differs from the critical edition in at least one line; base reading kept; line 1 reads अतिबलैर्न युद्व्येदरिभिः सह where the critical edition reads anubalair nopeyād balavattaram.
+Check: the base wording differs from the critical edition in at least one line; base reading kept; line 1 reads अतिबलैर्न युध्येदरिभिः सह where the critical edition reads anubalair nopeyād balavattaram; corrected 2026-12-29 युद्व्येत् -> युध्येत् (Kumbakonam print, Sabha, leaf n36, two readings; a broken letter; printed युद्ध्येत्).
 
 ## 2.16.7 (vulgate 2.17.8)
 अनवद्या ह्यसम्बुद्धाः प्रविष्टाः शत्रुसद्म तत् ।  
@@ -922,7 +922,7 @@ Check: small differences from the critical edition (spelling, one word or an end
 EN (ours): We who seek to free (the kings) from you are surely not Brahmins. I am Shauri, Hrishikesha; these two heroes are Pandavas; know me as Krishna, their cousin and your enemy.
 
 Status: single-source  
-Check: the other lines differ from the critical edition in wording; base reading kept; line 3 of this block is not in the critical edition (in the CE apparatus); corrected युयुक्षमाणास् -> मुमुक्षमाणास् (typo; CE, and Ganguli "desirous of liberating the captive monarchs from thee").
+Check: the other lines differ from the critical edition in wording; base reading kept; line 3 of this block is not in the critical edition (in the CE apparatus); corrected युयुक्षमाणास् -> मुमुक्षमाणास् (typo; CE, and Ganguli "desirous of liberating the captive monarchs from thee"); the Kumbakonam print (Sabha, leaf n43, read 2026-12-29) has युयुक्षमाणास्, so this reading rests on the critical edition.
 
 **Do not use in groups:** "know me as your enemy"; a challenge before a fight.
 

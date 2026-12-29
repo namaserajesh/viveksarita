@@ -190,14 +190,14 @@ Check: the base wording differs from the critical edition in at least one line; 
 
 ## 5.91.20 (vulgate 5.93.21)
 अपि वाचं भाषमाणस्य काव्यां  
-धर्मरामामर्थवतीमहिंस्राम् ।  
+धर्मारामामर्थवतीमहिंस्राम् ।  
 अवेक्षेरन्धार्तराष्ट्राः शमार्थं  
 मां च प्राप्तं कुरवः पूजयेयुः ॥5.91.20॥  
 
 EN (ours): If Dhritarashtra's sons weigh the words I speak, wise, devoted to right, full of sense and free of violence, for the sake of peace, the Kurus will honor me for having come.
 
 Status: witness-checked  
-Check: the base wording differs from the critical edition in at least one line; base reading kept; the critical edition reads समर्थां (apt) where the base reads शमार्थं (for peace).
+Check: the base wording differs from the critical edition in at least one line; base reading kept; the critical edition reads समर्थां (apt) where the base reads शमार्थं (for peace); corrected 2026-12-29 धर्मरामाम् -> धर्मारामाम् (Kumbakonam print, Udyoga 1907, leaf n162, two readings; a wrong vowel).
 
 ## 5.91.21 (vulgate 5.93.22)
 न चापि मम पर्याप्ताः सहिताः सर्वपार्थिवाः ।  

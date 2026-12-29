@@ -9,7 +9,7 @@
 EN (ours): For one whose heart melts with compassion toward all creatures, what need is there of knowledge, liberation, matted hair or a coat of ash?
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n88, one reading): agrees apart from spelling.
 
 ## 15.2
 एकमप्यक्षरं यस्तु गुरुः शिष्यं प्रबोधयेत् ।  
@@ -18,7 +18,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): If a guru teaches a disciple even a single syllable, there is no wealth on earth the disciple could give to be free of that debt.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n88, one reading): it reads एकमेवाक्षरं for our एकमप्यक्षरं; चानृणी for our सोऽनृणी; ours kept.
 
 ## 15.3
 खलानां कण्टकानां च द्विविधैव प्रतिक्रिया ।  
@@ -27,7 +27,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): For the wicked and for thorns there are only two remedies: smash their face with a shoe, or keep them far away.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n88, one reading): agrees apart from spelling.
 
 **Do not use in groups:** violence or threat.
 
@@ -40,7 +40,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Shri, the goddess of fortune, abandons a man who wears dirty clothes, leaves his teeth unclean, overeats, speaks harshly and sleeps at sunrise and sunset, even if he is the discus bearer, Vishnu.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n89, one reading): agrees apart from spelling.
 
 ## 15.5
 त्यजन्ति मित्राणि धनैर्विहीनं  
@@ -62,7 +62,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Wealth gained by injustice lasts ten years; when the eleventh year arrives it perishes root and all.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n89, one reading): it reads च विनश्यति for our तद्विनश्यति; ours kept.
 
 ## 15.7
 अयुक्तं स्वामिनो युक्तं युक्तं नीचस्य दूषणम् ।  
@@ -71,7 +71,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Wrong becomes right for a master, and right becomes a fault in a lowly man: nectar was death for Rahu, while poison is an ornament for Shankara.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n90, one reading): agrees apart from spelling.
 
 ## 15.8
 तद्भोजनं यद्द्विजभुक्तशेषं  
@@ -93,7 +93,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): A gem may roll at one's feet while glass is worn on the head, yet when the time comes to buy and sell, glass is glass and a gem is a gem.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n90, one reading): it reads लुठति for our लुण्ठति; ours kept.
 
 ## 15.10
 अनन्तशास्त्रं बहुलाश्च विद्याः  
@@ -104,7 +104,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The scriptures are endless and the branches of learning many, while time is short and obstacles are many; so pursue what is essential, as the swan draws milk out from water.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. 1905 print read again 2026-12-29 (leaf n90, one reading): it reads विद्या अल्पश्च for our विद्याः स्वल्पश्च; ours kept.
 
 ## 15.11
 दूरागतं पथि श्रान्तं वृथा च गृहमागतम् ।  
@@ -113,7 +113,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 EN (ours): One who eats without first honoring a guest who has come from far away, tired from the road and arriving unannounced, is called a chandala.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n91, one reading): agrees apart from spelling.
 
 **Do not use in groups:** caste.
 
@@ -124,16 +124,16 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): They read the four Vedas and many books of dharma yet do not know the Self, just as a ladle does not know the taste of the food it stirs.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n91, one reading): agrees apart from spelling.
 
 ## 15.13
 धन्या द्विजमयी नौका विपरीता भवार्णवे ।  
-तरन्त्यधोगताः सर्वे उपरिष्ठाः पतन्त्यधः ॥15.13॥  
+तरन्त्यधोगताः सर्वे उपरिस्थाः पतन्त्यधः ॥15.13॥  
 
 EN (ours): Blessed is the boat made of brahmins, which works in reverse on the ocean of worldly life: all who go beneath it cross over, and those who stay above it fall down.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n91, two readings, the second by the main session). Corrected 2026-12-29: उपरिष्ठाः → उपरिस्थाः (the 1905 print and the Lahore 1888 print agree; spelling).
 
 **Do not use in groups:** caste.
 
@@ -146,7 +146,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The moon, store of nectar and lord of herbs, whose body is nectar and who is full of radiance, still loses its rays on entering the sun's disk; who does not become small on sitting in another's house?
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n92, one reading): it reads औषधीनाम् for our ओषधीनां; ours kept.
 
 ## 15.15
 अलिरयं नलिनीदलमध्यगः  
@@ -157,7 +157,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): This bee, which once dwelt among lotus petals, drowsy with the intoxication of lotus nectar, has by fate come to a foreign land and now prizes the juice of the kutaja flower.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n92, one reading): agrees apart from spelling.
 
 ## 15.16
 पीतः क्रुद्धेन तातश्चरणतलहतो वल्लभो येन रोषाद्  
@@ -168,7 +168,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): [Lakshmi speaks:] One of them in anger drank up my father, another in rage kicked my beloved with the sole of his foot, from childhood the best of brahmins keep my rival in their mouths, and every day they cut down my home to worship the lord of Uma. Grieved by all this, Lord, I rightly abandon the homes of brahmins.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Corrected: पर्तिदिवस → प्रतिदिवस (typo; second Wikisource copy reads प्रतिदिवस).
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n92, one reading): it reads पीतोगस्त्येन (names the sage Agastya) for our पीतः क्रुद्धेन; वल्लभोऽन्येन for our वल्लभो येन; वदाहं for our सदाहं; द्विजकुलसदनं नाथ नित्यं for our द्विजकुलनिलयं नाथ युक्तं; ours kept. Corrected: पर्तिदिवस → प्रतिदिवस (typo; second Wikisource copy reads प्रतिदिवस).
 
 **Do not use in groups:** religion-specific.
 
@@ -181,7 +181,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): There are many kinds of bonds, but the bond made of the rope of love is of another kind: the bee, skilled at boring through wood, lies helpless inside the closed lotus.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n93, one reading): agrees apart from spelling.
 
 ## 15.18
 उर्व्यां कोऽपि महीधरो लघुतरो दोर्भ्यां धृतो लीलया  
@@ -192,7 +192,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): You once held up a rather small mountain on earth in your arms as a game, and for that you are always praised in heaven and on earth as the lifter of Govardhana; I carry you, who bear the three worlds, on the tips of my breasts, and that is not counted at all. What use are many words, Keshava: fame comes by merit.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n94, one reading): it has this verse once, as its 15.19, with विदितो गोवर्द्धनोद्धारकः for our सततं गोवर्धनो गीयसे; ours kept.
 
 **Do not use in groups:** sexual content.
 

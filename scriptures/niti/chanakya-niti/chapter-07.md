@@ -18,7 +18,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. 
 EN (ours): One who drops all shyness in dealings over money and grain, in gathering knowledge, in eating, and in business will be happy.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n40, one reading): agrees apart from spelling.
 
 ## 7.3
 सन्तोषामृततृप्तानां यत्सुखं शान्तिरेव च ।  
@@ -27,7 +27,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The happiness and calm known to those satisfied with the nectar of contentment never come to those greedy for wealth who keep running here and there.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n40, one reading): agrees apart from spelling.
 
 ## 7.4
 सन्तोषस्त्रिषु कर्तव्यः स्वदारे भोजने धने ।  
@@ -36,7 +36,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Be content with three things: your own wife, your food, and your wealth; never be content with three: study, prayer (japa), and giving.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n40, one reading): agrees apart from spelling.
 
 ## 7.5
 विप्रयोर्विप्रवह्न्योश्च दम्पत्योः स्वामिभृत्ययोः ।  
@@ -63,7 +63,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Keep five cubits from a cart, ten cubits from a horse, a thousand cubits from an elephant, and from a wicked person keep away by leaving the country.
 
 Status: witness-checked  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked (agrees with this reading).
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: read 2026-12-29 (leaf n41, one reading): it reads हस्तिनं तु सहस्रेण for our हस्ती हस्तसहस्रेण; ours kept.
 
 **Do not use in groups:** private counsel only: aimed at a named person it is a personal attack.
 
@@ -85,7 +85,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Brahmins rejoice at a meal, peacocks at the rumble of clouds, good people at the prosperity of others, and the wicked at the misfortunes of others.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n41, one reading): agrees apart from spelling.
 
 ## 7.10
 अनुलोमेन बलिनं प्रतिलोमेन दुर्जनम् ।  
@@ -112,7 +112,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Do not be too straight; go and look at a forest, where the straight trees are cut down and the crooked ones are left standing.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n42, one reading): agrees apart from spelling.
 
 ## 7.13
 यत्रोदकं तत्र वसन्ति हंसास्  
@@ -123,7 +123,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Swans live where there is water and abandon the place once it dries up; a person should not be like the swan, leaving and coming back again and again.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n42, one reading): it reads पुनराश्रयन्तः for our पुनराश्रयन्ते; ours kept.
 
 ## 7.14
 उपार्जितानां वित्तानां त्याग एव हि रक्षणम् ।  
@@ -132,7 +132,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Giving away the wealth you have earned is the very way to protect it, just as an outlet keeps safe the water held in a tank.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n43, one reading): it reads परिस्रव for our परीवाह; ours kept.
 
 ## 7.15
 यस्यार्थस्तस्य मित्राणि यस्यार्थस्तस्य बान्धवाः ।  
@@ -141,7 +141,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Whoever has money has friends, whoever has money has relatives; whoever has money counts as a man in the world, and whoever has money truly lives.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n43, one reading): agrees apart from spelling.
 
 **Do not use in groups:** money-worship or cynicism.
 
@@ -154,7 +154,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Those who have come from heaven into this world of the living carry four marks in the body: a habit of giving, sweet speech, worship of the gods, and satisfying brahmins.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Corrected: ब्राहणतर्पणं → ब्राह्मणतर्पणं (typo; second Wikisource copy reads ब्राह्मण).
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n43, one reading): agrees apart from spelling. Corrected: ब्राहणतर्पणं → ब्राह्मणतर्पणं (typo; second Wikisource copy reads ब्राह्मण).
 
 **Do not use in groups:** religion-specific.
 
@@ -167,7 +167,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Violent anger, bitter speech, poverty, enmity with one's own people, company of the base, and service to the lowborn are marks in the body of those who have come from hell.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n44, one reading): agrees apart from spelling.
 
 **Do not use in groups:** caste.
 
@@ -180,7 +180,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Go to a lion's den and you may find a pearl from an elephant's forehead; go to a jackal's lair and you find only a calf's tail and scraps of donkey hide.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n44, one reading): it reads करिकपोल for our करिकपाल; लभ्यते for our प्राप्यते; ours kept.
 
 ## 7.19
 शुनः पुच्छमिव व्यर्थं जीवितं विद्यया विना ।  
@@ -189,7 +189,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Life without learning is as useless as a dog's tail, which can neither cover its private parts nor drive off biting flies.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n44, one reading): agrees apart from spelling.
 
 ## 7.20
 वाचां शौचं च मनसः शौचमिन्द्रियनिग्रहः ।  
@@ -198,7 +198,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Purity of speech, purity of mind, control of the senses, and compassion toward all beings: this is the purity of those who seek the highest goal.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n45, one reading): agrees apart from spelling (printed सौचमिन्द्रियनिग्रहः).
 
 ## 7.21
 पुष्पे गन्धं तिले तैलं काष्ठेऽग्निं पयसि घृतम् ।  
@@ -207,4 +207,4 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): As fragrance lies in a flower, oil in sesame, fire in wood, ghee in milk and jaggery in sugarcane, so see the Self within the body through discernment.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n45, one reading): agrees apart from spelling.

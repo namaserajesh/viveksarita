@@ -38,13 +38,13 @@ v:Chanakya 10.14	bhakti	विष्णुभक्ताश्च	accepted	Devo
 v:Chanakya 10.15	shoka	का तत्र परिदेवना	accepted	Like birds parting at dawn, separation is no cause for grief.	Partings are natural; why grieve.
 v:Chanakya 10.16	viveka	बुद्धिर्यस्य बलं तस्य	accepted	Intelligence is the real strength.	Intelligence is strength: the hare beats the lion.
 v:Chanakya 10.17	bhakti	त्वत्पादाम्बुजसेवनेन	accepted	Trusting God, spend time serving his feet.	Serving the Lord's lotus feet.
-v:Chanakya 10.2	vak	शास्त्रपूतं वदेद्वाक्यः	accepted	Speak only checked words.	Speak words checked against scripture.
+v:Chanakya 10.2	vak	शास्त्रपूतंवदेद्वाक्यं	accepted	Speak only checked words.	Speak words checked against scripture.
 v:Chanakya 10.2	viveka	मनःपूतं समाचरेत्	accepted	Act on what the mind judges pure.	Act on what the mind judged pure.
 v:Chanakya 10.20	shoka	शोकेन रोगा वर्धन्ते	refused	Grief makes diseases grow.	LIST: grief one item in what-increases-what list.
 v:Chanakya 10.3	vidya	विद्यार्थी चेत्त्यजेत्सुखम्	accepted	Learning demands giving up comfort.	Seeker of learning gives up comfort.
 v:Chanakya 10.5	daiva	निर्धनं धनिनं विधिः	accepted	Fate reverses fortunes.	Fate raises and lowers men.
 v:Chanakya 10.6	lobha	लुब्धानां याचकः शत्रुर्	accepted	The greedy hate those who ask.	To the greedy a beggar is an enemy.
-v:Chanakya 10.6	murkha	मूर्खानां बोधको रिपुः	accepted	Fools hate their advisers.	To fools an adviser is a foe.
+v:Chanakya 10.6	murkha	मूर्खाणांबोधकोरिपुः	accepted	Fools hate their advisers.	To fools an adviser is a foe.
 v:Chanakya 10.7	vidya	येषां न विद्या	accepted	Without learning and virtue, people are beasts.	Those without learning are beasts.
 v:Chanakya 10.8	vidya	अन्तःसारविहीनानामुपदेशो न जायते	accepted	Teaching fails without inner substance.	Instruction needs inner substance.
 v:Chanakya 10.9	viveka	यस्य नास्ति स्वयं प्रज्ञा	accepted	Scripture cannot help one without his own judgment.	Scripture useless without one's own wisdom.
@@ -67,8 +67,7 @@ v:Chanakya 12.11	kshama	क्षमा पुत्रः	accepted	Forbearance 
 v:Chanakya 12.11	satya	सत्यं माता	accepted	Truth is one's mother.	Truth is my mother.
 v:Chanakya 12.12	anitya	अनित्यानि शरीराणि	accepted	Bodies and wealth do not last.	Bodies do not last.
 v:Chanakya 12.12	dharma	कर्तव्यो धर्मसंग्रहः	accepted	Store up righteous deeds.	Store up dharma since death is near.
-v:Chanakya 12.13	bhakti	अहं कृष्णचरणोत्सवः	accepted	Delight in Krishna's feet.	I delight in Krishna's feet.
-v:Chanakya 12.14	lobha	परद्रव्याणि लोष्ठवत्	accepted	See others' property as a clod of earth.	Others' property as a clod of earth.
+v:Chanakya 12.14	lobha	परद्रव्याणिलोष्टवत्	accepted	See others' property as a clod of earth.	Others' property as a clod of earth.
 v:Chanakya 12.14	pandita	यः पश्यति स पण्डितः	accepted	Marks of the truly wise.	He who sees thus is wise.
 v:Chanakya 12.17	dharma	धर्मो मित्रं मृतस्य च	accepted	Dharma is the friend after death.	Dharma is the friend of the dead.
 v:Chanakya 12.17	vidya	विद्या मित्रं प्रवासे	accepted	Learning is a friend abroad.	Learning is a friend abroad.
@@ -120,7 +119,7 @@ v:Chanakya 14.1	vak	सुभाषितम्	accepted	Wise speech is one of e
 v:Chanakya 14.10	vak	तस्य ब्रूयात्सदा प्रियम्	accepted	Speak pleasingly to those you need.	Speak pleasing words to gain ends.
 v:Chanakya 14.12	vishvasa	नित्यं यत्नेन सेव्यानि	accepted	Approach dangerous people and things with caution.	Approach six dangers with care: how far to trust.
 v:Chanakya 14.13	dharma	यस्य धर्मः स जीवति	accepted	Only a life of dharma has purpose.	He lives whose dharma lives.
-v:Chanakya 14.14	dama	गां चरन्ती निवारय	accepted	Restrain the senses to master the world.	Keep senses from their objects.
+v:Chanakya 14.14	dama	गांचरन्तींनिवारय	accepted	Restrain the senses to master the world.	Keep senses from their objects.
 v:Chanakya 14.15	krodha	आत्मशक्तिसमं कोपं	accepted	Anger proportioned to one's strength.	Anger matched to one's strength.
 v:Chanakya 14.15	pandita	यो जानाति स पण्डितः	accepted	Marks of the wise.	He who knows these is wise.
 v:Chanakya 14.15	vak	प्रस्तावसदृशं वाक्यं	accepted	Speech fitting the occasion.	Speech that suits the occasion.
@@ -174,7 +173,6 @@ v:Chanakya 16.4	anitya	कः कालस्य न गोचरत्वमग
 v:Chanakya 16.4	mada	कोऽर्थान्प्राप्य न गर्वितो	accepted	Wealth breeds pride.	Wealth breeds pride.
 v:Chanakya 16.5	kama	तथापि तृष्णा	accepted	Craving for the impossible.	Craving for the golden deer.
 v:Chanakya 16.5	moha	विनाशकाले विपरीतबुद्धिः	accepted	When ruin nears, judgment turns perverse.	Mind turns perverse near ruin.
-v:Chanakya 16.6	sadhu	गुणैरुत्तमतां याति	accepted	Greatness comes from virtue, not position.	Greatness through virtues, not seat.
 v:Chanakya 16.7	sadhu	गुणाः सर्वत्र पूज्यन्ते	accepted	Virtue, not riches, is honored everywhere.	Virtues honored, not riches.
 v:Chanakya 16.8	mada	स्वयं प्रख्यापितैर्गुणैः	accepted	Self-praise diminishes even the great.	Proclaiming one's own virtues diminishes.
 v:Chanakya 16.9	viveka	विवेकिनमनुप्राप्ता	accepted	Virtues shine in a discerning person.	Virtues charm in a discerning person.
@@ -191,7 +189,7 @@ v:Chanakya 17.3	tapas	तत्सर्वं तपसा साध्यं	a
 v:Chanakya 17.4	lobha	लोभश्चेदगुणेन किं	accepted	Greed is vice enough.	Greed needs no other vice.
 v:Chanakya 17.4	satya	सत्यं चेत्तपसा च किं	accepted	Truth outweighs austerity.	Truth outweighs austerity.
 v:Chanakya 17.4	vidya	सद्विद्या यदि किं	accepted	True learning outweighs wealth.	True learning outweighs wealth.
-v:Chanakya 17.5	dana	न दत्तमुपतिष्ठते	accepted	What one has not given does not come back.	What was not given does not come back.
+v:Chanakya 17.5	dana	नादत्तमुपतिष्ठते	accepted	What one has not given does not come back.	What was not given does not come back.
 v:Chanakya 17.7	dana	नान्नोदकसमं दानं	accepted	No gift equals food and water.	No gift equals food and water.
 v:Chanakya 17.8	durjana	सर्वाङ्गे दुर्जने विषम्	accepted	The wicked are poison in every limb.	Wicked person's poison in every limb.
 v:Chanakya 2.10	dharma	नीतिज्ञाः शीलसम्पन्ना	accepted	Train children in right conduct.	Train sons in good conduct.

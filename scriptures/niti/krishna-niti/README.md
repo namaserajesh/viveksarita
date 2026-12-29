@@ -179,7 +179,7 @@ wording differs, the row quotes only the words both texts share, or says what th
 | If they suspect your motives anyway | **5.91.14** | हृदयस्य च मे प्रीतिरानृण्यं च भविष्यति। | I will still have the satisfaction of my own heart, and I will have paid my debt |
 | Choosing whom to listen to | **5.122.25** | मुख्यानमात्यानुत्सृज्य यो निहीनान्निषेवते। स घोरामापदं प्राप्य नोत्तारमधिगच्छति। | Whoever casts off his leading counselors and courts lowly ones falls into dreadful trouble and finds no way out |
 | Dealing falsely with honest people | **5.122.38** | आत्मानं तक्षति ह्येष वनं परशुना यथा। | He cuts himself down as an axe cuts a forest (the man who behaves falsely toward those who behave rightly) |
-| Facing a far stronger opponent: do not take it on head on | **2.16.6** | व्यूढानीकैरतिबलैर्न युद्व्येदरिभिः सह। | One should not fight openly against very strong enemies with their forces drawn up (the critical edition words this line differently) |
+| Facing a far stronger opponent: do not take it on head on | **2.16.6** | व्यूढानीकैरतिबलैर्न युध्येदरिभिः सह। | One should not fight openly against very strong enemies with their forces drawn up (the critical edition words this line differently) |
 | Before a hard negotiation: know their weak points, cover your own | **2.16.5** | पररन्ध्रे पराक्रान्ताः स्वरन्ध्रावरणे स्थिताः। | Striking at the other side's weak points while keeping our own covered (the verse is about finishing an enemy; take the method only) |
 | Holding back from a contest that cannot be avoided | **2.16.2** | न चापि कञ्चिदमरमयुद्धेनानुशुश्रुम। | We have never heard of anyone made immortal by keeping out of a fight |
 | A wrong one could stop and does not | **2.20.9** | अस्मांस्तदेनोपगच्छेत्कृतं बार्हद्रथ त्वया। वयं हि शक्ता धर्मस्य रक्षणे धर्मचारिणः। | That wrong you have done, son of Brihadratha, would fall on us; for we follow what is right and are able to protect it |
@@ -265,7 +265,7 @@ fix; real variant readings of the vulgate were kept and are described in the Che
 
 **Presentation changes (not corrections):** danda marks normalized (the base types `।।` for `॥`), the base's quote marks
 around added passages removed (each such block says so), the double hyphens the base uses as line-break marks in the Karna chapter removed, and
-one invisible joiner character removed (8.72.65). The base's spelling खङ्ग for खड्ग (sword) in 8.72.2, 7, 8 is kept.
+one invisible joiner character removed (8.72.65). The base's खङ्ग for खड्ग (sword) in 8.72.2, 7, 8 was kept until 2026-12-29, when the print was found to read खड्ग.
 
 **Result (2026-11-15):**
 - 295 blocks across seven files (296 since the 8.49.50ab split described below); 55 corrections, all listed below; 76
@@ -421,7 +421,7 @@ one second-build correction that rested on Ganguli alone (vulgate 2.17.5) was wi
 | `udyoga-5-122-to-duryodhana.md` | 5.124.28 (5.122.26) | वृणीति -> वृणीते | typo; CE |
 | `udyoga-5-122-to-duryodhana.md` | 5.124.29 (5.122.27) | तत्वं विरुद्धा तैर्वीरैस्येतत्राणमिच्छसि -> स त्वं विरुध्य तैर्वीरैरन्येभ्यस्त्राणमिच्छसि | corrupt half-line, a syllable short; restored from CE, which Ganguli follows: "having quarrelled with those ... thou seekest protection from others" |
 | `udyoga-5-122-to-duryodhana.md` | 5.124.32 (5.122.30) | सम्यङ्भहाबाहो -> सम्यङ्महाबाहो | typo; CE |
-| `udyoga-5-122-to-duryodhana.md` | 5.124.35 (5.122.33) | पृथक्व -> पृथक्तु | typo; CE |
+| `udyoga-5-122-to-duryodhana.md` | 5.124.35 (5.122.33) | पृथक्व -> पृथक्तु | typo; CE (changed to पृथक्च on 2026-12-29, below) |
 | `udyoga-5-122-to-duryodhana.md` | 5.124.42 (5.122.40cd+41ab) | बुद्व्यते -> बुध्यते | typo; CE |
 | `udyoga-5-122-to-duryodhana.md` | 5.124.44 (5.122.42cd+43ab) | संप्रीपमाणस्त्वं -> संप्रीयमाणस्त्वं | typo; CE |
 | `udyoga-5-122-to-duryodhana.md` | 5.124.45 (5.122.43cd+44ab) | त्राणमाशससऽन्वतः -> त्राणमाशंससेऽन्यतः | typo; CE |
@@ -494,13 +494,42 @@ one second-build correction that rested on Ganguli alone (vulgate 2.17.5) was wi
 | `shanti-12-46-54-55-sending-to-bhishma.md` | 12.53.37 (12.54.37) | पृष्टेन न सता -> पृष्टेन च सता | Kumbakonam print, Shanti 53.37, read twice independently; CE agrees (2026-11-22) |
 | `shanti-12-82-narada.md` | 12.81.31 (12.82.30ef) | वादवाः -> यादवाः | Kumbakonam print, Shanti 81.31, read twice independently (2026-11-22) |
 | `shanti-12-223-why-narada-is-honored.md` | 12.237.18 (12.223.17) | कामार्थै -> कामार्थे | Kumbakonam print, Shanti 237.18, read twice independently; Ganguli agrees (2026-11-22) |
+| `udyoga-5-29-reply-to-sanjaya.md` | 5.29.4abcd (vulgate 5.29.4) | जानामि -> जानासि | Kumbakonam print, Udyoga 1907, leaf n47, two readings, the second by the main session; the critical edition agrees (2026-12-29) |
+| `udyoga-5-29-reply-to-sanjaya.md` | 5.29.4ef+5ab (vulgate 5.29.5) | कस्मान्साधु -> कस्मात्साधु | Kumbakonam print, Udyoga 1907, leaf n48, two readings, the second by the main session; a wrong letter (2026-12-29) |
+| `udyoga-5-29-reply-to-sanjaya.md` | 5.29.12ef+13ab (vulgate 5.29.14) | समीहितः -> समाहितः | Kumbakonam print, Udyoga 1907, leaf n48, two readings, the second by the main session; a wrong vowel (2026-12-29) |
+| `udyoga-5-29-reply-to-sanjaya.md` | 5.29.33 (vulgate 5.29.39) | प्रतिलोम्यान् -> प्रातिलोम्यान् | Kumbakonam print, Udyoga 1907, leaf n50, two readings, the second by the main session; a wrong vowel (2026-12-29) |
+| `udyoga-5-29-reply-to-sanjaya.md` | 5.29.35abcd (vulgate 5.29.41) | सभाया- अथेच्छसे -> सभायामथेच्छसे | Kumbakonam print, Udyoga 1907, leaf n50, two readings, the second by the main session; the म् was lost at the line end (2026-12-29) |
+| `udyoga-5-91-to-vidura.md` | 5.91.20 (vulgate 5.93.21) | धर्मरामाम् -> धर्मारामाम् | Kumbakonam print, Udyoga 1907, leaf n162, two readings, the second by the main session; a wrong vowel (2026-12-29) |
+| `udyoga-5-93-assembly-speech.md` | 5.93.2 (vulgate 5.95.2) | धर्मान्ते -> घर्मान्ते | Kumbakonam print, Udyoga 1907, leaf n164, two readings, the second by the main session; the end of summer, as our meaning has it (2026-12-29) |
+| `udyoga-5-93-assembly-speech.md` | 5.93.31 (vulgate 5.95.31) | राथिनो -> रथिनो | Kumbakonam print, Udyoga 1907, leaf n165, two readings, the second by the main session; chariot fighters; a wrong vowel (2026-12-29) |
+| `udyoga-5-93-assembly-speech.md` | 5.93.37 (vulgate 5.95.37) | प्राप्तोऽस्मिन् -> प्राप्तेऽस्मिन् | Kumbakonam print, Udyoga 1907, leaf n166, two readings, the second by the main session; grammar (2026-12-29) |
+| `udyoga-5-122-to-duryodhana.md` | 5.122.33 (vulgate 5.124.35) | पृथक्तु -> पृथक्च | Kumbakonam print, Udyoga 1907, leaf n196, two readings, the second by the main session; a wrong letter (2026-12-29) |
+| `udyoga-5-126-reply-and-counsel-to-elders.md` | 5.126.4 (vulgate 5.128.4) | श्रियां -> श्रिया | Kumbakonam print, Udyoga 1907, leaf n200, two readings, the second by the main session; a stray anusvara (2026-12-29) |
+| `sabha-2-13-to-2-20-jarasandha.md` | 2.13.61 (vulgate 2.14.72) | महाबल -> महाबले | Kumbakonam print, Sabha, leaf n33, two readings, the second by the main session; the mighty one is Jarasandha (2026-12-29) |
+| `sabha-2-13-to-2-20-jarasandha.md` | 2.16.6 (vulgate 2.17.7) | युद्व्येत् -> युध्येत् | Kumbakonam print, Sabha, leaf n36, two readings, the second by the main session; a broken letter; printed युद्ध्येत् (2026-12-29) |
+| `shanti-12-82-narada.md` | 12.82.24 (vulgate 12.81.24) | भारमनङ्वान् -> भारमनड्वान् | Kumbakonam print, Shanti 1908, leaf n88, two readings, the second by the main session; ox; a wrong letter (2026-12-29) |
+| `shanti-12-82-narada.md` | 12.82.28 (vulgate 12.81.28) | षाङ्गुण्यस्य -> षाड्गुण्यस्य | Kumbakonam print, Shanti 1908, leaf n88, two readings, the second by the main session; the six measures; a wrong letter (2026-12-29) |
+| `shanti-12-223-why-narada-is-honored.md` | Not in the critical edition (after 12.223.17; vulgate 12.237.19) | भक्तिमान्य -> भक्तिमान्स | Kumbakonam print, Shanti 1908, leaf n343, two readings, the second by the main session; a wrong letter (2026-12-29) |
+| `karna-8-49-truth-and-falsehood.md` | 8.49.33 (vulgate 8.72.39) | वलाकस्य -> बलाकस्य | Kumbakonam print, Karna, leaf n142, two readings, the second by the main session; the hunter Balaka, as in 8.49.31, 34 and 40 (2026-12-29) |
+| `karna-8-49-truth-and-falsehood.md` | 8.49.2 (vulgate 8.72.2) | खङ्गं -> खड्गं | Kumbakonam print, Karna, leaf n140, two readings, the second by the main session; sword; a wrong letter (2026-12-29) |
+| `karna-8-49-truth-and-falsehood.md` | 8.49.6cd (vulgate 8.72.7) | खङ्गं -> खड्गं | Kumbakonam print, Karna, leaf n141, two readings, the second by the main session; sword; a wrong letter (2026-12-29) |
+| `karna-8-49-truth-and-falsehood.md` | 8.49.7 (vulgate 8.72.8) | खङ्ग -> खड्ग | Kumbakonam print, Karna, leaf n141, two readings, the second by the main session; sword; a wrong letter (2026-12-29) |
+
+**2026-12-29, the whole text read against the print.** Every block of the thirteen files was read once by a reader who had not
+seen our text, on page images of the Kumbakonam print (Sabha `in.gov.ignca.9003`; Udyoga
+`ivpy_sriman-mahabharatam-udyoga-parva-v-by-vyasa-edited-by-t-r-krishnacharya-and`; Karna `in.gov.ignca.9008`; Stri
+`rdgr-sriman-mahabharatam-stri-parva-edited-by-tr-krishn`; Shanti
+`ducg_sriman-mahabharatam-shanti-parva-adhyay-30-374-by-t.-r.-krishnacharya-t.-r.-vyas`), and compared by script. Each of the
+twenty corrections above was then seen again on the page by the main session, and approved by Rajesh Namase, 2026-12-29. The top
+lines of two pages (2.20.24 and the second line of 12.46.23) were read by the main session only. The print's 2.22.25 (our 2.20.23)
+has युयुक्षमाणास्, so the correction to मुमुक्षमाणास् rests on the critical edition alone. Statuses are unchanged.
 
 **Readings left as printed, though doubtful:** 12.81.31 वादवाः (probably यादवाः), 5.95.31 राथिनो (probably रथिनो), 8.72.2
 शंम (perhaps शंस), 8.72.32 सतिः (probably मतिः), 8.72.53 दृष्टपूर्वश्रुतो, 8.72.62 सर्वजात्या, 8.72.87 यदा ह्यं, and the second
 line of 5.124.13. No witness gives the likely word, so none was changed. **2026-11-22:** the Kumbakonam print settled
 12.81.31, 8.72.2 and 8.72.87 (corrected, see the table above) and attests the second line of 5.124.13 as printed; it
 also prints सतिः, दृष्टपूर्वश्रुतो and सर्वजात्या as the base does, so those three stay doubtful. 5.95.31 राथिनो was not part
-of that check.
+of that check. It was corrected to रथिनो on 2026-12-29.
 
 **Second build, readings left as printed, though doubtful:** 2.15.19 प्रत्यत्युद्ध्यन्त (not a known form; the critical
 edition reads anurudhyante), 2.15.24 line 3 (a garbled repeat, a syllable over the meter), 5.29.27 देवं (the tail of a

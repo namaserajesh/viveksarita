@@ -9,7 +9,7 @@
 EN (ours): Child, if you want liberation, shun the pleasures of the senses like poison, and drink forbearance, honesty, compassion, purity and truth like nectar.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n52, one reading): agrees apart from spelling.
 
 ## 9.2
 परस्परस्य मर्माणि ये भाषन्ते नराधमाः ।  
@@ -18,7 +18,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The basest of men, who expose each other's weak points, perish themselves like a snake trapped inside an anthill.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n52, one reading): agrees apart from spelling.
 
 ## 9.3
 गन्धः सुवर्णे फलमिक्षुदण्डे  
@@ -40,7 +40,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Among all medicines amrita is chief, among all pleasures eating is chief, among all the senses the eye is chief, and among all the limbs the head is chief.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n52, one reading): agrees apart from spelling.
 
 ## 9.5
 दूतो न संचरति खे न चलेच्च वार्ता  
@@ -51,7 +51,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): No messenger travels through the sky, no news moves there, no one has announced it beforehand and no meeting takes place, yet the excellent brahmin correctly foretells eclipses of the sun and moon; how can he not be learned?
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n53, one reading): agrees apart from spelling.
 
 ## 9.6
 विद्यार्थी सेवकः पान्थः क्षुधार्तो भयकातरः ।  
@@ -60,7 +60,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A student, a servant, a traveler, a hungry person, a frightened person, a storekeeper and a doorkeeper: wake these seven if they are asleep.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n53, one reading): it reads प्रतिहारश्च for our प्रतिहारी च; ours kept.
 
 ## 9.7
 अहिं नृपं च शार्दूलं वृद्धं च बालकं तथा ।  
@@ -78,7 +78,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Brahmins who have only half studied the Vedas and who eat food given by shudras: what can they achieve? They are like snakes without venom.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n54, one reading): it reads अर्थाधीताश्च (who study for money) for our अर्धाधीताश्च; शूद्रान्नभोजिनः for our शूद्रान्नभोजनाः; ours kept.
 
 **Do not use in groups:** caste.
 
@@ -89,7 +89,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): If a man's anger brings no fear and his pleasure brings no money, and he can neither punish nor reward, what can his anger do?
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n54, one reading): agrees apart from spelling.
 
 ## 9.10
 निर्विषेणापि सर्पेण कर्तव्या महती फणा ।  
@@ -98,16 +98,16 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Even a snake without venom should spread a large hood; venom or no venom, a show of menace is enough to frighten.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n54, one reading): it reads फटाटोपो for our घटाटोपो; ours kept.
 
 ## 9.11
 प्रातर्द्यूतप्रसङ्गेन मध्याह्ने स्त्रीप्रसङ्गतः ।  
-रात्रौ चौरप्रसङ्गेन कालो गच्छन्ति धीमताम् ॥9.11॥  
+रात्रौ चौरप्रसङ्गेन कालो गच्छति धीमताम् ॥9.11॥  
 
 EN (ours): The wise pass the morning with talk of gambling, midday with talk of women, and the night with talk of the thief.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n54, two readings, the second by the main session). Corrected 2026-12-29: गच्छन्ति → गच्छति (the 1905 print and the Lahore 1888 print agree; a singular verb with कालो).
 
 **Do not use in groups:** read literally it sounds sexual (gambling, women, a thief); traditionally an allusion to the Mahabharata, Ramayana and Krishna, which a group will not read.
 
@@ -140,4 +140,4 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Poverty looks dignified with fortitude, shabby clothes with cleanliness, poor food with warmth, and plain looks with good character.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n56, one reading): it reads शीलयुता for our शीलतया; ours kept.

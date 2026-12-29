@@ -8,8 +8,8 @@
 
 EN (ours): Those who learn from books alone, without studying in a teacher's presence, do not shine in an assembly, just like women pregnant by a lover.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n100, one reading): it reads शोभेत for our शोभन्ते; ours kept.
 
 **Do not use in groups:** misogyny.
 
@@ -30,8 +30,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: checke
 
 EN (ours): Whatever is far off, whatever is hard to win, whatever lies at a great distance can all be achieved by austerity, for austerity is hard to overcome.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n101, one reading): agrees apart from spelling.
 
 ## 17.4
 लोभश्चेदगुणेन किं पिशुनता यद्यस्ति किं पातकैः  
@@ -41,26 +41,26 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): If there is greed, what need of other vices? If there is backbiting, what need of sins? If there is truth, what need of austerity? If the mind is pure, what need of pilgrimage? If there is goodness of heart, what need of other virtues? If there is greatness, what need of ornaments? If there is true learning, what need of wealth? If there is infamy, what need of death?
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n101, one reading): agrees apart from spelling.
 
 ## 17.5
 पिता रत्नाकरो यस्य लक्ष्मीर्यस्य सहोदरा ।  
-शङ्खो भिक्षाटनं कुर्यान्न दत्तमुपतिष्ठते ॥17.5॥  
+शङ्खो भिक्षाटनं कुर्यान्नादत्तमुपतिष्ठते ॥17.5॥  
 
 EN (ours): The conch, whose father is the ocean and whose sister is Lakshmi, still goes begging for alms: what one has not given does not come to one.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n102, two readings, the second by the main session). Corrected 2026-12-29: कुर्यान्न दत्तम् → कुर्यान्नादत्तम् (the 1905 print and the Lahore 1888 print agree; what is not given does not come, as our meaning has it). It also reads सहोदरी for our सहोदरा; ours kept.
 
 ## 17.6
-अशक्तस्तु भवेत्साधुर्ब्रह्मचारी व निर्धनः ।  
+अशक्तस्तु भवेत्साधुर्ब्रह्मचारी च निर्धनः ।  
 व्याधितो देवभक्तश्च वृद्धा नारी पतिव्रता ॥17.6॥  
 
 EN (ours): A man without power becomes a saint, a penniless man a celibate, a sick man devoted to God, and an old woman a faithful wife.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n102, two readings, the second by the main session). Corrected 2026-12-29: ब्रह्मचारी व → ब्रह्मचारी च (the 1905 print and the Lahore 1888 print agree; a wrong letter). It also reads व्याधिष्ठो for our व्याधितो; ours kept.
 
 **Do not use in groups:** money-worship or cynicism.
 
@@ -70,8 +70,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): No gift equals food and water, no lunar day equals Dvadashi, no mantra is higher than the Gayatri, and no deity is higher than one's mother.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n102, one reading): agrees apart from spelling.
 
 **Do not use in groups:** religion-specific.
 
@@ -81,8 +81,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): A Takshaka snake's poison is in its fangs, a fly's in its head and a scorpion's in its tail, but a wicked person's poison is in every limb.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n103, one reading): it reads मक्षिकाया विषं शिरः for our मक्षिकायास्तु मस्तके; दुर्जनो for our दुर्जने; ours kept.
 
 **Do not use in groups:** private counsel only: aimed at a named person it is a personal attack.
 
@@ -92,30 +92,30 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): A woman who fasts and keeps vows without her husband's permission shortens her husband's life, and such a woman goes to hell.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n103, one reading): it reads उपोष्य for our ह्युपोष्य; आयुराहरते for our आयुष्यं हरते; ours kept.
 
 **Do not use in groups:** misogyny.
 
 ## 17.10
 न दानैः शुध्यते नारी नोपवासशतैरपि ।  
-न तीर्थसेवया तद्वद्भर्तुः पदोदकैर्यथा ॥17.10॥  
+न तीर्थसेवया तद्वद्भर्तुः पादोदकैर्यथा ॥17.10॥  
 
 EN (ours): A woman is purified less by gifts, by hundreds of fasts or by visiting holy places than by the water that has washed her husband's feet.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n103, two readings, the second by the main session). Corrected 2026-12-29: पदोदकैः → पादोदकैः (the 1905 print and the Lahore 1888 print agree; a wrong vowel). It also reads उपवासशतैरपि for our नोपवासशतैरपि; ours kept.
 
 **Do not use in groups:** misogyny.
 
 ## 17.11
-पादशेषं पीतशेषं सन्ध्याशेषं तथैव च ।  
+पाद्यशेषं पीतशेषं सन्ध्याशेषं तथैव च ।  
 श्वानमूत्रसमं तोयं पीत्वा चान्द्रायणं चरेत् ॥17.11॥  
 
 EN (ours): Water left over from washing the feet, from drinking, or from the sandhya rite is equal to dog's urine; one who drinks it should perform the Chandrayana penance.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n103, two readings, the second by the main session). Corrected 2026-12-29: पादशेषं → पाद्यशेषं (the 1905 print and the Lahore 1888 print agree; water for the feet, as our meaning has it).
 
 **Do not use in groups:** religion-specific.
 
@@ -127,8 +127,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): Giving adorns the hand more than a bracelet does; bathing purifies more than sandalwood paste; respect satisfies more than food; knowledge, more than adornment, brings liberation.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n104, one reading): agrees apart from spelling.
 
 ## 17.13
 नापितस्य गृहे क्षौरं पाषाणे गन्धलेपनम् ।  
@@ -136,8 +136,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): Getting a shave at the barber's house, applying sandalwood paste on a stone and looking at one's own reflection in water would rob even Indra of his fortune.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n104, one reading): agrees apart from spelling (joined as पश्यञ्छक्रस्यापि).
 
 ## 17.14
 सद्यः प्रज्ञाहरा तुण्डी सद्यः प्रज्ञाकरी वचा ।  
@@ -145,8 +145,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): The tundi gourd instantly takes away intelligence and vacha root instantly gives it; a woman instantly takes away strength and milk instantly restores it.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n104, one reading): agrees apart from spelling.
 
 **Do not use in groups:** misogyny.
 
@@ -156,8 +156,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): Good people in whose hearts the wish to help others stays awake see their troubles vanish and find prosperity at every step.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n105, one reading): agrees apart from spelling.
 
 ## 17.16
 यदि रामा यदि च रमा यदि तनयो विनयगुणोपेतः ।  
@@ -165,8 +165,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): If one has a lovely wife, wealth, a son endowed with humility and virtue, and grandsons born to that son, what more could the city of the gods offer?
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n105, one reading): agrees apart from spelling.
 
 ## 17.17
 आहारनिद्राभयमैथुनानि  
@@ -176,8 +176,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): Food, sleep, fear and mating are common to humans and beasts; knowledge is what sets humans apart, and those without knowledge are equal to beasts.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n105, one reading): it reads समानि चैतानि नृणां पशूनाम् for our सामान्यमेतत्पशुभिर्नराणाम्; ours kept.
 
 ## 17.18
 दानार्थिनो मधुकरा यदि कर्णतालैर्  
@@ -187,8 +187,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): If a lordly elephant, blinded by rut, drives away with its flapping ears the bees that come for its ichor, the only loss is the adornment of its own temples; the bees go back to living in the forest of blooming lotuses.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n106, read on the page by the main session, knowing our text): agrees apart from spelling.
 
 ## 17.19
 राजा वेश्या यमश्चाग्निस्तस्करो बालयाचकौ ।  
@@ -196,8 +196,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): The king, the prostitute, Yama, fire, the thief, the child and the beggar do not understand the suffering of others, and the eighth is the village troublemaker.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n106, read on the page by the main session, knowing our text): it reads ह्यष्टमो for our अष्टमो; ours kept.
 
 **Do not use in groups:** insult to a group.
 
@@ -207,21 +207,21 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): "Why do you look down, girl? Has something of yours fallen on the ground?" "You fool, don't you know? The pearl of my youth is gone."
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n106, read on the page by the main session, knowing our text): agrees apart from spelling.
 
 **Do not use in groups:** misogyny.
 
 ## 17.21
 व्यालाश्रयापि विकलापि सकण्टकापि  
 वक्रापि पङ्किलभवापि दुरासदापि ।  
-गन्धेन बन्धुरसि केतकि सर्वजन्ता  
+गन्धेन बन्धुरसि केतकि सर्वजन्तो  
 रेको गुणः खलु निहन्ति समस्तदोषान् ॥17.21॥  
 
 EN (ours): Ketaki, though you harbor snakes, bear no fruit, have thorns, grow crooked, rise from mud and are hard to reach, your fragrance makes you dear to every creature. A single virtue truly outweighs all faults.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n107, two readings, the second by the main session). Corrected 2026-12-29: सर्वजन्ता → सर्वजन्तो (the 1905 print and the Lahore 1888 print agree; a wrong vowel).
 
 ## 17.22
 यौवनं धनसम्पत्तिः प्रभुत्वमविवेकिता ।  
@@ -230,4 +230,4 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 EN (ours): Youth, wealth and riches, power and lack of discernment: each one alone leads to ruin, so what of a place where all four are together?
 
 Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: does not have this verse, nor does the Lahore 1888 print (both looked at 2026-12-29).

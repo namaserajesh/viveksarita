@@ -400,6 +400,78 @@
     "row": "v:Vairagya Shataka 93\tmoksha\tदुःखान्मोक्ष्ये\taccepted\tHe asks when he will be freed from sorrow.\tThe verse longs to be freed from sorrow, the aim of liberation.\n",
     "to_sha256": "f9db18ac8951a63fa9922d813dd1d82bfe715c9d0d9912e2c58ef9c145df0405",
     "verse": "v:Vairagya Shataka 93"
+   },
+   {
+    "concept": "bhakti",
+    "evidence": "अहं कृष्णचरणोत्सवः",
+    "from_sha256": "f9db18ac8951a63fa9922d813dd1d82bfe715c9d0d9912e2c58ef9c145df0405",
+    "kind": "withdraw",
+    "line": 70,
+    "reason": "verse corrected 2026-12-29 from the 1905 and Lahore 1888 prints (Rajesh Namase, 2026-12-29): the line says battle is Krishna's festival, not delight in his feet",
+    "row": "v:Chanakya 12.13\tbhakti\tअहं कृष्णचरणोत्सवः\taccepted\tDelight in Krishna's feet.\tI delight in Krishna's feet.\n",
+    "to_sha256": "0f211462adaf7264d635d24551adbcb934d262c8f044bea9457a1d6c4cddcd21",
+    "verse": "v:Chanakya 12.13"
+   },
+   {
+    "concept": "vak",
+    "from_sha256": "0f211462adaf7264d635d24551adbcb934d262c8f044bea9457a1d6c4cddcd21",
+    "line": 41,
+    "new_evidence": "शास्त्रपूतंवदेद्वाक्यं",
+    "old_evidence": "शास्त्रपूतं वदेद्वाक्यः",
+    "reason": "verse corrected 2026-12-29 from the 1905 and Lahore 1888 prints (Rajesh Namase, 2026-12-29)",
+    "to_sha256": "c22b7f052e640b3167f3c95b0eccabec99f8b05ac3e8bdd886c53a254e6577d1",
+    "verse": "v:Chanakya 10.2"
+   },
+   {
+    "concept": "murkha",
+    "from_sha256": "c22b7f052e640b3167f3c95b0eccabec99f8b05ac3e8bdd886c53a254e6577d1",
+    "line": 47,
+    "new_evidence": "मूर्खाणांबोधकोरिपुः",
+    "old_evidence": "मूर्खानां बोधको रिपुः",
+    "reason": "verse corrected 2026-12-29 from the 1905 print (Rajesh Namase, 2026-12-29)",
+    "to_sha256": "256d02c629e2f56375c48489c0e7417fb95ee07db9c54a5393f5c9a1b9f9e457",
+    "verse": "v:Chanakya 10.6"
+   },
+   {
+    "concept": "lobha",
+    "from_sha256": "256d02c629e2f56375c48489c0e7417fb95ee07db9c54a5393f5c9a1b9f9e457",
+    "line": 70,
+    "new_evidence": "परद्रव्याणिलोष्टवत्",
+    "old_evidence": "परद्रव्याणि लोष्ठवत्",
+    "reason": "verse corrected 2026-12-29 from the 1905 and Lahore 1888 prints (Rajesh Namase, 2026-12-29)",
+    "to_sha256": "9f574a06b35de485b39551e51404a3028b2f46517c5a4b3ed271a8e1b750fbd8",
+    "verse": "v:Chanakya 12.14"
+   },
+   {
+    "concept": "dama",
+    "from_sha256": "9f574a06b35de485b39551e51404a3028b2f46517c5a4b3ed271a8e1b750fbd8",
+    "line": 122,
+    "new_evidence": "गांचरन्तींनिवारय",
+    "old_evidence": "गां चरन्ती निवारय",
+    "reason": "verse corrected 2026-12-29 from the 1905 and Lahore 1888 prints (Rajesh Namase, 2026-12-29)",
+    "to_sha256": "66fbcd5158aed633c96306a51c85ab5622ed6c4ea4ff7884387b42be1baa6af9",
+    "verse": "v:Chanakya 14.14"
+   },
+   {
+    "concept": "dana",
+    "from_sha256": "66fbcd5158aed633c96306a51c85ab5622ed6c4ea4ff7884387b42be1baa6af9",
+    "line": 193,
+    "new_evidence": "नादत्तमुपतिष्ठते",
+    "old_evidence": "न दत्तमुपतिष्ठते",
+    "reason": "verse corrected 2026-12-29 from the 1905 and Lahore 1888 prints (Rajesh Namase, 2026-12-29)",
+    "to_sha256": "8080fd3dfbd002619782380d977ccc56f813ee21c257f940fd50b4186a97a23b",
+    "verse": "v:Chanakya 17.5"
+   },
+   {
+    "concept": "sadhu",
+    "evidence": "गुणैरुत्तमतां याति",
+    "from_sha256": "8080fd3dfbd002619782380d977ccc56f813ee21c257f940fd50b4186a97a23b",
+    "kind": "withdraw",
+    "line": 176,
+    "reason": "verse corrected 2026-12-29 from the 1905 and Lahore 1888 prints (Rajesh Namase, 2026-12-29): याति is now यान्ति, two signs, too large for a repair",
+    "row": "v:Chanakya 16.6\tsadhu\tगुणैरुत्तमतां याति\taccepted\tGreatness comes from virtue, not position.\tGreatness through virtues, not seat.\n",
+    "to_sha256": "91408c5ab8b8789cbd0a31a323861cbb021a5d7e2f44c9814b26decce543258a",
+    "verse": "v:Chanakya 16.6"
    }
   ],
   "samples": {
@@ -492,7 +564,7 @@
     "unjudged": 0
    }
   },
-  "tags_sha256": "f9db18ac8951a63fa9922d813dd1d82bfe715c9d0d9912e2c58ef9c145df0405",
+  "tags_sha256": "91408c5ab8b8789cbd0a31a323861cbb021a5d7e2f44c9814b26decce543258a",
   "threshold": 0.9
  },
  "baseline": {
