@@ -57,6 +57,8 @@ EN (ours): From it comes fire, whose fuel is the sun; from the moon, the rain cl
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 38, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n63), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n57), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 295: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 247: reads समिधो ऽयश्च for समिधो यस्य, its gloss explaining यस्य and saying that Madhva reads अयः च; otherwise agrees.
 
+**Do not use in groups:** "a man pours seed into a woman": birth told as the man's act, with the woman only receiving. Readable, never guidance.
+
 ## 2.1.6
 तस्मादृचः साम यजूंषि दीक्षा  
 यज्ञाश्च सर्वे क्रतवो दक्षिणाश्च ।  

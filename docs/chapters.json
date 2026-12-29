@@ -24555,56 +24555,56 @@
   "text": "Mundaka",
   "title": "Mundaka Upanishad, Mundaka 1, khanda 2",
   "verses": {
-   "104": {
+   "105": {
+    "check": "base: the 1910 Vani Vilas print, printed p. 25, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n50), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n44), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets a hyphen at the end of the third line (रागा-), not recorded in the first reads and not yet in the stored line. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 284: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 237: agrees.",
+    "print_url": "https://archive.org/details/wg1060/page/n44/mode/1up"
+   },
+   "118": {
     "check": "base: the 1910 Vani Vilas print, printed p. 26, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n51), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n45), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Corrected on 2026-12-22 to what the print shows: हीनतरं for हीनतर. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 284 and 285: reads च for वा (हीनतरञ्चाविशन्ति, that is हीनतरं च आविशन्ति); otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 238: reads च for वा (हीनतरं चाविशन्ति); otherwise agrees. Where Roer and Basu read च, the Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 19, page image read once, agrees with the base: हीनतरं वा.",
     "print_url": "https://archive.org/details/wg1060/page/n45/mode/1up"
    },
-   "115": {
+   "131": {
     "check": "base: the 1910 Vani Vilas print, printed pp. 26 and 27, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaves n51 and n52), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaves n45 and n46), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 285: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 239: agrees in the mantra; its gloss says that Madhva reads \"abhi-upavasanti\" for उपवसन्ति, a recorded variant of his recension, the base kept.",
     "print_url": "https://archive.org/details/wg1060/page/n45/mode/1up"
    },
-   "126": {
+   "144": {
     "check": "base: the 1910 Vani Vilas print, printed p. 28, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n53), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n47), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no verse number; numbered by place, as the witnesses number it. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 286 to 288: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 239: agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n47/mode/1up"
    },
-   "137": {
+   "157": {
     "check": "base: the 1910 Vani Vilas print, printed p. 30, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n55), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n49), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no verse number; numbered by place, as the witnesses number it. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 288: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 240: reads तं for तां in the mantra, ताम् in its gloss; otherwise agrees in words. The first read of Basu took तां as left out; a third, enlarged look on 2026-12-24 shows तं.",
     "print_url": "https://archive.org/details/wg1060/page/n49/mode/1up"
    },
-   "16": {
+   "18": {
     "check": "base: the 1910 Vani Vilas print, printed p. 20, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n45), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n39), read twice on 2026-12-14, is known to have lost dots. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 279 and 280: adds श्रद्धया हुतं at the end (प्रतिपादयेच्छ्रद्धया हुतं); otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 230: adds श्रद्धया हुतम् at the end (प्रतिपादयेच्छ्रद्धया हुतम्); otherwise agrees. Roer and Basu add श्रद्धया हुतम् after प्रतिपादयेत्; the Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 15, page image read once, ends the verse प्रतिपादयेत् as the base does, recording the addition from one manuscript in a footnote.",
     "print_url": "https://archive.org/details/wg1060/page/n39/mode/1up"
    },
-   "27": {
+   "29": {
     "check": "base: the 1910 Vani Vilas print, printed p. 21, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n46), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n40), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 280: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 231: agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n40/mode/1up"
    },
-   "38": {
+   "42": {
     "check": "base: the 1910 Vani Vilas print, printed p. 22, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n47), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n41), read twice on 2026-12-14, is known to have lost dots. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 280 and 281: reads विश्वरुपी for विश्वरुची, the short vowel sign broken but shaped as in its पुरुष, and जिह्वा, without visarga, for जिह्वाः; otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 232: reads विश्वरूपी for विश्वरुची, its gloss naming \"Viśva-ruchi\" as another reading; otherwise agrees. The first read of Roer had विश्वरूपी and did not note the missing visarga; a third, enlarged look on 2026-12-24 shows विश्वरुपी and जिह्वा. Where Roer reads विश्वरुपी and Basu विश्वरूपी, the Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 17, page image read once, agrees with the base: विश्वरुची.",
     "print_url": "https://archive.org/details/wg1060/page/n41/mode/1up"
-   },
-   "49": {
-    "check": "base: the 1910 Vani Vilas print, printed p. 23, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n48), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n42), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Corrected on 2026-12-22 to what the print shows: तं for त. Both readers saw a small dot over the र of यश्चरते and read it as a speck, not an anusvara. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 281 and 282: agrees in words, तन्नयन्त्येताः joined by sandhi, differing otherwise in spelling only; Basu's 1911 print (Madhva's text), PDF p. 232: agrees in words, तन्नयन्त्येताः joined by sandhi.",
-    "print_url": "https://archive.org/details/wg1060/page/n42/mode/1up"
    },
    "5": {
     "check": "base: the 1910 Vani Vilas print, printed p. 19, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n44), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n38), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets a hyphen at the end of the first line (यान्यपश्यं-), not recorded in the first reads and not yet in the stored line. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 277 to 279: reads स्वकृतस्य for सुकृतस्य, clear on the page; otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 229: agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n38/mode/1up"
    },
-   "60": {
+   "53": {
+    "check": "base: the 1910 Vani Vilas print, printed p. 23, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n48), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n42), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Corrected on 2026-12-22 to what the print shows: तं for त. Both readers saw a small dot over the र of यश्चरते and read it as a speck, not an anusvara. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 281 and 282: agrees in words, तन्नयन्त्येताः joined by sandhi, differing otherwise in spelling only; Basu's 1911 print (Madhva's text), PDF p. 232: agrees in words, तन्नयन्त्येताः joined by sandhi.",
+    "print_url": "https://archive.org/details/wg1060/page/n42/mode/1up"
+   },
+   "66": {
     "check": "base: the 1910 Vani Vilas print, printed p. 23, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n48), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n42), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no verse number; numbered by place, as the witnesses number it. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 282: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 233: agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n42/mode/1up"
    },
-   "71": {
+   "79": {
     "check": "base: the 1910 Vani Vilas print, printed p. 24, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n49), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n43), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 282 and 283: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 236: agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n43/mode/1up"
    },
-   "82": {
+   "92": {
     "check": "base: the 1910 Vani Vilas print, printed p. 25, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n50), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n44), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 283: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 237: agrees.",
-    "print_url": "https://archive.org/details/wg1060/page/n44/mode/1up"
-   },
-   "93": {
-    "check": "base: the 1910 Vani Vilas print, printed p. 25, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n50), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n44), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets a hyphen at the end of the third line (रागा-), not recorded in the first reads and not yet in the stored line. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 284: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 237: agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n44/mode/1up"
    }
   }
@@ -24617,7 +24617,7 @@
   "text": "Mundaka",
   "title": "Mundaka Upanishad, Mundaka 2, khanda 1",
   "verses": {
-   "104": {
+   "106": {
     "check": "base: the 1910 Vani Vilas print, printed p. 42, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n67), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n61), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no verse number; numbered by place, as the witnesses number it. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 298 and 299: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 251: reads विकरतीह for विकिरतीह in the mantra, विकिरति in its gloss, which says that Madhva reads ह for इह; otherwise agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n61/mode/1up"
    },
@@ -24641,19 +24641,19 @@
     "check": "base: the 1910 Vani Vilas print, printed p. 33, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n58), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n52), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 289 and 290: agrees; Basu's 1911 print (Madhva's text), PDF p. 244: agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n52/mode/1up"
    },
-   "60": {
+   "62": {
     "check": "base: the 1910 Vani Vilas print, printed p. 39, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n64), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n58), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print writes the Vedic nasal sign in यजूꣳषि (written ं). Both reads of the second scan have क्रतवो, as stored: the ऋतवो reported from the first scan on 2026-12-14 as a misprint is not what the print has. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 296: reads संवत्सरञ्च for संवत्सरश्च; otherwise agrees in words, including क्रतवो; Basu's 1911 print (Madhva's text), PDF p. 248: reads संवत्सरं च for संवत्सरश्च (its gloss has संवत्सरः); otherwise agrees in words, including क्रतवो, writing यजूꣳषि as the base does. Where Roer and Basu read संवत्सरं च, the Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 27, page image read once, agrees with the base: संवत्सरश्च; it also reads क्रतवो.",
     "print_url": "https://archive.org/details/wg1060/page/n58/mode/1up"
    },
-   "71": {
+   "73": {
     "check": "base: the 1910 Vani Vilas print, printed p. 40, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n65), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n59), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 296 and 297: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 249: agrees in words, writing the Vedic nasal sign in वयाꣳसि.",
     "print_url": "https://archive.org/details/wg1060/page/n59/mode/1up"
    },
-   "82": {
+   "84": {
     "check": "base: the 1910 Vani Vilas print, printed p. 41, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n66), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n60), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 297 and 298: agrees in words, सप्त इमे without sandhi, differing otherwise in spelling only; Basu's 1911 print (Madhva's text), PDF p. 250: reads गुहाशयां for गुहाशया, in its gloss too; otherwise agrees in words, सप्त इमे without sandhi. The first read of Basu did not note गुहाशयां; a third, enlarged look on 2026-12-24 shows it.",
     "print_url": "https://archive.org/details/wg1060/page/n60/mode/1up"
    },
-   "93": {
+   "95": {
     "check": "base: the 1910 Vani Vilas print, printed pp. 41 and 42, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaves n66 and n67), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaves n60 and n61), read twice on 2026-12-14, is known to have lost dots. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 298: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 251: agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n60/mode/1up"
    }
@@ -24721,7 +24721,7 @@
   "text": "Mundaka",
   "title": "Mundaka Upanishad, Mundaka 3, khanda 1",
   "verses": {
-   "104": {
+   "110": {
     "check": "base: the 1910 Vani Vilas print, printed p. 69, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n94), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n88), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 320 and 321: reads जायते for जयते; otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 276: reads जायते for जयते; otherwise agrees. Where Roer and Basu read जायते, the Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 43, page image read once, agrees with the base: जयते.",
     "print_url": "https://archive.org/details/wg1060/page/n88/mode/1up"
    },
@@ -24729,35 +24729,35 @@
     "check": "base: the 1910 Vani Vilas print, printed p. 60, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n85), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n79), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 312 and 313: agrees; Basu's 1911 print (Madhva's text), PDF p. 266: agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n79/mode/1up"
    },
-   "27": {
+   "29": {
     "check": "base: the 1910 Vani Vilas print, printed p. 62, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n87), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n81), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 313 and 314: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 267: agrees in the mantra, कर्त्तारम् in spelling; its gloss names \"rugma\" as another reading for रुक्म, the base kept.",
     "print_url": "https://archive.org/details/wg1060/page/n81/mode/1up"
    },
-   "38": {
+   "42": {
     "check": "base: the 1910 Vani Vilas print, printed p. 63, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n88), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n82), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 314 to 316: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 267: agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n82/mode/1up"
-   },
-   "49": {
-    "check": "base: the 1910 Vani Vilas print, printed p. 64, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n89), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n83), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets अन्तःशरीरे as one word; it is stored with a space. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 316 and 317: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 269: agrees.",
-    "print_url": "https://archive.org/details/wg1060/page/n83/mode/1up"
    },
    "5": {
     "check": "base: the 1910 Vani Vilas print, printed p. 59, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n84), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n78), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 310 to 312: agrees in words, स्वाद्वत्त्यनश्नन् joined by sandhi; a round blot over द्वा, larger than the anusvaras of this type and left of their place, is ink and no letter; Basu's 1911 print (Madhva's text), PDF p. 265: agrees in words, स्वाद्वत्त्यनश्नन् joined by sandhi and अनश्नन्नन्यो अभिचाकशीति left open; the last stroke of सखाया is damaged (its gloss has सखाया). The first read of Basu had सखायः, and the second read of Roer द्वां; a third, enlarged look on 2026-12-24 shows सखाया, and द्वा with a blot.",
     "print_url": "https://archive.org/details/wg1060/page/n78/mode/1up"
    },
-   "60": {
+   "53": {
+    "check": "base: the 1910 Vani Vilas print, printed p. 64, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n89), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n83), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets अन्तःशरीरे as one word; it is stored with a space. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 316 and 317: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 269: agrees.",
+    "print_url": "https://archive.org/details/wg1060/page/n83/mode/1up"
+   },
+   "66": {
     "check": "base: the 1910 Vani Vilas print, printed pp. 65 and 66, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaves n90 and n91), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaves n84 and n85), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 317: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 270: agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n84/mode/1up"
    },
-   "71": {
+   "77": {
     "check": "base: the 1910 Vani Vilas print, printed p. 66, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n91), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n85), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 318 and 319: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 272: agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n85/mode/1up"
    },
-   "82": {
+   "88": {
     "check": "base: the 1910 Vani Vilas print, printed p. 67, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n92), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n86), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no verse number; numbered by place, as the witnesses number it. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 319: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 273: agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n86/mode/1up"
    },
-   "93": {
+   "99": {
     "check": "base: the 1910 Vani Vilas print, printed p. 68, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n93), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n87), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Both readers saw a small dot over the second यस्मिन्, about half the size of the anusvaras of the page, and read it as a speck, not an anusvara. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 319 and 320: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 275: agrees, printing एषोणुरात्मा without avagraha.",
     "print_url": "https://archive.org/details/wg1060/page/n87/mode/1up"
    }
@@ -24771,11 +24771,15 @@
   "text": "Mundaka",
   "title": "Mundaka Upanishad, Mundaka 3, khanda 2",
   "verses": {
-   "104": {
+   "103": {
+    "check": "base: the 1910 Vani Vilas print, printed p. 78, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n103), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n97), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Both readers saw a small dot over the second तरति and read it as a speck, not an anusvara. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 328: agrees; Basu's 1911 print (Madhva's text), PDF p. 291: prints तरति once, before शोकं only; otherwise agrees.",
+    "print_url": "https://archive.org/details/wg1060/page/n97/mode/1up"
+   },
+   "116": {
     "check": "base: the 1910 Vani Vilas print, printed p. 79, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n104), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n98), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 328 and 329: agrees in words, जुह्वते एकर्षिं without sandhi and श्रद्धयन्तस्तेषाम् joined, differing otherwise in spelling only; Basu's 1911 print (Madhva's text), PDF p. 293: agrees in the base's words, but prints तदेष श्लोकः, which its gloss calls Madhva's reading, as an alternative to the opening तदेतदृचाऽभ्युक्तं; its gloss also gives Madhva's reading of एकर्षिं as एकऋषीन्.",
     "print_url": "https://archive.org/details/wg1060/page/n98/mode/1up"
    },
-   "116": {
+   "130": {
     "check": "base: the 1910 Vani Vilas print, printed p. 80, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n105), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n99), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Both readers saw a small dot over the मृ of सत्यमृषिः and read it as a speck, not an anusvara. Both reads of the second scan have ऋषिरङ्गिराः, as stored: the ऋषिराङ्गिराः reported from the first scan on 2026-12-14 as a misprint is not what the print has. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 329 and 330: agrees; Basu's 1911 print (Madhva's text), PDF p. 293: prints अङ्गिरा, without visarga, for अङ्गिराः, a likely misprint (its gloss has अङ्गिराः); otherwise agrees. The first read of Basu did not note the missing visarga; a third, enlarged look on 2026-12-24 shows अङ्गिरा. The Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 50, page image read once: ऋषिरङ्गिराः, as stored.",
     "print_url": "https://archive.org/details/wg1060/page/n99/mode/1up"
    },
@@ -24783,36 +24787,32 @@
     "check": "base: the 1910 Vani Vilas print, printed pp. 71 and 72, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaves n96 and n97), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaves n90 and n91), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no verse number; numbered by place, as the witnesses number it. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 321 and 322: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 280: prints कामान्य, without visarga, for कामान्यः, a likely misprint (its gloss has यः); otherwise agrees. The first read of Basu did not note the missing visarga; a third, enlarged look on 2026-12-24 shows कामान्य.",
     "print_url": "https://archive.org/details/wg1060/page/n90/mode/1up"
    },
-   "27": {
+   "29": {
     "check": "base: the 1910 Vani Vilas print, printed pp. 72 and 73, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaves n97 and n98), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaves n91 and n92), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no verse number; numbered by place, as the witnesses number it. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 322 and 323: reads वृणुते for विवृणुते in the last line; otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 280: reads तस्येष for तस्यैष and तनुं for तनूं; otherwise agrees. The first read of Basu did not note तस्येष; a third, enlarged look on 2026-12-24 shows it.",
     "print_url": "https://archive.org/details/wg1060/page/n91/mode/1up"
    },
-   "38": {
+   "40": {
     "check": "base: the 1910 Vani Vilas print, printed pp. 73 and 74, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaves n98 and n99), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaves n92 and n93), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no verse number; numbered by place, as the witnesses number it. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 323 and 324: agrees; a small dot over the आ of आत्मा in the last line is far smaller than the anusvaras of the page, a speck; Basu's 1911 print (Madhva's text), PDF p. 281: agrees in words, विद्वाँस्तस्यैष in spelling.",
     "print_url": "https://archive.org/details/wg1060/page/n92/mode/1up"
-   },
-   "49": {
-    "check": "base: the 1910 Vani Vilas print, printed p. 74, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n99), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n93), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 324 and 325: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 282: agrees in the mantra; its gloss says that Madhva reads \"api-yanti\" for आविशन्ति, a recorded variant of his recension, the base kept.",
-    "print_url": "https://archive.org/details/wg1060/page/n93/mode/1up"
    },
    "5": {
     "check": "base: the 1910 Vani Vilas print, printed p. 71, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n96), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n90), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 321: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 278: agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n90/mode/1up"
    },
-   "60": {
+   "53": {
+    "check": "base: the 1910 Vani Vilas print, printed p. 74, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n99), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n93), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 324 and 325: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 282: agrees in the mantra; its gloss says that Madhva reads \"api-yanti\" for आविशन्ति, a recorded variant of his recension, the base kept.",
+    "print_url": "https://archive.org/details/wg1060/page/n93/mode/1up"
+   },
+   "64": {
     "check": "base: the 1910 Vani Vilas print, printed p. 75, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n100), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n94), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 325 and 326: agrees in words, differing in spelling only, including परामृताः; Basu's 1911 print (Madhva's text), PDF p. 285: reads परामृतात् for परामृताः in the mantra, which its gloss, itself explaining परामृताः, calls Madhva's reading; otherwise agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n94/mode/1up"
    },
-   "71": {
+   "77": {
     "check": "base: the 1910 Vani Vilas print, printed pp. 76 and 77, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaves n101 and n102), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaves n95 and n96), read twice on 2026-12-14, is known to have lost dots. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 326 and 327: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 287: agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n95/mode/1up"
    },
-   "82": {
+   "90": {
     "check": "base: the 1910 Vani Vilas print, printed p. 78, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n103), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n97), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 327 and 328: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 290: reads विमुक्ताः for विमुक्तः (its gloss has विमुक्तः), and नामरूपेऽविहाय, which its gloss explains as अविहाय, \"not leaving\", for नामरूपे विहाय; otherwise agrees. The first read of Basu did not note the avagraha of नामरूपेऽविहाय; a third, enlarged look on 2026-12-24 shows it.",
-    "print_url": "https://archive.org/details/wg1060/page/n97/mode/1up"
-   },
-   "93": {
-    "check": "base: the 1910 Vani Vilas print, printed p. 78, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n103), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n97), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Both readers saw a small dot over the second तरति and read it as a speck, not an anusvara. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 328: agrees; Basu's 1911 print (Madhva's text), PDF p. 291: prints तरति once, before शोकं only; otherwise agrees.",
     "print_url": "https://archive.org/details/wg1060/page/n97/mode/1up"
    }
   }
@@ -25427,25 +25427,25 @@
    "102": {
     "check": "base: the 1910 Vani Vilas print, printed p. 243, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 242), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 261), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: एत ऋषयः, the regular sandhi, for एते ऋषयः, which had been taken from the witnesses. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 173-174: agrees in words, printing एते ऋषयः without the sandhi, दक्षिणञ्चोत्तरञ्च spelling. Basu PDF 168: agrees in words, printing एते ऋषयः without the sandhi."
    },
-   "116": {
+   "118": {
     "check": "base: the 1910 Vani Vilas print, printed p. 244-245, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 243-244), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 262-263), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 175-176: agrees in words, निरोधस्तदेष joined. Basu PDF 169: agrees in words, अभिजयन्त एतद्वै and निरोधस्तदेष joined by sandhi, with no dandas there."
    },
-   "129": {
+   "133": {
     "check": "base: the 1910 Vani Vilas print, printed p. 245-246, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 244-245), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 263-264), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 176-177: agrees in words, पुरीषिणं spelling. Basu PDF 170: agrees, setting उपरे as one word, which its gloss divides उ, परे."
    },
-   "141": {
+   "145": {
     "check": "base: the 1910 Vani Vilas print, printed p. 246, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 245), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 264), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: एत ऋषयः, the regular sandhi, for एते ऋषयः, which had been taken from the witnesses. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 178-179: reads इष्टिं for इष्टं; otherwise agrees in words, printing एते ऋषयः without the sandhi. Basu PDF 171: reads इष्टिं for इष्टं in the mantra, इष्टं in its gloss; otherwise agrees in words, printing एते ऋषयः without the sandhi."
    },
-   "152": {
+   "156": {
     "check": "base: the 1910 Vani Vilas print, printed p. 247, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 246), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 265), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 179-180: agrees. Basu PDF 171: agrees."
    },
-   "164": {
+   "170": {
     "check": "base: the 1910 Vani Vilas print, printed p. 248, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 247), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 266), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 180: agrees. Basu PDF 172: agrees."
    },
-   "174": {
+   "180": {
     "check": "base: the 1910 Vani Vilas print, printed p. 248, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 247), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 266), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 180-181: agrees in words, प्रतिष्ठितं spelling. Basu PDF 172: omits वै after तद्ये ह (its gloss has वै); otherwise agrees."
    },
-   "186": {
+   "194": {
     "check": "base: the 1910 Vani Vilas print, printed p. 249, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 248), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 267), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 181-182: agrees. Basu PDF 173: prints तेषामसो for तेषामसौ, a likely misprint (its gloss has असौ); otherwise agrees."
    },
    "20": {
@@ -25494,7 +25494,7 @@
    "141": {
     "check": "base: the 1910 Vani Vilas print, printed p. 258, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 257), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 276), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 189-190: agrees in words, सन्तता spelling. Basu PDF 180: agrees."
    },
-   "153": {
+   "155": {
     "check": "base: the 1910 Vani Vilas print, printed p. 259, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 258), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 277), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 190: agrees in words, प्रतिष्ठितं and प्रज्ञाञ्च spelling. Basu PDF 180: omits न before इति (its gloss has नः); otherwise agrees."
    },
    "17": {
@@ -25531,13 +25531,16 @@
   "text": "Prashna",
   "title": "Prashna Upanishad, prashna 3",
   "verses": {
-   "109": {
+   "101": {
+    "check": "base: the 1910 Vani Vilas print, printed p. 265, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 264), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 283), is known to have lost dots. The print sets no number here; numbered 3.9 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 198: reads ह वै for ह वाव; otherwise agrees in words, and numbers the passage ९. Basu PDF 187: agrees in words and numbers the passage ९."
+   },
+   "113": {
     "check": "base: the 1910 Vani Vilas print, printed p. 266, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 265), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 284), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 198-199: agrees in words, यथा सङ्कल्पितं divided. Basu PDF 188: agrees in words, यथा संकल्पितं divided."
    },
-   "120": {
+   "126": {
     "check": "base: the 1910 Vani Vilas print, printed p. 266, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 265), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 284), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 200: agrees, with a danda after वेद. Basu PDF 189: agrees in words, dividing एवं विद्वान्, with a danda after वेद."
    },
-   "130": {
+   "138": {
     "check": "base: the 1910 Vani Vilas print, printed p. 267, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 266), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 285), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: आयतिं for आयातिं. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no number here; numbered 3.12 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 200: agrees in words, including आयतिं, and numbers the verse १२. Basu PDF 189: reads आयति (its gloss has आयतिम्) for आयतिं, and अश्नुते इति for अश्नुत इति; numbers the verse १२."
    },
    "18": {
@@ -25561,11 +25564,8 @@
    "75": {
     "check": "base: the 1910 Vani Vilas print, printed p. 264, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 263), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 282), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 195-196: agrees in words. Basu PDF 186: agrees in words."
    },
-   "86": {
+   "88": {
     "check": "base: the 1910 Vani Vilas print, printed p. 264-265, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 263-264), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 282-283), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: पृथिव्यां, with its anusvara, for पृथिव्या. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 196-198: agrees in words, including पृथिव्यां. Basu PDF 187: agrees in words, including पृथिव्यां, with a double danda after अनुगृह्णानः."
-   },
-   "99": {
-    "check": "base: the 1910 Vani Vilas print, printed p. 265, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 264), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 283), is known to have lost dots. The print sets no number here; numbered 3.9 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 198: reads ह वै for ह वाव; otherwise agrees in words, and numbers the passage ९. Basu PDF 187: agrees in words and numbers the passage ९."
    }
   }
  },
@@ -25577,13 +25577,13 @@
   "text": "Prashna",
   "title": "Prashna Upanishad, prashna 4",
   "verses": {
-   "115": {
+   "119": {
     "check": "base: the 1910 Vani Vilas print, printed p. 279, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 278), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 297), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: परेऽक्षर आत्मनि, the regular sandhi, for परेऽक्षरे आत्मनि; and संप्रतिष्ठते for सम्प्रतिष्ठते. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no number here; numbered 4.9 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 220-221: agrees in words, printing परेऽक्षरे आत्मनि without the sandhi, and numbers the passage ९. Basu PDF 197: agrees in words, printing परेऽक्षरे आत्मनि without the sandhi, and numbers the passage ९, but sets स परेऽक्षरे आत्मनि संप्रतिष्ठते in square brackets, its gloss saying the words are not in Madhva's text."
    },
-   "126": {
+   "130": {
     "check": "base: the 1910 Vani Vilas print, printed p. 280, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 279), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 298), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 221: agrees. Basu PDF 198: reads सर्वज्ञ सर्वो for स सर्वज्ञः सर्वो, with the danda after भवति, and prints तदच्छायशमरीरम् for तदच्छायमशरीरम्, a likely misprint (its gloss has अशरीरम्); the स before यो is a damaged letter there (its gloss has सः)."
    },
-   "138": {
+   "144": {
     "check": "base: the 1910 Vani Vilas print, printed p. 280-281, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 279-280), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 298-299), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: प्राणा भूतानि, without visarga, for प्राणाः भूतानि; and संप्रतिष्ठन्ति for सम्प्रतिष्ठन्ति. The other marks supplied from the witnesses on 2026-12-14 are printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 221-222: agrees in words, including प्राणा भूतानि. Basu PDF 198: agrees in the mantra, including प्राणा भूतानि; its gloss says Madhva reads एतत् after तत्, a recorded variant of his recension, the base kept."
    },
    "18": {
@@ -25601,13 +25601,13 @@
    "59": {
     "check": "base: the 1910 Vani Vilas print, printed p. 273, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 272), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 291), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: अर्थमनु-/शृणोति, with the print's hyphen, for अर्थमनु / शृणोति. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 211-214: omits सच्चासच्च; otherwise agrees in words, including सर्वं पश्यति सर्वः पश्यति. Basu PDF 193: has सर्वं पश्यति once only, with no second phrase (its gloss, PDF 194, has सर्वः पश्यति); otherwise agrees in words."
    },
-   "73": {
+   "75": {
     "check": "base: the 1910 Vani Vilas print, printed p. 276, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 275), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 294), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: अस्मिञ्शरीरे for अस्मिञ्छरीरे. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 217-218: reads अथ तदैतस्मिञ्छरीरे for अथैतदस्मिञ्शरीरे; otherwise agrees in words, including स्वप्नान्न. Basu PDF 194: reads अथ तदैतस्मिञ्छरीरे for अथैतदस्मिञ्शरीरे; otherwise agrees in words, including स्वप्नान्न, with भवत्यत्रैष joined."
    },
-   "84": {
+   "88": {
     "check": "base: the 1910 Vani Vilas print, printed p. 277, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 276), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 295), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: संप्रतिष्ठन्त एवं, the regular sandhi, for सम्प्रतिष्ठन्ते एवं; and संप्रतिष्ठते for सम्प्रतिष्ठते. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 218: agrees in words, printing सम्प्रतिष्ठन्ते with a danda after it, and dividing वासो वृक्षं. Basu PDF 195: agrees in words, printing संप्रतिष्ठन्ते with a danda after it."
    },
-   "95": {
+   "99": {
     "check": "base: the 1910 Vani Vilas print, printed p. 277-278, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 276-277), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 295-296), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: अहंकार and अहंकर्तव्य for अहङ्कार and अहङ्कर्तव्य. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The letters युमात्रा of the first वायुमात्रा are damaged in the second scan and whole in the first. Witnesses, page images checked again on 2026-12-22: Roer PDF 218-220: agrees in words, with ञ्च spellings throughout. Basu PDF 195-196: reads रसितव्यं for रसयितव्यं (its gloss has रसयितव्यं); otherwise agrees in words."
    }
   }
@@ -25626,19 +25626,19 @@
    "28": {
     "check": "base: the 1910 Vani Vilas print, printed p. 284, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 283), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 302), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: अभिसंपद्यते and संपन्नो for अभिसम्पद्यते and सम्पन्नो. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The letters स्तू of संवेदितस्तूर्णम् are damaged in the second scan and whole in the first. Witnesses, page images checked again on 2026-12-22: Roer PDF 226-227: agrees in words. Basu PDF 200: prints संवेदिस्तूर्णम् for संवेदितस्तूर्णम्, a likely misprint (its gloss has संवेदितः); otherwise agrees in words."
    },
-   "41": {
+   "43": {
     "check": "base: the 1910 Vani Vilas print, printed p. 285, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 284), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 303), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: संपद्यते for सम्पद्यते. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 227-228: reads उन्नीयते । स सोमलोकं स सोमलोके, with an extra स before सोमलोकं; otherwise agrees in words. Basu PDF 201: reads स सोमलोकं, with an extra स, and a double danda after it; otherwise agrees in words."
    },
    "5": {
     "check": "base: the 1910 Vani Vilas print, printed p. 282, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 281), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 300), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: ओंकारम्, with its anusvara, for ओकारम्. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no number here; numbered 5.1 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 223-224: agrees in words, ओङ्कारम् spelling, with a danda before कतमं. Basu PDF 199: agrees in words, ओङ्कारम् spelling, with a danda before कतमं."
    },
-   "53": {
+   "57": {
     "check": "base: the 1910 Vani Vilas print, printed p. 285, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 284), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 303), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: संपन्नः for सम्पन्नः. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 229-231: reads त्रिमात्रेणैवोमित्येतेनैवाक्षरेण, with an extra एव; otherwise agrees in words. Basu PDF 201: reads एतत् for एतं and त्रिमात्रेणैव for त्रिमात्रेण, with a danda after ब्रह्मलोकं; otherwise agrees in words."
    },
-   "68": {
+   "74": {
     "check": "base: the 1910 Vani Vilas print, printed p. 287, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 286), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 305), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 231-232: agrees in words. Basu PDF 202: reads अनुविप्रयुक्ताः in the mantra, अनविप्रयुक्ताः in its gloss, which also records मृत्युमन्तः as another reading; otherwise agrees in words."
    },
-   "80": {
+   "86": {
     "check": "base: the 1910 Vani Vilas print, printed p. 288, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 287), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 306), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: ओंकारेण, with its anusvara, for ओकारेण. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no number here; numbered 5.7 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 232-233: reads अन्तरिक्षं स सामभिः, with an extra स; otherwise agrees in words, तमोङ्कारेण spelling. Basu PDF 203: reads ससामभिः, with an extra स; otherwise agrees in words, तमोङ्कारेण spelling."
    }
   }
@@ -25651,6 +25651,9 @@
   "text": "Prashna",
   "title": "Prashna Upanishad, prashna 6",
   "verses": {
+   "101": {
+    "check": "base: the 1910 Vani Vilas print, printed p. 305, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 304), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 323), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no number here; numbered 6.8 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 261: reads तं for त्वं; otherwise agrees in words. Basu PDF 211: prints अविद्याया without visarga for अविद्यायाः (its gloss has अविद्यायाः); otherwise agrees in words."
+   },
    "23": {
     "check": "base: the 1910 Vani Vilas print, printed p. 291, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 290), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 309), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 235-236: prints शोडश for षोडश, a likely misprint; otherwise agrees in words, dividing होवाच । इहैव. Basu PDF 206: agrees in words, dividing होवाच । इहैव."
    },
@@ -25666,14 +25669,11 @@
    "57": {
     "check": "base: the 1910 Vani Vilas print, printed p. 302-303, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 301-302), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 320-321), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 258-259: reads भिद्येते तासां for भिद्येते चासां at the second place; otherwise agrees in words. Basu PDF 208: reads भिद्येते तासां at the second place, and कला without its visarga before पुरुषायणाः; otherwise agrees in words."
    },
-   "73": {
+   "75": {
     "check": "base: the 1910 Vani Vilas print, printed p. 304, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 303), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 322), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: कला यस्मिन्, without visarga, for कलाः यस्मिन्. The other marks supplied from the witnesses on 2026-12-14 are printed in the second scan. The print sets no number here; numbered 6.6 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 259-260: agrees in words, including कला यस्मिन्. Basu PDF 210: omits मा वो (its gloss, PDF 211, has मा and वः); otherwise agrees in words, including कला यस्मिन्."
    },
-   "85": {
+   "89": {
     "check": "base: the 1910 Vani Vilas print, printed p. 304, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 303), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 322), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 260-261: agrees in words, setting a danda after वेद. Basu PDF 211: agrees in words."
-   },
-   "95": {
-    "check": "base: the 1910 Vani Vilas print, printed p. 305, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 304), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 323), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no number here; numbered 6.8 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 261: reads तं for त्वं; otherwise agrees in words. Basu PDF 211: prints अविद्याया without visarga for अविद्यायाः (its gloss has अविद्यायाः); otherwise agrees in words."
    }
   }
  },

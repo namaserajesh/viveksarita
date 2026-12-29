@@ -5,6 +5,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Caution lines for the Mundaka (23) and the Prashna (21), both unreleased, so every passage named in their do-not-use
+  lists now says so in its own block (GitHub issue #235, batch D12); the Mandukya had all of its own already. No
+  Sanskrit, English line, status or introduction changed.
 - The first ten Vaishnava Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased: Narayana (5
   passages), Vasudeva (28), Avyakta (21), Tarasara (26), Gopala Tapini (117), Krishna (27), Hayagriva (20), Dattatreya
   (9), Garuda (25) and Kalisantarana (3), 281 passages in all, in the `reading` layer. The base is the 1923 Adyar

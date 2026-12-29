@@ -17,8 +17,8 @@ decisions recorded on GitHub issue #114 (Rajesh Namase, 2026-12-03: the 1910 Van
 base of the Katha, Mundaka, Prashna and Mandukya, with Roer's and Basu's prints as witnesses; Rajesh Namase, 2026-12-14:
 "Proceed with #114"). Stage 3 (meanings) done 2026-12-14: every verse has our one-line English (see Meanings below). Stage 4
 (indexes) done 2026-12-15: Index A (9 verses), Index B (14 rows, 14 verses) and the do-not-use list below, with
-MAP rows under existing situations only. No verse file was edited at stage 4, so no caution line or guide line
-was added to a verse block. Stage 5 (a fresh-context review) done 2026-12-22, its fixes applied the same day (see the
+MAP rows under existing situations only. The caution lines for that list are in the verse files since 2026-12-29, on 23
+verses; no guide line has been added. Stage 5 (a fresh-context review) done 2026-12-22, its fixes applied the same day (see the
 corrections log). On 2026-12-24 every Check line and status was rewritten from two new reads of a clearer scan of the
 base print and a second read of each witness (see Verification). The introduction below was approved by Rajesh Namase on
 2026-12-22. The text is registered in `docs/texts.json` with `released: false`: not released, not promoted, and no
@@ -306,9 +306,10 @@ words defend, and the stored text is Shankara's):
 
 ## Do not use in groups
 
-These verses stay readable in the Reading Room. No caution line was added to any verse block at stage 4 (no
-verse file was edited), so this list is the record of the cautions for now; the text's `reading` layer also
-keeps every verse out of guidance until a verse is given a `Guide: yes` line, and none is proposed here.
+These verses stay readable in the Reading Room. Since 2026-12-29 the 23 verses named under "Caution lines" below the
+table each carry a "Do not use in groups" line in their verse block, with its row in `docs/caution-labels.tsv`; the
+other verses in the table have none, for the reasons given there. The text's `reading` layer also keeps every verse
+out of guidance until a verse is given a `Guide: yes` line, and none is proposed here.
 
 | Verses | Why |
 |---|---|
@@ -337,13 +338,26 @@ lineage of the teaching and the description of the imperishable; it carries no c
 but it makes sense only inside the teaching and is in no index, except 1.1.4 and 1.1.5, which the Vedic
 selection already offers, and 3.2.3, whose first half is in Index B.
 
+**Caution lines (2026-12-29).** All 64 verses were read again, and each row above was tested against its verse:
+
+- **Carry a line (23):** 1.2.1, 1.2.3, 1.2.5 to 1.2.12, 2.1.5, 3.1.2, 3.1.3, 3.1.5, 3.1.10, 3.2.2, 3.2.4 and 3.2.6 to
+  3.2.11. Two lines say more than the table: "shakes off merit and sin" (3.1.3) can sound as if knowledge wipes a wrong
+  away, and "becomes Brahman itself" (3.2.9) can feed the delusion of someone who believes they are God.
+- **In Index A, so no line:** 1.2.13, 2.2.6, 2.2.8 and 3.1.6. Quote each only as its Index A row says.
+- **Only religion-specific, which rule 0 covers, as in the Kaivalya:** 1.2.2, 1.2.4, 2.1.3, 2.1.4, 2.1.6 to 2.1.9, 2.2.1,
+  2.2.4, 2.2.7, 2.2.9, 2.2.11, 3.2.1 and 3.2.5. None promises a reward for a rite, threatens, or speaks of dying.
+- **The reason did not hold as a caution:** 2.1.10 speaks of ignorance, not of illness or distress; 2.2.2 names the
+  imperishable as its target; 3.1.4 praises a knower and puts nobody down; 3.1.9 gives no practice and no claim about
+  health.
+
 **Guide lines.** The text is in the `reading` layer, so a verse is offered as guidance only with a `Guide: yes`
-line. None was added or proposed at stage 4, since no verse file was edited and guide lines are Rajesh
-Namase's choice; the three verses also in the Vedic selection (1.1.4, 1.1.5, 3.1.6) are already offered from
+line. None has been added or proposed, since guide lines are Rajesh Namase's choice; the three verses also in the Vedic selection (1.1.4, 1.1.5, 3.1.6) are already offered from
 their copies there, so their blocks here are not proposed.
 
 ## Corrections log
 
+- **Caution lines (2026-12-29).** 23 verses carry a "Do not use in groups" line, with 21 rows in `docs/caution-labels.tsv`
+  (1.2.8 shares the Katha's row for the same verse). No Sanskrit, English or status changed.
 - **Second scan, two new reads, and a second read of each witness (2026-12-24).** The first scan (`wg1060`) had lost dots
   that this README had blamed on the print. Two more readers in fresh context read all 64 verses on
   2026-12-22 from the second scan, each without seeing the stored text or the other's work, and on 2026-12-24 two others
@@ -412,9 +426,7 @@ their copies there, so their blocks here are not proposed.
 
 ## Not yet done
 
-- **Caution lines** in the verse blocks for the do-not-use list above, written by a separate worker as for the Katha
-  Upanishad. Guide lines, if any, are Rajesh Namase's
-  choice and were not proposed at stage 4.
+- **Guide lines:** none in the verse files; if any, they are Rajesh Namase's choice.
 - **2.2.3, the reading:** which of संदधीत, संधयीत and सन्धीयत stood in Shankara's own text is open; another print of his
   commentary would help. The base's word is kept, and the sense is the same in all three.
 - **Three small points of layout** where the stored lines differ from the clear scan: the print's hyphens after यान्यपश्यं

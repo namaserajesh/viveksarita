@@ -189,8 +189,9 @@ pronoun is masculine but refers to anyone (mantras 9 to 12), the line says "who 
 
 These mantras stay readable in the Reading Room. Since 2026-12-22 mantras 5, 6, 9, 10, 11 and 12 each carry a "Do not use
 in groups" line in [`mandukya.md`](mandukya.md), written by a separate worker after the stage 5 review, with its row in
-`docs/caution-labels.tsv`; the rows below marked "No caution line needed" have none. The text's `reading` layer also keeps
-every mantra out of guidance until a mantra is given a `Guide: yes` line.
+`docs/caution-labels.tsv`. All 12 were read again on 2026-12-29 and no other mantra needs a line; the rows below marked
+"No caution line needed" have none. The text's `reading` layer also keeps every mantra out of guidance until a mantra is
+given a `Guide: yes` line.
 
 | Mantras | Why |
 |---|---|
