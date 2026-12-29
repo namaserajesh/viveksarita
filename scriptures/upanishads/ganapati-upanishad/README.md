@@ -131,7 +131,8 @@ desire and liberation"; यजति is "worships". The library's shared choices
 पुरुष "person". Words in parentheses are supplied.
 
 **Words shared with other stored texts.** The words प्रत्यक्षं ब्रह्मासि in 5 stand in Taittiriya 1.1 and 1.12, with
-त्वमेव for त्वं before them and the same English ("You are Brahman seen face to face"). The promise to speak what is
+त्वमेव, "you yourself", for त्वं before them and otherwise the same English ("You yourself are Brahman seen face to
+face"). The promise to speak what is
 right and what is true (3) and the prayer to protect the speaker (4) follow the same passage in other verb forms. The
 words सर्वं खल्विदं ब्रह्म in 2 open Chandogya 3.14.1 and Niralamba 9 and stand in Niralamba 39. Here they are said to
 Ganapati, with असि after them. 8 uses the terms of Taittiriya 1.3, पूर्वरूपम्, उत्तररूपम्, संधिः and संधानम्, with the
@@ -158,7 +159,7 @@ Notes on single lines:
 - **4:** अव is "protect" and पाहि "guard". त्वम्, "you", is carried by the command. The giver and the one who holds
   (धातृ) are taken as the one who passes the teaching on and the one who keeps it; "(it)" is supplied. धातृ also means
   "maker". The words for front, right, behind and left are also east, south, west and north.
-- **5:** त्वं प्रत्यक्षं ब्रह्मासि carries the English it has in Taittiriya 1.1.
+- **5:** त्वं प्रत्यक्षं ब्रह्मासि carries the English it has in Taittiriya 1.1, without the "yourself" of एव there.
 - **6:** चत्वारि वाक्परिमिता पदानि are words of the Rigveda, 1.164.45: speech is measured in four steps. पद is "step";
   it also means "word". The four levels of speech are named in Akshamalika 15. प्रत्येति is "returns"; it can also
   mean "is known". मूलाधार, "the root support", is the center at the base of the spine. The three powers are usually

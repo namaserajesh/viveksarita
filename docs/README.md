@@ -28,7 +28,7 @@ Every edge says how we know it:
 | verse | 8,972 |
 
 **Repeated lines (derived):** 506 verse pairs share an identical half-line and 976 share a
-near-identical one (4-gram overlap of at least 0.6). Negative controls: 3 of
+near-identical one (4-gram overlap of at least 0.6). Negative controls: 1 of
 200,000 fixed pseudo-random line pairs and 256 of 945 near pairs re-scored against the
 next verse reached the threshold.
 

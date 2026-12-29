@@ -1,6 +1,6 @@
 # Shvetashvatara Upanishad, chapter 3
 
-Verses 3.1 to 3.21 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shastri's 1916 print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. English: our own meanings, one line per verse.
+Verses 3.1 to 3.21 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shastri's 1916 print (see README.md), read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29, compared with the Nirnaya Sagar 1925 plain text. English: our own meanings, one line per verse.
 
 ## 3.1
 
@@ -9,19 +9,19 @@ Verses 3.1 to 3.21 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shast
 
 EN (ours): The one who has the net, who rules by his powers, who rules all worlds by his powers, who is one alone in arising and in being: those who know this become immortal.
 
-Status: witness-checked
-Check: base: Varma 1916, printed p. 43, page image read twice independently on 2026-12-14 (marks (A सर्वाँल्लोकान् candrabindu, B सर्वाल्लोकान्; A and witness stored)). Witness: Nirnaya printed p. 123: agrees, including सर्वाँल्लोकान् with candrabindu.
+Status: print-checked
+Check: base: Varma 1916, printed p. 43, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; candrabindu in सर्वाँल्लोकान् as printed). Witness: Nirnaya printed p. 123: agrees in words (the candrabindu of सर्वाँल्लोकान् stands before र्वा).
 
 ## 3.2
 
 एको हि रुद्रो न द्वितीयाय तस्थुर्य इमाँल्लोकानीशत  
-ईशनीभिः । प्रत्यङ्जनांस्तिष्ठति संचुकोपान्तकाले संसृज्य विश्वा  
+ईशनीभिः । प्रत्यङ्जनास्तिष्ठति संचुकोपान्तकाले संसृज्य विश्वा  
 भुवनानि गोपाः ॥ २ ॥  
 
-EN (ours): Rudra is one only; they allow no second. He rules all worlds by his powers; he stands facing people; having created all worlds, he, their guardian, is wrathful at the end of time.
+EN (ours): Rudra is one only; they allow no second. He rules these worlds by his powers; he stands facing (you), O people; having created all worlds, he, their guardian, is wrathful at the end of time.
 
-Status: witness-checked
-Check: base: Varma 1916, printed p. 44, page image read twice independently on 2026-12-14 (marks (A इमाँल्लोकान् and प्रत्यङ्जनास्तिष्ठति, B इमाल्लोकान् and प्रत्यङ्जनांस्तिष्ठति; candrabindu from A and witness, anusvara from B and witness)). Witness: Nirnaya printed p. 123: agrees, including इमाँल्लोकान् and प्रत्यङ्जनांस्तिष्ठति.
+Status: print-checked
+Check: base: Varma 1916, printed p. 44, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; प्रत्यङ्जनास्तिष्ठति, without anusvara, stored as printed). Witness: Nirnaya printed p. 123: agrees in words, including प्रत्यङ्जनास्तिष्ठति without anusvara.
 
 **Do not use in groups:** Rudra "is wrathful at the end of time": never a threat against anyone, and never an explanation of a death or a disaster. Readable, never guidance.
 
@@ -32,8 +32,8 @@ Check: base: Varma 1916, printed p. 44, page image read twice independently on 2
 
 EN (ours): With eyes everywhere, faces everywhere, arms everywhere, feet everywhere, the one God, creating heaven and earth, joins them with arms and with wings.
 
-Status: witness-checked
-Check: base: Varma 1916, printed p. 45, page image read twice independently on 2026-12-14 (spacing only (A विश्वतो मुखो, विश्वतो बाहुः split, B joined; B and witness stored)). Witness: Nirnaya printed p. 123: agrees in words (विश्वतोमुखो, विश्वतोबाहुः joined; सं पतत्रैः split).
+Status: print-checked
+Check: base: Varma 1916, printed p. 45, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; the print divides विश्वतो मुखो and विश्वतो बाहुः, joined here). Witness: Nirnaya printed p. 123: agrees in words (विश्वतोमुखो, विश्वतोबाहुः and संबाहुभ्यां joined; सं पतत्रैः divided).
 
 ## 3.4
 
@@ -43,7 +43,7 @@ Check: base: Varma 1916, printed p. 45, page image read twice independently on 2
 EN (ours): He who is the source and origin of the gods, Rudra the great seer, lord of all, who first gave birth to Hiranyagarbha: may he join us with a good mind.
 
 Status: print-checked
-Check: base: Varma 1916, printed p. 46, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words.
+Check: base: Varma 1916, printed p. 46, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match). Witness: Nirnaya printed p. 123: agrees in words.
 
 ## 3.5
 
@@ -52,18 +52,18 @@ Check: base: Varma 1916, printed p. 46, page image read twice independently on 2
 
 EN (ours): That form of yours, Rudra, which is kind, not terrible, and shows no evil: with that most kindly form, O dweller in the mountains, look upon us.
 
-Status: witness-checked
-Check: base: Varma 1916, printed p. 47, page image read twice independently on 2026-12-14 (marks (A avagraha तनूरघोराऽपापकाशिनी, B avagraha noted not transcribed; A stored)). Witness: Nirnaya printed p. 123: reads तनूरघोरा पापकाशिनी split, without avagraha; otherwise agrees.
+Status: print-checked
+Check: base: Varma 1916, printed p. 47, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; the avagraha in तनूरघोराऽपापकाशिनी as printed). Witness: Nirnaya printed p. 123: has the same letters, divided तनूरघोरा पापकाशिनी, without avagraha.
 
 ## 3.6
 
-यामिषुं गिरिशन्त हस्ते बिभर्ष्यस्तवे ।  
+यामिषुं गिरिशंत हस्ते बिभर्ष्यस्तवे ।  
 शिवां गिरित्र तां कुरु मा हिँसीः पुरुषं जगत् ॥६॥  
 
 EN (ours): The arrow you hold in your hand to shoot, O dweller in the mountains: make it kind, O protector of the mountains; do not harm person or world.
 
-Status: witness-checked
-Check: base: Varma 1916, printed p. 48, page image read twice independently on 2026-12-14 (marks (A गिरिशंत and हिँसीः, B गिरिशन्त and हिंसीः; गिरिशन्त from B and witness, हिँसीः from A and witness)). Witness: Nirnaya printed p. 123: reads गिरिशन्त and हिँसीः; otherwise agrees.
+Status: print-checked
+Check: base: Varma 1916, printed p. 48, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; गिरिशंत and हिँसीः stored as printed). Witness: Nirnaya printed p. 123: agrees in words, including गिरिशंत and हिँसीः.
 
 **Do not use in groups:** the arrow in Rudra's hand and "do not harm person or world": a prayer to Rudra, never a threat against anyone, and never an explanation of a harm that came to them. Readable, never guidance.
 
@@ -74,8 +74,8 @@ Check: base: Varma 1916, printed p. 48, page image read twice independently on 2
 
 EN (ours): Beyond this is the highest Brahman, the vast, hidden in all beings according to their kind, the one who alone wraps all: knowing him as the Lord, they become immortal.
 
-Status: print-checked
-Check: base: Varma 1916, printed p. 49, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words.
+Status: witness-checked
+Check: base: Varma 1916, printed p. 49, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads differ at one word, भवन्ति in one and भवान्ति in the other; the page, enlarged, has the extra upright, भवान्ति, a misprint, corrected to भवन्ति, which the print's own note on the same page has). Witness: Nirnaya printed p. 123: agrees in words with the corrected line (ज्ञात्वाऽमृता with avagraha).
 
 ## 3.8
 
@@ -85,7 +85,7 @@ Check: base: Varma 1916, printed p. 49, page image read twice independently on 2
 EN (ours): I know this great Person, sun-colored, beyond darkness. Knowing him alone, one passes beyond death; there is no other path to go.
 
 Status: print-checked
-Check: base: Varma 1916, printed p. 49, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words.
+Check: base: Varma 1916, printed p. 49, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match). Witness: Nirnaya printed p. 123: agrees in words.
 
 **Do not use in groups:** "one passes beyond death; there is no other path": said to someone dying or bereaved it reads as a promise of escape from death, and said to someone on another path it puts their faith down. Readable, never guidance.
 
@@ -98,7 +98,7 @@ Check: base: Varma 1916, printed p. 49, page image read twice independently on 2
 EN (ours): Than whom there is nothing higher or other, nothing smaller or greater, the one who stands in heaven alone, still as a tree: by that Person this whole world is filled.
 
 Status: print-checked
-Check: base: Varma 1916, printed p. 50, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words (witness transcription has replacement characters in नाणीयो, read as printed).
+Check: base: Varma 1916, printed p. 50, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match). Witness: Nirnaya printed p. 123: agrees in words.
 
 ## 3.10
 
@@ -108,7 +108,7 @@ Check: base: Varma 1916, printed p. 50, page image read twice independently on 2
 EN (ours): What is beyond this is formless and free of suffering; those who know it become immortal, and others go to sorrow indeed.
 
 Status: print-checked
-Check: base: Varma 1916, printed p. 51, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words (दुःखमेवापियन्ति joined).
+Check: base: Varma 1916, printed p. 51, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match). Witness: Nirnaya printed p. 123: agrees in words (दुःखमेवापियन्ति joined).
 
 **Do not use in groups:** those who know it become immortal, "and others go to sorrow indeed": never pointed at someone who does not share the belief, or at someone in sorrow as if not knowing had caused it. Readable, never guidance.
 
@@ -119,18 +119,18 @@ Check: base: Varma 1916, printed p. 51, page image read twice independently on 2
 
 EN (ours): All faces, heads and necks are his; he lies in the cave of all beings; he pervades all, the blessed one, and so he is Shiva, present everywhere.
 
-Status: witness-checked
-Check: base: Varma 1916, printed p. 51, page image read twice independently on 2026-12-14 (spacing only (A सभगवान् joined, B स भगवान् split; B and witness stored)). Witness: Nirnaya printed p. 123: agrees, including स भगवान् split.
+Status: print-checked
+Check: base: Varma 1916, printed p. 51, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; the print joins सभगवान्, divided here as स भगवान्). Witness: Nirnaya printed p. 123: agrees in words (स भगवान् divided).
 
 ## 3.12
 
-महान्प्रभुर्वै पुरुषः सत्त्वस्यैष प्रवर्तकः ।  
+महान्प्रभुर्वै पुरुषः सत्वस्यैष प्रवर्तकः ।  
 सुनिर्मलामिमां प्राप्तिमीशानो ज्योतिरव्ययः ॥१२॥  
 
 EN (ours): The Person is the great Lord; he sets the inner being in motion, the ruler of this most pure attainment, the light, undecaying.
 
-Status: print-checked
-Check: base: Varma 1916, printed p. 52, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words.
+Status: witness-checked
+Check: base: Varma 1916, printed p. 52, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; सत्वस्यैष, with one त्, stored as printed; the print's note on the same page has सत्त्वस्य). Witness: Nirnaya printed p. 123: reads सत्वस्येष for base सत्वस्यैष; otherwise agrees.
 
 ## 3.13
 
@@ -140,7 +140,7 @@ Check: base: Varma 1916, printed p. 52, page image read twice independently on 2
 EN (ours): The Person, thumb-sized, the inner self, always seated in the heart of people, grasped by heart, thought and mind: those who know this become immortal.
 
 Status: witness-checked
-Check: base: Varma 1916, printed p. 53, page image read twice independently on 2026-12-14 (letters/spacing/marks (A हृदामनीषा and मनसाऽभिकॢप्तो, B हृदा मनीषा and मनसाभिक्लृप्तो with avagraha noted; stored हृदा मनीषा मनसाऽभिक्लृप्तो)). Witness: Nirnaya printed p. 123: reads हृदा मनीषी and मनसाभिक्लृप्तो without avagraha for base हृदा मनीषा मनसाऽभिक्लृप्तो; otherwise agrees.
+Check: base: Varma 1916, printed p. 53, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; the print joins हृदामनीषा, divided here as हृदा मनीषा; मनसाऽभि- as printed; the letter in अभिक्लृप्तो shows no separate vowel sign, as in 4.17). Witness: Nirnaya printed p. 123: reads हृदा मनीषी and मनसाभिक्लृप्तो without avagraha for base हृदा मनीषा मनसाऽभिक्लृप्तो; otherwise agrees.
 
 ## 3.14
 
@@ -149,8 +149,8 @@ Check: base: Varma 1916, printed p. 53, page image read twice independently on 2
 
 EN (ours): Thousand-headed is the Person, thousand-eyed, thousand-footed; covering the earth on every side, he stands ten fingers' breadth beyond it.
 
-Status: witness-checked
-Check: base: Varma 1916, printed p. 53, page image read twice independently on 2026-12-14 (marks (A avagraha वृत्वाऽत्यतिष्ठद्, B avagraha noted not transcribed; A stored)). Witness: Nirnaya printed p. 123: reads वृत्वात्यतिष्ठद् without avagraha; otherwise agrees.
+Status: print-checked
+Check: base: Varma 1916, printed p. 53, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; the avagraha in वृत्वाऽत्यतिष्ठद् as printed). Witness: Nirnaya printed p. 123: agrees in words (वृत्वात्यतिष्ठद् without avagraha).
 
 ## 3.15
 
@@ -159,8 +159,8 @@ Check: base: Varma 1916, printed p. 53, page image read twice independently on 2
 
 EN (ours): All this is the Person alone, whatever has been and whatever is to be; he is lord of immortality too, and of what grows by food.
 
-Status: witness-checked
-Check: base: Varma 1916, printed p. 54, page image read twice independently on 2026-12-14 (marks/spacing (A एवेदँसर्वं joined, B एवेदं सर्वं with candrabindu noted; stored एवेदँ सर्वं as witness)). Witness: Nirnaya printed p. 123: agrees, including एवेदँ सर्वं split with candrabindu.
+Status: print-checked
+Check: base: Varma 1916, printed p. 54, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; the print joins एवेदँसर्वं, divided here as एवेदँ सर्वं). Witness: Nirnaya printed p. 123: agrees in words, including एवेदँ सर्वं with the nasal sign.
 
 ## 3.16
 
@@ -170,7 +170,7 @@ Check: base: Varma 1916, printed p. 54, page image read twice independently on 2
 EN (ours): Hands and feet everywhere, eyes, heads and faces everywhere, ears everywhere in the world: it stands wrapping all.
 
 Status: print-checked
-Check: base: Varma 1916, printed p. 55, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words (तत्सर्वतोऽक्षिशिरोमुखम् joined).
+Check: base: Varma 1916, printed p. 55, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match). Witness: Nirnaya printed p. 123: agrees in words (तत्सर्वतोऽक्षिशिरोमुखम् joined).
 
 ## 3.17
 
@@ -180,17 +180,17 @@ Check: base: Varma 1916, printed p. 55, page image read twice independently on 2
 EN (ours): Shining with the qualities of all senses, yet free of all senses, it is lord and ruler of all, the great refuge of all.
 
 Status: print-checked
-Check: base: Varma 1916, printed p. 56, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words.
+Check: base: Varma 1916, printed p. 56, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match). Witness: Nirnaya printed p. 123: agrees in words.
 
 ## 3.18
 
 नवद्वारे पुरे देही हँसो लेलायते बहिः ।  
 वशी सर्वस्य लोकस्य स्थावरस्य चरस्य च ॥१८॥  
 
-EN (ours): The embodied one, the swan, plays outward in the city of nine gates; he is master of the whole world, of the still and the moving.
+EN (ours): The embodied one, the swan, flutters outward in the city of nine gates; he is master of the whole world, of the still and the moving.
 
-Status: witness-checked
-Check: base: Varma 1916, printed p. 57, page image read twice independently on 2026-12-14 (marks (A हँसो candrabindu, B हंसो with candrabindu noted; A and witness stored)). Witness: Nirnaya printed p. 123: agrees, including हँसो with candrabindu.
+Status: print-checked
+Check: base: Varma 1916, printed p. 57, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; the nasal sign in हँसो as printed). Witness: Nirnaya printed p. 123: agrees in words, including हँसो with the nasal sign.
 
 ## 3.19
 
@@ -199,8 +199,8 @@ Check: base: Varma 1916, printed p. 57, page image read twice independently on 2
 
 EN (ours): Without hands or feet he grasps and hastens; without eyes he sees, without ears he hears; he knows whatever can be known, yet there is no one who knows him; he is called the foremost, the great Person.
 
-Status: print-checked
-Check: base: Varma 1916, printed p. 58, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words.
+Status: witness-checked
+Check: base: Varma 1916, printed p. 58, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; a misprint corrected: the print has तुरुषं for पुरुषं). Witness: Nirnaya printed p. 123: agrees in words with the corrected line, पुरुषं.
 
 **Do not use in groups:** "without hands or feet", "without eyes he sees" and "without ears he hears" are said of the great Person: to someone who is blind or deaf or has lost a limb they can make light of the loss. Readable, never guidance.
 
@@ -210,10 +210,10 @@ Check: base: Varma 1916, printed p. 58, page image read twice independently on 2
 जन्तोः । तमक्रतुं पश्यति वीतशोको धातुः प्रसादान्महिमान-  
 मीशम् ॥२०॥  
 
-EN (ours): Smaller than the small, greater than the great, the self is set in the cave of this creature's heart; one free of sorrow sees it, the one free of desire, the Lord, (its) greatness, by the grace of the creator.
+EN (ours): Smaller than the small, greater than the great, the self is set in the cave of this creature('s heart); one free of sorrow sees it, the one free of desire, the Lord, (its) greatness, by the grace of the creator.
 
 Status: print-checked
-Check: base: Varma 1916, printed p. 58, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123, carried to p. 124: agrees in words (महिमानमीशम् joined across the print hyphen).
+Check: base: Varma 1916, printed p. 58, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match). Witness: Nirnaya printed p. 123, carried to p. 124: agrees in words (महिमानमीशम् joined across the print hyphen).
 
 ## 3.21
 
@@ -223,4 +223,4 @@ Check: base: Varma 1916, printed p. 58, page image read twice independently on 2
 EN (ours): I know him, ancient and free from decay, the self of all, present everywhere through his pervading power, of whom they declare that birth is stopped, and whom speakers of Brahman declare eternal.
 
 Status: print-checked
-Check: base: Varma 1916, printed p. 59, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words.
+Check: base: Varma 1916, printed p. 59, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match). Witness: Nirnaya printed p. 124: agrees in words.

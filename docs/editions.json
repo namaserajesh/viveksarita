@@ -494,7 +494,7 @@
    "witnesses": [
     "Works of Sri Sankaracharya, vol. 6, Vani Vilas Press, Srirangam, 1910 (archive.org wg1061)"
    ],
-   "changes": "Taittiriya 1.11.1 to 1.11.3, 3.10.1 and the peace chant re-based on this print on 2026-11-21 (printed pp. 26 to 28, 37, 91), each page image read twice independently with matching results; avagraha follows the print (वेदमनूच्याऽऽचार्यो); the 1.11.1 and 1.11.2 blocks end where the print's paragraphs end. Listed in the corrections log.",
+   "changes": "Taittiriya 1.11.1 to 1.11.3, 3.10.1 and the peace chant re-based on this print on 2026-11-21 (printed pp. 26 to 28, 37, 91), each page image read twice independently with matching results; avagraha follows the print (वेदमनूच्याऽऽचार्यो); the 1.11.1 and 1.11.2 blocks end where the print's paragraphs end. Listed in the corrections log. Since 2026-12-14 also the base of the whole Taittiriya Upanishad (scriptures/upanishads/taittiriya-upanishad/), its 31 anuvakas read twice from the page images, and twice again on 2026-12-29.",
    "log": "scriptures/vedic/README.md#corrections-log",
    "note": "Printed in 1889; public domain as a work published before 1930."
   },
@@ -748,7 +748,7 @@
    "witnesses": [
     "Ishadi Ashtottara Shata Upanishad, ed. Panshikar, Nirnaya Sagar Press, 1925, Shvetashvatara printed pp. 121 to 127"
    ],
-   "changes": "Since 2026-12-14 the base of the whole Shvetashvatara Upanishad (scriptures/upanishads/shvetashvatara-upanishad/), its 113 verses read twice from the page images.",
+   "changes": "Since 2026-12-14 the base of the whole Shvetashvatara Upanishad (scriptures/upanishads/shvetashvatara-upanishad/), its 113 verses read twice from the page images, and twice again on 2026-12-29.",
    "log": "scriptures/upanishads/shvetashvatara-upanishad/README.md",
    "note": "Printed in 1916; public domain as a work published before 1930."
   },

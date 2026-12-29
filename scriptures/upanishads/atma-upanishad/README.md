@@ -123,7 +123,7 @@ supplied.
 **Words shared with other stored texts.** 2.31 is word for word Mandukya Karika 2.32 and carries the same English.
 Amritabindu 10 is a near twin of 2.31, with the same first and last quarters and other words between; its English is
 its own, and has "the highest truth" where 2.31 keeps the Karika's "the ultimate truth". The first half of 2.30 has
-the five words of the first half of Shvetashvatara 6.19 (निष्कलं निष्क्रियं शान्तं निरवद्यं निरञ्जनम्) in another
+the five words of the first half of Shvetashvatara 6.19 (निष्कलं निष्क्रियँ शान्तं निरवद्यं निरञ्जनम्) in another
 case; the English there has "calm, blameless, stainless" and here "at peace, without fault, without stain", because
 निरञ्जन is "without stain" in 1.4 too and the run of "without" goes on to "without a second". The bodiless one whom
 the pleasant and the unpleasant do not touch (2.14, 2.15) stands in nearly the same words at the close of Chandogya

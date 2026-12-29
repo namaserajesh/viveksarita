@@ -253,7 +253,7 @@ Notes on single lines:
 - **1.21:** एतत्, "this", is by the commentary the seat or diagram of 1.18 as Vishnu's highest place. आत्मपदम् is "his
   own place"; the commentary explains it as his own nature, and "the place of the self" is also possible.
 - **1.22:** Nearly Shvetashvatara 6.18, and carries its English where the words are the same ("first made Brahma",
-  "that God", "who lights up knowledge of the self by understanding", "seeking release"). Here Krishna is named, and
+  "that God", "who lights up the understanding of the self", "seeking release"). Here Krishna is named, and
   in place of the Vedas given to Brahma stand the विद्याः he guarded. The commentary: he guarded the Vedas in the
   flood, as the Fish and in other descents, and taught them to Brahma again.
 - **1.23:** अन्तरित is taken with the commentary as संपुटित, enclosed: Om stands before and after the mantra.
@@ -651,6 +651,9 @@ for a group that shares the tradition or for one's own reading:
   out, because the verse does not say what Putana did. The draft introduction was rewritten: devotion (1.14), the
   story of the river (2.1 to 2.5), the thought "I am Gopala" (2.30) and the closing homage were missing or could not
   be followed. No Sanskrit, English line or status was changed.
+- **2026-12-29, English of 1.22.** आत्मबुद्धिप्रकाशं is "who lights up the understanding of the self"; the line gave बुद्धि
+  twice ("knowledge of the self by understanding"). Changed together with Shvetashvatara 6.18, which has the same words.
+  No Sanskrit and no status changed.
 
 ## Not yet done
 

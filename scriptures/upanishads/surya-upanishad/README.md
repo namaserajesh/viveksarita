@@ -114,8 +114,8 @@ the base print.
 **Words shared with other stored texts.** The Gayatri verse of 2 is taken apart foot by foot in the Savitri Upanishad,
 10 to 12, and its words stand again inside the mantra of 14 there; the English words are the same in both texts. The
 opening words of that verse, तत्सवितुर्वरेण्यं, are also in the Shvetashvatara Upanishad, 4.18, read there as "the
-choiceworthy light of the sun". त्वमेव प्रत्यक्षं ब्रह्मासि in 4 is said to Vayu in the Taittiriya Upanishad, 1.1 and
-1.12, and is read there as "You are Brahman seen face to face"; the note on 4 gives the reason for "Brahma" here. The
+choiceworthy (light) of Savitar". त्वमेव प्रत्यक्षं ब्रह्मासि in 4 is said to Vayu in the Taittiriya Upanishad, 1.1 and
+1.12, and is read there as "You yourself are Brahman seen face to face"; the note on 4 gives the reason for "Brahma" here. The
 list of the organs of action in 5 (वाक्पाणिपादपायूपस्थ) is also in the Shariraka Upanishad, 3, in the same English; in
 the list of their works the Shariraka has गमन, "going", for आगमन, "coming", and आनन्द is "bliss" here and "joy" there.
 

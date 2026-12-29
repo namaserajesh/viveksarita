@@ -113,7 +113,7 @@ supplied. "The commentary" in the notes is that of Upanishad Brahmayogin, printe
 **Words shared with other stored texts.** The three feet of the Savitri verse in 10 to 12, and its words inside the
 mantra of 14, are those of the Gayatri verse in the Surya Upanishad, 2; the English words are the same in both texts.
 The words तत्सवितुर्वरेण्यम् of 10 are also in the Shvetashvatara Upanishad, 4.18, read there as "the choiceworthy
-light of the sun".
+(light) of Savitar".
 
 Notes on single lines:
 
