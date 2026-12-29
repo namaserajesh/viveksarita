@@ -9,7 +9,7 @@
 EN (ours): Generosity, pleasant speech, courage and a sense of what is fitting are four qualities a person is born with; practice cannot produce them.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n62, one reading): agrees apart from spelling.
 
 ## 11.2
 आत्मवर्गं परित्यज्य परवर्गं समाश्रयेत् ।  
@@ -18,7 +18,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): One who abandons his own people and takes refuge with outsiders perishes of his own doing, like a king who follows another's dharma.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n62, one reading): it reads राज्यम् for our राजान्य; ours kept.
 
 ## 11.3
 हस्ती स्थूलतनुः स चाङ्कुशवशः किं हस्तिमात्रोऽङ्कुशो  
@@ -29,7 +29,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): An elephant has a huge body yet is controlled by a goad: is the goad as big as the elephant? When a lamp is lit darkness vanishes: is the darkness only as big as the lamp? Mountains fall when struck by a thunderbolt: is the thunderbolt as big as the mountains? The one whose energy shines is the strong one; what trust can be placed in bulk?
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n63, one reading): it reads वज्रमात्रा for our वज्रमात्रं; ours kept.
 
 ## 11.4
 कलौ दशसहस्राणि हरिस्त्यजति मेदिनीम् ।  
@@ -49,7 +49,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): One attached to his home has no learning, a meat eater has no compassion, one greedy for wealth has no truthfulness, and a womanizer has no purity.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n63, one reading): agrees apart from spelling.
 
 **Do not use in groups:** insult to a group.
 
@@ -84,7 +84,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): It is no wonder that one who cannot recognize another's excellence always reviles him, just as a forest woman throws away a pearl found in an elephant's forehead and wears gunja berries instead.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n64, one reading): agrees apart from spelling.
 
 ## 11.9
 ये तु संवत्सरं पूर्णं नित्यं मौनेन भुञ्जते ।  
@@ -93,7 +93,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Those who eat their meals in silence every day for a full year are honored in heaven for a thousand times ten million ages.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n65, one reading): it reads ते पूज्यंते स्वर्गविष्टपे for our तैः स्वर्गलोके महीयते; ours kept.
 
 ## 11.10
 कामक्रोधौ तथा लोभं स्वादुशृङ्गारकौतुके ।  
@@ -120,7 +120,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): One who is content with a single meal a day, always devoted to the six duties, and goes to his wife only in her fertile season is called a twice born brahmin.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n65, one reading): agrees apart from spelling.
 
 ## 11.13
 लौकिके कर्मणि रतः पशूनां परिपालकः ।  
@@ -129,7 +129,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A brahmin absorbed in worldly work, who looks after cattle and lives by trade and farming, is called a vaishya brahmin.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n66, one reading): agrees apart from spelling.
 
 ## 11.14
 लाक्षादितैलनीलीनां कौसुम्भमधुसर्पिषाम् ।  
@@ -138,7 +138,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A brahmin who sells lac and the like, oil, indigo, safflower, honey, ghee, liquor and meat is called a shudra brahmin.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n66, one reading): agrees apart from spelling.
 
 **Do not use in groups:** caste.
 
@@ -149,7 +149,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A brahmin who wrecks other people's work, is a hypocrite, looks only to his own gain, is deceitful and spiteful, soft on the outside and cruel within, is called a cat brahmin.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n66, one reading): agrees apart from spelling.
 
 ## 11.16
 वापीकूपतडागानामारामसुरवेश्मनाम् ।  
@@ -158,7 +158,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A brahmin who without a qualm destroys stepwells, wells, tanks, gardens and temples is called a mleccha brahmin.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n67, one reading): agrees apart from spelling.
 
 **Do not use in groups:** caste.
 
@@ -169,7 +169,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A brahmin who steals the property of the gods and of his teacher, violates other men's wives, and will live off any creature at all is called a chandala brahmin.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n67, one reading): agrees apart from spelling.
 
 **Do not use in groups:** caste.
 

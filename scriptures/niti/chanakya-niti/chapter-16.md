@@ -10,8 +10,8 @@
 
 EN (ours): I did not meditate properly on the feet of the Lord to end the cycle of rebirth, nor earn the dharma that can break open the doors of heaven, nor embrace a woman's full breasts and thighs even in a dream; I was nothing but an axe that cut down the forest of my mother's youth.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n94, one reading): it reads ऊरुयुगुलं for our ऊरुयुगलं; ours kept.
 
 **Do not use in groups:** sexual content.
 
@@ -21,8 +21,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): Women talk with one man, glance flirtatiously at another and think of yet another in their hearts; a woman's love is never fixed on one.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n95, one reading): agrees apart from spelling.
 
 **Do not use in groups:** misogyny.
 
@@ -32,8 +32,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): The fool who in his delusion thinks "this lovely woman is in love with me" falls under her control and dances like a pet bird on a string.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n95, one reading): agrees apart from spelling.
 
 **Do not use in groups:** misogyny.
 
@@ -45,8 +45,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): Who gains wealth and does not grow proud? What sensualist has seen the end of his troubles? Whose mind on earth has not been shattered by women? Who stays the king's favorite? Who has escaped the reach of time? What beggar has gained respect? Who, once fallen into the traps of the wicked, has gone safely on his way?
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n95, one reading): it reads दुर्गुणेषु for our दुर्गमेषु; ours kept.
 
 **Do not use in groups:** misogyny.
 
@@ -58,17 +58,17 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): No one ever made a golden deer, no one had seen one before, no one had heard of one, yet Rama, the scion of Raghu, craved it: when ruin draws near, the mind turns perverse.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n96, one reading): agrees apart from spelling.
 
 ## 16.6
-गुणैरुत्तमतां याति नोच्चैरासनसंस्थिताः ।  
+गुणैरुत्तमतां यान्ति नोच्चैरासनसंस्थिताः ।  
 प्रासादशिखरस्थोऽपि काकः किं गरुडायते ॥16.6॥  
 
-EN (ours): A person rises to greatness through virtues and not by sitting on a high seat; does a crow perched on a palace spire become a Garuda?
+EN (ours): People rise to greatness through virtues and not by sitting on a high seat; does a crow perched on a palace spire become a Garuda?
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n96, two readings, the second by the main session). Corrected 2026-12-29: उत्तमतां याति → उत्तमतां यान्ति (the 1905 print and the Lahore 1888 print agree; a plural verb with संस्थिताः).
 
 ## 16.7
 गुणाः सर्वत्र पूज्यन्ते न महत्योऽपि सम्पदः ।  
@@ -76,8 +76,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): Virtues are honored everywhere, while great riches are not; is the full moon worshiped the way the slender, spotless crescent is?
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n97, one reading): agrees apart from spelling.
 
 ## 16.8
 परैरुक्तगुणो यस्तु निर्गुणोऽपि गुणी भवेत् ।  
@@ -85,8 +85,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): One whose virtues are proclaimed by others becomes virtuous even if he has none, while even Indra is diminished by proclaiming his own virtues.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n97, one reading): it reads परस्तुतगुणौ for our परैरुक्तगुणो; ours kept.
 
 ## 16.9
 विवेकिनमनुप्राप्ता गुणा यान्ति मनोज्ञताम् ।  
@@ -94,8 +94,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): Virtues that come to a discerning person become charming, just as a jewel shines all the more when set in gold.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n97, one reading): agrees apart from spelling.
 
 ## 16.10
 गुणैः सर्वज्ञतुल्योऽपि सीदत्येको निराश्रयः ।  
@@ -103,8 +103,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): Even one equal to the all-knowing in virtues suffers when he stands alone without support; even a priceless ruby needs a setting of gold.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n97, one reading): agrees apart from spelling.
 
 ## 16.11
 अतिक्लेशेन यद्द्रव्यमतिलोभेन यत्सुखम् ।  
@@ -113,7 +113,7 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 EN (ours): Wealth gained through great suffering, pleasure gained through great greed, and a living earned by hurting others are never found among the good.
 
 Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n98, one reading): it has another verse in this place, अतिक्लेशेन ये अर्था धर्मस्यापि क्रमेण तु । शत्रूणां प्रणिपातेन ते अर्था मा भवंतु मे; ours kept.
 
 ## 16.12
 किं तया क्रियते लक्ष्म्या या वधूरिव केवला ।  
@@ -121,8 +121,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): What use is wealth that, like a bride, belongs to one man alone? The wealth worth having is the kind that, like a courtesan, is common to all and enjoyed even by passing travelers.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n98, one reading): it reads पूज्यते for our भुज्यते; ours kept.
 
 **Do not use in groups:** misogyny.
 
@@ -132,8 +132,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): In wealth, in life, in women and in food, all living beings have gone unsatisfied, will go unsatisfied, and go unsatisfied now.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n98, one reading): it reads जीवितव्ये च for our जीवितव्येषु; ours kept.
 
 **Do not use in groups:** misogyny.
 
@@ -143,8 +143,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): All gifts, sacrifices, fire offerings and ritual offerings wear away; a gift to a worthy recipient and the gift of safety to all beings never wear away.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n98, one reading): agrees apart from spelling.
 
 ## 16.15
 तृणं लघु तृणात्तूलं तूलादपि च याचकः ।  
@@ -152,8 +152,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): Grass is light, cotton is lighter than grass, and a beggar is lighter still than cotton; why then did the wind not carry him off? It feared he would beg from it too.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n99, one reading): agrees apart from spelling.
 
 **Do not use in groups:** insult to a group.
 
@@ -163,8 +163,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): Giving up one's life is better than living in dishonor: death brings pain for a moment, while dishonor brings pain day after day.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n99, one reading): agrees apart from spelling.
 
 ## 16.17
 प्रियवाक्यप्रदानेन सर्वे तुष्यन्ति जन्तवः ।  
@@ -172,8 +172,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): All creatures are pleased by kind words, so speak only those; why be poor in words?
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n99, one reading): it reads किं दरिद्रता for our का दरिद्रता; ours kept.
 
 ## 16.18
 संसारविषवृक्षस्य द्वे फले अमृतोपमे ।  
@@ -181,8 +181,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): The poisonous tree of worldly life bears two fruits like nectar: sweet wise sayings and the company of good people.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n100, one reading): it reads संसारकटुवृक्षस्य for our संसारविषवृक्षस्य; सुस्वादं for our सुस्वादु; सुजने for our सज्जने; ours kept.
 
 ## 16.19
 जन्म जन्म यदभ्यस्तं दानमध्ययनं तपः ।  
@@ -190,8 +190,8 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 
 EN (ours): Charity, study and austerity practiced birth after birth: by the force of that same practice the embodied soul takes them up again.
 
-Status: single-source  
-Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n100, one reading): it reads बहुजन्मसु चाभ्यस्तं for our जन्म जन्म यदभ्यस्तं; देहमभ्यस्यते for our देही चाभ्यस्यते; ours kept.
 
 ## 16.20
 पुस्तकस्था तु या विद्या परहस्तगतं धनम् ।  

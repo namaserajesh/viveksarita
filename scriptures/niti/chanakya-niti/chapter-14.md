@@ -18,7 +18,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Poverty, sorrow, disease, captivity and calamity are the fruits that embodied beings reap from the tree of their own wrongdoing.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Corrected: दारिद्र्यदुउखरोगाणि → दारिद्र्यदुःखरोगाणि (typo in the source (दुउख)).
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n83, one reading): it reads दारिद्र्यरोगदुःखानि for our दारिद्र्यदुःखरोगाणि; ours kept. Corrected: दारिद्र्यदुउखरोगाणि → दारिद्र्यदुःखरोगाणि (typo in the source (दुउख)).
 
 ## 14.3
 पुनर्वित्तं पुनर्मित्रं पुनर्भार्या पुनर्मही ।  
@@ -27,7 +27,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Wealth can be gained again, a friend again, a wife again, land again; all of these can be had again, but the body cannot be had again and again.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n83, one reading): agrees apart from spelling.
 
 ## 14.4
 बहूनां चैव सत्त्वानां समवायो रिपुञ्जयः ।  
@@ -36,7 +36,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A union of many, even of weak beings, conquers an enemy; a cloud pouring streams of rain is kept off by mere blades of grass bound together.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n83, one reading): agrees apart from spelling.
 
 ## 14.5
 जले तैलं खले गुह्यं पात्रे दानं मनागपि ।  
@@ -45,7 +45,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Oil on water, a secret told to a wicked man, a gift to a worthy recipient and learning given to a wise man spread on their own, however small, by the nature of the thing.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n83, one reading): agrees apart from spelling.
 
 ## 14.6
 धर्माख्याने श्मशाने च रोगिणां या मतिर्भवेत् ।  
@@ -54,7 +54,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): If the frame of mind people have while hearing a religious discourse, at a cremation ground, or when sick stayed with them always, who would not be freed from bondage?
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n84, one reading): agrees apart from spelling.
 
 ## 14.7
 उत्पन्नपश्चात्तापस्य बुद्धिर्भवति यादृशी ।  
@@ -63,7 +63,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): If the understanding a person gains after regret arose beforehand, who would not reach great prosperity?
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n84, one reading): it reads पश्चात्तापस्थ for our पश्चात्तापस्य; ours kept.
 
 ## 14.8
 दाने तपसि शौर्ये वा विज्ञाने विनये नये ।  
@@ -72,7 +72,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Take no pride in your charity, austerity, valor, learning, modesty or statecraft, for the earth holds many jewels.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n84, one reading): agrees apart from spelling.
 
 ## 14.9
 दूरस्थोऽपि न दूरस्थो यो यस्य मनसि स्थितः ।  
@@ -81,7 +81,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): One who lives in another's mind is near even when far away; one who is absent from another's heart is far even when close by.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n84, one reading): agrees apart from spelling.
 
 ## 14.10
 यस्माच्च प्रियमिच्छेत्तु तस्य ब्रूयात्सदा प्रियम् ।  
@@ -90,7 +90,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Always speak pleasing words to the one from whom you want something pleasing; the hunter sings a sweet song in order to kill the deer.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n85, one reading): it reads गंतुं for our कर्तुं; ours kept.
 
 **Do not use in groups:** money-worship or cynicism.
 
@@ -112,7 +112,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Fire, water, women, fools, snakes and royal families must always be approached with great care, for these six can take a life in an instant.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n85, one reading): it reads मूर्खः सर्पो for our मूर्खाः सर्पा; ours kept.
 
 **Do not use in groups:** misogyny.
 
@@ -123,16 +123,16 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): He lives whose virtues live and whose dharma lives; the life of one without virtue and dharma has no purpose.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n85, one reading): agrees apart from spelling.
 
 ## 14.14
 यदीच्छसि वशीकर्तुं जगदेकेन कर्मणा ।  
-पुरा पञ्चदशास्येभ्यो गां चरन्ती निवारय ॥14.14॥  
+पुरा पञ्चदशास्येभ्यो गां चरन्तीं निवारय ॥14.14॥  
 
 EN (ours): If you wish to bring the whole world under your control by a single act, keep the grazing cow away from the fifteen mouths (the 1905 commentary reads them as the senses and their objects).
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected 2026-11-15: पञ्चदशास्य्भ्यो → पञ्चदशास्येभ्यो (1905 print; flagged by a syllable count).
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. Corrected 2026-11-15: पञ्चदशास्य्भ्यो → पञ्चदशास्येभ्यो (1905 print; flagged by a syllable count). 1905 print read again 2026-12-29 (leaf n86, two readings, the second by the main session). Corrected 2026-12-29: चरन्ती निवारय → चरन्तीं निवारय (the 1905 print and the Lahore 1888 print agree; the anusvara was missing).
 
 ## 14.15
 प्रस्तावसदृशं वाक्यं प्रभावसदृशं प्रियम् ।  
@@ -145,12 +145,12 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 
 ## 14.16
 एक एव पदार्थस्तु त्रिधा भवति वीक्षितः ।  
-कुणपं कमिनी मांसं योगिभिः कामिभिः श्वभिः ॥14.16॥  
+कुणपः कामिनी मांसं योगिभिः कामिभिः श्वभिः ॥14.16॥  
 
 EN (ours): One and the same body is seen in three ways: yogis see a corpse, the lustful see a desirable woman, and dogs see meat.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n86, two readings, the second by the main session). Corrected 2026-12-29: कुणपं कमिनी → कुणपः कामिनी (the 1905 print and the Lahore 1888 print agree; two slips).
 
 **Do not use in groups:** misogyny.
 
@@ -161,7 +161,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A wise person does not make public a well-prepared medicine, his religious merit, the flaws of his household, sexual relations, bad food he has eaten, or bad things he has heard.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n87, one reading): agrees apart from spelling.
 
 ## 14.18
 तावन्मौनेन नीयन्ते कोकिलैश्चैव वासराः ।  
@@ -170,7 +170,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The cuckoos pass their days in silence until the season of their song, which delights all people, arrives.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n87, one reading): agrees apart from spelling.
 
 ## 14.19
 धर्मं धनं च धान्यं च गुरोर्वचनमौषधम् ।  
@@ -179,7 +179,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Dharma, wealth, grain, the teacher's word and medicine must be properly received and kept; otherwise one does not survive.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n87, one reading): agrees apart from spelling.
 
 ## 14.20
 त्यज दुर्जनसंसर्गं भज साधुसमागमम् ।  
@@ -188,4 +188,4 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Give up the company of the wicked, seek the society of the good, do meritorious deeds day and night, and always keep in mind the eternal as distinct from what passes away.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n87, one reading): agrees apart from spelling.

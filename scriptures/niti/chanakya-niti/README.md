@@ -38,8 +38,8 @@ Known differences:
 4. Hard lines apply: a verse supports the point, never labels a person. Never aim a verse
    about the wicked (दुर्जन) or false friends at a named person, and never use one that sets a community
    or a gender against another (BNS ss.196, 299). One reference per reply.
-5. For a verse whose Check line says **"1905 print: not checked"**, or any verse marked `doubtful`, read that page
-   of the print first (source below) if the exact wording matters. The two verses still `doubtful` after the print
+5. For 17.22, which no print we hold has, or any verse marked `doubtful`, read the Check line
+   and the page of the print first (source below) if the exact wording matters. The two verses still `doubtful` after the print
    checks of 2026-11-22 and 2026-11-29 (2.11 and 9.7) are listed in their logs below.
 
 ## Index A: for groups (each verse checked against the 1905 print; meanings are ours)
@@ -139,7 +139,7 @@ block was left alone.
   नीचादप्युत्तमां विद्यां स्त्रीरत्नं दुष्कुलादपि; the base page had अमित्रादपि सद्वृत्तं बालादपि सुभाषितम्,
   a line found in other collections), 3.7 (परिहर्तव्यः, shun the fool, for प्रहर्तव्यः, strike him),
   6.17 (the heron verse बकवत्पण्डितो नरः / देशकालबलं ज्ञात्वा, which 6.15 announces; the base page had another
-  line), 7.1 (गृहिणीचरितानि च / नीचवाक्यं चापमानं), 12.14 (परद्रव्याणि लोष्ठवत् / आत्मवत्सर्वभूतानि), 13.2
+  line), 7.1 (गृहिणीचरितानि च / नीचवाक्यं चापमानं), 12.14 (परद्रव्याणि, आत्मवत्सर्वभूतानि), 13.2
   (प्रवर्तन्ते).
 - Typos: 8.8 निर्णायकं for निर्नायकं, 9.13 इक्षुदण्दास् for इक्षुदण्डास्, 12.7 साधुना for साधुता (all three
   confirmed by the second copy), 14.2 दुउख for दुःख.
@@ -247,3 +247,24 @@ Result: 6 `print-checked` (5.10, 10.15, 11.7, 12.16, 13.17, 15.19), 1 `witness-c
 | 12.16 | p. 31, n40: नित्यं पशुः कामगौः । नो तांस्ते | Mathura p. 75, n78: नित्यं पशुः कामगौ । नैतांस्ते | कामगो → कामगौः; नैतांस्ते kept (Mathura, second copy), Lahore's नो recorded; `print-checked` |
 | 13.17 | p. 34, n43: यथा खात्वा खनित्रेण | | खनित्वा हि → यथा खात्वा (with the 1905 print); `print-checked` |
 | 15.19 | p. 40, n49: कुचयोरग्रे न तद्गण्यते (the verse once) | Mathura p. 92, n95: कुचयोरग्रेन तद्गण्यते, glossed "not counted at all" | कुचयोरग्रेण → कुचयोरग्रे न; now repeats 15.18; `print-checked` |
+
+## Print check (2026-12-29): the whole text
+
+Every verse was read against page images of the 1905 Khemraj print (leaves n6 to n107), once, by a reader who had not seen our text,
+and compared by script. The exceptions are 1.1 to 1.3 and 17.18 to 17.21, read by the main session only. 17.22 is in neither the 1905
+print nor the Lahore 1888 print, and at 16.11 the 1905 print has another verse.
+
+**Corrected in 23 verses** (approved by Rajesh Namase, 2026-12-29), each seen again by the main session on the 1905 page and on the
+Lahore 1888 page. Only wrong grammar, meter, sense or spelling was changed: 3.7 भिद्यते → भिनत्ति; 6.13 कुदारदारः → कुदारदाराः; 6.14 कुशिष्यशिष्यमध्यापयतः → कुशिष्यमध्यापयतः; 6.20 सनिद्रो → सुनिद्रो;
+8.14 तृष्णाया परा → तृष्णायाः परो; 9.11 गच्छन्ति → गच्छति; 10.2 वदेद्वाक्यः → वदेद्वाक्यं; 10.6 मूर्खानां → मूर्खाणां; 12.3 पुरुषा →
+पुरुषाः; 12.10 कर्दमाणि → कर्दमानि; 12.13 कृष्णचरणोत्सवः → कृष्ण रणोत्सवः; 12.14 लोष्ठवत् → लोष्टवत्; 13.13 गलितं → गलिते; 13.18
+सुधियश्चार्या → सुधियश्चार्याः; 14.14 चरन्ती → चरन्तीं; 14.16 कुणपं कमिनी → कुणपः कामिनी; 15.13 उपरिष्ठाः → उपरिस्थाः; 16.6 याति →
+यान्ति; 17.5 कुर्यान्न दत्तम् → कुर्यान्नादत्तम्; 17.6 व → च; 17.10 पदोदकैः → पादोदकैः; 17.11 पादशेषं → पाद्यशेषं; 17.21 सर्वजन्ता →
+सर्वजन्तो.
+The meanings of 12.13 (a wife in her husband's zeal, and for me, Krishna, battle is the festival) and 16.6 (the plural) changed with them.
+
+**Kept, with the print's wording on the Check line:** 93 more verses where the 1905 print has another word, form or slip and ours makes good
+sense. This work was printed in many versions, so a different word there is a variant of the text and not an error in ours.
+
+**Status:** 38 verses of chapters 16 and 17 rise from `single-source` to `witness-checked`, because a print has now been read for them.
+16.11 and 17.22 stay `single-source`. No verse became `print-checked`, which takes two independent readings.

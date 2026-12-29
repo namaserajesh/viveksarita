@@ -24,12 +24,12 @@ Wikisource page महाभारतम्-08-कर्णपर्व-072 (vul
 ## 8.49.2 (vulgate 8.72.2)
 *सञ्जय उवाच*  
 तस्य कोपं समाज्ञाय चित्तज्ञः केशवस्तदा ।  
-उवाच किमिदं खङ्गं गृह्णास्यर्जुन शंस मे ॥8.49.2॥  
+उवाच किमिदं खड्गं गृह्णास्यर्जुन शंस मे ॥8.49.2॥  
 
 EN (ours): Seeing his anger, Keshava, who could read minds, said: 'Why are you taking up the sword, Arjuna? Tell me.'
 
 Status: print-checked  
-Check: the base wording differs from the critical edition in at least one line; base reading kept; corrected शंम -> शंस (tell) from the Kumbakonam print (Karna 72.2, read twice independently), whose text the base page follows and which the block now matches; the Bombay 1901 print and the critical edition have a different second line.
+Check: the base wording differs from the critical edition in at least one line; base reading kept; corrected शंम -> शंस (tell) from the Kumbakonam print (Karna 72.2, read twice independently), whose text the base page follows and which the block now matches; the Bombay 1901 print and the critical edition have a different second line; corrected 2026-12-29 खङ्गं -> खड्गं (Kumbakonam print, Karna, leaf n140, two readings; sword; a wrong letter).
 
 ## 8.49.3 (vulgate 8.72.3)
 नेह पश्यामि योद्धव्यं त्वया किञ्चिद्धनञ्जय ।  
@@ -70,21 +70,21 @@ Check: agrees with the critical edition; line 2 of this block is not in the crit
 **Do not use in groups:** about killing.
 
 ## 8.49.6cd (vulgate 8.72.7)
-कस्माद्भवान्महाखङ्गं परिगृह्णात्यकारणात् ॥8.49.6cd॥  
+कस्माद्भवान्महाखड्गं परिगृह्णात्यकारणात् ॥8.49.6cd॥  
 
 EN (ours): Why do you seize the great sword without cause?
 
 Status: witness-checked  
-Check: the base wording differs from the critical edition in at least one line; base reading kept.
+Check: the base wording differs from the critical edition in at least one line; base reading kept; corrected 2026-12-29 खङ्गं -> खड्गं (Kumbakonam print, Karna, leaf n141, two readings; sword; a wrong letter).
 
 ## 8.49.7 (vulgate 8.72.8)
 तत्त्वां पृच्छामि कौन्तेय किमिदं ते चिकीर्षितम् ।  
-परामृशसि यत्क्रुद्धः खङ्गमद्भुतविक्रम ॥8.49.7॥  
+परामृशसि यत्क्रुद्धः खड्गमद्भुतविक्रम ॥8.49.7॥  
 
 EN (ours): I ask you, son of Kunti: what is it you mean to do, that you grasp the sword in anger, man of wondrous valor?
 
 Status: witness-checked  
-Check: small differences from the critical edition (spelling, one word or an ending).
+Check: small differences from the critical edition (spelling, one word or an ending); corrected 2026-12-29 खङ्ग -> खड्ग (Kumbakonam print, Karna, leaf n141, two readings; sword; a wrong letter).
 
 ## Not in the critical edition (after 8.49.7; vulgate 8.72.16)
 *सञ्जय उवाच*  
@@ -318,12 +318,12 @@ Check: small differences from the critical edition (spelling, one word or an end
 ## 8.49.33 (vulgate 8.72.39)
 *अर्जुन उवाच*  
 आचक्ष्व भगवन्नेतद्यथा विन्दाम्यहं तथा ।  
-वलाकस्यानुसम्बद्धं नदीनां कौशिकस्य च ॥8.49.33॥  
+बलाकस्यानुसम्बद्धं नदीनां कौशिकस्य च ॥8.49.33॥  
 
 EN (ours): Tell me this, lord, so that I may understand: the story of Balaka, and of Kaushika by the rivers.
 
 Status: witness-checked  
-Check: the base wording differs from the critical edition in at least one line; base reading kept.
+Check: the base wording differs from the critical edition in at least one line; base reading kept; corrected 2026-12-29 वलाकस्य -> बलाकस्य (Kumbakonam print, Karna, leaf n142, two readings; the hunter Balaka, as in 8.49.31, 34 and 40).
 
 ## 8.49.34 (vulgate 8.72.40)
 *वासुदेव उवाच*  

@@ -185,12 +185,12 @@ Check: the base wording differs from the critical edition in at least one line; 
 ## Not in the critical edition (after 12.223.17; vulgate 12.237.19)
 नाहंकारे मुक्तिरस्य चारित्रे बुद्धिरास्थिता ।  
 वेदार्थविद्विभागेन यज्ञविद्योगवित्कविः ।  
-भक्तिमान्य सदा विद्वांस्तस्मात्सर्वत्र पूजितः ॥  
+भक्तिमान्स सदा विद्वांस्तस्मात्सर्वत्र पूजितः ॥  
 
 EN (ours): He seeks no release in pride, and his mind is set on good conduct; he knows the meaning of the Vedas in their divisions, knows sacrifice and yoga, is a seer, devout and always learned: that is why he is honored everywhere.
 
 Status: single-source  
-Check: not in the critical edition, and the GRETIL file has no apparatus line for it; never use in Index A.
+Check: not in the critical edition, and the GRETIL file has no apparatus line for it; never use in Index A; corrected 2026-12-29 भक्तिमान्य -> भक्तिमान्स (Kumbakonam print, Shanti 1908, leaf n343, two readings; a wrong letter).
 
 **Do not use in groups:** devotional and Vedic (sacrifice, yoga, devotion); keep out of a mixed group.
 

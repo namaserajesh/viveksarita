@@ -9,7 +9,7 @@
 EN (ours): Fire is the guru of the twice-born, the brahmin is the guru of all the varnas, the husband alone is the guru of women, and the guest is the guru of everyone.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n27, one reading): agrees, with the two lines in the other order.
 
 **Do not use in groups:** caste, misogyny.
 
@@ -22,7 +22,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): As gold is tested in four ways, by rubbing, cutting, heating, and beating, so a man is tested in four ways: by his generosity, his conduct, his qualities, and his deeds.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n27, one reading): agrees apart from spelling.
 
 ## 5.3
 तावद्भयेषु भेतव्यं यावद्भयमनागतम् ।  
@@ -31,7 +31,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Fear danger only so long as it has not arrived; once you see it upon you, strike at it without hesitation.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n28, one reading): it reads दृष्ट्वा for our वीक्ष्य; ours kept.
 
 **Do not use in groups:** violence or threat.
 
@@ -42,7 +42,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Children born of the same womb and under the same star are not alike in character, just as the thorns of the jujube differ from one another.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n28, one reading): it reads शीलैर्यथा बदरिकंटकाः for our शीले यथा बदरकण्टकाः; ours kept.
 
 ## 5.5
 निःस्पृहो नाधिकारी स्यान्नाकामो मण्डनप्रियः ।  
@@ -51,7 +51,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): One free of desire does not seek office, one without passion does not love finery, one without refinement does not speak pleasingly, and one who speaks plainly is no deceiver.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n28, one reading): agrees apart from spelling.
 
 ## 5.6
 मूर्खाणां पण्डिता द्वेष्या अधनानां महाधनाः ।  
@@ -60,7 +60,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The learned are hated by fools, the very rich by the poor, women of loose conduct by wives of good family, and the fortunate by the unfortunate.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n28, one reading): agrees apart from spelling.
 
 **Do not use in groups:** misogyny.
 
@@ -71,7 +71,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Learning lost to idleness, money in someone else's hands, a field sown with too little seed, and an army without a leader are all wasted.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n29, one reading): it reads आलस्योपहता for our आलस्योपगता; ours kept.
 
 ## 5.8
 अभ्यासाद्धार्यते विद्या कुलं शीलेन धार्यते ।  
@@ -80,7 +80,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Learning is kept by practice, family honor by good conduct; a noble person is known by his qualities, and anger shows in the eyes.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n29, one reading): agrees apart from spelling.
 
 ## 5.9
 वित्तेन रक्ष्यते धर्मो विद्या योगेन रक्ष्यते ।  
@@ -109,7 +109,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): Giving destroys poverty, good conduct destroys misfortune, wisdom destroys ignorance, and contemplation destroys fear.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n30, one reading): agrees apart from spelling.
 
 ## 5.12
 नास्ति कामसमो व्याधिर्नास्ति मोहसमो रिपुः ।  
@@ -127,7 +127,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 EN (ours): Alone one is born and dies, alone one reaps good and bad, alone one falls into hell, and alone one reaches the highest state.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n30, one reading): agrees apart from spelling.
 
 ## 5.14
 तृणं ब्रह्मविदः स्वर्गस्तृणं शूरस्य जीवितम् ।  
@@ -136,7 +136,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Heaven is a mere straw to one who knows Brahman, life is a straw to the brave, a woman is a straw to one who has mastered desire, and the world is a straw to one free of craving.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n30, one reading): it reads स्वर्गं for our स्वर्गस्; जिताक्षस्य (one who has mastered the senses) for our जिताशस्य; निस्पृहस्य for our निःस्पृहस्य; ours kept.
 
 **Do not use in groups:** misogyny.
 
@@ -147,7 +147,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Learning is a friend abroad, a wife is a friend at home, medicine is a friend to the sick, and righteousness is a friend to the dead.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n31, one reading): agrees apart from spelling.
 
 ## 5.16
 वृथा वृष्टिः समुद्रेषु वृथा तृप्तेषु भोजनम् ।  
@@ -165,7 +165,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 EN (ours): No water equals rainwater, no strength equals one's own, no light equals the eye, and nothing is as dear as grain.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n31, one reading): it reads चान्नसमं (like food) for our धान्यसमं; ours kept.
 
 ## 5.18
 अधना धनमिच्छन्ति वाचं चैव चतुष्पदाः ।  
@@ -174,7 +174,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The poor want wealth, animals want speech, men want heaven, and the gods want liberation.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n32, one reading): agrees apart from spelling.
 
 ## 5.19
 सत्येन धार्यते पृथ्वी सत्येन तपते रविः ।  
@@ -192,7 +192,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 EN (ours): Fortune is fleeting, breath is fleeting, life in its bodily dwelling is fleeting; in this ever-changing world righteousness alone stays fixed.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n32, one reading): agrees apart from spelling.
 
 ## 5.21
 नराणां नापितो धूर्तः पक्षिणां चैव वायसः ।  
@@ -201,7 +201,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Among men the barber is the sly one, among birds the crow, among four-footed beasts the jackal, and among women the flower-seller.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n32, one reading): agrees apart from spelling (spelled सृगालस्तु).
 
 **Do not use in groups:** insult to a group.
 
@@ -212,7 +212,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The one who begets you, the one who invests you with the sacred thread, the one who gives you learning, the one who feeds you, and the one who saves you from fear: these five are known as fathers.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n33, one reading): agrees apart from spelling.
 
 ## 5.23
 राजपत्नी गुरोः पत्नी मित्रपत्नी तथैव च ।  
@@ -221,4 +221,4 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The king's wife, the teacher's wife, a friend's wife, one's wife's mother, and one's own mother: these five are known as mothers.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n33, one reading): agrees apart from spelling.

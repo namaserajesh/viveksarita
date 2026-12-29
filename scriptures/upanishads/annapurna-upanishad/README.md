@@ -268,8 +268,8 @@ Notes on single lines:
 - **1.36:** The number stands after this half verse in the print. It gives the reason for 1.35.
 - **1.37:** The opening words are close to Bhagavad Gita 3.17 ("the person who delights in the self alone"). समाहित is
   "in samadhi".
-- **1.38:** The two quarters of the first line are also in Chanakya Niti 12.14, in the other order (there लोष्ठवत्,
-  the spelling of the 1925 print here). The last words, यः पश्यति स पश्यति, literally "whoever sees, that one sees",
+- **1.38:** The two quarters of the first line are also in Chanakya Niti 12.14, in the other order (there लोष्टवत्;
+  the 1925 print here spells it लोष्ठवत्). The last words, यः पश्यति स पश्यति, literally "whoever sees, that one sees",
   are those of Bhagavad Gita 13.27 and carry the English they have there.
 - **1.39:** कल्पान्त is the end of a world-age and निचय "heap". "That person" is the one of 1.37 and 1.38.
 - **1.40:** कथमिदम् is literally "how (is) this", with "this" meaning the world. वेत्थम् is divided वा इत्थम्, "or in

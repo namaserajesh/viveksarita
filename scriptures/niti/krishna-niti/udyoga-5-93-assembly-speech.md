@@ -23,13 +23,13 @@ Status: witness-checked
 Check: agrees with the critical edition.
 
 ## 5.93.2 (vulgate 5.95.2)
-जीमूत इव धर्मान्ते सर्वां संश्रावयन्सभाम् ।  
+जीमूत इव घर्मान्ते सर्वां संश्रावयन्सभाम् ।  
 धृतराष्ट्रमभिप्रेक्ष्य समभाषत माधवः ॥5.93.2॥  
 
 EN (ours): Like a rain cloud at the end of the hot season, making the whole hall hear, Madhava looked at Dhritarashtra and spoke.
 
 Status: witness-checked  
-Check: small differences from the critical edition (spelling, one word or an ending).
+Check: small differences from the critical edition (spelling, one word or an ending); corrected 2026-12-29 धर्मान्ते -> घर्मान्ते (Kumbakonam print, Udyoga 1907, leaf n164, two readings; the end of summer, as our meaning has it).
 
 ## 5.93.3 (vulgate 5.95.3)
 *श्रीभगवानुवाच*  
@@ -294,12 +294,12 @@ Check: agrees with the critical edition.
 
 ## 5.93.31 (vulgate 5.95.31)
 न पश्येम कुरून्सर्वान्पाण्डवांश्चैव संयुगे ।  
-क्षीणानुभयतः शूरान्राथिनो रथिभिर्हतान् ॥5.93.31॥  
+क्षीणानुभयतः शूरान्रथिनो रथिभिर्हतान् ॥5.93.31॥  
 
 EN (ours): Let us not see all the Kurus and Pandavas worn away on both sides in battle, heroes and chariot fighters slain by chariot fighters.
 
 Status: witness-checked  
-Check: small differences from the critical edition (spelling, one word or an ending); राथिनो in the base is a misprint, most likely for रथिनो (chariot fighters); left as printed, since no witness gives that exact word.
+Check: small differences from the critical edition (spelling, one word or an ending); corrected 2026-12-29 राथिनो -> रथिनो (Kumbakonam print, Udyoga 1907, leaf n165, two readings; chariot fighters; a wrong vowel).
 
 ## 5.93.32 (vulgate 5.95.32)
 समवेताः पृथिव्यां हि राजानो राजसत्तम ।  
@@ -347,13 +347,13 @@ Status: witness-checked
 Check: small differences from the critical edition (spelling, one word or an ending).
 
 ## 5.93.37 (vulgate 5.95.37)
-हार्दं यत्पाण्डवेष्वासीत्प्राप्तोऽस्मिन्नायुषः क्षये ।  
+हार्दं यत्पाण्डवेष्वासीत्प्राप्तेऽस्मिन्नायुषः क्षये ।  
 तदेव ते भवत्वद्य सन्धत्स्व भरतर्षभ ॥5.93.37॥  
 
 EN (ours): Let the affection you once had for the Pandavas be yours again today, now that you have come to the last stage of life; make peace, bull of the Bharatas.
 
 Status: witness-checked  
-Check: the base wording differs from the critical edition in at least one line; base reading kept.
+Check: the base wording differs from the critical edition in at least one line; base reading kept; corrected 2026-12-29 प्राप्तोऽस्मिन् -> प्राप्तेऽस्मिन् (Kumbakonam print, Udyoga 1907, leaf n166, two readings; grammar).
 
 ## 5.93.38 (vulgate 5.95.38)
 बाला विहीनाः पित्रा ते त्वयैव परिवर्धिताः ।  

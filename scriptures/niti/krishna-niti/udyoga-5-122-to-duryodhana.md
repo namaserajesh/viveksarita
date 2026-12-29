@@ -268,13 +268,13 @@ Status: witness-checked
 Check: small differences from the critical edition (spelling, one word or an ending).
 
 ## 5.122.33 (vulgate 5.124.35)
-पृथक्तु विनिविष्टानां धर्मं धीरोऽनुरुध्यते ।  
+पृथक्च विनिविष्टानां धर्मं धीरोऽनुरुध्यते ।  
 मध्यमोऽर्थं कलिं बालः काममेवानुरुद्ध्यते ॥5.122.33॥  
 
 EN (ours): When the three are pursued separately, the steady man follows right, the middling man wealth, which breeds strife, and the fool pleasure alone.
 
 Status: witness-checked  
-Check: small differences from the critical edition (spelling, one word or an ending); corrected पृथक्व -> पृथक्तु (typo; CE).
+Check: small differences from the critical edition (spelling, one word or an ending); corrected पृथक्व -> पृथक्च (typo; at first to पृथक्तु, with the CE); corrected 2026-12-29 पृथक्तु -> पृथक्च (Kumbakonam print, Udyoga 1907, leaf n196, two readings; a wrong letter).
 
 ## 5.122.34 (vulgate 5.124.36)
 इन्द्रियैः प्राकृतो लोभाद्धर्मं विप्रजहाति यः ।  

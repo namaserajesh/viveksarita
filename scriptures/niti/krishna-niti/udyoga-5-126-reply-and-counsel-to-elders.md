@@ -47,13 +47,13 @@ Check: small differences from the critical edition (spelling, one word or an end
 **Do not use in groups:** calls the other side a fool.
 
 ## 5.126.4 (vulgate 5.128.4)
-श्रियां संतप्यमानेन पाण्डवानां महात्मनाम् ।  
+श्रिया संतप्यमानेन पाण्डवानां महात्मनाम् ।  
 त्वया दुर्मन्त्रितं द्यूतं सौबलेन च भारत ॥5.126.4॥  
 
 EN (ours): Burning with envy at the prosperity of the great Pandavas, you and Shakuni plotted the dice game, Bharata.
 
 Status: witness-checked  
-Check: small differences from the critical edition (spelling, one word or an ending).
+Check: small differences from the critical edition (spelling, one word or an ending); corrected 2026-12-29 श्रियां -> श्रिया (Kumbakonam print, Udyoga 1907, leaf n200, two readings; a stray anusvara).
 
 ## 5.126.5 (vulgate 5.128.5)
 कथं च ज्ञातयस्तात श्रेयांसः साधुसंमताः ।  
