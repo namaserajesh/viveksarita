@@ -154,6 +154,8 @@ EN (ours): And that quarter Narayana brought forth nature, to create the world. 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 382, page image read twice independently on 2026-12-23 (leaf n413; see README.md), the two reads differing in one letter (पश्वाद्याः and पश्चाद्याः), settled on the enlarged page image as पश्वाद्याः, the conjunct being the one in विश्वान्यासन् on the same page and not the one in प्रकारश्च. Witness: the 1925 Nirnaya Sagar print, printed pp. 351 and 352, page image read twice independently on 2026-12-23: differs in words, reading दृढं ग्रन्थिकलेवरं for दृढग्रन्थिं कलेवरं; स्वकार्यान्सर्वप्राणिजीवान्सृष्ट्वा for स्वकार्यान् सर्वप्राणिजीवान्.
 
+**Do not use in groups:** Never quote to someone thinking of harming themselves or ending their life, or drawn to fasting or burning as an offering: it says to meditate on the body as the offering and to make the offering in the fire. Readable, never guidance.
+
 ## 2.6
 
 एतेन जीवात्मनोर्योगेन मोक्षप्रकारश्च कथित इत्यनु-  
@@ -173,6 +175,8 @@ EN (ours): Whoever knows this sacrifice of creation, and the way of liberation, 
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 383, page image read twice independently on 2026-12-23 (leaf n414; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 351 and 352, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to someone who is gravely ill or mourning an early death: it promises a full life to whoever knows this teaching. That is not true: no teaching lengthens a life, and an early death is no sign of a lack of knowledge. Readable, never guidance.
 
 ## 3.1
 
@@ -207,6 +211,8 @@ EN (ours): In whatever way one meditates on him, just so one becomes. Therefore 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 384, page image read twice independently on 2026-12-23 (leaf n415; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 352, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to someone as a sign that this teaching is closed to them by birth: it names only the Brahmin. Never quote it to someone in a manic or psychotic state, who could take "I am the highest Brahman itself" as a claim about their own person. Readable, never guidance.
+
 ## 4.1
 
 तद्ब्रह्म तापत्रयातीतं षट्कोशविनिर्मुक्तं षडूर्मिवर्जितं पञ्चको-  
@@ -236,6 +242,8 @@ EN (ours): Skin, flesh, blood, bone, sinew and marrow are the six sheaths.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 385, page image read twice independently on 2026-12-23 (leaf n416; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 352 and 353, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to someone distressed about their body: it lists the body as skin, flesh, blood, bone, sinew and marrow. Readable, never guidance.
 
 ## 4.4
 
@@ -277,6 +285,8 @@ EN (ours): Hunger, thirst, grief, delusion, old age and death: these are the six
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 385, page image read twice independently on 2026-12-23 (leaf n416; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 352 and 353, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to someone who is hungry, grieving, old or dying, as if these were only waves that do not touch them: hunger, thirst, grief, delusion, old age and death are the six waves. Readable, never guidance.
+
 ## 4.8
 
 कुलगोत्रजातिवर्णाश्रमरूपाणि षड्भ्रमाः ॥ ८ ॥  
@@ -285,6 +295,8 @@ EN (ours): Family, lineage, birth group, class, stage of life and form are the s
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 385, page image read twice independently on 2026-12-23 (leaf n416; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 352 and 353, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to someone hurt by caste or shamed for their family or looks, as if the wrong done to them were only their own error: family, lineage, birth group, class, stage of life and form are the six errors. Readable, never guidance.
 
 ## 4.9
 
@@ -313,6 +325,8 @@ EN (ours): Whoever studies this Upanishad daily becomes purified by fire. That p
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 386, page image read twice independently on 2026-12-23 (leaf n417; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 352 and 353, page image read twice independently on 2026-12-23: differs in words, reading वेदिजन्महानात्पूतो for वेदोजन्महानात् पूतो.
 
+**Do not use in groups:** Never quote to a survivor of incest, rape or abuse, or to anyone harmed by another's drinking or adultery: it says that the one who did it is purified by study. Never quote it to an offender as an excuse. Never quote it to someone who is ill, childless or poor: it promises health, sons and wealth. None of this is true: study cures no disease and brings no children, and it clears no one of a wrong done to another person. Readable, never guidance.
+
 ## 4.11
 
 तस्मादेतत्पुरुषंसूक्तार्थमतिरहस्यं राजगुह्यं देवगुह्यं गुह्यादपि  
@@ -328,3 +342,5 @@ EN (ours): Therefore this meaning of the Purusha Sukta, exceedingly secret, the 
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 386 and 387, page image read twice independently on 2026-12-23 (leaves n417 and n418; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 352 and 353, page image read twice independently on 2026-12-23: differs in words, reading तस्मादेतत्पुरुषसूक्तार्थमतिरहस्यं for तस्मादेतत्पुरुषंसूक्तार्थमतिरहस्यं.
+
+**Do not use in groups:** Never quote to someone to tell them that they are unfit to learn: it shuts out the uninitiated, those not devoted to Vishnu and those who have not studied the Veda. Never quote it to a child or student whom a teacher has told to keep something secret: it calls the teaching exceedingly secret and has it taught in the ear. Readable, never guidance.

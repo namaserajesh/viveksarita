@@ -1177,7 +1177,7 @@
    "url": "scriptures/akshi-upanishad",
    "pigment": "akshi",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by khanda and passage: 2.4 is verse 4 of the second khanda of the 1921 Adyar print, and 1.1 is the prose of the first. The 1925 Nirnaya Sagar print counts 49 verses where this one has 48, so quote the Sanskrit with the number.",
    "blurb": "The whole Akshi Upanishad: Samkriti praises the sun with a prayer for sight, then asks for the knowledge of Brahman and is taught seven stages of yoga and a meditation on Om.",
    "aliases": [
@@ -1208,7 +1208,7 @@
    "url": "scriptures/adhyatma-upanishad",
    "pigment": "adhyatma",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by part and passage: 2.12 is number 12 of the 71 that follow the opening prose in the 1921 Adyar print, and 1.1 is that prose. The 1925 Nirnaya Sagar print counts 69 verses, so quote the Sanskrit with the number.",
    "blurb": "The whole Adhyatma Upanishad: the one unborn self within all beings, how to remove the sense of I and mine from what is not the self, and who is liberated while living.",
    "aliases": [
@@ -1238,7 +1238,7 @@
    "url": "scriptures/pranagnihotra-upanishad",
    "pigment": "pranagnihotra",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by passage number: 22 is the twenty-second of the 23 passages of the 1921 Adyar print. The 1925 Nirnaya Sagar print divides the text into four parts and leaves most of it unnumbered, so quote the Sanskrit with the number.",
    "blurb": "The whole Pranagnihotra Upanishad: a meal offered as a sacrifice to the five breaths, and the parts of the rite found within the body, with the self as the sacrificer.",
    "aliases": [
@@ -1269,7 +1269,7 @@
    "url": "scriptures/mudgala-upanishad",
    "pigment": "mudgala",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by khanda and passage: 2.4 is passage 4 of the second khanda of the 1921 Adyar print. The 1925 Nirnaya Sagar print numbers only the nine opening verses and runs each later khanda on as one passage, so quote the Sanskrit with the number.",
    "blurb": "The whole Mudgala Upanishad: what the verses of the Purusha Sukta teach, the one god who is born in many ways, and how the highest person becomes the living being.",
    "aliases": [
@@ -2506,6 +2506,39 @@
     "fy": 0.55,
     "alt": "A poet-king writing on palm leaves under a garden pavilion at dusk, people passing on the path below."
    }
+  },
+  {
+   "id": "Garuda Niti-sara",
+   "name": "Garuda Purana Niti-sara",
+   "short": "Garuda Niti-sara",
+   "nav": null,
+   "in_sentence": "the Garuda Purana Niti-sara",
+   "sa": "नीतिसारः",
+   "attested": "scriptures/niti/garuda-niti-sara/README.md",
+   "lang": "sa",
+   "shelf": "niti",
+   "folder": "scriptures/niti/garuda-niti-sara",
+   "url": "niti/garuda-niti-sara",
+   "pigment": "garuda-niti-sara",
+   "icon": null,
+   "unit": "chapters",
+   "numbering": "Cited as chapter and verse of the Garuda Purana, Achara kanda: 108.1 is chapter 108, verse 1, in the Khemraj print (Samvat 1963, Shaka 1828). The Jivananda print of 1890 has 28 verses in the chapter, not 29, so quote the Sanskrit with the number.",
+   "blurb": "Brihaspati's Niti-sara in the Garuda Purana: chapter 108 so far, on company, time, friends, servants and wives, in the terms of its time.",
+   "part_of": "Garuda Purana, Purva khanda, Achara kanda, chapter 108 (chapters 109 to 115 not yet stored)",
+   "part_of_from": "scriptures/niti/garuda-niti-sara/README.md",
+   "aliases": [
+    "garuda niti-sara",
+    "garuda niti sara",
+    "garuda purana niti-sara",
+    "garuda purana niti sara",
+    "garuda niti"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "khemraj-garuda-purana-1906"
+   ],
+   "cover": null
   },
   {
    "id": "Arthashastra",
