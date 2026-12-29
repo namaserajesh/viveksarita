@@ -349,7 +349,7 @@ their copies there, so their blocks here are not proposed.
   - **1.1.13:** श्रद्धानाय, a syllable short, corrected to श्रद्दधानाय.
   - **1.1.17:** निचाय्य माꣳ, corrected to निचाय्येमां (Shankara's commentary on the page: निचाय्य ... इमां).
   - **2.1.8:** अरण्योर्निर्हितो, with a reph over हि, corrected to निहितो (Basu's gloss: निहितः).
-  - **2.1.12:** ईशान, with no o-sign, corrected to ईशानो.
+  - **2.1.12:** ईशान, with no mark over न, was corrected to ईशानो; undone on 2026-12-29 (below), the print has ईशानं.
   Each verse is `witness-checked`, since the base differs at that letter.
 - **A fifth misprint, recorded 2026-12-23:** in **1.1.18** the print has मृत्पुपाशान् (त्पु for त्यु; seen again on the page
   image of printed p. 143). Both readers keyed मृत्युपाशान्, the word both witnesses print, and it stays stored; a fresh
@@ -379,9 +379,16 @@ their copies there, so their blocks here are not proposed.
   longer the one who looks, with its Meanings entry. 1.1.17 has the US spelling "forever". No Sanskrit and no status
   changed.
 
+- **2.1.12 corrected from a clearer scan (2026-12-29):** the live texts were read again, blind, from the page (Rajesh
+  Namase, 2026-12-29). All 119 verses were read once from archive.org `dli.ernet.496569`, another scan of the base print,
+  and compared by script. One letter was wrong here: the page has ईशानं भूतभव्यस्य in 2.1.12, and the commentary on
+  printed p. 199 has ईशानं too. The scan used before had lost the anusvara, and ईशानो had been taken from Roer and Basu.
+  The English line follows: the lord of past and future is now what the knower knows. The other differences the
+  reading found are the misprints listed above and the nasal sign ꣳ.
+
 ## Not yet done
 
 - **2.2.13 remains open.** Only a further independent Sanskrit witness whose main text reads नित्यो नित्यानां would settle
   it (see the corrections log).
 - **Concept tags** (a `tools/concept_review.py` pass). The MAP rows were added at release (2026-12-12): 1.2.7, 1.2.12, 1.2.24 and 2.1.1 as new situations; 1.1.26, 1.2.1, 1.2.23, 1.3.3, 1.3.6, 2.3.11 and 2.3.14 under Also.
-- **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
+- **Cover:** painted (2026-12-13): Nachiketas waiting at Death's door.

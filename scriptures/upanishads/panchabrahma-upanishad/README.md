@@ -124,8 +124,8 @@ dissolution"; प्रेरक, प्रेरयितृ is "impeller"; अ
 Words in parentheses are supplied.
 
 **Words shared with other stored texts.** No passage stands whole in another stored text, but several take up lines of
-older ones. The words ईशानो भूतभव्यस्य in 1 also stand in Katha 2.1.12 and 2.1.13, with the same English, "lord of
-what was and what will be". In 24 the words न संदृशे तिष्ठति रूपमस्य also stand in Shvetashvatara 4.20, with the same
+older ones. The words ईशानो भूतभव्यस्य in 1 also stand in Katha 2.1.13, and as ईशानं भूतभव्यस्य in 2.1.5 and 2.1.12, with the
+same English, "lord of what was and what will be". In 24 the words न संदृशे तिष्ठति रूपमस्य also stand in Shvetashvatara 4.20, with the same
 English, "His form does not stand within sight", and in Katha 2.3.9, where the English has "Its form"; and परात् परं
 पुरुषं stands in Kaivalya 1, with the same English, "the person higher than the high". 34 to 37 retell Chandogya 6.1.3
 to 6.1.6 in verse. The words एकेन लोहमणिना सर्वं लोहमयं in 36 and सर्वं कार्ष्णायसं in 37 are the same there, in 6.1.5
@@ -138,7 +138,7 @@ Notes on single lines:
 - **1:** The Sanskrit marks each answer with इति and has no verb for Paippalada. The commentary takes Shakala as the
   one who asks and Paippalada as the one who answers, and the line follows it; the words can also be read with
   Paippalada asking. The five names are the five faces of Shiva, the five Brahmans of this text. The second ईशानः is
-  read as the word "lord", in the English the library has for ईशानो भूतभव्यस्य (Katha 2.1.12 and 2.1.13). सद्योजात
+  read as the word "lord", in the English the library has for ईशानो भूतभव्यस्य (Katha 2.1.13). सद्योजात
   means "born this very moment", an answer to "what was born?". देवयोनिनाम् is taken as "of those born of the gods",
   an odd form for देवयोनीनाम्; the other print has देवयोगिनाम्.
 - **2:** वर्ण is "color" here, because each of the five is given its color below; it can also be "letter".
