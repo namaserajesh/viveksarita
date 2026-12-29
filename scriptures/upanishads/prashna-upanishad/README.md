@@ -19,9 +19,9 @@ Stage 4 (indexes) done 2026-12-15: Index A (8 passages), Index B (12 rows) and t
 where the fit is clear, and an introduction approved by Rajesh Namase on 2026-12-22. Stage 5 (a fresh-context review)
 done 2026-12-22: the 67 passages were read again, twice independently, from a clearer scan of the same print, every
 witness page was opened again, and the review's fixes to the text, the statuses, the meanings and the indexes were
-applied the same day by a separate worker (see the corrections log). No caution line has been written into a verse file
-and no passage carries a `Guide: yes` line yet. The text is registered in `docs/texts.json` with `released: false`: no
-guide lines or cover yet.
+applied the same day by a separate worker (see the corrections log). The caution lines are in the verse files since
+2026-12-29, on 21 passages; no passage carries a `Guide: yes` line yet. The text is registered in `docs/texts.json` and
+released to the public site on 2026-12-29 (Rajesh Namase, 2026-12-29); it has no painted cover.
 
 **Name.** The print titles only the commentary (प्रश्नोपनिषद्भाष्यम्) and never the Upanishad on its own, so the
 registry carries no Devanagari title for it (`sa: null`) until a print that names it is read.
@@ -31,7 +31,7 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (approved by Rajesh Namase, 2026-12-22)
 
-*Written 2026-12-15 for the text's Reading Room page. It goes live when the text is released.*
+*Written 2026-12-15 for the text's Reading Room page. Live since 2026-12-29.*
 
 > Six students come to the seer Pippalada with fuel in their hands, set on Brahman and seeking the highest Brahman
 > (1.1). He does not answer at once. They are to live with him a year more, with discipline, chastity and faith, and
@@ -199,8 +199,9 @@ words defend, and the stored text is Shankara's):
 - **4.10:** अलोहितम् is literally "without redness"; "without color" is Shankara's sense.
 - **5.3 to 5.5:** "one measure", "two measures", "three measures" kept without naming the sounds a, u and m, which
   Shankara supplies.
-- **5.4 and 5.5:** संपद् with the locative is "becomes one with": Shankara has the one who meditates come to be the
-  mind itself, with a mind gathered to one point (एकाग्रतयात्मभावं गच्छति).
+- **5.4 and 5.5:** संपद् with the locative is "becomes one with" here (in 3.9, of the senses and the mind, it is
+  "gathered into"): Shankara has the one who meditates come to be the mind itself, with a mind gathered to one point
+  (एकाग्रतयात्मभावं गच्छति).
 - **5.5:** जीवघनात्परात्परम् is a comparison, "higher than this high mass of life", as Shankara reads it. पुरिशयम् is
   "who lies in the town"; the town is the body, which the line adds in parentheses.
 - **5.6:** अनविप्रयुक्ताः is a double negative, which Shankara opens as "not un-separated" (printed p. 287), so the
@@ -235,7 +236,7 @@ words defend, and the stored text is Shankara's):
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
 | Opening a study group: ask freely, and the teacher answers only what is known | **1.2** | यथाकामं प्रश्नान्पृच्छत यदि विज्ञास्यामः सर्वं ह वो वक्ष्याम | The seer said to them: Live here a year more with discipline, chastity and faith, then ask your questions as you wish; if we know, we will tell you everything. Quote this part only; the passage first asks for a year of discipline, chastity and faith |
-| Character in a group that shares the tradition: nothing crooked, false or deceitful | **1.16** | न येषु जिह्ममनृतं न माया चेति | Theirs is that stainless world of Brahma, those in whom there is no crookedness, no untruth and no deceit. Quote this part only; the whole passage speaks of the stainless world of Brahma, which is the text's own belief and not a promise to make to a person |
+| Character in a group that shares the tradition: nothing crooked, false or deceitful | **1.16** | न येषु जिह्ममनृतं न माया चेति | That stainless world of Brahma belongs to those in whom there is no crookedness, no untruth and no deceit. Quote this part only; the whole passage speaks of the stainless world of Brahma, which is the text's own belief and not a promise to make to a person |
 | First rain and the hope of food (a monsoon greeting in a group that shares the tradition) | **2.10** | यदा त्वमभिवर्षसि अथेमाः प्राण ते प्रजाः । आनन्दरूपास्तिष्ठन्ति कामायान्नं भविष्यतीति | When you rain down, breath, these creatures of yours stand full of joy, thinking there will be food as they wish. The whole verse, from the praise of breath; it is a prayer of thanks, not a forecast |
 | A closing prayer for guarding and wisdom, in a group that shares the tradition | **2.13** | मातेव पुत्रान्रक्षस्व श्रीश्च प्रज्ञां च विधेहि न इति | All this is in the power of breath, whatever stands in the third heaven; guard us as a mother guards her children, and give us prosperity and wisdom. Quote the second half only; the first half says all this is in the power of breath |
 | Welcoming a hard question that goes beyond the usual questions | **3.2** | तस्मै स होवाचातिप्रश्नान्पृच्छसि ब्रह्मिष्ठोऽसीति तस्मात्तेऽहं ब्रवीमि | He said to him: You ask questions beyond questioning; you are foremost in Brahman, so I will tell you. The whole passage; Pippalada answers because the questioner knows Brahman so well |
@@ -262,8 +263,9 @@ words defend, and the stored text is Shankara's):
 
 ## Do not use in groups
 
-These passages stay readable in the Reading Room. No caution line has been written into a verse file yet, and no
-passage carries a `Guide: yes` line; the text's `reading` layer keeps every passage out of guidance until a passage
+These passages stay readable in the Reading Room. Since 2026-12-29 the 21 passages named under "Caution lines" below
+the table each carry a "Do not use in groups" line in their block, with its row in `docs/caution-labels.tsv`; the other
+passages in the table have none, for the reasons given there. No passage carries a `Guide: yes` line; the text's `reading` layer keeps every passage out of guidance until a passage
 is chosen for the Guide. Index A quotes only the part its row gives where a row below covers the rest of a passage.
 
 | Passages | Why |
@@ -283,6 +285,7 @@ is chosen for the Guide. Index A quotes only the part its row gives where a row 
 | 3.7, 3.9, 3.10 | By good deeds to the good world and by bad deeds to the bad, born again when the light is stilled, and led to the world resolved on by the thought at death: rebirth stated as fact. Said to the bereaved it judges the dead, and to someone ill or in crisis it frightens. Never guidance |
 | 3.11, 3.12 | Who knows breath, their line of offspring is not cut off and they become deathless; who knows its origin and working wins the deathless: promised results. Read as a guarantee they mislead. Never guidance |
 | 4.3, 4.4 | The breath-fires waking in the town, named for the three ritual fires, with the mind as sacrificer led day by day to Brahman: ritual names and a promised fruit. Religion-specific |
+| 4.5, 4.6 | Dreams that bring back what was lived through, and the happiness of dreamless sleep: both in Index B as private counsel only. Said to someone whose dreams bring back a painful event, 4.5 makes light of it; 4.6 is no health advice and no comfort for someone sleepless, ill, grieving or longing not to wake |
 | 4.8 | The long list of elements, senses, organs and powers, including the organ of generation and the organ of excretion: technical teaching, and no line for a group |
 | 4.9 to 4.11 | The seer and hearer resting in the highest imperishable self, and who knows it knows all and becomes all: a teaching on the self with a promised result. The second sentence of 4.9 is bracketed in Basu's print as not in Madhva's text (see Meanings), so it stays out of Index A. Never guidance |
 | 5.1 to 5.5, 5.7 | Meditating on Om measure by measure and winning this world, the world of the moon or the world of Brahma, returning again, and being freed from evil as a snake from its skin: religion-specific practice with promised results and rebirth. 5.6 is in Index B as private counsel only. Never guidance, and never a promise to a person |
@@ -291,8 +294,24 @@ is chosen for the Guide. Index A quotes only the part its row gives where a row 
 | 6.7 | This far I know the highest Brahman; there is nothing beyond it: in Index B as a teacher's candor about a limit. Quoted at another tradition it becomes a verdict and starts a fight |
 | 1.8, 2.2, 2.3, 2.11, 3.5, 3.6, 4.2, 4.8, 5.3 to 5.5, 6.4 | Our line rests on a commentator or a word is obscure (golden, the body, the vratya, the seven flames, the channel counts, the highest god the mind, measure, the unnamed measures of Om, works and worlds; see Meanings): kept out of Index A, and quoted, if at all, with that said. No caution line needed for this |
 
+**Caution lines (2026-12-29).** All 67 passages were read again, and each row above was tested against its passage:
+
+- **Carry a line (21):** 1.9, 1.10, 1.13, 1.15, 2.12, 3.7, 3.9 to 3.12, 4.5, 4.6, 4.10, 4.11, 5.3 to 5.5, 5.7 and 6.5 to
+  6.7. The lines on 4.5 and 4.6 are new, found in this reading.
+- **In Index A, so no line:** 1.16, 2.13, 4.7, 6.1 and 6.8. Quote each only as its Index A row says.
+- **Only religion-specific or technical, which rules 0 and 4 cover, as in the Kaivalya:** 1.4 to 1.8, 1.11, 1.12, 1.14, 2.5
+  to 2.9, 2.11, 3.4, 3.5, 3.8, 4.3, 4.4, 4.8, 4.9, 5.2 and 6.4. None makes a promise or a threat to a person or speaks of
+  what follows a death.
+- **The story and the questions:** 1.1, 1.3, 2.1, 3.1, 4.1, 5.1, 6.2 and 6.3, and also 2.2 and 2.3, where breath speaks to
+  the other powers and to no person; rule 3 covers pointing 2.3 at anyone.
+
+**Guide lines.** None has been added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
+- **Caution lines (2026-12-29).** 21 passages carry a "Do not use in groups" line, with 19 rows in
+  `docs/caution-labels.tsv`, and the do-not-use list has a new row for 4.5 and 4.6. No Sanskrit, English or status
+  changed.
 - **Second scan, two new reads (2026-12-22).** The stage 5 review, by a fresh-context reviewer, found that the stored text
   departed from its own base print and that the `wg1059` scan had lost dots which this README had blamed on the print.
   Reader B and reader C, two more fresh-context agents, then read all 67 passages from the second scan of the same print
@@ -334,15 +353,10 @@ is chosen for the Guide. Index A quotes only the part its row gives where a row 
   3.12 (lordship). English changed in many other passages, in wording: words of the commentary now stand in
   parentheses, words that had been lost are back, and runs of words shared with the old translations are broken. No
   Sanskrit letter and no status changed.
+- **2026-12-29, released.** Rajesh Namase, 2026-12-29: "Go", on the question to put the Mundaka, Mandukya and Prashna on
+  the live site.
 
 ## Not yet done
 
-- **Introduction, 3.5 and 3.6:** its sentence that breath "stands in the heart" does not match the passages (3.5 puts
-  breath in eye and ear, 3.6 puts the self in the heart). The approved text is left as it is; a change needs Rajesh
-  Namase's yes.
-- **Caution lines and guide lines.** The do-not-use list is in this README; writing its caution lines into the verse
-  files, and choosing any `Guide: yes` passages for Rajesh Namase's approval, are separate work, as they were for the
-  Katha.
-- **Release:** the introduction above is approved (Rajesh Namase, 2026-12-22); release is then a
-  change of `released` to true in `docs/texts.json`.
+- **Guide lines:** none in the verse files; if any, they are Rajesh Namase's choice.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).

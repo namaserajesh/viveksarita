@@ -113,6 +113,8 @@ EN (ours): The year is Prajapati, and it has two paths, the southern and the nor
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 243, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 242), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 261), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: एत ऋषयः, the regular sandhi, for एते ऋषयः, which had been taken from the witnesses. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 173-174: agrees in words, printing एते ऋषयः without the sandhi, दक्षिणञ्चोत्तरञ्च spelling. Basu PDF 168: agrees in words, printing एते ऋषयः without the sandhi.
 
+**Do not use in groups:** those who honor sacrifice and public works "win only the world of the moon and come back again": rebirth stated as fact, which makes light of someone's worship or giving and, said of someone who has died, judges them. Readable, never guidance.
+
 ## 1.10
 
 अथोत्तरेण तपसा ब्रह्मचर्येण श्रद्धया  
@@ -125,6 +127,8 @@ EN (ours): But those who seek the self by the northern path, with discipline, ch
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 244-245, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 243-244), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 262-263), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 175-176: agrees in words, निरोधस्तदेष joined. Basu PDF 169: agrees in words, अभिजयन्त एतद्वै and निरोधस्तदेष joined by sandhi, with no dandas there.
+
+**Do not use in groups:** private counsel only: said to someone bereaved, dying or in crisis, "the deathless, the fearless" and "they do not return" press a belief about what follows death on them, or can sound like an invitation.
 
 ## 1.11
 
@@ -161,6 +165,8 @@ EN (ours): Day and night together are Prajapati; its day is breath and its night
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 247, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 246), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 265), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 179-180: agrees. Basu PDF 171: agrees.
 
+**Do not use in groups:** a rule on sex by day and by night, with a claim about the body ("spill their breath"): never a word about anyone's marriage, and not health advice. Readable, never guidance.
+
 ## 1.14
 
 अन्नं वै प्रजापतिस्ततो ह वै तद्रेतस्त-  
@@ -183,12 +189,14 @@ EN (ours): Those who keep this rule of Prajapati produce a pair, and theirs alon
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 248, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 247), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 266), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 180-181: agrees in words, प्रतिष्ठितं spelling. Basu PDF 172: omits वै after तद्ये ह (its gloss has वै); otherwise agrees.
 
+**Do not use in groups:** private counsel only: it ties the world of Brahma to those who "produce a pair" and keep chastity, "theirs alone": said to someone childless it can wound, and read as a promise it misleads.
+
 ## 1.16
 
 तेषामसौ विरजो ब्रह्मलोको न येषु  
 जिह्ममनृतं न माया चेति ॥ १६ ॥  
 
-EN (ours): Theirs is that stainless world of Brahma, those in whom there is no crookedness, no untruth and no deceit.
+EN (ours): That stainless world of Brahma belongs to those in whom there is no crookedness, no untruth and no deceit.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 249, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 248), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 267), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 181-182: agrees. Basu PDF 173: prints तेषामसो for तेषामसौ, a likely misprint (its gloss has असौ); otherwise agrees.

@@ -16,9 +16,8 @@ selections: Krishna's counsel in the Mahabharata, the Ramayana's counsel passage
 lines, and short passages from the Arthashastra and the Yoga Vasistha, with the first chapter of Madhava's
 Sarvadarshanasangraha, the materialist view as he reports it (readable, one line offered as guidance). That is 3,629 verse blocks in
 Sanskrit checked against independent witnesses, with our own one-line English meanings and situation indexes
-(the 15 blocks added on 2026-11-16 included). Since 2026-11-20 it also holds its first Marathi text, a pilot of
-100 ovis from Samarth Ramdas's Dasbodh, checked against two prints, whose meanings wait for a second reader. Short
-sayings are sorted by tradition.
+(the 15 blocks added on 2026-11-16 included). Since 2026-11-20 it also holds its first Marathi text, a
+selection of 243 ovis from Samarth Ramdas's Dasbodh, checked against two prints. Short sayings are sorted by tradition.
 
 **Start at [`MAP.md`](MAP.md):** begin with what you are facing (a hard decision, fear, grief, a restless
 mind, work, money, family, age) and find the best lines from every text and tradition. Its second part
@@ -33,9 +32,9 @@ scriptures/         texts verse by verse (full texts and selections)
   niti/             chanakya-niti (343), vidura-niti (558), krishna-niti (570, a selection), arthashastra (2, a selection)
   ramayana/         a selection: the Kachchit sarga, Maricha, Vibhishana, the refuge council (323)
   vedanta/          yoga-vasistha (5, a selection)
-  marathi-saints/   dasbodh (100, a pilot selection, in Marathi)
+  marathi-saints/   dasbodh (243, a selection, in Marathi)
   vedic/            a selection: Rigveda, Atharvaveda, Yajurveda, Aitareya Brahmana, Upanishads, Vedanga Jyotisha (54)
-  upanishads/       complete texts for the Reading Room, not yet released: isha-upanishad (18), kena-upanishad (35)
+  upanishads/       whole texts, one folder each; `released` in docs/texts.json says which are on the site
 sayings/            short lines, one file per tradition (saints, proverbs, Greek, Stoic, Chinese, Thirukkural, Rahim, Kabir...)
 words/              uncommon English words
 docs/               the graph (graph.json, diagrams in README.md), chapter data, and the site's tables:

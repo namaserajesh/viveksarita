@@ -24,6 +24,8 @@ EN (ours): The self, (appearing as) the Lord and (as) the living being, claims t
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 444, page image read twice independently on 2026-12-23 (leaf n475; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 215, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** bondage as claiming the body and the rest as the self: never to someone ill, disabled or in pain, as if their trouble came from holding on to the body. Readable, never guidance.
+
 ## 3
 
 या तदभिमानं कारयति सा अविद्या । सोऽभिमानो यया  
@@ -77,6 +79,8 @@ EN (ours): When the doer within is the ground of the thoughts of happiness and s
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 447, page image read twice independently on 2026-12-23 (leaf n478; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 215, page image read twice independently on 2026-12-23: differs in words, reading सुखदुःखबुद्ध्या श्रेयोऽन्तः for सुखदुःखबुद्ध्याश्रयोऽन्तः.
+
+**Do not use in groups:** the doer, happiness and suffering, and the conditioned living being joining a body following good and evil action: never to someone ill, disabled or bereaved, as if their body or suffering were the result of evil action. Readable, never guidance.
 
 ## 7
 
@@ -180,6 +184,8 @@ EN (ours): As for maya: without beginning, having an end, common to valid and in
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 451 and 452, page image read twice independently on 2026-12-23 (leaves n482 and n483; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: differs in words, reading सत्त्वबुद्धिर्लौकिकानामिदमित्थमित्यनिर्वचनीया for सत्त्वबुद्धिर्लौकिकानामिदमित्यनिर्वचनीया.
 
+**Do not use in groups:** maya as void and not existing in any of the three times, yet real to the untaught: never to call someone simple or untaught, and never to someone in grief or despair as if their world were nothing. Readable, never guidance.
+
 ## 16
 
 नैवं भवाम्यहं देहो नेन्द्रियाणि दशैव तु ।  
@@ -189,6 +195,8 @@ EN (ours): Thus I am not the body, nor indeed the ten senses, nor the intellect,
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 453, page image read twice independently on 2026-12-23 (leaf n484; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: differs in words, reading नाहं for नैवं; देवो for देहो.
+
+**Do not use in groups:** "I am not the body", nor the senses, intellect, mind or ego: never to someone ill, in pain, at risk of harming themselves, or feeling cut off from their own body, where it could deepen that feeling. Readable, never guidance.
 
 ## 17
 
@@ -200,6 +208,8 @@ EN (ours): For I am without breath and without mind, radiant, always the witness
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 453, page image read twice independently on 2026-12-23 (leaf n484; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** "I am without breath and without mind", always the witness: never to someone dying, struggling for breath or in mourning, where "without breath" can be heard as speaking of death. Readable, never guidance.
+
 ## 18
 
 नाहं कर्ता नैव भोक्ता प्रकृतेः साक्षिरूपकः ।  
@@ -209,6 +219,8 @@ EN (ours): I am not the doer, and not the enjoyer either; my form is that of the
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 453, page image read twice independently on 2026-12-23 (leaf n484; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** "I am not the doer, and not the enjoyer either", with the body acting through nearness: never to excuse a harm someone has done, as if no one had done it. Readable, never guidance.
 
 ## 19
 
@@ -220,6 +232,8 @@ EN (ours): Still, lasting, ever blissful, pure, made of knowledge, stainless, I 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 453, page image read twice independently on 2026-12-23 (leaf n484; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** "I am the self of all beings", said of the one self: never to someone in mania or psychosis, or who believes they are God, where it can feed a delusion. Readable, never guidance.
+
 ## 20
 
 ब्रह्मैवाहं सर्ववेदान्तवेद्यं नाहं वेद्यं व्योमवातादिरूपम् ।  
@@ -229,6 +243,8 @@ EN (ours): I am Brahman itself, to be known from all the Vedantas; I am not a th
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 453, page image read twice independently on 2026-12-23 (leaf n484; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** "I am Brahman itself" and "I am not form, I am not name, I am not action": never to someone in mania or psychosis, or who believes they are God, never to someone who feels cut off from their own body or identity, where it could deepen that distress, and never to excuse a harm someone has done. Readable, never guidance.
 
 ## 21
 
@@ -240,3 +256,5 @@ EN (ours): I am not the body: how could birth and death be mine? I am not breath
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 453, page image read twice independently on 2026-12-23 (leaf n484; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** birth and death, hunger and thirst, grief and delusion, bondage and liberation said to be not one's own: never to someone dying, bereaved, hungry, depressed or in pain, or to a woman who has lost a child, where it could sound as if their suffering were denied. Readable, never guidance.

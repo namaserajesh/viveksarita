@@ -266,7 +266,8 @@ Notes on single lines:
 - **8.1:** The print has आत्या, which is no word that fits; the line reads आत्मा, "self", as the print's own
   commentary quotes it. A city of the gandharvas is a city seen in the clouds. सर्वस्य, "of everyone", is taken with
   the body, as in the commentary; it could also be "this self of all". अत्यन्तोपहित, "utterly beset", is said of the
-  body; the words in parentheses after it are from the commentary, and the word could also be "utterly limited".
+  body; the words in parentheses after it are from the commentary, and the word could also be "utterly limited", its
+  plainer sense; the 1925 print has अत्यन्तोपहते, "utterly struck", which gives the commentary's sense directly.
   निःसृतम्, "come out", is said of the self that stands clear of that body; "(it stays pure)" is supplied from the
   commentary. तेन लयेन, "by that sinking", points to no sinking named before it; the commentary explains it as the
   sinking of all that is other than the self. One source reads सर्वरूपम्, "of every form", for अरूपम्, "without form".
@@ -326,12 +327,13 @@ Notes on single lines:
   print suggests अपुनर्भवया, "by Apunarbhava", in brackets. "It" is the mass of understanding throughout. The closing
   refrain (एतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम्) carries the library's line of Skanda 15.
 - **12.1:** The passage has no verb before "one should eat", and the words can be divided in more than one way;
-  "cooked again" is taken each time with the place named after it, as in the commentary, which counts four cookings,
-  the last by the fire of the belly. महासंवर्तक is the great dissolution that ends a world. क्लिन्नं पर्युषितम्,
-  "moist, kept overnight", describes the food that one should eat, as the words stand; the commentary understands a
-  "not" there and says that such food is never to be eaten. क्रव्याद्, "flesh-eating", is a name of the fire that
-  burns the dead. For जाठरेण, "by (the fire) of the belly", most of the print's other sources have a form that gives
-  no clear sense, and for अपक्वम्, "uncooked", several read पक्वम्, "cooked".
+  "cooked again" is taken each time with the place named after it, as in the commentary, which counts four cookings:
+  the first in the world of Brahman, where the print sets [पक्वं] beside अपक्वं, the last by the fire of the belly.
+  महासंवर्तक is the great dissolution that ends a world. क्लिन्नं पर्युषितम्, "moist, kept overnight", describes the
+  food that one should eat, as the words stand; the commentary understands a "not" there and says that such food is
+  never to be eaten. क्रव्याद्, "flesh-eating", is a name of the fire that burns the dead. For जाठरेण, "by (the fire)
+  of the belly", most of the print's other sources have a form that gives no clear sense, and for अपक्वम्, "uncooked",
+  several read पक्वम्, "cooked".
 - **13.1:** तिष्ठासेत्, "should wish to abide", is the same verb each time. निरवधिकारतया is taken as "by claiming no
   office" (अधिकार), with the commentary, which explains it as being without the duties of class and stage of life; it
   could also be "by setting no limits" (अवधि, "limit"). निगमनः is an unusual form, which the commentary explains as

@@ -12,6 +12,8 @@ EN (ours): Made of five, abiding in five, resting on six, joined to a set of six
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 168, page image read twice independently on 2026-12-23 (leaf n201; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 134, page image read twice independently on 2026-12-23: differs in words: it reads द्वियोनिं for त्रियोनिं; it adds भवति after शरीरम्.
 
+**Do not use in groups:** counts three impurities among what a body is made of: said to someone ashamed of their body or ill in it, it can deepen the shame. Readable, never guidance.
+
 ## 2
 
 पञ्चात्मकमिति कस्मात्? पृथिव्यापस्तेजोवायुराकाशमिति ।  
@@ -44,6 +46,8 @@ EN (ours): Separately: sight and hearing; the two eyes in form; the tongue; the 
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 169, page image read twice independently on 2026-12-23 (leaf n202; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 134, page image read twice independently on 2026-12-23: differs in words, reading पृथक्श्रोत्रे शब्दोपलब्धौ त्वक् स्पर्शे for पृथक् चक्षुःश्रोत्रे; जिह्वा रसने नासिका घ्राणे उपस्थ आनन्दने अपान उत्सर्गे for जिह्वोपस्थश्चानन्दोऽपाने चोत्सर्गो.
+
+**Do not use in groups:** names the generative organ, joy and discharge among the organs and their work: never to a child, and never as a remark on anyone's body. Readable, never guidance.
 
 ## 5
 
@@ -80,6 +84,8 @@ EN (ours): White, red, black, smoky, yellow, tawny and pale: these are the seven
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 170 and 171, page image read twice independently on 2026-12-23 (leaves n203 and n204; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 134 and 135, page image read twice independently on 2026-12-23: differs in words, reading पाण्डर इति सप्तधातुकमिति for पाण्डरः सप्त धातव इति; द्रव्यादिविषया for द्रव्यविषया; परस्परं सौम्यगुणत्वात् for परस्पररसोगुणत्वात्; मेदसः स्नायवः स्नायुभ्योऽस्थीनि for मेदसोऽस्थीनि; मज्जातः for मज्जायाः; शुक्रं for शुक्लं; शुक्रशोणितसंयोगादावर्तते for शुक्लशोणितसंयोगादावर्तते; हृदयेन्तराग्निः for हृदयेऽभ्यन्तराऽग्निः; वायुतो for वायुस्थाने; प्राजापत्यात्क्रमात् ऋतुकाले for प्राजापत्य ऋतुकाले; संप्रयोगादेकरात्रोषितं for संप्रयोगतः एकरात्रोषितं.
 
+**Do not use in groups:** is an old account of conception, of bodily fluids, semen and blood joining, and of union in the fertile season: said to someone struggling to conceive it wounds, and it is never medical fact. Readable, never guidance.
+
 ## 8
 
 एकरात्रोषितं कलिलं भवति । सप्तरात्रोषितं बुद्बुदं भवति ।  
@@ -94,6 +100,8 @@ EN (ours): After one night it is a mingled fluid. After seven nights it is a bub
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 172, page image read twice independently on 2026-12-23 (leaf n205; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 134 and 135, page image read twice independently on 2026-12-23: differs in words, reading कललं for कलिलं; अर्धमासाभ्यन्तरे for अर्धमासाभ्यन्तरेण; मासाभ्यन्तरे कठिनो for मासाभ्यन्तरेण कठिनो; संपद्यते for कुरुते; गुल्फजठरकटिप्रदेशा भवन्ति for जठरकटिप्रदेशो भवति; मुखनासिकाक्षिश्रोत्राणि for नासाक्षिश्रोत्राणि; जीवेन संयुक्तो for जीवसंयुक्तो; सर्वलक्षणसंपूर्णो for सर्वसम्पूर्णो.
 
+**Do not use in groups:** counts out the growth in the womb night by night and month by month and says when the living being joins the body: said to someone pregnant, trying to conceive, or grieving a miscarriage, stillbirth or abortion, it wounds, and it is never medical fact or an argument about when life begins. Readable, never guidance.
+
 ## 9
 
 पितुः रेतोऽतिरिक्तात् पुरुषो भवति । मातुः रेतोऽतिरिक्तात्  
@@ -107,6 +115,8 @@ EN (ours): From an excess of the father's seed a man comes to be. From an excess
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 173, page image read twice independently on 2026-12-23 (leaf n206; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 134 and 135, page image read twice independently on 2026-12-23: differs in words, reading पितू रेतोऽतिरेकात्पुरुषो for पितुः रेतोऽतिरिक्तात् पुरुषो; मातू रेतोऽतिरेकात्स्त्री उभयोर्बीजतुल्यत्वान्नपुंसको for भवति मातुः रेतोऽतिरिक्तात् स्त्रियो भवन्ति उभयोः बीजतुल्यत्वात् नपुंसको; अन्योन्यवायुपरिपीडितशुक्रद्वैविध्यात्तनु स्यात्ततो for अन्योन्यवायुपरिपीडितानां शुक्लद्वैधे स्त्रियो योन्यां.
 
+**Do not use in groups:** lays whether a child is a man, a woman or neither to the measure of the parents' seed, blindness, lameness, a hunched back and dwarfism to their troubled minds, and twins to their air: that account is false and wounding, said to anyone with a disability or their parents, to an intersex, transgender or nonbinary person, to a parent of twins, or to anyone pregnant or infertile. Readable, never guidance.
+
 ## 10
 
 पञ्चात्मकसमर्थः पञ्चात्मकतेजसेद्धरसश्च सम्यज्ज्ञानात्  
@@ -117,6 +127,8 @@ EN (ours): Able through (the breath) made of five, its juice kindled by the fire
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 173, page image read twice independently on 2026-12-23 (leaf n206; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 134 and 135, page image read twice independently on 2026-12-23: differs in words, reading पञ्चात्मकः समर्थः for पञ्चात्मकसमर्थः; पञ्चात्मिका चेतसा बुद्धिर्गन्धरसादिज्ञानाक्षराक्षरमोंकारं for पञ्चात्मकतेजसेद्धरसश्च सम्यज्ज्ञानात् ध्यानादक्षरमोङ्कारं; चिन्तयतीति for चिन्तयति.
+
+**Do not use in groups:** speaks of the unborn as reflecting on Om and seeing the natures and modifications in the body: said to someone pregnant, trying to conceive, or grieving a miscarriage, stillbirth or abortion, it wounds as a statement about the unborn. Readable, never guidance.
 
 ## 11
 
@@ -129,6 +141,8 @@ EN (ours): Then, in the ninth month, (the body) of that same embodied one become
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 174, page image read twice independently on 2026-12-23 (leaf n207; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 134 and 135, page image read twice independently on 2026-12-23: differs in words: it reads तस्यैव देहिनः अथ मात्राशितपीतनाडीसूत्रगतेन प्राण आप्यायते अथ for तस्यैवदेहिनोऽथ; it reads मासि सर्वलक्षणज्ञानकरणसंपूर्णो for मासे सर्वलक्षणसम्पूर्णो; it lacks कृताकृतं कर्म विभाति between स्मरति and शुभाशुभं; it adds च between शुभाशुभं and कर्म.
 
+**Do not use in groups:** speaks of the unborn in the ninth month remembering its former birth and finding its good and evil deeds: said to someone pregnant, trying to conceive, or grieving a miscarriage, stillbirth or abortion, it wounds, and said to someone ill, disabled or suffering it can be heard as blame earned before birth. Readable, never guidance.
+
 ## 12
 
 नानायोनिसहस्राणि दृष्ट्वा चैव ततो मया ।  
@@ -138,6 +152,8 @@ EN (ours): After seeing thousands of wombs of many kinds, I have eaten foods of 
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 174, page image read twice independently on 2026-12-23 (leaf n207; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 135, page image read twice independently on 2026-12-23: differs in words, reading पूर्वयोनिसहस्राणि for नानायोनिसहस्राणि; पीता नानाविधाः for पीताश्च विविधाः.
+
+**Do not use in groups:** gives words to the unborn, of thousands of wombs seen, foods eaten and breasts drunk from: said to someone pregnant, trying to conceive, or grieving a miscarriage, stillbirth or abortion, it wounds, and it is never a remark on a woman's body. Readable, never guidance.
 
 ## 13
 
@@ -149,6 +165,8 @@ EN (ours): For one who was born, for one who died, there is birth, again and aga
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 175, page image read twice independently on 2026-12-23 (leaf n208; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 135, page image read twice independently on 2026-12-23: differs in words: it reads जातश्चैव for जातस्यैव; it reads मृतश्चैव for मृतस्यैव; it sets the verse that is 17 here between the two lines of this one.
 
+**Do not use in groups:** is a cry from the womb, sunk in a sea of suffering and seeing no way to counter it, with the turn coming only in the verses after it: said to someone in despair, depressed, thinking of ending their life or newly bereaved, it can deepen the despair. Readable, never guidance.
+
 ## 14
 
 यदि योन्यां प्रमुञ्चामि साङ्ख्यं योगं समाश्रये ।  
@@ -158,6 +176,8 @@ EN (ours): If I get free of the womb, I take refuge in the yoga of Sankhya, the 
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 175, page image read twice independently on 2026-12-23 (leaf n208; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 135, page image read twice independently on 2026-12-23: differs in words: it reads योन्याः प्रमुच्येऽहं for योन्यां प्रमुञ्चामि; it reads तत्सांख्यं योगमभ्यसे for साङ्ख्यं योगं समाश्रये; it reads फलमुक्तिप्रदायकम् for फलमुक्तिप्रदायिनम्; it sets this verse after the one that is 16 here.
+
+**Do not use in groups:** speaks of getting free of the womb and taking refuge in the yoga of Sankhya for liberation: said to someone pregnant or grieving a pregnancy, the womb as a place to escape wounds. Readable, never guidance.
 
 ## 15
 
@@ -169,6 +189,8 @@ EN (ours): If I get free of the womb, I give myself up to him, the great Lord, t
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 175, page image read twice independently on 2026-12-23 (leaf n208; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 135, page image read twice independently on 2026-12-23: differs in words, reading योन्याः प्रमुच्येऽहं तत्प्रपद्ये for योन्यां प्रमुञ्चामि तं प्रपद्ये; फलमुक्तिप्रदायकम् for फलमुक्तिप्रदायिनम्.
 
+**Do not use in groups:** speaks of getting free of the womb and giving oneself up to the great Lord for liberation: said to someone pregnant or grieving a pregnancy, the womb as a place to escape wounds. Readable, never guidance.
+
 ## 16
 
 यदि योन्यां प्रमुञ्चामि तं प्रपद्ये भगवन्तं नारायणं देवम् ।  
@@ -178,6 +200,8 @@ EN (ours): If I get free of the womb, I give myself up to him, the blessed Lord,
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 175, page image read twice independently on 2026-12-23 (leaf n208; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 135, page image read twice independently on 2026-12-23: differs in words, reading योन्याः प्रमुच्येऽहं तत्प्रपद्ये for योन्यां प्रमुञ्चामि तं प्रपद्ये; नारायणम् for भगवन्तं नारायणं देवम्; फलमुक्तिप्रदायकम् for फलमुक्तिप्रदायिनम्.
+
+**Do not use in groups:** speaks of getting free of the womb and giving oneself up to Narayana for liberation: said to someone pregnant or grieving a pregnancy, the womb as a place to escape wounds. Readable, never guidance.
 
 ## 17
 
@@ -189,6 +213,8 @@ EN (ours): The good and evil deeds that I did for the sake of my people: by thos
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 175, page image read twice independently on 2026-12-23 (leaf n208; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 135, page image read twice independently on 2026-12-23: differs in words: it reads दह्येऽहं for दह्यामि; it reads फलभोगिनः for फलभागिनः; it sets this verse between the two lines of the one that is 13 here.
 
+**Do not use in groups:** says one burns alone for the good and evil deeds done for one's own people, who shared the fruit and are gone: said to a caregiver, to someone estranged from or abandoned by family, or to the bereaved, it wounds. Readable, never guidance.
+
 ## 18
 
 जन्तुः स्त्रीयोनिशतं योनिद्वारि सम्प्राप्तो यन्त्रेण परिपीड्य-  
@@ -199,6 +225,8 @@ EN (ours): The creature, having come to a hundred wombs of women, at the door of
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 176, page image read twice independently on 2026-12-23 (leaf n209; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 135, page image read twice independently on 2026-12-23: differs in words: it adds यदि योन्याः प्रमुच्येऽहं ध्याये ब्रह्म सनातनम् before जन्तुः; it reads अथ योनिद्वारं for जन्तुः स्त्रीयोनिशतं योनिद्वारि; it reads यन्त्रेणापीड्यमानो for यन्त्रेण परिपीड्यमानो; it reads संस्पृष्टस्तदा for संस्पृश्यते तदा; it reads जन्ममरणानि for जन्ममरणादि; it adds न च before कर्म; it adds विन्दति after शुभाशुभम्.
+
+**Do not use in groups:** dwells on the creature pressed hard at the door of the womb, born in great suffering and then forgetting: said to someone pregnant, afraid of childbirth, or who has had a hard birth or lost a child in birth, it wounds. Readable, never guidance.
 
 ## 19
 
@@ -224,6 +252,8 @@ EN (ours): Of these there are three places: in the heart the southern fire, in t
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 178, page image read twice independently on 2026-12-23 (leaf n211; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 135, page image read twice independently on 2026-12-23: differs in words: it reads त्रीणि for तत्र त्रीणि; it reads मुखे आहवनीय उदरे गार्हपत्यो हृदि दक्षिणाग्निः for हृदये दक्षिणाग्निः उदरे गार्हपत्यं मुखमाहवनीयम्; it reads आत्मा यजमानो मनो ब्रह्मा लोभादयः पशवो धृतिर्दीक्षा for यजमानाय बुद्धिं पत्नीं निधाय दीक्षा; it reads संतोषश्च for सन्तोषं; it adds हवींषि कर्मेन्द्रियाणि after यज्ञपात्राणि; it adds चतुष्कपालं शिरः after मुखमन्तर्वेदिः; it reads पार्श्वदन्तपटलानि सप्तोत्तरं मर्मशतं साशीतिकं संधिशतं for पार्श्वदन्तपटलान्यष्टोत्तरमर्मशतमशीतिसन्धिशतं; it reads सनवकं स्नायुशतं सप्त शिराशतानि पञ्च मज्जाशतानि अस्थीनि च ह वै त्रीणि शतानि षष्टीः सार्धचतस्रो रोमाणि कोट्यो for नवस्नायुशतमष्टसहस्ररोमकोट्यः.
 
+**Do not use in groups:** counts joints, sinews and hairs in an old list, and sets the intellect as wife for the sacrificer: the counts are never medical fact, and the wife figure is never a description of a married woman's place. Readable, never guidance.
+
 ## 21
 
 हृदयपलान्यष्टौ द्वादशपला जिह्वा पित्तं प्रस्थं कफस्याढकं  
@@ -234,6 +264,8 @@ EN (ours): The heart is eight palas, the tongue twelve palas, bile one prastha, 
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 179, page image read twice independently on 2026-12-23 (leaf n212; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 135, page image read twice independently on 2026-12-23: differs in words, reading हृदयं पलान्यष्टौ for हृदयपलान्यष्टौ; पित्तप्रस्थं for पित्तं प्रस्थं; शुक्रकुडवं for शुक्लं कुडुपं; द्वावनियतं मूत्रपुरीषमाहारपरिमाणात् for द्वावेव हि तन्मूत्रपुरीषयोः अहरहः पानपरिमाणम्.
+
+**Do not use in groups:** weighs out the heart, tongue, bile, phlegm, semen, fat, urine and feces in old measures: said to someone ill or anxious about their body or weight it wounds, and it is never medical fact. Readable, never guidance.
 
 ## 22
 

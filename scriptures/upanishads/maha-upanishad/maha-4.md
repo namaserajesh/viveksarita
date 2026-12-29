@@ -484,7 +484,7 @@ Check: base: the 1921 Adyar print, printed p. 273, page image read twice indepen
 तेनेयमिन्द्रजालश्रीर्जागती प्रवितन्यते ।  
 द्रष्टुर्दृश्यस्य सत्ताऽन्तर्बन्ध इत्यभिधीयते ॥ ४७ ॥  
 
-EN (ours): That is why this splendid conjurer's show, the world, is spread out. The being of the seen within the seer is called bondage.
+EN (ours): That is why (because it is taken to be apart from Brahman) this splendid conjurer's show, the world, is spread out. The being of the seen within the seer is called bondage.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 273, page image read twice independently on 2026-12-24 (leaf n306; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 377, page image read twice independently on 2026-12-24: differs in words, reading तेनेयमिन्द्रजालश्रीर्जगति for तेनेयमिन्द्रजालश्रीर्जागती.

@@ -109,6 +109,8 @@ EN (ours): Do not scorn food; that is the vow. Breath is food; the body eats foo
 Status: print-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 90, page image read twice independently on 2026-12-14 (Base printed pp. 90. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26-27. Witness agrees in words; it separates महान् भवति and महान् कीर्त्या where base joins them.
 
+**Do not use in groups:** private counsel only: "do not scorn food" is a vow about food, so never to someone with an eating disorder or who must refuse a food for their health, and never quote the promised offspring, cattle and fame at its end.
+
 ## 3.8
 
 अन्नं न परिचक्षीत । तद्व्रतम् । आपो वा अ-  
@@ -123,6 +125,8 @@ EN (ours): Do not refuse food; that is the vow. Water is food; light eats food. 
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 90-91, page image read twice independently on 2026-12-14 (Base printed pp. 90-91. A and B match in every letter (A file has replacement characters in महान्कीर्त्या; B reading stored).). Witness: Nirnaya Sagar 1925, printed p. 27. Witness separates महान् भवति, महान् कीर्त्या and अन्नवानन्नादो भवति where base joins them; otherwise agrees.
+
+**Do not use in groups:** "do not refuse food" is a vow about food: never to someone with an eating disorder, or to anyone who must refuse a food for their health. Readable, never guidance.
 
 ## 3.9
 
@@ -181,3 +185,5 @@ EN (ours): Turn away no one who asks to stay with you: that is the vow. So by wh
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 91-98, page image read twice independently on 2026-12-14 (Base printed pp. 91-98. A and B differ at four places: A एतद्धा, कामरूप्य, मदन्तमाश्मि, अभ्यभवा३म्; B एतद्वा, कामरुप्य, मदन्तमा३श्मि, अभ्यभवारम्. एतद्वा and कामरूप्य stored, as witness reads; मदन्तमाश्मि and अभ्यभवा३म् stored on a third enlarged look at printed p. 97 (PDF 100), where no pluta ३ stands in माश्मि and the ३ stands in अभ्यभवा३म्.). Witness: Nirnaya Sagar 1925, printed p. 27-28. Witness reads आराध्यस्मा for base अराध्यस्मा, अन्नं for अन्नँ/अन्न ँ throughout, हा ३ वु for हा३वु, अहमन्नादो २ (twice) for अहमन्नादो३ऽ, अहं श्लोककृत् for अह ँ श्लोककृत्, ऋता ३ स्य, ना ३ भायि and मा ३ वाः with the ३ separated, देवेभ्योऽमृतस्य for देवेभ्यो अमृतस्य, मदन्तमद्मि for मदन्तमाश्मि, अभ्यभवाम् for अभ्यभवा३म्, सुवर्णज्योतिः for सुवर्न ज्योतीः, and इमांल्लोकान् for इमाँल्लोकान्; otherwise agrees, including एतद्वा and कामरूप्य.
+
+**Do not use in groups:** "turn away no one who asks to stay" is never a reason to let an unsafe person into a home, and "by whatever means" one should get food is never leave to take it wrongly. The same anuvaka has hating rivals and unloved enemies dying around the knower, never a wish or a prayer against a person; it names begetting and bliss in the generative organ; and its closing "I have overcome the whole world" can feed the delusion of someone in mania or psychosis. In Index B for the guest line, as private counsel only.

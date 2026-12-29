@@ -24,6 +24,8 @@ EN (ours): On that same tree a person, sunk down, grieves in helplessness, bewil
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 60, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n85), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n79), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 312 and 313: agrees; Basu's 1911 print (Madhva's text), PDF p. 266: agrees.
 
+**Do not use in groups:** private counsel only: aimed at someone grieving, "their grief is gone" can read as saying that their grief should already be over, so never to the newly bereaved.
+
 ## 3.1.3
 यदा पश्यः पश्यते रुक्मवर्णं  
 कर्तारमीशं पुरुषं ब्रह्मयोनिम् ।  
@@ -34,6 +36,8 @@ EN (ours): When the seer sees the golden maker, the Lord, the person who is the 
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 62, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n87), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n81), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 313 and 314: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 267: agrees in the mantra, कर्त्तारम् in spelling; its gloss names "rugma" as another reading for रुक्म, the base kept.
+
+**Do not use in groups:** "shakes off merit and sin" is said of one who sees the Lord: to someone who did or suffered a wrong it can sound as if knowledge wipes the act away. Readable, never guidance.
 
 ## 3.1.4
 प्राणो ह्येष यः सर्वभूतैर्विभाति  
@@ -56,6 +60,8 @@ EN (ours): This self is always won by truth, austerity, right knowledge and a ch
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 64, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n89), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n83), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets अन्तःशरीरे as one word; it is stored with a space. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 316 and 317: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 269: agrees.
+
+**Do not use in groups:** private counsel only: aimed at a person, "a chaste life" and "ascetics whose faults are gone" become a test of their marriage, sexuality or past, and can shame them.
 
 ## 3.1.6
 सत्यमेव जयते नानृतं  
@@ -111,3 +117,5 @@ EN (ours): Whatever world a person of pure mind sets the mind on, and whatever w
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 69, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n94), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n88), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 320 and 321: reads जायते for जयते; otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 276: reads जायते for जयते; otherwise agrees. Where Roer and Basu read जायते, the Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 43, page image read once, agrees with the base: जयते.
+
+**Do not use in groups:** promises that a person of pure mind wins whatever world and wishes they think of: read as a guarantee it misleads, and said to someone whose wish failed it blames their mind. The second sentence, honor for one who knows the self, can be used to press people for homage or gifts. Readable, never guidance.

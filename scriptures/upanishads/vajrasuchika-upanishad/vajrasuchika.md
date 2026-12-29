@@ -12,6 +12,8 @@ EN (ours): I will set forth the Vajrasuchi (the diamond needle), the teaching th
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 416, page image read twice independently on 2026-12-23 (leaf n447; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 222, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** the teaching called a reproach to those without knowledge: never to someone as a way of calling them ignorant. Readable, never guidance.
+
 ## 2
 
 ब्रह्मक्षत्रियवैश्यशूद्रा इति चत्वारो वर्णास्तेषां वर्णानां ब्राह्मण  
@@ -24,6 +26,8 @@ EN (ours): Brahmin, Kshatriya, Vaishya and Shudra are the four classes. That the
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 416, page image read twice independently on 2026-12-23 (leaf n447; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 222, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** the four classes named, with the Brahmin said to be chief among them, before the question who a Brahmin is: never alone, and never to anyone about their caste or class, since cut off from passages 3 to 9, where the text says that birth is not the Brahmin, it reads as a plain claim that one caste ranks above others. Readable, never guidance.
+
 ## 3
 
 तत्र प्रथमो जीवो ब्राह्मण इति चेत्तन्न । अतीतानागताने-  
@@ -34,6 +38,8 @@ EN (ours): Of these, if it is said first that the living being is the Brahmin, t
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 417, page image read twice independently on 2026-12-23 (leaf n448; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 222, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** the living being rejected as the answer to who a Brahmin is, because it is of one form through many bodies: never to a person as a remark on their caste, and take care with someone in grief, since it speaks of one living being passing through many bodies. Readable, never guidance.
 
 ## 4
 
@@ -47,6 +53,8 @@ EN (ours): Then if it is said that the body is the Brahmin, that is not so. For 
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 417, page image read twice independently on 2026-12-23 (leaf n448; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 222, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** the body rejected as the answer to who a Brahmin is, because it is of one form in all human beings, in words that name the Chandala as the lowest limit, list a color for each class only to say there is no such rule, and speak of the guilt that burning a father's body would bring if the body were the Brahmin: never to anyone about their caste, class or skin color, and never to someone in mourning or who has cremated a parent. Readable, never guidance.
 
 ## 5
 
@@ -63,6 +71,8 @@ EN (ours): Then if it is said that birth is the Brahmin, that is not so. For her
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 418, page image read twice independently on 2026-12-23 (leaf n449; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 222, page image read twice independently on 2026-12-23: differs in words, reading जातिब्राह्मण for जातिर्ब्राह्मण; जात्यन्तरजन्तुष्वनेकजातिसंभवा for जात्यन्तरजन्तुष्वनेकजातिसंभवात्.
 
+**Do not use in groups:** birth rejected as the answer to who a Brahmin is, with seers listed as born of animals, of a fisherman's daughter and of Urvashi: never to anyone about their caste, their parentage or the circumstances of their birth, where the list could be used as a taunt. Readable, never guidance.
+
 ## 6
 
 तर्हि ज्ञानं ब्राह्मण इति चेत्तन्न । क्षत्रियादयोऽपि परमार्थद-  
@@ -72,6 +82,8 @@ EN (ours): Then if it is said that knowledge is the Brahmin, that is not so. For
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 418, page image read twice independently on 2026-12-23 (leaf n449; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 222, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** knowledge rejected as the answer to who a Brahmin is, because many Kshatriyas and others see the highest truth: never to anyone about their caste or class, and never to belittle a person's learning. Readable, never guidance.
 
 ## 7
 
@@ -84,6 +96,8 @@ EN (ours): Then if it is said that action is the Brahmin, that is not so. For al
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 419, page image read twice independently on 2026-12-23 (leaf n450; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 222, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** action rejected as the answer to who a Brahmin is, with all creatures alike in action that has begun to bear fruit, action stored up and action to come: never to someone suffering, ill or bereaved, as if past action explained their pain, and never to anyone about their caste. Readable, never guidance.
+
 ## 8
 
 तर्हि धार्मिको ब्राह्मण इति चेत्तन्न । क्षत्रियादयो हिरण्य-  
@@ -93,6 +107,8 @@ EN (ours): Then if it is said that the righteous person is the Brahmin, that is 
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 419, page image read twice independently on 2026-12-23 (leaf n450; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 222, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** the righteous person rejected as the answer to who a Brahmin is, because many Kshatriyas and others give gold: never to anyone about their caste or class, and never to belittle a person's giving. Readable, never guidance.
 
 ## 9
 
@@ -112,3 +128,5 @@ EN (ours): Then who is called a Brahmin? Whoever has made the self directly evid
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed pp. 419 and 420, page image read twice independently on 2026-12-23 (leaves n450 and n451; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 222 and 223, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** private counsel only: a Brahmin is defined here by direct realization of the self, free of desire, envy, delusion and ego, and aimed at a person the passage can be used to say that they are, or are not, a real Brahmin, or as an insult about their caste or community. In Index B for its closing contemplation words.

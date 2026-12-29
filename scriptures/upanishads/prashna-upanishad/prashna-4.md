@@ -70,6 +70,8 @@ EN (ours): Here this god enjoys its greatness in dream. What was seen, it sees a
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 273, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 272), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 291), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: अर्थमनु-/शृणोति, with the print's hyphen, for अर्थमनु / शृणोति. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 211-214: omits सच्चासच्च; otherwise agrees in words, including सर्वं पश्यति सर्वः पश्यति. Basu PDF 193: has सर्वं पश्यति once only, with no second phrase (its gloss, PDF 194, has सर्वः पश्यति); otherwise agrees in words.
 
+**Do not use in groups:** private counsel only: aimed at someone whose dreams bring back a painful or violent event, "enjoys its greatness in dream" and "experiences again and again" make light of what they go through.
+
 ## 4.6
 
 स यदा तेजसाभिभूतो भवति । अ-  
@@ -80,6 +82,8 @@ EN (ours): When it is overcome by light, this god sees no dreams; then this happ
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 276, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 275), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 294), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: अस्मिञ्शरीरे for अस्मिञ्छरीरे. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 217-218: reads अथ तदैतस्मिञ्छरीरे for अथैतदस्मिञ्शरीरे; otherwise agrees in words, including स्वप्नान्न. Basu PDF 194: reads अथ तदैतस्मिञ्छरीरे for अथैतदस्मिञ्शरीरे; otherwise agrees in words, including स्वप्नान्न, with भवत्यत्रैष joined.
+
+**Do not use in groups:** private counsel only: handed to someone who cannot sleep, is ill or is grieving, the happiness of dreamless sleep reads as health advice or as comfort that dismisses their state, and to someone who longs not to wake it can sound like an invitation.
 
 ## 4.7
 
@@ -135,6 +139,8 @@ EN (ours): Who knows that imperishable, my dear, without shadow, without body, w
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 280, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 279), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 298), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 221: agrees. Basu PDF 198: reads सर्वज्ञ सर्वो for स सर्वज्ञः सर्वो, with the danda after भवति, and prints तदच्छायशमरीरम् for तदच्छायमशरीरम्, a likely misprint (its gloss has अशरीरम्); the स before यो is a damaged letter there (its gloss has सः).
 
+**Do not use in groups:** says that one who knows the imperishable "knows all" and becomes, or enters, everything: read as a guarantee it misleads, and to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 4.11
 
 विज्ञानात्मा सह देवैश्च सर्वैः  
@@ -146,3 +152,5 @@ EN (ours): Who knows that imperishable, my dear, in which the self that knows re
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 280-281, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 279-280), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 298-299), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: प्राणा भूतानि, without visarga, for प्राणाः भूतानि; and संप्रतिष्ठन्ति for सम्प्रतिष्ठन्ति. The other marks supplied from the witnesses on 2026-12-14 are printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 221-222: agrees in words, including प्राणा भूतानि. Basu PDF 198: agrees in the mantra, including प्राणा भूतानि; its gloss says Madhva reads एतत् after तत्, a recorded variant of his recension, the base kept.
+
+**Do not use in groups:** says that one who knows the imperishable "knows all" and becomes, or enters, everything: read as a guarantee it misleads, and to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
