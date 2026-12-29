@@ -122,9 +122,9 @@ parentheses are supplied.
 **Words shared with other stored texts.** The rule of the ash in 19 to 22 is close to the Kalagnirudra. The words of
 19 from तिस्रो रेखाः प्रकुर्वीत to वेदवादिभिरुक्तं भवति also stand in Kalagnirudra 3, with the same English for the
 sentence on the vow of Shambhu ("declared in all the Vedas by those who speak the Veda"). The second sentence of 20 is
-Kalagnirudra 5 without आमूर्ध्नोर् ("as far as the head"), and the English is otherwise the same. 21 is Kalagnirudra 6
-to 8 but for two things: the worlds (भूर्लोकः, अन्तरिक्षम्, द्यौर्लोकः) are only here, and the deities of the first
-two lines are Prajapati and Vishnu here, Maheshvara and Sadashiva there. The clauses of 22 stand in Kalagnirudra 9 in
+Kalagnirudra 5 without आमूर्ध्नोर् ("up to the head"), and the English is otherwise the same. 21 is Kalagnirudra 6 to
+8 but for two things: the worlds (भूर्लोकः, अन्तरिक्षम्, द्यौर्लोकः) are only here, and the deities of the first two
+lines are Prajapati and Vishnu here, Maheshvara and Sadashiva there. The clauses of 22 stand in Kalagnirudra 9 in
 another order, with देवान् ज्ञातो ("known all the gods") there for देवान् ध्यातो ("meditated on all the gods"). The
 clauses स सर्वान् वेदानधीतो भवति and स सर्वान् देवान् ध्यातो भवति in 22 also stand in Sharabha 39, and स सर्वेषु
 तीर्थेषु स्नातो भवति in Atharvashiras 68, Paingala 4.29 and Maha 6.83, all with the same English. The mantras of 19
@@ -160,8 +160,8 @@ Notes on single lines:
   (त्रिशक्तिभिः), a feminine; तिसृभिः here may stand for that.
 - **20:** त्रिपुण्ड्र, the tripundra, is the three lines of ash drawn across the forehead and body. Sanatkumara has
   not been named before in this text: the passage follows Kalagnirudra 4 and 5, where he is the one who asks. The
-  prefix आ- is taken as "as far as", as there. The commentary printed with Kalagnirudra 5 takes it as from the eyes
-  and brows up to the forehead.
+  prefix आ- can mean "from" or "as far as"; the line follows the commentary printed with Kalagnirudra 5, which draws
+  the lines from the eyes and brows up to the forehead.
 - **21:** The same as Kalagnirudra 6 to 8 but for the worlds and for the deities, which there are Maheshvara,
   Sadashiva and Mahadeva. अन्तरिक्ष is "the space between" earth and heaven. देवः is carried by "the god" in the first
   two; in the third it is part of the name Mahadeva.
@@ -176,7 +176,7 @@ Places marked as uncertain:
   supplied from 13 and 14.
 - 19: the इति after स्कन्धेषु closes nothing; it was left untranslated and noted. तिसृभिः is feminine and त्र्यायुषैः
   is not; "the three threefold life (verses)" was chosen.
-- 20: आ- may be "as far as" or "from"; worded as in Kalagnirudra 5.
+- 20: आ- may be "from" or "as far as"; both senses are used, as in Kalagnirudra 5.
 
 ## Corrections log
 
@@ -189,6 +189,11 @@ Places marked as uncertain:
   layer.
 - **2026-12-27, fresh review.** A reviewer who had not worked on the text read every passage, the statuses and the
   commentary printed with the base text. No line of English changed; notes 3, 19, 20 and 22 were completed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 20: the lines run from the eyes and the middle of the brows up to the forehead, with
+  the commentary on Kalagnirudra 5, whose English changed with it. A comma was added in 19. No Sanskrit letter and no
+  status changed.
 
 ## Not yet done
 

@@ -28,7 +28,7 @@ Check: base: the 1921 Adyar print, printed p. 263, page image read twice indepen
 एकं वा सर्वयत्नेन सर्वमुत्सृज्य संश्रयेत् ।  
 एकस्मिन् वशगे यान्ति चत्वारोऽपि वशं गताः ॥ ३ ॥  
 
-EN (ours): Or one should hold to one (of them) with all one's effort, letting go of everything. Once a single one is in one's power, all four come under it.
+EN (ours): Or one should hold to one (of them) with all one's effort, letting go of everything. Once a single one is in one's power, all four come under one's power.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 263, page image read twice independently on 2026-12-24 (leaf n296; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 375, page image read twice independently on 2026-12-24: agrees in words.
@@ -68,7 +68,7 @@ Check: base: the 1921 Adyar print, printed p. 264, page image read twice indepen
 चेतसो यदकर्तृत्वं तत् समाधानमीरितम् ।  
 तदेव केवलीभावं सा शुभा निर्वृतिः परा ॥ ७ ॥  
 
-EN (ours): Thought's being no doer is declared to be the gathering (of thought). That itself is aloneness. That is the good, the highest fulfillment.
+EN (ours): Thought's being no doer is declared to be the gathering (of thought). That itself is aloneness. That is the good and highest fulfillment.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 264, page image read twice independently on 2026-12-24 (leaf n297; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 375, page image read twice independently on 2026-12-24: agrees in words.
@@ -89,7 +89,7 @@ Check: base: the 1921 Adyar print, printed p. 265, page image read twice indepen
 सर्वं प्रशान्तमिति शब्दमयी च दृष्टिर्बोधार्थमेव हि मुधैव  
 तदोमितीदम् ॥ ९ ॥  
 
-EN (ours): All is fully at peace, unborn, one, without beginning or middle, shining, savor alone, with no mark of an object of consciousness. And the view made of words, that all is fully at peace, is only for the sake of awakening, and is (otherwise) quite in vain: this is that, Om.
+EN (ours): All is fully at peace, unborn, one, without beginning or middle, shining, savor alone, with no mark of an object of consciousness. And the view made of words, that all is fully at peace, is only for the sake of awakening, and is (otherwise) quite in vain; (so is) this (saying): That, Om.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 265, page image read twice independently on 2026-12-24 (leaf n298; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 375, page image read twice independently on 2026-12-24: differs in words, reading दृष्टिर्बाधार्थमेव for दृष्टिर्बोधार्थमेव.
@@ -219,7 +219,7 @@ Check: base: the 1921 Adyar print, printed p. 268, page image read twice indepen
 नाकर्मसु नियोक्तव्यं नानार्येण सहावसेत् ।  
 द्रष्टव्यः सर्वसंहर्ता न मृत्युरवहेलया ॥ २२ ॥  
 
-EN (ours): One should not set (one's mind) to wrong deeds. One should not live with an ignoble person. Death, the destroyer of all, is not to be looked on with disregard.
+EN (ours): One should not set (one's mind) to wrong deeds. One should not live with an ignoble person. Death, the destroyer of all, is to be looked on (as one's own self), not with disregard.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 268, page image read twice independently on 2026-12-24 (leaf n301; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 376, page image read twice independently on 2026-12-24: agrees in words.
@@ -353,7 +353,7 @@ Check: base: the 1921 Adyar print, printed p. 270, page image read twice indepen
 तपस्विषु बहुज्ञेषु याजकेषु नृपेषु च ।  
 वलवत्सु गुणाढ्येषु शमवानेव राजते ॥ ३४ ॥  
 
-EN (ours): Among those of discipline, among the much-learned, among sacrificing priests and among kings, among the strong and among those rich in good qualities, it is the one who has stillness who shines.
+EN (ours): Among those who practice discipline, among the much-learned, among sacrificing priests and among kings, among the strong and among those rich in good qualities, it is the one who has stillness who shines.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 270, page image read twice independently on 2026-12-24 (leaf n303; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 376, page image read twice independently on 2026-12-24: agrees in words.
@@ -484,7 +484,7 @@ Check: base: the 1921 Adyar print, printed p. 273, page image read twice indepen
 तेनेयमिन्द्रजालश्रीर्जागती प्रवितन्यते ।  
 द्रष्टुर्दृश्यस्य सत्ताऽन्तर्बन्ध इत्यभिधीयते ॥ ४७ ॥  
 
-EN (ours): By that (self) this splendid conjurer's show, the world, is spread out. The being of the seen within the seer is called bondage.
+EN (ours): That is why (because it is taken to be apart from Brahman) this splendid conjurer's show, the world, is spread out. The being of the seen within the seer is called bondage.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 273, page image read twice independently on 2026-12-24 (leaf n306; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 377, page image read twice independently on 2026-12-24: differs in words, reading तेनेयमिन्द्रजालश्रीर्जगति for तेनेयमिन्द्रजालश्रीर्जागती.
@@ -1007,7 +1007,7 @@ Check: base: the 1921 Adyar print, printed p. 283, page image read twice indepen
 एषा हि चञ्चला स्पन्दशक्तिश्चित्तत्वसंस्थिता ।  
 तां विद्धि मानसीं शक्तिं जगदाडम्बरात्मिकाम् ॥ ९९ ॥  
 
-EN (ours): For this restless power of stirring rests in the state of thought. Know it as the power of the mind, made of the great show of the world.
+EN (ours): For this restless power of stirring rests in the truth of consciousness. Know it as the power of the mind, made of the great show of the world.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 283, page image read twice independently on 2026-12-24 (leaf n316; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 379, page image read twice independently on 2026-12-24: agrees in words.
@@ -1148,7 +1148,7 @@ Check: base: the 1921 Adyar print, printed p. 286, page image read twice indepen
 अस्याः परं प्रपश्यन्त्याः स्वात्मनाशः प्रजायते ।  
 दृष्टे सर्वगते बोधे स्वयं ह्येषा विलीयते ॥ ११३ ॥  
 
-EN (ours): When this one beholds the highest, its own perishing comes about. When the awakening that has gone everywhere is seen, this one indeed melts away of itself.
+EN (ours): When this (knowledge) beholds the highest, its own perishing comes about. When the awakening that has gone everywhere is seen, this one indeed melts away of itself.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 286, page image read twice independently on 2026-12-24 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 379, page image read twice independently on 2026-12-24: agrees in words.
@@ -1239,7 +1239,7 @@ Check: base: the 1921 Adyar print, printed p. 288, page image read twice indepen
 नाहं ब्रह्मेति संकल्पात् सुदृढाद्बध्यते मनः ।  
 सर्वं ब्रह्मेति संकल्पात् सुदृढान्मुच्यते मनः ॥ १२२ ॥  
 
-EN (ours): So this, accomplished by intention, perishes by intention alone. The mind is bound by the very firm intention: I am not Brahman. The mind is liberated by the very firm intention: All is Brahman.
+EN (ours): So this (maya), accomplished by intention, perishes by intention alone. The mind is bound by the very firm intention: I am not Brahman. The mind is liberated by the very firm intention: All is Brahman.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 288, page image read twice independently on 2026-12-24 (leaf n321; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 380, page image read twice independently on 2026-12-24: agrees in words.

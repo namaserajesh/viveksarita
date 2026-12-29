@@ -145,7 +145,7 @@ Check: base: the 1921 Adyar print, printed p. 467, page image read twice indepen
 तस्य प्राणा उत्क्रामन्त्यत्रैव समवलीयन्ते ब्रह्मैव सन् ब्रह्माप्येति य  
 एवं वेद ॥ ३ ॥  
 
-EN (ours): This, indeed, one should win by truth, by giving, by discipline, by fasting, by the student's life of chastity, by turning away from the world, by fasting: by (the means) of six limbs alone. One should look to these three: self-restraint, giving, compassion. The breaths of one who knows this do not go out; they sink together right here. Being Brahman itself, that person enters Brahman.
+EN (ours): This, indeed, one should win by truth, by giving, by discipline with fasting, by the student's life of chastity, by turning away from the world, by abstaining (from enjoyment): by (the means) of six limbs alone. One should look to these three: self-restraint, giving, compassion. The breaths of one who knows this do not go out; they sink together right here. Being Brahman itself, that person enters Brahman.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 468, page image read twice independently on 2026-12-24 (leaf n499; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 206, page image read twice independently on 2026-12-24: agrees in words.
@@ -185,7 +185,7 @@ Check: base: the 1921 Adyar print, printed pp. 469 and 470, page image read twic
 इत्याचक्षते प्राणः शरीरं परिरक्षति । हरितस्य नीलस्य पीतस्य  
 लोहितस्य श्वेतस्य नाड्यो रुधिरस्य पूर्णाः ॥ ३ ॥  
 
-EN (ours): Now these channels are ten and ten. For each single one of them there are seventy-two thousand branch channels, in which this self sleeps and makes (use) of sounds. Now when it sleeps in the second sheath, then it sees this world and the other world and knows all sounds. They call it the calm one. Breath guards the body. The channels are full of blood, green, blue, yellow, red and white.
+EN (ours): Now these channels are ten times ten. For each single one of them there are seventy-two thousand branch channels, in which this self sleeps and has (awareness) of sounds. Now when it sleeps in the second sheath, then it sees this world and the other world and knows all sounds. They call it the calm one. Breath guards the body. The channels are full of blood, green, blue, yellow, red and white.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 470, page image read twice independently on 2026-12-24 (leaf n501; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 206, page image read twice independently on 2026-12-24: differs in words, reading तासामेकैकस्य for तासामेकैकस्या; यद्द्वितीये for द्वितीये.
@@ -213,7 +213,7 @@ Check: base: the 1921 Adyar print, printed p. 471, page image read twice indepen
 य आनन्दे यो हृद्याकाशे य एतस्मिन् सर्वस्मिन्नन्तरे संचरति  
 सोऽयमात्मा तमात्मानमुपासीताजरममृतमभयमशोकमनन्तम् ॥ १ ॥  
 
-EN (ours): It gives the places to those who hold the places; the channel is what binds them together. With regard to the self: sight. With regard to beings: what is seen. With regard to the gods there: Aditya. The channel is what binds them together. The one in sight, in what is seen, in Aditya, in the channel, in the breath, in understanding, in bliss, in the space of the heart, the one who moves within all this, is this self. One should meditate on that self, unaging, deathless, fearless, without sorrow, endless.
+EN (ours): (The self) gives the places to those who hold the places; the channel is what binds them together. With regard to the self: sight. With regard to beings: what is seen. With regard to the gods there: Aditya. The channel is what binds them together. The one in sight, in what is seen, in Aditya, in the channel, in the breath, in understanding, in bliss, in the space of the heart, the one who moves within all this, is this self. One should meditate on that self, unaging, deathless, fearless, without sorrow, endless.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 473, page image read twice independently on 2026-12-24 (leaf n507 of the second scan, archive.org `dli.ernet.326036`; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 206 and 207, page image read twice independently on 2026-12-24: agrees in words.
@@ -386,7 +386,7 @@ Check: base: the 1921 Adyar print, printed p. 476, page image read twice indepen
 नैवेह किंचनाग्र आसीदमूलमनाधारा इमाः प्रजाः  
 प्रजायन्ते ॥ १ ॥  
 
-EN (ours): Nothing at all was here in the beginning. Without root, without support, these creatures are born.
+EN (ours): Nothing at all was here in the beginning; (it was) without root. Without support, these creatures are born.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 478, page image read twice independently on 2026-12-24 (leaf n507; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 208, page image read twice independently on 2026-12-24: differs in words, reading आसीदमूलमनाधारमिमाः for आसीदमूलमनाधारा इमाः.
@@ -412,7 +412,7 @@ Check: base: the 1921 Adyar print, printed p. 478, page image read twice indepen
 आदित्या रुद्रा मरुतो वसवोऽश्विनावृचो यजूंषि सामानि  
 मन्त्राग्निराज्याहुति संभवो दिव्यो देव एको नारायणः ॥ ३ ॥  
 
-EN (ours): The Adityas, the Rudras, the Maruts, the Vasus, the two Ashvins, the Rig verses, the Yajus formulas, the Samans, the mantra, the fire, the offering of ghee, the arising: the heavenly god, the one, Narayana.
+EN (ours): The Adityas, the Rudras, the Maruts, the Vasus, the two Ashvins, the Rig verses, the Yajus formulas, the Samans, the mantra, the fire, the ghee, the offering, the arising: the heavenly god, the one, Narayana.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 479, page image read twice independently on 2026-12-24 (leaf n508; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 208, page image read twice independently on 2026-12-24: differs in words: it reads मन्त्रोऽग्निराज्याहुतिः for मन्त्राग्निराज्याहुति; it adds नारायण उद्भवः before संभवो.
@@ -442,7 +442,7 @@ Check: base: the 1921 Adyar print, printed p. 479, page image read twice indepen
 कविर्धाता ब्रह्मा मघवा दिवसाश्चार्धदिवसाश्च कलाः कल्पाश्चोर्ध्वं  
 च दिशश्च सर्वं नारायणः ॥ ६ ॥  
 
-EN (ours): It thunders, it sings, it blows, it rains. Varuna, Aryaman, the moon, time, the poet, the ordainer, Brahma, Maghavan, the days and the half days, the small parts of time, the world-ages, what is above and the directions: all is Narayana.
+EN (ours): It thunders, it sings, it blows, it rains. Varuna, Aryaman, the moon, time, the poet (Shukra), the ordainer, Brahma, Maghavan, the days and the half days, the small parts of time, the world-ages, what is above and the directions: all is Narayana.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 480, page image read twice independently on 2026-12-24 (leaf n509; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 208, page image read twice independently on 2026-12-24: differs in words, reading कला कलिर्धाता for कालः कविर्धाता; प्रजापतिर्मघवा for मघवा.
@@ -457,7 +457,7 @@ Check: base: the 1921 Adyar print, printed p. 480, page image read twice indepen
 तदेतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानु-  
 शासनम् ॥ ७ ॥  
 
-EN (ours): The Person alone is all this, what has been and what will be. The wise always see that highest place of Vishnu, like an eye stretched out in the sky. The inspired, singing praise, wide awake, kindle it: that which is the highest place of Vishnu. This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda.
+EN (ours): All this is the Person alone, whatever has been and whatever is to be. The wise always see that highest place of Vishnu, like an eye stretched out in the sky. The inspired, singing praise, wide awake, kindle it: that which is the highest place of Vishnu. This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 480, page image read twice independently on 2026-12-24 (leaf n509; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 208, page image read twice independently on 2026-12-24: differs in words: it adds उतामृतत्वस्येशानो यदन्नेनातिरोहति after भव्यम्.
@@ -504,7 +504,7 @@ Check: base: the 1921 Adyar print, printed p. 483, page image read twice indepen
 न्त्यमशरीरं निहितं गुहायाममृतं विभ्राजमानमानन्दं तं पश्यन्ति  
 विद्वांसस्तेन लयेन पश्यन्ति ॥ १ ॥  
 
-EN (ours): Within the body, set in the cave, pure, is this self of all. In the middle of the body, strewn with fat, flesh and moisture, utterly limited, like a painted wall, like a city of the gandharvas, without pith like the inside of a plantain stem, unsteady like a bubble on water, the self has come forth, its form beyond thought, the heavenly god, unattached, pure, of a body of brightness, without form, the lord of all, beyond thought, bodiless, set in the cave, deathless, shining, bliss. Those who know see it; by that sinking they see it.
+EN (ours): Within the body, set in the cave, pure, is this self. In the middle of everyone's body, strewn with fat, flesh and moisture, utterly beset (by illness, old age and death), like a painted wall, like a city of the gandharvas, without pith like the inside of a plantain stem, unsteady like a bubble on water, (it stays pure). The self that has come out (of that body), its form beyond thought, the heavenly god, unattached, pure, of a body of brightness, without form, the lord of all, beyond thought, bodiless, set in the cave, deathless, shining, bliss: those who know see it; by that sinking (of all else) they see it.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 483, page image read twice independently on 2026-12-24 (leaf n512; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 209, page image read twice independently on 2026-12-24: differs in words, reading सोऽयमात्मा for सोऽयमात्या; शरीरमध्येऽत्यन्तोपहते for शरीरमध्येऽत्यन्तोपहिते.
@@ -519,7 +519,7 @@ Check: base: the 1921 Adyar print, printed p. 483, page image read twice indepen
 वास्तमेति तुरीयमेवाप्येति यस्तुरीयमेवास्तमेति तदमृतमभयम-  
 शोकमनन्तं निर्बीजमेवाप्येतीति होवाच ॥ १ ॥  
 
-EN (ours): Then Raikva asked him: Blessed one, in what do all go to rest? To him he said: Whoever goes to rest in sight enters sight itself; whoever goes to rest in what is seen enters that itself; whoever goes to rest in Aditya enters Aditya himself; whoever goes to rest in Viraja enters Viraja itself; whoever goes to rest in the breath enters the breath itself; whoever goes to rest in understanding enters understanding itself; whoever goes to rest in bliss enters bliss itself; whoever goes to rest in the fourth enters the fourth itself; (that person) enters that which is deathless, fearless, without sorrow, endless, the seedless itself, he said.
+EN (ours): Then Raikva asked him: Blessed one, in what do all go to rest? To him he said: (One) enters sight itself; whoever goes to rest in sight enters what is seen; whoever goes to rest in what is seen enters Aditya himself; whoever goes to rest in Aditya enters Viraja itself; whoever goes to rest in Viraja enters the breath itself; whoever goes to rest in the breath enters understanding itself; whoever goes to rest in understanding enters bliss itself; whoever goes to rest in bliss enters the fourth itself; whoever goes to rest in the fourth enters that which is deathless, fearless, without sorrow, endless, the seedless itself, he said.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 484 and 485, page image read twice independently on 2026-12-24 (leaves n513 and n514; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 209, page image read twice independently on 2026-12-24: differs in words, reading यच्चक्षुरेवास्तमेति for यश्चक्षुरेवास्तमेति; विराजमेवाप्येति for विराजामेवाप्येति; विराजमेवास्तमेति for विराजामेवास्तमेति; तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति for तदमृतमभयमशोकमनन्तं निर्बीजमेवाप्येतीति.
@@ -532,7 +532,7 @@ Check: base: the 1921 Adyar print, printed pp. 484 and 485, page image read twic
 विज्ञानमेवाप्येति यो विज्ञानमेवास्तमेति तदमृतमभयमशोकमनन्तं  
 निर्बीजमेवाप्येतीति होवाच ॥ २ ॥  
 
-EN (ours): Whoever goes to rest in hearing enters hearing itself; whoever goes to rest in what is heard enters that itself; whoever goes to rest in the direction enters the direction itself; whoever goes to rest in Sudarshana enters Sudarshana itself; whoever goes to rest in the down-breath enters the down-breath itself; whoever goes to rest in understanding enters understanding itself; (that person) enters that which is deathless, fearless, without sorrow, endless, the seedless itself, he said.
+EN (ours): (One) enters hearing itself; whoever goes to rest in hearing enters what is heard; whoever goes to rest in what is heard enters the direction itself; whoever goes to rest in the direction enters Sudarshana itself; whoever goes to rest in Sudarshana enters the down-breath itself; whoever goes to rest in the down-breath enters understanding itself; whoever goes to rest in understanding enters that which is deathless, fearless, without sorrow, endless, the seedless itself, he said.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 485, page image read twice independently on 2026-12-24 (leaf n514; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 209, page image read twice independently on 2026-12-24: differs in words, reading तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति for तदमृतमभयमशोकमनन्तं निर्बीजमेवाप्येतीति.
@@ -544,7 +544,7 @@ Check: base: the 1921 Adyar print, printed p. 485, page image read twice indepen
 वाप्येति यो जितामेवास्तमेति व्यानमेवाप्येति यो व्यानमेवास्तमेति  
 विज्ञानमेवाप्येति तद . . . होवाच ॥ ३ ॥  
 
-EN (ours): Whoever goes to rest in the nose enters the nose itself; whoever goes to rest in what is smelled enters that itself; whoever goes to rest in the earth enters the earth itself; whoever goes to rest in Jita enters Jita itself; whoever goes to rest in the through-breath enters the through-breath itself; (that person) enters understanding itself, that (and so on), he said.
+EN (ours): (One) enters the nose itself; whoever goes to rest in the nose enters what is smelled; whoever goes to rest in what is smelled enters the earth itself; whoever goes to rest in the earth enters Jita itself; whoever goes to rest in Jita enters the through-breath itself; whoever goes to rest in the through-breath enters understanding itself; (whoever goes to rest in understanding enters) that (and so on), he said.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 485, page image read twice independently on 2026-12-24 (leaf n514; see README.md), the two reads differing in one letter (विज्ञान and बिज्ञान), settled on the enlarged page image as विज्ञान, the bowl of the व being partly filled with ink. Witness: the 1925 Nirnaya Sagar print, printed p. 209, page image read twice independently on 2026-12-24: agrees in words. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
@@ -556,7 +556,7 @@ Check: base: the 1921 Adyar print, printed p. 485, page image read twice indepen
 सौम्यामेवाप्येति यः सौम्यामेवास्तमेत्युदानमेवाप्येति य उदान-  
 मेवास्तमेति विज्ञानमेवाप्येति तद . . . होवाच ॥ ४ ॥  
 
-EN (ours): Whoever goes to rest in the tongue enters the tongue itself; whoever goes to rest in what is tasted enters that itself; whoever goes to rest in Varuna enters Varuna himself; whoever goes to rest in Saumya enters Saumya itself; whoever goes to rest in the up-breath enters the up-breath itself; (that person) enters understanding itself, that (and so on), he said.
+EN (ours): (One) enters the tongue itself; whoever goes to rest in the tongue enters what is tasted; whoever goes to rest in what is tasted enters Varuna himself; whoever goes to rest in Varuna enters Saumya itself; whoever goes to rest in Saumya enters the up-breath itself; whoever goes to rest in the up-breath enters understanding itself; (whoever goes to rest in understanding enters) that (and so on), he said.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 485, page image read twice independently on 2026-12-24 (leaf n514; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 209, page image read twice independently on 2026-12-24: agrees in words. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
@@ -568,7 +568,7 @@ Check: base: the 1921 Adyar print, printed p. 485, page image read twice indepen
 मोघामेवाप्येति यो मोघामेवास्तमेति समानमेवाप्येति यः  
 समानमेवास्तमेति विज्ञानमेवाप्येति तद . . . होवाच ॥ ५ ॥  
 
-EN (ours): Whoever goes to rest in the skin enters the skin itself; whoever goes to rest in what is touched enters that itself; whoever goes to rest in air enters air itself; whoever goes to rest in Mogha enters Mogha itself; whoever goes to rest in the even breath enters the even breath itself; (that person) enters understanding itself, that (and so on), he said.
+EN (ours): (One) enters the skin itself; whoever goes to rest in the skin enters what is touched; whoever goes to rest in what is touched enters air itself; whoever goes to rest in air enters Mogha itself; whoever goes to rest in Mogha enters the even breath itself; whoever goes to rest in the even breath enters understanding itself; (whoever goes to rest in understanding enters) that (and so on), he said.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 485 and 486, page image read twice independently on 2026-12-24 (leaves n514 and n515; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 209, page image read twice independently on 2026-12-24: differs in words, reading मोधामेवाप्येति for मोघामेवाप्येति; मोधामेवास्तमेति for मोघामेवास्तमेति. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
@@ -580,7 +580,7 @@ Check: base: the 1921 Adyar print, printed pp. 485 and 486, page image read twic
 यः कुमारामेवास्तमेति वैरम्भमेवाप्येति यो वैरम्भमेवास्तमेति  
 विज्ञानमेवाप्येति तद . . . होवाच ॥ ६ ॥  
 
-EN (ours): Whoever goes to rest in speech enters speech itself; whoever goes to rest in what is spoken enters that itself; whoever goes to rest in fire enters fire itself; whoever goes to rest in Kumara enters Kumara itself; whoever goes to rest in Vairambha enters Vairambha itself; (that person) enters understanding itself, that (and so on), he said.
+EN (ours): (One) enters speech itself; whoever goes to rest in speech enters what is spoken; whoever goes to rest in what is spoken enters fire itself; whoever goes to rest in fire enters Kumara itself; whoever goes to rest in Kumara enters Vairambha itself; whoever goes to rest in Vairambha enters understanding itself; (whoever goes to rest in understanding enters) that (and so on), he said.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 486, page image read twice independently on 2026-12-24 (leaf n515; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 209, page image read twice independently on 2026-12-24: differs in words, reading वक्तव्यमेवास्तमेत्यग्निंमेवाप्येति for वक्तव्यमेवास्तमेत्यग्निमेवाप्येति. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
@@ -592,7 +592,7 @@ Check: base: the 1921 Adyar print, printed p. 486, page image read twice indepen
 योऽमृतामेवास्तमेति मुख्यमेवाप्येति यो मुख्यमेवास्तमेति  
 विज्ञानमेवाप्येति तद . . . होवाच ॥ ७ ॥  
 
-EN (ours): Whoever goes to rest in the hand enters the hand itself; whoever goes to rest in what is taken enters that itself; whoever goes to rest in Indra enters Indra himself; whoever goes to rest in Amrita enters Amrita itself; whoever goes to rest in the chief (breath) enters the chief (breath) itself; (that person) enters understanding itself, that (and so on), he said.
+EN (ours): (One) enters the hand itself; whoever goes to rest in the hand enters what is taken; whoever goes to rest in what is taken enters Indra himself; whoever goes to rest in Indra enters Amrita itself; whoever goes to rest in Amrita enters the chief (breath) itself; whoever goes to rest in the chief (breath) enters understanding itself; (whoever goes to rest in understanding enters) that (and so on), he said.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 486, page image read twice independently on 2026-12-24 (leaf n515; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 209, page image read twice independently on 2026-12-24: agrees in words. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
@@ -604,7 +604,7 @@ Check: base: the 1921 Adyar print, printed p. 486, page image read twice indepen
 वाप्येति यः सत्यामेवास्तमेत्यन्तर्याममेवाप्येति योऽन्तर्याममेवास्त-  
 मेति विज्ञानमेवाप्येति तद . . . होवाच ॥ ८ ॥  
 
-EN (ours): Whoever goes to rest in the foot enters the foot itself; whoever goes to rest in the place where one goes enters that itself; whoever goes to rest in Vishnu enters Vishnu himself; whoever goes to rest in Satya enters Satya itself; whoever goes to rest in Antaryama enters Antaryama itself; (that person) enters understanding itself, that (and so on), he said.
+EN (ours): (One) enters the foot itself; whoever goes to rest in the foot enters the place where one goes; whoever goes to rest in the place where one goes enters Vishnu himself; whoever goes to rest in Vishnu enters Satya itself; whoever goes to rest in Satya enters Antaryama itself; whoever goes to rest in Antaryama enters understanding itself; (whoever goes to rest in understanding enters) that (and so on), he said.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 486, page image read twice independently on 2026-12-24 (leaf n515; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 209 and 210, page image read twice independently on 2026-12-24: agrees in words. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
@@ -616,7 +616,7 @@ Check: base: the 1921 Adyar print, printed p. 486, page image read twice indepen
 मध्यमामेवाप्येति यो मध्यमामेवास्तमेति प्रभञ्जनमेवाप्येति यः  
 प्रभञ्जनमेवास्तमेति विज्ञानमेवाप्येति तद . . . होवाच ॥ ९ ॥  
 
-EN (ours): Whoever goes to rest in the organ of excretion enters the organ of excretion itself; whoever goes to rest in what is let go enters that itself; whoever goes to rest in death enters death itself; whoever goes to rest in Madhyama enters Madhyama itself; whoever goes to rest in Prabhanjana enters Prabhanjana itself; (that person) enters understanding itself, that (and so on), he said.
+EN (ours): (One) enters the organ of excretion itself; whoever goes to rest in the organ of excretion enters what is let go; whoever goes to rest in what is let go enters death itself; whoever goes to rest in death enters Madhyama itself; whoever goes to rest in Madhyama enters Prabhanjana itself; whoever goes to rest in Prabhanjana enters understanding itself; (whoever goes to rest in understanding enters) that (and so on), he said.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 486, page image read twice independently on 2026-12-24 (leaf n515; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 210, page image read twice independently on 2026-12-24: agrees in words. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
@@ -628,7 +628,7 @@ Check: base: the 1921 Adyar print, printed p. 486, page image read twice indepen
 स्तमेति नासीरामेवाप्येति यो नासीरामेवास्तमेति कूर्मिरमेवाप्येति यः  
 कूर्मिरमेवास्तमेति विज्ञानमेवाप्येति तद . . . होवाच ॥ १० ॥  
 
-EN (ours): Whoever goes to rest in the organ of generation enters the organ of generation itself; whoever goes to rest in what is enjoyed enters that itself; whoever goes to rest in Prajapati enters Prajapati himself; whoever goes to rest in Nasira enters Nasira itself; whoever goes to rest in Kurmira enters Kurmira itself; (that person) enters understanding itself, that (and so on), he said.
+EN (ours): (One) enters the organ of generation itself; whoever goes to rest in the organ of generation enters what is enjoyed; whoever goes to rest in what is enjoyed enters Prajapati himself; whoever goes to rest in Prajapati enters Nasira itself; whoever goes to rest in Nasira enters Kurmira itself; whoever goes to rest in Kurmira enters understanding itself; (whoever goes to rest in understanding enters) that (and so on), he said.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 487, page image read twice independently on 2026-12-24 (leaf n516; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 210, page image read twice independently on 2026-12-24: differs in words, reading कुमारमेवाप्येति for कूर्मिरमेवाप्येति; कुमारमेवास्तमेति for कूर्मिरमेवास्तमेति. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
@@ -640,7 +640,7 @@ Check: base: the 1921 Adyar print, printed p. 487, page image read twice indepen
 यः शिशुमेवास्तमेति श्येनमेवाप्येति यः श्येनमेवास्तमेति विज्ञानमे-  
 वाप्येति तद . . . होवाच ॥ ११ ॥  
 
-EN (ours): Whoever goes to rest in the mind enters the mind itself; whoever goes to rest in what is thought enters that itself; whoever goes to rest in the moon enters the moon itself; whoever goes to rest in Shishu enters Shishu itself; whoever goes to rest in Shyena enters Shyena itself; (that person) enters understanding itself, that (and so on), he said.
+EN (ours): (One) enters the mind itself; whoever goes to rest in the mind enters what is thought; whoever goes to rest in what is thought enters the moon itself; whoever goes to rest in the moon enters Shishu itself; whoever goes to rest in Shishu enters Shyena itself; whoever goes to rest in Shyena enters understanding itself; (whoever goes to rest in understanding enters) that (and so on), he said.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 487, page image read twice independently on 2026-12-24 (leaf n516; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 210, page image read twice independently on 2026-12-24: agrees in words. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
@@ -652,7 +652,7 @@ Check: base: the 1921 Adyar print, printed p. 487, page image read twice indepen
 सूर्यामेवाप्येति यः सूर्यामेवास्तमेति कृष्णमेवाप्येति यः कृष्णमे-  
 वास्तमेति विज्ञानमेवाप्येति तद . . . होवाच ॥ १२ ॥  
 
-EN (ours): Whoever goes to rest in the intellect enters the intellect itself; whoever goes to rest in what is understood enters that itself; whoever goes to rest in Brahma enters Brahma himself; whoever goes to rest in Surya enters Surya itself; whoever goes to rest in Krishna enters Krishna itself; (that person) enters understanding itself, that (and so on), he said.
+EN (ours): (One) enters the intellect itself; whoever goes to rest in the intellect enters what is understood; whoever goes to rest in what is understood enters Brahma himself; whoever goes to rest in Brahma enters Surya itself; whoever goes to rest in Surya enters Krishna itself; whoever goes to rest in Krishna enters understanding itself; (whoever goes to rest in understanding enters) that (and so on), he said.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 487, page image read twice independently on 2026-12-24 (leaf n516; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 210, page image read twice independently on 2026-12-24: differs in words, reading सूर्यामेवास्तमेति for सूर्यामेवाप्येति. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
@@ -664,7 +664,7 @@ Check: base: the 1921 Adyar print, printed p. 487, page image read twice indepen
 प्येति योऽसुरामेवास्तमेति श्वेतमेवाप्येति यः श्वेतमेवास्तमेति  
 विज्ञानमेवाप्येति तद . . . होवाच ॥ १३ ॥  
 
-EN (ours): Whoever goes to rest in the ego enters the ego itself; whoever goes to rest in what is claimed as I enters that itself; whoever goes to rest in Rudra enters Rudra himself; whoever goes to rest in Asura enters Asura itself; whoever goes to rest in Shveta enters Shveta itself; (that person) enters understanding itself, that (and so on), he said.
+EN (ours): (One) enters the ego itself; whoever goes to rest in the ego enters what is claimed as I; whoever goes to rest in what is claimed as I enters Rudra himself; whoever goes to rest in Rudra enters Asura itself; whoever goes to rest in Asura enters Shveta itself; whoever goes to rest in Shveta enters understanding itself; (whoever goes to rest in understanding enters) that (and so on), he said.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 487, page image read twice independently on 2026-12-24 (leaf n516; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 210, page image read twice independently on 2026-12-24: agrees in words. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
@@ -679,7 +679,7 @@ Check: base: the 1921 Adyar print, printed p. 487, page image read twice indepen
 यस्तुरीयमेवास्तमेति तदमृतमभयमशोकमनन्तं निर्बीजमेवाप्येति  
 तद . . . होवाच ॥ १४ ॥  
 
-EN (ours): Whoever goes to rest in the thinking mind enters the thinking mind itself; whoever goes to rest in what is considered enters that itself; whoever goes to rest in the knower of the field enters the knower of the field itself; whoever goes to rest in Bhasvati enters Bhasvati itself; whoever goes to rest in Naga enters Naga itself; whoever goes to rest in understanding enters understanding itself; whoever goes to rest in bliss enters bliss itself; whoever goes to rest in the fourth enters the fourth itself; (that person) enters that which is deathless, fearless, without sorrow, endless, the seedless itself, that (and so on), he said.
+EN (ours): (One) enters the thinking mind itself; whoever goes to rest in the thinking mind enters what is considered; whoever goes to rest in what is considered enters the knower of the field itself; whoever goes to rest in the knower of the field enters Bhasvati itself; whoever goes to rest in Bhasvati enters Naga itself; whoever goes to rest in Naga enters understanding itself; whoever goes to rest in understanding enters bliss itself; whoever goes to rest in bliss enters the fourth itself; whoever goes to rest in the fourth enters that which is deathless, fearless, without sorrow, endless, the seedless itself, that (and so on), he said.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed pp. 487 and 488, page image read twice independently on 2026-12-24 (leaves n516 and n517; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 210, page image read twice independently on 2026-12-24: agrees in words. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
@@ -704,7 +704,7 @@ Check: base: the 1921 Adyar print, printed p. 489, page image read twice indepen
 स्तितिक्षुः समाहितो भूत्वाऽऽत्मन्येवात्मानं पश्यति सर्वस्यात्मा  
 भवति य एवं वेद ॥ १६ ॥  
 
-EN (ours): This self is not won in this way, not even by a hundred teachings, nor by much learning, nor by leaning on the knowledge of the intellect, nor by a keen mind, nor by the Vedas, nor by sacrifices, nor by fierce disciplines, nor by the Sankhyas, nor by yogas, nor by the stages of life, nor do people find the self by other (means). By teaching, by praise, by rising up (from worldly life), the Brahmins who have listened and studied find it. Having become peaceful, self-restrained, withdrawn, patient and collected, one sees the self in the self alone; whoever knows this becomes the self of all.
+EN (ours): This self is not won in this way, not even by a hundred teachings, nor by much learning, nor by leaning on the knowledge of the intellect, nor by a keen mind, nor by the Vedas, nor by sacrifices, nor by fierce disciplines, nor by the Sankhyas, nor by yogas, nor by the stages of life, nor do people find the self by other (means). By teaching, by praise (that is, service of the teacher), by rising up (from worldly life), the Brahmins who have listened and studied find it. Having become peaceful, self-restrained, withdrawn, patient and collected, one sees the self in the self alone; whoever knows this becomes the self of all.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 490, page image read twice independently on 2026-12-24 (leaf n519; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 210, page image read twice independently on 2026-12-24: differs in words, reading ब्राह्मणा for ब्राह्मणाः.
@@ -757,7 +757,7 @@ Check: base: the 1921 Adyar print, printed p. 492, page image read twice indepen
 परे देव एकीभवतीति परस्तान्न सन्नासन्न सदसदित्येतन्निर्वा-  
 णानुशासनमिति वेदानुशासनमिति वेदानुशासनम् ॥ १ ॥  
 
-EN (ours): Then Raikva asked him: Blessed one, this solid mass of understanding, when it goes out, by what does it depart, and which place, indeed, does it leave behind? To him he said: In the middle of the heart is a red lump of flesh, in which is that small lotus, opened out in many ways like a night lily. In the middle of it is an ocean; in the middle of the ocean is a shining. In it are four channels: Rama, Arama, Iccha and Apunarbhava. Of these, Rama leads by good deeds to the good world, Arama by bad deeds to the bad; by Iccha it reaches whatever it remembers; by Apunarbhava it breaks through the sheath; having broken through the sheath, it breaks through the skull; having broken through the skull, it breaks through earth; having broken through earth, it breaks through water; having broken through water, it breaks through fire; having broken through fire, it breaks through air; having broken through air, it breaks through space; having broken through space, it breaks through the mind; having broken through the mind, it breaks through the source of the elements; having broken through the source of the elements, it breaks through the great; having broken through the great, it breaks through the unmanifest; having broken through the unmanifest, it breaks through the imperishable; having broken through the imperishable, it breaks through death. Death, indeed, becomes one in the highest god. Beyond that there is neither being, nor non being, nor being and non being (together). This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda.
+EN (ours): Then Raikva asked him: Blessed one, this solid mass of understanding, when it goes out, by what does it depart, and which place, indeed, does it leave behind? To him he said: In the middle of the heart is a red lump of flesh, in which is that small lotus, opened out in many ways like a night lily. In the middle of it is an ocean; in the middle of the ocean is a space. In it are four channels: Rama, Arama, Iccha and Apunarbhava. Of these, Rama leads by good deeds to the good world, Arama by bad deeds to the bad; by Iccha it reaches whatever it remembers; it breaks through the sheath of Apunarbhava; having broken through the sheath, it breaks through the skull; having broken through the skull, it breaks through earth; having broken through earth, it breaks through water; having broken through water, it breaks through fire; having broken through fire, it breaks through air; having broken through air, it breaks through space; having broken through space, it breaks through the mind; having broken through the mind, it breaks through the source of the elements; having broken through the source of the elements, it breaks through the great; having broken through the great, it breaks through the unmanifest; having broken through the unmanifest, it breaks through the imperishable; having broken through the imperishable, it breaks through death. Death, indeed, becomes one in the highest god. Beyond that there is neither being, nor non being, nor being and non being (together). This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 493, page image read twice independently on 2026-12-24 (leaf n522; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints अपुनर्भवा[व]या. Witness: the 1925 Nirnaya Sagar print, printed p. 211, page image read twice independently on 2026-12-24: differs in words: it reads भगवन्वोऽयं for भगवन् योऽयं; it reads कोशस्तस्मिन्नाड्यश्चतस्रो for काशस्तस्मिन्नाड्यश्चतस्रो; it lacks तत्र between भवन्ति and रमाऽरमेच्छाऽपुनर्भवेति; it reads अपुनर्भवया for अपुनर्भवाया; it reads भिनत्त्यापो for भिनत्त्यपो.
@@ -768,7 +768,7 @@ Check: base: the 1921 Adyar print, printed p. 493, page image read twice indepen
 पक्वमादित्ये पुनः पक्वं क्रव्यादि पुनः पक्वं जाठरेण क्लिन्नं पर्युषितं  
 पूतमन्नमयाचितमसंक्लृप्तमश्नीयान्न कंचन याचेत ॥ १ ॥  
 
-EN (ours): From Narayana, indeed, food has come, uncooked. In the world of Brahman, in the great fire of dissolution, it is cooked again; in Aditya it is cooked again; in the flesh-eating (fire) it is cooked again. Moistened by (the fire) of the belly, kept overnight, made pure: (such) food, not asked for and not arranged beforehand, one should eat, and one should beg from no one.
+EN (ours): From Narayana, indeed, food has come, uncooked in the world of Brahman at the great dissolution, cooked again in Aditya, cooked again in the flesh-eating (fire), cooked again by (the fire) of the belly. Food moist, kept overnight, made pure, not asked for and not arranged beforehand, one should eat, and one should beg from no one.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 495, page image read twice independently on 2026-12-24 (leaf n524; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 211, page image read twice independently on 2026-12-24: differs in words, reading अन्नमागतं पक्वं for अन्नमागतमपक्वं; जालकिलक्लिन्नं for जाठरेण क्लिन्नं.
@@ -785,7 +785,7 @@ Check: base: the 1921 Adyar print, printed p. 495, page image read twice indepen
 तिष्ठासेच्छिद्यमानोऽपि न कुप्येत न कम्पेत सत्येन तिष्ठासेत्  
 सत्योऽयमात्मा ॥ १ ॥  
 
-EN (ours): One should wish to abide by childlikeness, with a child's nature, unattached, blameless. By silence, by learning, by setting no limits, the aloneness that has been spoken of is found. Prajapati, who sums up, said: Having known the great place, one should live at the foot of a tree, poorly clothed, without companion, solitary, settled in absorption, desiring the self, with desires fulfilled, without desire, with desire worn out. Having known the forms of death in the elephant, the lion, the gadfly, the mosquito, the mongoose, the serpent, the rakshasa and the gandharva, one is afraid of nothing from any side. Like a tree one should wish to abide: even when cut, one should not be angered, should not tremble. Like a stone one should wish to abide: even when cut, one should not be angered, should not tremble. Like space one should wish to abide: even when cut, one should not be angered, should not tremble. By truth one should wish to abide; this self is true.
+EN (ours): One should wish to abide by childlikeness, with a child's nature, unattached, blameless. By silence, by learning, by claiming no office (of class or stage of life), the aloneness that has been spoken of is found. Prajapati, (knower) of the Vedas, said: Having known the great place, one should live at the foot of a tree, poorly clothed, without companion, solitary, settled in absorption, desiring the self, with desires fulfilled, without desire, with desire worn out. Having known the forms of death in the elephant, the lion, the gadfly, the mosquito, the mongoose, the serpent, the rakshasa and the gandharva, one is afraid of nothing from any side. Like a tree one should wish to abide: even when cut, one should not be angered, should not tremble. Like a stone one should wish to abide: even when cut, one should not be angered, should not tremble. Like space one should wish to abide: even when cut, one should not be angered, should not tremble. By truth one should wish to abide; this self is true.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 496, page image read twice independently on 2026-12-24 (leaf n525; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 211 and 212, page image read twice independently on 2026-12-24: differs in words, reading निरवधिकारतयोपलभ्येत for निरवधिकारतयोपलभ्यते; निगमनं for निगमनः; कम्पेतोत्पलमिव for कम्पेतोपलमिव.
@@ -831,7 +831,7 @@ Check: base: the 1921 Adyar print, printed p. 499, page image read twice indepen
 दहति मृत्युर्वै परे देव एकीभवतीति परस्तान्न सन्नासन्न सदसदित्ये-  
 तन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम् ॥ १ ॥  
 
-EN (ours): Then Raikva asked him: Blessed one, this solid mass of understanding, when it goes out, by what does it burn, and which place, indeed, does it burn? To him he said: This solid mass of understanding, when it goes out, burns the breath, the down-breath, the through-breath, the up-breath, the even breath, Vairambha, the chief (breath), Antaryama, Prabhanjana, Kumara, Shyena, Shveta, Krishna and Naga. It burns earth, water, fire, air and space. It burns waking, dream, deep sleep and the fourth, and the great world and the other world. It burns world and non-world. It burns right and wrong. Beyond this, it burns what is sunless, boundless, without light. It burns the great. It burns the unmanifest. It burns the imperishable. It burns death. Death, indeed, becomes one in the highest god. Beyond that there is neither being, nor non being, nor being and non being (together). This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda.
+EN (ours): Then Raikva asked him: Blessed one, this solid mass of understanding, when it goes out, by what does it burn, and which place, indeed, does it burn? To him he said: This solid mass of understanding, when it goes out, burns the breath, the down-breath, the through-breath, the up-breath, the even breath, Vairambha, the chief (breath), Antaryama, Prabhanjana, Kumara, Shyena, Shveta, Krishna and Naga. It burns earth, water, fire, air and space. It burns waking, dream, deep sleep and the fourth, and (this) great world and the other world. It burns world and non-world. It burns right and wrong. Beyond this, it burns what is sunless, boundless, without light. It burns the great. It burns the unmanifest. It burns the imperishable. It burns death. Death, indeed, becomes one in the highest god. Beyond that there is neither being, nor non being, nor being and non being (together). This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 499 and 500, page image read twice independently on 2026-12-24 (leaves n528 and n529; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 212, page image read twice independently on 2026-12-24: differs in words: it reads पृथिव्यापस्तेजोवाय्वाकाशं for पृथिव्यापस्तेजोवायुराकाशं; it lacks च between सुषुप्तं and तुरीयं; it reads महतां for महतीं.
@@ -846,7 +846,7 @@ Check: base: the 1921 Adyar print, printed pp. 499 and 500, page image read twic
 इत्यतेन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानु-  
 शासनम् ॥ १ ॥  
 
-EN (ours): Subala's Upanishad of Brahman, the seed, is not to be given to one who is not calmed, nor to one who is not a son, nor to one who is not a pupil, nor to one who has not stayed for the nights of a year, nor is it to be given to one whose family and conduct are not known, nor indeed to be taught. For the great self who has highest devotion to God, and as to God so to the teacher, these matters as told shine forth. This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda.
+EN (ours): This Upanishad of Brahman, which has Subala's (question) as its seed, is not to be given to one who is not calmed, nor to one who is not a son, nor to one who is not a pupil, nor to one who has not stayed for the nights of a year, nor is it to be given to one whose family and conduct are not known, nor indeed to be taught. For the great self who has highest devotion to God, and as to God so to the teacher, these matters as told shine forth. This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 500 and 501, page image read twice independently on 2026-12-24 (leaves n529 and n530; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 212, page image read twice independently on 2026-12-24: differs in words, reading महात्मन इत्येतन्निर्वाणानुशासनमिति for महात्मनः इत्यतेन्निर्वाणानुशासनमिति.

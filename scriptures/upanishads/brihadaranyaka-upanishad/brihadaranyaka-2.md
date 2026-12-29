@@ -267,7 +267,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 239, page image read 
 ब्राह्मणो वातिघ्नीमानन्दस्य गत्वा श-  
 यीतैवमेवैष एतच्छेते ॥ १९ ॥  
 
-EN (ours): Now when it is in deep sleep, when it knows nothing of anything, there are the channels named hita, seventy-two thousand (of them), which stretch out from the heart to the puritat. By them it creeps back and lies in the puritat. As a child, or a great king, or a great Brahmin would lie, having come to the height of bliss that destroys (all pain), just so this one lies then.
+EN (ours): Now when it is in deep sleep, when it knows nothing of anything, there are the channels named hita, seventy-two thousand (of them), which stretch out from the heart to the puritat. By them it creeps back and lies in the puritat. As a child, or a great king, or a great Brahmin would lie, having come to the (state) of bliss that utterly destroys (all pain), just so this one lies then.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 243, page image read twice independently on 2026-12-24 (leaf n262; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 85, page image read twice independently on 2026-12-24: differs in words, reading द्वासप्ततिसहस्राणि for द्वासप्ततिः सहस्राणि; शयीतैवमेष for शयीतैवमेवैष.
@@ -343,7 +343,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 276 and 277, page im
 र्ह वै नामैतद्यदत्रिरिति सर्वस्यात्ता भव-  
 ति सर्वमस्यान्नं भवति य एवं वेद ॥ ४ ॥  
 
-EN (ours): These two (ears) are Gotama and Bharadvaja: this one is Gotama, this one is Bharadvaja. These two (eyes) are Vishvamitra and Jamadagni: this one is Vishvamitra, this one is Jamadagni. These two (nostrils) are Vasishtha and Kashyapa: this one is Vasishtha, this one is Kashyapa. Speech is Atri, for by speech food is eaten; what is called Atri is indeed by name Atti (eating). Whoever knows this becomes the eater of all, and all becomes that person's food.
+EN (ours): These two (ears) are Gotama and Bharadvaja: this one is Gotama, this one is Bharadvaja. These two (eyes) are Vishvamitra and Jamadagni: this one is Vishvamitra, this one is Jamadagni. These two (nostrils) are Vasistha and Kashyapa: this one is Vasistha, this one is Kashyapa. Speech is Atri, for by speech food is eaten; what is called Atri is indeed by name Atti (eats). Whoever knows this becomes the eater of all, and all becomes that person's food.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 278, page image read twice independently on 2026-12-24 (leaf n297; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 86, page image read twice independently on 2026-12-24: differs in words, reading ह्यन्नमद्यतेऽत्ति ह for ह्यन्नमद्यतेऽत्तिर्ह.
@@ -592,7 +592,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 308, page image read 
 मध्वनां पादावेकायनमेवं सर्वेषां वेदा-  
 नां वागेकायनम् ॥ ११ ॥  
 
-EN (ours): As the sea is the one meeting place of all waters, so the skin is the one meeting place of all touches, so the two nostrils are the one meeting place of all smells, so the tongue is the one meeting place of all tastes, so sight is the one meeting place of all forms, so hearing is the one meeting place of all sounds, so the mind is the one meeting place of all intentions, so the heart is the one meeting place of all knowledge, so the two hands are the one meeting place of all deeds, so the organ of generation is the one meeting place of all bliss, so the organ of excretion is the one meeting place of all that is let go, so the two feet are the one meeting place of all roads, so speech is the one meeting place of all the Vedas.
+EN (ours): As the sea is the one meeting place of all waters, so the skin is the one meeting place of all touches, so the two nostrils are the one meeting place of all smells, so the tongue is the one meeting place of all tastes, so sight is the one meeting place of all forms, so hearing is the one meeting place of all sounds, so the mind is the one meeting place of all intentions, so the heart is the one meeting place of all kinds of knowledge, so the two hands are the one meeting place of all deeds, so the organ of generation is the one meeting place of all kinds of bliss, so the organ of excretion is the one meeting place of all that is let go, so the two feet are the one meeting place of all roads, so speech is the one meeting place of all the Vedas.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 310 and 311, page image read twice independently on 2026-12-24 (leaves n329 and n330; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सर्वासामपाꣳ, एकायनमेवꣳ, सर्वेषाꣳ, त्वगेकायनमेवꣳ, जिह्वैकायनमेवꣳ, चक्षुरेकायनमेवꣳ, शब्दानाꣳ, श्रोत्रमेकायनमेवꣳ, विद्यानाꣳ, हृदयमेकायनमेवꣳ, कर्मणाꣳ, हस्तावेकायनमेवꣳ, पायुरेकायनमेवꣳ, पादावेकायनमेवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 87, page image read twice independently on 2026-12-24: agrees in words.
@@ -607,7 +607,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 310 and 311, page im
 तान्येवानु विनश्यति न प्रेत्य संज्ञास्ती-  
 त्यरे ब्रवीमीति होवाच याज्ञवल्क्यः ॥ १२ ॥  
 
-EN (ours): As a lump of salt thrown into water would dissolve into the water itself, and there would be, as it were, no taking it out again, but from wherever one might take (the water), it is salt: just so, my dear, this great being, endless, without a far shore, is a solid mass of understanding alone. Having risen up from these elements, it perishes after them. After departing there is no awareness: this I say, my dear, said Yajnavalkya.
+EN (ours): As a lump of salt thrown into water would dissolve into the water itself, and there would be, as it were, no taking it out again, but from wherever one might take (the water), it is salt alone: just so, my dear, this great being, endless, without a far shore, is a solid mass of understanding alone. Having risen up from these elements, it perishes after them. After departing there is no awareness: this I say, my dear, said Yajnavalkya.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 313 and 314, page image read twice independently on 2026-12-24 (leaves n332 and n333; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 87, page image read twice independently on 2026-12-24: agrees in words.
@@ -889,7 +889,7 @@ Check: base: the 1910 Vani Vilas print, vol. 8, printed p. 341, page image read 
 नैनेन किंचनानावृतं नैनेन किंचनासंवृ-  
 तम् ॥ १८ ॥  
 
-EN (ours): This, indeed, is that honey which Dadhyach Atharvana told the two Ashvins. Seeing this, a seer said: It made towns with two feet, it made towns with four feet. Having first become a bird, it entered the towns as the person. This person is indeed the one who lies in the town, in all the towns. There is nothing that is not covered by it, nothing that is not enclosed by it.
+EN (ours): This, indeed, is that honey which Dadhyach Atharvana told the two Ashvins. Seeing this, a seer said: It made two-footed towns, it made four-footed towns. Having become a bird first, it entered the towns as the person. This person is indeed the one who lies in the town, in all the towns. Nothing whatever is left uncovered by it, nothing whatever is left unenclosed by it.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, vol. 8, printed pp. 342 and 343, page image read twice independently on 2026-12-24 (leaves n361 and n362; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 89, page image read twice independently on 2026-12-24: agrees in words.

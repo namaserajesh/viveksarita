@@ -117,9 +117,10 @@ Notes on single lines:
 - **9:** The six waves (षडूर्मि) are usually counted as hunger, thirst, grief, delusion, old age and death, and the
   six states (षड्भाव) as being born, existing, growing, changing, declining and perishing; the text gives only the
   numbers. कल्प in अशेषकल्पाधार is read as "imagining", beside निर्विकल्प, "without distinctions"; it can also mean an
-  age of the world. भाव in the list of faults is given as "(worldly) feeling", the bracketed word being ours. आमलक is
-  the Indian gooseberry, the usual picture of what is plain to see. कृतार्थता is "having reached the goal". सत् is
-  "being", चित् "consciousness", आनन्द "bliss". "(all)" is supplied.
+  age of the world. भाव in the list of faults is given as "the (six) states", because the commentary explains it as
+  षड्भावः, the six states named earlier in the passage. आमलक is the Indian gooseberry, the usual picture of what is
+  plain to see. कृतार्थता is "having reached the goal". सत् is "being", चित् "consciousness", आनन्द "bliss". "(all)"
+  is supplied. The commentary takes the support of every imagining as the support of all.
 
 Places the translator marked as uncertain, all read again at the stage 5 review:
 
@@ -130,8 +131,8 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
   kinds of people were born from such creatures. The line keeps the first, literal sense. The witness's संभवा, which is
   संभवाः before महर्षयो, supports the second: great seers born in many kinds among creatures of other births.
 - 9: अशेषकल्पाधारम्: कल्प is taken as "imagining" beside निर्विकल्प; "age of the world" is also possible.
-- 9: भाव in भावमात्सर्यतृष्णा...रहितः is unusual in a list of faults; given as "(worldly) feeling", the limiting word
-  supplied by us.
+- 9: भाव in भावमात्सर्यतृष्णा...रहितः is unusual in a list of faults; given as "the (six) states" with the commentary
+  (षड्भावः). "Feeling" is the other sense of the word.
 
 ## Corrections log
 
@@ -149,6 +150,10 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
   were looked at again for मृग्यः in 5: both have it, and it is now recorded as a slip kept. Notes changed: 2, 4 and the
   uncertain note on 5, with the Verification paragraph and the last sentence but one of the introduction. Caution lead
   reworded: 2.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 5 (the spelling Vasistha only), 7 (action that has begun to bear fruit) and 9 (the six
+  states). Notes changed at 9. No Sanskrit letter and no status changed.
 
 ## Not yet done
 

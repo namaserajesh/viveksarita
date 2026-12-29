@@ -67,7 +67,7 @@ Check: base: the 1921 Adyar print, printed p. 183, page image read twice indepen
 प्रकृतिरिति च ब्रह्मणः सकाशान्नानाविचित्रजगन्निर्माण-  
 सामर्थ्या बुद्धिरूपा ब्रह्मशक्तिरेव प्रकृतिः ॥ ६ ॥  
 
-EN (ours): As for primal nature: primal nature is just the power of Brahman, in the form of intellect, able to make, from Brahman, the varied world of many kinds.
+EN (ours): As for primal nature: primal nature is just the power of Brahman, in the form of intellect, able, through the presence of Brahman, to make the varied world of many kinds.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 183, page image read twice independently on 2026-12-23 (leaf n216; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: differs in words, reading सकाशान्नानाविचित्रजगन्निर्माणसामार्थ्यबुद्धिरूपा for सकाशान्नानाविचित्रजगन्निर्माणसामर्थ्या बुद्धिरूपा.
@@ -277,7 +277,7 @@ Check: base: the 1921 Adyar print, printed p. 187, page image read twice indepen
 केवलमोक्षापेक्षासंकल्पो  
 बन्धः ॥ २७ ॥  
 
-EN (ours): Bondage is the notion of looking for liberation alone.
+EN (ours): Bondage is the mere notion of looking for liberation.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
@@ -345,7 +345,7 @@ Check: base: the 1921 Adyar print, printed p. 188, page image read twice indepen
 निरशनजपाग्निहोत्रादिष्वन्तरात्मानं संतापयति चात्युग्ररागद्वेष-  
 विहिंसादम्भाद्यपेक्षितं तप आसुरम् ॥ ३४ ॥  
 
-EN (ours): As for the demonic: the discipline that, out of desire for the lordly power of Brahma, Vishnu, Ishana, Indra and the others, scorches the inner self in fasting, muttered prayer, fire offering and the like, and that depends on very fierce passion, hatred, cruelty, show and the rest, is demonic.
+EN (ours): As for the demonic: the discipline that, out of desire for the lordly power of Brahma, Vishnu, Ishana, Indra and the others, scorches the inner self in fasting, muttered prayer, fire offering and the like, and that depends on very fierce passion, hatred, harm, show and the rest, is demonic.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 188, page image read twice independently on 2026-12-23 (leaf n221; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.

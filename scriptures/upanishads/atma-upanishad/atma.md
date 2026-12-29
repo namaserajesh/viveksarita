@@ -7,7 +7,7 @@ The 35 passages of the Atma Upanishad, from the 1921 Adyar print (see README.md)
 अथाङ्गिरास्त्रिविधः पुरुषोऽजायतात्माऽन्तरात्मा परमात्मा  
 चेति ॥ १ ॥  
 
-EN (ours): Now Angiras (said): The person was born threefold: the self, the inner self and the highest self.
+EN (ours): Now Angiras (the highest self) was born as the threefold person: the self, the inner self and the highest self.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 90, page image read twice independently on 2026-12-23 (leaf n123; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 451 and 452, page image read twice independently on 2026-12-23: agrees in words.
@@ -18,7 +18,7 @@ Check: base: the 1921 Adyar print, printed p. 90, page image read twice independ
 कट्यूरुकपोलश्रोत्रभ्रूललाटबाहुपार्श्वशिरोऽक्षीणि भवन्ति जायते म्रियत  
 इत्येष आत्मा ॥ २ ॥  
 
-EN (ours): Outer skin, inner skin, flesh, hair, thumbs, fingers, backbone, nails, ankles, belly, navel, generative organ, hips, thighs, cheeks, ears, brows, forehead, arms, sides, head and eyes: these there are; it is born and it dies: this is the self.
+EN (ours): (Outer) skin, (inner) skin, flesh, hair, thumbs, fingers, backbone, nails, ankles, belly, navel, generative organ, hips, thighs, cheeks, ears, brows, forehead, arms, sides, head and eyes: these there are; it is born and it dies: this is the self.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 90, page image read twice independently on 2026-12-23 (leaf n123; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 451 and 452, page image read twice independently on 2026-12-23: agrees in words.
@@ -48,7 +48,7 @@ Check: base: the 1921 Adyar print, printed p. 91, page image read twice independ
 सोऽचिन्त्योऽनिर्वर्ण्यश्च पुनात्यशुद्धान्यपूतानि निष्क्रियस्तस्य संसारो  
 नास्ति ॥ ४ ॥  
 
-EN (ours): Next, what is called the highest self: it is to be meditated on as the imperishable; and by one who reflects on the self through breath control, withdrawal, concentration, meditation, absorption, yoga and inference, it is reached by such imaginings as the speck of a banyan (seed), or a grain of millet, or the hundred-thousandth part of the tip of a hair; it is not grasped; it is not born, does not die, does not dry up, is not made wet, is not burned, does not shake, is not split, does not sweat; it is without qualities, the witness, pure, a self without parts, alone, subtle, without "mine", without stain, without change, free of sound, touch, form, taste and smell, without distinctions, without expectation, pervading everything; it is beyond thought and beyond description; it purifies what is impure and unpurified; it is without action; the round of birth and death is not its own.
+EN (ours): Next, what is called the highest self: it is to be meditated on as the imperishable; and by one who reflects on the self through breath control, withdrawal, concentration, meditation, absorption, yoga and inference, it is reached by such imaginings as the speck of a banyan (seed), or a grain of millet, or the hundred-thousandth part of the tip of a hair; it is not grasped; it is not born, does not die, does not dry up, is not made wet, is not burned, does not shake, is not split, does not sweat; it is without qualities, the witness, pure, a self without parts, alone, subtle, without "mine", without stain, without change, free of sound, touch, form, taste and smell, without distinctions, without expectation, pervading everything; it is beyond thought and beyond description; it purifies what is impure and unpurified; it is without action; for it there is no round of birth and death.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 91 and 92, page image read twice independently on 2026-12-23 (leaves n124 and n125; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 451 and 452, page image read twice independently on 2026-12-23: differs in words, reading वालाग्रशतसहस्रविकल्पनाभिः for वालाग्रशतसहस्रविकल्पनादिभिः; च्छिद्यते for स्विद्यते.

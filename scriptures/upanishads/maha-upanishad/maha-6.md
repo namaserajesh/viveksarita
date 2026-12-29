@@ -667,7 +667,7 @@ Check: base: the 1921 Adyar print, printed p. 339, page image read twice indepen
 अन्तः संत्यक्तसर्वाशो वीतरागो विवासनः ।  
 बहिः सर्वसमाचारो लोके विहर विज्वरः ॥ ६७ ॥  
 
-EN (ours): Inside, with every hope given up entirely, with passion gone, without latent impression; outside, with all (due) conduct: move through the world free of fever.
+EN (ours): Inside, with every hope given up entirely, with passion gone, without latent impression; outside, with all customary conduct: move through the world free of fever.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 340, page image read twice independently on 2026-12-24 (leaf n373; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 391, page image read twice independently on 2026-12-24: agrees in words.
@@ -697,7 +697,7 @@ Check: base: the 1921 Adyar print, printed p. 340, page image read twice indepen
 उदारः पेशलाचारः सर्वाचारानुवृत्तिमान् ।  
 अन्तः सङ्गपरित्यागी बहिः संसारवानिव ॥ ७० ॥  
 
-EN (ours): Noble, kindly in conduct, keeping to all (good) conduct, inside giving up attachment, outside as if belonging to the round of birth and death,
+EN (ours): Noble, kindly in conduct, keeping to all the conduct (of those before), inside giving up attachment, outside as if belonging to the round of birth and death,
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 340, page image read twice independently on 2026-12-24 (leaf n373; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints स[पू]र्वाचारानुवृत्तिमान्. Witness: the 1925 Nirnaya Sagar print, printed p. 391, page image read twice independently on 2026-12-24: differs in words, reading बहिःसंभारवानिव for बहिः संसारवानिव.
@@ -835,7 +835,7 @@ Check: base: the 1921 Adyar print, printed p. 341, page image read twice indepen
 आसप्तमान् पुरुषयुगान् पुनाति । इत्याह भगवान् हिरण्यगर्भः ।  
 जाप्येनामृतत्वं च गच्छतीति महोपनिषत् ॥ ८३ ॥  
 
-EN (ours): Whatever Brahmin studies this Maha Upanishad daily: one not learned in the Veda becomes learned in the Veda. One not initiated becomes initiated. That person becomes purified by fire. That person becomes purified by air. That person becomes purified by the sun. That person becomes purified by Soma. That person becomes purified by truth. That person becomes purified by all. That person becomes known by all the gods. That person becomes one who has bathed in all the sacred fords. That person becomes one whom all the gods hold in thought. That person becomes one who has sacrificed with all the rites. The fruits of murmuring the Gayatri sixty thousand times are (won). The fruits of murmuring the histories, the Puranas and the Rudra (hymns) a hundred thousand times are (won). The syllable Om has been murmured ten thousand times. That person purifies the row (of those who eat together) as far as the eye reaches. That person purifies the generations of people as far as the seventh. So said the blessed Hiranyagarbha. And by murmuring (it) one goes to the deathless. This is the Maha Upanishad.
+EN (ours): Whatever Brahmin studies this Maha Upanishad daily: one not learned in the Veda becomes learned in the Veda. One not initiated becomes initiated. That person becomes purified by fire. That person becomes purified by air. That person becomes purified by the sun. That person becomes purified by Soma. That person becomes purified by truth. That person becomes purified by all. That person becomes known by all the gods. That person becomes one who has bathed in all the sacred fords. That person becomes one whom all the gods hold in thought. That person becomes one who has sacrificed with all the rites. The fruits of murmuring the Gayatri sixty thousand times are (won). The fruits of murmuring the histories, the Puranas and the Rudra (hymns) hundreds of thousands of times are (won). The syllable Om has been murmured ten thousand times. That person purifies the row (of those who eat together) as far as the eye reaches. That person purifies the generations of people as far as the seventh. So said the blessed Hiranyagarbha. And by murmuring (it) one goes to the deathless. This is the Maha Upanishad.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 343, page image read twice independently on 2026-12-24 (leaf n376; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 391 and 392, page image read twice independently on 2026-12-24: differs in words: it adds इति before य; it reads वायुपूतो for वायुपूतो भवति स सूर्यपूतो; it lacks रुद्राणां between इतिहासपुराणानां and शतसहस्राणि; it reads जप्येनामृतत्वं for जाप्येनामृतत्वं; it reads गच्छतीत्युपनिषत् for गच्छतीति महोपनिषत्.

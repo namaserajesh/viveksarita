@@ -47,7 +47,7 @@ Check: base: Varma 1916, printed p. 30, page image read twice independently on 2
 युजे वां ब्रह्म पूर्व्यं नमोभिर्विश्लोकायन्ति पथ्येव सूराः ।  
 शृण्वन्ति विश्वे अमृतस्य पुत्रा आ ये धामानि दिव्यानि तस्थुः ॥५॥  
 
-EN (ours): I yoke your ancient prayer with praises; let the verses go forth as the sun's path goes. Let all the sons of the immortal listen, who have reached the heavenly abodes.
+EN (ours): With homage I yoke for you two the ancient Brahman; the verses go forth like the wise on (their) path. All the sons of the immortal hear, those who have reached the heavenly abodes.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 31, page image read twice independently on 2026-12-14 (spacing only (A आये joined, B आ ये split; B and witness stored)). Witness: Nirnaya printed p. 122: agrees, including आ ये split.
@@ -67,7 +67,7 @@ Check: base: Varma 1916, printed p. 32, page image read twice independently on 2
 सवित्रा प्रसवेन जुषेत ब्रह्म पूर्व्यम् । तत्र योनिं कृणवसे  
 नहि ते पूर्वमक्षिपत् ॥७॥  
 
-EN (ours): By Savitar's urging, let one serve the ancient Brahman; make your dwelling there, and your former deeds will not strike you.
+EN (ours): By Savitar's urging, let one serve the ancient Brahman; make your home there, for your former (deeds) do not strike you.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 33, page image read twice independently on 2026-12-14 (letters, scan cropped (A कृणवं, B कृणव[से] supplied from Varma note on printed p. 34, which glosses कृणवसे; stored कृणवसे, से supplied; witness कृणवते recorded)). Marks supplied: से in कृणवसे (scan cropped at line end; Varma note, printed p. 34, glosses कृणवसे). Witness: Nirnaya printed p. 122: reads कृणवते for stored कृणवसे; otherwise agrees.

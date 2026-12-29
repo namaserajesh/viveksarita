@@ -32,6 +32,8 @@ EN (ours): Not by action, not by offspring, (not) by wealth: by giving up, some 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 47, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** sets offspring and wealth aside and praises giving up: said to someone who is childless, has lost a child or is short of money, it makes light of what they lack or have lost, and it is never a reason to leave a family. Readable, never guidance.
+
 ## 4
 
 वेदान्तविज्ञानसुनिश्चितार्थाः संन्यासयोगाद्यतयः शुद्धसत्त्वाः ।  
@@ -42,6 +44,8 @@ EN (ours): The ascetics who have firmly settled the meaning through understandin
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 47, page image read once on 2026-12-23: differs in words, reading परामृतात् for परामृताः.
 
+**Do not use in groups:** release "at the time of the final end", promised to ascetics who have renounced: said to someone dying or bereaved it reads as a promise about what follows death, and one that leaves out everyone who is no ascetic. Readable, never guidance.
+
 ## 5
 
 विविक्तदेशे च सुखासनस्थः शुचिः समग्रीवशिरःशरीरः ।  
@@ -51,6 +55,8 @@ EN (ours): And in a lonely place, seated at ease, clean, with neck, head and bod
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 49, page image read once on 2026-12-23: differs in words, reading अत्याश्रमस्थः for अन्त्याश्रमस्थः.
+
+**Do not use in groups:** private counsel only: aimed at someone old, ill or cut off from others, "the last stage of life" and "a lonely place" can sound like words about their own state, though they describe a renouncer's seat for meditation.
 
 ## 6
 
@@ -93,6 +99,8 @@ EN (ours): He himself is all, what has been and what is to be, the everlasting. 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 50, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** "one passes beyond death; there is no other path": said to someone dying or bereaved it reads as a promise of escape from death, and said to someone on another path it puts their faith down. Readable, never guidance.
+
 ## 10
 
 सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि ।  
@@ -108,7 +116,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice
 आत्मानमरणिं कृत्वा प्रणवं चोत्तरारणिम् ।  
 ज्ञाननिर्मथनाभ्यासात्पापं दहति पण्डितः ॥ ११ ॥  
 
-EN (ours): Making the self the (lower) fire stick and the syllable Om the upper fire stick, the wise person burns up evil by steady practice of the churning of knowledge.
+EN (ours): Making the self the (lower) fire stick and the syllable Om the upper fire stick, the wise person burns up evil by practice of the churning of knowledge.
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 51, page image read once on 2026-12-23: agrees in words.
@@ -123,6 +131,8 @@ EN (ours): That very one, its self wholly deluded by maya, takes on a body and d
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 52, page image read once on 2026-12-23: agrees in words (it joins स्त्र्यन्नपानादि where the base has स्त्रियन्नपानादि).
 
+**Do not use in groups:** lists women beside food and drink as things to be enjoyed. Readable, never guidance.
+
 ## 13
 
 स्वप्ने स जीवः सुखदुःखभोक्ता स्वमायया कल्पितजीवलोके ।  
@@ -133,16 +143,20 @@ EN (ours): In dream that living being is the enjoyer of happiness and pain, in a
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 52, page image read once on 2026-12-23: differs in words, reading तु for स; कल्पितविश्वलोके for कल्पितजीवलोके.
 
+**Do not use in groups:** pain met in a world the dreamer has made up, and happiness when all dissolves in deep sleep: said to someone in pain or grief it can sound as if they made up their suffering, and to someone who longs not to wake it can sound like an invitation. Readable, never guidance.
+
 ## 14
 
 पुनश्च जन्मान्तरकर्मयोगात्स एव जीवः स्वपति प्रबुद्धः ।  
 पुरत्रये क्रीडति यश्च जीवस्ततः सुजातं सकलं विचित्रम् ॥  
 आधारमानन्दमखण्डबोधं यस्मिँल्लयं याति पुरत्रयं च ॥ १४ ॥  
 
-EN (ours): And again, through its tie to the actions of another birth, that same living being sleeps (and then is) awake. The living being that plays in the three cities: from that, everything varied was well born. (It is) the support, bliss, unbroken awareness, in which the three cities too go to dissolution.
+EN (ours): And again, through its tie to the actions of another birth, that same living being sleeps (and dreams, or is) awake. The living being that plays in the three cities: from that, everything varied was well born. (It is) the support, bliss, unbroken awareness, in which the three cities too go to dissolution.
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 52, page image read once on 2026-12-23: differs in words, reading स्वपिति for स्वपति; जीवस्ततस्तु जातं for जीवस्ततः सुजातं.
+
+**Do not use in groups:** ties a person's state to "the actions of another birth": said to someone ill, disabled or bereaved it can be heard as blame for their suffering. Readable, never guidance.
 
 ## 15
 
@@ -164,6 +178,8 @@ EN (ours): The supreme Brahman, the self of all, the great dwelling of the unive
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 53, page image read once on 2026-12-23: differs in words, reading तत्त्वमेव for स त्वमेव.
 
+**Do not use in groups:** "that is you indeed" is said of the one self in all: to someone in mania or psychosis, or who believes they are God, it can sound like proof. Readable, never guidance.
+
 ## 17
 
 जाग्रत्स्वप्नसुषुप्त्यादिप्रपञ्चं यत्प्रकाशते ।  
@@ -173,6 +189,8 @@ EN (ours): Knowing: I am that Brahman which lights up the display of waking, dre
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 53, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** "I am" is said here of the one self, not of any one person: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
 
 ## 18
 
@@ -184,6 +202,8 @@ EN (ours): Whatever in the three abodes is the enjoyed, the enjoyer and the enjo
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 54, page image read once on 2026-12-23: differs in words, reading यद्भोज्यं for यद्भोग्यं.
 
+**Do not use in groups:** private counsel only: aimed at someone in mania or psychosis, or who believes they are God, "I am different from these" and "always Shiva" can feed the delusion, though they are said of the one self.
+
 ## 19
 
 मय्येव सकलं जातं मयि सर्वं प्रतिष्ठितम् ।  
@@ -193,6 +213,8 @@ EN (ours): In me alone everything was born, in me all is founded, in me all goes
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 54, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** "I am" is said here of the one self, not of any one person: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
 
 ## 20
 
@@ -204,6 +226,8 @@ EN (ours): I myself am smaller than the small; likewise I am great; I am the var
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 55, page image read once on 2026-12-23: differs in words, reading विश्वमिदं for विश्वमहं.
 
+**Do not use in groups:** "I am" is said here of the one self, not of any one person: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 21
 
 अपाणिपादोऽहमचिन्त्यशक्तिः पश्याम्यचक्षुः स शृणोम्यकर्णः ।  
@@ -214,6 +238,8 @@ EN (ours): I am without hands or feet, of power beyond thought. I see without ey
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 55, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** "without hands or feet", "I see without eyes" and "I hear without ears" are said of the one self: to someone who is blind or deaf or has lost a limb they can make light of the loss, and to someone who believes they are God they can feed the delusion. Readable, never guidance.
+
 ## 22
 
 वेदैरनेकैरहमेव वेद्यो वेदान्तकृद्वेदविदेव चाहम् ।  
@@ -223,6 +249,8 @@ EN (ours): Through the many Vedas I alone am to be known; I am the maker of the 
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 55, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** "no merit or evil", "no destruction, no birth" and "I alone am to be known" are said of the one self: they never excuse a wrong done to someone, to a person facing death or grief they deny the loss, and to someone who believes they are God they can feed the delusion. Readable, never guidance.
 
 ## 23
 
@@ -245,3 +273,5 @@ EN (ours): (and) reaches the witness of all, free of being and non-being, the pu
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed pp. 56 and 57, page image read once on 2026-12-23: has a shorter list in another order (सोऽग्निपूतो भवति स्वर्णस्तेयात् पूतो भवति सुरापानात् पूतो भवति ब्रह्महत्यात् पूतो भवति कृत्याकृत्यात् पूतो भवति, with no वायुपूतो and no आत्मपूतो), reads भवत्यत्याश्रमी for भवत्वित्याश्रमी, and reads फलमश्नुते for पदमश्नुते both times.
+
+**Do not use in groups:** says that studying a hymn purifies one of drinking, of killing a Brahmin and of theft: to someone who struggles with drink, or who did or suffered such a wrong, it can sound as if a recitation wipes the act away, and singling out the killing of a Brahmin ranks lives by caste. "The place of aloneness" means release, and said to someone lonely it wounds. Readable, never guidance.

@@ -7,7 +7,7 @@ Verses 5.1 to 5.14 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shast
 द्वे अक्षरे ब्रह्मपरे त्वनन्ते विद्याविद्ये निहिते यत्र गूढे ।  
 क्षरं त्वविद्या ह्यमृतं तु विद्या विद्याविद्ये ईशते यस्तु सोऽन्यः॥ १ ॥  
 
-EN (ours): In the imperishable, highest Brahman, endless, knowledge and ignorance lie hidden; ignorance is what perishes, knowledge is immortal; he who rules over knowledge and ignorance is other than both.
+EN (ours): In the imperishable, highest Brahman, endless, two lie hidden, knowledge and ignorance; ignorance is what perishes, knowledge is immortal; he who rules over knowledge and ignorance is other than both.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 81, page image read twice independently on 2026-12-14 (marks (B and witness गूढे । with danda, A omits it; page image confirms danda, B stored)). Witness: Nirnaya printed p. 125: agrees in words.
@@ -18,7 +18,7 @@ Check: base: Varma 1916, printed p. 81, page image read twice independently on 2
 सर्वाः । ऋषिं प्रसूतं कपिलं यस्तमग्रे ज्ञानैर्बिभर्ति जायमानं च  
 पश्येत् ॥ २ ॥  
 
-EN (ours): He who alone rules over every source, all forms and all sources, who at the beginning upheld the seer Kapila, born of old, with knowledge, and saw him being born.
+EN (ours): He who alone rules over every source, all forms and all sources, who nourishes with (every kind of) knowledge the seer Kapila, born at the beginning, and saw him being born.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 82, page image read twice independently on 2026-12-14 (letters (B and witness ज्ञानैर्बिभर्ति, A ज्ञानैर्विभर्ति; B stored)). Witness: Nirnaya printed p. 125: agrees in words.
@@ -108,7 +108,7 @@ Check: base: Varma 1916, printed p. 89, page image read twice independently on 2
 संकल्पनस्पर्शनदृष्टिमोहैर्ग्रासाम्बुवृष्ट्यात्मविवृद्धिजन्म । कर्मा-  
 नुगान्यनुक्रमेण देही स्थानेषु रूपाण्यभिसंप्रपद्यते ॥ ११ ॥  
 
-EN (ours): By resolve, touch, sight and delusion, and by the growth of self through food and drink, the embodied one in turn takes forms in due order, following its deeds, in place after place.
+EN (ours): By resolve, touch, sight and delusion, and by showers of food and water, come the growth and birth of the self; in due order the embodied one takes forms that follow its deeds, in place after place.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 90, page image read twice independently on 2026-12-14 (letters (A ग्रासाम्बुवृष्ट्या चात्मविवृद्धिजन्म, B ग्रासाम्बुवृष्ट्यात्मविवृद्धजन्म; witness supports no च and विवृद्धिजन्म; stored so)). Witness: Nirnaya printed p. 125: reads ग्रासांबुवृष्ट्यात्मविवृद्धिजन्म (anusvara spelling) and अभिसंपद्यते for base अभिसंप्रपद्यते; agrees that no च stands before आत्मविवृद्धि-.
@@ -138,7 +138,7 @@ Check: base: Varma 1916, printed p. 93, page image read twice independently on 2
 भावग्राह्यमनीडाख्यं भावाभावकरं शिवम् । कलासर्गकरं देवं  
 ये विदुस्ते जहुस्तनुम् ॥ १४ ॥  
 
-EN (ours): Those who know Shiva, grasped by the heart, called the bodiless, maker of being and non-being, God who makes the parts and the creation, have cast off the body.
+EN (ours): Those who know Shiva, grasped by the heart, called the one without a nest (a body), maker of being and non-being, God who makes the parts and the creation, have cast off the body.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 93, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: agrees in words.

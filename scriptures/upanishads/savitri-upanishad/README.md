@@ -105,7 +105,7 @@ Terms fixed for this text: सवितृ; सावित्री is "Savitar
 भर्गस्; धीमहि; प्रचोदयात् is "worthy of choice; splendor; let us meditate; may urge forward"; ऋषि; बीज; विनियोग; षडङ्ग
 is "seer; seed; use; six limbs"; चतुर्विधपुरुषार्थ is "the fourfold aims of a person"; प्रणव is "Om"; अघ is "evil";
 इत्युपनिषत् is "This is the Upanishad". The library's shared choices hold for आत्मन् "self". Words in parentheses are
-supplied.
+supplied. "The commentary" in the notes is that of Upanishad Brahmayogin, printed below the text in the base print.
 
 **Words shared with other stored texts.** The three feet of the Savitri verse in 10 to 12, and its words inside the
 mantra of 14, are those of the Gayatri verse in the Surya Upanishad, 2; the English words are the same in both texts.
@@ -117,13 +117,13 @@ Notes on single lines:
 - **1:** सविता, masculine, is the sun as the one who impels: "Savitar". सावित्री, feminine, is the verse addressed to
   him and the goddess of that verse: "Savitri". योनिः is singular beside "these two": together they are one womb, or
   source. Two manuscripts have the dual, "two wombs". मिथुन is a pair of male and female. The same frame returns in 1
-  to 9.
+  to 9. The commentary explains the frame as each of the two being the cause and the effect of the other.
 - **4:** छन्दांसि, "the meters", are the verse forms of the Veda; the word can also stand for the Vedic verses
   themselves.
 - **6:** आदित्य is "the sun" here and in 11; in the Surya Upanishad, where it is a god's name beside Surya, it is kept
   as "Aditya".
 - **7:** नक्षत्र is "star"; the word also names the star groups through which the moon passes.
-- **8:** Here alone वा, "or", also stands in the first half.
+- **8:** Here alone वा, "or", stands in both halves; English says it once.
 - **9:** पुरुष is "man" here because he is set against स्त्री, "woman".
 - **10:** "Her" is Savitri, the verse of three feet (पाद) that 10 to 12 take one by one. भूः is the first of the three
   calls and is kept as a sound. The bracket [ष] after एव suggests एष, as in 12: "This is her first foot". The quoted
@@ -131,7 +131,8 @@ Notes on single lines:
 - **11:** भुवः, the second call, is kept as a sound. The bracket [ष] again suggests एष: "This is her second foot".
   धीमहि is "let us meditate", as in the Surya Upanishad.
 - **12:** स्वः, the third call, is kept as a sound. "Who" is Savitar. The second sentence follows without a link in
-  the Sanskrit. प्रजनयतः is "bring forth offspring".
+  the Sanskrit. प्रजनयतः is "bring forth offspring". The commentary joins it to the verse: Savitar and Savitri, as man
+  and woman, bring forth the world.
 - **13:** पुनर्मृत्यु is "repeated death", dying again after this life.
 - **14:** Bala ("strength") and Atibala ("beyond strength") are two mantras, addressed as goddesses. Words of the
   Savitri verse are set inside the mantra, so it does not run as plain sentences: नर्जाते (read as नः जाते) and
@@ -165,6 +166,9 @@ Places marked as uncertain:
   Sanskrit. English lines changed: 13, 15. Notes changed: 15. Caution leads added: none. Statuses changed: none; the
   counts stay 8 and 7. The terms list and the sentences on words shared with other stored texts were brought up to
   date. No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 8 ("or" stands once). Notes were added. No Sanskrit letter and no status changed.
 
 ## Not yet done
 

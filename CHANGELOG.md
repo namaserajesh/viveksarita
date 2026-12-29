@@ -4,7 +4,23 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+- Kaivalya and Skanda Upanishads released (Rajesh Namase, 2026-12-27): approved introductions and base print, how to
+  use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
+
 ### Fixed
+- A last reading of the lines changed on 2026-12-27, by readers who had not worked on them (2026-12-29; unreleased texts
+  only): sixteen English lines in ten Upanishads and the Mandukya Karika are clearer, and seven READMEs now explain the
+  present line. The Subala note on 12.1 gives the commentary's four cookings from the page. No Sanskrit and no status
+  changed.
+- Eight English lines of three released Upanishads (approved by Rajesh Namase, 2026-12-27; GitHub issue #229, batch 11):
+  Isha 8, Kena 1.2, Katha 1.1.17, 1.1.26, 1.2.13, 1.2.18, 1.3.1 and 2.1.6 now follow the printed commentaries,
+  1.1.17 in spelling only. Caution lines are added on Isha 3, 9, 12 and 17 and on Kena 1.5, 1.6, 1.8 and 1.9. No Sanskrit and no
+  status changed.
+- Nearly every unreleased Upanishad (GitHub issue #229, batches 2 to 10 and 12 to 15): an outside reader wrote out a
+  meaning of every passage from the Sanskrit and reported where ours differs, and each point was checked against the
+  Sanskrit and the printed commentary. About three in ten held in whole or in part. The English lines, notes and
+  caution leads that changed are listed in each text's Corrections log. No Sanskrit letter and no status changed.
 - Small corrections to unreleased Upanishads, 2026-12-27; no Sanskrit changes. The English of Shvetashvatara 3.20 gives
   "free of desire" to the self that is seen, as the grammar has it, and no longer to the one who sees. A Check line of
   the Brihadaranyaka names the leaf between two others. Seven British spellings became US spellings in the Chandogya,
@@ -59,6 +75,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   all 215 verses stay witness-checked.
 
 ### Changed
+- Chandogya Upanishad, adhyayas 5 to 8 (unreleased): the English compared with Max Muller's 1879 translation, as adhyayas
+  1 to 4 were. 23 lines reworded where they stood close to it, and four passages changed in sense to follow the commentary
+  in the base print (5.24.4, 6.7.3, 6.7.5, 6.13.2). One question, shared with Brihadaranyaka 6.1.8 to 6.1.12, changed there too.
+- Chandogya Upanishad, adhyayas 5 to 8 (unreleased; GitHub issue #229, batch 2): an outside reader's 51 points were
+  checked one by one against the Sanskrit and the commentary in the base print. 12 held in whole or in part: 14 English
+  lines and their notes changed, two of them in sense (5.11.7, 7.22.1). No Sanskrit letter and no status changed.
 - Chandogya Upanishad, adhyayas 1 to 4 (unreleased; GitHub issue #229, batch 1): an outside reader's 90 points were
   checked one by one against the Sanskrit and the commentary in the base print. 38 held in whole or in part: 56 English
   lines, their notes and two sentences of the draft introduction changed. No Sanskrit letter and no status changed. The

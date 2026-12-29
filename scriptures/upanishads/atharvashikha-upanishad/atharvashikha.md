@@ -140,7 +140,7 @@ Check: base: the 1925 Adyar print, printed p. 15, page image read twice independ
 सर्वेभ्योऽन्तःस्थानेभ्यो ध्येयेभ्यः प्रदीपवत् प्रकाशयतीति  
 प्रकाशः ॥ ४ ॥  
 
-EN (ours): Like a lamp, it gives light to all the places within, which are to be meditated on: so it is light.
+EN (ours): Like a lamp, (standing apart) from all the places within, which are to be meditated on, it gives light (to them): so it is light.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 15, page image read twice independently on 2026-12-24 (leaf n32; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 158, page image read twice independently on 2026-12-24: agrees in words.
@@ -197,7 +197,7 @@ Check: base: the 1925 Adyar print, printed p. 17, page image read twice independ
 ज्ञानानां यत् फलमोंकारो वेद पर ईशो वा शिव एको ध्येयः  
 शिवंकरः सर्वमन्यत् परित्यज्य ॥ ४ ॥  
 
-EN (ours): All this, Brahma, Vishnu, Rudra and Indra, they are brought forth, and all the senses together with the elements. The one who meditates is not the cause of causes; but the cause is the one to be meditated on, endowed with all lordship, the Lord of all, Shambhu. Having held (him), the constant one, still in the middle of space for one moment more, one gains whole the fruit that comes of even a hundred and seventy-four rites, and the way of the syllable Om. (One who) knows the syllable Om (gains) the fruit that all meditations, yogas and knowledges have. The highest Lord, Shiva alone, is to be meditated on, the maker of what is gracious, all else being given up.
+EN (ours): All this, Brahma, Vishnu, Rudra and Indra, they are brought forth, and all the senses together with the elements. The one who meditates is not the cause of causes; but the cause is the one to be meditated on, endowed with all lordship, the Lord of all, Shambhu. Having held (him), the constant one, still in the middle of space for one moment (or) longer, one gains whole the fruit that comes of even a hundred and seventy-four rites, and the way of the syllable Om (becomes known). (One who) knows the syllable Om (gains) the fruit that all meditations, yogas and knowledges have. The highest Lord, Shiva alone, is to be meditated on, the maker of what is gracious, all else being given up.
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 18, page image read twice independently on 2026-12-24 (leaf n35; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 158 and 159, page image read twice independently on 2026-12-24: differs in words, reading कृत्स्नमोंकारगतिं च for कृत्स्नमोंकारगतिश्च.

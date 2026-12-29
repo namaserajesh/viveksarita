@@ -353,7 +353,7 @@ Check: base: the 1925 Adyar print, printed p. 103, page image read twice indepen
 आचम्य वसनं धौतं ततश्चैतत् प्रधारयेत् ।  
 पुनराचम्य कर्म स्वं कर्तुमर्हसि सत्तम ॥ ३५ ॥  
 
-EN (ours): (and) having sipped water, one should then put on this washed garment. Having sipped water again, you may do your own work, best of the good.
+EN (ours): (and) having sipped water, one should then put on this washed garment. Having sipped water again, you should do your own work, best of the good.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 103, page image read twice independently on 2026-12-24 (leaf n120; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 178, page image read twice independently on 2026-12-24: agrees in words.
@@ -376,7 +376,7 @@ Check: base: the 1925 Adyar print, printed p. 103, page image read twice indepen
 विधिना कल्पितमुपोपकल्पम् । शिवालयस्थमकल्पं शतकल्पं  
 च ॥ ३७ ॥  
 
-EN (ours): What comes from the Agnihotra, born of the Viraja fire, is anukalpa. Dry dung gathered in the forest and prepared by the rule told in the Kalpa would be upakalpa. Dry cow dung (found) in the wilds, made into powder, gathered up, made into balls with cow urine and prepared by the rule told in the Kalpa is upopakalpa. What is in a temple of Shiva is akalpa, and a hundred kalpas.
+EN (ours): What comes from the Agnihotra, born of the viraja fire, is anukalpa. Dry dung gathered in the forest and prepared by the rule told in the Kalpa would be upakalpa. Dry cow dung (found) in the wilds, made into powder, gathered up, made into balls with cow urine and prepared by the rule told in the Kalpa is upopakalpa. What is in a temple of Shiva is akalpa, and (worth) a hundred kalpas.
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 103, page image read twice independently on 2026-12-24 (leaf n120; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 178 and 179, page image read twice independently on 2026-12-24: differs in words, reading यथाकल्पं संस्कृतमुपोपकल्पम् for कल्पोक्तविधिना कल्पितमुपोपकल्पम्.

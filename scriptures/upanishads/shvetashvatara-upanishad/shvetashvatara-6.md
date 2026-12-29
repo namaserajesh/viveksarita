@@ -27,7 +27,7 @@ Check: base: Varma 1916, printed p. 96, page image read twice independently on 2
 तत्कर्म कृत्वा विनिवर्त्य भूयस्तत्त्वस्य तत्त्वेन समेत्य योगम् ।  
 एकेन द्वाभ्यां त्रिभिरष्टभिर्वा कालेन चैवात्मगुणैश्च सूक्ष्मैः ॥ ३ ॥  
 
-EN (ours): Having done that work and turned back from it again, he joins principle with principle in union, with one, two, three or eight, with time and with the fine qualities of self.
+EN (ours): Having done that work and turned back from it again, he joins principle with principle in union, by one, by two, by three or by eight, and by time and the fine qualities of self.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 97, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words.
@@ -38,7 +38,7 @@ Check: base: Varma 1916, printed p. 97, page image read twice independently on 2
 जयेद्यः । तेषामभावे कृतकर्मनाशः कर्मक्षये याति स तत्त्व-  
 तोऽन्यः ॥ ४ ॥  
 
-EN (ours): He who sets going works joined with qualities and all states of being: when they are gone, done work is destroyed, and when work is worn out, he goes on, other than the principle.
+EN (ours): He who, having begun works joined with qualities, assigns all states of being (to their source): when they are gone, done work is destroyed, and when work is worn out, he goes on, other than the principle.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 99, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words.
@@ -48,7 +48,7 @@ Check: base: Varma 1916, printed p. 99, page image read twice independently on 2
 आदिः स संयोगनिमित्तहेतुः परस्त्रिकालादकलोऽपि दृष्टः ।  
 तं विश्वरूपं भवभूतमीड्यं देवं स्वचित्तस्थमुपास्य पूर्वम् ॥ ५ ॥  
 
-EN (ours): He is the beginning, the cause that brings about union, beyond the three times, seen also without parts; worship first the God in your own mind, of the form of the world, to be praised, who has come into being and dwells in your own heart.
+EN (ours): He is the beginning, the cause that brings about union, beyond the three times, seen also without parts: (one goes on) having first worshiped him, the God worthy of praise, of every form, who has come into being, seated in one's own mind.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 100, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words.
@@ -100,7 +100,7 @@ Check: base: Varma 1916, printed p. 104, page image read twice independently on 
 यस्तन्तुनाभ इव तन्तुभिः प्रधानजैः स्वभावतः । देव एकः  
 स्वमावृणोत् स नो दधातु ब्रह्माव्ययम् ॥ १० ॥  
 
-EN (ours): May the one God, who by his own nature covers himself with threads born of primal nature, like a spider with its threads, grant us entry into Brahman.
+EN (ours): May the one God, who by his own nature covers himself with threads born of primal nature, like a spider with its threads, grant us the imperishable Brahman.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 105, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: reads तूर्णनाभ for base तन्तुनाभ and स्वमावृणोति for base स्वमावृणोत्; otherwise agrees in words.
@@ -120,7 +120,7 @@ Check: base: Varma 1916, printed p. 106, page image read twice independently on 
 एको वशी निष्क्रियाणां बहूनामेकं बीजं बहुधा यः करोति।  
 तमात्मस्थं येऽनुपश्यन्ति धीरास्तेषां सुखं शाश्वतं नेतरेषाम्॥ १२ ॥  
 
-EN (ours): The one master over the many who do not act, who makes the one seed manifold: the wise who see him dwelling in the self have lasting happiness, not others.
+EN (ours): The one master over the many who do not act, who makes one seed many: the wise who see him standing within themselves have lasting happiness, and no one else.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 108, page image read twice independently on 2026-12-14 (letters (A file garbled at बीजं, B and witness agree; B stored)). Witness: Nirnaya printed p. 126: agrees in words.
@@ -192,7 +192,7 @@ Check: base: Varma 1916, printed p. 115, page image read twice independently on 
 निष्कलं निष्क्रियं शान्तं निरवद्यं निरञ्जनम् । अमृतस्य  
 परं सेतुं दग्धेन्धनमिवानलम् ॥ १९ ॥  
 
-EN (ours): Without parts, without action, calm, blameless, stainless, the highest bridge to immortality, like a fire whose fuel is burnt.
+EN (ours): Without parts, without action, calm, blameless, stainless, the highest bridge to what is immortal, like a fire that has burnt up its fuel.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 115, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: reads निष्क्रियँ with candrabindu for base निष्क्रियं; otherwise agrees in words.
@@ -222,7 +222,7 @@ Check: base: Varma 1916, printed p. 117, page image read twice independently on 
 वेदान्ते परमं गुह्यं पुराकल्पे प्रचोदितम् । नाप्रशान्ताय  
 दातव्यं नापुत्रायाशिष्याय वा पुनः ॥ २२ ॥  
 
-EN (ours): The highest secret in the Vedanta, taught in an earlier age, is not to be given to one whose mind is not calmed, nor to one who is not a son or a pupil.
+EN (ours): The highest secret in the Vedanta, taught in an earlier age, must not be given to one whose mind is not calmed, and never to anyone who is neither son nor pupil.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 118, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 127: agrees in words.

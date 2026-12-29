@@ -201,7 +201,8 @@ Notes on single lines:
   (planetary) periods". यम is the god of death. The commentary explains it as we do, of the sight of the ten-faced
   bead.
 - **39:** सौभाग्य is "good fortune", also happiness in marriage.
-- **40:** तत्परः is "one devoted to it". महाविष्णु is "the great Vishnu".
+- **40:** तत्परः is "one devoted to it". बिभर्ति is "bears", and in 12 and 20 the same verb is "wear", so the line can
+  also be read "one devoted to it wears it, the form of the twelve Adityas". महाविष्णु is "the great Vishnu".
 - **41:** सिद्धि is "accomplishment". कामदेव is the god of desire.
 - **42:** आप्नुयात् has no named subject: the wearer.
 - **43:** शिग्रु is the drumstick tree, श्लेष्मातक a tree with sticky fruit, विड्वराह the pig that eats filth. The
@@ -229,11 +230,13 @@ Places marked as uncertain:
 - 7 and 8: the large numbers of 7b have no noun; joined to "merit" in 8, as the fruit of murmuring.
 - 10: वृक्षा जाताः taken as "were born as trees".
 - 16: सर्वगात्रेण सौम्येन सामान्यानि taken of the beads, not of the wearer.
+- 19: मालामुपवीतम् taken as one thing, a garland worn as the sacred thread; it could be two.
 - 24: व्योमव्याप्यभिचोदरे is hard; it is taken as naming the Vyomavyapin mantra, "(with the mantra) Pervading space".
 - 25: what three, five and seven count is unclear, and the syntax is loose; translated in the order of the words.
-- 33: taken to go on with the six-faced bead, though no bead is named.
+- 33: taken to go on with the six-faced bead, though no bead is named; "purity" may also govern the whole compound.
 - 34: सप्तमात्राधिदैवतम् read as the seven Mothers; the letters as printed give "seven measures".
 - 36: सत्यवादिनः taken as the wearer who speaks the truth; it could describe the gods.
+- 40: द्वादशादित्यरूपम् taken as what the devoted wearer bears; it could describe the bead that is worn.
 - 44: पूर्णेषु दिवसेषु, "on full days", is not explained.
 - 49: राक्षोघ्नं मृत्युतारकम् has no noun near it; "(this)" is supplied.
 
@@ -249,6 +252,10 @@ Places marked as uncertain:
 - **2026-12-27, fresh review.** A reviewer who had not worked on the text read every passage, the statuses and the
   commentary printed with the base text. English changed in 1, 2, 21, 26, 27, 46 and 49; 3 and 45 became
   print-checked, the differences recorded there being of spelling only.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  reported 23 points. A fresh reader checked each against the Sanskrit and the commentary printed with the base text.
+  English changed in 8, 9, 25 and 38, in wording only; 19 and 40 joined the list of uncertain places, and caution
+  leads were added for 7, 8 and 41. No Sanskrit letter and no status changed.
 
 ## Not yet done
 
@@ -256,6 +263,8 @@ Places marked as uncertain:
   for whoever writes that list:
   - **6:** Never quote as leave to do harm, or to someone who has been wronged: it says that wearing a bead takes away
     sin.
+  - **7 and 8:** Never quote to sell beads, or to press anyone in need to buy or wear them: they promise great merit
+    for wearing a bead and murmuring on it.
   - **10:** Never quote to tell anyone which beads their birth or caste allows them, or that it ranks them: it sorts
     beads and people by the four classes in the terms of its time.
   - **11:** Never quote to tie skin color or worth to caste: it sorts beads by the four classes in the terms of its
@@ -267,6 +276,8 @@ Places marked as uncertain:
   - **32:** Never quote to someone who is ill, or in place of medical care: it promises health from wearing a bead.
   - **34:** Never quote to someone who is ill, or in place of medical care: it promises health from wearing a bead.
   - **38:** Never quote to someone who is dying, bereaved or afraid of death: it names the god of death.
+  - **41:** Never quote to someone longing for a cure, a child, a partner or money: "gives what is desired" is
+    praise of a bead and would raise false hope.
   - **42:** Never quote to someone who is ill, or in place of medical care: it says that a bead takes away every
     disease.
   - **43:** Never quote to shame people for what they eat, or to set one community's food above another's: it is a

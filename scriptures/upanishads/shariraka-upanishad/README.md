@@ -98,13 +98,14 @@ No translation was opened while writing, and the lines have not yet been compare
 that comparison is listed under Not yet done.
 
 Terms fixed for this text: महाभूत is "great element"; तेजस्, अग्नि is "fire"; आपः is "water"; वायु, अनिल is "air";
-ज्ञानेन्द्रिय, बुद्धीन्द्रिय is "organ of knowledge"; कर्मेन्द्रिय is "organ of action"; विषय is "object"; घ्राण is
-"the nose"; त्वच् is "the skin"; बुद्धि, धी is "intellect"; अहंकार is "ego"; चित्त is "thought"; अन्तःकरण is "inner
-instrument"; संकल्प is "intention"; अभिमान is "self-regard"; मैथुन is "sexual union"; मोह is "delusion"; आस्तिकत्व is
-"belief"; धर्म is "dharma"; तुरीय is "the fourth"; जीवात्मन् is "the living self"; लिङ्ग is "linga"; प्रकृति is
-"nature"; विकार is "modification"; तत्त्व is "principle"; अव्यक्त is "the unmanifest"; प्रधान is "the primal ground".
-The library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman", प्राण "breath", पुरुष "person". Words in
-parentheses are supplied.
+ज्ञानेन्द्रिय, बुद्धीन्द्रिय is "organ of knowledge"; कर्मेन्द्रिय is "organ of action"; विषय is "object"; श्रोत्र is
+"the ear"; चक्षुस् is "the eye"; घ्राण is "the nose"; त्वच् is "the skin"; बुद्धि, धी is "intellect"; अहंकार is "ego";
+चित्त is "thought"; अन्तःकरण is "inner instrument"; संकल्प is "intention"; अभिमान is "self-regard"; मैथुन is "sexual
+union"; मोह is "delusion"; आस्तिकत्व is "belief"; धर्म is "dharma"; तुरीय is "the fourth"; जीवात्मन् is "the living
+self"; लिङ्ग is "linga"; प्रकृति is "nature"; विकार is "modification"; तत्त्व is "principle"; अव्यक्त is "the
+unmanifest"; प्रधान is "the primal ground". The library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman",
+प्राण "breath", पुरुष "person". Words in parentheses are supplied. "The commentary" in the notes is that of Upanishad
+Brahmayogin, printed below the text in the base print.
 
 **Words shared with other stored texts.** The second sentence of 1, from यत् कठिनं सा पृथिवी on, stands almost word
 for word in the Garbha Upanishad, 2, and is translated the same way. The list of the organs of action in 3
@@ -116,7 +117,8 @@ Notes on single lines:
 - **1:** The second sentence is almost word for word the same as in the Garbha Upanishad, 2, and is translated the
   same way. तेजस् is "fire" here, as अग्नि is in passage 2; both name the same element.
 - **2:** The first list runs from space to earth, while the last phrase names the elements from earth onward; the line
-  keeps both as they stand. घ्राण is "the nose", to keep it apart from गन्ध, "smell".
+  keeps both as they stand. घ्राण is "the nose", to keep it apart from गन्ध, "smell". All five are named as organs of
+  the body: the ear, the skin, the eye, the tongue and the nose.
 - **3:** विसर्ग is "discharge" and आनन्द "joy", the work of the last two organs.
 - **4:** अहंकार is "ego" and चित्त "thought". संकल्प and विकल्प, "intention and wavering", go together as the work of
   the mind, so that four activities match the four parts. अवधारणा is "retention", holding a thing firmly; it can also
@@ -127,24 +129,31 @@ Notes on single lines:
 - **6:** गुण is "quality" here for what the senses find in each element, and again from passage 7 for sattva, rajas
   and tamas; the Sanskrit uses the one word for both.
 - **7:** सत्त्व is clarity and goodness, रजस् drive and passion, तमस् darkness and dullness. The Sanskrit has the
-  adjectives (सात्त्विक, राजस, तामस), which are "sattvic", "rajasic" and "tamasic" in the passages that follow.
+  adjectives (सात्त्विक, राजस, तामस), which are "sattvic", "rajasic" and "tamasic" here and in the passages that
+  follow.
 - **8:** The sentence runs on into passage 9, from which the words in parentheses come. ब्रह्मचर्य is "chastity", the
   student's life of chastity. अपरिग्रह is "not hoarding", taking no possessions.
 - **9:** "All these" takes in the list of passage 8. आस्तिकत्व is "belief", the conviction that there is something
   beyond what is seen; "faith" is kept for श्रद्धा. अहिंसता is "doing no harm", nearly the same as अहिंसा,
-  "harmlessness", in 8; the Sanskrit lists both.
+  "harmlessness", in 8; the Sanskrit lists both. The commentary explains the first as not harming living beings and
+  the second as not harming the self, which is harmed when the body is taken for the self; "(to the self)" comes from
+  there.
 - **10:** भोक्ता is "enjoyer", the one who experiences pleasure and pain alike. अभिमानवान्, "full of self-regard", has
   the same word as "self-regard" in passage 4.
 - **11:** राग is "passion", attachment and longing.
-- **12:** The adjectives are masculine, so "(one)" is supplied. The text does not say above or below what.
+- **12:** The adjectives are masculine, so "(one)" is supplied. The text does not say above or below what. The
+  commentary takes it of the worlds to which the three qualities lead, and quotes Bhagavad Gita 14.18, where those in
+  sattva go upward.
 - **13:** धर्म is kept as "dharma": right conduct, duty and rite. तिमिरान्धम् is neuter and may be knowledge blinded
   by darkness, or blind darkness itself; the line leaves it open.
 - **14:** तुरीय is "the fourth". The fourteen are the five organs of knowledge, the five of action and the four inner
   ones. करण is "instrument", as in अन्तःकरण, "inner instrument"; चित्त is "thought", as in passage 4. केवल is "bare"
   and एव "alone".
-- **15:** The first compound is hard. उन्मीलित and निमीलित, "opened" and "closed", are words for the eyes; the text
-  does not say what is opened and closed, and the line leaves it so. जीव is "living being" and जीवात्मन् "the living
-  self". क्षेत्र, "the field", is the body.
+- **15:** The first compound is hard. उन्मीलित and निमीलित, "opened" and "closed", are words for the eyes; "(sight)"
+  comes from the commentary, which explains the opened sight as ignorance, looking at what is other than the self, and
+  the closed sight as knowledge. The living being and the supreme self both stand between the two, and of those two
+  (मध्ये) the living self is the knower of the field, since it takes the body as itself and as its own. जीव is "living
+  being" and जीवात्मन् "the living self". क्षेत्र, "the field", is the body.
 - **16:** बुद्धीन्द्रिय is "organs of knowledge", the same five as ज्ञानेन्द्रिय in passage 2. धी is "intellect", as
   बुद्धि is elsewhere, and makes the count seventeen. लिङ्ग is literally "mark" or "sign", here a name for the subtle
   body.
@@ -166,9 +175,8 @@ Places marked as uncertain:
 - 5: स्थूलाक्ष्युन्मेषनिमेष is taken as the opening and closing of the gross eyes; स्थूल could be a separate item in
   the list.
 - 13: तिमिरान्धम् has no noun; taken as what is blinded by darkness.
-- 15: the compound उन्मीलितनिमीलितमध्यस्थजीवपरमात्मनोः is obscure; taken as the living being that stands in the middle
-  of the opened and the closed, and the supreme self. The living being and the living self then both appear in the one
-  sentence, and the text does not explain how they differ.
+- 15: the compound उन्मीलितनिमीलितमध्यस्थजीवपरमात्मनोः is obscure; taken with the commentary, so that both the living
+  being and the supreme self stand in the middle. The living being and the living self are then the same.
 - 17: the verse says sixteen modifications, while 18 and 19 name fifteen; translated as it stands.
 - 19: प्रकृतानि outside the bracket is translated (spoken of); the print's bracket suggests प्राकृतानि (born of
   nature).
@@ -188,6 +196,10 @@ Places marked as uncertain:
   Status changed: 20 is now print-checked, because the word the Check line called missing (इत्युपनिषत्) does stand in
   the 1925 print, beside its closing chant; the counts are 14 and 6. The terms list and the sentences on words shared
   with other stored texts were brought up to date. No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. The sense changed in 9 (doing no harm to the self) and 15 (the living being and the supreme self both
+  stand in the middle). English changed as well in 2, 7 and 18. No Sanskrit letter and no status changed.
 
 ## Not yet done
 

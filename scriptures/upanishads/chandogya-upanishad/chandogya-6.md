@@ -423,7 +423,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 369, page image read twice
 स्यात्तयैतर्हि वेदान्नानुभवस्यशानाथ मे  
 विज्ञास्यसीति ॥ ३ ॥  
 
-EN (ours): (The father) said to him: If a single ember the size of a firefly were left over, my dear, from a great (fire) that had been built up, one could not burn much with it, even beyond that (size). So, my dear, of your sixteen parts one part would be left over, and with that you do not now grasp the Vedas. Eat. Then you will understand from me.
+EN (ours): (The father) said to him: If a single ember the size of a firefly were left over, my dear, from a great (fire) that had been built up, with it one could not burn even (a little) more than that (size). So, my dear, of your sixteen parts one part would be left over, and with that you do not now grasp the Vedas. Eat. Then you will understand from me.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -447,7 +447,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 370, page image read twice
 तं तृणैरुपसमाधाय प्राज्वलयेत्तेन ततो  
 ऽपि बहु दहेत् ॥ ५ ॥  
 
-EN (ours): (The father) said to him: If one took that single ember the size of a firefly, my dear, left over from a great (fire) that had been built up, and built it up with grass and made it blaze, one could burn much with it, even beyond that (size).
+EN (ours): (The father) said to him: If one took that single ember the size of a firefly, my dear, left over from a great (fire) that had been built up, and built it up with grass and made it blaze, with it one could burn much more even than that (size).
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -608,7 +608,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 386, page image read twice
 शो वा मशको वा यद्यद्भवन्ति तदा-  
 भवन्ति ॥ ३ ॥  
 
-EN (ours): Whatever they are here, tiger or lion or wolf or boar or worm or moth or gnat or mosquito, that they become.
+EN (ours): Whatever they are here, tiger or lion or wolf or boar or worm or moth or gnat or mosquito, that they become (again).
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -648,7 +648,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 389, page image read twice
 वा वराहो वा कीटो वा पतङ्गो वा दंशो  
 वा मशको वा यद्यद्भवन्ति तदाभवन्ति ॥ २ ॥  
 
-EN (ours): in the same way, my dear, all these creatures, having come from being, do not know: We come from being. Whatever they are here, tiger or lion or wolf or boar or worm or moth or gnat or mosquito, that they become.
+EN (ours): in the same way, my dear, all these creatures, having come from being, do not know: We come from being. Whatever they are here, tiger or lion or wolf or boar or worm or moth or gnat or mosquito, that they become (again).
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -772,7 +772,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 396, page image read twice
 तं होवाचात्र वाव किल सत्सोम्य न  
 निभालयसेऽत्रैव किलेति ॥ २ ॥  
 
-EN (ours): since it was dissolved. (The father said:) Come, sip from the edge of it. How is it? (The son:) Salt. (The father:) Sip from the middle. How is it? (The son:) Salt. (The father:) Sip from the (other) edge. How is it? (The son:) Salt. (The father:) Throw it away, and then come to me. He did so, (and said:) It is there always. (The father) said to him: Being is indeed here, my dear, and you do not perceive it; it is indeed right here.
+EN (ours): since it was dissolved. (The father said:) Come, sip from the edge of it (at the top). How is it? (The son:) Salt. (The father:) Sip from the middle. How is it? (The son:) Salt. (The father:) Sip from the (other) edge (at the bottom). How is it? (The son:) Salt. (The father:) Throw it away, and then come to me. He did so, (and said:) It is there always. (The father) said to him: Being is indeed here, my dear, and you do not perceive it; it is indeed right here.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  

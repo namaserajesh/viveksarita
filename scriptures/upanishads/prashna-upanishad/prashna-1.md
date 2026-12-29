@@ -121,7 +121,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 243, page image read twice in
 तत्परायणमेतस्मान्न पुनरावर्तन्त इत्येष  
 निरोधः । तदेष श्लोकः ॥ १० ॥  
 
-EN (ours): But those who seek the self by the northern path, with discipline, chastity, faith and knowledge, win the sun; this is the home of the breaths, the deathless, the fearless, the highest goal, and from it they do not return, for this is the end. On this there is a verse.
+EN (ours): But those who seek the self by the northern path, with discipline, chastity, faith and knowledge, win the sun; this is the dwelling of the breaths, the deathless, the fearless, the highest goal, and from it they do not return, for this is the end. On this there is a verse.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 244-245, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 243-244), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 262-263), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 175-176: agrees in words, निरोधस्तदेष joined. Basu PDF 169: agrees in words, अभिजयन्त एतद्वै and निरोधस्तदेष joined by sandhi, with no dandas there.
@@ -133,7 +133,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 244-245, page image read twic
 अथेमे अन्य उ परे विचक्षणं  
 सप्तचक्रे षडर आहुरर्पितमिति ॥ ११ ॥  
 
-EN (ours): Some call it the father with five feet and twelve shapes, full of rain in the upper half of heaven; others say the far-seeing one is set in (a chariot of) seven wheels and six spokes.
+EN (ours): They speak of the father with five feet and twelve shapes, full of water, in the upper half of heaven; but these others say that the far-seeing one is set in (a chariot of) seven wheels and six spokes.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 245-246, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 244-245), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 263-264), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 176-177: agrees in words, पुरीषिणं spelling. Basu PDF 170: agrees, setting उपरे as one word, which its gloss divides उ, परे.
@@ -144,7 +144,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 245-246, page image read twic
 रयिः शुक्लः प्राणस्तस्मादेत ऋषयः शुक्ल  
 इष्टं कुर्वन्तीतर इतरस्मिन् ॥ १२ ॥  
 
-EN (ours): The month is Prajapati; its dark half is matter and its bright half is breath, so some seers make their offering in the bright half and others in the other half.
+EN (ours): The month is Prajapati; its dark half is matter and its bright half is breath, so these seers make their offering in the bright half, and the rest in the other.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 246, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 245), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 264), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: एत ऋषयः, the regular sandhi, for एते ऋषयः, which had been taken from the witnesses. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 178-179: reads इष्टिं for इष्टं; otherwise agrees in words, printing एते ऋषयः without the sandhi. Basu PDF 171: reads इष्टिं for इष्टं in the mantra, इष्टं in its gloss; otherwise agrees in words, printing एते ऋषयः without the sandhi.
@@ -188,7 +188,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 248, page image read twice in
 तेषामसौ विरजो ब्रह्मलोको न येषु  
 जिह्ममनृतं न माया चेति ॥ १६ ॥  
 
-EN (ours): Theirs is that stainless world of Brahma, theirs in whom there is nothing crooked, nothing false and no deceit.
+EN (ours): That stainless world of Brahma belongs to those in whom there is no crookedness, no untruth and no deceit.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 249, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 248), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 267), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 181-182: agrees. Basu PDF 173: prints तेषामसो for तेषामसौ, a likely misprint (its gloss has असौ); otherwise agrees.

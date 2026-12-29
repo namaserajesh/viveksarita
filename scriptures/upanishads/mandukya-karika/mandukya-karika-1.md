@@ -97,7 +97,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 103, reread 2026-12-22 from t
 निवृत्तेः सर्वदुःखानामीशानः प्रभुरव्ययः ।  
 अद्वैतः सर्वभावानां देवस्तुर्यो विभुः स्मृतः ॥ १० ॥  
 
-EN (ours): Ruler over the ending of all sorrows, the imperishable Lord, nondual among all things, the god Turya is remembered as all-pervading.
+EN (ours): Ruler over the ending of all sorrows, the imperishable Lord, the nondual (reality) of all things, the god Turya is remembered as all-pervading.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 108, reread 2026-12-22 from the second scan of the same edition (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`); two passes by one reader agreed (see README). Witness: Roer's 1850 print, read once; the main variants are listed in the README.
@@ -107,7 +107,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 108, reread 2026-12-22 from t
 कार्यकारणबद्धौ ताविष्येते विश्वतैजसौ ।  
 प्राज्ञः कारणबद्धस्तु द्वौ तौ तुर्ये न सिध्यतः ॥  
 
-EN (ours): Vishva and Taijasa are held to be bound by effect and cause, and Prajna bound by cause; neither of the two is established in Turya.
+EN (ours): Vishva and Taijasa are held to be bound by effect and cause, and Prajna bound by cause; neither of the two (effect and cause) is established in Turya.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 108, reread 2026-12-22 from the second scan of the same edition (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`); two passes by one reader agreed (see README). Witness: Roer's 1850 print, read once; the main variants are listed in the README.

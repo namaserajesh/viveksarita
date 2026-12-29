@@ -15,7 +15,7 @@ Check: base: the 1911 Panini Office print, printed p. 22 (PDF p. 38), its mantra
 श्रोत्रस्य श्रोत्रं मनसो मनो यद्वाचो ह वाचं स उ प्राणस्य  
 प्राणश्चक्षुषश्चक्षुरतिमुच्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥ २ ॥  
 
-EN (ours): It is the ear of the ear, the mind of the mind, the speech of speech, the breath of breath and the eye of the eye; letting these go, the wise leave this world and become immortal.
+EN (ours): It is the ear of the ear, the mind of the mind, the speech of speech, the breath of breath and the eye of the eye; letting go (of the senses as the self), the wise leave this world and become immortal.
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 22 (PDF p. 38), its mantra 2, page image read twice independently on 2026-11-22 with matching results; the print writes वाचꣳ (written ं) and shows a break in the type inside श्रोत्रं, which both readers read as no mark. Witness: the 1910 Vani Vilas print, printed p. 38 (PDF p. 58), page image read once: agrees, breaking its lines at य-/द्वाचो and after प्राणः.
@@ -39,6 +39,8 @@ EN (ours): What speech cannot voice, but by which speech is voiced: know that al
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 24 (PDF p. 40), its mantra 4, page image read twice independently on 2026-11-22 with matching results; the print ends the first line with ॥, kept. Witness: the 1910 Vani Vilas print, printed p. 45 (PDF p. 65), page image read once: agrees, ending the first line with ।.
 
+**Do not use in groups:** the second line, "not this that people worship here", is never pointed at anyone's worship; quote the first line alone. Readable, never guidance.
+
 ## 1.6
 यन्मनसा न मनुते येनाहुर्मनो मतम् ॥  
 तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ६ ॥  
@@ -47,6 +49,8 @@ EN (ours): What the mind cannot think, but by which, they say, the mind is thoug
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 25 (PDF p. 41), its mantra 5, page image read twice independently on 2026-11-22 with matching results. Witness: the 1910 Vani Vilas print, printed p. 47 (PDF p. 67), page image read once: agrees.
+
+**Do not use in groups:** the second line, "not this that people worship here", is never pointed at anyone's worship; quote the first line alone. Readable, never guidance.
 
 ## 1.7
 यच्चक्षुषा न पश्यति येन चक्षूंषि पश्यति ॥  
@@ -67,6 +71,8 @@ EN (ours): What the ear cannot hear, but by which this ear is heard: know that a
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 25 (PDF p. 41), its mantra 7, page image read twice independently on 2026-11-22 with matching results; the same break in the type inside श्रोत्र as in 1.2. Witness: the 1910 Vani Vilas print, printed p. 48 (PDF p. 68), page image read once: agrees, writing श्रोत्रमिदꣳ before श्रुतम्.
 
+**Do not use in groups:** the second line, "not this that people worship here", is never pointed at anyone's worship; quote the first line alone. Readable, never guidance.
+
 ## 1.9
 यत्प्राणेन न प्राणिति येन प्राणः प्रणीयते ॥  
 तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ९ ॥  
@@ -75,3 +81,5 @@ EN (ours): What does not breathe by the breath, but by which the breath is led: 
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 26 (PDF p. 42), its mantra 8, page image read twice independently on 2026-11-22 with matching results; the print closes the khanda with इति प्रथमः खण्डः ॥ १ ॥, not stored. Witness: the 1910 Vani Vilas print, printed p. 49 (PDF p. 69), page image read once: agrees.
+
+**Do not use in groups:** the second line, "not this that people worship here", is never pointed at anyone's worship; quote the first line alone. Readable, never guidance.

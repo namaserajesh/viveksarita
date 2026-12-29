@@ -108,13 +108,13 @@ No translation was opened while writing, and the lines have not yet been compare
 that comparison is listed under Not yet done.
 
 Terms fixed for this text: प्रणव is "pranava"; नमः is "homage"; संसार is "the round of birth and death"; अच्युत is
-"unfailing"; बोध, अवबोध is "awareness"; चित्, चेतन, संविद् is "consciousness"; अद्वय, अद्वैत is "nondual, nonduality";
-जगत् is "the universe"; प्रपञ्च is "the manifold world"; सन्मात्र, सत्त्वमात्र is "sheer being"; मूर्ति / रूप is
-"embodiment / form"; भूमन् is "vastness (2.8)"; अहंता / अहंकार is "I-ness / the sense of I"; साक्षिन् is "witness";
-जड, जाड्य / जडत्व is "inert, inertness / dullness (2.24)"; स्थूल, लिङ्ग, कारण (देह) is "gross, subtle, causal (body)";
-वाञ्छा / आशा / काम is "craving / longing / desire"; धर्म is "trait (2.20, 2.24)"; अज्ञान, अविद्या is "ignorance". The
-library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman", प्राण "breath", पुरुष "person". Words in
-parentheses are supplied.
+"unfailing"; बोध, अवबोध is "awareness"; प्रज्ञा, प्रज्ञान is "knowing"; चित्, चेतन, संविद् is "consciousness"; अद्वय,
+अद्वैत is "nondual, nonduality"; जगत् is "the universe"; प्रपञ्च is "the manifold world"; सन्मात्र, सत्त्वमात्र is
+"sheer being"; मूर्ति / रूप is "embodiment / form"; भूमन् is "vastness (2.8)"; अहंता / अहंकार is "I-ness / the sense
+of I"; साक्षिन् is "witness"; जड, जाड्य / जडत्व is "inert, inertness / dullness (2.24)"; स्थूल, लिङ्ग, कारण (देह) is
+"gross, subtle, causal (body)"; वाञ्छा / आशा / काम is "craving / longing / desire"; धर्म is "trait (2.20, 2.24)";
+अज्ञान, अविद्या is "ignorance". The library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman", प्राण "breath",
+पुरुष "person". Words in parentheses are supplied.
 
 **Words shared with other stored texts.** 1.2 is close to the opening of Chandogya 8.1.1 (अथ यदिदमस्मिन्ब्रह्मपुरे
 दहरं पुण्डरीकं वेश्म), "Now, here in this city of Brahman is a small lotus, a dwelling"; here the city and the lotus
@@ -133,9 +133,10 @@ Notes on single lines:
 - **1.2:** The city of Brahman is the body and the lotus the heart, as 1.6 has "the lotus of the heart". तस्मात् is
   "therefore"; it could also be "from it". तटित् is another form of तडित्, "lightning"; it is counted as a difference
   because a letter differs.
-- **1.3:** ब्रह्मण्य can mean "devoted to Brahman" or "kind to Brahmins"; the first is chosen because the passages
-  around it speak of Brahman. The son of Devaki is Krishna; Madhusudana, "slayer of Madhu", is a name of Vishnu and
-  Krishna. अच्युत is "the unfailing", one who does not fall.
+- **1.3:** ब्रह्मण्य is "devoted to Brahmins", as the commentary explains it (the Brahmins are his very deity) and as
+  the word is translated elsewhere in this library; "devoted to Brahman" is also possible. The son of Devaki is
+  Krishna; Madhusudana, "slayer of Madhu", is a name of Vishnu and Krishna. अच्युत is "the unfailing", one who does
+  not fall.
 - **1.4:** The words are in the accusative or neuter with no verb; they may be the object of the meditation in 1.5.
 - **1.5:** द्वैताद्वैतम् is "the dual, the nondual", set side by side; "(become)" is supplied. सीदति is to sink down
   in distress.
@@ -145,8 +146,10 @@ Notes on single lines:
   named in 2.1.5. No one is named here or in 3.1.4, so सः is "that one". One manuscript has प्रज्ञाना- for प्रज्ञेना-.
 - **1.8:** देही is read as "give" (देहि with its last vowel long), मा as "me" and ऋते as "true", agreeing with लोके.
   The passage recalls a Rigveda prayer to be set in the deathless, unharmed world where light is unceasing; the
-  print's words differ from it and are translated as they stand. गच्छन्ति, "they go", has no subject. One manuscript
-  leaves out the second लोके अक्षते.
+  print's words differ from it and are translated as they stand. गच्छन्ति, "they go", has no subject; "(those who
+  meditate so)" is supplied from the commentary. The commentary divides the prayer another way, with देही as "the
+  embodied one", मा as "not" and स्वमानम् ऋते as "without self-conceit". One manuscript leaves out the second लोके
+  अक्षते.
 - **2.1:** अहंता is "I-ness", which has set as the sun sets. वस्तु is "the real thing". From 2.1 to 2.10 nearly every
   phrase ends in अहम्, "I am": the speaker is one who knows the self as Brahman.
 - **2.2:** प्रत्यक् is "the inner self". आश्रमिता is belonging to one of the four stages of life (student,
@@ -162,8 +165,8 @@ Notes on single lines:
   blessed".
 - **2.8:** आगमान्त, "the ends of the scriptures", is the Vedanta, the Upanishads. भुवन is "world" here, a synonym of
   लोक. भूमन् is "vastness" inside the compound here, and "the vast" in Chandogya 7.23.
-- **2.9:** The text does not say which three limits (अन्तत्रितय) are meant. बुद्ध is "awakened", and no reference to
-  the Buddha is needed.
+- **2.9:** The text does not name the three limits (अन्तत्रितय); "(of place, time and thing)" is supplied from the
+  commentary. बुद्ध is "awakened", and no reference to the Buddha is needed.
 - **2.10:** शोधित is "cleansed" and so "made clear by inquiry". विज्ञान is "understanding", and समरस "of one even
   taste".
 - **2.11:** व्यवहार is "everyday dealing", ordinary talk and conduct. बुद्धि is "intellect".
@@ -171,7 +174,8 @@ Notes on single lines:
   the rope", two manuscripts have रज्जुसत्तैव, "only the being of the rope", and one रज्जुसर्पैव, naming the
   rope-snake.
 - **2.13:** "(Brahman)" is supplied from 2.12; the subject could also be the "I" of 2.14. The comparison is completed
-  in 2.14. जगत् is "the universe".
+  in 2.14: the juice is the cause of the sugar and is in all of it, as the self is in the universe. जगत् is "the
+  universe".
 - **2.14:** The first half completes 2.13. जगत् त्रयम् is the three worlds together. Three manuscripts have "nondual
   Brahman" for "nondual bliss".
 - **2.15:** The first half stands without its other term, and goes most easily with 2.14: creatures are in the self as
@@ -190,7 +194,8 @@ Notes on single lines:
 - **2.22:** The second half runs on into 2.23. जाति is "birth", the group one is born into, that is, caste.
 - **2.23:** The first half completes 2.22; the second runs on into 2.24. स्थूल is "gross", the solid, visible body.
 - **2.24:** The first half completes 2.23; the second is completed in 2.25. लिङ्गदेह is "the subtle body", which
-  carries breath, senses and mind; कारणदेह, "the causal body", is the seed of the other two.
+  carries breath, senses and mind; कारणदेह, "the causal body", is the seed of the other two. अलिङ्ग is literally
+  "without a mark"; here it is the one without a subtle body (लिङ्गदेह).
 - **2.25:** The first half completes 2.24; the comparison is completed in 2.26.
 - **2.26:** The first half completes 2.25; the second is completed in 2.27. No तथा answers the यथा of 2.25, so "(so)"
   is supplied.
@@ -210,17 +215,18 @@ Places marked as uncertain:
 - 1.1: the opening accusatives (ब्रह्म पुरुषं प्रणवस्वरूपं) have no verb; left as a naming of Brahman. यम् is
   masculine and is taken as the pranava.
 - 1.2: no verb; तस्मात् read as "therefore", though "from it" is possible.
-- 1.3: ब्रह्मण्य read as "devoted to Brahman"; "kind to Brahmins" is equally possible in the word.
+- 1.3: ब्रह्मण्य read with the commentary as "devoted to Brahmins"; "devoted to Brahman" is possible in the word.
 - 1.4: no verb; left as a naming of Narayana. It could be the object of ध्यायन् in 1.5.
 - 1.5: द्वैताद्वैतमभयं भवति is terse; read as duality become nonduality, which is without fear.
 - 1.6: प्रज्ञानेत्रे प्रतिष्ठितम् read as "rests on what leads by knowing". The first words could also be a full
   sentence: "in the middle of the lotus of the heart is all that".
 - 1.8: cannot be construed with certainty as it stands. मा देही स्वमानमृते read as "give me my own honor, in the true
   (world)", with देही for देहि and मा for "to me". Other divisions are possible: देही "the embodied one", or स्वमानम्
-  ऋते "without self-pride". The Rigveda prayer it recalls is 9.113.7, cited from memory and not looked up. गच्छन्ति
-  has no subject.
+  ऋते "without self-pride". The Rigveda prayer it recalls is 9.113.7, cited from memory and not looked up. The
+  commentary takes these other divisions; the line keeps the prayer, which the 1925 print supports with देहि, "give".
+  The subject of गच्छन्ति is supplied from the commentary.
 - 2.5: कलना read as "taking shape"; "holding" is possible.
-- 2.9: अन्तत्रितय, "the three limits", is not explained by the text.
+- 2.9: अन्तत्रितय, "the three limits", is not explained by the text; the commentary names place, time and thing.
 - 2.13: वर्तते has no subject; "(Brahman)" supplied from 2.12.
 - 2.15: विकारान्तः तरङ्गः read as the wave with its changes down to the bubble; the first half lacks its other term,
   and is joined in sense to 2.14.
@@ -242,6 +248,11 @@ Places marked as uncertain:
   2.9, 2.10, 2.20. Statuses changed: none; the counts stay 24 and 15. Check line corrected: 1.8 (a difference of
   sandhi taken out). The terms list and the sentences on words shared with other stored texts were brought up to date.
   No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 1.3 (ब्रह्मण्य is "devoted to Brahmins"), 1.8, 2.1 and 2.9 (the three limits are of
+  place, time and thing). Notes changed at 1.3, 1.8, 2.9, 2.13 and 2.24, and a caution lead was added for 1.3. No
+  Sanskrit letter and no status changed.
 
 ## Not yet done
 
@@ -249,6 +260,8 @@ Places marked as uncertain:
   for whoever writes that list:
   - **1.1:** Never quote to someone ill, dying or grieving as a promise or a cure: it promises release and Vishnu's
     heaven for uttering a mantra.
+  - **1.3:** Never quote to anyone about their caste, or to rank people by birth: it says that Vishnu is devoted to
+    Brahmins.
   - **1.5:** Never quote to someone grieving, dying or in low spirits: it says that a person who meditates does not
     sink, and that one who sees difference goes from death to death. Never quote it to someone who disagrees: "goes
     from death to death" would stand as a threat against them.

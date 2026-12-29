@@ -203,7 +203,8 @@ base print. No translation was opened while writing, and the lines have not yet 
 translation; that comparison is listed under Not yet done.
 
 Conventions, shared with the library's other Upanishads: आत्मन् is "self" and the self is "it"; ब्रह्म is "Brahman";
-प्राण is "breath"; पुरुष is "person"; अमृत is "deathless". Words in parentheses are supplied.
+प्राण is "breath"; पुरुष is "person"; अमृत is "deathless". Words in parentheses are supplied; a Sanskrit word in
+parentheses, such as "(yujyante)" or "(sat)", is the word behind the English beside it.
 
 Terms fixed for this text: मेध्य is "fit for sacrifice" (of the horse and of the body (1.1.1, 1.2.7)); दिश्,
 अवान्तरदिश् is "direction, direction between" (of space, as in the Chandogya); योनि is "source" (of the horse, of fire
@@ -316,8 +317,8 @@ Kaushitaki 2.3); संवर्ग is "the gatherer" (6.3.4; as in Chandogya 4.
 union); अर्थ is "organ" (6.4.9 to 6.4.11 and 6.4.21, the male organ, with the commentary); इन्द्रिय is "vigor" (6.4,
 where it can be given, taken or lost; "sense" does not fit); सुकृत is "good deeds" (6.4.3 to 6.4.6 and 6.4.12, for the
 merit they bring); रस is "essence" (6.4.1; as in Chandogya 1.1.2); गर्भ is "embryo" (6.4.10 and 6.4.21 to 6.4.23); असौ
-(in a formula) is "so-and-so" (6.4.9, 6.4.12 and 6.4.22, where a name is spoken; as in Kaushitaki 2.11); X-पुत्र is
-"the son of X" (6.5, teachers named by their mothers).
+(in a formula) is "so-and-so" (5.14.7, 6.4.9, 6.4.12 and 6.4.22, where a name is spoken; as in Kaushitaki 2.11);
+X-पुत्र is "the son of X" (6.5, teachers named by their mothers).
 
 **Words shared with other stored texts.** Many lines stand in other stored texts, and their English is the same here:
 the prayer असतो मा सद्गमय (1.3.28; in the Akshi 1.1 without the verb repeated); Gargya and Ajatashatru (2.1, told with
@@ -351,17 +352,21 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
 - **1.2.5:** The name अदिति is explained by the verb अत्ति, "eats". अभिमंस्ये is "I kill", after Shankara (हिंसिष्ये).
   प्रजाः is "creatures", said of what he created.
 - **1.2.6:** भूयः is "again" (Shankara: पुनरपि). श्वयितुम्, to swell, prepares the name of the horse in 1.2.7. The
-  word for body is शरीर.
+  word for body is शरीर. "(Still)" follows him: the mind stayed in that very body though he had gone out of it, as
+  one's mind stays with a dear thing when one has gone far away.
 - **1.2.7:** The names are explained by sound: अश्व and अश्वत्, "had swelled"; मेध्य, "fit for sacrifice". "By it" and
   "the body" follow Shankara, who also takes आत्मन् here twice as body. अनवरुध्य is letting the horse go loose. आलभते,
   "offers up", is the word for killing the animal at the rite. "(Whoever knows this)" is supplied, since the closing
   verbs have no subject.
 - **1.3.1:** कानीयसाः and ज्यायसाः are "the fewer" and "the more" after Shankara (अल्पाः); the words can also mean the
   younger and the elder. He reads the gods and the demons as two bents of the same breaths, speech and the rest.
-  "Offspring of Prajapati" as in Chandogya 1.2.1.
+  "Offspring of Prajapati" as in Chandogya 1.2.1. एषु लोकेषु is "for these worlds" after him (निमित्तभूतेषु): the
+  worlds are what they vied over.
 - **1.3.2:** उद्गायति, "sings aloud", is the verb behind the words Udgitha and Udgatri; आगायति is "wins by singing";
   both as in Chandogya adhyaya 1. "(The demons)" is supplied; the Sanskrit has only "they". The same sentences return
-  in 1.3.3 to 1.3.6. कल्याण is "good" and अप्रतिरूप "unfitting".
+  in 1.3.3 to 1.3.6. कल्याण is "good" and अप्रतिरूप "unfitting". The good that "it" speaks is speech's own act, by
+  Shankara (वाग्देवतायाः कर्म), and so with the others through 1.3.6; the unfitting thing is what people speak, so
+  "one".
 - **1.3.3:** प्राण is the sense of smell here, as the verb जिघ्रति shows, and "(in the nose)" is supplied to keep it
   apart from the breath in the mouth (1.3.7).
 - **1.3.4:** The print has यश्चभुषि, which gives no sense; it is translated as यश्चक्षुषि, "in sight", which the
@@ -509,7 +514,8 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
   famous giver.
 - **2.1.2:** The frame (the person named, the reply मा मैतस्मिन्संवदिष्ठाः, the closing formula) has the stored
   English of Kaushitaki 4.2 to 4.13, fitted to the words here. In अतिष्ठाः सर्वेषां भूतानां मूर्धा the one genitive is
-  taken with both words, as in Kaushitaki 4.2.
+  taken with both words, as in Kaushitaki 4.2. The doubled मा is one strong refusal, "do not, do not", as Shankara's
+  commentary says (द्विर्वचनम्); "(with me)" is supplied.
 - **2.1.3:** The frame (the person named, the reply मा मैतस्मिन्संवदिष्ठाः, the closing formula) has the stored
   English of Kaushitaki 4.2 to 4.13, fitted to the words here. सुतः प्रसुतो भवति is short: "Soma" is supplied from
   Shankara's commentary, which takes सुत of the pressing in the main sacrifice and प्रसुत of the fuller pressing in
@@ -554,8 +560,8 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
   एतत्प्राणान् is an adverb ("thus"), carried by "just so". गृहीत्वा is "taking with", the verb that is "grasps" in
   2.1.17.
 - **2.1.19:** हिता and पुरीतत् keep their names; the wording follows Kaushitaki 4.19. अतिघ्नीम् is a rare word:
-  Shankara's commentary explains it as the state of bliss that utterly destroys pain, from which "all pain" is
-  supplied.
+  Shankara's commentary explains it as the state of bliss that utterly destroys pain, from which "(state)" and "(all
+  pain)" are supplied.
 - **2.1.20:** उच्चरेत् and व्युच्चरन्ति are one verb, "rise up", the second with "on every side" for वि. The closing
   words return in 2.3.6. The print breaks तेषाम् at a line end without a hyphen.
 - **2.2.1:** शिशु is "the young one"; the commentary thinks of a tethered calf. "Body" and "head" are supplied from
@@ -593,7 +599,8 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
   explains it as "would cast off". ब्रह्म and क्षत्त्र are "the sacred power" and "the ruling power", as in 2.4.5.
 - **2.4.7:** दुन्दुभ्याघात is "the striking of the drum", after Shankara's commentary (आहननम्); the compound can also
   mean the one who strikes it. The passage has no main clause; "it is" is supplied.
-- **2.4.8:** शङ्खध्म is "the one who blows the conch". The passage has no main clause; "it is" is supplied.
+- **2.4.8:** शङ्खध्म is "the one who blows the conch". The passage has no main clause; "it is" is supplied. The word
+  can only name the blower: ध्म is "one who blows", while आघात in 2.4.7 is "striking".
 - **2.4.9:** वीणावाद is "the one who plays the vina", to match the blower of the conch; it can also mean the playing.
 - **2.4.10:** The words shared with Subala 2.2 have its stored English ("this is what has been breathed out by this
   great being"), and अथर्वाङ्गिरसः, इतिहास and पुराण have that of Chandogya 3.4.1. विद्या is "the branches of
@@ -627,7 +634,9 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
 - **2.5.16:** A Rigveda verse. आथर्वण is "son (or descendant) of Atharvan", kept as part of the name. Shankara's
   commentary tells the story behind it: Indra had threatened to cut off Dadhyach's head if he taught the honey; the
   Ashvins replaced it with a horse's head, by which he taught them, Indra cut that off, and they gave him back his
-  own. The commentary reads न after तन्यतुः as "as".
+  own. The commentary reads न after तन्यतुः as "as". नरा is "you two heroes", the Vedic word for gods addressed as
+  men; the commentary takes it as "in the shape of men". It gives उग्र as "cruel" (क्रूर), here "terrible", and says
+  that ईम् has no sense of its own.
 - **2.5.17:** A Rigveda verse. ऋतायन् is "keeping true (to his word)", after the commentary. दस्र is "worker of
   wonders"; the commentary takes it as "destroyer of foes". अपि कक्ष्यं वाम् follows the commentary: a second honey,
   the secret one, about the highest self. It could also be read of the same honey.
@@ -647,7 +656,7 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
   three times) are the print's.
 - **2.6.3:** The first words finish the sentence of 2.6.2, whose last name is Kaushikayani. मृत्यु प्राध्वंसन is kept
   as a name, Mrityu Pradhvamsana; it means "Death, son of Pradhvamsana"; पन्थाः is given by its stem, Pathin. स्वयंभु
-  is "self-existent", as in Katha 2.1.1.
+  is "self-existent", as in Katha 2.1.1. The text names no teacher for Yaska.
 
 ### Adhyaya 3: notes on single lines
 
@@ -688,14 +697,15 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
 - **3.2.12:** The last three clauses are those of 3.1.9, with "name" for "mind".
 - **3.2.13:** कर्मन् is "deed" here, since good and evil are said of it. पुण्य and पाप are "good" and "evil". आत्मा,
   "the self", goes into space; Shankara takes it as the space in the heart, and all the parts as the deities that
-  govern them. सजने, literally where there are people, is "among a crowd".
+  govern them. सजने, literally where there are people, is "among a crowd". "(to settle)" follows Shankara
+  (निर्णेतुम्).
 - **3.3.1:** तम् and स, "him" and "he", are the gandharva who speaks through the daughter. चरक is "wandering student".
   अभवन् is kept as "came to be", because 3.3.2 answers with the same verb. The witness has the name as Patanchala
   (पतञ्चल), here and in 3.7.1.
 - **3.3.2:** "That one" is the gandharva. देवरथ, "the god's chariot", is the sun's, and the measure is the distance it
   covers in a day; so Shankara. He places the narrow space between the two halves of the shell of the world. वायु is
   written Vayu throughout, because he acts as a person; the word is also "air". व्यष्टि and समष्टि are "the single
-  things" and "the whole together".
+  things" and "the whole together". द्विस्तावत् is "twice as wide": Shankara explains it as double in extent.
 - **3.4.1:** साक्षादपरोक्षात् is "directly present, not out of sight". The question and the answers use the same word,
   सर्वान्तर, "inside everything".
 - **3.4.2:** The verbs पश्येः, शृणुयाः, मन्वीथाः and विजानीयाः are optatives, taken as "you cannot"; they could also
@@ -795,6 +805,8 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
   of its own, he says. In verse 7 he hears जात एव as an objection (one is simply born already) and न जायते as the
   reply (no, the dead are born again: from whom?); the line keeps to the plain order of the words. रातिः is read for
   the genitive रातेः, as he does and as Maha 2.9 has it, and the words shared with that verse keep its stored English.
+  In verse 2 "(the blood)" follows him. In verse 5 अञ्जसा is "plainly" (he has साक्षात्), as in Muktika 1.1.8; in
+  4.4.15, of seeing, it is "directly".
 
 ### Adhyaya 4: notes on single lines
 
@@ -828,8 +840,9 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
   "fearlessness". "The Videhas" are the people of Janaka's kingdom, whom he offers together with himself, as in
   4.4.23.
 - **4.3.1:** The print has न वदिष्ये, "I will not speak", and Shankara explains it so. "(once)" and the past tenses
-  follow him: the boon belongs to an earlier talk. कामप्रश्न is a question of one's own wish. The king is first
-  because Yajnavalkya had meant to stay silent.
+  follow him: the boon belongs to an earlier talk. अग्निहोत्रे is "about the Agnihotra", also with him: he says that
+  Yajnavalkya was pleased with what Janaka knew of it (अग्निहोत्रविषयं विज्ञानम्). कामप्रश्न is a question of one's
+  own wish. The king is first because Yajnavalkya had meant to stay silent.
 - **4.3.2:** किंज्योतिः is "having what as light". The answer keeps the same words in 4.3.3 to 4.3.6, with only the
   light changed.
 - **4.3.3:** The answer is worded as in 4.3.2.
@@ -854,10 +867,10 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
 - **4.3.12:** The "lower nest" is the body. यत्र कामम् is "where it desires".
 - **4.3.13:** जक्षत् is "laughing", as Shankara reads it and as in Chandogya 8.12.3; it could also be "eating". "As
   if" is इव, which Shankara joins with each of the three.
-- **4.3.14:** The first line closes the verses begun in 4.3.11. आयतम् is "suddenly", and "(part of the body)" is
-  supplied, both from Shankara: waked with a start, the self may miss the place of a sense, and blindness or deafness
-  follows, which is hard to heal. "(That is not so:)" is also supplied from his reading, since the next words answer
-  the view just told.
+- **4.3.14:** The first line closes the verses begun in 4.3.11. आयतम् is "suddenly", and "(a part of the body)" and
+  "(body)" are supplied, all from Shankara, who takes यम् as the place of a sense and अस्मै as the body: waked with a
+  start, the self may miss the place of a sense, and blindness or deafness follows, which is hard to heal. "(That is
+  not so:)" is also supplied from his reading, since the next words answer the view just told.
 - **4.3.15:** संप्रसाद, "serenity", is the calm of deep sleep, the state of 4.3.19. दृष्ट्वैव is "having only seen":
   it has not done them. प्रतिन्यायं प्रतियोनि is "the way it went, to the place it came from". अनन्वागतः, "does not
   follow it", returns in 4.3.22. The same words return in 4.3.16.
@@ -913,11 +926,12 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
   up form and the rest. He takes "this person in the eye" as the share of the sun that helps the eye and leaves it at
   death.
 - **4.4.2:** "They say" is what those standing by the dying say. सविज्ञानमेवान्ववक्रामति is "it goes on to just what
-  has understanding"; the object is not named. समन्वारभेते is "take hold from behind", that is, go along with it.
-  विद्या is "knowledge", कर्मन् "work", पूर्वप्रज्ञा "former knowing", what remains of earlier experience.
-- **4.4.3:** तृणजलायुका is a "grass leech"; Shankara gives the word तृणजलूका. "Sends it into ignorance" is अविद्यां
-  गमयित्वा, which he explains as making the body without consciousness. आक्रम is "foothold", as in 4.3.9: the next
-  blade of grass, the next body.
+  has understanding"; the object is not named; Shankara supplies "the place it is to go to" (गन्तव्यम्). समन्वारभेते
+  is "take hold from behind", that is, go along with it. विद्या is "knowledge", कर्मन् "work", पूर्वप्रज्ञा "former
+  knowing", what remains of earlier experience.
+- **4.4.3:** तृणजलायुका is a "grass leech"; Shankara gives the word तृणजलूका. "Sends it into unconsciousness" is
+  अविद्यां गमयित्वा, literally "into ignorance", which he explains as making the body without consciousness. आक्रम is
+  "foothold", as in 4.3.9: the next blade of grass, the next body.
 - **4.4.4:** पेशस्कारी and पेशस् are "goldsmith" and "gold", as Shankara explains them. ब्राह्म is taken as "of
   Brahma", the god, since it stands in a list after Prajapati.
 - **4.4.5:** Shankara takes "this" as what is seen and "that" as what is inferred. धर्म is "dharma". साधु and पुण्य
@@ -963,9 +977,11 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
   4.4.8.
 - **4.4.22:** कर्मन् is "deed" here, as in Kaushitaki 3.9, which has nearly the same words; "causeway" is worded as in
   Chandogya 8.4.1. ईशान is "the Lord" and सर्वेश्वर "the lord of all". अनाशक is "fasting", literally not eating.
-  प्रव्रजन्ति is "go forth", to leave home for good. "This self is not this, not this" to "it is not harmed" is a
-  fixed line (3.9.26, 4.2.4, 4.5.15). "(who knows this)" is supplied from Shankara, who explains न तरतः as "do not
-  reach"; the same verb is "overcomes" in the next sentence and in 4.4.23.
+  प्रव्रजन्ति is "go forth", to leave home for good. येषां नोऽयमात्मायं लोकः is "we whose world is this self",
+  literally "of whom this self is this world": Shankara takes the self as the world, the fruit, that they want. "This
+  self is not this, not this" to "it is not harmed" is a fixed line (3.9.26, 4.2.4, 4.5.15). "(who knows this)" is
+  supplied from Shankara, who explains न तरतः as "do not reach"; the same verb is "overcomes" in the next sentence and
+  in 4.4.23.
 - **4.4.23:** The words from "having become peaceful" to "in the self alone" are shared with Subala 9.16 and given in
   the same English. नित्य is "constant". पदवित् is one who knows the track, or foot, of a thing. पाप्मन् is "evil".
   "The Videhas" are Janaka's people, as in 4.2.4. दास्याय is "to serve", literally "for servitude".
@@ -1019,9 +1035,10 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
 ### Adhyaya 5: notes on single lines
 
 - **5.1.1:** खम् is "space" here, the usual word of the library for आकाश; in 5.10.1 the same word is the "hole" of a
-  wheel or a drum. वायुरम् is "where the air is". "Om" in the last sentences is supplied: वेदोऽयम्, "this is the
-  Veda", points back to the syllable. The verse पूर्णमदः is also the peace chant of several Upanishads of the library,
-  where it is named and not translated.
+  wheel or a drum. खं पुराणम्, "the ancient space", is the space that is the highest self, as Shankara says; the son
+  of Kauravyayani differs and means common space, वायुरम्, "where the air is". "Om" in the last sentences is supplied:
+  वेदोऽयम्, "this is the Veda", points back to the syllable. The verse पूर्णमदः is also the peace chant of several
+  Upanishads of the library, where it is named and not translated.
 - **5.2.1:** ब्रवीतु नो भवान् is literally "let your honor speak to us". ओम् is the word of assent here, "yes", as
   Chandogya 1.1.8 explains it. The syllable द is the first of दाम्यत "restrain yourselves", दत्त "give" and दयध्वम्
   "be compassionate". The figure ३ marks a vowel drawn out in the question.
@@ -1031,24 +1048,27 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
   side: the thunder is that voice.
 - **5.3.1:** The three syllables are heard as three verbs: अभिहरन्ति "bring", ददति "give" and एति "goes".
 - **5.4.1:** "Heart" and "enemy" are supplied from the commentary (हृदयं ब्रह्म, असौ शत्रुः), and so is "in the same
-  way", its gloss of इन्नु (इत्थम्). यक्ष is "wondrous being", as in the Kena.
+  way", its gloss of इन्नु (इत्थम्). असत् is "be no more", also with it (असद्भवेत्). यक्ष is "wondrous being", as in
+  the Kena.
 - **5.5.1:** सत्यं ब्रह्म is read as a sentence of its own, as the commentary reads it; the words could also be joined
-  to what follows ("truth created Brahman"). सत्यभूयम् एव भवति is "comes to be truth itself"; the sense may be that
-  truth prevails over the untruth between.
+  to what follows ("truth created Brahman"). सत्यभूयम् एव भवति is "it is truth that has the greater share", with the
+  commentary (सत्यबाहुल्यम्); by its form the word can also mean "it comes to be truth itself".
 - **5.5.2:** "Quite clear" is शुद्धम् एव: without rays, as the next sentence shows.
 - **5.5.3:** प्रतिष्ठा, elsewhere "foundation", is "feet" here, since there are two of them and they are set beside
   the head and the arms. स्वर् counts as two syllables when it is said su-var. अहर् "day" is heard in हन्ति "destroys"
   and जहाति "leaves behind". उपनिषद् "hidden teaching" is a secret name here.
 - **5.5.4:** Worded as 5.5.3. अहम् "I" stands where अहर् "day" stood.
 - **5.6.1:** भाःसत्यः is taken as one word, "whose truth is light". ईशान is "the Lord" and अधिपति "overlord".
-- **5.7.1:** The Sanskrit derives विद्युत् from the root दा with वि, "cut apart". विद्यत्येनं पाप्मनः is literally
-  "cuts apart the evils (that stand against) that one"; English uses the passive.
+- **5.7.1:** The Sanskrit derives विद्युत् from the root दा with वि, "cut apart". In विद्यत्येनं पाप्मनः the
+  commentary takes the one who knows as the one who cuts, पाप्मनः as the evils, and एनम् as the self they stand
+  against.
 - **5.8.1:** The four are ritual calls: svaha and vashat go with offerings to the gods, hanta with food given to
   people, svadha with offerings to the ancestors.
 - **5.9.1:** The same words stand in Maitrayani 2.8, and the English is the library's English there.
 - **5.10.1:** One letter is damaged in the print; the enlarged page shows a broken त्य, so the word is अशोकम् "without
   sorrow", as the sense and the commentary (अशोकम् मानसेन दुःखेन विवर्जितम्) also have it. The commentary explains
-  लम्बर as a kind of musical instrument, and says that the traveler here is one who knows.
+  लम्बर as a kind of musical instrument, and says that the traveler here is one who knows. अहिमम् is "without cold";
+  हिम is also "snow", and the commentary takes it as pain of the body.
 - **5.11.1:** तप्यते is "suffers", literally "is heated", from the root of तपस् "discipline". The print gives the
   number ११ to this only passage of its brahmana.
 - **5.12.1:** "A wave of" the hand follows the commentary (हस्तेन निवारयन्, "checking him with the hand"). Pratrida
@@ -1077,9 +1097,13 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
 - **5.14.6:** "Of riches" and "only" are supplied from the sense. केनचन is "by anything", by any gift, as the
   commentary takes it; it could also be "by anyone".
 - **5.14.7:** न हि पद्यसे is "you are not reached", as the commentary has it (पद्यसे ज्ञायसे, "you are reached, you
-  are known"); पद्यसे and पद "foot" are one root. उपस्थान is "worship", literally standing before.
+  are known"); पद्यसे and पद "foot" are one root. "So-and-so" is असौ in the second wish, where the name is spoken, as
+  the commentary says; in the first it takes असौ as the enemy, evil. यस्मै is "against whom", also with it (तं प्रति).
+  प्रापम् is taken as a wish; by its form it could also be "I have reached". उपस्थान is "worship", literally standing
+  before.
 - **5.14.8:** The commentary says that Budila became an elephant through the fault of accepting gifts, and that the
-  evil meant is of that kind. "Pure, clean" is शुद्धः पूतः, as in Chandogya 5.10.10. सम्राट् is "Your Majesty".
+  evil meant is of that kind. "Janaka said" is supplied: the commentary gives the answer about the fire to him (शृणु
+  तर्हि, "then listen"). "Pure, clean" is शुद्धः पूतः, as in Chandogya 5.10.10. सम्राट् is "Your Majesty".
 - **5.15.1:** The four verses are Isha 15 to 18, and the English is the library's English there, so a few words differ
   from the terms of this text ("wind" for वायु, "sin" for एनस्).
 
@@ -1119,8 +1143,10 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
   Uddalaka Aruni.
 - **6.2.5:** Worded as in Chandogya 5.3.6.
 - **6.2.7:** The print has परिदानस्य, "of giving away"; the commentary reads परिधानस्य, "of clothing", which suits the
-  list and is translated. तीर्थेन is "in the proper way", with the commentary (न्यायेन शास्त्रविहितेन). A Brahmin
-  coming to a Kshatriya as a student does so by word only, without the usual service.
+  list and is translated. अभ्यवदान्यः is "ungenerous", with the commentary (कदर्यः, अदाता); the form is disputed, and
+  it has also been taken as "too generous", a refusal of more wealth. तीर्थेन is "in the proper way", with the
+  commentary (न्यायेन शास्त्रविहितेन). A Brahmin coming to a Kshatriya as a student does so by word only, without the
+  usual service.
 - **6.2.8:** The first sentence is very short in the Sanskrit; "did not" and "you know" follow the commentary, in
   which the king asks for the same forbearance that Gautama's grandfathers showed to his own.
 - **6.2.9:** Worded as in Chandogya 5.4.1, 5.4.2 and 5.6.1.
@@ -1131,9 +1157,11 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
   text. The last sentence runs on into 6.2.14.
 - **6.2.14:** The fire is the funeral fire, and nothing in it is a likeness any more. The print has अङ्गारा "embers"
   only once; the second is supplied from the commentary (अङ्गारा अङ्गाराः).
-- **6.2.15:** Worded as in Chandogya 4.15.5 and 5.10.1 where the words are the same. पराः परावतः follows the
-  commentary: "exalted" (प्रकृष्टाः), "for many years" (संवत्सराननेकान्); literally परावतः speaks of far distances.
-  "Made of mind" is मानसः; the commentary says, created by Brahman with the mind.
+- **6.2.15:** Worded as in Chandogya 4.15.5 and 5.10.1 where the words are the same. श्रद्धां सत्यमुपासते is "with
+  faith, meditate on truth", with the commentary, which says that they do not meditate on faith too (न पुनः श्रद्धां
+  चोपासते); the bare words could also be "are devoted to faith and to truth". पराः परावतः follows the commentary:
+  "exalted" (प्रकृष्टाः), "for many years" (संवत्सराननेकान्); literally परावतः speaks of far distances. "Made of mind"
+  is मानसः; the commentary says, created by Brahman with the mind.
 - **6.2.16:** Shared words as in Chandogya 5.10.3 to 5.10.6. "Priests" is from the commentary, which says that "swell,
   wane" is no formula: as the Soma cup is filled and emptied again and again, so are they. "That" which comes to an
   end is the work that brought them there. आप्यायस्व "swell" is given as in Kaushitaki 2.8.
@@ -1153,7 +1181,7 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
   know, indeed, your greatness".
 - **6.3.6:** The three feet of the Savitri (Rigveda 3.62.10), in the library's English as in the Savitri and the Surya
   Upanishads, are set between the three honey verses (Rigveda 1.90.6 to 1.90.8). वंश is the line of teachers, 6.5
-  here.
+  here. जघनेन is "behind", as in Chandogya 2.24.3: on the west side, as the commentary says (पश्चात्).
 - **6.3.7:** "It" is the mash. The same praise stands in Chandogya 5.2.3, where it is told, and not poured, to a
   stump.
 - **6.3.8:** Worded as 6.3.7.
@@ -1161,8 +1189,8 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
 - **6.3.10:** Worded as 6.3.7. The print has जानकाय here and जानकिः in 6.3.11; the name is given as Janaki in both.
 - **6.3.11:** Worded as 6.3.7.
 - **6.3.12:** Worded as 6.3.7. In the last sentence the print has वान्तेवासिने, "or to a student", which would forbid
-  telling a student. The negative of अपुत्राय is carried over to it, "not a son or (not) a student", as the sense
-  needs and as the witness's अनन्तेवासिने shows.
+  telling a student. The negative of अपुत्राय is carried over to it, "neither a son nor a student", as the sense needs
+  and as the witness's अनन्तेवासिने shows.
 - **6.3.13:** चतुरौदुम्बरः is literally "(the rite) is fourfold in udumbara wood". The exact plants meant by अणु,
   प्रियंगु, खल्व and खलकुल are uncertain: "millet", "panic seed", "pulses" and "vetches" are the usual guesses.
 - **6.4.1:** Set out like Chandogya 1.1.2, which begins the same way. The word रसः "essence" stands once in the
@@ -1190,7 +1218,9 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
   first words of the verse are those of Kaushitaki 2.11, said there to a son; here they are said to the seed. कषाय is
   "essence", the drawn-out juice.
 - **6.4.10:** गर्भं दधीत is "conceive", literally "hold an embryo". अभिप्राण्य and अपान्यात् are taken as breathing
-  out (into her) and drawing the breath in.
+  out (into her) and drawing the breath in, as in Chandogya 1.3.3; in 3.2.2 too one smells by the अपान. The words said
+  agree: the breath is drawn in last with "I take", and let out last with "I place" (6.4.11). The commentary gives
+  only the order.
 - **6.4.11:** The reverse of 6.4.10.
 - **6.4.12:** "So-and-so" is असौ, where the man's name is spoken. "My kindled (fire)" is the wife. In
   एवंविच्छ्रोत्रियस्य the word एवंविद् "who knows this" is taken with the learned man; the commentary leaves it open
@@ -1208,7 +1238,9 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
 - **6.4.18:** विगीत is "famous", with the commentary (प्रख्यात). औक्षेण and आर्षभेण are "of a young bull" and "of a
   grown bull", whose meat the commentary names plainly.
 - **6.4.19:** Anumati is the goddess of consent. Vishvavasu is a gandharva who was thought to have a claim on brides.
-  The end of the verse is very short; "leave" is supplied for the sense.
+  प्रपूर्व्याम् is taken as "a young woman"; it is a rare word (the witness has प्रफर्व्याम्) and the commentary does
+  not explain it. The end of the verse is very short; "unite" is supplied from the Rigveda form of the verse
+  (10.85.22), which ends सं जायां पत्या सृज, "join the wife with her husband".
 - **6.4.20:** Sa and ama together make the name Saman, as in Chandogya 1.6.1; by themselves they can be heard as "she"
   and "he".
 - **6.4.21:** "In the direction of the hair" is from the head downward, as the commentary says. Tvashtri, the maker of
@@ -1264,7 +1296,7 @@ Places marked as uncertain:
 - 2.1.13: आत्मनि could mean "in the body"; "in the self" is kept because आत्मन्विन् in the same passage plays on it.
 - 2.1.17: तानि has no noun; "them" is left open (the commentary: the powers of understanding of speech and the rest).
   प्राण in the last list may be the sense of smell; kept as "breath".
-- 2.1.19: अतिघ्नी is a rare word; "the height of bliss that destroys (all pain)" follows the commentary.
+- 2.1.19: अतिघ्नी is a rare word; "the (state) of bliss that utterly destroys (all pain)" follows the commentary.
 - 2.2.1: आधान and प्रत्याधान are rendered from the image; body and head come from the commentary.
 - 2.2.2: वर्तनी is taken as the eyelashes with the commentary; it may be the lid or rim.
 - 2.3.6: न ह्येतस्मादिति नेत्यन्यत्परमस्ति: the construction is disputed; the commentary's is followed.
@@ -1303,8 +1335,8 @@ Places marked as uncertain:
   speak with him") is known. The print and its commentary are followed.
 - 4.3.9: आक्रम, and the object of विहत्य and निर्माय, which the Sanskrit does not name; "foothold" and "it" are
   chosen.
-- 4.3.14: दुर्भिषज्यं हास्मै भवति: अस्मै is taken as the part of the body, with Shankara. "(That is not so:)" is
-  supplied, since the text does not mark where the other view ends.
+- 4.3.14: दुर्भिषज्यं हास्मै भवति: अस्मै is taken as the body, with Shankara; it could also be the person to whom the
+  self does not come back. "(That is not so:)" is supplied, since the text does not mark where the other view ends.
 - 4.3.22: अनन्वागतम् is neuter; "(This form)" is supplied from 4.3.21. भ्रूणहन् is given literally, as in Kaushitaki
   3.1.
 - 4.3.32: सलिल एको द्रष्टा can be "in the water, one seer" or "water, one, the seer"; the second is chosen, with
@@ -1319,7 +1351,8 @@ Places marked as uncertain:
 - 4.4.17: पञ्च पञ्चजनाः is left as it stands, and the syntax of the second line is open; Shankara is followed.
 - 5.4.1: जित इन्न्वसावसत् has no noun; "enemy" and "in the same way" follow the commentary.
 - 5.5.1: सत्यं ब्रह्म is taken as "Truth is Brahman" with the commentary; "truth created Brahman" is also possible.
-- 5.7.1: विद्यत्येनं पाप्मनः can take पाप्मनः as "evils" (chosen, with the usual explanation) or as "from evil".
+- 5.7.1: विद्यत्येनं पाप्मनः can take पाप्मनः as "evils" (chosen, with the commentary) or as "from evil": "it cuts
+  that one off from evil".
 - 5.13.4: अत्रम् is "that needs no protector", with the commentary.
 - 5.14.7: न हि पद्यसे is "you are not reached", with the commentary; the bare verb could be "you do not walk" or "you
   do not fall".
@@ -1330,7 +1363,7 @@ Places marked as uncertain:
   supplied.
 - 6.3.5: आमं स्यामं हि ते महि is obscure and seems wrongly divided in the print; taken as two forms of मन्, "you know;
   we know your greatness".
-- 6.3.12: वान्तेवासिने is printed without a negative; "or (not) a student" follows the sense and the witness.
+- 6.3.12: वान्तेवासिने is printed without a negative; "nor a student" follows the sense and the witness.
 - 6.3.13: the plants अणु, प्रियंगु, खल्व and खलकुल are uncertain.
 - 6.4.3: the construction of चर्माधिषवणे समिद्धो मध्यतस्तौ मुष्कौ is uncertain; the commentary is followed.
 - 6.4.7: कामम् is taken as "if he likes"; it could also be "by all means". The violence is in the Sanskrit and is not
@@ -1346,6 +1379,8 @@ Places marked as uncertain:
 
 ## Corrections log
 
+- **2026-12-27, wording of 6.1.8 to 6.1.12.** "How were you able to live without me?", with the simple past of the
+  Sanskrit, where the line had "have you been"; changed together with Chandogya 5.1.8 to 5.1.11, which tell the same story.
 - **2026-12-24, ingest.** Two readers for each part transcribed the 435 passages from the page images of the 1910
   print, each without seeing the other's work. The script comparison found five places, each looked at again on the
   enlarged page image (see Edition and conventions).
@@ -1360,6 +1395,14 @@ Places marked as uncertain:
   the name in 3.3.1 and 3.7.1 follows the stored letters (Patanjala), "deed" stands in 4.4.5 as in the same sentence
   of 3.2.13, दिश् is "direction" throughout, 3.7.15 says that none of the beings knows it, the threat of 1.4.8 is said
   to the person, and one more slip of type is corrected (1.5.20).
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. Of 104 points, 9 were accepted, 27 in part and 63 rejected; 5 asked for no change. English changed in
+  1.2.6, 1.3.2 to 1.3.6, 1.3.18, 2.1.19, 2.2.4, 2.4.11, 2.4.12, 2.5.18, 3.1.8, 3.2.13, 3.3.1, 3.3.2, 3.7.1, 3.9.28,
+  4.2.4, 4.3.1, 4.3.14, 4.4.3, 4.4.4, 4.4.7, 4.4.22, 4.5.12, 5.1.1, 5.5.1, 5.7.1, 5.10.1, 5.14.4, 5.14.7, 5.14.8,
+  6.2.8, 6.2.15, 6.2.16, 6.3.6, 6.3.12, 6.4.19, 6.4.24 and 6.4.28. In 6.4.19 the wife is joined with her husband, as
+  in the Rigveda form of the verse, where the line had "leave". Notes were added or changed at the same places, and
+  the caution lead for 6.3.1 to 6.3.3 now takes in 6.3.4. No Sanskrit letter and no status changed.
 
 ## Not yet done
 
@@ -1705,7 +1748,7 @@ Places marked as uncertain:
   - **6.2.16:** Never quote to the bereaved, or to call any person or creature the result of ignorance or wrongdoing:
     it speaks of rebirth as an insect. Never quote to or about a woman, or about anyone's birth as a failure: it makes
     a woman the fire in which people are born again, and sets those who sacrifice and give below those who know.
-  - **6.3.1 to 6.3.3:** Never quote as a method to gain wealth, rank or power, and never as instructions to prepare or
+  - **6.3.1 to 6.3.4:** Never quote as a method to gain wealth, rank or power, and never as instructions to prepare or
     drink anything: it is an old rite with a promised reward.
   - **6.3.5:** Never quote as a method to gain rank or power over others: it is a prayer in an old rite with a
     promised reward.

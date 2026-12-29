@@ -20,7 +20,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 260, page image read twice in
 तस्मै स होवाचातिप्रश्नान्पृच्छसि ब्र-  
 ह्मिष्ठोऽसीति तस्मात्तेऽहं ब्रवीमि ॥ २ ॥  
 
-EN (ours): He said to him: You ask questions beyond questioning; you are most set on Brahman, so I will tell you.
+EN (ours): He said to him: You ask questions beyond questioning; you are foremost in Brahman, so I will tell you.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 260), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 279), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The letters श्नान्पृच्छसि are damaged in the second scan and whole in the first. Witnesses, page images checked again on 2026-12-22: Roer PDF 191: agrees. Basu PDF 182: agrees; its closing number is misprinted ॥ १ ॥.
@@ -43,7 +43,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice in
 प्राण इतरान्प्राणान्पृथक्पृथगेव संनि-  
 धत्ते ॥ ४ ॥  
 
-EN (ours): As a king orders his officers, saying, Rule these villages and those, so this breath sets the other breaths each to its own place.
+EN (ours): As an emperor appoints his officers, saying, Take charge of these villages and of those, so this breath sets the other breaths each to its own place.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 262, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 261), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 280), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: विनियुङ्क्त एतान् and प्राण इतरान्, the regular sandhi, for विनियुङ्क्ते एतान् and प्राणः इतरान्; and संनिधत्ते, with its anusvara, for सनिधत्ते. Witnesses, page images checked again on 2026-12-22: Roer PDF 192-193: agrees in words, printing विनियुङ्क्ते and प्राणः with dandas after them, सन्निधत्ते spelling. Basu PDF 184: agrees in words, printing विनियुङ्क्ते with a danda, and प्राणः; has संनिधत्ते as the base does.
@@ -55,7 +55,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 262, page image read twice in
 समानः । एष ह्येतद्धुतमन्नं समं नयति  
 तस्मादेताः सप्तार्चिषो भवन्ति ॥ ५ ॥  
 
-EN (ours): The down-breath is in the organs of excretion and generation; breath itself stands in eye and ear and goes out through mouth and nose; in the middle is the even breath, which carries the food offered to it evenly, and from it the seven flames arise.
+EN (ours): The down-breath is in the organs of excretion and generation; breath itself, (going out) by the mouth and the nose, stands in eye and ear; in the middle is the even breath, which carries the offered food evenly, and from it the seven flames arise.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 262, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 261), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 280), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: चक्षुःश्रोत्रे in one, for चक्षुः श्रोत्रे. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 193: agrees in words, समं नयति printed joined as समन्नयति. Basu PDF 184: reads प्रतिष्ठते for प्रातिष्ठते and समुन्नयति for समं नयति (its gloss has समम्, नयति); otherwise agrees in words.
@@ -67,7 +67,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 262, page image read twice in
 प्ततिर्द्वासप्ततिः प्रतिशाखानाडीसहस्रा-  
 णि भवन्त्यासु व्यानश्चरति ॥ ६ ॥  
 
-EN (ours): The self is in the heart; there are a hundred and one channels there, a hundred branch channels for each, and seventy-two thousand smaller channels for each of those, and in these the through-breath moves.
+EN (ours): The self is in the heart; there are a hundred and one channels there, a hundred (divisions) for each, and seventy-two thousand branch channels for each of those, and in these the through-breath moves.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 263, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 262), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 281), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: शतमेकैकस्या for शतमैकैकस्या. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 194-195: reads शतमेकैकस्यां for शतमेकैकस्या; otherwise agrees in words. Basu PDF 185: reads शतमेकैकस्यां for शतमेकैकस्या; otherwise agrees in words.
@@ -101,7 +101,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 264-265, page image read twic
 तेजो ह वाव उदानस्तस्मादुपशान्तते-  
 जाः पुनर्भवमिन्द्रियैर्मनसि संपद्यमानैः ॥ ९ ॥  
 
-EN (ours): Light is the up-breath, so one whose light has gone out is born again, with the senses gathered into the mind.
+EN (ours): Light is the up-breath, so one whose light is stilled is born again, with the senses gathered into the mind.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 265, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 264), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 283), is known to have lost dots. The print sets no number here; numbered 3.9 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 198: reads ह वै for ह वाव; otherwise agrees in words, and numbers the passage ९. Basu PDF 187: agrees in words and numbers the passage ९.
@@ -122,7 +122,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 266, page image read twice in
 य एवंविद्वान्प्राणं वेद न हास्य प्रजा  
 हीयतेऽमृतो भवति तदेष श्लोकः ॥ ११ ॥  
 
-EN (ours): Who knows breath in this way, their offspring do not perish and they become deathless; on this there is a verse.
+EN (ours): Who knows breath in this way, their line of offspring is not cut off and they become deathless; on this there is a verse.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 266, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 265), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 284), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 200: agrees, with a danda after वेद. Basu PDF 189: agrees in words, dividing एवं विद्वान्, with a danda after वेद.
@@ -135,7 +135,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 266, page image read twice in
 विज्ञायामृतमश्नुते  
 विज्ञायामृतमश्नुत इति ॥ १२ ॥  
 
-EN (ours): Who knows the origin, the coming, the place, the fivefold spread and the inner working of breath wins the deathless, wins the deathless.
+EN (ours): Who knows the origin, the coming, the place, the fivefold lordship and the inner working of breath wins the deathless, wins the deathless.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 267, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 266), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 285), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: आयतिं for आयातिं. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no number here; numbered 3.12 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 200: agrees in words, including आयतिं, and numbers the verse १२. Basu PDF 189: reads आयति (its gloss has आयतिम्) for आयतिं, and अश्नुते इति for अश्नुत इति; numbers the verse १२.

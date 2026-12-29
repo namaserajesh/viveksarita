@@ -276,7 +276,7 @@ Check: base: the 1925 Adyar print, printed p. 84, page image read twice independ
 पञ्चब्रह्मात्मकं सर्वं स्वात्मनि प्रविलाप्य च ।  
 सोऽहमस्मीति जानीयाद्विद्वान् ब्रह्मामृतो भवेत् ॥ २८ ॥  
 
-EN (ours): And having dissolved in one's own self all that has the five Brahmans as its self, the one who knows should know: I am that. That person would become Brahman, deathless.
+EN (ours): And having dissolved in one's own self all that has the five Brahmans as its self, the one who knows should know: I am that. That person becomes Brahman, deathless.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 84, page image read twice independently on 2026-12-24 (leaf n101; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 511, page image read twice independently on 2026-12-24: agrees in words.
@@ -285,7 +285,7 @@ Check: base: the 1925 Adyar print, printed p. 84, page image read twice independ
 
 इत्येतद्ब्रह्म जानीयाद्यः स मुक्तो न संशयः ॥ २९ ॥  
 
-EN (ours): Whoever would know this Brahman to be so is liberated: there is no doubt.
+EN (ours): Whoever knows this Brahman to be so is liberated: there is no doubt.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 84, page image read twice independently on 2026-12-24 (leaf n101; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 511, page image read twice independently on 2026-12-24: agrees in words.

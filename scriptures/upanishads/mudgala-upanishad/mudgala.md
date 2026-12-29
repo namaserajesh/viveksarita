@@ -202,7 +202,7 @@ Check: base: the 1921 Adyar print, printed p. 384, page image read twice indepen
 यथायथोपासते तथैव भवति । तस्माद्ब्राह्मणः पुरुषरूपं परंब्रह्मैवाहमिति  
 भावयेत् । तद्रूपो भवति । य एवं वेद ॥ ३ ॥  
 
-EN (ours): In whatever way one meditates on him, just so one becomes. Therefore a Brahmin should hold in mind: I am the highest Brahman itself, whose form is the person. Whoever knows this so takes on that form.
+EN (ours): In whatever way one meditates on him, just so one becomes. Therefore a Brahmin should hold in mind: I am the highest Brahman itself, whose form is the person. Whoever knows this so comes to be of that form.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 384, page image read twice independently on 2026-12-23 (leaf n415; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 352, page image read twice independently on 2026-12-23: agrees in words.

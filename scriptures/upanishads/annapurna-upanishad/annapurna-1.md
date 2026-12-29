@@ -326,7 +326,7 @@ Check: base: the 1921 Adyar print, printed p. 33, page image read twice independ
 घनवासनमेतत्तु चेतःकर्तृत्वभावनम् ।  
 सर्वदुःखप्रदं तस्माद्वासनां तनुतां नयेत् ॥ ३१ ॥  
 
-EN (ours): But this (mind), when its latent impressions are dense, is thought's dwelling on being a doer, and it gives every pain. Therefore one should bring the latent impressions to thinness.
+EN (ours): But this (mind), when its latent impressions are dense, is thought dwelling on being a doer, and it gives every pain. Therefore one should bring the latent impressions to thinness.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 33, page image read twice independently on 2026-12-24 (leaf n66; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 428, page image read twice independently on 2026-12-24: agrees in words.

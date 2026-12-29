@@ -27,7 +27,9 @@ Check: base: the 1911 Panini Office print, printed p. 3 (PDF p. 17), page image 
 EN (ours): The worlds called demonic are wrapped in blind darkness; those who kill the self go to them when they die.
 
 Status: print-checked  
-Check: base: the 1911 Panini Office print, printed p. 4 (PDF p. 18), page image read twice independently on 2026-11-22 with matching results; the print writes ताꣳस्ते (written ँ). Witness: the 1910 Vani Vilas print, printed p. 9 (PDF p. 29), page image read once: agrees, dividing तमसा वृताः; its visarga there does not show in the scan.
+Check: base: the 1911 Panini Office print, printed p. 4 (PDF p. 18), page image read twice independently on 2026-11-22 with matching results; the print writes ताꣳस्ते (written ँ). Witness: the 1910 Vani Vilas print, printed p. 9 (PDF p. 29), page image read once: agrees, dividing तमसा वृताः; its visarga there does not show in the scan. "Those who kill the self" renders आत्महनः: Shankara's commentary in the witness (p. 10) means those who do not know the self, and the print's gloss those who turn from the Lord; neither speaks of suicide.
+
+**Do not use in groups:** never to someone in crisis or bereaved, or about anyone who has died: "those who kill the self" can be heard as a verdict on suicide, which neither printed commentary means, and the verse threatens dark worlds after death. Readable, never guidance.
 
 ## 4
 अनेजदेकं मनसो जवीयो नैनद्देवा आप्नुवन्पूर्वमर्षत् ।  
@@ -69,10 +71,10 @@ Check: base: the 1911 Panini Office print, printed p. 7 (PDF p. 21), page image 
 स पर्यगाच्छुक्रमकायमव्रणमस्नाविरँ शुद्धमपापविद्धम् ।  
 कविर्मनीषी परिभूः स्वयंभूर्याथातथ्यतोऽर्थान्व्यदधाच्छाश्वतीभ्यः समाभ्यः ॥ ८ ॥  
 
-EN (ours): He pervades all: shining, with no body, no wound and no sinews, clean and free of any stain of evil. Seer and sage, encompassing all and born of himself, he has given each thing its true nature for all the years to come.
+EN (ours): He pervades all: shining, with no body, no wound and no sinews, clean and free of any stain of evil. Seer and sage, encompassing all and born of himself, he has ordained all things as they truly are, for all the years to come.
 
 Status: print-checked  
-Check: base: the 1911 Panini Office print, printed p. 8 (PDF p. 22), page image read twice independently on 2026-11-22 with matching results; the print writes अस्नाविरꣳ (written ँ) and runs समाभ्यः onto a third line, joined here to the second. Reader A first took the mark over य in पर्यगात् for a stroke of another kind; a look at 600 dpi showed this font's curled repha, as reader B had read it; the print's own gloss spells पर्य्यगात्. A speck over मनीषी was read by both readers as no letter. Witness: the 1910 Vani Vilas print, printed p. 15 (PDF p. 35), page image read once: agrees, breaking its lines at अव्रण- and याथातथ्यतो-.
+Check: base: the 1911 Panini Office print, printed p. 8 (PDF p. 22), page image read twice independently on 2026-11-22 with matching results; the print writes अस्नाविरꣳ (written ँ) and runs समाभ्यः onto a third line, joined here to the second. Reader A first took the mark over य in पर्यगात् for a stroke of another kind; a look at 600 dpi showed this font's curled repha, as reader B had read it; the print's own gloss spells पर्य्यगात्. A speck over मनीषी was read by both readers as no letter. Witness: the 1910 Vani Vilas print, printed p. 15 (PDF p. 35), page image read once: agrees, breaking its lines at अव्रण- and याथातथ्यतो-. The print's gloss takes स पर्यगात् of the seeker, who "attained" the Lord described here; our meaning follows Shankara's commentary in the witness (p. 15), the self that pervades all.
 
 ## 9
 अन्धंतमः प्रविशन्ति येऽविद्यामुपासते ।  
@@ -82,6 +84,8 @@ EN (ours): Those who worship ignorance enter blind darkness; those who delight o
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 9 (PDF p. 23), page image read twice independently on 2026-11-22 with matching results; the print joins अन्धंतमः here (verse 12 divides it) and writes विद्यायाꣳ (written ँ). Witness: the 1910 Vani Vilas print, printed p. 18 (PDF p. 38), page image read once: agrees, writing ये अविद्याम् without the avagraha.
+
+**Do not use in groups:** never to someone bereaved or in despair, or about another person's worship or learning: it threatens blind darkness. Readable, never guidance.
 
 ## 10
 अन्यदेवाहुर्विद्ययान्यदाहुरविद्यया ।  
@@ -109,6 +113,8 @@ EN (ours): Those who worship the unmanifest enter blind darkness; those who deli
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 11 (PDF p. 25), page image read twice independently on 2026-11-22 with matching results; the print writes संभूत्याꣳ (written ँ); its gloss spells अन्धन्तमः, असम्भूतिम् and सम्भूत्याम्. Witness: the 1910 Vani Vilas print, printed p. 20 (PDF p. 40), page image read once: agrees.
+
+**Do not use in groups:** never to someone bereaved or in despair, or about another person's worship or learning: it threatens blind darkness. Readable, never guidance.
 
 ## 13
 अन्यदेवाहुः संभवादन्यदाहुरसंभवात् ।  
@@ -155,6 +161,8 @@ EN (ours): Let my breath go to the deathless wind, and this body end in ashes. O
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed pp. 14 and 16 (PDF pp. 28 and 30), page images read twice independently on 2026-11-22 with matching results; the first line closes p. 14 and the second opens p. 16, after the commentary; the print writes भस्मान्तꣳ and कृतꣳस्मर (written ँ) and sets ॥१७॥ without spaces. Witness: the 1910 Vani Vilas print, printed p. 24 (PDF p. 44), page image read once: agrees, dividing कृतꣳ स्मर. The ॐ inside the verse is part of it in both prints and is kept. क्रतो means "resolve" or "sacrifice"; we read it as the will, and the print's gloss takes it as a name of the Lord ("O Sacrifice").
+
+**Do not use in groups:** a prayer at the point of death, with the body ending in ashes: never to someone ill, dying or bereaved unless they ask for it. Readable, never guidance.
 
 ## 18
 अग्ने नय सुपथा राये अस्मान्विश्वानि देव वयुनानि विद्वान् ।  
