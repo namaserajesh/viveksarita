@@ -53,6 +53,8 @@ EN (ours): One unborn one clings in delight to the one unborn female, red, white
 Status: witness-checked
 Check: base: Varma 1916, printed p. 64, page image read twice independently on 2026-12-14 (letters (B and witness बहीः as printed, A बह्वीः; B stored)). Witness: Nirnaya printed p. 124: agrees in words.
 
+**Do not use in groups:** an unborn female whom one clings to in delight and another leaves "after her enjoyment is enjoyed": the image is of a female enjoyed and left, and it is never a word about a woman, a wife or a marriage. Readable, never guidance.
+
 ## 4.6
 
 द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते ।  
@@ -72,6 +74,8 @@ EN (ours): On the same tree the person, sunk down, grieves in delusion, without 
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 67, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words.
+
+**Do not use in groups:** private counsel only: aimed at someone bereaved, ill or in crisis, "grieves in delusion" blames their grief and "grief leaves" says it should already have gone, so quote the first half for oneself, as Index B does.
 
 ## 4.8
 
@@ -193,6 +197,8 @@ EN (ours): Not from above, nor across, nor in the middle has anyone taken hold o
 Status: print-checked
 Check: base: Varma 1916, printed p. 77, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: agrees in words.
 
+**Do not use in groups:** "nothing is a likeness of the one whose name is great glory" is never turned on anyone's image, temple or way of worship. Readable, never guidance.
+
 ## 4.20
 
 न संदृशे तिष्ठति रूपमस्य न चक्षुषा पश्यति कश्चनैनम् ।  
@@ -223,3 +229,5 @@ EN (ours): Do not harm our children, our offspring, our life, our cattle or our 
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 79, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: reads भामिनो for base भामितो and सदमित्त्वा joined for base सदमि त्वा split; otherwise agrees in words.
+
+**Do not use in groups:** "do not harm our children" and "do not in anger kill our heroes": a prayer in fear of Rudra's anger, never said to someone who has lost a child or another person, as if a god's anger had taken them. Readable, never guidance.

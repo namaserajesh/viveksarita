@@ -125,6 +125,9 @@ EN (ours): In the space within the heart there is a person made of mind, immorta
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 18-20, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 21: यत्रासौ, शीर्षकपाले, श्रोत्रपतिविज्ञानपतिः for base श्रोत्रपतिर्विज्ञानपतिः; otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ वायावमृतमेकं च । ] इति षष्ठोऽनुवाकः ॥ ६ ॥, not stored (re-read 2026-12-15, two independent reads).
+
+**Do not use in groups:** one who knows splits "the two halves of the skull" and goes to fire, air, sun and Brahman: never an instruction to injure the head or body, and never said to someone in crisis as a way out of life. Readable, never guidance.
+
 ## 1.7
 
 पृथिव्यन्तरिक्षं द्यौर्दिशोऽवान्तरदिशः । अग्नि-  
@@ -188,6 +191,9 @@ EN (ours): I am the mover of the tree. My fame is like a mountain top. Pure and 
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 25, page image read twice independently on 2026-12-14 (marks/spacing (A द्रविणँ सवर्चसम् stored, witness split agrees; B joins)). Witness: Nirnaya printed p. 22: द्रविणं सवर्चसम् anusvara spelling; otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ अहँ षट् । ] इति दशमोऽनुवाकः ॥ १० ॥, not stored (re-read 2026-12-15, two independent reads).
+
+**Do not use in groups:** "I am the mover of the tree" and "I am wise, immortal, undecaying" are Trishanku's recitation, said of the self that is known: to someone in mania or psychosis, or who believes they are God, they can feed the delusion. Readable, never guidance.
+
 ## 1.11
 
 वेदमनूच्याऽऽचार्योऽन्तेवासिनमनुशास्ति ।  

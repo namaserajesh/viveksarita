@@ -282,7 +282,7 @@ EN (ours): It split open this very parting (at the crown of the head) and entere
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 265, page image read twice independently on 2026-12-22 from the clear scan (leaf n290; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees in words, writing नान्दनं and running on into तस्य.
 
-**Do not use in groups:** the self enters by splitting the parting at the crown of the head, a door called the place of delight: never an instruction to injure the head or body, or a promise that injury brings delight. Readable, never guidance.
+**Do not use in groups:** the self enters by splitting the parting at the crown of the head, by a door called the cleft, the place of delight: never an instruction to injure the head or body, or a promise that injury brings delight. Readable, never guidance.
 
 ## 1.3.13
 

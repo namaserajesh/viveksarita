@@ -35,10 +35,16 @@ Guide with a `Guide: yes` line.
 > to 1.3.10). Then the self asks how this could be without it, and who it is (1.3.11), enters by the cleft at the
 > crown of the head (1.3.12), and sees this very person as Brahman, spread through everything (1.3.13).
 >
-> The second adhyaya follows one life through what it calls three births: conception, the birth and raising of
-> the child, and the birth that follows the father's death (2.1.1 to 2.1.4). The third asks who this self is
+> The second adhyaya, or chapter, follows one life through what it calls three births: conception, the birth and
+> raising of the child, and the birth that follows the father's death (2.1.1 to 2.1.4). In it Vamadeva says that
+> while still in the womb he came to know all the births of the gods (2.1.5). The third asks who this self is
 > that we meditate on (3.1.1), names awareness, memory, resolve, desire and will among the names of knowing
 > (3.1.2), and answers: knowing is Brahman (3.1.3).
+>
+> The book rests on its own belief about rebirth (2.1.4) and about a heavenly world and deathlessness won on leaving
+> this one (2.1.6, 3.1.4), and it speaks of conception and birth with the father at the center (2.1.1 to 2.1.4).
+> Those passages are translated as the text states them, and none of them is counsel about a pregnancy, a child or a
+> death.
 
 ## Numbering
 
@@ -194,17 +200,17 @@ Notes on single lines:
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
 | Opening a talk on where the world comes from, in a group that shares the tradition | **1.1.1** | आत्मा वा इदमेक एवाग्र आसीत् । नान्यत्किंचन मिषत् । स ईक्षत लोकान्नु सृजा इति | In the beginning this was the self alone, one only; nothing else at all blinked. It thought: Let me create worlds. The whole passage. It is the text's own account of the beginning, never a claim to press on a mixed group |
-| Seeing the person before one as more than a stranger | **1.3.13** | स एतमेव पुरुषं ब्रह्म ततममपश्यदिदमदर्शमिती३ | Once born, it looked over the beings: What here would one speak of as another? It saw this very person as Brahman, spread through everything, and said: I have seen this. Quote the second sentence; the first asks what here would be spoken of as another |
+| A talk on the self that looks at all beings and finds nothing to call another | **1.3.13** | स एतमेव पुरुषं ब्रह्म ततममपश्यदिदमदर्शमिती३ | Once born, it looked over the beings: What here would one speak of as another? It saw this very person as Brahman, spread through everything, and said: I have seen this. Quote the second sentence; the first asks what here would be spoken of as another |
 | The question behind the senses: who is it that sees and hears | **3.1.1** | कोऽयमात्मेति वयमुपास्महे | Who is this self that we meditate on? Which of the two is the self: that by which one sees, or that by which one hears, or that by which one smells scents, or that by which one utters speech, or that by which one tells the sweet from what is not sweet? Quote the question only; the rest lists seeing, hearing, smelling, speech and taste |
-| Naming what is at work in oneself: memory, resolve, desire, will | **3.1.2** | यदेतद्धृदयं मनश्चैतत् | What is this heart is also this mind. Awareness, command, understanding, knowing, intelligence, insight, steadiness, thought, reflection, drive, memory, resolve, purpose, life, desire and will: every one of these is a name of knowing. Quote the first sentence; the list that follows names the rest |
+| Someone sets the heart against the mind | **3.1.2** | यदेतद्धृदयं मनश्चैतत् | What is this heart is also this mind. Awareness, command, understanding, knowing, intelligence, insight, steadiness, thought, reflection, drive, memory, resolve, purpose, life, desire and will: every one of these is a name of knowing. Quote the first sentence; the list that follows names the rest |
 | Knowing itself named as Brahman | **3.1.3** | प्रज्ञानं ब्रह्म | This is Brahma, this is Indra, this is Prajapati, this is all these gods, and these five great elements: earth, air, space, water and the lights; and these mixed with the small, as it were; and seeds of one kind and another: those born from an egg, from a womb, from sweat and by sprouting; horses, cows, people, elephants; whatever breathes here, whether it walks or flies, and whatever stands still. All this is led by knowing and rests on knowing. The world is led by knowing; knowing is its support. Knowing is Brahman. Quote the last words only; the passage before them gathers gods, elements and every kind of being under knowing |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
-| Eating and breathing, taken together, in my own day | **1.3.10** | रन्नायुर्वा एष यद्वायुः | (The person) tried to seize it with the down-breath, and took it in. This air is what seizes food; this air is what lives by food. Quote the last words, for oneself; the passage before it is the food that flees the senses (1.3.3 to 1.3.9), which stays out of groups |
-| Everything seems to run by itself, and I ask what I am in it | **1.3.11** | विसृष्टमथ कोऽहमिति | It thought: How could this be without me? It thought: Through which of the two shall I enter? It thought: If speaking is done by speech, breathing by breath, seeing by sight, hearing by hearing, touching by the skin, thinking by the mind, taking in by the down-breath and emitting by the generative organ, then who am I? Quote the last words only, emitting and all, for oneself; the whole passage carries a caution line and stays out of groups |
+| Eating and breathing, taken together, in my own day | **1.3.10** | सैषोऽन्नस्य ग्रहो यद्वायुरन्नायुर्वा एष यद्वायुः | (The person) tried to seize it with the down-breath, and took it in. This air is what seizes food; this air is what lives by food. Quote the last sentence, from "This air is what seizes food", for oneself; the passage before it is the food that flees the senses (1.3.3 to 1.3.9), which stays out of groups |
+| Everything seems to run by itself, and I ask what I am in it | **1.3.11** | कोऽहमिति | It thought: How could this be without me? It thought: Through which of the two shall I enter? It thought: If speaking is done by speech, breathing by breath, seeing by sight, hearing by hearing, touching by the skin, thinking by the mind, taking in by the down-breath and emitting by the generative organ, then who am I? Quote "who am I" only, for oneself; the words before it list the acts, emitting among them, and the whole passage carries a caution line and stays out of groups |
 | What I am looking for does not show itself plainly | **1.3.14** | परोक्षप्रिया इव हि देवाः | So its name is Idandra (the one who saw this); Idandra indeed is its name. Though it is Idandra, they call it Indra, in a hidden way; for the gods seem to love what is hidden, the gods seem to love what is hidden. Quote these words only; they are said of the gods and a hidden name, not a reason to keep things from people |
 
 ## Do not use in groups
@@ -221,7 +227,7 @@ above covers that, so it is not listed as a reason here.
 | 1.2.3 | The human form called a thing well made: never to someone living with illness, disability or distress about the body. Never guidance |
 | 1.3.3 to 1.3.9 | Food flees, and speech, breath, sight, hearing, touch, mind and the generative organ each fail to seize it, or everyone would be satisfied merely by speaking, breathing, seeing, hearing, touching, thinking or emitting: never to someone hungry or with an eating disorder, as if any of these could take the place of eating. Never guidance |
 | 1.3.11 | The list of acts ends with emitting by the generative organ before "then who am I": in Index B for the last words, as private counsel only |
-| 1.3.12 | The self splits the parting at the crown of the head and enters by a door called the place of delight: never an instruction to injure the head or body, or a promise that injury brings delight. Never guidance |
+| 1.3.12 | The self splits the parting at the crown of the head and enters by a door called the cleft, the place of delight: never an instruction to injure the head or body, or a promise that injury brings delight. Never guidance |
 | 2.1.1 to 2.1.4 | Conception, pregnancy, birth and a father's death in the terms of their time, the father at the center: never counsel about any of these. 2.1.2, "it does not harm her", is never an assurance to anyone pregnant or grieving a death in childbirth. 2.1.3 and 2.1.4, the father continuing in the child and the son taking his place, are never a reason to have children or a son, and never a word for someone childless or who has lost a child. Never guidance |
 | 2.1.5 | Knowing and speaking while still in the womb: never after a miscarriage, a stillbirth or an abortion, nor in an argument about one. Never guidance |
 | 2.1.6, 3.1.4 | Rising to a heavenly world, all desires won and deathlessness: never a word for someone bereaved, ill or in crisis, as a promise about what follows death. Never guidance |
@@ -234,8 +240,8 @@ hold for it. 1.2.2 is in no index; 1.3.10 stands in Index B for its last words, 
 1.3.13, 1.3.14, 3.1.1 to 3.1.3) carries no caution.
 
 **MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 3.1.3,
-knowing is Brahman, for a talk on knowing itself; 1.3.13, this very person seen as Brahman, for seeing oneself
-in another; 3.1.1, who is this self that we meditate on, for the question behind the senses.
+knowing is Brahman, for a talk on knowing itself; 1.3.13, this very person seen as Brahman, for finding
+nothing here to call another; 3.1.1, who is this self that we meditate on, for the question behind the senses.
 
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
 

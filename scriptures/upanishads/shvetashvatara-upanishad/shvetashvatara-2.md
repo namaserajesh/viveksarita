@@ -116,6 +116,8 @@ EN (ours): Mist, smoke, sun, fire, wind, fireflies, lightning, crystal and moon:
 Status: witness-checked
 Check: base: Varma 1916, printed p. 37, page image read twice independently on 2026-12-14 (letters (A नीहारधूमार्कानलानिलानां, B नीहारधूमार्कानिलानलानां; A and witness stored)). Witness: Nirnaya printed p. 122: reads खद्योतविद्युत्स्फटिकाशनीनाम् for base खद्योतविद्युत्स्फटिकशशीनाम्; agrees on नीहारधूमार्कानलानिलानां.
 
+**Do not use in groups:** mist, smoke, fireflies, lightning and other forms said to come first in yoga: never an explanation of lights or shapes someone sees, and never a reason to stop or put off treatment. Readable, never guidance.
+
 ## 2.12
 
 पृथ्व्यप्तेजोऽनिलखे समुत्थिते पञ्चात्मके योगगुणे प्रवृत्ते ।  

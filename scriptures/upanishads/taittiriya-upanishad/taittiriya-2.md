@@ -44,6 +44,8 @@ EN (ours): From food beings are born, all that dwell on earth; then by food they
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 50-53, page image read twice independently on 2026-12-14 (Base printed pp. 50-53. A and B differ at one letter: A सर्वे, B सर्वं; B stored, as witness reads. A placed this verse in 2.1 and the prose in 2.2; division follows base colophons.). Witness: Nirnaya Sagar 1925, printed p. 23. Witness reads पृथिवीं for पृथिवीँ and अन्नं for अन्नँ (twice); otherwise agrees, including सर्वं.
 
+**Do not use in groups:** private counsel only: food is called "the cure of all", never a reason to stop or put off treatment, and never said to someone who must refuse a food or has an eating disorder; quote only the birth and life of beings from food, as Index B does.
+
 ## 2.3
 
 प्राणं देवा अनु प्राणन्ति । मनुष्याः पशवश्च ये।  
@@ -63,6 +65,8 @@ EN (ours): After breath the gods breathe, and people and cattle. Breath is the l
 
 Status: print-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 53-55, page image read twice independently on 2026-12-14 (Base printed pp. 53-55. A and B match in every letter (danda spacing only).). Witness: Nirnaya Sagar 1925, printed p. 23. Witness agrees in words; it separates ऋग्दक्षिणः पक्षः where base joins ऋग्दक्षिणःपक्षः.
+
+**Do not use in groups:** "those who worship breath as Brahman reach their full span of life": never a promise to someone ill or old, never a reason to stop or put off treatment, and never a judgment on someone who died young. Readable, never guidance.
 
 ## 2.4
 
