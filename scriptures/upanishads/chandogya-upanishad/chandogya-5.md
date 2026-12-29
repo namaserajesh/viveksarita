@@ -679,7 +679,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 302 and 303, page image read twice independently on 2026-12-23 (leaves n110 and n111; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 55, page image read once on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to the bereaved, to anyone trying to conceive, or as an account of where a child comes from. Readable, never guidance.
+**Do not use in groups:** Never quote to the bereaved, to anyone trying to conceive, or as an account of where a child comes from: that a life comes down in rain and passes through food into seed is an old belief, and it is wrong about the body. Readable, never guidance.
 
 ## 5.10.7
 

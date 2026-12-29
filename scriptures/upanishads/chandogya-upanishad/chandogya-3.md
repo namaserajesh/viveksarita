@@ -860,7 +860,7 @@ EN (ours): If anything should afflict that person at this age, let that person s
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 184, page image read twice independently on 2026-12-23 (leaf n348; see README.md), the two reads agreeing on every letter. The print writes ꣳ in माध्यंदिनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to anyone who is ill or caring for the ill, nor as a treatment: it promises recovery to one who says the words. It can also hurt the family of someone who died young. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone who is ill or caring for the ill, nor as a treatment: it promises recovery to one who says the words, and saying words cures no illness. It can also hurt the family of someone who died young. Readable, never guidance.
 
 ## 3.16.3
 
@@ -890,7 +890,7 @@ EN (ours): If anything should afflict that person at this age, let that person s
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 185 and 186, page image read twice independently on 2026-12-23 (leaves n349 and n350; see README.md), the two reads agreeing on every letter. The print writes ꣳ in माध्यंदिनꣳ, प्राणानाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to anyone who is ill or caring for the ill, nor as a treatment: it promises recovery to one who says the words. It can also hurt the family of someone who died young. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone who is ill or caring for the ill, nor as a treatment: it promises recovery to one who says the words, and saying words cures no illness. It can also hurt the family of someone who died young. Readable, never guidance.
 
 ## 3.16.5
 
@@ -920,7 +920,7 @@ EN (ours): If anything should afflict that person at this age, let that person s
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 186, page image read twice independently on 2026-12-23 (leaf n350; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading चेदेतस्मिन्वयसि for चेदस्मिन्वयसि.
 
-**Do not use in groups:** Never quote to anyone who is ill or caring for the ill, nor as a treatment: it promises recovery to one who says the words. It can also hurt the family of someone who died young. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone who is ill or caring for the ill, nor as a treatment: it promises recovery to one who says the words, and saying words cures no illness. It can also hurt the family of someone who died young. Readable, never guidance.
 
 ## 3.16.7
 
@@ -935,7 +935,7 @@ EN (ours): It was knowing this that Mahidasa Aitareya used to say: Why do you af
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 187, page image read twice independently on 2026-12-23 (leaf n351; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to anyone who is ill, dying or bereaved: it defies illness and promises 116 years to the one who knows. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone who is ill, dying or bereaved: it defies illness and promises 116 years to the one who knows, which no knowledge can give. Readable, never guidance.
 
 ## 3.17.1
 

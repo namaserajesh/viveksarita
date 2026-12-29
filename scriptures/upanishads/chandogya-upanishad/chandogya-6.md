@@ -302,7 +302,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 363, page image read twice independently on 2026-12-23 (leaf n170; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मध्यमस्तन्माꣳसं (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to anyone about illness, diet or the body: it is an old account of digestion and gives no medical advice. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone about illness, diet or the body: it is an old account of digestion, it is wrong about the body, and it gives no medical advice. Readable, never guidance.
 
 ## 6.5.2
 
@@ -316,7 +316,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 363 and 364, page image read twice independently on 2026-12-23 (leaves n170 and n171; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to anyone about illness, diet or the body: it is an old account of digestion and gives no medical advice. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone about illness, diet or the body: it is an old account of digestion, it is wrong about the body, and it gives no medical advice. Readable, never guidance.
 
 ## 6.5.3
 
@@ -330,7 +330,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 364, page image read twice independently on 2026-12-23 (leaf n171; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to anyone about illness, diet or the body: it is an old account of digestion and gives no medical advice. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone about illness, diet or the body: it is an old account of digestion, it is wrong about the body, and it gives no medical advice. Readable, never guidance.
 
 ## 6.5.4
 
@@ -345,7 +345,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 364, page image read twice independently on 2026-12-23 (leaf n171; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अन्नमयꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to someone with a mental illness or an eating disorder as an explanation of their state. Readable, never guidance.
+**Do not use in groups:** Never quote to someone with a mental illness or an eating disorder as an explanation of their state: that food becomes the mind is an old account, and it is wrong about the body. Readable, never guidance.
 
 ## 6.6.1
 
@@ -370,7 +370,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 366, page image read twice independently on 2026-12-23 (leaf n173; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to someone with a mental illness or an eating disorder as an explanation of their state. Readable, never guidance.
+**Do not use in groups:** Never quote to someone with a mental illness or an eating disorder as an explanation of their state: that food becomes the mind is an old account, and it is wrong about the body. Readable, never guidance.
 
 ## 6.6.3
 
@@ -383,6 +383,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 366, page image read twice independently on 2026-12-23 (leaf n173; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अपाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to anyone about illness, diet or the body: it is an old account of digestion, it is wrong about the body, and it gives no medical advice. Readable, never guidance.
+
 ## 6.6.4
 
 तेजसः सोम्याश्यमानस्य योऽणिमा  
@@ -393,6 +395,8 @@ EN (ours): When heat is eaten, my dear, the fineness in it rises upward; it beco
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 367, page image read twice independently on 2026-12-23 (leaf n174; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to anyone about illness, diet or the body: it is an old account of digestion, it is wrong about the body, and it gives no medical advice. Readable, never guidance.
 
 ## 6.6.5
 
@@ -407,7 +411,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 367, page image read twice independently on 2026-12-23 (leaf n174; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अन्नमयꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to someone with a mental illness or an eating disorder as an explanation of their state. Readable, never guidance.
+**Do not use in groups:** Never quote to someone with a mental illness or an eating disorder as an explanation of their state: that food becomes the mind is an old account, and it is wrong about the body. Readable, never guidance.
 
 ## 6.7.1
 
@@ -498,7 +502,7 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 371, page image read twice independently on 2026-12-23 (leaf n178; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एवꣳ, वेदाननुभवस्यन्नमयꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading प्राज्वलीत्तयैतर्हि for प्राज्वाली तयैतर्हि.
 
-**Do not use in groups:** Never quote to anyone who is fasting, living with an eating disorder or a mental illness, or whose memory is failing: it explains the mind by food. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone who is fasting, living with an eating disorder or a mental illness, or whose memory is failing: it explains the mind by food, an old account that is wrong about the body. Readable, never guidance.
 
 ## 6.8.1
 
@@ -615,6 +619,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 384, page image read twice independently on 2026-12-23 (leaf n191; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote "you are that" to someone in mania or psychosis, or who believes they are God, and never to rank one person above another: "that" is the self of all this, and the words set no one apart. Readable, never guidance.
+
 ## 6.9.1
 
 यथा सोम्य मधु मधुकृतो निस्तिष्ठ-  
@@ -671,6 +677,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 388, page image read twice independently on 2026-12-23 (leaf n195; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote "you are that" to someone in mania or psychosis, or who believes they are God, and never to rank one person above another: "that" is the self of all this, and the words set no one apart. Readable, never guidance.
+
 ## 6.10.1
 
 इमाः सोम्य नद्यः पुरस्तात्प्राच्यः स्य-  
@@ -712,6 +720,8 @@ EN (ours): That which is this fineness: all this has that as its self. That is t
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 390, page image read twice independently on 2026-12-23 (leaf n197; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote "you are that" to someone in mania or psychosis, or who believes they are God, and never to rank one person above another: "that" is the self of all this, and the words set no one apart. Readable, never guidance.
 
 ## 6.11.1
 
@@ -759,7 +769,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 392 and 393, page image read twice independently on 2026-12-23 (leaves n199 and n200; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23: agrees in words (its 6.11.2 and 6.11.3).
 
-**Do not use in groups:** Never quote to someone dying, newly bereaved or thinking of ending their life: it can sound as if the death of the body does not matter. Readable, never guidance.
+**Do not use in groups:** Never quote to someone dying, newly bereaved or thinking of ending their life: it can sound as if the death of the body does not matter. Never quote "you are that" to someone in mania or psychosis, or who believes they are God. Readable, never guidance.
 
 ## 6.12.1
 
@@ -803,6 +813,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 395, page image read twice independently on 2026-12-23 (leaf n202; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote "you are that" to someone in mania or psychosis, or who believes they are God, and never to rank one person above another: "that" is the self of all this, and the words set no one apart. Readable, never guidance.
+
 ## 6.13.1
 
 लवणमेतदुदकेऽवधायाथ मा प्रातरुप-  
@@ -844,6 +856,8 @@ EN (ours): That which is this fineness: all this has that as its self. That is t
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 398, page image read twice independently on 2026-12-23 (leaf n205; see README.md), the two reads agreeing on every letter. The print numbers this passage ६; it is numbered 3 by its place. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote "you are that" to someone in mania or psychosis, or who believes they are God, and never to rank one person above another: "that" is the self of all this, and the words set no one apart. Readable, never guidance.
 
 ## 6.14.1
 
@@ -891,6 +905,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 403, page image read twice independently on 2026-12-23 (leaf n210; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote "you are that" to someone in mania or psychosis, or who believes they are God, and never to rank one person above another: "that" is the self of all this, and the words set no one apart. Readable, never guidance.
+
 ## 6.15.1
 
 पुरुषं सोम्योतोपतापिनं ज्ञातयः पर्यु-  
@@ -934,6 +950,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 405, page image read twice independently on 2026-12-23 (leaf n212; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote "you are that" to someone in mania or psychosis, or who believes they are God, and never to rank one person above another: "that" is the self of all this, and the words set no one apart. Readable, never guidance.
+
 ## 6.16.1
 
 पुरुषं सोम्योत हस्तगृहीतमानयन्त्य-  
@@ -949,7 +967,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 406, page image read twice independently on 2026-12-23 (leaf n213; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पुरुषꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to or about anyone accused of a crime, a victim of violence or torture, or someone with burns: it describes a trial by a heated axe, and being burned proves nothing about guilt. Readable, never guidance.
+**Do not use in groups:** Never quote to or about anyone accused of a crime, a victim of violence or torture, or someone with burns: it describes a trial by a heated axe, and being burned or not burned proves nothing about guilt: telling the truth does not keep a hand from burning. Readable, never guidance.
 
 ## 6.16.2
 
@@ -964,7 +982,7 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 407, page image read twice independently on 2026-12-23 (leaf n214; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तस्याः कर्ता for तस्याकर्ता.
 
-**Do not use in groups:** Never quote to or about anyone accused of a crime, a victim of violence or torture, or someone with burns: it describes a trial by a heated axe, and being burned proves nothing about guilt. Readable, never guidance.
+**Do not use in groups:** Never quote to or about anyone accused of a crime, a victim of violence or torture, or someone with burns: it describes a trial by a heated axe, and being burned or not burned proves nothing about guilt: telling the truth does not keep a hand from burning. Readable, never guidance.
 
 ## 6.16.3
 
@@ -979,4 +997,4 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 407 and 408, page image read twice independently on 2026-12-23 (leaves n214 and n215; see README.md), the two reads agreeing on every letter. The print writes ꣳ in नादाह्येतैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तत्त्वममि for तत्त्वमसि.
 
-**Do not use in groups:** Never quote the first clause to or about anyone accused of a crime; see 6.16.1. Readable, never guidance.
+**Do not use in groups:** Never quote the first clause to or about anyone accused of a crime; see 6.16.1. Never quote "you are that" to someone in mania or psychosis, or who believes they are God. Readable, never guidance.

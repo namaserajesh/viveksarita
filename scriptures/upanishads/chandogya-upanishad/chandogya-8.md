@@ -434,6 +434,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 500, page image read twice independently on 2026-12-23 (leaf n307; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 71, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to anyone about the heart, illness or the body: channels of the heart tied to the sun are an old picture, and it is wrong about the body. Readable, never guidance.
+
 ## 8.6.2
 
 तद्यथा महापथ आतत उभौ ग्रामौ  
@@ -448,6 +450,8 @@ EN (ours): Just as a great road stretches out and goes to both villages, this on
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 501, page image read twice independently on 2026-12-23 (leaf n308; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 71, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to anyone about the heart, illness or the body: channels of the heart tied to the sun are an old picture, and it is wrong about the body. Readable, never guidance.
 
 ## 8.6.3
 
@@ -508,7 +512,7 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 505, page image read twice independently on 2026-12-23 (leaf n312; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 71, page image read once on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote at a deathbed, to a bereaved person, or to anyone thinking of ending their life: it sorts deaths by the way the person departs. Readable, never guidance.
+**Do not use in groups:** Never quote at a deathbed, to a bereaved person, or to anyone thinking of ending their life: it sorts deaths by the way the person departs. Its hundred and one channels of the heart are an old picture, and it is wrong about the body. Readable, never guidance.
 
 ## 8.7.1
 
