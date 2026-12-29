@@ -69,8 +69,8 @@ Check: base Telang's 1874 print, printed p. 15 (scan leaf 64), page image read t
 
 EN (ours): Rulers of fierce temper hold no one as their own: fire burns even the priest who feeds it if he touches it.
 
-Status: print-checked  
-Check: base Telang's 1874 print, printed p. 16 (scan leaf 65), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 46 (scan image q0038): agrees apart from spelling.
+Status: witness-checked  
+Check: base Telang's 1874 print, printed p. 16 (scan leaf 65), page image read twice independently on 2026-11-22. The third reading, blind, on 2026-12-29 and an enlarged look show जुव्हानं, the old type's order of ह्व, not reported by the reads of 2026-11-22; जुह्वानं is stored, as the 1922 print reads; 1922 Nirnaya Sagar print (Pansikar), its verse 46 (scan image q0038): agrees apart from spelling.
 
 ## 58
 मौनान्मूकः प्रवचनपटुश्चाटुलो जल्पको वा  

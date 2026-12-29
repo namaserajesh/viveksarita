@@ -39,9 +39,9 @@ Check: base Telang's 1874 print, printed p. 29 (scan leaf 78), page image read t
 
 EN (ours): The steadiness of a steadfast man cannot be wiped out even when he is harassed: turn a torch upside down and its flame still never points downward.
 
-Status: print-checked  
+Status: witness-checked  
 Guide: yes  
-Check: base Telang's 1874 print, printed p. 29 (scan leaf 78), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 76 (scan image q0054): differs, base reading kept: line d: base र्नाधः शिखा याति कदाचिदेव | witness र्नाधः शिखा यान्ति कदाचिदेव.
+Check: base Telang's 1874 print, printed p. 29 (scan leaf 78), page image read twice independently on 2026-11-22. The third reading, blind, on 2026-12-29 and an enlarged look show वन्हे-, the old type's order of ह्न, not reported by the reads of 2026-11-22; वह्ने- is stored, as in the print's own verses 39 and 109; 1922 Nirnaya Sagar print (Pansikar), its verse 76 (scan image q0054): differs, base reading kept: line d: base र्नाधः शिखा याति कदाचिदेव | witness र्नाधः शिखा यान्ति कदाचिदेव.
 
 ## 107
 कान्ताकटाक्षविशिखा न खनन्ति यस्य  

@@ -141,13 +141,13 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 198 (le
 ## 2.1.12
 अङ्गुष्ठमात्रः पुरुषो  
 मध्य आत्मनि तिष्ठति ।  
-ईशानो भूतभव्यस्य  
+ईशानं भूतभव्यस्य  
 न ततो विजुगुप्सते । एतद्वै तत् ॥ १२ ॥  
 
-EN (ours): A person the size of a thumb dwells in the middle of the body, lord of what was and what will be; (whoever knows it) no longer shrinks from anything. This, truly, is that.
+EN (ours): A person the size of a thumb dwells in the middle of the body; (whoever knows it as) the lord of what was and what will be no longer shrinks from anything. This, truly, is that.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 198 (leaf n216), page image read twice independently on 2026-12-03 with matching results. Both reads show ईशान with no o-sign: corrected to ईशानो, as Roer and Basu read. The print sets no verse number. Witnesses: Roer's 1850 print, PDF p. 135, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 126, page image read once: agrees in words, differing in spelling only.
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 198 (leaf n216), page image read twice independently on 2026-12-03 with matching results. Both reads show ईशान with no mark over न; that scan is known to have lost dots. A clearer scan of the same print, archive.org `dli.ernet.496569` (leaf n199), read blind on 2026-12-29 and looked at again, shows the anusvara, ईशानं, and Shankara's commentary on printed p. 199 has it too (तम् आत्मानम् ईशानं भूतभव्यस्य विदित्वा). Corrected on 2026-12-29 to the print's ईशानं from ईशानो, which had been taken from the witnesses. The print sets no verse number. Witnesses: Roer's 1850 print, PDF p. 135, page image read once: agrees in words apart from one reading (Roer: ईशानो), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 126, page image read once: agrees in words apart from one reading (Basu: ईशानो), and differs in spelling.
 
 ## 2.1.13
 अङ्गुष्ठमात्रः पुरुषो  

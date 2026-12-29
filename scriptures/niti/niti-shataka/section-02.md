@@ -82,14 +82,14 @@ Check: base Telang's 1874 print, printed p. 6 (scan leaf 55), page image read tw
 
 ## 22
 दाक्षिण्यं स्वजने दया परजने शाठ्यं सदा दुर्जने  
-प्रीतिः साधुजने नयो नृपजने विद्वज्जनेष्वार्जवम् ।  
+प्रीतिः साधुजने नयो नृपजने विद्वज्जनेप्यार्जवम् ।  
 शौर्यं शत्रुजने क्षमा गुरुजने नारीजने धूर्तता  
 ये चैवं पुरुषाः कलासु कुशलास्तेष्वेव लोकस्थितिः ॥22॥  
 
 EN (ours): Kindness to one's own, compassion to strangers, guile with the wicked, warmth with the good, tact with rulers, candor with the learned, courage before enemies, patience with elders and cunning with women: the world rests on men skilled in these arts.
 
 Status: print-checked  
-Check: base Telang's 1874 print, printed p. 6 (scan leaf 55), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 18 (scan image q0023): differs, base reading kept: line a: base दया परजने | witness दया परिजने; line b: base विद्वज्जनेष्वार्जवम् | witness विद्वज्जने चार्जवम्; line c: base नारीजने धूर्तता | witness कान्ताजने धृष्टता.
+Check: base Telang's 1874 print, printed p. 6 (scan leaf 55), page image read twice independently on 2026-11-22. The third reading, blind, on 2026-12-29 and an enlarged look show विद्वज्जनेप्यार्जवम्, with प्य, and the print's own footnote gives °प्या° as its text and °ष्वा° as the reading of other manuscripts; both reads of 2026-11-22 had ष्वा. Corrected to the print on 2026-12-29; 1922 Nirnaya Sagar print (Pansikar), its verse 18 (scan image q0023): differs, base reading kept: line a: base दया परजने | witness दया परिजने; line b: base विद्वज्जनेप्यार्जवम् | witness विद्वज्जने चार्जवम्; line c: base नारीजने धूर्तता | witness कान्ताजने धृष्टता.
 
 **Do not use in groups:** advises cunning toward women as well as guile toward the wicked; contempt for women in modern ears.
 

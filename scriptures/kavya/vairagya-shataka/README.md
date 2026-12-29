@@ -143,7 +143,7 @@ Kosambi's edition is otherwise not used (Kosambi died in 1966, so it is in copyr
 line of verse 93 is quoted, with credit. Sanskrit Wikisource and GRETIL (Chowkhamba 1988) served as witnesses for that
 line only.
 
-**Result (2026-11-22, after the stage-5 review):** 113 verses; print-checked 100, witness-checked 13, doubtful 0 (93 settled 2026-12-02, see the log). Against the 1899 print, 66
+**Result (2026-11-22, after the stage-5 review; 52 changed 2026-12-29):** 113 verses; print-checked 99, witness-checked 14, doubtful 0 (93 settled 2026-12-02, see the log). Against the 1899 print, 66
 verses agree, 42 carry a recorded variant with the base reading kept, and 93 follows Kosambi in line 4 (2026-12-02) (listed in each verse's Check line). `tools/check_meter.py`
 finds no line with a syllable count outside the common meters; it counts syllables only and does not check light and
 heavy syllables, so the meter points in the log below were checked by hand.
@@ -182,3 +182,8 @@ heavy syllables, so the meter points in the log below were checked by hand.
   is kept as printed, though the grammar needs उपेहि; the 1899 print also reads उपैहि; status lowered to witness-checked.
   Meanings of 25, 47, 55, 63, 73, 87 and 95 corrected; cautions added to 48, 66, 67, 87, 92, 104, 109 and 110, and 22
   relabeled as an insult; Guide: yes removed from 14, 16 and 88.
+- **2026-12-29, a third reading.** The live texts were read again, blind, from the page (Rajesh Namase, 2026-12-29). Of
+  this text 99 verses were read and compared by script; the other 14 were settled letter by letter in the table above. One
+  slip was new: 52 prints अस्वल्पमूर्वी, with a long ऊ, where both reads had उर्वी. उर्वी stays stored; the verse is now
+  `witness-checked`. The type is worn, and in 13, 14, 16, 18, 24, 44 and 68 a filled व looks like ब, while बद्धो in 94
+  looks like वद्धो; these are taken as damaged letters.

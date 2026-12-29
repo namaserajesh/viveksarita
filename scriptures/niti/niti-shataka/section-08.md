@@ -60,14 +60,14 @@ Guide: no
 Check: base Telang's 1874 print, printed pp. 23 to 24 (scan leaves 72 to 73), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 82 (scan image q0056): differs, base reading kept: line a: base करण्डपीडिततनो | witness करण्डपिण्डिततनो; line d: base लोकाः पश्यत दैवमेव हि नृणां वृद्धौ | witness स्वस्थास्तिष्ठत दैवमेव हि परं वृद्धौ.
 
 ## 85
-पतितोपि कराघातैरुत्पतत्येव कन्दुकः ।  
+पातितोपि कराघातैरुत्पतत्येव कन्दुकः ।  
 प्रायेण साधुवृत्तानामस्थायिन्यो विपत्तयः ॥85॥  
 
 EN (ours): A ball knocked down by the hand bounces right back up: the troubles of the upright mostly do not last.
 
 Status: print-checked  
 Guide: yes  
-Check: base Telang's 1874 print, printed p. 24 (scan leaf 73), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it (witness 83 at q0057, यथा कन्दुकपातेनोत्पतत्यार्यः पतन्नपि । तथा त्वनार्यः पतति मृत्पिण्डपतनं यथा, treats the same ball image but is a different verse)).
+Check: base Telang's 1874 print, printed p. 24 (scan leaf 73), page image read twice independently on 2026-11-22. The third reading, blind, on 2026-12-29 and an enlarged look show पातितोपि, "made to fall", with a long ā, and the print's own footnote gives पा° as its text and प° as the reading of other manuscripts; both reads of 2026-11-22 had पतितोपि. Corrected to the print on 2026-12-29; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it (witness 83 at q0057, यथा कन्दुकपातेनोत्पतत्यार्यः पतन्नपि । तथा त्वनार्यः पतति मृत्पिण्डपतनं यथा, treats the same ball image but is a different verse)).
 
 ## 86
 आलस्यं हि मनुष्याणां शरीरस्थो महान्रिपुः ।  

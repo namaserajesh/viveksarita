@@ -340,12 +340,12 @@ Check: Base print, Nirnaya Sagar 1937 (archive.org `dli.ernet.383737`), printed 
 
 ## 2.14.27
 पुंसो निजमनोमोहकल्पितोऽनल्पदुःखदः ।  
-संसारश्चिरवेतालो विचारेण विलीयते ॥ २.१४.२७ ॥  
+संसारचिरवेतालो विचारेण विलीयते ॥ २.१४.२७ ॥  
 
 EN (ours): The long-lived ghost of worldly life, conjured by a person's own confused mind and bringing no small pain, dissolves under inquiry.
 
 Status: print-checked  
-Check: Base print, Nirnaya Sagar 1937 (archive.org `dli.ernet.383737`), printed p. 108, leaf n122, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १४ (rev. 114408): agrees except संसारचिरवेतालो (see the second read). Meaning compared with Vihari Lala Mitra, 1891, Book 2, chapter 14, verse 27. Second read (2026-11-29): a separate blind reader read संसारश्चिरवेतालो, and a third look at the page image confirms the श्च ligature (the plain च of विचारेण in the same line has no loop); the print's reading is stored (visarga sandhi of संसारः चिरवेतालः), where Wikisource has संसारचिरवेतालो.
+Check: Base print, Nirnaya Sagar 1937 (archive.org `dli.ernet.383737`), printed p. 108, leaf n122, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १४ (rev. 114408): agrees. Meaning compared with Vihari Lala Mitra, 1891, Book 2, chapter 14, verse 27. On 2026-11-29 the page was misread as संसारश्चिर°, which was stored until 2026-12-29. A fresh reader then read plain च, and a direct look beside साधुश्चित्त° (verse 30) and विचारश्चारु° (verse 40) on the same page confirms it: the print has संसारचिरवेतालो, one compound (the long-lived ghost that worldly life is); the English is unchanged.
 
 ## 2.14.37
 कोऽहं कस्य च संसार इत्यापद्यपि धीमता ।  
@@ -353,8 +353,8 @@ Check: Base print, Nirnaya Sagar 1937 (archive.org `dli.ernet.383737`), printed 
 
 EN (ours): "Who am I, and whose is this world?" Even in trouble, a sensible person should ponder this earnestly within, along with its remedy.
 
-Status: witness-checked  
-Check: Base print, Nirnaya Sagar 1937 (archive.org `dli.ernet.383737`), printed p. 108, leaf n122, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १४ (rev. 114408): agrees. Meaning compared with Vihari Lala Mitra, 1891, Book 2, chapter 14, verse 37. Second read (2026-11-29): a separate blind reader read श्चिन्तनीयं at the start of the second line, and a third look at the page image shows the same श्च ligature as in 2.14.27, after the line-ending धीमता ।, where it cannot stand. चिन्तनीयं (Wikisource) is kept; doubtful until another print settles it. Second print, 2026-11-29: the 1896 Bombay print with the Tatparyaprakasha (Gopal Narayan and Co., archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`, leaf n142), page image read twice independently on 2026-11-29 (this worker, then a fresh-context reader given only the crops): both read कोहंकस्यचसंसारइत्यापद्यपिधीमता ॥ चिंतनीयंप्रयत्नेनसप्रतीकारमात्मना ३७, with no श्च before चिं (anusvara for न्, the print's spelling convention). The second print agrees with our चिन्तनीयं, so the 1937 print's श्च is its misprint; status raised from doubtful to witness-checked.
+Status: print-checked  
+Check: Base print, Nirnaya Sagar 1937 (archive.org `dli.ernet.383737`), printed p. 108, leaf n122, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १४ (rev. 114408): agrees. Meaning compared with Vihari Lala Mitra, 1891, Book 2, chapter 14, verse 37. Read again on 2026-12-29 by a fresh reader and by a direct look at the page: the second line begins with plain च, चिन्तनीयं, as stored; the श्चिन्तनीयं reported on 2026-11-29 was a misreading. Second print: the 1896 Bombay print with the Tatparyaprakasha (Gopal Narayan and Co., archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`, leaf n142), read twice independently on 2026-11-29: agrees (चिंतनीयं, its spelling convention).
 
 ## 2.14.53
 विचाराज्ज्ञायते तत्त्वं तत्त्वाद्विश्रान्तिरात्मनि ।  

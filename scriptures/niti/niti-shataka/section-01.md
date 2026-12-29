@@ -61,14 +61,14 @@ Check: base Telang's 1874 print, printed p. 2 (scan leaf 51), page image read tw
 
 ## 6
 व्यालं बालमृणालतन्तुभिरसौ रोद्धुं समुज्जृम्भते  
-छेत्तुं वज्रमणीञ्छिरीषकुसुमप्रान्तेन संनह्यते ।  
+छेत्तुं वज्रमणीञ्शिरीषकुसुमप्रान्तेन संनह्यते ।  
 माधुर्यं मधुबिन्दुना रचयितुं क्षाराम्बुधेरीहते  
 नेतुं वाञ्छति यः खलान्पथि सतां सूक्तैः सुधास्यन्दिभिः ॥6॥  
 
 EN (ours): Trying to lead the wicked onto the path of the good with sweet words is like tying a wild elephant with lotus fibers, cutting diamonds with the tip of a sirisha flower, or sweetening the salt sea with a drop of honey.
 
 Status: print-checked  
-Check: base Telang's 1874 print, printed p. 2 (scan leaf 51), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 5 (scan image q0014-q0015): differs, base reading kept: line b: base छेत्तुं वज्रमणीञ्छिरीषकुसुम | witness भेत्तुं वज्रमणिं शिरीषकुसुम; line b: base संनह्यते | witness सन्नह्यति; line d: base नेतुं वाञ्छति यः खलान्पथि सतां सूक्तैः | witness मूर्खान्यः प्रतिनेतुमिच्छति बलात्सूक्तैः.
+Check: base Telang's 1874 print, printed p. 2 (scan leaf 51), page image read twice independently on 2026-11-22. The third reading, blind, on 2026-12-29 and an enlarged look show वज्रमणीञ्शिरीष, with ञ्शि, which the print's own footnote repeats (°णीञ्शि°); both reads of 2026-11-22 had ञ्छि. Corrected to the print on 2026-12-29; 1922 Nirnaya Sagar print (Pansikar), its verse 5 (scan image q0014-q0015): differs, base reading kept: line b: base छेत्तुं वज्रमणीञ्शिरीषकुसुम | witness भेत्तुं वज्रमणिं शिरीषकुसुम; line b: base संनह्यते | witness सन्नह्यति; line d: base नेतुं वाञ्छति यः खलान्पथि सतां सूक्तैः | witness मूर्खान्यः प्रतिनेतुमिच्छति बलात्सूक्तैः.
 
 ## 7
 स्वायत्तमेकान्तगुणं विधात्रा  
