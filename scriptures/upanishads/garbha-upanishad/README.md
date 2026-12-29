@@ -5,7 +5,8 @@ The *Garbha Upanishad*: 22 numbered passages, prose with seven verses (1 and 12 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29: Index A (3 passages), Index B (2), the do-not-use list and 16 caution lines, with MAP candidates listed below and no MAP rows yet. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft, waiting for approval. The text is registered
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29: Index A (3 passages), Index B (2), the do-not-use list and 16 caution lines, with MAP candidates listed below and no MAP rows yet. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the
+Corrections log). The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text गर्भोपनिषत् (the 1925 print adds ॥ १७ ॥, its number in that book, and closes it
@@ -17,7 +18,7 @@ liberation; the name stands again in the commentary's closing line, गर्भ
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Garbha Upanishad (garbha means embryo) asks what a body is (1, 19) and follows it through the womb into birth
 > (8, 18). It opens with a verse of headings: made of five, resting on six, with seven bodily elements (1). The five
@@ -291,10 +292,12 @@ The rest of the text (2, 3, 5, 6, 19, 22) carries no caution line. Of these, 22,
   changed.
 
 - **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (2), the do-not-use list, MAP candidates (no MAP rows), and a caution line in the block of 16 passages, with their rows in `docs/caution-labels.tsv`. Every caution lead under Not yet done was tested against its passage; no lead was dropped. The introduction stays a draft, waiting for approval. In `docs/texts.json` the unit is now `parts`, since the text is held in one file. No Sanskrit, English line or status was changed, and no `Guide: yes` line, release or cover was added.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 
 ## Not yet done
 
-- **Introduction approval:** the introduction above is a draft, waiting for approval.
 - **MAP rows:** none yet; the candidates are listed above, under MAP candidates.
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.

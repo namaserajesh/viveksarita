@@ -27,7 +27,7 @@ Check: base: the 1921 Adyar print, printed p. 226, page image read twice indepen
 अशक्यः सोऽन्यथा द्रष्टुं ध्यायमानः कुमारकैः ।  
 विकारजननीमज्ञामष्टरूपामजां ध्रुवाम् ॥ ३ ॥  
 
-EN (ours): It is meditated on by the boy sages, and in no other way can it be seen. The mother of changes, unknown (to those who see the truth), of eight forms, unborn, firm,
+EN (ours): In no other way can it be seen, the one on whom the boy sages meditate. The mother of changes, unknown (to those who see the truth), of eight forms, unborn, firm,
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 226, page image read twice independently on 2026-12-23 (leaf n259; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 214, page image read twice independently on 2026-12-23: agrees in words.
@@ -103,7 +103,7 @@ Check: base: the 1921 Adyar print, printed p. 228, page image read twice indepen
 मन्त्रोपनिषदं ब्रह्म पदक्रमसमन्वितम् ।  
 पठन्ति भार्गवा ह्येते ह्यथर्वाणो भृगूत्तमाः ॥ १० ॥  
 
-EN (ours): These Bhargavas indeed recite the Veda (brahman), together with its word reading and step reading, the hidden teaching of the mantras: the Atharvans, the best of the Bhrigus.
+EN (ours): These Bhargavas indeed, the Atharvans, the best of the Bhrigus, recite the Veda (brahman), the hidden teaching of the mantras, together with its word reading and step reading.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 228, page image read twice independently on 2026-12-23 (leaf n261; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 214, page image read twice independently on 2026-12-23: agrees in words.

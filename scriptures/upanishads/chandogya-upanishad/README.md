@@ -1556,8 +1556,8 @@ food; as in 3.14.2); तदेष श्लोकः "On this there is this vers
   ask for the highest truth, it is founded on nothing at all.
 - **7.24.2:** The Sanskrit is very short: नाहमेवं ब्रवीमि ब्रवीमीति होवाच, "I do not speak so; I speak, he said". The
   commentary joins "for one thing is founded on another" to the way of speaking he rejects, and takes "I speak" as
-  leading into 7.25.1 (किंत्वेवं ब्रवीमि, "but in this way I speak"); the words in parentheses follow it. आयतनानि,
-  "dwellings" elsewhere, is "houses" here, in a list of possessions.
+  leading into 7.25.1 (किंत्वेवं ब्रवीमि, "but in this way I speak"); the words in parentheses follow it, with "in
+  another way" for its "in this way". आयतनानि, "dwellings" elsewhere, is "houses" here, in a list of possessions.
 - **7.25.1:** अहंकारादेश is "the teaching of it as I", the vast taught through the word "I". पश्चात् and पुरस्तात् are
   "to the west" and "to the east" because south and north follow; they also mean "behind" and "in front".
 - **7.25.2:** मिथुन is a couple, so आत्ममिथुनः is "paired with the self": the happiness of a pair, with no second
