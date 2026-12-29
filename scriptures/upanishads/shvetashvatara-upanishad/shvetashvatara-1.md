@@ -11,6 +11,7 @@ Verses 1.1 to 1.16 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shast
 EN (ours): Om. Those who speak of Brahman ask: Is Brahman the cause? From what are we born, by what do we live, and where do we rest? Ruled by whom, O knowers of Brahman, do we follow our course in pleasure and in pain?
 
 Status: print-checked
+Guide: yes  
 Check: base: Varma 1916, printed p. 1, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; plain ॐ and क्व, as printed). Witness: Nirnaya printed p. 121: agrees in words, including क्व and plain ॐ.
 
 ## 1.2
@@ -153,6 +154,7 @@ Check: base: Varma 1916, printed p. 23, page image read twice independently on 2
 EN (ours): As oil in sesame seeds, as ghee in curd, as water in streams, as fire in fire-sticks, so the self is grasped in oneself by one who beholds it with truth and austerity.
 
 Status: witness-checked
+Guide: yes  
 Check: base: Varma 1916, printed p. 23, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; दधिनीव and एवमात्माऽत्मनि, with one avagraha, stored as printed; the note on printed p. 24 also has दधिनि). Witness: Nirnaya printed p. 122: reads दधनीव for base दधिनीव, and has स्रोतस्स्वरणीषु and, without avagraha, एवमात्मात्मनि; otherwise agrees.
 
 ## 1.16

@@ -241,7 +241,8 @@ not listed as a reason here.
 The rest of the text (1, 2, 6, 7, 8, 10, 11, 15, 23) carries no caution. 1 is the student's request, 6 and 7 the
 meditation on the Lord, 15 the birth of the elements, and 23 runs on into 24, so these five are in no index.
 
-**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+**Guide lines.** Two passages carry a `Guide: yes` line: 2 and 10 (chosen by Rajesh Namase, 2026-12-29), each linked
+from `MAP.md` under the situations it answers.
 
 ## Corrections log
 

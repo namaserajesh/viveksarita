@@ -191,7 +191,8 @@ The rest of the text (4, 6, 8, 9, 13, 14, 15) carries no caution. 4 names the on
 repeats 8 and adds a wish for well-being, 13 is a greeting and a prayer to Nrisimha, and 14 and 15 praise the highest
 place of Vishnu, so these five are in no index.
 
-**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+**Guide lines.** Two passages carry a `Guide: yes` line: 6 and 8 (chosen by Rajesh Namase, 2026-12-29), each linked
+from `MAP.md` under the situations it answers.
 
 ## Corrections log
 

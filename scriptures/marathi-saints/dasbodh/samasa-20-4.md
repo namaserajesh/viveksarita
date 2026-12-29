@@ -11,7 +11,6 @@
 EN (ours): A request to all people: do not turn indifferent for no reason. Take to heart the teaching that rests on direct experience.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 655 (leaf n766), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 419, page image read once: reads जनांस for जनास. Our meaning: उदास is indifferent, or sad and dejected.
 
 ## 20.4.2
@@ -41,7 +40,6 @@ Check: Dev print, printed p. 656 (leaf n767), page image read twice, independent
 EN (ours): As many bodies as there are on earth, so many are the houses of the Lord. Many joys are gained through this door.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 656 (leaf n767), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 419, page image read once: reads पृथ्वीमध्यें for पृथ्वीमधें. Our meaning: "This door" is the body.
 
 ## 20.4.5
@@ -172,7 +170,6 @@ Check: Dev print, printed p. 657 (leaf n768), page image read twice, independent
 EN (ours): Keep the company of good people, and the way of stories and teaching. There is some rest for the mind (in it).
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 657 (leaf n768), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 420, page image read once: reads भल्याची for भल्यांची; एक for येक; विश्रांति for विश्रांती. Our meaning: धाटी is way, style or manner.
 
 ## 20.4.18
@@ -182,7 +179,6 @@ Check: Dev print, printed p. 657 (leaf n768), page image read twice, independent
 EN (ours): In that too, (let there be) knowledge by direct experience, with guesswork burned away. Without experience, how will contentment be found?
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 657 (leaf n768), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 420, page image read once: reads टाकिलें for टाकिला; त्याहिमध्यें for त्याहिमधें; प्रत्ययज्ञान for प्रत्ययेज्ञान; प्रचीतीविण for प्रचितीविण. Our meaning: "Let there be" is supplied. The Marathi has only "in that too, knowledge by direct experience; guesswork was burned up".
 
 ## 20.4.19

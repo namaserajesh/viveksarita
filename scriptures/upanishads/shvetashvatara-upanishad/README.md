@@ -8,7 +8,7 @@ The *Shvetashvatara Upanishad*: six chapters, 113 verses (16, 17, 21, 22, 14, 23
 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh review of every line, and two
 new blind reads of the base print) done 2026-12-29. The introduction below is approved after cross review (see the
 Corrections log). Registered in `docs/texts.json` and released
-to the public site on 2026-12-29, in the `reading` layer, with no guide lines. The base print is confirmed
+to the public site on 2026-12-29, in the `reading` layer, with eight guide lines (chosen by Rajesh Namase, 2026-12-29). The base print is confirmed
 (Rajesh Namase, 2026-12-29). This is a theistic, largely Shaiva text; which lines suit which audience is settled for the
 indexes below, and lines that name Rudra or Shiva are kept out of Index A.
 
@@ -245,7 +245,8 @@ in curd, for what is hidden in plain things; 6.11, one God hidden in all beings,
 (the same verse is Gopala Tapini 2.65; index it once).
 The shared verses (3.8, 4.6, 4.7, 3.16, 3.17) are not candidates here, so the same words are not indexed twice.
 
-**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+**Guide lines.** Eight verses carry a `Guide: yes` line: 1.1, 1.15, 2.10, 2.14, 4.3, 4.8, 6.11 and 6.18 (chosen by Rajesh Namase, 2026-12-29), each linked
+from `MAP.md` under the situations it answers.
 
 ## Corrections log
 

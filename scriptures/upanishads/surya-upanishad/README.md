@@ -210,7 +210,8 @@ not listed as a reason here.
 
 The rest of the text (2, 3, 4, 7) carries no caution line, and all four passages are in the indexes above. No passage that promises a reward for repeating the mantra is in either index.
 
-**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+**Guide lines.** One passage carries a `Guide: yes` line: 2 (chosen by Rajesh Namase, 2026-12-29), each linked
+from `MAP.md` under the situations it answers.
 
 **MAP candidates.** No rows are added to `MAP.md` yet. Candidates for a later change, from the indexes above:
 
@@ -248,7 +249,7 @@ The rest of the text (2, 3, 4, 7) carries no caution line, and all four passages
 
 ## Not yet done
 
-- **MAP rows:** none yet; the candidates are listed above, under MAP candidates.
+- **MAP rows:** passage 2 since 2026-12-29; the other candidates are listed above, under MAP candidates.
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Cover:** painted (2026-12-29): the offering to the rising sun.

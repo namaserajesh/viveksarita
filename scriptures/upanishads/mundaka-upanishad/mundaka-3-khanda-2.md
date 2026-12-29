@@ -35,6 +35,7 @@ Check: base: the 1910 Vani Vilas print, printed pp. 71 and 72, page image read t
 EN (ours): This self is not won by teaching, nor by intellect, nor by much learning. It is won by the one it chooses; to that one the self reveals its own form.
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, printed pp. 72 and 73, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaves n97 and n98), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaves n91 and n92), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no verse number; numbered by place, as the witnesses number it. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 322 and 323: reads वृणुते for विवृणुते in the last line; otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 280: reads तस्येष for तस्यैष and तनुं for तनूं; otherwise agrees. The first read of Basu did not note तस्येष; a third, enlarged look on 2026-12-24 shows it.
 
 ## 3.2.4

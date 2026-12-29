@@ -20,6 +20,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice
 EN (ours): And the Grandfather said to him: Know (it) through the yoga of faith, devotion and meditation.
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 47, page image read once on 2026-12-23: differs in words, reading श्रद्धाभक्तिध्यानयोगादवेहि for श्रद्धाभक्तिध्यानयोगादवैहि.
 
 ## 3
@@ -109,6 +110,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice
 EN (ours): Seeing clearly the self that stands in all beings, and all beings in the self, one goes to the highest Brahman, by no other means.
 
 Status: print-checked  
+Guide: yes  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 50, page image read once on 2026-12-23: agrees in words.
 
 ## 11

@@ -68,6 +68,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice
 EN (ours): The living being is Shiva, Shiva is the living being; that living being is Shiva alone. Bound by the husk, it is paddy; without the husk, it is rice.
 
 Status: print-checked  
+Guide: yes  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 509, page image read once on 2026-12-23: agrees in words.
 
 ## 7
@@ -90,6 +91,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice
 EN (ours): (Homage) to Shiva in the form of Vishnu, to Vishnu in the form of Shiva. The heart of Shiva is Vishnu, and the heart of Vishnu is Shiva.
 
 Status: print-checked  
+Guide: yes  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 509, page image read once on 2026-12-23: agrees in words.
 
 ## 9

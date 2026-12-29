@@ -169,7 +169,6 @@ EN (ours): So recognize God. Make your birth worthwhile. If (he) is not known, k
 
 Status: print-checked  
 Edition: dev-dasbodh-1925  
-Guide: no  
 Check: Dev print, printed p. 194 (leaf n305), page image read twice, independently, on 2026-12-29: the stored text is this print's, and both reads agree on every letter. 1915 print, printed p. 131, page image read once: reads म्हणजे for ह्मणिजे. Marathi Wikibooks page, compared by script: reads ओळखावा for वोळखावा; म्हणजे for ह्मणिजे. Our meaning: सत्संग is the company of good or holy people. सार्थक is reaching one's proper end, as in 4.3.20.
 
 ## 6.1.16
@@ -331,7 +330,6 @@ EN (ours): One who is in error went to one who is in error: how will that one be
 
 Status: print-checked  
 Edition: dev-dasbodh-1925  
-Guide: no  
 Check: Dev print, printed p. 195 (leaf n306), page image read twice, independently, on 2026-12-29: the stored text is this print's, and both reads agree on every letter. 1915 print, printed p. 132, page image read once: reads अबुद्धापाशीं for अबद्धापासीं; अबुद्ध for अबद्ध; सुबुद्ध for सुबद्ध. Marathi Wikibooks page, compared by script: reads अबद्धापाशीं for अबद्धापासीं. Our meaning: The verse plays on बद्ध, "bound": अबद्ध is literally unbound, and so incorrect or faulty (Molesworth, Tulpule), here a person who is in error; सुबद्ध is well bound, so sound. The bound one is held by worldly life. The 1915 print has अबुद्ध and सुबुद्ध, "without understanding" and "of good understanding". सिद्ध is one who has reached the goal.
 
 ## 6.1.30

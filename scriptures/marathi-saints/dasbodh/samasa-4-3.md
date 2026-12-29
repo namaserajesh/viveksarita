@@ -61,7 +61,6 @@ Check: Dev print, printed p. 124 (leaf n235), page image read twice, independent
 EN (ours): In trouble, difficulty or danger, in the many toils of worldly life, when a state of anxious fretting takes hold, remember the name.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 124 (leaf n235), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 84, page image read once: reads अवस्था for आवस्ता. Our meaning: आवस्ता is state or condition, here a troubled one. चटपट is fretting and anxious longing (Molesworth), chosen here; as an adverb it is "quickly", which would give "the moment such a state takes hold, at once remember the name".
 
 ## 4.3.7
@@ -71,7 +70,6 @@ Check: Dev print, printed p. 124 (leaf n235), page image read twice, independent
 EN (ours): While walking, talking or doing your work, while eating, taking meals or being happy, while enjoying many pleasures, do not forget the name.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 124 (leaf n235), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 84, page image read once: reads विसरूं for विसरों.
 
 ## 4.3.8
@@ -91,7 +89,6 @@ Check: Dev print, printed p. 124 (leaf n235), page image read twice, independent
 EN (ours): In wealth, strength and power, with many things in use, while enjoying the height of good fortune, do not give up remembering the name.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 124 (leaf n235), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 84, page image read once: reads नाम for नामस्मरण; आणि for आणी. Our meaning: नाना पदार्थ चालतां is literally "while various things are going on", taken as having many things at one's use.
 
 ## 4.3.10
@@ -101,7 +98,6 @@ Check: Dev print, printed p. 124 (leaf n235), page image read twice, independent
 EN (ours): Bad days first and then good days, or bad days after the good: whatever the situation may be, do not let go of the name.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 124 (leaf n235), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 84, page image read once: reads अवथा दशे उपरी for अथवा दसेउपरी; सांडूं for सोडूं; अवदसा for आवदसा; दशा for दसा. Our meaning: दसा (दशा) is a state or a turn of fortune; beside आवदसा, "misfortune", it is the good turn.
 
 ## 4.3.11
@@ -144,7 +140,6 @@ Check: Dev print, printed p. 124 (leaf n235), page image read twice, independent
 EN (ours): In childhood, in youth, in hard times, in old age, at all times and at the time of death, let there be remembering of the name.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 124 (leaf n235), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 84, page image read once: reads तरुणकाळीं for तारुण्यकाळीं; वृद्धापकाळीं for वृधाप्यकाळीं.
 
 ## 4.3.15

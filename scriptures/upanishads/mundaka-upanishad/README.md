@@ -18,7 +18,7 @@ base of the Katha, Mundaka, Prashna and Mandukya, with Roer's and Basu's prints 
 "Proceed with #114"). Stage 3 (meanings) done 2026-12-14: every verse has our one-line English (see Meanings below). Stage 4
 (indexes) done 2026-12-15: Index A (9 verses), Index B (14 rows, 14 verses) and the do-not-use list below, with
 MAP rows under existing situations only. The caution lines for that list are in the verse files since 2026-12-29, on 23
-verses; no guide line has been added. Stage 5 (a fresh-context review) done 2026-12-22, its fixes applied the same day (see the
+verses; four `Guide: yes` lines were added the same day (see Guide lines below). Stage 5 (a fresh-context review) done 2026-12-22, its fixes applied the same day (see the
 corrections log). On 2026-12-24 every Check line and status was rewritten from two new reads of a clearer scan of the
 base print and a second read of each witness (see Verification). The introduction below was approved by Rajesh Namase on
 2026-12-22. The text is registered in `docs/texts.json` and
@@ -310,7 +310,7 @@ words defend, and the stored text is Shankara's):
 These verses stay readable in the Reading Room. Since 2026-12-29 the 23 verses named under "Caution lines" below the
 table each carry a "Do not use in groups" line in their verse block, with its row in `docs/caution-labels.tsv`; the
 other verses in the table have none, for the reasons given there. The text's `reading` layer also keeps every verse
-out of guidance until a verse is given a `Guide: yes` line, and none is proposed here.
+out of guidance until a verse is given a `Guide: yes` line; four have one (see Guide lines below).
 
 | Verses | Why |
 |---|---|
@@ -351,8 +351,9 @@ selection already offers, and 3.2.3, whose first half is in Index B.
   imperishable as its target; 3.1.4 praises a knower and puts nobody down; 3.1.9 gives no practice and no claim about
   health.
 
-**Guide lines.** The text is in the `reading` layer, so a verse is offered as guidance only with a `Guide: yes`
-line. None has been added or proposed, since guide lines are Rajesh Namase's choice; the three verses also in the Vedic selection (1.1.4, 1.1.5, 3.1.6) are already offered from
+**Guide lines.** Four verses carry a `Guide: yes` line: 1.2.13, 2.2.4, 3.1.1 and 3.2.3 (chosen by Rajesh Namase, 2026-12-29), each linked
+from `MAP.md` under the situations it answers. No other verse is
+offered from this file; the three verses also in the Vedic selection (1.1.4, 1.1.5, 3.1.6) are already offered from
 their copies there, so their blocks here are not proposed.
 
 ## Corrections log
@@ -429,7 +430,7 @@ their copies there, so their blocks here are not proposed.
 
 ## Not yet done
 
-- **Guide lines:** none in the verse files; if any, they are Rajesh Namase's choice.
+- **Guide lines:** any beyond the four of 2026-12-29 are Rajesh Namase's choice.
 - **2.2.3, the reading:** which of संदधीत, संधयीत and सन्धीयत stood in Shankara's own text is open; another print of his
   commentary would help. The base's word is kept, and the sense is the same in all three.
 - **Three small points of layout** where the stored lines differ from the clear scan: the print's hyphens after यान्यपश्यं

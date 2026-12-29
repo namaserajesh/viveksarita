@@ -46,6 +46,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 46, page image read twice ind
 EN (ours): Om is the bow, the self is the arrow, and Brahman is called the target. It is to be hit by one who does not waver; then, like the arrow (in its target), one becomes one with it.
 
 Status: print-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, printed p. 47, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n72), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n66), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 302 and 303: agrees; Basu's 1911 print (Madhva's text), PDF p. 256: agrees.
 
 ## 2.2.5

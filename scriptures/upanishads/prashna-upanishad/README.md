@@ -20,7 +20,7 @@ where the fit is clear, and an introduction approved by Rajesh Namase on 2026-12
 done 2026-12-22: the 67 passages were read again, twice independently, from a clearer scan of the same print, every
 witness page was opened again, and the review's fixes to the text, the statuses, the meanings and the indexes were
 applied the same day by a separate worker (see the corrections log). The caution lines are in the verse files since
-2026-12-29, on 21 passages; no passage carries a `Guide: yes` line yet. The text is registered in `docs/texts.json` and
+2026-12-29, on 21 passages; three carry a `Guide: yes` line (see Guide lines below). The text is registered in `docs/texts.json` and
 released to the public site on 2026-12-29 (Rajesh Namase, 2026-12-29).
 
 **Name.** The print titles only the commentary (प्रश्नोपनिषद्भाष्यम्) and never the Upanishad on its own. The
@@ -267,7 +267,7 @@ words defend, and the stored text is Shankara's):
 
 These passages stay readable in the Reading Room. Since 2026-12-29 the 21 passages named under "Caution lines" below
 the table each carry a "Do not use in groups" line in their block, with its row in `docs/caution-labels.tsv`; the other
-passages in the table have none, for the reasons given there. No passage carries a `Guide: yes` line; the text's `reading` layer keeps every passage out of guidance until a passage
+passages in the table have none, for the reasons given there. Three passages carry a `Guide: yes` line; the text's `reading` layer keeps every other passage out of guidance until a passage
 is chosen for the Guide. Index A quotes only the part its row gives where a row below covers the rest of a passage.
 
 | Passages | Why |
@@ -307,7 +307,8 @@ is chosen for the Guide. Index A quotes only the part its row gives where a row 
 - **The story and the questions:** 1.1, 1.3, 2.1, 3.1, 4.1, 5.1, 6.2 and 6.3, and also 2.2 and 2.3, where breath speaks to
   the other powers and to no person; rule 3 covers pointing 2.3 at anyone.
 
-**Guide lines.** None has been added or proposed; choosing them is for Rajesh Namase.
+**Guide lines.** Three passages carry a `Guide: yes` line: 1.2, 1.16 and 6.1 (chosen by Rajesh Namase, 2026-12-29), each linked
+from `MAP.md` under the situations it answers.
 
 ## Corrections log
 
@@ -360,5 +361,5 @@ is chosen for the Guide. Index A quotes only the part its row gives where a row 
 
 ## Not yet done
 
-- **Guide lines:** none in the verse files; if any, they are Rajesh Namase's choice.
+- **Guide lines:** any beyond the three of 2026-12-29 are Rajesh Namase's choice.
 - **Cover:** painted (2026-12-29): six seekers with fuel in their hands (1.1).

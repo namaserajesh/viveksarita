@@ -31,6 +31,7 @@ Check: base: Varma 1916, printed p. 62, page image read twice independently on 2
 EN (ours): You are woman, you are man, you are boy and also girl; you are the old man who walks leaning on a stick; born, you face every way.
 
 Status: print-checked
+Guide: yes  
 Check: base: Varma 1916, printed p. 63, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; वंचसि as printed). Witness: Nirnaya printed p. 124: agrees in words.
 
 ## 4.4
@@ -85,6 +86,7 @@ Check: base: Varma 1916, printed p. 67, page image read twice independently on 2
 EN (ours): The verses of the Rig rest in the highest imperishable space, where all the gods have taken their seat; what will one who does not know that do with a Rig verse? Those who know it sit here together.
 
 Status: print-checked
+Guide: yes  
 Check: base: Varma 1916, printed p. 68, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match). Witness: Nirnaya printed p. 124: agrees in words.
 
 ## 4.9
