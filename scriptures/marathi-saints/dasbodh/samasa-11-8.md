@@ -91,7 +91,6 @@ Check: Dev print, printed p. 422 (leaf n533), page image read twice, independent
 EN (ours): Oh, look again at what has been looked at. Examine once more what has been examined. Read what has been read, over and over.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 422 (leaf n533), page image read twice, independently, on 2026-12-27: both reads agree on the stored text. The base read पुन्हापुन्हा; corrected on 2026-12-29 to the Dev print's पुन्हपुन्हा. 1915 print, printed p. 272, page image read once: reads अरे for आरे; पाहिलेंचि for पाहिलेंच; मागुती for मागुतें; पुनःपुन्हा for the Dev print's पुन्हपुन्हा.
 
 ## 11.8.10
@@ -131,7 +130,6 @@ Check: Dev print, printed p. 422 (leaf n533), page image read twice, independent
 EN (ours): Do not be separate; only then be called a devotee. Otherwise you only wear yourself out for nothing with fuss and effort.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 422 (leaf n533), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 272, page image read once: reads नाहीं तरी व्यर्थचि for नाहींतरी वेर्थचि; शिणावें for सिणावें. Our meaning: The verse plays on विभक्त, "separated", and भक्त, "devotee".
 
 ## 11.8.14
@@ -185,7 +183,6 @@ Check: Dev print, printed p. 422 (leaf n533), page image read twice, independent
 EN (ours): The treasure laid up within was missed, and people began to search from door to door. So it has gone with the ignorant: God is not known to them.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 422 (leaf n533), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 273, page image read once: reads अज्ञानासि for अज्ञानास; लागले for लागलें; झालें for जालें.
 
 ## 11.8.19
@@ -245,7 +242,6 @@ Check: Dev print, printed p. 423 (leaf n534), page image read twice, independent
 EN (ours): Who am I, where am I, where am I from? Such is the path of discernment. A person who is still unripe does not understand this.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 423 (leaf n534), page image read twice, independently, on 2026-12-27: both reads agree with the base as corrected here: the base read विवेकचा, corrected to the Dev print's विवेकाचा. 1915 print, printed p. 273, page image read once: agrees.
 
 ## 11.8.25
@@ -255,5 +251,4 @@ Check: Dev print, printed p. 423 (leaf n534), page image read twice, independent
 EN (ours): A good person should hold to discernment, cross this worldly life that is hard to cross, and save the whole family line, by devotion to Hari.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 423 (leaf n534), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 273, page image read once: reads वंश उद्धरावा for वंशचि उधरावा; हरिभक्ति for हरिभक्ती.

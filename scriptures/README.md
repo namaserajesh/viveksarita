@@ -150,23 +150,23 @@ The five Kalidasa works (Raghuvamsha, Kumarasambhava, Meghaduta, Abhijnana Shaku
 The Yoga Sutras (2026-12-02, released 2026-12-11) are in the `reading` layer: 17 of their sutras carry `Guide: yes` (Rajesh Namase, 2026-12-03: "Yoga Sutras guidance decisions - Proceed").
 The whole Katha Upanishad (2026-12-03, released 2026-12-12) is in the `reading` layer, with 12 `Guide: yes` lines (approved 2026-12-04); its verses 1.1.20, 1.1.21, 1.1.27, 1.2.2 and 1.3.14
 are offered from their copies in the Vedic selection.
-The whole Mundaka Upanishad (2026-12-14, released 2026-12-29) is in the `reading` layer, with no `Guide: yes` lines yet; its verses 1.1.4, 1.1.5 and 3.1.6
+The whole Mundaka Upanishad (2026-12-14, released 2026-12-29) is in the `reading` layer, with 4 `Guide: yes` lines (Rajesh Namase, 2026-12-29); its verses 1.1.4, 1.1.5 and 3.1.6
 are offered from their copies in the Vedic selection.
 The whole Mandukya Upanishad (2026-12-14, released 2026-12-29) is in the `reading` layer, with no `Guide: yes` lines yet.
-The whole Prashna Upanishad (2026-12-14, released 2026-12-29) is in the `reading` layer, with no `Guide: yes` lines yet.
-The whole Taittiriya Upanishad (2026-12-14, released 2026-12-29) is in the `reading` layer, with no `Guide: yes` lines yet.
-The whole Shvetashvatara Upanishad (2026-12-14, released 2026-12-29) is in the `reading` layer, with no `Guide: yes` lines yet.
-The whole Aitareya Upanishad (2026-12-22, released 2026-12-29) is in the `reading` layer, with no `Guide: yes` lines yet.
-The whole Kaivalya and Skanda Upanishads (2026-12-23, released 2026-12-27), and the Amritabindu, Vajrasuchika, Niralamba and Sarvasara (2026-12-23, released 2026-12-29), are in the `reading` layer, with no `Guide: yes` lines yet.
+The whole Prashna Upanishad (2026-12-14, released 2026-12-29) is in the `reading` layer, with 3 `Guide: yes` lines (Rajesh Namase, 2026-12-29).
+The whole Taittiriya Upanishad (2026-12-14, released 2026-12-29) is in the `reading` layer, with 2 `Guide: yes` lines (Rajesh Namase, 2026-12-29).
+The whole Shvetashvatara Upanishad (2026-12-14, released 2026-12-29) is in the `reading` layer, with 8 `Guide: yes` lines (Rajesh Namase, 2026-12-29).
+The whole Aitareya Upanishad (2026-12-22, released 2026-12-29) is in the `reading` layer, with 1 `Guide: yes` line (Rajesh Namase, 2026-12-29).
+The whole Kaivalya and Skanda Upanishads (2026-12-23, released 2026-12-27), and the Amritabindu, Vajrasuchika, Niralamba and Sarvasara (2026-12-23, released 2026-12-29), are in the `reading` layer, with 8 `Guide: yes` lines: Kaivalya 2, Skanda 2, Amritabindu 3 and Niralamba 1 (Rajesh Namase, 2026-12-29); the other two have none yet.
 The whole Chandogya Upanishad (2026-12-23, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet; the Vedic selection keeps its twelve Chandogya excerpts.
 The whole Brihadaranyaka Upanishad (2026-12-24, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet; the Vedic selection keeps its three Brihadaranyaka excerpts.
-The whole Atma, Atmabodha, Ekakshara, Garbha, Mantrika, Shariraka, Surya and Savitri Upanishads (2026-12-23, released 2026-12-29) are in the `reading` layer, with no `Guide: yes` lines yet.
+The whole Atma, Atmabodha, Ekakshara, Garbha, Mantrika, Shariraka, Surya and Savitri Upanishads (2026-12-23, released 2026-12-29) are in the `reading` layer; Surya 2 carries `Guide: yes` (Rajesh Namase, 2026-12-29), and no other passage of the eight does yet.
 The whole Akshi, Adhyatma, Pranagnihotra, Mudgala, Paingala and Shukarahasya Upanishads (2026-12-23, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Muktika, Maitrayani and Subala Upanishads (2026-12-24, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Kaushitaki, Annapurna and Maha Upanishads (2026-12-24, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 Thirteen Shaiva Upanishads, each the whole text (Akshamalika, Atharvashikha, Atharvashiras, Kalagnirudra, Ganapati, Jabali, Dakshinamurti, Panchabrahma, Rudrahridaya, Rudrakshajabala, Sharabha, Brihajjabala and Bhasmajabala; 2026-12-27, unreleased), are in the `reading` layer, with no `Guide: yes` lines yet.
 The Garuda Purana Niti-sara, chapter 108 only (2026-12-29, unreleased), is in the `reading` layer, with no `Guide: yes` lines yet.
-The Dasbodh is in the `guide` layer; in its five samasas of 2026-12-29 (4.3, 4.8, 6.1, 11.8 and 20.4) every ovi that no caution keeps out of guidance carries `Guide: no` (109 of 143), so none of the five is offered as guidance.
+The Dasbodh is in the `guide` layer; in its five samasas of 2026-12-29 (4.3, 4.8, 6.1, 11.8 and 20.4) 22 ovis are offered as guidance (chosen by Rajesh Namase, 2026-12-29); every other ovi that no caution keeps out of guidance carries `Guide: no` (87 of 143).
 Ten Vaishnava Upanishads, each the whole text (Narayana, Vasudeva, Avyakta, Tarasara, Gopala Tapini, Krishna, Hayagriva, Dattatreya, Garuda and Kalisantarana; 2026-12-29, unreleased), are in the `reading` layer, with no `Guide: yes` lines yet.
 Every other text keeps the default rule.
 

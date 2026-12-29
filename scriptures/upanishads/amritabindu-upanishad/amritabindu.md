@@ -10,6 +10,7 @@ The 22 passages of the Amritabindu Upanishad, from the 1925 Nirnaya Sagar print 
 EN (ours): Om. The mind is indeed declared to be of two kinds, the pure and the impure. The impure is the one whose resolves are desires; the pure is free of desire.
 
 Status: print-checked  
+Guide: yes  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 26, page image read once on 2026-12-23: agrees in words.
 
 ## 2
@@ -132,6 +133,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice
 EN (ours): One alone, indeed, is the self of beings, settled in being after being. It is seen as one and as many, like the moon in water.
 
 Status: print-checked  
+Guide: yes  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 30, page image read once on 2026-12-23: agrees in words.
 
 ## 13
@@ -220,6 +222,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice
 EN (ours): Like ghee hidden in milk, understanding dwells in being after being. It must always be churned with the mind, which is the churning stick.
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 33, page image read once on 2026-12-23: differs in words, reading मनसि मन्थयितव्यं for मन्थयितव्यं; मनोमन्थानभूतेन for मनसा मन्थानभूतेन.
 
 ## 21

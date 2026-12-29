@@ -113,6 +113,7 @@ Check: base: Varma 1916, printed p. 105, page image read twice independently on 
 EN (ours): One God, hidden in all beings, all-pervading, the inner self of all beings, overseer of deeds, dwelling in all beings, witness, thinker, alone and without qualities.
 
 Status: print-checked
+Guide: yes  
 Check: base: Varma 1916, printed p. 106, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match). Witness: Nirnaya printed p. 126: agrees in words.
 
 ## 6.12
@@ -189,6 +190,7 @@ Check: base: Varma 1916, printed p. 114, page image read twice independently on 
 EN (ours): Seeking release, I take refuge in that God who first made Brahma and gave him the Vedas, who lights up the understanding of the self.
 
 Status: print-checked
+Guide: yes  
 Check: base: Varma 1916, printed p. 115, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; the nasal sign in तँ stored as printed). Witness: Nirnaya printed p. 126: agrees in words, including तँ.
 
 ## 6.19

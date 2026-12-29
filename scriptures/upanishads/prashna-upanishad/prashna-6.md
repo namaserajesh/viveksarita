@@ -18,6 +18,7 @@ The 8 passages of prashna 6 of the Prashna Upanishad, from the 1910 Vani Vilas p
 EN (ours): Then Sukesha Bharadvaja asked him: Sir, Hiranyanabha of Kosala, a king's son, came up to me and put this question: Bharadvaja, do you know the person of sixteen parts? I said to the young man: I do not know it. If I knew it, why would I not tell you? Who speaks untruth dries up, root and all, so I must not speak untruth. He went away in silence, mounting his chariot. I ask you: where is that person?
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, printed p. 289, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 288), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 307), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: अब्रवं for अब्रुवं, which had been taken from the witnesses. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The comma after नावक्ष्यमिति is the print's. Witnesses, page images checked again on 2026-12-22: Roer PDF 233-235: reads अब्रुवं for अब्रवं, sets a danda after प्रश्नमपृच्छत, and prints तुष्णीं for तूष्णीं; otherwise agrees in words. Basu PDF 205: reads अब्रुवं for अब्रवं, adds the bracketed words तं मह्यं ब्रवीहीति after वेत्थ, sets a double danda after प्रश्नमपृच्छत, and prints इमंवेदिषं for इममवेदिषं, a likely misprint (its gloss has अवेदिषं); otherwise agrees in words.
 
 ## 6.2

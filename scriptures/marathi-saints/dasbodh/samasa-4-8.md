@@ -169,7 +169,6 @@ Check: Dev print, printed p. 137 (leaf n248), page image read twice, independent
 EN (ours): The cloud may not turn and rain on the chataka, yet the chataka does not change. The moon may not rise on time, and still the chakora stays undivided.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 137 (leaf n248), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 93, page image read once: reads पाटलेना for पालटेना; तरी for तऱ्ही. Our meaning: Two birds of Indian poetry: the chataka drinks only rain falling from the clouds, and the chakora lives on moonbeams. Each stays true even when what it loves does not come. वोळणें, of a cloud, is to turn and shower down rain (Tulpule); Molesworth has ओळणें, "to be drawn propitiously towards".
 
 ## 4.8.17
@@ -179,7 +178,6 @@ Check: Dev print, printed p. 137 (leaf n248), page image read twice, independent
 EN (ours): Friendship should be like this. Hold firm in goodness, with discernment. Never give up the feeling that the Lord is your own.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 137 (leaf n248), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 93, page image read once: reads सांडूं for सांडूंचि; adds कीं. Our meaning: सत्व is goodness, inner firmness, integrity: holding to one's true quality under trial.
 
 ## 4.8.18
@@ -189,7 +187,6 @@ Check: Dev print, printed p. 137 (leaf n248), page image read twice, independent
 EN (ours): Take the Lord as your friend. Mother, father, companions, kin, learning, fortune, money and wealth: the supreme self is all of them.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 137 (leaf n248), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 93, page image read once: reads सकळहि for सकळ. Our meaning: लक्ष्मी is fortune, named for the goddess. गण गोत is one's people and relations as a group.
 
 ## 4.8.19
@@ -274,7 +271,6 @@ Check: Dev print, printed p. 137 (leaf n248), page image read twice, independent
 EN (ours): God is the champion of his devotees. God carries the fallen across. God becomes the helper of those who have no one.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 138 (leaf n249), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 93, page image read once: reads सहाकारी for साहाकारी; होय for होये. Our meaning: "The fallen" are those who have sunk in conduct or standing. अनाथ is one without a protector.
 
 ## 4.8.27
@@ -315,7 +311,6 @@ Check: Dev print, printed p. 138 (leaf n249), page image read twice, independent
 EN (ours): God's friendship does not break. God's love does not grow stale. God never changes toward those who take refuge in him.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 138 (leaf n249), page image read twice, independently, on 2026-12-27: both reads agree with the base as corrected here: the base read तुटीना, corrected to the Dev print's तुटेना. 1915 print, printed p. 94, page image read once: reads प्रीति, as the base, for the Dev print's प्रीती.
 
 ## 4.8.31
@@ -325,7 +320,6 @@ Check: Dev print, printed p. 138 (leaf n249), page image read twice, independent
 EN (ours): So make friendship with God. Tell him your private concerns. Know that such is the mark of the eighth devotion.
 
 Status: print-checked  
-Guide: no  
 Check: Dev print, printed p. 138 (leaf n249), page image read twice, independently, on 2026-12-27: both reads agree with the base as corrected here: the base read म्हणौनि, corrected to the Dev print's म्हणोनि. 1915 print, printed p. 94, page image read once: reads तयास for तयासी; देवासि for देवासी.
 
 ## 4.8.32

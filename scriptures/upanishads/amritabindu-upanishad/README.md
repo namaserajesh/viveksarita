@@ -222,7 +222,8 @@ text (1, 3, 6, 7, 9, 12, 15, 16, 17, 20) carries no caution.
 in water, for one self seen as many; 6, free of all taking sides, for a talk that has hardened; 17, two knowledges,
 for study that begins with words.
 
-**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+**Guide lines.** Three passages carry a `Guide: yes` line: 1, 12 and 20 (chosen by Rajesh Namase, 2026-12-29), each linked
+from `MAP.md` under the situations it answers.
 
 ## Corrections log
 

@@ -243,7 +243,8 @@ hold for it. 1.2.2 is in no index; 1.3.10 stands in Index B for its last words, 
 knowing is Brahman, for a talk on knowing itself; 1.3.13, this very person seen as Brahman, for finding
 nothing here to call another; 3.1.1, who is this self that we meditate on, for the question behind the senses.
 
-**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+**Guide lines.** One passage carries a `Guide: yes` line: 3.1.1 (chosen by Rajesh Namase, 2026-12-29), each linked
+from `MAP.md` under the situations it answers.
 
 ## Corrections log
 

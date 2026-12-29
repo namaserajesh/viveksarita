@@ -27,6 +27,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 238, page image read twice in
 EN (ours): The seer said to them: Live here a year more with discipline, chastity and faith, then ask your questions as you wish; if we know, we will tell you everything.
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, printed p. 239, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 238), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 257), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 167-168: reads पृच्छथ for पृच्छत, and prints सवत्स्यथ, no anusvara visible, for संवत्स्यथ. Basu PDF 162: reads पृच्छथ for पृच्छत.
 
 ## 1.3
@@ -199,4 +200,5 @@ Check: base: the 1910 Vani Vilas print, printed p. 248, page image read twice in
 EN (ours): That stainless world of Brahma belongs to those in whom there is no crookedness, no untruth and no deceit.
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, printed p. 249, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 248), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 267), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 181-182: agrees. Basu PDF 173: prints तेषामसो for तेषामसौ, a likely misprint (its gloss has असौ); otherwise agrees.

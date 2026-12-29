@@ -37,7 +37,7 @@ ovis; each Check line, after "Our meaning:", gives the reading's answer or names
 was finished the same day: a second reader read the Dev page images for all 100 ovis (see Verification). Stage 4 is done in part: 86
 of the 100 ovis may be offered as guidance (all but 11.5.17, 11.5.23, 12.9.17 to 12.9.27 and 12.10.35), and none is marked
 safe for a group. Topic tags were added on 2026-11-29: 69 accepted tags on 59 ovis, 65 of them, on 55 ovis, in use. One ovi,
-12.10.7, is in a reading path, and nine are named in topic introductions. No ovi is in an index below or in `MAP.md`. Stage 5, the fresh-context review, is
+12.10.7, is in a reading path, and nine are named in topic introductions. No ovi of the pilot is in an index below or in `MAP.md`. Stage 5, the fresh-context review, is
 still to come.
 
 **Build status of the five sections.** The prints were read on 2026-12-27 (4.3, 4.8, 11.8, 20.4) and 2026-12-29 (6.1), and
@@ -45,8 +45,8 @@ the files were built on 2026-12-29. The English of the four was read against the
 2026-12-27: 15 of its 112 lines were changed, and no line is marked unsettled. The English of 6.1 was written on 2026-12-29
 and read against the Marathi by a separate reader the same day, who also read the other four sections once more: 14 lines
 were changed (12 in 6.1, with 4.3.20 and 4.8.8). Where a word can be read in two ways, the Check line says so after "Our meaning:". Stage 4 is
-not done: no ovi of the five is in an index, in `MAP.md`, in a curated list or in the topic tags, and none is offered as
-guidance (see Not yet done). Their cautions are written and stand on the ovis.
+done in part: 22 ovis of the five are offered as guidance and linked from `MAP.md` (chosen by Rajesh Namase, 2026-12-29;
+see Guide lines under Not yet done); none is in an index, in a curated list or in the topic tags. Their cautions are written and stand on the ovis.
 
 ## Who speaks
 
@@ -81,8 +81,8 @@ Marathi ovi has no fixed syllable count, so `tools/check_meter.py` skips this fo
 
 ## How to use a line
 
-Of the pilot, 86 ovis may be offered as guidance to one reader; none is offered for a group, and none of the five sections
-is offered at all. When a line is used, quote the Marathi exactly from the file with its number, and give our meaning in the same message; in a
+Of the pilot, 86 ovis may be offered as guidance to one reader; none is offered for a group. Of the five sections, 22 ovis
+may be offered to one reader. When a line is used, quote the Marathi exactly from the file with its number, and give our meaning in the same message; in a
 mixed-faith group, use only lines that do not name God.
 
 ## Index A: for groups
@@ -311,33 +311,18 @@ in that pass.
 
 ## Not yet done
 
-- **The five sections are for reading only until Rajesh Namase chooses the lines that may guide.** Every ovi of 4.3, 4.8, 6.1,
-  11.8 and 20.4 that no caution already keeps out of guidance carries `Guide: no` (109 ovis; 34 more are kept out by
-  their caution). Candidates, each `print-checked`, without a caution, and devotional, so only for a reader who shares the tradition:
-
-| Ovi | What it could answer |
-|---|---|
-| 4.3.8, 4.3.10 | Keeping a practice through good days and bad |
-| 4.8.17 | What a firm friendship with God asks: inner firmness, with discernment |
-| 4.8.28, 4.8.30 | God's compassion does not change |
-| 6.1.15 | Where to begin when God is not clear: good company |
-| 6.1.16, 6.1.18 | How to know a saint |
-| 6.1.31 | Why to look for one who knows, read with the caution on 4.8.32 |
-| 11.8.14, 11.8.18 | Looking everywhere but within |
-| 11.8.24 | Who am I, and where from |
-| 20.4.2, 20.4.18 | Trusting direct experience over guesswork |
-| 20.4.17 | Good company as rest for the mind |
-| 20.4.26 | Work has strength, and needs the Lord's presence |
-| 20.4.30 | Going step by step to the root |
-
-- For `MAP.md`, once chosen: 6.1.15 (unsure about God), 4.3.10 (a run of bad days), 11.8.18 (searching outside for what is
-  within), 20.4.18 (whom or what to believe).
+- **Guide lines of the five sections.** 22 ovis are offered as guidance and linked from `MAP.md` under the situations they
+  answer (chosen by Rajesh Namase, 2026-12-29): 4.3.6, 4.3.7, 4.3.9, 4.3.10, 4.3.14; 4.8.16, 4.8.17, 4.8.18, 4.8.26, 4.8.30, 4.8.31;
+  6.1.15, 6.1.29; 11.8.9, 11.8.13, 11.8.18, 11.8.24, 11.8.25; 20.4.1, 20.4.4, 20.4.17, 20.4.18. Every other ovi of the five that no
+  caution already keeps out of guidance carries `Guide: no` (87 ovis; 34 more are kept out by their caution). Candidates for a
+  later choice, each `print-checked` and without a caution: 4.3.8, 4.8.28, 6.1.16, 6.1.18, 6.1.31 (read with the caution on 4.8.32),
+  11.8.14, 20.4.2, 20.4.26 and 20.4.30.
 - A decision on the three doubtful ovis of these sections (4.3.19, 11.8.4, 20.4.13).
 - A third reading for the nine open ovis (11.5.18, 11.5.21, 11.5.23, 12.9.20, 12.9.24, 12.9.26, 12.10.8, 12.10.11, 12.10.35); a dictionary of old Marathi would likely settle most
   of the words.
 - A better scan of the Dev pages for the three letters not legible (11.5.21, 12.9.26, 12.10.42); a second
   whole-ovi read of the Dev pages for the 12 corrected ovis, after which they could rise to `print-checked`; and a
   decision on the four doubtful ovis (11.5.15, 11.5.17, 12.9.1, 12.10.34), which needs a third print or the manuscript.
-- The rest of stage 4: the two indexes and `MAP.md` for all eight samasas, and topic tags for the five sections. Stage 5
+- The rest of stage 4: the two indexes for all eight samasas, `MAP.md` for the pilot, and topic tags for the five sections. Stage 5
   (fresh-context review) for the pilot.
 - The other six samasas of the selection.

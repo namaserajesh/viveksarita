@@ -263,7 +263,8 @@ text (2, 3, 4, 6, 7, 11, 13, 15, 20, 21, 31, 32, 36, 37) carries no caution.
 as abiding in bliss, for happiness without a promise; 32, the wise one, for the awareness within all; 37, what is to
 be accepted, for one's own nature as consciousness alone.
 
-**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+**Guide lines.** One passage carries a `Guide: yes` line: 20 (chosen by Rajesh Namase, 2026-12-29), each linked
+from `MAP.md` under the situations it answers.
 
 ## Corrections log
 

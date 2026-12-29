@@ -5,6 +5,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- 49 more lines an answer may quote, from the texts released on 2026-12-29 (chosen by Rajesh Namase, 2026-12-29): 27 from ten
+  Upanishads (Shvetashvatara 8; Mundaka 4; Prashna and Amritabindu 3 each; Kaivalya, Skanda and Taittiriya 2 each; Aitareya,
+  Niralamba and Surya 1 each), now `Guide: yes`, and 22 ovis of the Dasbodh sections on God, no longer held back. Each is
+  linked from `MAP.md` under the situations it answers, 86 links in all.
 - Indexes, caution lines and introductions for six more unreleased Upanishads (GitHub issue #235, batches D4, D6 and D7):
   Brihadaranyaka, Chandogya, Akshi, Adhyatma, Pranagnihotra and Mudgala; 646 passages now carry a caution line. A second
   reader read every passage against them: false claims about health and the body are called wrong, the violence of

@@ -13,7 +13,7 @@ The *Taittiriya Upanishad*: three vallis, 31 anuvakas, all stored, one file per 
 2026-12-29; no MAP row is added, and MAP candidates are listed below. The introduction below is approved after cross review (see the
 Corrections log). Stage 5 (the final review) and a second pair of blind reads of the base print done 2026-12-29.
 Registered in `docs/texts.json` and released
-to the public site on 2026-12-29, in the `reading` layer, with no guide lines. The base print is confirmed
+to the public site on 2026-12-29, in the `reading` layer, with two guide lines (chosen by Rajesh Namase, 2026-12-29). The base print is confirmed
 (Rajesh Namase, 2026-12-29).
 Passages already in the Vedic selection (1.11.1, 1.11.2, and excerpts of 1.11.3 and 3.10.1) stay there; stage 3 reuses
 their approved English word for word where the words are the same. The peace chant kept there, सह नाववतु, is not stored
@@ -270,7 +270,8 @@ thanking a teacher; 2.1, truth, knowledge, without end, for what Brahman is said
 already carries for 1.11.1 and 1.11.2 from the Vedic selection stay as they are; no second row for the same
 line.
 
-**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+**Guide lines.** Two anuvakas carry a `Guide: yes` line: 3.2 and 3.9 (chosen by Rajesh Namase, 2026-12-29), each linked
+from `MAP.md` under the situations it answers.
 
 ## Corrections log
 

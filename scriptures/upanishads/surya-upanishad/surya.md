@@ -27,6 +27,7 @@ Check: base: the 1921 Adyar print, printed p. 502, page image read twice indepen
 EN (ours): Om, bhuh, bhuvah, suvah. On that splendor of the god Savitar, worthy of choice, let us meditate, who may urge our thoughts forward.
 
 Status: print-checked  
+Guide: yes  
 Check: base: the 1921 Adyar print, printed p. 503, page image read twice independently on 2026-12-23 (leaf n532; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 441 and 442, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 3

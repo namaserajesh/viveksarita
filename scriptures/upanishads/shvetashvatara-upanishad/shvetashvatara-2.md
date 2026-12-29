@@ -104,6 +104,7 @@ Check: base: Varma 1916, printed p. 36, page image read twice independently on 2
 EN (ours): One should practice in a level, clean place free of pebbles, fire and sand, pleasing to the mind by sound, water, shelter and the like, not painful to the eye, in a cave sheltered from wind.
 
 Status: print-checked
+Guide: yes  
 Check: base: Varma 1916, printed p. 36, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match). Witness: Nirnaya printed p. 122: agrees in words.
 
 ## 2.11
@@ -150,6 +151,7 @@ Check: base: Varma 1916, printed p. 39, page image read twice independently on 2
 EN (ours): As a disc (of metal) smeared with clay shines bright when cleaned, so the embodied one, seeing the truth of the self, becomes one, fulfilled and free of sorrow.
 
 Status: witness-checked
+Guide: yes  
 Check: base: Varma 1916, printed p. 39, page image read twice independently on 2026-12-14 and twice again, blind, on 2026-12-29 (the new reads match; तद्वाऽऽत्मतत्त्वं with the double avagraha, as printed). Witness: Nirnaya printed p. 122: reads तत्सुधातम् for base तत्सुधान्तम्, and तद्वात्मतत्त्वं without avagrahas; otherwise agrees, including मृदयोपलिप्तं and भ्राजते.
 
 ## 2.15

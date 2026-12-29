@@ -31,6 +31,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 85-86, pa
 EN (ours): He knew food as Brahman, for from food these beings are born, by food, born, they live, and into food they go and enter. Knowing this, he went again to his father Varuna: "Teach me Brahman, sir." He said to him: seek to know Brahman by austerity; austerity is Brahman. He practiced austerity; having practiced austerity.
 
 Status: print-checked
+Guide: yes  
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87, page image read twice independently on 2026-12-14 (Base printed pp. 87. A and B match in every letter.). Read twice again, blind, on 2026-12-29: both reads agree with the stored text on every letter, and the witness has no difference in words, so the status is print-checked since that date. Witness: Nirnaya Sagar 1925, printed p. 26. Witness agrees in words.
 
 ## 3.3
@@ -141,6 +142,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 90-91, pa
 EN (ours): Make food plentiful; that is the vow. Earth is food; space eats food. Space stands on earth, and earth stands on space. So food stands on food. One who knows this food standing on food stands firm, has food and eats food, becomes great in offspring and cattle and the light of sacred learning, great in fame.
 
 Status: print-checked
+Guide: yes  
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 91, page image read twice independently on 2026-12-14 (Base printed pp. 91. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 27. Witness agrees in words.
 
 ## 3.10

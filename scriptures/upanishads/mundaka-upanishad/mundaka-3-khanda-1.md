@@ -11,6 +11,7 @@ The first khanda of the third Mundaka of the Mundaka Upanishad (तृतीय�
 EN (ours): Two birds, close companions, cling to the same tree. One of them eats the sweet fruit; the other, not eating, looks on.
 
 Status: print-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, printed p. 59, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n84), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n78), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 310 to 312: agrees in words, स्वाद्वत्त्यनश्नन् joined by sandhi; a round blot over द्वा, larger than the anusvaras of this type and left of their place, is ink and no letter; Basu's 1911 print (Madhva's text), PDF p. 265: agrees in words, स्वाद्वत्त्यनश्नन् joined by sandhi and अनश्नन्नन्यो अभिचाकशीति left open; the last stroke of सखाया is damaged (its gloss has सखाया). The first read of Basu had सखायः, and the second read of Roer द्वां; a third, enlarged look on 2026-12-24 shows सखाया, and द्वा with a blot.
 
 ## 3.1.2

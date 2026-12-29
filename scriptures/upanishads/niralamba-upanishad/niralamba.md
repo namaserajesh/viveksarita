@@ -236,6 +236,7 @@ Check: base: the 1921 Adyar print, printed p. 187, page image read twice indepen
 EN (ours): Bondage is the notion of ego, of being the doer and the rest.
 
 Status: print-checked  
+Guide: yes  
 Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 21

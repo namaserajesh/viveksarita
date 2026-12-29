@@ -13,6 +13,7 @@ The 4 passages of adhyaya 3 of the Aitareya Upanishad, one khanda (3.1), from th
 EN (ours): Who is this self that we meditate on? Which of the two (what one perceives by, or the one who perceives) is the self? (Is it) that by which one sees, or that by which one hears, or that by which one smells scents, or that by which one utters speech, or that by which one tells the sweet from what is not sweet?
 
 Status: print-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, printed p. 287, page image read twice independently on 2026-12-22 from the clear scan (leaf n312; see README.md), the two reads agreeing on every letter. The print has no object word with पश्यति or शृणोति; kept as printed. Witness: the 1925 Nirnaya Sagar print, printed p. 30, page image read once on 2026-12-22: agrees.
 
 ## 3.1.2
