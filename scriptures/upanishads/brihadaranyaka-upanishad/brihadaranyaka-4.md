@@ -47,6 +47,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 494 and 495, page image read twice independently on 2026-12-24 (leaves n160 and n161; see README.md), the two reads agreeing on every letter. The print writes ꣳ in किꣳ, व्याख्यानानीष्टꣳ, हस्त्यृषभꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 99 and 100, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to or about a person who cannot speak: it asks what there could be for one who does not speak. Readable, never guidance.
+
 ## 4.1.3
 
 यदेव ते कश्चिदब्रवीत्तच्छृणवामेत्यब्र-  
@@ -76,6 +78,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 498 and 499, page image read twice independently on 2026-12-24 (leaves n164 and n165; see README.md), the two reads agreeing on every letter. The print writes ꣳ in किꣳ, हस्त्यृषभꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 100, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone who fears for their life or has survived violence: it uses the fear of being killed as an example. Never quote it as leave to take what should not be taken. Readable, never guidance.
+
 ## 4.1.4
 
 यदेव ते कश्चिदब्रवीत्तच्छृणवामेत्यब्र-  
@@ -102,6 +106,8 @@ EN (ours): (Yajnavalkya said:) Let us hear whatever anyone has told you. (Janaka
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 499 and 500, page image read twice independently on 2026-12-24 (leaves n165 and n166; see README.md), the two reads agreeing on every letter. The print writes ꣳ in किꣳ, हस्त्यृषभꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 100, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to or about a person who is blind or losing their sight: it asks what there could be for one who does not see. Readable, never guidance.
 
 ## 4.1.5
 
@@ -131,6 +137,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 501, page image read twice independently on 2026-12-24 (leaf n167; see README.md), the two reads agreeing on every letter. The print writes ꣳ in किꣳ, श्रोत्रꣳ, नैनꣳ, हस्त्यृषभꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 100, page image read twice independently on 2026-12-24: differs in words: it lacks अन्तं between नैवास्या and गच्छत्यनन्ता.
 
+**Do not use in groups:** Never quote to or about a person who is deaf or losing their hearing: it asks what there could be for one who does not hear. Readable, never guidance.
+
 ## 4.1.6
 
 यदेव ते कश्चिदब्रवीत्तच्छृणवामेत्यब्र-  
@@ -157,6 +165,8 @@ EN (ours): (Yajnavalkya said:) Let us hear whatever anyone has told you. (Janaka
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 502 and 503, page image read twice independently on 2026-12-24 (leaves n168 and n169; see README.md), the two reads agreeing on every letter. The print writes ꣳ in किꣳ, हस्त्यृषभꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 100 and 101, page image read twice independently on 2026-12-24: differs in words, reading तथा मातृमान्पितृमानाचार्यवान्ब्रूयात्तथा for यथा मातृमान्पितृमानाचार्यवान्ब्रूयात्तथा; प्रतिष्ठा न for प्रतिष्ठां न.
+
+**Do not use in groups:** Never quote to a person or couple without children, to someone who has lost a child, or to parents of daughters: it names the birth of a son as bliss. Never quote to or about a person with dementia, a mental illness or an intellectual disability: it asks what there could be for one who has no mind. Readable, never guidance.
 
 ## 4.1.7
 
@@ -372,6 +382,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 541, page image read twice independently on 2026-12-24 (leaf n207; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in सꣳसृज्यते (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 102, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to a new or expecting parent, to someone facing death or to the bereaved: it says that birth joins a person with evils and that dying leaves them behind. Never quote it to anyone who may be thinking of suicide. Readable, never guidance.
+
 ## 4.3.9
 
 तस्य वा एतस्य पुरुषस्य द्वे एव स्थाने  
@@ -444,6 +456,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 550 and 551, page image read twice independently on 2026-12-24 (leaves n216 and n217; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 103, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone troubled by nightmares or grieving a partner's betrayal, or to a child: it speaks of dreams of pleasure with women and of fear. Readable, never guidance.
+
 ## 4.3.14
 
 आराममस्य पश्यन्ति न तं पश्यति  
@@ -460,6 +474,8 @@ EN (ours): (People) see its pleasure ground; no one sees it. They say: One shoul
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 551, page image read twice independently on 2026-12-24 (leaf n217; see README.md), the two reads agreeing on every letter. The print writes ꣳ in दुर्भिषज्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 103, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote as medical advice, or to someone who is ill or disabled or who cares for a person in a coma: it holds an old belief that sudden waking brings an illness hard to heal. Readable, never guidance.
 
 ## 4.3.15
 
@@ -550,6 +566,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 564, page image read twice independently on 2026-12-24 (leaf n230; see README.md), the two reads agreeing on every letter. The print writes ꣳ in राजेवाहमेवेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 103, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone living with nightmares, trauma or violence: it puts dreams of being killed and chased down to ignorance. Readable, never guidance.
+
 ## 4.3.21
 
 तद्वा अस्यैतदतिच्छन्दा अपहतपा-  
@@ -566,6 +584,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 568, page image read twice independently on 2026-12-24 (leaf n234; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अपहतपाप्माभयꣳ, अस्यैतदाप्तकाममात्मकाममकामꣳ, रूपꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 103 and 104, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone hurt in love, widowed or abused, nor to a child: it uses the embrace of a man and a woman as its image. Readable, never guidance.
+
 ## 4.3.22
 
 अत्र पितापिता भवति मातामाता  
@@ -581,6 +601,8 @@ EN (ours): Here a father is no father, a mother no mother, the worlds no worlds,
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 571 and 572, page image read twice independently on 2026-12-24 (leaves n237 and n238; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 104, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to a grieving parent or child, to an adopted person or to anyone who has lost or ended a pregnancy: it says that a father is no father and names the killer of an unborn child. Never quote it to or about anyone because of caste, or to excuse a crime. Readable, never guidance.
 
 ## 4.3.23
 
@@ -770,6 +792,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 594, page image read twice independently on 2026-12-24 (leaf n260; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सुसमाहितमुत्सर्जद्यायादेवमेवायꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: differs in words, reading प्राज्ञेनात्मनान्वारूढमुत्सर्जन्याति for प्राज्ञेनात्मनान्वारूढ उत्सर्जन्याति.
 
+**Do not use in groups:** Never quote to a dying person, to anyone at a deathbed or to the bereaved: it describes the groaning and gasping of the dying. Readable, never guidance.
+
 ## 4.3.36
 
 स यत्रायमणिमानं न्येति जरया वो-  
@@ -784,6 +808,8 @@ EN (ours): When this (body) comes to thinness, when it sinks into thinness throu
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 596, page image read twice independently on 2026-12-24 (leaf n262; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: differs in words, reading वोपतपन्तावाणिमानं for वोपतपता वाणिमानं; वौदुम्बरं for वोदुम्बरं.
+
+**Do not use in groups:** Never quote to someone old, wasting, seriously ill or dying, or to their family: it describes the body growing thin and life coming loose from it. Readable, never guidance.
 
 ## 4.3.37
 
@@ -812,6 +838,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 600, page image read twice independently on 2026-12-24 (leaf n266; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to a dying person, to anyone at a deathbed or to the bereaved: it describes the last breath. Readable, never guidance.
+
 ## 4.4.1
 
 स यत्रायमात्माबल्यं न्येत्य संमोह-  
@@ -825,6 +853,8 @@ EN (ours): When this self comes to weakness and comes, as it were, to bewilderme
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 601, page image read twice independently on 2026-12-24 (leaf n267; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to a dying person, to anyone at a deathbed or to the bereaved: it describes weakness, confusion and the loss of sight at death. Readable, never guidance.
 
 ## 4.4.2
 
@@ -848,6 +878,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 603 and 604, page image read twice independently on 2026-12-24 (leaves n269 and n270; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in प्राणमनूत्क्रामन्तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: differs in words, reading स विज्ञातमेवान्ववक्रामति for सविज्ञानमेवान्ववक्रामति.
 
+**Do not use in groups:** Never quote to a dying person, to anyone at a deathbed or to the bereaved: it describes the senses failing one by one and life leaving the body. Readable, never guidance.
+
 ## 4.4.3
 
 तद्यथा तृणजलायुका तृणस्यान्तं ग-  
@@ -861,6 +893,8 @@ EN (ours): As a grass leech, having gone to the end of a blade of grass, steps o
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 608 and 609, page image read twice independently on 2026-12-24 (leaves n274 and n275; see README.md), the two reads agreeing on every letter. The print writes ꣳ in गत्वान्यमाक्रममाक्रम्यात्मानमुपसꣳहरत्येवमेवायमात्मेदꣳ, गमयित्वान्यमाक्रममाक्रम्यात्मानमुपसꣳहरति (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to a dying person or to the bereaved: it speaks of the self striking down the body at death. Readable, never guidance.
 
 ## 4.4.4
 
@@ -877,6 +911,8 @@ EN (ours): As a goldsmith takes a measure of gold and fashions another form, new
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 610, page image read twice independently on 2026-12-24 (leaf n276; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कल्याणतरꣳ, एवमेवायमात्मेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 105, page image read twice independently on 2026-12-24: differs in words, reading मात्रामुपादायान्यन्नवतरं for मात्रामपादायान्यन्नवतरं.
+
+**Do not use in groups:** Never quote to a dying person or to the bereaved, to whom it may sound as if the body they love is only cast off; never quote it to anyone who may be thinking of suicide, since it promises a more beautiful form after death. Readable, never guidance.
 
 ## 4.4.5
 
@@ -900,6 +936,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 611, page image read twice independently on 2026-12-24 (leaf n277; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 105 and 106, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone who is ill, poor, disabled or in misfortune, or about them: it can be heard as saying that their own evil deeds made them so. Never aim the words on one who does evil at any person: they call that person evil. Readable, never guidance.
+
 ## 4.4.6
 
 तदेष श्लोको भवति । तदेव सक्तः  
@@ -916,6 +954,8 @@ EN (ours): On this there is this verse: Attached, one goes together with the wor
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 615, page image read twice independently on 2026-12-24 (leaf n281; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to a dying person or to the bereaved: it says that one who desires must come back to this world, and can be heard as a judgment on the one who died. Readable, never guidance.
 
 ## 4.4.7
 
@@ -934,6 +974,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 624, page image read twice independently on 2026-12-24 (leaf n290; see README.md), the two reads agreeing on every letter. The print writes ꣳ in शयीतैवमेवेदꣳ, शरीरꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: differs in words, reading यद्यथाऽहिनिर्ल्वयनी for तद्यथाहिनिर्ल्वयनी.
 
+**Do not use in groups:** Never quote to a dying person or to the bereaved: it likens the body to the dead skin that a snake has cast off. Readable, never guidance.
+
 ## 4.4.8
 
 तदेते श्लोका भवन्ति । अणुः पन्था  
@@ -946,6 +988,8 @@ EN (ours): On this there are these verses: The path is subtle, stretched out, an
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 627, page image read twice independently on 2026-12-24 (leaf n293; see README.md), the two reads agreeing on every letter. The print writes ꣳ in माꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to anyone who may be thinking of suicide: it speaks of going up from here to heaven, set free. Readable, never guidance.
 
 ## 4.4.9
 
@@ -971,6 +1015,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 631, page image read twice independently on 2026-12-24 (leaf n297; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विद्यायाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to the bereaved, to someone in despair or to a student proud of study: it threatens blind darkness. Readable, never guidance.
+
 ## 4.4.11
 
 अनन्दा नाम ते लोका अन्धेन तम-  
@@ -983,6 +1029,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 631, page image read twice independently on 2026-12-24 (leaf n297; see README.md), the two reads agreeing on every letter. The print writes ꣳ in ताꣳस्ते, प्रेत्याभिगच्छन्त्यविद्वाꣳसोऽबुधो (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to the bereaved, to a dying person or about anyone who has died: it says that those who do not know go to worlds of darkness. Readable, never guidance.
+
 ## 4.4.12
 
 आत्मानं चेद्विजानीयादयमस्मीति पू-  
@@ -994,6 +1042,8 @@ EN (ours): If a person should understand the self, thinking: I am this, then wan
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 632, page image read twice independently on 2026-12-24 (leaf n298; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone in pain, feverish or ill: it can be heard as saying that they suffer only because they do not know. Readable, never guidance.
 
 ## 4.4.13
 
@@ -1018,6 +1068,8 @@ EN (ours): Being right here, we come to know it. If not, (I am) without knowledg
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 634, page image read twice independently on 2026-12-24 (leaf n300; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: differs in words, reading चेदवेदीर्महती for चेदवेदिर्महती.
+
+**Do not use in groups:** Never quote to the bereaved or to someone in despair: it says that those who do not know go to sorrow. Readable, never guidance.
 
 ## 4.4.15
 
@@ -1078,6 +1130,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 637, page image read twice independently on 2026-12-24 (leaf n303; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 106, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to a dying person or to the bereaved: it speaks of going from death to death. Readable, never guidance.
+
 ## 4.4.20
 
 एकधैवानुद्रष्टव्यमेतदप्रमयं ध्रुवम् ।  
@@ -1134,6 +1188,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 640 and 641, page image read twice independently on 2026-12-24 (leaves n306 and n307; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in विद्वाꣳसः (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 106 and 107, page image read twice independently on 2026-12-24: differs in words, reading सज्जतेऽसितो for सज्यतेऽसितो.
 
+**Do not use in groups:** Never quote to someone without children, or who longs for or has lost a child: it sets offspring aside. Never quote it to press anyone to leave their family or to fast, nor to excuse a wrong because deeds do not burn the one who knows. Never quote it to rank anyone by birth: it names Brahmins as those who seek to know the self. Readable, never guidance.
+
 ## 4.4.23
 
 तदेतदृचाभ्युक्तम् । एष नित्यो महि-  
@@ -1156,6 +1212,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 653 and 654, page image read twice independently on 2026-12-24 (leaves n319 and n320; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 107, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to excuse a wrong, as if evil could not touch the one who does it; nor to anyone under the sway of a teacher or group, since a king here gives his people and himself into service. Never quote it to rank anyone by birth. Readable, never guidance.
+
 ## 4.4.24
 
 स वा एष महानज आत्मान्नादो वसु-  
@@ -1166,6 +1224,8 @@ EN (ours): This is the great unborn self, the eater of food, the giver of wealth
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 656, page image read twice independently on 2026-12-24 (leaf n322; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 107, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone in debt or need as a promise of money. Readable, never guidance.
 
 ## 4.4.25
 
@@ -1193,6 +1253,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 660, page image read twice independently on 2026-12-24 (leaf n326; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 107, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to a woman, or about women: it sets "a woman's knowing" below the knowledge of Brahman. Readable, never guidance.
+
 ## 4.5.2
 
 मैत्रेयीति होवाच याज्ञवल्क्यः प्रव्र-  
@@ -1204,6 +1266,8 @@ EN (ours): Maitreyi, said Yajnavalkya, I am about to go forth, my dear, from thi
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 660, page image read twice independently on 2026-12-24 (leaf n326; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 107, page image read twice independently on 2026-12-24: differs in words, reading अरेऽयमस्मात्स्थानादस्मि for अरेऽहमस्मात्स्थानादस्मि.
+
+**Do not use in groups:** Never quote to someone whose husband, wife or parent has left or is leaving them: a man tells his wife that he is going away. Readable, never guidance.
 
 ## 4.5.3
 
@@ -1219,6 +1283,8 @@ EN (ours): Maitreyi said: If now, sir, this whole earth, filled with wealth, wer
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 661, page image read twice independently on 2026-12-24 (leaf n327; see README.md), the two reads agreeing on every letter. The print writes ꣳ in जीवितꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 107, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone who is dying or poor: it says that there is no hope of deathlessness through wealth, and without what follows it is only the loss of hope. Readable, never guidance.
 
 ## 4.5.4
 
@@ -1284,6 +1350,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 662 and 663, page image read twice independently on 2026-12-24 (leaves n328 and n329; see README.md), the two reads differing in one letter (क्षत्त्रं and क्षत्रं in its last place), settled on the enlarged page image as क्षत्रं. The print writes ꣳ in इदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 107 and 108, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone whose marriage is in trouble, or who has lost a husband, a wife or a child: heard alone, it seems to say that no one is loved for their own sake. Readable, never guidance.
+
 ## 4.5.7
 
 ब्रह्म तं परादाद्योऽन्यत्रात्मनो ब्रह्म  
@@ -1302,6 +1370,8 @@ EN (ours): The sacred power abandons whoever knows the sacred power as apart fro
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 664, page image read twice independently on 2026-12-24 (leaf n330; see README.md), the two reads agreeing on every letter. The print writes ꣳ in भूतानीदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 108, page image read twice independently on 2026-12-24: differs in words, reading परादाद्योऽन्यात्रात्मनः सर्वं for परादाद्योऽन्यत्रात्मनः सर्वं.
+
+**Do not use in groups:** Never quote to someone devoted to a chosen god, about people of any faith, or to someone who feels abandoned: it says that the gods, and all beings, abandon whoever knows them as apart from the self. Readable, never guidance.
 
 ## 4.5.8
 
@@ -1379,6 +1449,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 665 and 666, page image read twice independently on 2026-12-24 (leaves n331 and n332; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सर्वासामपाꣳ, एकायनमेवꣳ, सर्वेषाꣳ, त्वगेकायनमेवꣳ, सर्वेषांꣳ, जिह्वैकायनमेवꣳ, चक्षुरेकायनमेवꣳ, शब्दानाꣳ, श्रोत्रमेकायनमेवꣳ, विद्यानाꣳ, हृदयमेकायनमेवꣳ, हस्तावेकायनमेवꣳ, पायुरेकायनमेवꣳ, पादावेकायनमेवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 108 and 109, page image read twice independently on 2026-12-24: differs in words, reading हस्तामेवेकायनमेवꣳ for हस्तावेकायनमेवꣳ.
 
+**Do not use in groups:** Never quote to a child or in mixed company without need: it names the organs of generation and excretion. Readable, never guidance.
+
 ## 4.5.13
 
 स यथा सैन्धवघनोऽनन्तरोऽबाह्यः  
@@ -1394,6 +1466,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 666 and 667, page image read twice independently on 2026-12-24 (leaves n332 and n333; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 109, page image read twice independently on 2026-12-24: differs in words, reading अरेऽहमात्माऽनन्तरोऽबाह्यः for अरेऽयमात्मानन्तरोऽबाह्यः.
 
+**Do not use in groups:** Never quote to the bereaved or the dying: it says that after departing there is no awareness, words that troubled Maitreyi herself. Readable, never guidance.
+
 ## 4.5.14
 
 सा होवाच मैत्रेय्यत्रैव मा भगवान्मो-  
@@ -1407,6 +1481,8 @@ EN (ours): Maitreyi said: Right here, sir, you have brought me into the midst of
 Status: print-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed p. 667, page image read twice independently on 2026-12-24 (leaf n333; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 109, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to the bereaved on its own: Maitreyi's alarm at the words of 4.5.13 is in it, and the answer needs what comes before and after. Readable, never guidance.
 
 ## 4.5.15
 
@@ -1433,6 +1509,8 @@ EN (ours): For where there is duality, as it were, there one sees another, there
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
 Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 668 and 669, page image read twice independently on 2026-12-24 (leaves n334 and n335; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इतरꣳ, कꣳ, विजानीयाद्येनेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 109, page image read twice independently on 2026-12-24: differs in words: it adds हि between न and गृह्यतेऽशीर्यो; it reads सज्जते सितो for सज्यतेऽसितो.
+
+**Do not use in groups:** Never quote to the bereaved who hope to see or speak with the dead again: it asks whom one would see or speak to, and with what. Never quote the end of it to someone whose husband, wife or parent has left: the husband goes away. Readable, never guidance.
 
 ## 4.6.1
 
