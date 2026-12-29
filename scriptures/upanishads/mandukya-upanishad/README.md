@@ -14,7 +14,7 @@ the 12 mantras were read again, twice independently, from a clearer scan of the 
 the text, the meanings, the statuses and the caution lines were applied the same day by a separate worker (see the
 corrections log). The introduction below was approved by Rajesh Namase on 2026-12-22. The text is registered in
 `docs/texts.json` and released to the public site on 2026-12-29 (Rajesh Namase, 2026-12-29); it has no guide
-lines and no painted cover.
+lines.
 
 **Name.** The print's title leaf names it माण्डूक्योपनिषत् (सगौडपादीयकारिका ॥ माण्डूक्योपनिषत् ॥
 श्रीमच्छङ्करभगवत्पादविरचितेन भाष्येण सहिता), read from the page image, so the registry carries that Devanagari title.
@@ -259,6 +259,6 @@ Namase to approve, in a separate change that edits the verse file.
 - **Witnesses:** Roer's and Basu's prints were read once, on 2026-12-14, and looked at again only at a few places in mantras
   5, 7 and 12.
 - **Guide lines:** none in the verse file; Rajesh Namase approves them first.
-- **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
+- **Cover:** painted (2026-12-29): three rings and one still point, for Om and its silence.
 
 Gaudapada's verses on this text are stored separately as the [Mandukya Karika](../mandukya-karika/README.md), a reading text only.

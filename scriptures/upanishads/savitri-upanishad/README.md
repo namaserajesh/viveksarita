@@ -235,4 +235,4 @@ The rest of the text (1 to 8, 10, 11) carries no caution line. Of these, 2, 4, 5
 - **MAP rows:** none yet; the candidates are listed above, under MAP candidates.
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
+- **Cover:** painted (2026-12-29): sun and sky, moon and stars, man and woman.

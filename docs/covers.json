@@ -1,4 +1,54 @@
 {
+ "Aitareya": {
+  "alt": "A dark sea at the beginning of the world, a golden light touching the water, and the first land with one young tree.",
+  "base": 0.66,
+  "bright": 0.0078,
+  "files": [
+   {
+    "bytes": 7510,
+    "file": "aitareya-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 30044,
+    "file": "aitareya-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(18 13 0)",
+  "fx": 0.5,
+  "fy": 0.54,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(28 22 1)"
+ },
+ "Amritabindu": {
+  "alt": "An old sage beside seven clay pots in moonlight, the same moon shining in each pot and in the pool.",
+  "base": 0.68,
+  "bright": 0.0152,
+  "files": [
+   {
+    "bytes": 10022,
+    "file": "amritabindu-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 39894,
+    "file": "amritabindu-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(20 11 1)",
+  "fx": 0.5,
+  "fy": 0.55,
+  "show": 0.52,
+  "show_big": 0.56,
+  "top": "rgb(40 27 4)"
+ },
  "Arthashastra": {
   "alt": "A seal ring and a tied scroll on a stone ledge.",
   "base": 0.68,
@@ -37,6 +87,56 @@
    "side": "rgb(15 22 29)"
   },
   "top": "rgb(27 37 47)"
+ },
+ "Atma": {
+  "alt": "A child happy at play with pebbles on a river bank in golden light while a log drifts by.",
+  "base": 0.66,
+  "bright": 0.0197,
+  "files": [
+   {
+    "bytes": 21014,
+    "file": "atma-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 87612,
+    "file": "atma-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(25 15 2)",
+  "fx": 0.35,
+  "fy": 0.52,
+  "show": 0.48,
+  "show_big": 0.55,
+  "top": "rgb(55 34 5)"
+ },
+ "Atmabodha": {
+  "alt": "A single open lotus on a dark lake with a small bright flame at its heart.",
+  "base": 0.64,
+  "bright": 0.0155,
+  "files": [
+   {
+    "bytes": 6282,
+    "file": "atmabodha-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 26140,
+    "file": "atmabodha-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(20 13 1)",
+  "fx": 0.5,
+  "fy": 0.52,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(30 21 1)"
  },
  "Chanakya": {
   "alt": "A teacher and a student on a terrace at twilight, a city on a river plain below.",
@@ -102,6 +202,56 @@
   },
   "top": "rgb(38 47 58)"
  },
+ "Ekakshara": {
+  "alt": "A golden bird flying across the great disk of the rising sun, a seer on a hilltop looking up.",
+  "base": 0.64,
+  "bright": 0.0226,
+  "files": [
+   {
+    "bytes": 18484,
+    "file": "ekakshara-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 78656,
+    "file": "ekakshara-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(22 13 1)",
+  "fx": 0.5,
+  "fy": 0.23,
+  "show": 0.54,
+  "show_big": 0.56,
+  "top": "rgb(47 28 2)"
+ },
+ "Garbha": {
+  "alt": "A mother to be resting in the lit doorway of a village house at night, an old woman with a lamp beside her.",
+  "base": 0.62,
+  "bright": 0.0191,
+  "files": [
+   {
+    "bytes": 18094,
+    "file": "garbha-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 75722,
+    "file": "garbha-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(21 15 3)",
+  "fx": 0.6,
+  "fy": 0.5,
+  "show": 0.46,
+  "show_big": 0.54,
+  "top": "rgb(25 18 3)"
+ },
  "Gita": {
   "alt": "A chariot with four white horses on a wide plain at dusk, two figures in it, a low sun behind.",
   "base": 0.68,
@@ -151,6 +301,31 @@
   "show": 0.43,
   "show_big": 0.52,
   "top": "rgb(35 25 2)"
+ },
+ "Kaivalya": {
+  "alt": "An old renouncer in meditation before a mountain cave at night, Shiva and Uma small and calm on a far snow peak above.",
+  "base": 0.66,
+  "bright": 0.0411,
+  "files": [
+   {
+    "bytes": 19826,
+    "file": "kaivalya-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 78348,
+    "file": "kaivalya-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(25 18 2)",
+  "fx": 0.5,
+  "fy": 0.5,
+  "show": 0.56,
+  "show_big": 0.55,
+  "top": "rgb(33 25 3)"
  },
  "Katha": {
   "alt": "A boy in white waiting on the steps of a vast stone mansion at twilight, a crowned figure with a lamp receiving him at the door.",
@@ -305,6 +480,56 @@
   },
   "top": "rgb(18 24 32)"
  },
+ "Mandukya": {
+  "alt": "A seer by a still lake before dawn, three rings of light spreading from one calm bright point on the water.",
+  "base": 0.66,
+  "bright": 0.0155,
+  "files": [
+   {
+    "bytes": 10052,
+    "file": "mandukya-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 45836,
+    "file": "mandukya-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(25 18 1)",
+  "fx": 0.5,
+  "fy": 0.53,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(33 24 3)"
+ },
+ "Mantrika": {
+  "alt": "A white swan alone on a still mountain lake at first light, seers sitting in a row on the shore.",
+  "base": 0.65,
+  "bright": 0.0246,
+  "files": [
+   {
+    "bytes": 11166,
+    "file": "mantrika-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 41328,
+    "file": "mantrika-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(20 15 1)",
+  "fx": 0.45,
+  "fy": 0.51,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(26 20 1)"
+ },
  "Meghaduta": {
   "alt": "A lone man on a hilltop speaking to a vast monsoon cloud drifting north, cranes beside it.",
   "base": 0.67,
@@ -344,6 +569,56 @@
   },
   "top": "rgb(35 44 54)"
  },
+ "Mundaka": {
+  "alt": "A seer and his questioner at a great fire on a hilltop at night, its sparks rising by the hundred into the stars.",
+  "base": 0.66,
+  "bright": 0.0171,
+  "files": [
+   {
+    "bytes": 16330,
+    "file": "mundaka-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 58936,
+    "file": "mundaka-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(25 14 0)",
+  "fx": 0.5,
+  "fy": 0.5,
+  "show": 0.5,
+  "show_big": 0.55,
+  "top": "rgb(23 13 1)"
+ },
+ "Niralamba": {
+  "alt": "A lone renouncer with empty hands walking over an empty plain of sand toward the dawn.",
+  "base": 0.65,
+  "bright": 0.0629,
+  "files": [
+   {
+    "bytes": 6328,
+    "file": "niralamba-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 27708,
+    "file": "niralamba-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(17 11 1)",
+  "fx": 0.5,
+  "fy": 0.55,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(38 26 2)"
+ },
  "Niti Shataka": {
   "alt": "A poet-king writing on palm leaves under a garden pavilion at dusk, people passing on the path below.",
   "base": 0.67,
@@ -368,6 +643,31 @@
   "show": 0.43,
   "show_big": 0.52,
   "top": "rgb(35 44 57)"
+ },
+ "Prashna": {
+  "alt": "Six men carrying firewood walk up a path to an old sage seated under a great fig tree.",
+  "base": 0.66,
+  "bright": 0.0385,
+  "files": [
+   {
+    "bytes": 24706,
+    "file": "prashna-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 101150,
+    "file": "prashna-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(24 15 1)",
+  "fx": 0.5,
+  "fy": 0.55,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(52 36 4)"
  },
  "Raghuvamsha": {
   "alt": "A royal barge with a gold canopy on a great river at dawn, a palace city on the bank.",
@@ -472,6 +772,56 @@
   },
   "top": "rgb(25 36 46)"
  },
+ "Sarvasara": {
+  "alt": "A stone pavilion at night with doorway inside doorway, and one small lamp burning at the center.",
+  "base": 0.7,
+  "bright": 0.014,
+  "files": [
+   {
+    "bytes": 9246,
+    "file": "sarvasara-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 35562,
+    "file": "sarvasara-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(15 12 0)",
+  "fx": 0.5,
+  "fy": 0.57,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(18 15 0)"
+ },
+ "Savitri": {
+  "alt": "A man and a woman side by side at a small fire on a hill, the sun low on one side of the sky, the moon and stars on the other.",
+  "base": 0.64,
+  "bright": 0.0117,
+  "files": [
+   {
+    "bytes": 10370,
+    "file": "savitri-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 40928,
+    "file": "savitri-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(18 8 1)",
+  "fx": 0.5,
+  "fy": 0.5,
+  "show": 0.52,
+  "show_big": 0.55,
+  "top": "rgb(30 17 2)"
+ },
  "Shakuntala": {
   "alt": "A young woman leaving a forest hermitage, a fawn tugging her garment, a sage watching at the gate.",
   "base": 0.67,
@@ -510,6 +860,131 @@
    "side": "rgb(20 25 30)"
   },
   "top": "rgb(41 50 58)"
+ },
+ "Shariraka": {
+  "alt": "A yogi seated on bare earth between a small fire, a stream, a tree bent by the wind and the open evening sky.",
+  "base": 0.66,
+  "bright": 0.0197,
+  "files": [
+   {
+    "bytes": 12556,
+    "file": "shariraka-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 50056,
+    "file": "shariraka-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(23 15 1)",
+  "fx": 0.6,
+  "fy": 0.53,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(30 21 1)"
+ },
+ "Shvetashvatara": {
+  "alt": "Two golden birds on one great fig tree at evening: one eats the fruit, the other only watches.",
+  "base": 0.69,
+  "bright": 0.0201,
+  "files": [
+   {
+    "bytes": 18438,
+    "file": "shvetashvatara-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 74394,
+    "file": "shvetashvatara-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(19 12 1)",
+  "fx": 0.5,
+  "fy": 0.53,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(61 41 9)"
+ },
+ "Skanda": {
+  "alt": "A man in meditation before a small stone temple at dawn, the same small light in his chest as in its doorway.",
+  "base": 0.69,
+  "bright": 0.0441,
+  "files": [
+   {
+    "bytes": 19726,
+    "file": "skanda-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 85622,
+    "file": "skanda-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(22 15 1)",
+  "fx": 0.5,
+  "fy": 0.53,
+  "show": 0.45,
+  "show_big": 0.52,
+  "top": "rgb(49 37 6)"
+ },
+ "Surya": {
+  "alt": "A man standing in a wide river at sunrise, pouring water from his raised hands to the sun.",
+  "base": 0.66,
+  "bright": 0.0265,
+  "files": [
+   {
+    "bytes": 7360,
+    "file": "surya-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 26206,
+    "file": "surya-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(30 21 1)",
+  "fx": 0.45,
+  "fy": 0.52,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(50 35 1)"
+ },
+ "Taittiriya": {
+  "alt": "An old teacher at a thatched forest school raising his hand in parting counsel to three students with bundles, a path leading home.",
+  "base": 0.66,
+  "bright": 0.0204,
+  "files": [
+   {
+    "bytes": 16460,
+    "file": "taittiriya-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 72874,
+    "file": "taittiriya-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(22 15 1)",
+  "fx": 0.4,
+  "fy": 0.56,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(44 31 5)"
  },
  "Uddhava": {
   "alt": "Two men seated under a great tree on a shore at sunset.",
@@ -560,6 +1035,31 @@
   "show": 0.43,
   "show_big": 0.52,
   "top": "rgb(29 37 48)"
+ },
+ "Vajrasuchika": {
+  "alt": "A sage, a scholar, a hunter, a potter, a fisherman and a farmer sitting as equals around one lamp by a river at evening.",
+  "base": 0.69,
+  "bright": 0.0249,
+  "files": [
+   {
+    "bytes": 19424,
+    "file": "vajrasuchika-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 83120,
+    "file": "vajrasuchika-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(27 15 4)",
+  "fx": 0.5,
+  "fy": 0.57,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(48 29 4)"
  },
  "Vedic": {
   "alt": "Three seated figures around a small fire on a river bank before sunrise.",

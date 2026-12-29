@@ -305,4 +305,4 @@ The rest of the text (2, 3, 5, 6, 19, 22) carries no caution line. Of these, 22,
 - **MAP rows:** none yet; the candidates are listed above, under MAP candidates.
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
+- **Cover:** painted (2026-12-29): a mother to be, by lamplight.

@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Painted covers for the twenty Upanishads on the shelf that still had a drawn one (Rajesh Namase, 2026-12-29: "Create images
+  for each like homepage images"; "Add all the missing images"), each a scene from the text itself, in the house style and
+  the Upanishads' olive gold. They stand on the home page, the Scriptures shelf and the text's own band.
+- Sanskrit names on the Mundaka and Prashna cards, मुण्डकोपनिषत् and प्रश्नोपनिषत् (Rajesh Namase, 2026-12-29), each as
+  its colophon in the 1925 print of the 108 Upanishads has it.
 - Thirteen Upanishads released, 297 passages: Aitareya, Amritabindu, Vajrasuchika, Niralamba, Sarvasara, Atma, Atmabodha,
   Ekakshara, Garbha, Mantrika, Shariraka, Surya and Savitri. Their base prints are confirmed (Rajesh Namase, 2026-12-29).
   They are in the reading section, with no guide lines.
@@ -43,6 +48,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
 ### Fixed
+- A text's own page: a long Sanskrit name ("तैत्तिरीयोपनिषत्") is set as large as its column allows and is no longer broken
+  before its last letter, the rule chapter pages already had.
 - Taittiriya and Shvetashvatara, read twice again, blind, from the page images of their base prints, and
   once more from the 1925 print they are compared with. The first readings had agreed on letters the pages do not have.
   The Sanskrit now follows the print in 4 anuvakas and 20 verses, misprints of the prints are named where the corrected

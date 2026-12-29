@@ -299,8 +299,8 @@
    "short": "Mundaka",
    "nav": null,
    "in_sentence": "the Mundaka Upanishad",
-   "sa": null,
-   "attested": null,
+   "sa": "मुण्डकोपनिषत्",
+   "attested": "scriptures/upanishads/mundaka-upanishad/README.md",
    "lang": "sa",
    "shelf": "scriptures",
    "folder": "scriptures/upanishads/mundaka-upanishad",
@@ -321,7 +321,15 @@
    "editions": [
     "vani-vilas-sankara-works-5-1910"
    ],
-   "cover": null
+   "cover": {
+    "master": "mundaka",
+    "base": 0.66,
+    "show": 0.5,
+    "show_big": 0.55,
+    "fx": 0.5,
+    "fy": 0.5,
+    "alt": "A seer and his questioner at a great fire on a hilltop at night, its sparks rising by the hundred into the stars."
+   }
   },
   {
    "id": "Mandukya",
@@ -351,7 +359,15 @@
    "editions": [
     "vani-vilas-sankara-works-5-1910"
    ],
-   "cover": null
+   "cover": {
+    "master": "mandukya",
+    "base": 0.66,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.53,
+    "alt": "A seer by a still lake before dawn, three rings of light spreading from one calm bright point on the water."
+   }
   },
   {
    "id": "Mandukya Karika",
@@ -388,8 +404,8 @@
    "short": "Prashna",
    "nav": null,
    "in_sentence": "the Prashna Upanishad",
-   "sa": null,
-   "attested": null,
+   "sa": "प्रश्नोपनिषत्",
+   "attested": "scriptures/upanishads/prashna-upanishad/README.md",
    "lang": "sa",
    "shelf": "scriptures",
    "folder": "scriptures/upanishads/prashna-upanishad",
@@ -411,7 +427,15 @@
    "editions": [
     "vani-vilas-sankara-works-4-1910"
    ],
-   "cover": null
+   "cover": {
+    "master": "prashna",
+    "base": 0.66,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.55,
+    "alt": "Six men carrying firewood walk up a path to an old sage seated under a great fig tree."
+   }
   },
   {
    "id": "Taittiriya",
@@ -440,7 +464,15 @@
    "editions": [
     "anandashram-taittiriya-1889"
    ],
-   "cover": null
+   "cover": {
+    "master": "taittiriya",
+    "base": 0.66,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.4,
+    "fy": 0.56,
+    "alt": "An old teacher at a thatched forest school raising his hand in parting counsel to three students with bundles, a path leading home."
+   }
   },
   {
    "id": "Shvetashvatara",
@@ -470,7 +502,15 @@
    "editions": [
     "varma-shvetashvatara-1916"
    ],
-   "cover": null
+   "cover": {
+    "master": "shvetashvatara",
+    "base": 0.69,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.53,
+    "alt": "Two golden birds on one great fig tree at evening: one eats the fruit, the other only watches."
+   }
   },
   {
    "id": "Aitareya",
@@ -500,7 +540,15 @@
    "editions": [
     "vani-vilas-sankara-works-5-1910"
    ],
-   "cover": null
+   "cover": {
+    "master": "aitareya",
+    "base": 0.66,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.54,
+    "alt": "A dark sea at the beginning of the world, a golden light touching the water, and the first land with one young tree."
+   }
   },
   {
    "id": "Kaivalya",
@@ -530,7 +578,15 @@
    "editions": [
     "nirnaya-sagar-108-upanishads-1925"
    ],
-   "cover": null
+   "cover": {
+    "master": "kaivalya",
+    "base": 0.66,
+    "show": 0.56,
+    "show_big": 0.55,
+    "fx": 0.5,
+    "fy": 0.5,
+    "alt": "An old renouncer in meditation before a mountain cave at night, Shiva and Uma small and calm on a far snow peak above."
+   }
   },
   {
    "id": "Amritabindu",
@@ -562,7 +618,15 @@
    "editions": [
     "nirnaya-sagar-108-upanishads-1925"
    ],
-   "cover": null
+   "cover": {
+    "master": "amritabindu",
+    "base": 0.68,
+    "show": 0.52,
+    "show_big": 0.56,
+    "fx": 0.5,
+    "fy": 0.55,
+    "alt": "An old sage beside seven clay pots in moonlight, the same moon shining in each pot and in the pool."
+   }
   },
   {
    "id": "Skanda",
@@ -592,7 +656,15 @@
    "editions": [
     "nirnaya-sagar-108-upanishads-1925"
    ],
-   "cover": null
+   "cover": {
+    "master": "skanda",
+    "base": 0.69,
+    "show": 0.45,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.53,
+    "alt": "A man in meditation before a small stone temple at dawn, the same small light in his chest as in its doorway."
+   }
   },
   {
    "id": "Vajrasuchika",
@@ -623,7 +695,15 @@
    "editions": [
     "adyar-samanya-vedanta-upanishads-1921"
    ],
-   "cover": null
+   "cover": {
+    "master": "vajrasuchika",
+    "base": 0.69,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.57,
+    "alt": "A sage, a scholar, a hunter, a potter, a fisherman and a farmer sitting as equals around one lamp by a river at evening."
+   }
   },
   {
    "id": "Niralamba",
@@ -653,7 +733,15 @@
    "editions": [
     "adyar-samanya-vedanta-upanishads-1921"
    ],
-   "cover": null
+   "cover": {
+    "master": "niralamba",
+    "base": 0.65,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.55,
+    "alt": "A lone renouncer with empty hands walking over an empty plain of sand toward the dawn."
+   }
   },
   {
    "id": "Sarvasara",
@@ -684,7 +772,15 @@
    "editions": [
     "adyar-samanya-vedanta-upanishads-1921"
    ],
-   "cover": null
+   "cover": {
+    "master": "sarvasara",
+    "base": 0.7,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.57,
+    "alt": "A stone pavilion at night with doorway inside doorway, and one small lamp burning at the center."
+   }
   },
   {
    "id": "Chandogya",
@@ -783,7 +879,15 @@
    "editions": [
     "adyar-samanya-vedanta-upanishads-1921"
    ],
-   "cover": null
+   "cover": {
+    "master": "atma",
+    "base": 0.66,
+    "show": 0.48,
+    "show_big": 0.55,
+    "fx": 0.35,
+    "fy": 0.52,
+    "alt": "A child happy at play with pebbles on a river bank in golden light while a log drifts by."
+   }
   },
   {
    "id": "Atmabodha",
@@ -818,7 +922,15 @@
    "editions": [
     "adyar-samanya-vedanta-upanishads-1921"
    ],
-   "cover": null
+   "cover": {
+    "master": "atmabodha",
+    "base": 0.64,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.52,
+    "alt": "A single open lotus on a dark lake with a small bright flame at its heart."
+   }
   },
   {
    "id": "Ekakshara",
@@ -849,7 +961,15 @@
    "editions": [
     "adyar-samanya-vedanta-upanishads-1921"
    ],
-   "cover": null
+   "cover": {
+    "master": "ekakshara",
+    "base": 0.64,
+    "show": 0.54,
+    "show_big": 0.56,
+    "fx": 0.5,
+    "fy": 0.23,
+    "alt": "A golden bird flying across the great disk of the rising sun, a seer on a hilltop looking up."
+   }
   },
   {
    "id": "Garbha",
@@ -879,7 +999,15 @@
    "editions": [
     "adyar-samanya-vedanta-upanishads-1921"
    ],
-   "cover": null
+   "cover": {
+    "master": "garbha",
+    "base": 0.62,
+    "show": 0.46,
+    "show_big": 0.54,
+    "fx": 0.6,
+    "fy": 0.5,
+    "alt": "A mother to be resting in the lit doorway of a village house at night, an old woman with a lamp beside her."
+   }
   },
   {
    "id": "Mantrika",
@@ -909,7 +1037,15 @@
    "editions": [
     "adyar-samanya-vedanta-upanishads-1921"
    ],
-   "cover": null
+   "cover": {
+    "master": "mantrika",
+    "base": 0.65,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.45,
+    "fy": 0.51,
+    "alt": "A white swan alone on a still mountain lake at first light, seers sitting in a row on the shore."
+   }
   },
   {
    "id": "Shariraka",
@@ -941,7 +1077,15 @@
    "editions": [
     "adyar-samanya-vedanta-upanishads-1921"
    ],
-   "cover": null
+   "cover": {
+    "master": "shariraka",
+    "base": 0.66,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.6,
+    "fy": 0.53,
+    "alt": "A yogi seated on bare earth between a small fire, a stream, a tree bent by the wind and the open evening sky."
+   }
   },
   {
    "id": "Surya",
@@ -971,7 +1115,15 @@
    "editions": [
     "adyar-samanya-vedanta-upanishads-1921"
    ],
-   "cover": null
+   "cover": {
+    "master": "surya",
+    "base": 0.66,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.45,
+    "fy": 0.52,
+    "alt": "A man standing in a wide river at sunrise, pouring water from his raised hands to the sun."
+   }
   },
   {
    "id": "Savitri",
@@ -1001,7 +1153,15 @@
    "editions": [
     "adyar-samanya-vedanta-upanishads-1921"
    ],
-   "cover": null
+   "cover": {
+    "master": "savitri",
+    "base": 0.64,
+    "show": 0.52,
+    "show_big": 0.55,
+    "fx": 0.5,
+    "fy": 0.5,
+    "alt": "A man and a woman side by side at a small fire on a hill, the sun low on one side of the sky, the moon and stars on the other."
+   }
   },
   {
    "id": "Akshi",

@@ -21,10 +21,12 @@ done 2026-12-22: the 67 passages were read again, twice independently, from a cl
 witness page was opened again, and the review's fixes to the text, the statuses, the meanings and the indexes were
 applied the same day by a separate worker (see the corrections log). The caution lines are in the verse files since
 2026-12-29, on 21 passages; no passage carries a `Guide: yes` line yet. The text is registered in `docs/texts.json` and
-released to the public site on 2026-12-29 (Rajesh Namase, 2026-12-29); it has no painted cover.
+released to the public site on 2026-12-29 (Rajesh Namase, 2026-12-29).
 
-**Name.** The print titles only the commentary (प्रश्नोपनिषद्भाष्यम्) and never the Upanishad on its own, so the
-registry carries no Devanagari title for it (`sa: null`) until a print that names it is read.
+**Name.** The print titles only the commentary (प्रश्नोपनिषद्भाष्यम्) and never the Upanishad on its own. The
+1925 Nirnaya Sagar print of the 108 Upanishads (archive.org `Ishadi108Upanishads1925INirnaySagarPress`) does: it heads the
+text प्रश्नोपनिषत् (printed p. 10, leaf n22) and closes it इति प्रश्नोपनिषत्समाप्ता (printed p. 14, leaf n26), page images
+read on 2026-12-29. So the registry's Devanagari title is प्रश्नोपनिषत् (asked for by Rajesh Namase, 2026-12-29).
 
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
@@ -359,4 +361,4 @@ is chosen for the Guide. Index A quotes only the part its row gives where a row 
 ## Not yet done
 
 - **Guide lines:** none in the verse files; if any, they are Rajesh Namase's choice.
-- **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
+- **Cover:** painted (2026-12-29): six seekers with fuel in their hands (1.1).

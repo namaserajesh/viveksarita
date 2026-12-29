@@ -111,7 +111,7 @@ def home(site, text_id):
              if covers.paint(text_id) else '')
     cover = C.cover(site, depth, [(section, section_name), (path, name)], E(name),
                     f'{E(t["blurb"])} {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each with its {language} and a plain English meaning.',
-                    display=f'<p class="cover-sa" lang="{lang}">{E(t["sa"])}</p>' if t['sa'] else '', pig=t['pig'], art=plate if plate else covers.drawing(lib, text_id),
+                    display=f'<p class="cover-sa" lang="{lang}" style="--sa:{max(len(w) for w in t["sa"].split())}">{E(t["sa"])}</p>' if t['sa'] else '', pig=t['pig'], art=plate if plate else covers.drawing(lib, text_id),
                     extra='<p class="cover-actions">' + site.link(depth, chapters.path(lib, files[0]), 'Start reading', cls='btn') + plan_note(site, depth, text_id) + '</p>')
     # The text's introduction, written by hand (plan v2, 7.2: a Reading Room text is released only with one). A draft
     # shows only in preview builds, marked as a draft; a released text whose introduction is still a draft stops the build.
