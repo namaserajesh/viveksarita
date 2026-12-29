@@ -17,6 +17,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
 ### Fixed
+- Leaf by leaf: the string hole is punched through the leaf and the pile, so the cloth shows through it, also while a
+  leaf turns; the red line stops at its edge (Rajesh Namase, 2026-12-29). On a phone the arrow forward and the close
+  button were pushed off the right edge of the screen by the title in the top bar; they are inside it again.
 - Eight English lines of three released Upanishads (approved by Rajesh Namase, 2026-12-27; GitHub issue #229, batch 11):
   Isha 8, Kena 1.2, Katha 1.1.17, 1.1.26, 1.2.13, 1.2.18, 1.3.1 and 2.1.6 now follow the printed commentaries,
   1.1.17 in spelling only. Caution lines are added on Isha 3, 9, 12 and 17 and on Kena 1.5, 1.6, 1.8 and 1.9. No Sanskrit and no
