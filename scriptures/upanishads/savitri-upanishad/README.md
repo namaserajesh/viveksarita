@@ -19,14 +19,15 @@ Guide with a `Guide: yes` line.
 ## Introduction (draft, waiting for approval)
 
 > The Savitri Upanishad begins with one question asked nine times: who is Savitar, the god who impels, and who is
-> Savitri (1 to 9)? Each answer names two things found together: fire and earth, Varuna and the waters, air and space,
-> sacrifice and the meters, thunder and lightning, the sun and the sky, the moon and the stars, mind and speech, man
-> and woman (1 to 9). Each time the two are called the womb and one pair (1 to 9). The text then goes through the three feet of
-> the Savitri verse, each with its opening call: what is worthy of choice is fire, the waters and the moon (10); the
-> splendor is fire, the sun and the moon (11); with the third foot it says that woman and man bring forth offspring
-> (12). One who knows Savitri in this way conquers repeated death (13). A mantra of Bala and Atibala follows, with its
-> seer, meter, deity, use and meditation (14). The close says that one who knows has done what was to be done and wins
-> the same world as Savitri (15).
+> Savitri, the verse addressed to him and the goddess of that verse (1 to 9)? Each answer names two things found
+> together: fire and earth, Varuna and the waters, air and space, sacrifice and the meters, thunder and lightning, the
+> sun and the sky, the moon and the stars, mind and speech, man and woman (1 to 9). Each time the two are called one
+> pair, and together the womb, that is, the source (1 to 9). The text then goes through the three feet of the Savitri
+> verse, each with its opening call: what is worthy of choice is fire, the waters and the moon (10); the splendor is
+> fire, the sun and the moon (11); with the third foot it says that woman and man bring forth offspring (12). One who
+> knows Savitri in this way conquers repeated death (13). A mantra of two goddesses follows, Bala ("strength") and
+> Atibala ("beyond strength"), whose stated use is to drive away hunger and the like (14). The close says that one who
+> knows has done what was to be done and wins the same world as Savitri (15).
 
 ## Numbering
 
@@ -166,9 +167,9 @@ Places marked as uncertain:
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| Fire and earth, the first of the nine pairs | **1** | अग्निरेव सविता पृथिवी सावित्री | Who is Savitar, who is Savitri? Fire itself is Savitar, the earth is Savitri. Where that fire is, there is the earth; or where the earth is, there is fire. These two are the womb; that is one pair. Quote these words only; the rest of the passage says where fire is, there is earth, and calls the two the womb and one pair. The pair is the text's image, never a rule for people |
+| Two things found together: fire and earth | **1** | अग्निरेव सविता पृथिवी सावित्री स यत्राग्निस्तत् पृथिवी | Who is Savitar, who is Savitri? Fire itself is Savitar, the earth is Savitri. Where that fire is, there is the earth; or where the earth is, there is fire. These two are the womb; that is one pair. Quote these words only, down to "there is the earth"; the rest says the same the other way round and calls the two the womb and one pair. The pair is the text's image, never a rule for people |
 | The sun and the sky, one of the nine pairs | **6** | आदित्य एव सविता द्यौः सावित्री | Who is Savitar, who is Savitri? The sun itself is Savitar, the sky is Savitri. Where that sun is, there is the sky; or where the sky is, there is the sun. These two are the womb; that is one pair. Quote these words only; the rest of the passage says where the sun is, there is the sky, and calls the two the womb and one pair |
-| Mind and speech together, in a talk on speaking | **8** | मन एव सविता वाक् सावित्री | Who is Savitar, who is Savitri? Mind itself is Savitar, speech is Savitri. Where that mind is, there is speech; or where speech is, there is mind. These two are the womb; that is one pair. Quote these words only; the rest of the passage says where mind is, there is speech, and calls the two the womb and one pair. Never quote it to judge anyone's speech or silence |
+| Mind and speech together, in a talk on speaking | **8** | मन एव सविता वाक् सावित्री स यत्र वा मनस्तद्वाक् | Who is Savitar, who is Savitri? Mind itself is Savitar, speech is Savitri. Where that mind is, there is speech; or where speech is, there is mind. These two are the womb; that is one pair. Quote these words only, down to "there is speech"; the rest says the same the other way round and calls the two the womb and one pair. Never quote it to judge anyone's speech or silence |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 

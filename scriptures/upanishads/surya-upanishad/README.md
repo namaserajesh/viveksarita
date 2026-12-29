@@ -18,15 +18,16 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (draft, waiting for approval)
 
-> The Surya Upanishad gives a mantra of the sun (1, 7) and the praise that goes with it (4, 6). It first names the parts of the
-> mantra, its seer, meter, deity, seed and use, and pictures Surya Narayana in a red lotus with a chariot of seven
-> horses (1). The Gayatri verse follows (2). Surya is called the self of all that moves and stands still, the one from
-> whom beings are born (3). A hymn greets Aditya as visibly Brahma, Vishnu, Rudra and the Vedas (4). Then the
-> elements, the gods and the Vedas are said to be born from Aditya, who is also Brahman, the mind, the breaths, the
-> senses and their objects (5). Prayers ask for protection from death, for sight and for long life, and one line says:
-> the one who is Surya, that very one am I (6). The mantra of eight syllables is then counted out (7). The last
-> passage lists the rewards promised to one who repeats it, such as freedom from the fear of disease, purification and
-> good fortune (8).
+> The Surya Upanishad gives a mantra of the sun (1, 7) and the praise that goes with it (4, 6). It first names the
+> parts of the mantra, its seer, meter, deity, seed and use, and pictures Surya Narayana in a red lotus with a chariot
+> of seven horses (1). The Gayatri verse follows, a prayer to the god Savitar to urge our thoughts forward (2). Surya
+> is called the self of all that moves and stands still, the one from whom beings are born (3). A hymn greets Aditya,
+> the sun, as visibly Brahma, Vishnu, Rudra and the Vedas (4). Then the elements, the gods and the Vedas are said to
+> be born from Aditya, who is also Brahman, the mind, the breaths, the senses and their objects (5). Prayers ask for
+> protection from death, for sight and for long life, and one line says: the one who is Surya, that very one am I (6).
+> The mantra of eight syllables is then counted out (7). The last passage lists the rewards the text promises to one
+> who repeats it: becoming a Brahmin, freedom from the fear of disease, purification from sins, good fortune and
+> crossing over the great death (8).
 
 ## Numbering
 
@@ -181,14 +182,14 @@ Places marked as uncertain:
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
 | Surya as the self of what moves and what stands still (a group that shares the tradition) | **3** | सूर्य आत्मा जगतस्तस्थुषश्च । सूर्याद्वै खल्विमानि भूतानि जायन्ते । सूर्याद्यज्ञः पर्जन्योऽन्नमात्मा | Surya is the self of what moves and what stands still. From Surya indeed these beings are born. From Surya (come) sacrifice, rain, food (and) the self. The whole passage. Beings, sacrifice, rain, food and the self are said to come from Surya inside this text's own belief; never quote it as a claim about the natural world to settle a debate |
-| One homage, many names: Brahma, Vishnu and Rudra | **4** | त्वमेव प्रत्यक्षं ब्रह्माऽसि । त्वमेव प्रत्यक्षं विष्णुरसि । त्वमेव प्रत्यक्षं रुद्रोऽसि | Homage to you, Aditya. You alone are visibly the doer of action. You alone are visibly Brahma. You alone are visibly Vishnu. You alone are visibly Rudra. You alone are visibly the Rig. You alone are visibly the Yajus. You alone are visibly the Saman. You alone are visibly the Atharvan. You alone are all meter. Quote these words only; the whole passage also calls Aditya the doer of action and the Rig, Yajus, Saman, Atharvan and all meter. Never quote it to rank Brahma, Vishnu or Rudra over one another |
+| One homage, many names: Brahma, Vishnu and Rudra | **4** | नमस्त आदित्य । त्वमेव प्रत्यक्षं कर्मकर्ताऽसि । त्वमेव प्रत्यक्षं ब्रह्माऽसि । त्वमेव प्रत्यक्षं विष्णुरसि । त्वमेव प्रत्यक्षं रुद्रोऽसि | Homage to you, Aditya. You alone are visibly the doer of action. You alone are visibly Brahma. You alone are visibly Vishnu. You alone are visibly Rudra. You alone are visibly the Rig. You alone are visibly the Yajus. You alone are visibly the Saman. You alone are visibly the Atharvan. You alone are all meter. Quote the words given, from "Homage to you, Aditya" to Rudra, and never without the opening homage: the "you" is Aditya, never a person. The rest of the passage calls Aditya the Rig, Yajus, Saman, Atharvan and all meter. Never quote it to rank Brahma, Vishnu or Rudra over one another |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
 | The Gayatri, for one's own meditation | **2** | ॐ भूर्भुवः सुवः । तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि । धियो यो नः प्रचोदयात् | Om, bhuh, bhuvah, suvah. On that splendor of the god Savitar, worthy of choice, let us meditate, who may urge our thoughts forward. The whole passage. "Let us meditate" on the splendor of Savitar, who may urge our thoughts forward; the verse promises nothing and is never pressed on anyone |
-| Counting the mantra of eight syllables | **7** | ॐ इत्येकाक्षरं ब्रह्म | Om: this one syllable is Brahman. Ghrini: these are two syllables. Surya: this is a pair of syllables. Aditya: these are three syllables. Of this very Surya (this is) the mantra of eight syllables. Quote the first sentence only; the rest counts Ghrini, Surya and Aditya to make the mantra of eight syllables. The rewards promised for repeating it stand in passage 8, which is in the do-not-use list and is never a promise to anyone |
+| Om as one syllable, for one's own meditation | **7** | ॐ इत्येकाक्षरं ब्रह्म | Om: this one syllable is Brahman. Ghrini: these are two syllables. Surya: this is a pair of syllables. Aditya: these are three syllables. Of this very Surya (this is) the mantra of eight syllables. Quote the first sentence only; the rest counts Ghrini, Surya and Aditya to make the mantra of eight syllables. The rewards promised for repeating it stand in passage 8, which is in the do-not-use list and is never a promise to anyone |
 
 ## Do not use in groups
 

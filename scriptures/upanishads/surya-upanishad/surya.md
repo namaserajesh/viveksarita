@@ -17,7 +17,8 @@ EN (ours): Now we will explain the Atharvangiras (teaching) of Surya. The seer i
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 502, page image read twice independently on 2026-12-23 (leaf n531; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 441 and 442, page image read twice independently on 2026-12-23: differs in words, reading चतुर्विधपुरुषार्थसिद्ध्यर्थे for चतुर्विधपुरुषार्थसिद्ध्यर्थे जपे.
 
-**Do not use in groups:** ends the picture of Surya Narayana with "one who knows him thus is indeed a Brahmin": quoted to rank people by caste or to question who is a Brahmin, it fixes worth by birth. Readable, never guidance.
+**Do not use in groups:** ends the picture of Surya Narayana with "one who knows him thus is indeed a Brahmin": quoted to rank people by caste or to question who is a Brahmin, it makes a caste name the measure of worth. Readable, never guidance.
+
 ## 2
 
 ॐ भूर्भुवः सुवः । तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि ।  
@@ -69,6 +70,7 @@ Status: witness-checked
 Check: base: the 1921 Adyar print, printed pp. 504 and 505, page image read twice independently on 2026-12-23 (leaves n533 and n534; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 441 and 442, page image read twice independently on 2026-12-23: differs in words, reading ज्ञानमयो for विज्ञानमयो.
 
 **Do not use in groups:** lists speech, hands, feet, anus and generative organ, and discharge and bliss, among what Aditya is: never to a child, and never as a remark on anyone's body. Readable, never guidance.
+
 ## 6
 
 नमो मित्राय भानवे मृत्योर्मा पाहि । भ्राजिष्णवे विश्वहेतवे  
@@ -90,6 +92,7 @@ Status: witness-checked
 Check: base: the 1921 Adyar print, printed pp. 505 and 506, page image read twice independently on 2026-12-23 (leaves n534 and n535; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 441 and 442, page image read twice independently on 2026-12-23: differs in words: it has पुरस्तात् and पश्चात्तात् in the opposite order.
 
 **Do not use in groups:** prays for protection from death, for sight and for long life, and says "the one who is Surya, that very one am I": said to someone dying or gravely ill, to the bereaved, or to someone blind or losing their sight, it reads as a promise, and the "I" can feed a delusion of being God. Readable, never guidance.
+
 ## 7
 
 ॐ इत्येकाक्षरं ब्रह्म । घृणिरिति द्वे अक्षरे । सूर्य  

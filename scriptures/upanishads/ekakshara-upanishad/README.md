@@ -22,7 +22,7 @@ Guide with a `Guide: yes` line.
 > one syllable, the origin of all and the one guardian of the world (1). The god is then the sacrifice, the womb of
 > the world, the youth with a fine bow, and the shining one in the sky (2 to 4). Desire, the calls made at offerings,
 > time, what has been and what will be are all this god, and the verses of the Vedas come from this god's mouth (5 to
-> 7). Verse 8 and the first half of 9 turn from "you" to "he", and picture a god on a wheel in the sky who is the
+> 7). Verse 8 and the first half of 9 turn from "you" to "he", and picture the same god on a wheel in the sky, the
 > knower of all. The praise then returns to "you": strung through and woven in (9), the one praised in the rites (10),
 > woman and man, youth and maiden, the year and everything (11), and many gods under one address (12). The last verse
 > says that whoever always knows the ancient lord lying in the cave stands beyond intellect (13).
@@ -191,7 +191,7 @@ Places marked as uncertain:
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| A talk on the hymn turning from "you" to "he": the god on the wheel in the sky, holding back the darkness | **8** | स एष देवोऽम्बरयानचक्रे अन्येऽभ्यतिष्ठेत तमो निरुन्ध्यः | This is that god: he would take his stand on the wheel of the car that goes through the sky, (and) elsewhere, holding back the darkness. In the midst of the sky all that is his shines golden; (he holds) this ray, he of the fair navel. Quote the first half only; the second half speaks of all that is his shining golden and of the ray he holds. This is the one verse of the hymn that speaks of the god as "he" throughout |
+| A picture of the one god, crossing the sky and holding back the darkness (a group that shares the tradition) | **8** | स एष देवोऽम्बरयानचक्रे अन्येऽभ्यतिष्ठेत तमो निरुन्ध्यः | This is that god: he would take his stand on the wheel of the car that goes through the sky, (and) elsewhere, holding back the darkness. In the midst of the sky all that is his shines golden; (he holds) this ray, he of the fair navel. Quote the first half only; the second half speaks of all that is his shining golden and of the ray he holds. This is the one verse of the hymn that speaks of the god as "he" throughout |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
@@ -217,7 +217,7 @@ not listed as a reason here.
 | 11 | "You are woman, and you are man", said to a god present in all: never to tell anyone what they are, and the same "you" risk. Never guidance |
 | 13 | "Those who have intellect" and standing beyond intellect: ranks people by intellect, said to someone shamed for learning or with an intellectual disability. Never guidance |
 
-The rest of the text is verse 8 alone, which carries no caution line and is the one Index A row: it speaks of the god as "he" throughout, where the hymn elsewhere says "you".
+The rest of the text is verse 8 alone, which carries no caution line and is the one Index A row: it speaks of the god as "he" throughout.
 
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
 

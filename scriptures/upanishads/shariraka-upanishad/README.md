@@ -5,7 +5,7 @@ The *Shariraka Upanishad*: 20 numbered passages: prose, with verses at 8 to 11 a
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29: Index A (3 passages), Index B (2), the do-not-use list and 7 caution lines, with MAP candidates listed below and no MAP rows yet. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft, waiting for approval. The text is registered
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29: Index A (3 passages), Index B (2), the do-not-use list and 9 caution lines, with MAP candidates listed below and no MAP rows yet. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft, waiting for approval. The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text शारीरकोपनिषत् (the 1925 print adds ॥ ६५ ॥, its number in that book, and closes it
@@ -18,15 +18,16 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (draft, waiting for approval)
 
-> The Shariraka Upanishad sets out what a person is made of, as a set of lists (1, 17 to 20). The body is a coming together of
-> earth, water, fire, air and space (1). The five organs of knowledge and the five organs of action have their objects
-> in these elements (2 to 3), and the inner instrument is fourfold: mind, intellect, ego and thought (4). Parts and
-> states of the body are shared out among the elements (5), and each element has its own qualities, from five in earth
-> to one in space (6). Next come the three qualities, sattva, rajas and tamas, with the marks of each (7 to 13). Four
-> states follow, waking, dream, deep sleep and the fourth, told apart by the instruments at work in them (14). The
-> living self is named the knower of the field (15), and the subtle body is made of seventeen parts (16). The text
-> ends with a count: eight natures and their modifications make twenty-three principles (17 to 19), the unmanifest is
-> the twenty-fourth, and the person is beyond (20).
+> The Shariraka Upanishad sets out what a person is made of, as a set of lists (1, 17 to 20). The body is a coming
+> together of earth, water, fire, air and space (1). The five organs of knowledge and the five organs of action have
+> their objects in these elements (2 to 3), and the inner instrument is fourfold: mind, intellect, ego and thought
+> (4). Parts and states of the body are shared out among the elements (5), and each element has its own qualities,
+> from five in earth to one in space (6). Next come three qualities of another kind, sattva (clarity), rajas (drive)
+> and tamas (dullness), with the marks of each (7 to 13). Four states follow, waking, dream, deep sleep and the
+> fourth, told apart by the instruments at work in them (14). The living self is named the knower of the field, which
+> is the body (15), and the subtle body is made of seventeen parts (16). The text ends with a count: eight natures,
+> ten organs and five objects make twenty-three principles (17 to 19), the unmanifest is the twenty-fourth, and the
+> person is beyond (20).
 
 ## Numbering
 
@@ -219,11 +220,13 @@ not listed as a reason here.
 | 5 | Bodily fluids, sexual union, hunger, fear and anger listed as plain matter: never to a child, and no verdict on fear, anger, appetite or fatigue. Never guidance |
 | 8 | Chastity and not hoarding among the marks of goodness: no verdict on anyone's sexual life or possessions. Never guidance |
 | 9 | Belief among the marks of goodness: no judgment on someone who does not believe. Never guidance |
+| 10 | "I am the doer, I am the enjoyer", the marks of the rajasic: no verdict on anyone's character. In Index B for its first half, as private counsel only |
 | 11 | Sleep, tiredness and sexual union beside theft as marks of darkness: no verdict on someone ill, exhausted, depressed or grieving, or on a sexual life. Never guidance |
 | 12 | Above, middle and below for the three kinds: never to rank people, families or castes. Never guidance |
 | 13 | Blindness as a figure for the lowest state, and dharma knowledge ranked below right knowledge: wounds someone blind or losing sight, and is never leave to drop a duty. Never guidance |
+| 18 | The anus and generative organ named again, in the count of the organs: never to a child or as a remark on a body. Never guidance |
 
-The rest of the text (1, 2, 4, 6, 7, 10, 14, 15, 16, 17, 18, 19, 20) carries no caution line. Of these, 2, 7, 15, 16, 17, 18, 19 and 20 are in no index: 7 is the heading for the three qualities, 17 to 20 are the closing count of the principles, and 18 names the anus and the generative organ again in that count.
+The rest of the text (1, 2, 4, 6, 7, 14, 15, 16, 17, 19, 20) carries no caution line. Of these, 2, 7, 15, 16, 17, 19 and 20 are in no index: 7 is the heading for the three qualities, and 17, 19 and 20 belong to the closing count of the principles.
 
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
 
@@ -252,7 +255,7 @@ The rest of the text (1, 2, 4, 6, 7, 10, 14, 15, 16, 17, 18, 19, 20) carries no 
   base text. The sense changed in 9 (doing no harm to the self) and 15 (the living being and the supreme self both
   stand in the middle). English changed as well in 2, 7 and 18. No Sanskrit letter and no status changed.
 
-- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (2), the do-not-use list, MAP candidates (no MAP rows), and a caution line in the block of 7 passages, with their rows in `docs/caution-labels.tsv`. Every caution lead under Not yet done was tested against its passage; no lead was dropped. The introduction stays a draft, waiting for approval. In `docs/texts.json` the unit is now `parts`, since the text is held in one file. No Sanskrit, English line or status was changed, and no `Guide: yes` line, release or cover was added.
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (2), the do-not-use list, MAP candidates (no MAP rows), and a caution line in the block of 9 passages, with their rows in `docs/caution-labels.tsv`. Every caution lead under Not yet done was tested against its passage; no lead was dropped. The introduction stays a draft, waiting for approval. In `docs/texts.json` the unit is now `parts`, since the text is held in one file. No Sanskrit, English line or status was changed, and no `Guide: yes` line, release or cover was added.
 
 ## Not yet done
 

@@ -15,6 +15,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 98, page image read twice independently on 2026-12-23 (leaf n131; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 260, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** promises release from the bondage of birth and a dwelling in Vaikuntha for uttering and meditating on a mantra: said to someone ill, dying or grieving it reads as a promise or a cure. Readable, never guidance.
+
 ## 1.2
 
 अथ यदिदं ब्रह्मपुरं पुण्डरीकं तस्मात्तटिदाभमात्रं  
@@ -36,6 +37,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 99, page image read twice independently on 2026-12-23 (leaf n132; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 260, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** says four times that Vishnu is devoted to Brahmins: quoted about anyone's caste it ranks people by birth. Readable, never guidance.
+
 ## 1.4
 
 सर्वभूतस्थमेकं नारायणं कारणपुरुषमकारणं परं ब्रह्मोम् ॥ ४ ॥  
@@ -56,6 +58,7 @@ Status: witness-checked
 Check: base: the 1921 Adyar print, printed p. 99, page image read twice independently on 2026-12-23 (leaf n132; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 260, page image read twice independently on 2026-12-23: differs in words, reading शोकमोहविनिर्मुक्तो for शोकमोहविनिर्मुक्तं.
 
 **Do not use in groups:** says that one who meditates on Vishnu does not sink and that one who sees difference goes from death to death: said to someone grieving, dying or in low spirits it can deny their state, and said to someone who disagrees it stands as a threat. Readable, never guidance.
+
 ## 1.6
 
 हृत्पद्ममध्ये सर्वं तत् प्रज्ञानेत्रं प्रज्ञानेत्रे प्रतिष्ठितं प्रज्ञानेत्रो  
@@ -78,6 +81,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 100, page image read twice independently on 2026-12-23 (leaf n133; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 260, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** speaks of rising from this world, winning all that was desired in a heavenly world and becoming deathless: said to someone grieving, dying or thinking of ending their life it reads as a promise about death. Readable, never guidance.
+
 ## 1.8
 
 यत्र ज्योतिरजस्रं यस्मिन्  
@@ -90,6 +94,7 @@ Status: witness-checked
 Check: base: the 1921 Adyar print, printed p. 100, page image read twice independently on 2026-12-23 (leaf n133; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 260, page image read twice independently on 2026-12-23: differs in words, reading तस्मिन्मां देहि for तस्मिन् मा देही; गच्छत्यों for गच्छन्त्यों.
 
 **Do not use in groups:** is a prayer for honor in a true, unharmed and unfailing world and for the deathless state: said to someone grieving, dying or thinking of ending their life it reads as a promise about death. Readable, never guidance.
+
 ## 2.1
 
 प्रगलितनिजमायोऽहं निस्तुलदृशिरूपवस्तुमात्रोऽहम् ।  
@@ -101,6 +106,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 101, page image read twice independently on 2026-12-23 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 260, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** "I am only the real thing" is said by one who knows the self as Brahman, not of any one person: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 2.2
 
 प्रत्यगभिन्नपरोऽहं विध्वस्ताशेषविधिनिषेधोऽहम् ।  
@@ -112,6 +118,7 @@ Status: witness-checked
 Check: base: the 1921 Adyar print, printed p. 101, page image read twice independently on 2026-12-23 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 260, page image read twice independently on 2026-12-23: differs in words, reading समुदास्ताश्रमितोऽहं for समुदस्ताश्रमितोऽहं.
 
 **Do not use in groups:** "every command and prohibition has been swept away", "I have thrown off the stages of life" and "I am the supreme" are said by one who knows the self: never leave to drop duties or ignore the law, and to someone in mania or psychosis, or who believes they are God, they can feed the delusion. Readable, never guidance.
+
 ## 2.3
 
 साक्ष्यहमनपेक्षोऽहं निजमहिम्नि संस्थितोऽहमचलोऽहम् ।  
@@ -123,6 +130,7 @@ Status: witness-checked
 Check: base: the 1921 Adyar print, printed p. 101, page image read twice independently on 2026-12-23 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 260 and 261, page image read twice independently on 2026-12-23: differs in words, reading साक्ष्यनपेक्षोऽहं for साक्ष्यहमनपेक्षोऽहं; संस्थोऽहमचलोऽहम् for संस्थितोऽहमचलोऽहम्.
 
 **Do not use in groups:** "I do not age, I do not decay" and "I stand firm in my own greatness" are said of the self, not of the body or of any one person: said to someone old, ill or dying they deny the body, and to someone in mania or psychosis, or who believes they are God, they can feed the delusion. Readable, never guidance.
+
 ## 2.4
 
 अवबोधैकरसोऽहं मोक्षानन्दैकसिन्धुरेवाहम् ।  
@@ -134,6 +142,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 101, page image read twice independently on 2026-12-23 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** "I am imperishable" and "I am indeed the one ocean of the bliss of liberation" are said by one who knows the self as Brahman: to someone in mania or psychosis, or who believes they are God, they can feed the delusion. Readable, never guidance.
+
 ## 2.5
 
 निस्त्रैगुण्यपदोऽहं कुक्षिस्थानेकलोककलनोऽहम् ।  
@@ -145,6 +154,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 101, page image read twice independently on 2026-12-23 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** "I am the one in whose belly the many worlds take shape" is said by one who knows the self as Brahman: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 2.6
 
 एकोऽहमविकलोऽहं निर्मलनिर्वाणमूर्तिरेवाहम् ।  
@@ -156,6 +166,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 101, page image read twice independently on 2026-12-23 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** "I am one, I am whole" and "I am unborn" are said by one who knows the self as Brahman: to someone in mania or psychosis, or who believes they are God, they can feed the delusion. Readable, never guidance.
+
 ## 2.7
 
 निरवधिनिजबोधोऽहं शुभतरभावोऽहमप्रभेद्योऽहम् ।  
@@ -167,6 +178,7 @@ Status: witness-checked
 Check: base: the 1921 Adyar print, printed p. 102, page image read twice independently on 2026-12-23 (leaf n135; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: differs in words, reading निरवधिनिःसीमतत्त्वमात्रोऽहम् for निरवधिनिःसीमसत्त्वमात्रोऽहम्.
 
 **Do not use in groups:** "I pervade all" is said by one who knows the self as Brahman: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 2.8
 
 वेद्योऽहमागमान्तैराराध्योऽहं सकलभुवनहृद्योऽहम् ।  
@@ -178,6 +190,7 @@ Status: witness-checked
 Check: base: the 1921 Adyar print, printed p. 102, page image read twice independently on 2026-12-23 (leaf n135; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: differs in words, reading वेद्योऽहमागमान्तैराराध्यः for वेद्योऽहमागमान्तैराराध्योऽहं.
 
 **Do not use in groups:** "I am to be worshiped" is said by one who knows the self as Brahman: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 2.9
 
 शुद्धोऽहमद्वयोऽहं संततभातोऽहमादिशून्योऽहम् ।  
@@ -189,6 +202,7 @@ Status: witness-checked
 Check: base: the 1921 Adyar print, printed p. 102, page image read twice independently on 2026-12-23 (leaf n135; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: differs in words, reading संततभावोऽहमादिशून्योऽहम् for संततभातोऽहमादिशून्योऽहम्; बद्धो for बुद्धो.
 
 **Do not use in groups:** "I have no beginning", "I am awakened, I am free" are said by one who knows the self as Brahman: to someone in mania or psychosis, or who believes they are God, they can feed the delusion. Readable, never guidance.
+
 ## 2.10
 
 शुद्धोऽहमान्तरोऽहं शाश्वतविज्ञानसमरसात्माऽहम् ।  
@@ -200,6 +214,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 102, page image read twice independently on 2026-12-23 (leaf n135; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** "I am the supreme truth made clear" is said by one who knows the self as Brahman: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 2.11
 
 विवेकयुक्तिबुद्ध्याऽहं जानाम्यात्मानमद्वयम् ।  
@@ -230,6 +245,8 @@ EN (ours): (Brahman) is there in the form of the support of the manifold world; 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 103, page image read twice independently on 2026-12-23 (leaf n136; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** says "the universe is not", since Brahman is there as its support: said to someone who feels unreal or cut off from the world it can deepen that feeling. Readable, never guidance.
+
 ## 2.14
 
 अद्वयानन्दरूपेण व्याप्तोऽहं वै जगत् त्रयम् ।  
@@ -240,7 +257,8 @@ EN (ours): do I, in the form of nondual bliss, pervade the threefold universe. F
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 103, page image read twice independently on 2026-12-23 (leaf n136; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: differs in words, reading अद्वयब्रह्मरूपेण for अद्वयानन्दरूपेण.
 
-**Do not use in groups:** calls all living creatures, from Brahma down to the worm, imagined in the one self: said to someone who feels unreal, worthless or cut off from others it can deepen that feeling. Readable, never guidance.
+**Do not use in groups:** calls all living creatures, from Brahma down to the worm, imagined in an "I" that pervades the threefold universe: said to someone who feels unreal, worthless or cut off from others it can deepen that feeling, and to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 2.15
 
 बुद्बुदादिविकारान्तस्तरङ्गः सागरे यथा ।  
@@ -262,6 +280,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 103, page image read twice independently on 2026-12-23 (leaf n136; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** uses poverty as the thing a wealthy person would never long for, as an image for craving: said to someone in poverty or in debt it makes light of their state. Readable, never guidance.
+
 ## 2.17
 
 ब्रह्मानन्दे निमग्नस्य विषयाशा न तद्भवेत् ।  
@@ -273,6 +292,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 103, page image read twice independently on 2026-12-23 (leaf n136; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** speaks of poison, though as a thing a wise person gives up on seeing nectar: said to someone thinking of harming themselves the image itself can harm. Readable, never guidance.
+
 ## 2.18
 
 आत्मानमपि दृष्ट्वाऽहमनात्मानं त्यजाम्यहम् ।  
@@ -284,6 +304,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 103, page image read twice independently on 2026-12-23 (leaf n136; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** lets the pot perish while the sun that lights it does not, as an image for the body and the self: said to someone grieving a death or thinking of ending their life it can make light of the body that was lost. Readable, never guidance.
+
 ## 2.19
 
 देहावभासकः साक्षी देहनाशे न नश्यति ।  
@@ -294,7 +315,8 @@ EN (ours): the witness that lights up the body does not perish when the body per
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 103, page image read twice independently on 2026-12-23 (leaf n136; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** says the witness does not perish when the body perishes, and "for me there is no bondage, no liberation, no treatise, no teacher": said to someone grieving, dying or thinking of ending their life it can deny the loss, and it is never leave to drop a duty. Readable, never guidance.
+**Do not use in groups:** says the witness does not perish when the body perishes, and "for me there is no bondage", nor liberation, treatise or teacher: said to someone grieving, dying or thinking of ending their life it can deny the loss, and it is never leave to drop a duty. Readable, never guidance.
+
 ## 2.20
 
 मायामात्रविकासत्वान्मायातीतोऽहमद्वयः ।  
@@ -306,6 +328,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 103, page image read twice independently on 2026-12-23 (leaf n136; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** "let the mind be struck by desires" is said by one who no longer takes the mind for the self: said to someone in mental distress, or looking for leave to act on every desire, it can be heard as leave to do so. Readable, never guidance.
+
 ## 2.21
 
 आनन्दबुद्धिपूर्णस्य मम दुःखं कथं भवेत् ।  
@@ -317,6 +340,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 104, page image read twice independently on 2026-12-23 (leaf n137; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** asks how there could be pain for one full of bliss and understanding: said to someone in pain, ill, grieving or depressed it denies their pain. Readable, never guidance.
+
 ## 2.22
 
 कर्तृत्वमद्य मे नष्टं कर्तव्यं वाऽपि न क्वचित् ।  
@@ -328,6 +352,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 104, page image read twice independently on 2026-12-23 (leaf n137; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** "today my being a doer has perished" and "there is nothing anywhere that I must do", with being a Brahmin, family, clan, name, beauty and birth set beside them: said to someone shamed or excluded over caste, family or looks it can wound, and it is never leave to drop a duty. Readable, never guidance.
+
 ## 2.23
 
 स्थूलदेहगता एते स्थूलाद्भिन्नस्य मे न हि ।  
@@ -338,7 +363,8 @@ EN (ours): these belong to the gross body; they are not mine, for I am other tha
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 104, page image read twice independently on 2026-12-23 (leaf n137; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** sets hunger, thirst, blindness and deafness among the things that belong to the gross body and are not the self, after the list of 2.22: said to someone blind, deaf or hungry, or shamed over caste or body, it brushes their state aside. Readable, never guidance.
+**Do not use in groups:** gives the caste, family, beauty and birth of 2.22 to the gross body, says they are "not mine", and begins a second list of hunger, thirst, blindness and deafness, which 2.24 gives to the subtle body: said to someone blind, deaf or hungry, or shamed over caste or body, it brushes their state aside. Readable, never guidance.
+
 ## 2.24
 
 लिङ्गदेहगता एते ह्यलिङ्गस्य न विद्यते ।  
@@ -350,6 +376,7 @@ Status: witness-checked
 Check: base: the 1921 Adyar print, printed p. 104, page image read twice independently on 2026-12-23 (leaf n137; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: differs in words, reading सन्ति हि for विद्यते.
 
 **Do not use in groups:** continues the list of 2.23, with dullness, pleasure and joy belonging to the causal body: said to someone blind, deaf or hungry it brushes their state aside. Readable, never guidance.
+
 ## 2.25
 
 न सन्ति मम नित्यस्य निर्विकारस्वरूपिणः ।  
@@ -359,6 +386,8 @@ EN (ours): they are not mine, for I am eternal and my own form is without change
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 104, page image read twice independently on 2026-12-23 (leaf n137; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** "they are not mine, for I am eternal" is said by one who knows the self as Brahman: to someone in mania or psychosis, or who believes they are God, it can feed the delusion, and said to someone ill it brushes their state aside. Readable, never guidance.
 
 ## 2.26
 
@@ -371,6 +400,7 @@ Status: witness-checked
 Check: base: the 1921 Adyar print, printed p. 104, page image read twice independently on 2026-12-23 (leaf n137; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 261, page image read twice independently on 2026-12-23: differs in words, reading चतुर्दृष्टिनिरोधेऽभ्रैः for चक्षुर्दृष्टिनिरोधेऽभ्रैः.
 
 **Do not use in groups:** uses blocked sight and darkness as images of delusion, as when clouds hide the sun: said to someone blind or depressed the image can wound. Readable, never guidance.
+
 ## 2.27
 
 तथाऽज्ञानावृतो देही ब्रह्म नास्तीति मन्यते ।  
@@ -382,6 +412,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 104, page image read twice independently on 2026-12-23 (leaf n137; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 261 and 262, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** lays the thought "there is no Brahman" to being covered by ignorance: said to someone who does not believe it is a taunt against their belief. Readable, never guidance.
+
 ## 2.28
 
 न स्पृशामि जडाद्भिन्नो जडदोषान् प्रकाशतः ।  
@@ -412,7 +443,8 @@ EN (ours): the universe, from the sense of I down to the body, is not; I am nond
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 105, page image read twice independently on 2026-12-23 (leaf n138; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 262, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** says the universe from the sense of I down to the body is not, in the one self: said to someone who feels unreal or cut off from their body it can deepen that feeling. Readable, never guidance.
+**Do not use in groups:** says the universe from the sense of I down to the body is not, in the one self, and "there is no untruth in me": said to someone who feels unreal or cut off from their body it can deepen that feeling, and it is never an excuse for a lie. Readable, never guidance.
+
 ## 2.31
 
 आनन्दत्वान्न मे दुःखमज्ञानाद्भाति सत्यवत् ।  

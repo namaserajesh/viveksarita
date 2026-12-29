@@ -19,15 +19,17 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (draft, waiting for approval)
 
-> The Garbha Upanishad asks what a body is (1, 19) and follows it through the womb into birth (8, 18). It opens with a verse of headings: made of five,
-> resting on six, with seven bodily elements (1). The five are earth, water, fire, air and space, each with its work
-> (2 to 3). It turns to the organs (4), the six tastes (5), the seven notes (6) and the chain from juice to semen (7).
-> Then it describes growth in the womb month by month (8), gives an old account of how sex, disability and twins arise
-> (9), and has the unborn reflect on Om (10). In the ninth month it remembers its former birth and deeds (11). It
-> laments its many births (12 to 13), says it will turn to the yoga of Sankhya, to the great Lord and to Narayana (14
-> to 16), and burns alone for its deeds (17). At birth it forgets (18). The close names three fires in the body (19),
-> likens the body to a sacrifice (20), lists its measures (21) and calls itself the Paippalada treatise on liberation
-> (22).
+> The Garbha Upanishad (garbha means embryo) asks what a body is (1, 19) and follows it through the womb into birth
+> (8, 18). It opens with a verse of headings: made of five, resting on six, with seven bodily elements (1). The five
+> are earth, water, fire, air and space, each with its work (2 to 3). It turns to the organs (4), the six tastes (5),
+> the seven notes (6) and the chain from juice to semen (7). Then it describes growth in the womb month by month (8)
+> and gives an old account of how sex, disability and twins arise (9). None of this is medical fact, and the causes it
+> names for sex, disability and twins are wrong. It has the unborn reflect on Om (10) and, in the ninth month,
+> remember its former birth and deeds (11). The unborn then speaks as "I". It has seen thousands of wombs and is sunk
+> in a sea of suffering (12, 13). If it gets free of the womb, it says, it will turn to the yoga of Sankhya, to the
+> great Lord and to Narayana (14 to 16), and it burns alone for what it did for its people (17). Once born, it forgets
+> (18). The close names three fires in the body (19), likens the body to a sacrifice (20), lists its measures (21) and
+> calls itself the Paippalada treatise on liberation (22).
 
 ## Numbering
 

@@ -37,6 +37,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 424, page image read twice independently on 2026-12-23 (leaf n455; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 392, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** names the anus and the generative organ among the organs of action, with discharge and joy as their objects: never to a child, and never as a remark on anyone's body. Readable, never guidance.
+
 ## 4
 
 मनोबुद्धिरहंकारश्चित्तमित्यन्तःकरणचतुष्टयम् । तेषां क्रमेण  
@@ -61,6 +62,7 @@ Status: witness-checked
 Check: base: the 1921 Adyar print, printed pp. 424 and 425, page image read twice independently on 2026-12-23 (leaves n455 and n456; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 392, page image read twice independently on 2026-12-23: differs in words, reading प्रचारणविलेखनस्थूलाद्युन्मेषनिमेषादि for प्रचारणविलेखनस्थूलाक्ष्युन्मेषनिमेषादि.
 
 **Do not use in groups:** lists urine, phlegm, blood, semen and sweat, and hunger, thirst, sloth, delusion, sexual union, desire, anger, greed and fear, as parts of the elements: never to a child, and never as a verdict on someone struggling with fear, anger, appetite or fatigue. Readable, never guidance.
+
 ## 6
 
 शब्दस्पर्शरूपरसगन्धाः पृथिवीगुणाः । शब्दस्पर्शरूपरसाश्चापां  
@@ -92,6 +94,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 425, page image read twice independently on 2026-12-23 (leaf n456; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 392, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** counts chastity and not hoarding among the marks of the sattvic one, with harmlessness, truth and contentment: quoted about anyone's sexual life or possessions it stands as a verdict on them. Readable, never guidance.
+
 ## 9
 
 अमानित्वमदम्भित्वमास्तिकत्वमहिंसता ।  
@@ -103,6 +106,7 @@ Status: witness-checked
 Check: base: the 1921 Adyar print, printed p. 425, page image read twice independently on 2026-12-23 (leaf n456; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 392, page image read twice independently on 2026-12-23: differs in words, reading अमानित्वमदम्भित्वमास्तिकत्वमहिंस्रता for अमानित्वमदम्भित्वमास्तिकत्वमहिंसता.
 
 **Do not use in groups:** counts belief among the marks of the sattvic one, with freedom from pride and pretense: quoted to someone who does not believe it stands as a judgment on their character. Readable, never guidance.
+
 ## 10
 
 अहं कर्ताऽस्म्यहं भोक्ताऽस्म्यहं वक्ताऽभिमानवान् ।  
@@ -112,6 +116,8 @@ EN (ours): I am the doer, I am the enjoyer, I (am) the speaker, full of self-reg
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 425, page image read twice independently on 2026-12-23 (leaf n456; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 392, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** private counsel only: aimed at a person, "I am the doer, I am the enjoyer" and "full of self-regard" stand as a verdict on their character, though the verse lists the marks of a quality.
 
 ## 11
 
@@ -124,6 +130,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 425, page image read twice independently on 2026-12-23 (leaf n456; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 392, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** sets sleep, sloth, delusion, passion and sexual union beside theft as marks of the tamasic one: said to someone ill, exhausted, depressed or grieving, or about anyone's sexual life, it stands as a verdict on them. Readable, never guidance.
+
 ## 12
 
 ऊर्ध्वे सात्त्विको मध्ये राजसोऽधस्तामस इति ॥ १२ ॥  
@@ -134,6 +141,7 @@ Status: print-checked
 Check: base: the 1921 Adyar print, printed p. 426, page image read twice independently on 2026-12-23 (leaf n457; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 392 and 393, page image read twice independently on 2026-12-23: agrees in words.
 
 **Do not use in groups:** places the sattvic above, the rajasic in the middle and the tamasic below: quoted to rank people, families or castes it fixes them higher and lower. Readable, never guidance.
+
 ## 13
 
 सम्यज्ज्ञानं सात्विकम् । धर्मज्ञानं राजसम् । तिमिरान्धं  
@@ -145,6 +153,7 @@ Status: witness-checked
 Check: base: the 1921 Adyar print, printed p. 426, page image read twice independently on 2026-12-23 (leaf n457; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 392 and 393, page image read twice independently on 2026-12-23: differs in words, reading सत्यज्ञानं for सम्यज्ज्ञानं.
 
 **Do not use in groups:** calls what is blinded by darkness tamasic, below right knowledge and knowledge of dharma: said to someone blind or losing their sight the image wounds, and it is never a reason to drop a duty. Readable, never guidance.
+
 ## 14
 
 जाग्रत्स्वप्नसुषुप्तितुरीयमिति चतुर्विधा अवस्थाः । ज्ञानेन्द्रिय-  
@@ -196,6 +205,8 @@ EN (ours): The ear, the skin, the two eyes, the tongue, and the nose as the fift
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 427, page image read twice independently on 2026-12-23 (leaf n458; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 393, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** names the anus and the generative organ in the count of the ten organs: never to a child, and never as a remark on anyone's body. Readable, never guidance.
 
 ## 19
 

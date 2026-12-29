@@ -5,7 +5,7 @@ The *Mantrika Upanishad*: 20 numbered verses, all stored in one file, [`mantrika
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29: Index A (3 passages), Index B (2), the do-not-use list and 6 caution lines, with MAP candidates listed below and no MAP rows yet. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft, waiting for approval. The text is registered
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29: Index A (3 passages), Index B (1), the do-not-use list and 7 caution lines, with MAP candidates listed below and no MAP rows yet. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft, waiting for approval. The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text मन्त्रिकोपनिषत् (the 1925 print has अथ मन्त्रिकोपनिषत् ॥ ३४ ॥, with its number in
@@ -19,13 +19,14 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (draft, waiting for approval)
 
-> The Mantrika Upanishad speaks in twenty verses of one highest being, pictured as a swan (1, 8). One may look on every side
-> and still miss it (1); those who stand in sattva see it once the darkness is broken (2). Beside it stands the mother
-> of changes, unborn and of eight forms, who brings forth the world under its rule (3 to 5). The lord drinks from her,
-> and the one god, free as he is, comes under her power (6, 7). Great ones see both the bird that eats the fig and the
-> swan that sits apart (8). Priests of the Vedas recite and sing (9), the Bhargavas recite the hidden teaching of the
-> mantras (10), sages see the highest being spread out in many ways (11), and it is praised as time, breath, Prajapati
-> and more (12, 13). Thinkers count it differently, as the twenty-sixth, as non-dual, as dual (14, 15), while others
+> The Mantrika Upanishad speaks in twenty verses of one highest being, pictured as a swan (1, 8). One may look on
+> every side and still miss it (1); those who stand in sattva, the quality of clearness, see it once the darkness is
+> broken (2). Under its rule is the mother of changes, who is nature: unborn, of eight forms, she brings beings to be
+> (3 to 5). The lord drinks from her, and the one god, free as he is, comes under her power (6, 7). Great ones see
+> both the bird that eats the fig and the swan that sits apart (8). Priests of the Vedas recite and sing (9), the
+> Bhargavas recite the hidden teaching of the mantras (10), sages see the highest being spread out in many ways (11),
+> and it is praised as time, breath, Prajapati and more (12, 13). Thinkers count it differently, as the twenty-sixth
+> or the twenty-seventh principle, as non-dual, as dual (14, 15), while the twice-born, those given the sacred thread,
 > see it as one alone (16). All things are strung on the highest being, dissolve into it like rivers in the sea, and
 > appear again like bubbles (17 to 19). The Brahmins who know it, saying Brahman, Brahman, dissolve right here (20).
 
@@ -217,13 +218,13 @@ Places marked as uncertain:
    gives, unless the row says otherwise.
 2. Format: `Mantrika 8: "पश्यन्त्यस्यां महात्मानः सुपर्णं पिप्पलाशनम्" (In her the great ones see the fair-winged bird eating the fig).`
 3. Hard lines apply: a line supports the point and never labels a person. Where thinkers count the highest being differently (14, 15), no count is quoted to rank one school or one faith over another.
-4. **Never hand 17, 18 or 20, on dissolving into Brahman and births like bubbles, to someone bereaved or dying as a comfort or a promise,** and never quote 5 or 7, where the mother is nature, as a picture of a woman or a mother. The passages that read worst that way are in the do-not-use list below.
+4. **Never hand 17, 18 or 20, on dissolving into the highest being and births like bubbles, to someone bereaved or dying as a comfort or a promise,** and never quote 5 or 7, where the mother is nature, as a picture of a woman or a mother. The passages that read worst that way are in the do-not-use list below.
 
 ## Index A: for groups (each passage witness-checked or better; meanings are ours)
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| Two birds in one place: the one that eats the fig and the swan that sits apart | **8** | पश्यन्त्यस्यां महात्मानः सुपर्णं पिप्पलाशनम् । उदासीनं परं हंसं | In her the great ones see the fair-winged bird eating the fig, (and) the supreme swan who sits apart; (of them) the bathed graduates and the Adhvaryu priests have sung. Quote the first line only; the second half says the bathed graduates and the Adhvaryu priests have sung of them. "In her" is in the mother of changes of verses 3 to 5, who is nature, not a woman |
+| Two birds in one place: the one that eats the fig and the swan that sits apart | **8** | पश्यन्त्यस्यां महात्मानः सुपर्णं पिप्पलाशनम् । उदासीनं परं हंसं | In her the great ones see the fair-winged bird eating the fig, (and) the supreme swan who sits apart; (of them) the bathed graduates and the Adhvaryu priests have sung. Quote the words given, down to the swan (हंसं); the rest says the bathed graduates and the Adhvaryu priests have sung of them. "In her" is in the mother of changes of verses 3 to 5, who is nature, not a woman |
 | Thinkers counting the same being differently, in a talk on schools of thought | **14** | तं षड्विंशक इत्येके सप्तविंशं तथाऽपरे । पुरुषं निर्गुणं सांख्यमथर्वशिरसो विदुः | Some (call) it the twenty-sixth, and others likewise the twenty-seventh. Those of the Atharvashiras know the person without qualities, the Sankhya (person). The whole verse. Some call it the twenty-sixth and others the twenty-seventh; never quote either count to settle a debate or rank a school |
 | Non-dual, dual, threefold, fivefold: names given differently | **15** | चतुर्विंशतिसंख्यातं व्यक्तमव्यक्तमेव च । अद्वैतं द्वैतमित्याहुस्त्रिधा तं पञ्चधा तथा | (Others call it) counted as twenty-four, manifest and also unmanifest. They call it non-dual, dual; (they call) it threefold, and likewise fivefold. The whole verse. It reports what others call it, counted as twenty-four, manifest and unmanifest; never aim "dual" or "non-dual" at a person or a faith |
 
@@ -232,7 +233,6 @@ Places marked as uncertain:
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
 | Looking on every side and still missing what is there | **1** | सर्वतः पश्यन् न पश्यति | The swan (Hamsa), eight-footed, pure, of three threads, minute, unchanging, of three paths, the radiance (known as) I: (though) seeing on every side, one does not see (it). Quote these words only; the rest of the verse describes the swan, eight-footed, pure, of three threads and three paths. It is about missing the highest being, never a verdict on anyone's sight or attention |
-| Seeing again and again: a practice that returns | **19** | एवं स भगवान् देवः पश्यन्त्यन्ये पुनः पुनः | And, presided over by the knower of the field, it is found again through causes. Such is that blessed god: others see (him) again and again. Quote the second half only; the first half speaks of being presided over by the knower of the field and found again through causes. The text does not say how often, or how long it takes |
 
 ## Do not use in groups
 
@@ -244,13 +244,14 @@ not listed as a reason here.
 | Passages | Why |
 |---|---|
 | 5 | Nature as the mother who brings beings to be and gives milk: never a picture of a woman's or a mother's role. Never guidance |
+| 6 | A lord drinking the mother, who is nature, and a god following her power: never a picture of a woman's or a mother's role. Never guidance |
 | 7 | A god who "cannot help enjoying" her who is "common to all", of nature and the living being: heard by a woman, or by someone abused or assaulted, as leave for what was done. Never guidance |
 | 16 | The twice-born seeing it as one alone: never to suggest birth or caste decides who can know. Never guidance |
-| 17 | All dissolving into Brahman as rivers in the sea: no comfort or promise to the bereaved or dying. Never guidance |
+| 17 | All dissolving into the highest being as rivers in the sea: no comfort or promise to the bereaved or dying. Never guidance |
 | 18 | Births like bubbles: makes light of a life lost, above all a child's. Never guidance |
 | 20 | Brahmins who know dissolving right here: a promise about death, and never to suggest only Brahmins can know. Never guidance |
 
-The rest of the text (1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15, 19) carries no caution line. Of these, 2, 3, 4, 6, 9, 10, 11, 12 and 13 are in no index: 3 and 4 run on into each other, and 6, the lord drinking her and following her power, stands with 5 and 7 in the mother image.
+The rest of the text (1, 2, 3, 4, 8, 9, 10, 11, 12, 13, 14, 15, 19) carries no caution line. Of these, 2, 3, 4, 9, 10, 11, 12, 13 and 19 are in no index: 3 and 4 run on into each other, and the grammar of 19 is uncertain.
 
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
 
@@ -258,7 +259,7 @@ The rest of the text (1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15, 19) carries n
 
 - Differing counts and names, without ranking a school: Mantrika 14 and Mantrika 15 (Index A).
 - The two birds, for a group that shares the tradition: Mantrika 8 (Index A).
-- Missing what is there, and seeing again and again: Mantrika 1 and Mantrika 19 (Index B).
+- Missing what is there: Mantrika 1 (Index B).
 
 ## Corrections log
 
@@ -280,7 +281,7 @@ The rest of the text (1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15, 19) carries n
   Veda (10), and 11 is a list of sages who see. English changed as well in 9, and the draft introduction with 6, 7, 11
   to 13 and 17. The caution lead for 7 follows its new line. No Sanskrit letter and no status changed.
 
-- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (2), the do-not-use list, MAP candidates (no MAP rows), and a caution line in the block of 6 passages, with their rows in `docs/caution-labels.tsv`. Every caution lead under Not yet done was tested against its passage; no lead was dropped. The introduction stays a draft, waiting for approval. In `docs/texts.json` the unit is now `parts`, since the text is held in one file. No Sanskrit, English line or status was changed, and no `Guide: yes` line, release or cover was added.
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (1), the do-not-use list, MAP candidates (no MAP rows), and a caution line in the block of 7 passages, with their rows in `docs/caution-labels.tsv`. Every caution lead under Not yet done was tested against its passage; no lead was dropped. The introduction stays a draft, waiting for approval. In `docs/texts.json` the unit is now `parts`, since the text is held in one file. No Sanskrit, English line or status was changed, and no `Guide: yes` line, release or cover was added.
 
 ## Not yet done
 
