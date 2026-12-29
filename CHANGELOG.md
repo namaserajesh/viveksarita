@@ -24,6 +24,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
 ### Fixed
+- Leaf by leaf: the string hole is punched through the leaf and the pile, so what lies under them shows through it, also
+  while a leaf turns; the red line stops at its edge (Rajesh Namase, 2026-12-29). On a phone the arrow forward and the close
+  button were pushed off the right edge of the screen by the title in the top bar; they are inside it again.
 - A last reading of the lines changed on 2026-12-27, by readers who had not worked on them (2026-12-29; unreleased texts
   only): sixteen English lines in ten Upanishads and the Mandukya Karika are clearer, and seven READMEs now explain the
   present line. The Subala note on 12.1 gives the commentary's four cookings from the page. No Sanskrit and no status
