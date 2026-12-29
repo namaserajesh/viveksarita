@@ -116,15 +116,15 @@ Status: print-checked
 Check: Dev print, printed p. 124 (leaf n235), page image read twice, independently, on 2026-12-27: both reads agree. 1915 print, printed p. 84, page image read once: reads निवारिती for निवारती; पाविजती for पाविजेती; पद for पदें.
 
 ## 4.3.12
-भूत पिशाच्च नाना छंद । ब्रह्मगिऱ्हो ब्राह्मणसमंध ।  
+भूत पिशाच्य नाना छंद । ब्रह्मगिऱ्हो ब्राह्मणसमंध ।  
 मंत्रचळ नाना खेद । नामनिष्ठें नासती ॥ ४.३.१२ ॥  
 
 EN (ours): Ghosts, goblins and (their) many tricks, the brahmagirha and the ghost of a Brahmin, madness from a mantra gone wrong, and many griefs: by firm faith in the name they are destroyed.
 
 **Do not use in groups:** private counsel only: said to someone who is mentally ill or grieving, it blames spirits and promises that the name cures; it is no substitute for a doctor.
 
-Status: doubtful  
-Check: Dev print, printed p. 124 (leaf n235), page image read twice, independently, on 2026-12-27: the base differs from the Dev print in one letter: Dev has पिशाच्य for पिशाच्च; the base is kept. 1915 print, printed p. 84, page image read once: reads पिशाच for the Dev print's पिशाच्य; ब्रह्मग्रह for ब्रह्मगिऱ्हो. Our meaning: The verse lists the spirit troubles people of the time feared. ब्रह्मगिऱ्हो and ब्राह्मणसमंध are both names for the ghost of a Brahmin (Molesworth); the first is left as a name. मंत्रचळ is loss of one's wits from a mistake in using a mantra. छंद is tricks and pranks, chosen here, or cravings, which would make it a separate item in the list.
+Status: print-checked  
+Check: Dev print, printed p. 124 (leaf n235), page image read twice, independently, on 2026-12-27: both reads agree on the stored text. The base read पिशाच्च; corrected on 2026-12-29 to the Dev print's पिशाच्य. 1915 print, printed p. 84, page image read once: reads पिशाच for the Dev print's पिशाच्य; ब्रह्मग्रह for ब्रह्मगिऱ्हो. Our meaning: The verse lists the spirit troubles people of the time feared. ब्रह्मगिऱ्हो and ब्राह्मणसमंध are both names for the ghost of a Brahmin (Molesworth); the first is left as a name. मंत्रचळ is loss of one's wits from a mistake in using a mantra. छंद is tricks and pranks, chosen here, or cravings, which would make it a separate item in the list.
 
 ## 4.3.13
 नामें विषबाधा हरती । नामें चेडे चेटकें नासती ।  
@@ -203,7 +203,7 @@ Check: Dev print, printed p. 125 (leaf n236), page image read twice, independent
 सहस्रा नामामधें कोणी येक । म्हणतां होतसे सार्थक ।  
 नाम स्मरतां पुण्यश्लोक । होईजे स्वयें ॥ ४.३.२० ॥  
 
-EN (ours): Say any one of the thousand names, and (life) is fulfilled. By remembering the name, one becomes a person of holy fame oneself.
+EN (ours): Say any one of the thousand names, and (life) is made worthwhile. By remembering the name, one becomes a person of holy fame oneself.
 
 Status: print-checked  
 Guide: no  

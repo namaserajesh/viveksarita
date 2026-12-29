@@ -8,7 +8,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Five sections (samasas) of the Dasbodh: 4.3 on remembering the name, 4.8 on friendship with God, 6.1 on the search for
   God, 11.8 on the inner self and 20.4 on the self, 143 ovis; the selection now holds eight samasas and 243 ovis (Rajesh
   Namase, 2026-12-01: "the Dasbodh God sections"; 6.1: Rajesh Namase, 2026-12-27). Each ovi was read twice in S. S.
-  Dev's print and once in the 1915 print: 138 are print-checked and 5 doubtful. 6.1 is stored from Dev's print itself,
+  Dev's print and once in the 1915 print: 140 are print-checked and 3 doubtful. 6.1 is stored from Dev's print itself,
   because the base page prints dashakas 6 and 7 in a modernized spelling; the print is registered as the edition
   `dev-dasbodh-1925`. 36 ovis carry a "Do not use in groups" line. None of the five sections is offered as guidance:
   every ovi without a caution that keeps it out carries `Guide: no`. No index, MAP or topic row is added.

@@ -17,8 +17,7 @@ lines, and short passages from the Arthashastra and the Yoga Vasistha, with the 
 Sarvadarshanasangraha, the materialist view as he reports it (readable, one line offered as guidance). That is 3,629 verse blocks in
 Sanskrit checked against independent witnesses, with our own one-line English meanings and situation indexes
 (the 15 blocks added on 2026-11-16 included). Since 2026-11-20 it also holds its first Marathi text, a
-selection of 243 ovis from Samarth Ramdas's Dasbodh, checked against two prints; the English of its samasa 6.1 waits
-for a second reader. Short sayings are sorted by tradition.
+selection of 243 ovis from Samarth Ramdas's Dasbodh, checked against two prints. Short sayings are sorted by tradition.
 
 **Start at [`MAP.md`](MAP.md):** begin with what you are facing (a hard decision, fear, grief, a restless
 mind, work, money, family, age) and find the best lines from every text and tradition. Its second part

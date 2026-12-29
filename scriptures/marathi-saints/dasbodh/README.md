@@ -34,14 +34,17 @@ corrected ovis were re-read after the print corrections. Counted from the files:
 lines differ from the first draft and 73 stand as first written; two are marked "[meaning
 unsettled]" (11.5.23, 12.10.35), and seven keep a word unsettled (11.5.18, 11.5.21, 12.9.20, 12.9.24, 12.9.26, 12.10.8, 12.10.11). Those nine are the open
 ovis; each Check line, after "Our meaning:", gives the reading's answer or names the senses still open. The print check
-was finished the same day: a second reader read the Dev page images for all 100 ovis (see Verification). Stage 4 is not done on purpose:
-no ovi is in an index, in `MAP.md`, in a curated list or in the topic tags. Stage 5, the fresh-context review, is
+was finished the same day: a second reader read the Dev page images for all 100 ovis (see Verification). Stage 4 is done in part: 86
+of the 100 ovis may be offered as guidance (all but 11.5.17, 11.5.23, 12.9.17 to 12.9.27 and 12.10.35), and none is marked
+safe for a group. Topic tags were added on 2026-11-29: 69 accepted tags on 59 ovis, 65 of them, on 55 ovis, in use. One ovi,
+12.10.7, is in a reading path, and nine are named in topic introductions. No ovi is in an index below or in `MAP.md`. Stage 5, the fresh-context review, is
 still to come.
 
 **Build status of the five sections.** The prints were read on 2026-12-27 (4.3, 4.8, 11.8, 20.4) and 2026-12-29 (6.1), and
 the files were built on 2026-12-29. The English of the four was read against the Marathi by a separate reader on
 2026-12-27: 15 of its 112 lines were changed, and no line is marked unsettled. The English of 6.1 was written on 2026-12-29
-and has had no second reader. Where a word can be read in two ways, the Check line says so after "Our meaning:". Stage 4 is
+and read against the Marathi by a separate reader the same day, who also read the other four sections once more: 14 lines
+were changed (12 in 6.1, with 4.3.20 and 4.8.8). Where a word can be read in two ways, the Check line says so after "Our meaning:". Stage 4 is
 not done: no ovi of the five is in an index, in `MAP.md`, in a curated list or in the topic tags, and none is offered as
 guidance (see Not yet done). Their cautions are written and stand on the ovis.
 
@@ -78,8 +81,8 @@ Marathi ovi has no fixed syllable count, so `tools/check_meter.py` skips this fo
 
 ## How to use a line
 
-Not yet. No line is offered for quoting or as guidance until stage 4. When it comes:
-quote the Marathi exactly from the file with its number, and give our meaning in the same message; in a
+Of the pilot, 86 ovis may be offered as guidance to one reader; none is offered for a group, and none of the five sections
+is offered at all. When a line is used, quote the Marathi exactly from the file with its number, and give our meaning in the same message; in a
 mixed-faith group, use only lines that do not name God.
 
 ## Index A: for groups
@@ -177,12 +180,12 @@ only for ovis promoted to the Guide (`Guide: yes`), which then may rise to `prin
 | 11.5 | 20 | 5 | 0 | 2 |
 | 12.9 | 24 | 5 | 0 | 1 |
 | 12.10 | 36 | 6 | 0 | 1 |
-| 4.3 | 23 | 0 | 0 | 2 |
+| 4.3 | 24 | 0 | 0 | 1 |
 | 4.8 | 32 | 0 | 0 | 0 |
 | 6.1 | 31 | 0 | 0 | 0 |
-| 11.8 | 23 | 0 | 0 | 2 |
+| 11.8 | 24 | 0 | 0 | 1 |
 | 20.4 | 29 | 0 | 0 | 1 |
-| All | 218 | 16 | 0 | 9 |
+| All | 220 | 16 | 0 | 7 |
 
 **The five sections.** Two readers read every ovi whole in the Dev page images, independently, on 2026-12-27 (4.3, 4.8, 11.8,
 20.4) and 2026-12-29 (6.1). One of them, who made the first read, also read the 1915 print once in full. In 6.1 the two
@@ -223,15 +226,14 @@ first read missed and the second read of the remaining ovis found: Dev lacks a l
 print have, which the second reader judges most likely a misprint in Dev, since the verb (to ask) needs it. In
 11.5.17 and 12.10.34 the base reading is kept until the difference is settled.
 
-Five ovis of the five sections differ from Dev and keep the base reading (2026-12-29), because the 1915 print does not side with Dev
-against the base: 4.3.12, 4.3.19, 11.8.4, 11.8.9 and 20.4.13. The sense is the same, or nearly so, in each.
+Three ovis of the five sections differ from Dev and keep the base reading (2026-12-29), because the 1915 print sides with the
+base: 4.3.19, 11.8.4 and 20.4.13. The sense is the same, or nearly so, in 4.3.19 and 20.4.13; in 11.8.4 Dev's भिन्नाभिन्ना can
+also mean "separate and not separate".
 
 | Ovi | Dev print | 1915 print |
 |---|---|---|
-| 4.3.12 | पिशाच्य for पिशाच्च | पिशाच |
 | 4.3.19 | तारिजे for तरिजे | as the base |
 | 11.8.4 | भिन्नाभिन्ना for भिन्नभिन्ना; ह्मणौन for म्हणोन | भिन्नभिन्न; म्हणोन, as the base |
-| 11.8.9 | पुन्हपुन्हा for पुन्हापुन्हा | पुनःपुन्हा |
 | 20.4.13 | शाहणा for शाहाणा | as the base |
 | 11.5.15 | सान्निध for सन्निध | सन्निध without चि (as the base); सर्वदा असावें for सदा सर्वदा |
 | 11.5.17 | प्राचितीस for प्रचितीस (found by the second reader) | as the base on this vowel |
@@ -279,16 +281,18 @@ root in 12.10.8.
 | 11.5.5 | क्श्मा | क्ष्मा |
 
 Corrected on 2026-12-29 in the five sections, to the Dev print's reading, after two independent reads of the whole ovi agreed. The 1915
-print sides with Dev on each, except in two words where it modernizes throughout and so sides with neither: काये in
-11.8.11 and the second येक in 20.4.23.
+print sides with Dev on each, except in four words where it sides with neither: काये in 11.8.11 and the second येक in 20.4.23,
+where it modernizes throughout, and पिशाच्य in 4.3.12 and पुन्हपुन्हा in 11.8.9, where it has a third form.
 
 | Ovi | Base read | Corrected to |
 |---|---|---|
+| 4.3.12 | पिशाच्च | पिशाच्य |
 | 4.3.24 | जढ | जड |
 | 4.8.20 | म्हणौनी | म्हणोनि |
 | 4.8.30 | तुटीना | तुटेना |
 | 4.8.31 | म्हणौनि | म्हणोनि |
 | 11.8.1 | आतां | आधीं |
+| 11.8.9 | पुन्हापुन्हा | पुन्हपुन्हा |
 | 11.8.11 | पुरविलें | पुरवलें |
 | 11.8.11 | काय | काये |
 | 11.8.24 | विवेकचा | विवेकाचा |
@@ -328,12 +332,12 @@ in that pass.
 
 - For `MAP.md`, once chosen: 6.1.15 (unsure about God), 4.3.10 (a run of bad days), 11.8.18 (searching outside for what is
   within), 20.4.18 (whom or what to believe).
-- A second reader for the English of 6.1.
-- A decision on the five doubtful ovis of these sections (4.3.12, 4.3.19, 11.8.4, 11.8.9, 20.4.13).
+- A decision on the three doubtful ovis of these sections (4.3.19, 11.8.4, 20.4.13).
 - A third reading for the nine open ovis (11.5.18, 11.5.21, 11.5.23, 12.9.20, 12.9.24, 12.9.26, 12.10.8, 12.10.11, 12.10.35); a dictionary of old Marathi would likely settle most
   of the words.
 - A better scan of the Dev pages for the three letters not legible (11.5.21, 12.9.26, 12.10.42); a second
   whole-ovi read of the Dev pages for the 12 corrected ovis, after which they could rise to `print-checked`; and a
   decision on the four doubtful ovis (11.5.15, 11.5.17, 12.9.1, 12.10.34), which needs a third print or the manuscript.
-- Stage 4 (indexes, `MAP.md`, topic tags) and stage 5 (fresh-context review).
+- The rest of stage 4: the two indexes and `MAP.md` for all eight samasas, and topic tags for the five sections. Stage 5
+  (fresh-context review) for the pilot.
 - The other six samasas of the selection.

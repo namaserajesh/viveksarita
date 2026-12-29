@@ -80,7 +80,7 @@ Check: Dev print, printed p. 136 (leaf n247), page image read twice, independent
 देवाच्या सख्यत्वासाठीं । पडाव्या जिवलगांसी तुटी ।  
 सर्व अर्पावें सेवटीं । प्राण तोहि वेचावा ॥ ४.८.८ ॥  
 
-EN (ours): For friendship with God, let there be a break with those dearest to you. Offer up everything, and in the end spend your life too.
+EN (ours): For friendship with God, let there be a break with those dearest to you. Offer up everything in the end, and spend your life too.
 
 **Do not use in groups:** private counsel only: it asks one to break with loved ones and give up life itself for God; never to someone in despair, in family trouble or under a teacher's pressure.
 

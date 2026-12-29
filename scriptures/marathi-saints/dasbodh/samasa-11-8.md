@@ -42,7 +42,7 @@ EN (ours): It alone, one in all bodies, acts in different ways. How much can be 
 
 Status: doubtful  
 Guide: no  
-Check: Dev print, printed p. 421 (leaf n532), page image read twice, independently, on 2026-12-27: the base differs from the Dev print in two words: Dev has भिन्नाभिन्ना for भिन्नभिन्ना (the two reads differed on it, and the enlarged page shows भिन्नाभिन्ना) and ह्मणौन for म्हणोन; the base is kept. 1915 print, printed p. 272, page image read once: reads भिन्नभिन्न राहटी for भिन्नभिन्ना राहाटी; म्हणोन, as the base, for the Dev print's ह्मणौन; एकलाचि for येकलाचि. Our meaning: घट is a jar, used for the body that holds the self. राहाटी is way of going on, conduct.
+Check: Dev print, printed p. 421 (leaf n532), page image read twice, independently, on 2026-12-27: the base differs from the Dev print in two words: Dev has भिन्नाभिन्ना for भिन्नभिन्ना (the two reads differed on it, and the enlarged page shows भिन्नाभिन्ना) and ह्मणौन for म्हणोन; the base is kept. 1915 print, printed p. 272, page image read once: reads भिन्नभिन्न राहटी for भिन्नभिन्ना राहाटी; म्हणोन, as the base, for the Dev print's ह्मणौन; एकलाचि for येकलाचि. Our meaning: घट is a jar, used for the body that holds the self. राहाटी is way of going on, conduct. Dev's भिन्नाभिन्ना may be only a longer form of the same word, or भिन्न and अभिन्न, "separate and not separate".
 
 ## 11.8.5
 ऐसा जो गुप्तेश्वर । त्यास म्हणावें ईश्वर ।  
@@ -86,13 +86,13 @@ Check: Dev print, printed p. 422 (leaf n533), page image read twice, independent
 
 ## 11.8.9
 आरे हें पाहिलेंच पाहावें । विवरलेंचि मागुतें विवरावें ।  
-वाचिलेंचि वाचावें । पुन्हापुन्हा ॥ ११.८.९ ॥  
+वाचिलेंचि वाचावें । पुन्हपुन्हा ॥ ११.८.९ ॥  
 
 EN (ours): Oh, look again at what has been looked at. Examine once more what has been examined. Read what has been read, over and over.
 
-Status: doubtful  
+Status: print-checked  
 Guide: no  
-Check: Dev print, printed p. 422 (leaf n533), page image read twice, independently, on 2026-12-27: the base differs from the Dev print in one vowel: Dev has पुन्हपुन्हा for पुन्हापुन्हा; the base is kept. 1915 print, printed p. 272, page image read once: reads अरे for आरे; पाहिलेंचि for पाहिलेंच; मागुती for मागुतें; पुनःपुन्हा for the Dev print's पुन्हपुन्हा.
+Check: Dev print, printed p. 422 (leaf n533), page image read twice, independently, on 2026-12-27: both reads agree on the stored text. The base read पुन्हापुन्हा; corrected on 2026-12-29 to the Dev print's पुन्हपुन्हा. 1915 print, printed p. 272, page image read once: reads अरे for आरे; पाहिलेंचि for पाहिलेंच; मागुती for मागुतें; पुनःपुन्हा for the Dev print's पुन्हपुन्हा.
 
 ## 11.8.10
 अंतरात्मा केवढा कैसा । पाहाणाराची कोण दशा ।  

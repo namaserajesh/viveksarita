@@ -1,6 +1,6 @@
 # Dasbodh 6.1: देवशोधन (the search for God)
 
-**Context.** Ramdas asks for a moment of full attention and argues from daily life: whoever lives in a place should meet its lord, and above every village head, king and emperor, above even Brahma, Vishnu and Shiva, stands the one who made them (6.1.1 to 6.1.12). To miss him is to waste one's birth; if he is not clear, keep the company of the good, whose mark is that they know the Lord and tell the lasting from the passing (6.1.13 to 6.1.19). Learning that only fills the stomach is not that knowledge, and one who lacks it cannot give it, so look for one who knows (6.1.20 to 6.1.31).
+**Context.** Ramdas asks for a moment of full attention and argues from daily life: whoever lives in a place should meet its lord, and above every village head, king and emperor, above even Brahma, Vishnu and Shiva, stands the one who made them (6.1.1 to 6.1.12). Whoever does not find him does not escape Yama's torments and is called fallen; so make your birth worthwhile and, if he is not clear, keep the company of the good, whose mark is that they know the Lord and tell the lasting from the passing (6.1.13 to 6.1.19). Learning that only fills the stomach is not that knowledge, and one who lacks it cannot give it, so look for one who knows (6.1.20 to 6.1.31).
 
 31 ovis, numbered dashaka.samasa.ovi. Text: S. S. Dev's print (6th printing, Shaka 1847), copied from its page images as printed, read twice, independently, on 2026-12-29, every ovi whole; the spelling is that of the print (ह्म where the other files have म्ह). Witnesses: the 1915 Pune print of Bhat ani Mandali, page images read once in full, and the Marathi Wikibooks page दासबोध/दशक सहावा, whose dashaka is in a modernized spelling and does not follow Dev (see `README.md`). English: our own meanings, written from the Marathi without any translation. Quote the Marathi with the reference; give our meaning in plain English.
 
@@ -35,7 +35,7 @@ EN (ours): So wherever one has to live, one should obtain a meeting with the lor
 Status: print-checked  
 Edition: dev-dasbodh-1925  
 Guide: no  
-Check: Dev print, printed p. 193 (leaf n304), page image read twice, independently, on 2026-12-29: the stored text is this print's, and both reads agree on every letter. 1915 print, printed p. 130, page image read once: reads म्हणोन for ह्मणौन; राहणें for राहाणें; होय for होये. Marathi Wikibooks page, compared by script: reads म्हणौनि for ह्मणौन; राहणें for राहाणें; होय for होये. Our meaning: श्लाघ्यवाणें is taken from श्लाघ्य, "worthy of praise". Molesworth knows the word only in the later, opposite sense of "pitiable", which he calls a mistake.
+Check: Dev print, printed p. 193 (leaf n304), page image read twice, independently, on 2026-12-29: the stored text is this print's, and both reads agree on every letter. 1915 print, printed p. 130, page image read once: reads म्हणोन for ह्मणौन; राहणें for राहाणें; होय for होये. Marathi Wikibooks page, compared by script: reads म्हणौनि for ह्मणौन; राहणें for राहाणें; होय for होये. Our meaning: श्लाघ्यवाणें is from श्लाघ्य, "worthy of praise", and Ramdas uses it so elsewhere (14.2.8, 14.3.6, 15.6.15 on the base pages). Molesworth has only the later, opposite sense, "pitiable", which he calls a mistake.
 
 ## 6.1.4
 प्रभूची भेटी न घेतां । तेथें कैंची मान्यता ।  
@@ -97,12 +97,12 @@ Check: Dev print, printed p. 193 (leaf n304), page image read twice, independent
 राष्ट्रांचा प्रभु तो राजा । बहुराष्ट्र तो माहाराजा ।  
 माहाराजाचा हि राजा । तो चक्रवती ॥ ६.१.९ ॥  
 
-EN (ours): The lord of nations is a king. One with many nations is a great king. The king even of the great king is the emperor.
+EN (ours): The lord of realms is a king. One with many realms is a great king. The king even of the great king is the emperor.
 
 Status: print-checked  
 Edition: dev-dasbodh-1925  
 Guide: no  
-Check: Dev print, printed p. 193 (leaf n304), page image read twice, independently, on 2026-12-29: the stored text is this print's, and both reads agree on every letter; चक्रवती is printed without the r of चक्रवर्ती and is kept as printed. 1915 print, printed p. 131, page image read once: reads राष्ट्राचा for राष्ट्रांचा; महाराजा for माहाराजा; महाराजाचाही for माहाराजाचाहि; चक्रवर्ती for चक्रवती. Marathi Wikibooks page, compared by script: reads राष्ट्राचा for राष्ट्रांचा; महाराजा for माहाराजा; महाराजांचाही for माहाराजाचाहि; चक्रवर्ती for चक्रवती. Our meaning: चक्रवर्ती, "emperor", is the ruler over all other kings.
+Check: Dev print, printed p. 193 (leaf n304), page image read twice, independently, on 2026-12-29: the stored text is this print's, and both reads agree on every letter; चक्रवती is printed without the r of चक्रवर्ती and is kept as printed. 1915 print, printed p. 131, page image read once: reads राष्ट्राचा for राष्ट्रांचा; महाराजा for माहाराजा; महाराजाचाही for माहाराजाचाहि; चक्रवर्ती for चक्रवती. Marathi Wikibooks page, compared by script: reads राष्ट्राचा for राष्ट्रांचा; महाराजा for माहाराजा; महाराजांचाही for माहाराजाचाहि; चक्रवर्ती for चक्रवती. Our meaning: चक्रवर्ती, "emperor", is the ruler over all other kings. The 1915 print and the Wikibooks page read "the lord of a realm" in the first line.
 
 ## 6.1.10
 येक नरपति येक गजपती । येक हयपति येक भूपती ।  
@@ -124,13 +124,13 @@ EN (ours): Be that as it may: of all such as these, one Brahma is the maker. Who
 Status: print-checked  
 Edition: dev-dasbodh-1925  
 Guide: no  
-Check: Dev print, printed p. 194 (leaf n305), page image read twice, independently, on 2026-12-29: the stored text is this print's, and both reads agree on every letter. 1915 print, printed p. 131, page image read once: reads ऐसिया for ऐसियां; एक for येक; ब्रम्ह्यासहि for ब्रह्म्यासहि. Marathi Wikibooks page, compared by script: reads ऐशिया for ऐसियां; एक for येक; ब्रह्म्यासही for ब्रह्म्यासहि. Our meaning: Brahma (ब्रह्मा) is the god who creates the world. He is a different word from Brahman, the supreme reality.
+Check: Dev print, printed p. 194 (leaf n305), page image read twice, independently, on 2026-12-29: the stored text is this print's, and both reads agree on every letter. 1915 print, printed p. 131, page image read once: reads ऐसिया for ऐसियां; एक for येक; ब्रम्ह्यासहि for ब्रह्म्यासहि. Marathi Wikibooks page, compared by script: reads ऐशिया for ऐसियां; एक for येक; ब्रह्म्यासही for ब्रह्म्यासहि. Our meaning: Brahma (ब्रह्मा) is the god who creates the world. The name is a different word from Brahman, the supreme reality.
 
 ## 6.1.12
 ब्रह्मा विष्णु आणि हर । त्यांसी निर्मिता तो चि थोर ।  
 तो वोळखावा परमेश्वर । नाना येत्नें ॥ ६.१.१२ ॥  
 
-EN (ours): Brahma, Vishnu and Hara: the one who made them, that one alone is great. Come to know that supreme Lord, by many efforts.
+EN (ours): Brahma, Vishnu and Hara: the one who made them, that one alone is great. Recognize that supreme Lord, by many efforts.
 
 Status: print-checked  
 Edition: dev-dasbodh-1925  
@@ -141,7 +141,7 @@ Check: Dev print, printed p. 194 (leaf n305), page image read twice, independent
 तो देव ठाईं पडेना । तरी येमयातना चुकेना ।  
 ब्रह्मांडनायेक चोजवेना । हें बरें नव्हे ॥ ६.१.१३ ॥  
 
-EN (ours): If that God is not found, the torments of Yama are not escaped. The Lord of the universe is not discovered: this is not good.
+EN (ours): If that God is not found, the torments of Yama are not escaped. The ruler of the universe is not discovered: this is not good.
 
 **Do not use in groups:** private counsel only: it threatens torment after death; never to someone who is ill, dying or grieving, or as a threat to anyone who does not believe.
 
@@ -153,7 +153,7 @@ Check: Dev print, printed p. 194 (leaf n305), page image read twice, independent
 जेणें संसारीं घातलें । आवघें ब्रह्मांड निर्माण केलें ।  
 त्यासी नाहीं वोळखिलें । तो चि पतित ॥ ६.१.१४ ॥  
 
-EN (ours): The one who placed us in worldly life, who made the whole universe: a person who has not come to know him, that very one is fallen.
+EN (ours): The one who placed (us) in worldly life, who made the whole universe: a person who has not recognized him, that very one is fallen.
 
 **Do not use in groups:** private counsel only: it calls anyone who has not known God fallen; to a non-believer or a person of another faith it is an insult.
 
@@ -165,7 +165,7 @@ Check: Dev print, printed p. 194 (leaf n305), page image read twice, independent
 ह्मणोनि देव वोळखावा । जन्म सार्थक चि करावा ।  
 न कळे तरी सत्संग धरावा । ह्मणिजे कळे ॥ ६.१.१५ ॥  
 
-EN (ours): So come to know God. Make your birth worthwhile. If (he) is not understood, keep the company of the good; then (he) is understood.
+EN (ours): So recognize God. Make your birth worthwhile. If (he) is not known, keep the company of the good; then (he) is known.
 
 Status: print-checked  
 Edition: dev-dasbodh-1925  
@@ -176,7 +176,7 @@ Check: Dev print, printed p. 194 (leaf n305), page image read twice, independent
 जो जाणेल भगवंत । तया नाव बोलिजे संत ।  
 जो शाश्वत आणी अशाश्वत । निवाडा करी ॥ ६.१.१६ ॥  
 
-EN (ours): One who comes to know the Lord, that one is called a saint: one who sorts out the lasting and the passing.
+EN (ours): One who comes to know the Lord, that one is called a saint: one who tells the lasting from the passing.
 
 Status: print-checked  
 Edition: dev-dasbodh-1925  
@@ -198,12 +198,12 @@ Check: Dev print, printed p. 194 (leaf n305), page image read twice, independent
 जो जनामधें वागे । परि जनावेगळी गोष्टी सांगे ।  
 ज्याचे अंतरीं ज्ञान जागे । तो चि साधु ॥ ६.१.१८ ॥  
 
-EN (ours): One who moves among people, yet speaks of what lies apart from people, within whom knowledge is awake: that one alone is a sadhu.
+EN (ours): One who moves among people, yet tells things unlike what people tell, within whom knowledge is awake: that one alone is a sadhu.
 
 Status: print-checked  
 Edition: dev-dasbodh-1925  
 Guide: no  
-Check: Dev print, printed p. 194 (leaf n305), page image read twice, independently, on 2026-12-29: the stored text is this print's, and both reads agree on every letter. 1915 print, printed p. 131, page image read once: reads जनांमध्यें for जनामधें; परी for परि; जनांवेगळी for जनावेगळी. Marathi Wikibooks page, compared by script: reads जनांमध्ये for जनामधें; परी for परि; जनांवेगळी for जनावेगळी; साधू for साधु. Our meaning: जनावेगळी गोष्टी can also be "tells things unlike what (other) people tell".
+Check: Dev print, printed p. 194 (leaf n305), page image read twice, independently, on 2026-12-29: the stored text is this print's, and both reads agree on every letter. 1915 print, printed p. 131, page image read once: reads जनांमध्यें for जनामधें; परी for परि; जनांवेगळी for जनावेगळी. Marathi Wikibooks page, compared by script: reads जनांमध्ये for जनामधें; परी for परि; जनांवेगळी for जनावेगळी; साधू for साधु. Our meaning: जनावेगळी गोष्टी can also be "speaks of what is beyond people". At 8.9.9 (base page) Ramdas says of the perfected one that, though among people, one is apart from people.
 
 ## 6.1.19
 जाणिजे परमात्मा निर्गुण । त्यासी च ह्मणावें ज्ञान ।  
@@ -220,7 +220,7 @@ Check: Dev print, printed p. 194 (leaf n305), page image read twice, independent
 पोट भराव्याकारणें । नाना विद्या अभ्यास करणें ।  
 त्यासी ज्ञान ह्मणती परी तेणें । सार्थक नव्हे ॥ ६.१.२० ॥  
 
-EN (ours): To fill the stomach, many kinds of learning are studied. People call that knowledge, but by it life is not made worthwhile.
+EN (ours): To fill the stomach, many kinds of learning are studied. People call that knowledge, but by it (life) is not made worthwhile.
 
 **Do not use in groups:** private counsel only: to a student, or to someone working to feed a family, it says that their learning is of no worth.
 
@@ -232,7 +232,7 @@ Check: Dev print, printed p. 194 (leaf n305), page image read twice, independent
 देव वोळखावा येक । तें चि ज्ञान तें सार्थक ।  
 येर आवघें चि निरार्थक । पोटविद्या ॥ ६.१.२१ ॥  
 
-EN (ours): Come to know the one God: that alone is knowledge, that is worthwhile. All the rest is without worth: learning for the stomach.
+EN (ours): Recognize the one God: that alone is knowledge, that is worthwhile. All the rest is without worth: learning for the stomach.
 
 **Do not use in groups:** private counsel only: to a student, or to someone working to feed a family, it calls their learning worthless.
 
@@ -279,7 +279,7 @@ Check: Dev print, printed p. 195 (leaf n306), page image read twice, independent
 अज्ञानास भेटतां अज्ञान । तेथें कैंचें सांपडेल ज्ञान ।  
 करंट्यास करंट्याचें दर्शन । होतां भाग्य कैंचें ॥ ६.१.२५ ॥  
 
-EN (ours): When ignorance meets ignorance, how will knowledge be found there? When a luckless person sets eyes on a luckless person, how can there be good fortune?
+EN (ours): When an ignorant person meets an ignorant person, how will knowledge be found there? When a luckless person sets eyes on a luckless person, how can there be good fortune?
 
 **Do not use in groups:** private counsel only: it calls people ignorant and luckless; never to someone in poverty or misfortune, or about their friends.
 
@@ -303,7 +303,7 @@ Check: Dev print, printed p. 195 (leaf n306), page image read twice, independent
 पिशाच्यापासीं पिशाच्य गेलें । तेथें कोण सार्थक जालें ।  
 उन्मत्तास उन्मत्त भेटलें । त्यास उमजवी कवणु ॥ ६.१.२७ ॥  
 
-EN (ours): A goblin went to a goblin: what good was achieved there? The mad met the mad: who is to bring them to their senses?
+EN (ours): A goblin went to a goblin: what worthwhile end was reached there? The mad met the mad: who is to bring them to their senses?
 
 **Do not use in groups:** private counsel only: it uses madness as a figure for hopelessness; never to or about someone who is mentally ill or drinks.
 
@@ -327,12 +327,12 @@ Check: Dev print, printed p. 195 (leaf n306), page image read twice, independent
 अबद्धापासीं गेला अबद्ध । तो कैसेनि होईल सुबद्ध ।  
 बद्धास भेटतां बद्ध । सिद्ध नव्हे ॥ ६.१.२९ ॥  
 
-EN (ours): One without order went to one without order: how will that one become well ordered? When one who is bound meets one who is bound, neither is made perfect.
+EN (ours): One who is in error went to one who is in error: how will that one become sound? When one who is bound meets one who is bound, that one is not made perfect.
 
 Status: print-checked  
 Edition: dev-dasbodh-1925  
 Guide: no  
-Check: Dev print, printed p. 195 (leaf n306), page image read twice, independently, on 2026-12-29: the stored text is this print's, and both reads agree on every letter. 1915 print, printed p. 132, page image read once: reads अबुद्धापाशीं for अबद्धापासीं; अबुद्ध for अबद्ध; सुबुद्ध for सुबद्ध. Marathi Wikibooks page, compared by script: reads अबद्धापाशीं for अबद्धापासीं. Our meaning: The verse plays on बद्ध, "bound": अबद्ध is unbound, so loose or incorrect (Molesworth, Tulpule); सुबद्ध is well bound, so sound. The bound one is held by worldly life. The 1915 print has अबुद्ध and सुबुद्ध, "without understanding" and "of good understanding". सिद्ध is one who has reached the goal.
+Check: Dev print, printed p. 195 (leaf n306), page image read twice, independently, on 2026-12-29: the stored text is this print's, and both reads agree on every letter. 1915 print, printed p. 132, page image read once: reads अबुद्धापाशीं for अबद्धापासीं; अबुद्ध for अबद्ध; सुबुद्ध for सुबद्ध. Marathi Wikibooks page, compared by script: reads अबद्धापाशीं for अबद्धापासीं. Our meaning: The verse plays on बद्ध, "bound": अबद्ध is literally unbound, and so incorrect or faulty (Molesworth, Tulpule), here a person who is in error; सुबद्ध is well bound, so sound. The bound one is held by worldly life. The 1915 print has अबुद्ध and सुबुद्ध, "without understanding" and "of good understanding". सिद्ध is one who has reached the goal.
 
 ## 6.1.30
 देहापासीं गेला देही । तो कैसेनि होईल विदेही ।  
@@ -343,7 +343,7 @@ EN (ours): One who has a body went to a body: how will that one become free of t
 Status: print-checked  
 Edition: dev-dasbodh-1925  
 Guide: no  
-Check: Dev print, printed p. 195 (leaf n306), page image read twice, independently, on 2026-12-29: the stored text is this print's, and both reads agree on every letter. 1915 print, printed p. 132, page image read once: reads देह्यापाशीं for देहापासीं; म्हणोनि for ह्मणौनि; ज्ञात्यावांचूनि for ज्ञात्यावांचून. Marathi Wikibooks page, compared by script: reads देह्यापाशीं for देहापासीं; म्हणोनि for ह्मणौनि; ज्ञात्यावांचूनि for ज्ञात्यावांचून. Our meaning: देही is one who lives as the body, विदेही one who is free of it though living.
+Check: Dev print, printed p. 195 (leaf n306), page image read twice, independently, on 2026-12-29: the stored text is this print's, and both reads agree on every letter. 1915 print, printed p. 132, page image read once: reads देह्यापाशीं for देहापासीं; म्हणोनि for ह्मणौनि; ज्ञात्यावांचूनि for ज्ञात्यावांचून. Marathi Wikibooks page, compared by script: reads देह्यापाशीं for देहापासीं; म्हणोनि for ह्मणौनि; ज्ञात्यावांचूनि for ज्ञात्यावांचून. Our meaning: देही is one who lives as the body, विदेही one who is free of it though living. The 1915 print and the Wikibooks page read "went to one who has a body", like the pairs before it.
 
 ## 6.1.31
 याकारणें ज्ञाता पाहावा । त्याचा अनुग्रह घ्यावा ।  
