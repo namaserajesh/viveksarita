@@ -2508,6 +2508,39 @@
    }
   },
   {
+   "id": "Garuda Niti-sara",
+   "name": "Garuda Purana Niti-sara",
+   "short": "Garuda Niti-sara",
+   "nav": null,
+   "in_sentence": "the Garuda Purana Niti-sara",
+   "sa": "नीतिसारः",
+   "attested": "scriptures/niti/garuda-niti-sara/README.md",
+   "lang": "sa",
+   "shelf": "niti",
+   "folder": "scriptures/niti/garuda-niti-sara",
+   "url": "niti/garuda-niti-sara",
+   "pigment": "garuda-niti-sara",
+   "icon": null,
+   "unit": "chapters",
+   "numbering": "Cited as chapter and verse of the Garuda Purana, Achara kanda: 108.1 is chapter 108, verse 1, in the Khemraj print (Samvat 1963, Shaka 1828). The Jivananda print of 1890 has 28 verses in the chapter, not 29, so quote the Sanskrit with the number.",
+   "blurb": "Brihaspati's Niti-sara in the Garuda Purana: chapter 108 so far, on company, time, friends, servants and wives, in the terms of its time.",
+   "part_of": "Garuda Purana, Purva khanda, Achara kanda, chapter 108 (chapters 109 to 115 not yet stored)",
+   "part_of_from": "scriptures/niti/garuda-niti-sara/README.md",
+   "aliases": [
+    "garuda niti-sara",
+    "garuda niti sara",
+    "garuda purana niti-sara",
+    "garuda purana niti sara",
+    "garuda niti"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "khemraj-garuda-purana-1906"
+   ],
+   "cover": null
+  },
+  {
    "id": "Arthashastra",
    "name": "Arthashastra selection",
    "short": "Arthashastra",

@@ -49,6 +49,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   reading on its Check line, and 1 single-source: the last section of the Krishna, of which the witness has only the
   closing words. 14 slips of type in the base are corrected, each named. Every passage has our own one-line English.
   A fresh review of every passage is applied.
+- Garuda Purana Niti-sara, chapter 108 only (GitHub issue #234, batch C1), stages 1 and 2, unreleased: 29 verses
+  from the Khemraj print (colophon Samvat 1963, Shaka 1828), folios 69 and 70, read twice by one agent, not
+  independent readers, then read afresh by a reviewer on 2026-12-29, who found wrong letters in ten verses and
+  unmarked changes of spelling or word division in nine more, all corrected to the page, and compared verse by
+  verse with the Jivananda print of 1890 (printed pp. 266 to 268), which
+  has 28 verses in the chapter. 28 verses are witness-checked and 108.28 is doubtful. No meanings, indexes or
+  caution lines yet, and no Chanakya parallel is named, since no pre-1930 Chanakya print was opened. The batch B1
+  sample verse for this chapter was wrong and its folio incomplete; the correction is in the text's corrections log.
 - Kaivalya and Skanda Upanishads released (Rajesh Namase, 2026-12-27): approved introductions and base print, how to
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
