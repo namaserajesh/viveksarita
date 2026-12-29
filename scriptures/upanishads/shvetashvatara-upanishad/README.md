@@ -71,8 +71,8 @@ print sets in the verse; there the line follows the letters of the verse. Notes 
 - **2.7:** योनि is "home", the shelter or steady faith of the notes. पूर्वम् is only "what was before"; the notes
   explain it as past deeds, and give first another reading, पूर्तम्, works done for the public good. से in कृणवसे is
   supplied (see the Check line).
-- **3.2:** संचुकोप is "was wrathful"; another reading, संचुकोच, would be "drew them together", that is, took the
-  worlds back.
+- **3.2:** संचुकोप, a past form, is given as "is wrathful", beside the present verbs of the verse; another reading,
+  संचुकोच, would be "drew them together", that is, took the worlds back.
 - **3.12:** सत्त्व is the inner being, heart or mind (अन्तःकरण). प्राप्तिम् is an accusative governed by ईशानः, "ruler
   of"; the attainment is peace or release.
 - **4.1:** विचैति at the end is taken as "takes apart" and आदौ, "in the beginning", with the making, as the notes take
@@ -119,7 +119,7 @@ print sets in the verse; there the line follows the letters of the verse. Notes 
 - **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   base text. Of 24 points, 8 were accepted, 14 in part and 2 rejected. The sense changed in 1.3, 1.5, 1.9, 2.5, 3.2
-  (was wrathful), 3.12 (he rules the attainment), 4.1, 4.13 (a question), 4.15, 5.11, 6.4, 6.5 and 6.10 (imperishable
+  (is wrathful), 3.12 (he rules the attainment), 4.1, 4.13 (a question), 4.15, 5.11, 6.4, 6.5 and 6.10 (imperishable
   Brahman). In 2.5, 2.7, 3.2 and 6.10 the notes of the base print explain another reading than its verse has; the
   stored Sanskrit is what the verse prints. English changed in other passages in wording, partly to stand further from
   the old translations, 6.22 together with Annapurna 5.119. Notes on twenty verses and caution leads were added. No
