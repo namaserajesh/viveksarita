@@ -5,18 +5,32 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
-- Garuda Purana Niti-sara, chapter 108 only (GitHub issue #234, batch C1), stages 1 and 2, unreleased: 29 verses
-  from the Khemraj print (colophon Samvat 1963, Shaka 1828), folio 69, read twice by one agent, not
-  independent readers, then read afresh by a reviewer on 2026-12-29, who found wrong letters in ten verses and
-  unmarked changes of spelling or word division in nine more, all corrected to the page, and compared verse by
-  verse with the Jivananda print of 1890 (printed pp. 266 to 268), which
-  has 28 verses in the chapter. 28 verses are witness-checked and 108.28 is doubtful. No meanings, indexes or
-  caution lines yet, and no Chanakya parallel is named, since no pre-1930 Chanakya print was opened. The batch B1
-  sample verse and folio for this chapter were wrong; the correction is in the text's corrections log.
+- Five sections (samasas) of the Dasbodh: 4.3 on remembering the name, 4.8 on friendship with God, 6.1 on the search for
+  God, 11.8 on the inner self and 20.4 on the self, 143 ovis; the selection now holds eight samasas and 243 ovis (Rajesh
+  Namase, 2026-12-01: "the Dasbodh God sections"; 6.1: Rajesh Namase, 2026-12-27). Each ovi was read twice in S. S.
+  Dev's print and once in the 1915 print: 140 are print-checked and 3 doubtful. 6.1 is stored from Dev's print itself,
+  because the base page prints dashakas 6 and 7 in a modernized spelling; the print is registered as the edition
+  `dev-dasbodh-1925`. 36 ovis carry a "Do not use in groups" line. None of the five sections is offered as guidance:
+  every ovi without a caution that keeps it out carries `Guide: no`. No index, MAP or topic row is added.
+- The first ten Vaishnava Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased: Narayana (5
+  passages), Vasudeva (28), Avyakta (21), Tarasara (26), Gopala Tapini (117), Krishna (27), Hayagriva (20), Dattatreya
+  (9), Garuda (25) and Kalisantarana (3), 281 passages in all, in the `reading` layer. The base is the 1923 Adyar
+  Library volume of the Vaishnava-Upanishads, the witness the 1925 Nirnaya Sagar volume of the 108 Upanishads, each
+  read twice and independently from page images. 131 passages are print-checked, 149 witness-checked, each differing
+  reading on its Check line, and 1 single-source: the last section of the Krishna, of which the witness has only the
+  closing words. 14 slips of type in the base are corrected, each named. Every passage has our own one-line English.
+  Introductions are drafts. A fresh review of every passage is applied; indexes and caution lines are not done.
 - Kaivalya and Skanda Upanishads released (Rajesh Namase, 2026-12-27): approved introductions and base print, how to
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
 ### Fixed
+- Leaf by leaf: the string hole is punched through the leaf and the pile, so what lies under them shows through it, also
+  while a leaf turns; the red line stops at its edge (Rajesh Namase, 2026-12-29). On a phone the arrow forward and the close
+  button were pushed off the right edge of the screen by the title in the top bar; they are inside it again.
+- A last reading of the lines changed on 2026-12-27, by readers who had not worked on them (2026-12-29; unreleased texts
+  only): sixteen English lines in ten Upanishads and the Mandukya Karika are clearer, and seven READMEs now explain the
+  present line. The Subala note on 12.1 gives the commentary's four cookings from the page. No Sanskrit and no status
+  changed.
 - Eight English lines of three released Upanishads (approved by Rajesh Namase, 2026-12-27; GitHub issue #229, batch 11):
   Isha 8, Kena 1.2, Katha 1.1.17, 1.1.26, 1.2.13, 1.2.18, 1.3.1 and 2.1.6 now follow the printed commentaries,
   1.1.17 in spelling only. Caution lines are added on Isha 3, 9, 12 and 17 and on Kena 1.5, 1.6, 1.8 and 1.9. No Sanskrit and no
