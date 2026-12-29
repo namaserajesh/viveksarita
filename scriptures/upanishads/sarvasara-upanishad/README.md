@@ -6,8 +6,9 @@ The *Sarvasara Upanishad*: 21 numbered passages, 15 of prose and 6 verses, all s
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review) done
-2026-12-23, its fixes applied the same day (see the Corrections log). Stage 4 (indexes, MAP rows, caution lines) is not
-done. The introduction below is a draft. The text is registered in `docs/texts.json` with `released: false`.
+2026-12-23, its fixes applied the same day (see the Corrections log). Stage 4 (indexes and caution lines) done
+2026-12-29; no MAP row is added, and MAP candidates are listed below. The introduction below is approved after cross review (see the
+Corrections log). The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text सर्वसारोपनिषत् (the 1925 print adds ॥ ३५ ॥, its number in that book), so the
 registry's Devanagari title is सर्वसारोपनिषत्.
@@ -15,17 +16,18 @@ registry's Devanagari title is सर्वसारोपनिषत्.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Sarvasara asks what a set of teaching words mean (1) and explains them. Bondage is the claim that the body and
 > other things are the self, and liberation is the ceasing of that claim (2); ignorance brings the claim about and
 > knowledge ends it (3). The text describes waking, dream, deep sleep and the fourth (4), then the five sheaths (5). It
 > explains the doer and the conditioned living being (6), the five groups and the subtle body, called the knot of the
-> heart (7), the knower of the field (8), the witness (9), the unchanging one (10) and the inner ruler (11). The inward
-> self is the meaning of You (12) and the highest self the meaning of That (13); beyond both is the supreme Brahman,
-> whose nature is being only (14). Maya cannot be defined (15). The closing verses speak as I: not body, senses, mind
-> or ego (16), always the witness (17 to 19), Brahman itself (20), for whom birth and death, hunger and thirst, grief
-> and delusion, bondage and liberation have no place (21).
+> heart (7), the knower of the field (8), the witness (9), the unchanging one (10) and the inner ruler (11). Then it
+> takes up the two words of the saying "You are that": the inward self is the meaning of You (12) and the highest self
+> the meaning of That (13). Distinct from both is the supreme Brahman, whose nature is being only (14). Maya, which is
+> ignorance, cannot be defined (15). The closing verses speak as I: not body, senses, mind or ego (16), always the
+> witness (17 to 19), Brahman itself (20), for whom birth and death, hunger and thirst, grief and delusion, bondage and
+> liberation have no place (21).
 
 ## Numbering
 
@@ -160,6 +162,65 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
   commentary), or "empty of the marks of the existent and of its opposite". स्वयमधिका is obscure; given as "itself
   something over and above". The last sentence has loose syntax and is divided by sense.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Sarvasara explains bondage,
+   liberation, the states, the sheaths and the witness, and it rests on the Upanishads' own belief about the self and
+   Brahman; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`sarvasara.md`](sarvasara.md), copy the Sanskrit exactly, and give the reference and our meaning in the same
+   message. Quote only the line the row gives, unless the row says otherwise.
+2. Format: `Sarvasara 9: "स्वयंज्योतिः साक्षीत्युच्यते" (its own light, is called the witness).`
+3. Hard lines apply: a line supports the point and never labels a person. From 16 to 21 the voice is "I", and it
+   means the one self. Never hand any of those passages to someone in mania or psychosis or who believes they are God,
+   and never use them to deny a loss or excuse a wrong.
+4. Never hand a passage that says "I am not the body", "without breath", or that birth, death, hunger and grief are
+   not one's own (16, 17, 20 and 21) to someone ill, dying, bereaved, hungry, in pain or cut off from their own body
+   as if their suffering did not matter. Those passages are in the do-not-use list below.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| A talk on what in us knows when knowing comes and goes | **9** | स्वयमाविर्भावतिरोभावरहितः स्वयंज्योतिः साक्षीत्युच्यते | The one that knows the appearing and disappearing of knower, knowledge and what is to be known, itself without appearing and disappearing, its own light, is called the witness. Quote the second part only; the first part knows the appearing and disappearing of knower, knowledge and what is to be known. |
+| A talk on what is the same in every creature | **10** | ब्रह्मादिपिपीलिकापर्यन्तं सर्वप्राणिबुद्धिष्ववशिष्टतयोपलभ्यमानः सर्वप्राणिबुद्धिस्थो यदा तदा कूटस्थ इत्युच्यते | When it stands in the intellect of all creatures, perceived as what remains in the intellects of all creatures from Brahma down to the ant, then it is called the unchanging one. The whole passage. It stands in the intellects of all creatures, and is never a ranking of beings. |
+| A talk on one self running through many bodies | **11** | मणिगणे सूत्रमिव सर्वक्षेत्रेष्वनुस्यूतत्वेन यदा काशते आत्मा तदाऽन्तर्यामीत्युच्यते | When the self, having become the cause by which the differing conditioned forms of the unchanging one gain their own nature, shines as running through all fields, like the thread in a string of gems, then it is called the inner ruler. Quote these words only: when the self shines as running through all fields, like the thread in a string of gems, then it is called the inner ruler. The first part speaks of the differing conditioned forms gaining their own nature. |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Noticing that I claim as myself what is not myself | **3** | सोऽभिमानो यया निवर्तते सा विद्या | What brings about that claim is ignorance. That by which the claim ceases is knowledge. Quote the second sentence only; the first says what brings the claim about is ignorance. For oneself, and never to call someone else ignorant. |
+| Thinking of the self apart from what is laid over it | **12** | कटकमुकुटाद्युपाधिरहितसुवर्णघनवद्विज्ञानचिन्मात्रस्वभावात्मा यदा भासते तदा त्वंपदार्थः प्रत्यगात्मेत्युच्यते | Truth, knowledge, the endless, bliss, free of every limiting condition: when the self whose nature is understanding, consciousness alone, shines like a mass of gold without the limiting conditions of bracelet, crown and the rest, then it is called the inward self, the meaning of the word You. Brahman is truth, knowledge, the endless. Truth is the imperishable. As for the imperishable: what does not perish when place, time, thing and cause perish is the imperishable. As for knowledge: unbroken consciousness without arising and perishing is called knowledge. As for the endless: like clay in things made of clay, like gold in things made of gold, like thread in things made of thread, the full, pervading consciousness in the manifold worlds of creation, the unmanifest and the rest, is called the endless. As for bliss: that whose own nature is happiness and consciousness, an ocean of measureless bliss, whose own nature is the happiness that remains, is called bliss. Quote these words only: when the self whose nature is understanding, consciousness alone, shines like a mass of gold without the limiting conditions of bracelet, crown and the rest, then it is called the inward self, the meaning of the word You. The rest of the long passage defines truth, knowledge, the endless and bliss. |
+| Closing a study of the words You and That | **14** | केवलं सत्तामात्रस्वभावं परं ब्रह्मेत्युच्यते | What is distinct from the meaning of the word You, which rests on limiting conditions, and from the meaning of the word That, which differs through limiting conditions, subtle like space, alone, whose nature is being only, is called the supreme Brahman. Quote the closing words only; the passage sets the supreme Brahman apart from the meanings of You and That, which rest on limiting conditions. |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 2 | Bondage as claiming the body as the self: never to someone ill, disabled or in pain. Never guidance |
+| 6 | Happiness, suffering and a body gained following good and evil action: never to someone ill, disabled or bereaved as if suffering were the result of evil action. Never guidance |
+| 15 | Maya void, yet real to the untaught: never to call someone simple or untaught, and never to someone in grief or despair. Never guidance |
+| 16 | "I am not the body", senses, intellect, mind or ego: never to someone ill, in pain, at risk of harming themselves, or cut off from their body. Never guidance |
+| 17 | "Without breath and without mind", always the witness: never to someone dying, struggling for breath or in mourning. Never guidance |
+| 18, 20 | "I am not the doer" and "I am not form, I am not name, I am not action": never to excuse a harm done, and 20 never to someone cut off from body or identity. Never guidance |
+| 19, 20 | "I am the self of all beings" and "I am Brahman itself": never to someone in mania or psychosis, or who believes they are God. Never guidance |
+| 21 | Birth, death, hunger, thirst, grief, delusion, bondage and liberation not one's own: never to someone dying, bereaved, hungry, depressed, in pain, or a woman who has lost a child. Never guidance |
+
+No caution lead was dropped: each lead from the translator and the review was tested against its passage and held. The rest of the
+text (1, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14) carries no caution.
+
+**MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 9, the
+witness, for what does not appear or disappear; 10, from Brahma down to the ant, for the unchanging one in all; 11,
+the thread in gems, for the inner ruler.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-23, ingest.** Two readers transcribed the 21 passages from the page images of the 1921 Adyar print, each
@@ -180,25 +241,19 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
   base text. English changed in 2 (the self appears as the Lord and as the living being), 15 and 18. Notes changed at
   2 and 15. No Sanskrit letter and no status changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (3), the do-not-use list, MAP
+  candidates in this README with no MAP row added, and a caution line in the block of 9 passages (2, 6, 15, 16, 17,
+  18, 19, 20, 21), with their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against the
+  passage. The draft introduction was checked sentence by sentence, and every sentence stands on a named passage. In
+  `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit, English line or
+  status was changed.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
+
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
-  and the stage 5 review, for whoever writes that list:
-  - **2:** Never quote to someone who is ill, disabled or in pain, as if their trouble came from holding on to the
-    body.
-  - **6:** Never quote to someone who is ill, disabled or bereaved, as if their body or their suffering were the
-    result of evil action.
-  - **15:** Never quote to call someone simple or untaught, and never to someone in grief or despair as if their world
-    were nothing.
-  - **16:** Never quote to someone who is ill, in pain, or at risk of harming themselves, or who feels cut off from
-    their own body: it could deepen that feeling.
-  - **17:** Never quote to someone dying, struggling for breath or in mourning: "without breath" can be heard as
-    speaking of death.
-  - **18:** Never quote to excuse a harm someone has done, as if no one had done it.
-  - **20:** Never quote to someone who feels cut off from their own body or identity: "I am not form, I am not name, I
-    am not action" could deepen that distress; and never to excuse a harm someone has done.
-  - **21:** Never quote to someone dying, bereaved, hungry, depressed or in pain, or to a woman who has lost a child:
-    it says birth, death, hunger and grief are not one's own, and could sound as if their suffering were denied.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
+- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

@@ -14,7 +14,9 @@ text, the print already chosen for the Katha, Mundaka, Prashna and Mandukya (Raj
 choice holds for the Aitareya is inferred from that decision and not yet confirmed. Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review of every
 English line, the statuses and this file) was done 2026-12-23 and its findings applied (see the corrections log).
-Stage 4 (indexes, MAP rows, caution lines) is not done. The introduction below is a draft. The text is registered in
+Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below.
+The introduction below is approved after cross review (see the
+Corrections log). The text is registered in
 `docs/texts.json` with `released: false`.
 
 **Name.** The print heads its first page of text ॥ ऐतरेयोपनिषत् ॥ (leaf n264, the page before printed p. 240, read by
@@ -23,26 +25,27 @@ both readers), so the registry's Devanagari title is ऐतरेयोपनि
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
-> In the beginning there was only the self, one and alone, and it thought: let me create worlds (1.1.1). The first
-> adhyaya tells that making as a story. The self makes the worlds, draws a person up out of the waters and broods over
-> it, and the person's mouth, nostrils, eyes, ears, skin, heart, navel and generative organ break open one after
-> another, each giving
-> rise to a power and to a deity (1.1.4). The deities ask for a home. They turn down a cow and a horse, and call the
-> human form a thing well made (1.2.3). Food is made for them, and it runs away: speech, breath, sight, hearing, touch,
-> mind and the generative organ each fail to catch it, and the down-breath takes it in (1.3.3 to 1.3.10). Then the self asks how any of this could go on without it, enters
-> the body at the crown of the head, looks around, and sees the person as Brahman (1.3.11 to 1.3.13).
+> In the beginning this was the self alone, one only, and it thought: let me create worlds (1.1.1). It created
+> the worlds (1.1.2), drew a person up from the waters and gave it shape (1.1.3), and the person's mouth,
+> nostrils, eyes, ears, skin, heart, navel and generative organ broke open one after another, each giving rise
+> to a power and to a deity (1.1.4). The deities ask for a dwelling, turn down a cow and a horse, and call the
+> human form a thing well made (1.2.1 to 1.2.3). Food is made for them and flees, and speech, breath, sight,
+> hearing, touch, mind and the generative organ each fail to seize it, until the down-breath takes it in (1.3.1
+> to 1.3.10). Then the self asks how this could be without it, and who it is (1.3.11), enters by the cleft at the
+> crown of the head (1.3.12), and sees this very person as Brahman, spread through everything (1.3.13).
 >
-> The second adhyaya follows one life through what it calls three births: conception, the birth and raising of the
-> child, and the birth that follows the father's death (2.1.1 to 2.1.4). The third asks the question the book has been
-> leading to, which one is the self (3.1.1), and answers in a few words that later tradition counts among the great
-> sayings of the Upanishads: knowing is Brahman (3.1.3).
+> The second adhyaya, or chapter, follows one life through what it calls three births: conception, the birth and
+> raising of the child, and the birth that follows the father's death (2.1.1 to 2.1.4). In it Vamadeva says that
+> while still in the womb he came to know all the births of the gods (2.1.5). The third asks who this self is
+> that we meditate on (3.1.1), names awareness, memory, resolve, desire and will among the names of knowing
+> (3.1.2), and answers: knowing is Brahman (3.1.3).
 >
-> Read the first adhyaya as a story and the third slowly. The book rests on the Upanishads' own belief about
-> creation, rebirth and a heavenly world won after death, and the second adhyaya speaks of conception and pregnancy
-> in the terms of its time, with the father at the center. Those passages are translated as the text states them,
-> and none of them is counsel about a pregnancy, a child or a death.
+> The book rests on its own belief about rebirth (2.1.4) and about a heavenly world and deathlessness won on leaving
+> this one (2.1.6, 3.1.4), and it speaks of conception and birth with the father at the center (2.1.1 to 2.1.4).
+> Those passages are translated as the text states them, and none of them is counsel about a pregnancy, a child or a
+> death.
 
 ## Numbering
 
@@ -177,6 +180,72 @@ Notes on single lines:
 - **2.1.3:** सा भावयित्री भावयितव्या भवति is "She nourishes, and is herself to be nourished"; an earlier wording of this
   sentence stood word for word in Roer's 1853 translation and was replaced (see the Corrections log).
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Aitareya is a teaching on
+   the self and Brahman, and it rests on the Upanishads' own belief about creation, rebirth and a heavenly world
+   won after death; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open the adhyaya file, copy the
+   Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
+   gives, unless the row says otherwise.
+2. Format: `Aitareya 3.1.3: "प्रज्ञानं ब्रह्म" (knowing is Brahman).`
+3. Hard lines apply: a line supports the point and never labels a person. The second adhyaya speaks of
+   conception and pregnancy in the terms of its time, with the father at the center (2.1.1 to 2.1.3); none of it
+   is counsel about a pregnancy, a child or a death, and those passages are in the do-not-use list below.
+4. Never hand a passage on birth, death or a heavenly world (2.1.1 to 2.1.6, 3.1.4) to someone who is grieving,
+   ill or in crisis as if their pain did not matter, and never use "knowing is Brahman" (3.1.3) to rank one
+   person's knowing over another's.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Opening a talk on where the world comes from, in a group that shares the tradition | **1.1.1** | आत्मा वा इदमेक एवाग्र आसीत् । नान्यत्किंचन मिषत् । स ईक्षत लोकान्नु सृजा इति | In the beginning this was the self alone, one only; nothing else at all blinked. It thought: Let me create worlds. The whole passage. It is the text's own account of the beginning, never a claim to press on a mixed group |
+| A talk on the self that looks at all beings and finds nothing to call another | **1.3.13** | स एतमेव पुरुषं ब्रह्म ततममपश्यदिदमदर्शमिती३ | Once born, it looked over the beings: What here would one speak of as another? It saw this very person as Brahman, spread through everything, and said: I have seen this. Quote the second sentence; the first asks what here would be spoken of as another |
+| The question behind the senses: who is it that sees and hears | **3.1.1** | कोऽयमात्मेति वयमुपास्महे | Who is this self that we meditate on? Which of the two is the self: that by which one sees, or that by which one hears, or that by which one smells scents, or that by which one utters speech, or that by which one tells the sweet from what is not sweet? Quote the question only; the rest lists seeing, hearing, smelling, speech and taste |
+| Someone sets the heart against the mind | **3.1.2** | यदेतद्धृदयं मनश्चैतत् | What is this heart is also this mind. Awareness, command, understanding, knowing, intelligence, insight, steadiness, thought, reflection, drive, memory, resolve, purpose, life, desire and will: every one of these is a name of knowing. Quote the first sentence; the list that follows names the rest |
+| Knowing itself named as Brahman | **3.1.3** | प्रज्ञानं ब्रह्म | This is Brahma, this is Indra, this is Prajapati, this is all these gods, and these five great elements: earth, air, space, water and the lights; and these mixed with the small, as it were; and seeds of one kind and another: those born from an egg, from a womb, from sweat and by sprouting; horses, cows, people, elephants; whatever breathes here, whether it walks or flies, and whatever stands still. All this is led by knowing and rests on knowing. The world is led by knowing; knowing is its support. Knowing is Brahman. Quote the last words only; the passage before them gathers gods, elements and every kind of being under knowing |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Eating and breathing, taken together, in my own day | **1.3.10** | सैषोऽन्नस्य ग्रहो यद्वायुरन्नायुर्वा एष यद्वायुः | (The person) tried to seize it with the down-breath, and took it in. This air is what seizes food; this air is what lives by food. Quote the last sentence, from "This air is what seizes food", for oneself; the passage before it is the food that flees the senses (1.3.3 to 1.3.9), which stays out of groups |
+| Everything seems to run by itself, and I ask what I am in it | **1.3.11** | कोऽहमिति | It thought: How could this be without me? It thought: Through which of the two shall I enter? It thought: If speaking is done by speech, breathing by breath, seeing by sight, hearing by hearing, touching by the skin, thinking by the mind, taking in by the down-breath and emitting by the generative organ, then who am I? Quote "who am I" only, for oneself; the words before it list the acts, emitting among them, and the whole passage carries a caution line and stays out of groups |
+| What I am looking for does not show itself plainly | **1.3.14** | परोक्षप्रिया इव हि देवाः | So its name is Idandra (the one who saw this); Idandra indeed is its name. Though it is Idandra, they call it Indra, in a hidden way; for the gods seem to love what is hidden, the gods seem to love what is hidden. Quote these words only; they are said of the gods and a hidden name, not a reason to keep things from people |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its
+block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of
+guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
+above covers that, so it is not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 1.1.4, 1.2.4 | The body made part by part, death from the down-breath, and the generative organ, seed and waters named: never an explanation of someone's breathing trouble or approaching death, and never counsel about the body. Never guidance |
+| 1.2.1, 1.2.5 | Hunger and thirst laid on the person, and made sharers in every offering: never a reason to withhold food or water, or to treat hunger and thirst as deserved. Never guidance |
+| 1.2.3 | The human form called a thing well made: never to someone living with illness, disability or distress about the body. Never guidance |
+| 1.3.3 to 1.3.9 | Food flees, and speech, breath, sight, hearing, touch, mind and the generative organ each fail to seize it, or everyone would be satisfied merely by speaking, breathing, seeing, hearing, touching, thinking or emitting: never to someone hungry or with an eating disorder, as if any of these could take the place of eating. Never guidance |
+| 1.3.11 | The list of acts ends with emitting by the generative organ before "then who am I": in Index B for the last words, as private counsel only |
+| 1.3.12 | The self splits the parting at the crown of the head and enters by a door called the cleft, the place of delight: never an instruction to injure the head or body, or a promise that injury brings delight. Never guidance |
+| 2.1.1 to 2.1.4 | Conception, pregnancy, birth and a father's death in the terms of their time, the father at the center: never counsel about any of these. 2.1.2, "it does not harm her", is never an assurance to anyone pregnant or grieving a death in childbirth. 2.1.3 and 2.1.4, the father continuing in the child and the son taking his place, are never a reason to have children or a son, and never a word for someone childless or who has lost a child. Never guidance |
+| 2.1.5 | Knowing and speaking while still in the womb: never after a miscarriage, a stillbirth or an abortion, nor in an argument about one. Never guidance |
+| 2.1.6, 3.1.4 | Rising to a heavenly world, all desires won and deathlessness: never a word for someone bereaved, ill or in crisis, as a promise about what follows death. Never guidance |
+
+Two caution leads were tested against the verse and dropped, with the reason: 1.2.2, where the deities say a
+cow and then a horse are not enough for them, makes no claim about the human body, so the lead grouped with
+1.2.3 does not hold for it alone; and 1.3.10, where the down-breath takes the food in and this air is said to
+live by food, does not say anyone is satisfied without eating, so the lead grouped with 1.3.3 to 1.3.9 does not
+hold for it. 1.2.2 is in no index; 1.3.10 stands in Index B for its last words, as personal counsel. The rest of the text (1.1.1 to 1.1.3, 1.2.2, 1.3.1, 1.3.2, 1.3.10,
+1.3.13, 1.3.14, 3.1.1 to 3.1.3) carries no caution.
+
+**MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 3.1.3,
+knowing is Brahman, for a talk on knowing itself; 1.3.13, this very person seen as Brahman, for finding
+nothing here to call another; 3.1.1, who is this self that we meditate on, for the question behind the senses.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-22, ingest.** Two readers transcribed the 33 passages and both peace chants from the page images, each
@@ -205,6 +274,15 @@ Notes on single lines:
   prints a different vowel in a word (अक्षिभ्यां, ओषधि; इति for इती३), and the library counts a different letter that
   is not sandhi or a spelling convention as a difference in words, a likely misprint included (the stricter reading,
   confirmed by Rajesh Namase on 2026-12-23 for the Prashna).
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (5 passages), Index B (3), the do-not-use list,
+  MAP candidates in this README with no MAP row added, and a caution line in the block of 21 passages (1.1.4,
+  1.2.1, 1.2.3 to 1.2.5, 1.3.3 to 1.3.9, 1.3.11, 1.3.12, 2.1.1 to 2.1.6, 3.1.4), with their rows in
+  `docs/caution-labels.tsv`. Two caution leads were dropped after testing against the verse (1.2.2 and 1.3.10;
+  reasons in the do-not-use list). The draft introduction was rewritten so every sentence stands on a named
+  passage. No Sanskrit, English line or status was changed.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 - **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   base text. Of 12 points, 4 were accepted in part and 4 rejected; 4 asked for no change. English changed in 1.3.11
@@ -213,22 +291,7 @@ Notes on single lines:
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Cautions already plain from the
-  text, for whoever writes that list: 2.1.1 to 2.1.4 speak of conception, pregnancy, birth and a father's death in the
-  terms of their time and are never counsel about any of these; 2.1.2 ("it does not harm her") is never an assurance
-  to anyone pregnant or grieving a death in childbirth; 2.1.3 and 2.1.4 (the father continuing in the child, the son
-  taking his place) are never a reason to have children or a son, and never a word for someone childless or who has
-  lost a child; 2.1.5 (knowing and speaking in the womb) never after a miscarriage, a stillbirth or an abortion, nor
-  in an argument about one; 1.2.2 and 1.2.3 (the human form as well made) never to someone living with illness,
-  disability or distress about the body; 1.3.3 to 1.3.10 (food that flees, being satisfied by seeing or thinking of
-  food) never to someone with an eating disorder; 1.1.4, 1.2.4, 1.3.9 and 1.3.11 name the generative organ; 2.1.6
-  and 3.1.4 promise a heavenly world and deathlessness and are never a word for someone bereaved, ill or in crisis;
-  1.3.12 (the self entering by splitting the crown of the head, a doorway called delight) is never an instruction to
-  injure the head or body, or a promise that injury brings delight; 1.1.4 and 1.2.4 (death and the down-breath) are
-  never an explanation of someone's breathing trouble or approaching death; 1.2.1 and 1.2.5 (hunger and thirst given a
-  share with the gods) are never a reason to withhold food or water, or to treat hunger and thirst as deserved.
 - **Meanings against a public-domain translation** (Max Müller 1879, Roer 1853), as was done for the Prashna.
 - **A second witness** of Shankara's text, to sort the eight recorded readings.
 - **Base decision:** confirmation from Rajesh Namase that the 1910 Vani Vilas print is the base here too.
-- **Introduction:** the draft above needs Rajesh Namase's approval.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

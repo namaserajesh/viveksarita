@@ -70,6 +70,8 @@ EN (ours): As these flowing rivers, bound for the sea, reach the sea and vanish,
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 302-303, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 301-302), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 320-321), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 258-259: reads भिद्येते तासां for भिद्येते चासां at the second place; otherwise agrees in words. Basu PDF 208: reads भिद्येते तासां at the second place, and कला without its visarga before पुरुषायणाः; otherwise agrees in words.
 
+**Do not use in groups:** private counsel only: aimed at someone bereaved, "their name and form broken" can sound as if the person they lost were only a name and a form.
+
 ## 6.6
 
 अरा इव रथनाभौ  
@@ -82,6 +84,8 @@ EN (ours): Know that person who is to be known, in whom the parts rest as spokes
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 304, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 303), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 322), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: कला यस्मिन्, without visarga, for कलाः यस्मिन्. The other marks supplied from the witnesses on 2026-12-14 are printed in the second scan. The print sets no number here; numbered 6.6 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 259-260: agrees in words, including कला यस्मिन्. Basu PDF 210: omits मा वो (its gloss, PDF 211, has मा and वः); otherwise agrees in words, including कला यस्मिन्.
 
+**Do not use in groups:** "so that death may not trouble you": said to someone dying, bereaved or in crisis it can sound as if death should not hurt, and it is never an answer to whether to go on living. Readable, never guidance.
+
 ## 6.7
 
 तान्होवाचैतावदेवाहमेतत्परं ब्रह्म वेद  
@@ -91,6 +95,8 @@ EN (ours): He said to them: This far I know this highest Brahman; there is nothi
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 304, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 303), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 322), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 260-261: agrees in words, setting a danda after वेद. Basu PDF 211: agrees in words.
+
+**Do not use in groups:** private counsel only: "there is nothing beyond it", quoted at another faith or at a doubter, becomes a verdict on what they hold and starts a fight.
 
 ## 6.8
 

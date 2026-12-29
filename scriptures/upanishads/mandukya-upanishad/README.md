@@ -13,7 +13,8 @@ do-not-use list below, with two MAP.md rows where the fit is clear. Stage 5 (a f
 the 12 mantras were read again, twice independently, from a clearer scan of the same print, and the review's fixes to
 the text, the meanings, the statuses and the caution lines were applied the same day by a separate worker (see the
 corrections log). The introduction below was approved by Rajesh Namase on 2026-12-22. The text is registered in
-`docs/texts.json` with `released: false`: no guide lines or cover yet.
+`docs/texts.json` and released to the public site on 2026-12-29 (Rajesh Namase, 2026-12-29); it has no guide
+lines and no painted cover.
 
 **Name.** The print's title leaf names it माण्डूक्योपनिषत् (सगौडपादीयकारिका ॥ माण्डूक्योपनिषत् ॥
 श्रीमच्छङ्करभगवत्पादविरचितेन भाष्येण सहिता), read from the page image, so the registry carries that Devanagari title.
@@ -23,7 +24,7 @@ with a `Guide: yes` line; none is proposed in stage 4 (see Guide lines below).
 
 ## Introduction (approved by Rajesh Namase, 2026-12-22)
 
-*Written 2026-12-15 for the text's Reading Room page. It goes live when the text is released.*
+*Written 2026-12-15 for the text's Reading Room page. Live since 2026-12-29.*
 
 > The Mandukya Upanishad is twelve mantras with no story and no named teacher or student. It opens with a claim about
 > a sound: Om, this syllable, is all this, what has been, what is and what will be, and whatever else is beyond the
@@ -189,8 +190,9 @@ pronoun is masculine but refers to anyone (mantras 9 to 12), the line says "who 
 
 These mantras stay readable in the Reading Room. Since 2026-12-22 mantras 5, 6, 9, 10, 11 and 12 each carry a "Do not use
 in groups" line in [`mandukya.md`](mandukya.md), written by a separate worker after the stage 5 review, with its row in
-`docs/caution-labels.tsv`; the rows below marked "No caution line needed" have none. The text's `reading` layer also keeps
-every mantra out of guidance until a mantra is given a `Guide: yes` line.
+`docs/caution-labels.tsv`. All 12 were read again on 2026-12-29 and no other mantra needs a line; the rows below marked
+"No caution line needed" have none. The text's `reading` layer also keeps every mantra out of guidance until a mantra is
+given a `Guide: yes` line.
 
 | Mantras | Why |
 |---|---|
@@ -249,14 +251,14 @@ Namase to approve, in a separate change that edits the verse file.
   compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
   base text. English changed in 1 ("Om alone", twice), 7 and 12 ("beyond all dealings"). Notes were added at 4, 7 and
   12. No Sanskrit letter and no status changed.
+- **2026-12-29, released.** Rajesh Namase, 2026-12-29: "Go", on the question to put the Mundaka, Mandukya and Prashna on
+  the live site.
 
 ## Not yet done
 
 - **Witnesses:** Roer's and Basu's prints were read once, on 2026-12-14, and looked at again only at a few places in mantras
   5, 7 and 12.
 - **Guide lines:** none in the verse file; Rajesh Namase approves them first.
-- **Release:** the introduction above is approved (Rajesh Namase, 2026-12-22); release is then a change of `released` to
-  true in `docs/texts.json`.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
 
 Gaudapada's verses on this text are stored separately as the [Mandukya Karika](../mandukya-karika/README.md), a reading text only.

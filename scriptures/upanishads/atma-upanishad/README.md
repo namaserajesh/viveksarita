@@ -5,9 +5,11 @@ The *Atma Upanishad*: 35 numbered passages: four of prose, then 31 verses, all s
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
-not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
-in `docs/texts.json` with `released: false`.
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done
+2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context review) done
+2026-12-24. The introduction below is approved after cross review (see the
+Corrections log). The text is registered in `docs/texts.json` with
+`released: false`.
 
 **Name.** Both prints head the text आत्मोपनिषत् (the 1925 print adds ॥ ७९ ॥, its number in that book, and closes it
 इत्यात्मोपनिषत्समाप्ता), so the registry's Devanagari title is आत्मोपनिषत्. In the larger type the 1921 print closes
@@ -17,17 +19,19 @@ text as the 76th.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The person is threefold (1.1). The first self is the body, a list of parts that is born and dies (1.2). The inner
 > self feels, remembers, hears, acts and understands (1.3). The highest self is imperishable, without qualities or
-> parts, beyond thought, and outside the round of birth and death (1.4). The verses then speak of that one alone.
-> Brahman itself appears as the universe and as every division in it (2.1 to 2.5). The self is ever established and
-> waits for no place, time or purity (2.6, 2.7), and nothing else can light up what lights up everything (2.8 to
-> 2.10). The one who knows it lives content, embodied yet bodiless, as an actor is a man in any costume (2.10 to
-> 2.22). When the limiting conditions dissolve, that person is Brahman, as water poured into water is one (2.22 to
-> 2.24), and does not return again (2.25). Bondage and liberation are fashioned by maya, like the snake seen in a
-> rope, and are not in the self (2.26 to 2.29). In the ultimate truth no one is bound and no one released (2.31).
+> parts, beyond thought, and outside the round of birth and death (1.4). The verses then speak of that one alone, which
+> they call Shiva, pure and nondual (2.1). Brahman itself appears as the universe and as every division in it (2.2,
+> 2.3). The universe appearing as true sets the round of birth and death going, and its appearing as untrue makes that
+> round cease (2.4, 2.5). The self is ever established and waits for no place, time or purity (2.6, 2.7), and nothing
+> else can light up what lights up everything (2.8 to 2.10). The one who knows it lives content, embodied yet bodiless
+> (2.10 to 2.20), and is always Brahman, as an actor is a man in any costume (2.21, 2.22). When the limiting conditions
+> dissolve, that person is Brahman, as water poured into water is one (2.22 to 2.24), and does not return again (2.25).
+> Bondage and liberation are fashioned by maya, like the snake seen in a rope, and are not in the self (2.26 to 2.29).
+> In the ultimate truth no one is bound and no one released (2.31).
 
 ## Numbering
 
@@ -217,6 +221,70 @@ Places marked as uncertain:
 - 2.25: सदात्मकत्व read with सत्, "being"; सदा, "always", is possible.
 - 2.30: व्योमवत् may compare the truth to space (chosen) or go with कल्पना.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Atma is a teaching on the
+   threefold person, Brahman appearing as everything, and bondage and liberation fashioned by maya, and it rests on
+   the Upanishads' own belief about birth, death and release; in a mixed-faith thread, use the references in
+   `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`atma.md`](atma.md), copy
+   the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
+   gives, unless the row says otherwise.
+2. Format: `Atma 2.3: "गुरुशिष्यादिभेदेन ब्रह्मैव प्रतिभासते" (through the division into teacher, student and the
+   rest it is Brahman itself that appears).`
+3. Hard lines apply: a line supports the point and never labels a person. Several verses run on across their
+   numbers (2.5 to 2.10, 2.12 to 2.14 and onward), so quote only the half a row gives. "I am Brahman" (2.8) and "is
+   Shiva himself" (2.20) are said of the knower and of one who abides as the self alone; never hand either to someone
+   in mania or psychosis or who believes they are God.
+4. Never hand a passage on the body born and dying, hunger and pain set aside, the cast skin, destiny, the broken
+   pot, not returning, or none bound and none released (1.2, 2.10, 2.17 to 2.19, 2.21 to 2.27, 2.29 and 2.31) to
+   someone grieving, ill, dying, captive, abused or in crisis as if their pain did not matter. Those passages are in
+   the do-not-use list below.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| A talk on how the world and Brahman are related | **2.2** | जगद्रूपतयाऽप्येतद्ब्रह्मैव प्रतिभासते | In the form of the universe too it is this Brahman itself that appears, through the division into knowledge, ignorance and the rest, through the division into existence, nonexistence and the rest. Quote the first half only; the second half speaks of divisions into knowledge and ignorance, existence and nonexistence. |
+| A teacher and students reading together | **2.3** | गुरुशिष्यादिभेदेन ब्रह्मैव प्रतिभासते | Through the division into teacher, student and the rest it is Brahman itself that appears; when the truth is seen, there is Brahman itself alone, pure. Quote the first half only; the second half says that when the truth is seen there is Brahman itself alone, pure. It never sets aside what a teacher or a student owes the other. |
+| A talk on whether the self has to be gained | **2.6** | अयमात्मा नित्यसिद्धः प्रमाणे सति भासते | This self, ever established, shines when the means of knowledge is there. Quote the second half only. The verse runs on from 2.5, which asks what rule is needed to know a pot, and its first half speaks of the means of knowledge and the thought of the object. |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Feeling that I must wait for the right place or hour to turn to the self | **2.7** | न देशं नापि कालं वा न शुद्धिं वाऽप्यपेक्षते | It needs no place, no time and no purity. Quote the first half only; the second half is the understanding "I am Devadatta", and 2.8, "I am Brahman", stays out of groups. Purity here is what the self does not wait for, never a word about cleanliness or health. |
+| Delighting without "mine" or "I", in one's own day | **2.11** | तथैव विद्वान् रमते निर्ममो निरहं सुखी | just so the one who knows delights, without "mine", without "I", happy. The sage who walks alone moves among desires in a desireless form. Quote the first half only; the second half is the sage who walks alone among desires in a desireless form. For oneself, and never to tell someone grieving or in need to be happy. |
+| Thinking that something stands between me and Brahman | **2.28** | नावृतिर्ब्रह्मणः काचिदन्याभावादनावृतम् | Brahman has no covering at all; since there is nothing else, it is uncovered. Quote the first half only; the second half, on the notions "it is" and "it is not", runs into 2.29, which stays out of groups. |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 1.2 | The body part by part, born and dying: never to someone grieving, gravely ill, or distressed about their body. Never guidance |
+| 2.4, 2.5, 2.30 | No universe and nothing else, the universe appearing as untrue, and no imagining in the supreme truth: never to someone who feels unreal or cut off from the world, and 2.5 never to someone in grief, pain or despair. Never guidance |
+| 2.8, 2.20 | "I am Brahman" and "is Shiva himself": never to someone in mania or psychosis, or who believes they are God. Never guidance |
+| 2.10 | Hunger and the body's pain set aside as a child plays: never to someone hungry, in pain or ill, or a sick child's parent. Never guidance |
+| 2.12 | Content without wealth or a helper: never to someone in poverty or left without help. Never guidance |
+| 2.13, 2.15 | Not a doer though doing, and good and evil not touching the knower: never as an excuse for wrong, or to brush off someone harmed. Never guidance |
+| 2.17 to 2.19 | The cast skin of a snake, the body moved by breath, and the body carried by destiny: never to someone grieving, dying, seriously ill, disabled or struck by misfortune. Never guidance |
+| 2.21 to 2.25 | Limiting conditions perishing and dissolving, the broken pot, bodiless aloneness and not returning: never to someone grieving a death or thinking of ending their life. Never guidance |
+| 2.26, 2.27, 2.29, 2.31 | Bondage and liberation fashioned by maya, and none bound and none released in the ultimate truth: never to someone captive, abused, oppressed, or struggling and asking for help. Never guidance |
+
+No caution lead was dropped: each lead from the translator and the review was tested against its passage and held. The rest of the
+text (1.1, 1.3, 1.4, 2.1, 2.2, 2.3, 2.6, 2.7, 2.9, 2.11, 2.14, 2.16, 2.28) carries no caution.
+
+**MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 2.3, teacher
+and student, for what appears through a division; 2.2, Brahman appearing as the universe; 2.6, the self ever
+established, for what shines when knowledge is there.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-23, ingest.** Two readers transcribed the 35 passages from the page images of the 1921 Adyar print, each
@@ -239,49 +307,20 @@ Places marked as uncertain:
   the commentary), 1.2 and 1.4. Notes changed at 1.1, 1.2, 1.4 and 2.14, and the first sentence of the draft
   introduction with 1.1. No Sanskrit letter and no status changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (3), the do-not-use list, MAP
+  candidates in this README with no MAP row added, and a caution line in the block of 22 passages (1.2, 2.4, 2.5, 2.8,
+  2.10, 2.12, 2.13, 2.15, 2.17, 2.18, 2.19, 2.20, 2.21, 2.22, 2.23, 2.24, 2.25, 2.26, 2.27, 2.29, 2.30, 2.31), with
+  their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against the passage. One sentence
+  of the draft introduction was given its passage number, so every sentence stands on a named passage. In
+  `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit, English line or
+  status was changed.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
+
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **1.2:** Never quote to someone grieving a death, gravely ill, or distressed about their body: it lists the body
-    part by part and says that it is born and dies.
-  - **2.4:** Never quote to someone who feels unreal or cut off from the world: "no universe and nothing else" can
-    deepen that state.
-  - **2.8:** Never quote to someone in mania or psychosis, or who believes they are God: "I am Brahman" is the insight
-    of a knower of Brahman, and can feed a delusion.
-  - **2.10:** Never quote to someone hungry, in pain or ill, or to the parent of a sick child: it speaks of hunger and
-    pain as easily set aside.
-  - **2.12:** Never quote to someone in poverty or left without help: it praises the sage's contentment and does not
-    tell the needy to be content.
-  - **2.13:** Never quote to someone who has done wrong, as an excuse, or to someone who has been harmed, to brush
-    them off: "not a doer though doing" is said of the sage who is content with the self alone.
-  - **2.15:** Never quote to someone who has harmed others, as an excuse, or to someone who has been harmed: it speaks
-    of the knower of Brahman, whom good and evil do not touch, and does not pardon wrong.
-  - **2.17:** Never quote to someone grieving, dying or in despair about their life: it compares the body to a skin
-    that has been cast off.
-  - **2.18:** Never quote to someone who is seriously ill, disabled or dying: it speaks of the body as a thing moved
-    about.
-  - **2.19:** Never quote to someone ill, bereaved or struck by misfortune: it says that destiny carries the body to
-    what it undergoes.
-  - **2.20:** Never quote to someone in mania or psychosis, or who believes they are God: "is Shiva himself" is said
-    of one who abides as the self alone, and can feed a delusion.
-  - **2.21:** Never quote to someone grieving a death or thinking of ending their life: the perishing here is that of
-    the limits placed on the self, and it does not recommend death.
-  - **2.22:** Never quote to someone grieving a death: the broken pot stands for the body.
-  - **2.23:** Never quote to someone grieving a death: the dissolving of the limits can be heard as a remark on the
-    loss.
-  - **2.24:** Never quote to someone grieving, or thinking of ending their life: it speaks of a freedom without the
-    body.
-  - **2.25:** Never quote to someone grieving a death or thinking of ending their life: not returning is said of an
-    ascetic who has reached Brahman.
-  - **2.26 and 2.27:** Never quote to someone who is held captive, abused or oppressed: it speaks of the self, and
-    does not say that their suffering is unreal.
-  - **2.29:** Never quote to someone who is held captive, abused or oppressed: it speaks of the self, and does not say
-    that their suffering is unreal.
-  - **2.30:** Never quote to someone who feels unreal or cut off from the world: it leaves no room in the supreme
-    truth for anything imagined, and can deepen that state.
-  - **2.31:** Never quote to someone who is held captive, abused, or struggling and asking for help: it speaks of the
-    ultimate truth and does not say that their bondage or effort is nothing.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
+- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

@@ -1,6 +1,6 @@
 /* Leaf by leaf: a chapter read one verse at a time, as a pothi is read. The screen is the text's cloth
-   wrap, in its deep pigment, in both themes. On it lies the open leaf: paper with ruled margins in red, the
-   string hole on the thread in the left margin, the book's short name and the leaf's number in the right
+   wrap, in its deep pigment, in both themes. On it lies the open leaf: paper with ruled margins in red, a
+   punched string hole in the left margin that shows the cloth through the whole pile, the book's short name and the leaf's number in the right
    one, and under it the edges of the leaves still to read. A turn lifts the leaf over its top edge.
    The leaf is paper in both themes; in the dark one it is dimmed so it does not glare. */
 
@@ -21,7 +21,9 @@
   background-color: var(--cloth);
 }
 .byleaf::backdrop { background: var(--color-cover-bg); }
-.byleaf-in { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: 100%; padding-top: env(safe-area-inset-top, 0px); }
+/* The one column is never wider than the screen: left to itself it grew to the uncut title in the top bar, and on a
+   phone that pushed the close button and the arrow forward off the right edge. */
+.byleaf-in { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; height: 100%; padding-top: env(safe-area-inset-top, 0px); }
 .byleaf-top { display: flex; align-items: center; gap: var(--space-4); min-height: calc(var(--target) + var(--space-3)); padding: var(--space-2) var(--gutter); }
 /* The reader's own text size for the leaves (A− and A+ in the top bar): five steps, 0.8 by default (Rajesh Namase,
    2026-11-22: the type was too big). The fit step-down for a long verse (--leaf-scale) works on top of it. */
@@ -38,13 +40,27 @@
 }
 
 /* The book: the pile and the open leaf share one cell, so the pile is always as tall as the leaf. */
-.byleaf-book { position: relative; display: grid; width: min(100%, 62rem); margin: auto; }   /* auto margins: centered when it fits, from the top when it scrolls */
+.byleaf-book {
+  --margin-l: clamp(2rem, 6vw, 4.5rem); --margin-r: clamp(1.75rem, 5vw, 4rem);
+  --hole: 0.5625rem; --hole-top: var(--space-6); --hole-at: calc(var(--margin-l) / 2) calc(var(--hole-top) + var(--hole));   /* the string hole: its radius, and its top edge from the leaf's */
+  --pile-in: min(3px, (var(--margin-l) / 2 - var(--hole) - 1px) / 6);   /* how far each leaf below is drawn in at the sides: less in a narrow margin, so the ends of all six stay clear of the hole */
+  position: relative; display: grid; width: min(100%, 62rem); margin: auto;   /* auto margins: centered when it fits, from the top when it scrolls */
+}
 .byleaf-book > * { grid-area: 1 / 1; }
 .byleaf-pile { position: relative; }
 .byleaf-pile span {   /* one leaf's edge under the open one */
-  position: absolute; inset: 0 calc(var(--k) * 3px); translate: 0 calc(var(--k) * 3px);
+  position: absolute; inset: 0 calc(var(--k) * var(--pile-in)); translate: 0 calc(var(--k) * 3px);
   background: color-mix(in oklab, var(--leaf-paper-under) calc(100% - var(--k) * 3%), black);
-  border-radius: var(--leaf-radius); box-shadow: 0 1px 0 oklch(0% 0 0 / 0.35);   /* the line under each edge keeps the leaves apart */
+  border-radius: var(--leaf-radius); box-shadow: inset 0 -1px 0 oklch(0% 0 0 / 0.3);   /* the line along each edge keeps the leaves apart */
+  /* Punched where the open leaf is, each a little lower than the one above, so the cut edges of the pile show at the top of the hole. */
+  --hole-at: calc(var(--margin-l) / 2 - var(--k) * var(--pile-in)) calc(var(--hole-top) + var(--hole) - var(--k) * 2.25px);
+}
+
+/* The hole goes through: the paper, the red line and the shade of a turning leaf are all cut there, and what shows is
+   whatever lies under the leaf. The shadow a leaf casts stays outside its edge, so it does not fill the hole. */
+.byleaf-pile span, .byleaf-paper, .byleaf-leaf::after {
+  -webkit-mask-image: radial-gradient(circle at var(--hole-at), transparent calc(var(--hole) - 0.5px), #000 calc(var(--hole) + 0.5px));
+  mask-image: radial-gradient(circle at var(--hole-at), transparent calc(var(--hole) - 0.5px), #000 calc(var(--hole) + 0.5px));
 }
 
 /* A leaf. Its own surface: ink and red on paper, whatever the page around it is. */
@@ -73,7 +89,10 @@
   --s-focus: var(--lt-ink);
   --s-selection: var(--lt-selection);
   color: var(--s-text);
-  /* The paper: darker toward the edges, and a faint grain of fibers along its length, as in a handmade leaf. */
+}
+/* The paper: darker toward the edges, and a faint grain of fibers along its length, as in a handmade leaf. */
+.byleaf-paper {
+  position: absolute; inset: 0; z-index: -1; border-radius: inherit; box-shadow: inset 0 1px 0 oklch(100% 0 0 / 0.5);
   background:
     radial-gradient(130% 110% at 50% 35%, transparent 62%, color-mix(in oklab, var(--leaf-paper) 86%, var(--leaf-paper-edge)) 100%),
     repeating-linear-gradient(0.6deg, oklch(45% 0.05 70 / 0.035) 0 1px, transparent 1px 5px),
@@ -82,10 +101,10 @@
 }
 .surface-leaf ::selection { background: var(--s-selection); color: var(--s-text); }
 .byleaf-leaf {
-  --leaf-scale: 1; --margin-l: clamp(2rem, 6vw, 4.5rem); --margin-r: clamp(1.75rem, 5vw, 4rem);
+  --leaf-scale: 1;
   position: relative; z-index: 1; display: grid; grid-template-columns: var(--margin-l) minmax(0, 1fr) var(--margin-r);
   min-height: min(26rem, 100%); border-radius: var(--leaf-radius);
-  box-shadow: inset 0 1px 0 oklch(100% 0 0 / 0.5), 0 1px 2px oklch(0% 0 0 / 0.3), 0 26px 50px -22px oklch(0% 0 0 / 0.6);
+  box-shadow: 0 1px 2px oklch(0% 0 0 / 0.3), 0 26px 50px -22px oklch(0% 0 0 / 0.6);
   transform-origin: 50% 0;
 }
 /* The turn. The leaf going away is pinned in place for the length of the turn; ::after is the shadow a lifted leaf
@@ -95,16 +114,15 @@
 .byleaf-gone.byleaf-under { z-index: 1; }
 .byleaf-over { z-index: 3; }
 .byleaf-gone, .byleaf-over { backface-visibility: hidden; will-change: transform; }
-/* The thread runs the full height of the left margin and through the string hole. */
-.byleaf-leaf::before {
+/* The red line runs the full height of the left margin and is cut by the hole punched on it. */
+.byleaf-paper::before {
   content: ""; position: absolute; top: 0; bottom: 0; left: calc(var(--margin-l) / 2 - 1px); width: 2px;
   background: var(--s-thread-line);
 }
 .byleaf-hole {
   position: relative; grid-column: 1; grid-row: 1; justify-self: center; align-self: start;
-  width: 1.125rem; height: 1.125rem; margin-top: var(--space-6); border-radius: 50%;
-  background: linear-gradient(90deg, transparent calc(50% - 1px), var(--s-thread-line) 0 calc(50% + 1px), transparent 0), var(--leaf-paper-under);
-  box-shadow: inset 0 2px 3px oklch(0% 0 0 / 0.35), 0 1px 0 oklch(100% 0 0 / 0.6);
+  width: calc(2 * var(--hole)); height: calc(2 * var(--hole)); margin-top: var(--hole-top); border-radius: 50%;
+  box-shadow: inset 0 2px 3px oklch(0% 0 0 / 0.45), 0 1px 0 oklch(100% 0 0 / 0.6);   /* the cut edge: its shade inside, its light below */
 }
 /* The words, between two red ruled margins, as a manuscript page is ruled. */
 .byleaf-body {
@@ -180,7 +198,8 @@
   .byleaf-tools :is(.btn-quiet, .btn-text) { padding: 0 var(--space-3); }
   .byleaf-foot { gap: var(--space-3); }
   .byleaf-body { padding-block: var(--space-5); }
-  .byleaf-hole { margin-top: var(--space-5); }
+  .byleaf-book { --hole-top: var(--space-5); }
+  .byleaf-top { gap: var(--space-3); }
   .byleaf-margin { padding-block: var(--space-5); }
 }
 
@@ -198,9 +217,8 @@
 }
 
 @media (forced-colors: active) {
-  .byleaf-pile, .byleaf-hole, .byleaf-leaf::after { display: none; }
-  .byleaf-leaf { border: 1px solid CanvasText; }
-  .byleaf-leaf::before { background: CanvasText; }
+  .byleaf-pile, .byleaf-hole, .byleaf-paper, .byleaf-leaf::after { display: none; }
+  .byleaf-leaf { background: Canvas; border: 1px solid CanvasText; border-inline-start-width: 3px; }
   .byleaf-body { border-inline-color: CanvasText; }
 }
 @media print { .byleaf { display: none; } }

@@ -317,7 +317,7 @@
     "mundaka"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "vani-vilas-sankara-works-5-1910"
    ],
@@ -337,7 +337,7 @@
    "url": "scriptures/mandukya-upanishad",
    "pigment": "mandukya",
    "icon": null,
-   "unit": "mantras",
+   "unit": "parts",
    "numbering": "Cited by mantra number: 7 is the seventh of the 12 mantras, as the 1910 base print and both witnesses number them. Gaudapada's karikas are stored separately as the Mandukya Karika; Basu's print divides the mantras into four khandas and numbers the karikas in, so quote the Sanskrit with the number.",
    "blurb": "The whole Mandukya Upanishad: twelve mantras on Om and the four quarters of the self, waking, dream, deep sleep and the fourth.",
    "aliases": [
@@ -347,7 +347,7 @@
     "mandukya"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "vani-vilas-sankara-works-5-1910"
    ],
@@ -407,7 +407,7 @@
     "prashna"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "vani-vilas-sankara-works-4-1910"
    ],
@@ -546,7 +546,7 @@
    "url": "scriptures/amritabindu-upanishad",
    "pigment": "amritabindu",
    "icon": null,
-   "unit": "verses",
+   "unit": "parts",
    "numbering": "Cited by verse number: 12 is the twelfth of the 22 verses, as both prints number them. The 1925 base print heads the text Brahmabindu; quote the Sanskrit with the number.",
    "blurb": "The whole Amritabindu Upanishad: the mind alone is the cause of bondage and liberation, and the one self is seen as many, like the moon in water.",
    "aliases": [
@@ -608,7 +608,7 @@
    "url": "scriptures/vajrasuchika-upanishad",
    "pigment": "vajrasuchika",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by passage number: 9 is the last of the 9 passages of the 1921 Adyar print; the 1925 Nirnaya Sagar print leaves the prose unnumbered, so quote the Sanskrit with the number.",
    "blurb": "The whole Vajrasuchika Upanishad: who is called a Brahmin? It sets aside the living being, the body, birth, knowledge, action and the righteous person, and answers: the one who has directly realized the self.",
    "aliases": [
@@ -639,7 +639,7 @@
    "url": "scriptures/niralamba-upanishad",
    "pigment": "niralamba",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by passage number: 16 is the sixteenth of the 40 passages of the 1921 Adyar print; the 1925 Nirnaya Sagar print leaves the prose unnumbered, so quote the Sanskrit with the number.",
    "blurb": "The whole Niralamba Upanishad: forty short answers to what Brahman, the living being, bondage, liberation, heaven, hell and the true renouncer are.",
    "aliases": [
@@ -669,7 +669,7 @@
    "url": "scriptures/sarvasara-upanishad",
    "pigment": "sarvasara",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by passage number: 8 is the eighth of the 21 passages of the 1921 Adyar print; the 1925 Nirnaya Sagar print leaves the prose unnumbered, so quote the Sanskrit with the number.",
    "blurb": "The whole Sarvasara Upanishad: what bondage and liberation are, the three states and the fourth, the five sheaths, the witness and the inner ruler.",
    "aliases": [
@@ -769,7 +769,7 @@
    "url": "scriptures/atma-upanishad",
    "pigment": "atma",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by part and passage number: 1.1 to 1.4 are the prose and 2.1 to 2.31 the verses of the 1921 Adyar print. The 1925 Nirnaya Sagar print counts the prose and the first verse together as 1, so quote the Sanskrit with the number.",
    "blurb": "The whole Atma Upanishad: the person is threefold, as body, inner self and highest self; Brahman alone appears as everything, and in the ultimate truth no one is bound and no one released.",
    "aliases": [
@@ -799,7 +799,7 @@
    "url": "scriptures/atmabodha-upanishad",
    "pigment": "atmabodha",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by khanda and passage number: 2.12 is the twelfth passage of the second khanda in the 1921 Adyar print. The 1925 Nirnaya Sagar print marks no khandas and divides the verses differently after 11, so quote the Sanskrit with the number.",
    "blurb": "The whole Atmabodha Upanishad: Om and the mantra of homage to Narayana, then verses in the first person on the self as nondual, the witness and bliss, untouched by what belongs to the body.",
    "aliases": [
@@ -834,7 +834,7 @@
    "url": "scriptures/ekakshara-upanishad",
    "pigment": "ekakshara",
    "icon": null,
-   "unit": "verses",
+   "unit": "parts",
    "numbering": "Cited by verse number: 11 is the eleventh of the 13 verses of the 1921 Adyar print. The 1925 Nirnaya Sagar print divides the text differently from the end of 12 on, so quote the Sanskrit with the number.",
    "blurb": "The whole Ekakshara Upanishad: a hymn to one god as the one syllable, the origin and guardian of the world, who is woman and man, time, the sacrifice and every god.",
    "aliases": [
@@ -865,7 +865,7 @@
    "url": "scriptures/garbha-upanishad",
    "pigment": "garbha",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by passage number: 8 is the eighth of the 22 passages of the 1921 Adyar print. The 1925 Nirnaya Sagar print divides the text into five long sections, only four of them numbered, so quote the Sanskrit with the number.",
    "blurb": "The whole Garbha Upanishad: what the body is made of, how it grows in the womb month by month, what the unborn remembers and resolves, how birth makes it forget, and the body as a sacrifice.",
    "aliases": [
@@ -895,7 +895,7 @@
    "url": "scriptures/mantrika-upanishad",
    "pigment": "mantrika",
    "icon": null,
-   "unit": "verses",
+   "unit": "parts",
    "numbering": "Cited by verse number: 14 is the fourteenth of the 20 verses of the 1921 Adyar print. The 1925 Nirnaya Sagar print has the same division but leaves the last verse without a number and differs in wording, so quote the Sanskrit with the number.",
    "blurb": "The whole Mantrika Upanishad: one highest being, pictured as a swan, and the unborn mother of changes; all things are strung on Brahman, dissolve into it and appear again like bubbles.",
    "aliases": [
@@ -925,7 +925,7 @@
    "url": "scriptures/shariraka-upanishad",
    "pigment": "shariraka",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by passage number: 14 is the fourteenth of the 20 passages of the 1921 Adyar print. The 1925 Nirnaya Sagar print divides the same text into nine, so quote the Sanskrit with the number.",
    "blurb": "The whole Shariraka Upanishad: the body as a coming together of five elements, with the organs, the inner instrument, the three qualities, the four states and the count of the principles.",
    "aliases": [
@@ -957,7 +957,7 @@
    "url": "scriptures/surya-upanishad",
    "pigment": "surya",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by passage number: 4 is the fourth of the 8 passages of the 1921 Adyar print. The 1925 Nirnaya Sagar print runs the whole text on without numbers, so quote the Sanskrit with the number.",
    "blurb": "The whole Surya Upanishad: the sun as the self of all that moves and stands still, from whom beings are born, with praise, prayers, the mantra of eight syllables and its rewards.",
    "aliases": [
@@ -987,7 +987,7 @@
    "url": "scriptures/savitri-upanishad",
    "pigment": "savitri",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by passage number: 9 is the ninth of the 15 passages of the 1921 Adyar print. The 1925 Nirnaya Sagar print numbers only the first nine and runs the rest on, so quote the Sanskrit with the number.",
    "blurb": "The whole Savitri Upanishad: who is Savitar and who is Savitri? Nine pairs, from fire and earth to man and woman, then the three feet of the Savitri verse and the mantra of Bala and Atibala.",
    "aliases": [
