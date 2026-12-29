@@ -6,9 +6,10 @@ The *Kalisantarana Upanishad*: 3 numbered passages, prose with the sixteen names
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images read on 2026-12-27, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-29. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text कलिसंतरणोपनिषत्, "the crossing over of the Kali age", and that is the registry's
 Devanagari title, which the English title follows. The base print spells it कलिसन्तरण in its table of contents and its
@@ -21,11 +22,15 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> At the end of the Dvapara age Narada asks Brahma how to cross over the Kali age, and is told that uttering the name
-> of Narayana is enough (1). Asked which name, Brahma gives the sixteen names of Hari, Rama and Krishna, which destroy
-> the stains of the age and the covering of the living being, so that Brahman shines like the sun when the clouds are
-> gone (2). Asked for the rule, he says that there is none: a Brahmin may recite it always, clean or unclean. The text
-> then names four gains, the sins crossed over by thirty-five million repetitions, and freedom at once (3).
+> At the end of the Dvapara age Narada asks Brahma how he may cross over the Kali age as he wanders the earth, and is
+> told that merely by uttering the name of Narayana one shakes it off (1). Asked which name, Brahma gives sixteen, in
+> which Hari, Rama and Krishna are called again and again: Hare Rama, Hare Rama, Rama Rama, Hare Hare; Hare Krishna,
+> Hare Krishna, Krishna Krishna, Hare Hare (2). They destroy the stains of the Kali age and the covering over the
+> living being, he says, and then the highest Brahman shines forth like the sun when the clouds are gone; no higher
+> means, he adds, is seen in all the Vedas (2). Asked for the rule, he says that there is none: a Brahmin who recites
+> the names, always, clean or unclean, comes to share the Lord's world, to be near him, to share his form and to be
+> united with him (3). Thirty-five million repetitions are said to carry one even over killing and theft, and at once
+> one is freed (3).
 
 ## Numbering
 
@@ -129,6 +134,64 @@ Places marked as uncertain:
 - 3: सर्वधर्मपरित्याग is "giving up all duties"; धर्म is not kept as a name here because the sin meant is leaving
   one's duties undone.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Kalisantarana Upanishad teaches
+   the chanting of the names of Hari, Rama and Krishna, and it rests on the Upanishads' own belief; in a mixed-faith
+   thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`kalisantarana.md`](kalisantarana.md), copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it
+   out), and give the reference and our meaning in the same message. Quote only the words the row gives. The meaning
+   beside them is the part of our own line that goes with those words.
+2. Format: `Kalisantarana 2: "हरे राम हरे राम राम राम हरे हरे । हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे" (Hare Rama, Hare Rama, Rama Rama, Hare Hare. Hare Krishna, Hare Krishna, Krishna Krishna, Hare Hare).`
+3. Hard lines apply: a line supports the point and never labels a person. Passage 2 also says that no higher means is
+   seen in all the Vedas; leave those words out, and never use the text to set chanting above another person's
+   practice or faith. Never use the word "Brahmin" in 3 to tell anyone that the names are closed to them.
+4. **The name is praised here as the way across the Kali age. It is no cure, and it makes no wrong good.** Never hand
+   1 to someone struggling with addiction, abuse or illness as if saying a name were all that is needed. Never hand 3
+   to someone who did or suffered a wrong as if a chant wiped it away.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| What chanting the name is for, among devotees of Vishnu | **1** | भगवत आदिपुरुषस्य नारायणस्य नामोच्चारणमात्रेण निर्धूतकलिर्भवतीति | Merely by uttering the name of the blessed Narayana, the first person, one becomes one who has shaken off the Kali age. Quote these words only. Brahma calls the teaching a secret "to be kept hidden"; the commentary says from one without devotion, so keep it to a group that shares the tradition |
+| Chanting together among devotees of Rama and Krishna, or someone asks where the sixteen names come from | **2** | हरे राम हरे राम राम राम हरे हरे । हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे | Hare Rama, Hare Rama, Rama Rama, Hare Hare. Hare Krishna, Hare Krishna, Krishna Krishna, Hare Hare. Quote the two lines of names only (rule 3). The names are calls to Hari, Rama and Krishna. The commentary keeps these sixteen for the twice-born; passage 2 itself sets no such limit |
+| A picture of what the names do, for the same group | **2** | ततः प्रकाशते परं ब्रह्म मेघापाये रविरश्मिमण्डलीवेति | Then the highest Brahman shines forth, like the circle of the sun's rays when the clouds are gone. Quote these words only. "Then" is when the covering of the living being has been destroyed |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| I put off chanting the name because I feel unclean, or do not know the rule for it | **3** | नास्य विधिरिति | There is no rule for this. Quote these words only. The next words are "clean or unclean", said of a Brahmin who recites; the commentary keeps these sixteen names for the twice-born, and also cites a verse that people of all classes should remember the name always |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 3 | Killing, theft and the giving up of all duties said to be cleared by repeating a chant: to someone who did or suffered such a wrong, or was left behind, it can sound as if the deed no longer counts. "Going to a low-caste woman" named as a sin ranks people by caste and speaks of women in the terms of its age, and the free rule is given for a Brahmin. In Index B for the words that there is no rule, as private counsel only |
+
+The rest of the text (1, 2) carries no caution. Rules 3 and 4 say which words to leave out and to whom never to hand
+them.
+
+**Leads tested.** Two caution leads were turned into rules in place of a caution line. 1 says that the name shakes off
+the Kali age, an age of the world; it promises no cure and no end to a personal trouble, so the lead on addiction,
+abuse and illness is kept as rule 4. 2 says that no means higher than the sixteen names is seen in all the Vedas; this
+praises the names and speaks of no other person or faith, and the index rows leave the words out, as rule 3 asks.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- Devotion as a way to freedom (L18), for a group that shares the tradition: Kalisantarana 1 and Kalisantarana 2
+  (Index A).
+- Putting off a practice because I feel unfit for it: Kalisantarana 3 (Index B).
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-27, ingest.** Two readers transcribed the 3 passages from the page images of the 1923 Adyar print, each
@@ -143,20 +206,22 @@ Places marked as uncertain:
   commentary printed with the base text. No line of English changed. The introduction now says that the free rule of 3
   is given for a Brahmin, the note on 3 says for whom the commentary gives the count, and the caution lead was
   widened.
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 lines), Index B (1 line), the do-not-use list, MAP
+  candidates (no MAP row), and a caution line in the block of 1 passage (3), with the rows for
+  `docs/caution-labels.tsv`. Two caution leads were turned into rules in place of a caution line. 1 says that the name
+  shakes off the Kali age, an age of the world; it promises no cure and no end to a personal trouble, so the lead on
+  addiction, abuse and illness is kept as rule 4. 2 says that no means higher than the sixteen names is seen in all
+  the Vedas; this praises the names and speaks of no other person or faith, and the index rows leave the words out, as
+  rule 3 asks. No Sanskrit, English line or status was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: the
+  draft did not give the sixteen names, nor say that 2 finds no higher means in the Vedas; "the text then names four
+  gains" is now said in words, and killing and theft are named in place of "the sins".
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
-  and the fresh review, for whoever writes that list:
-  - **1:** Never quote to someone struggling with addiction, abuse or illness as if saying a name were all that is
-    needed.
-  - **2:** Never quote to a follower of another path, or to someone whose own practice differs, to say that this is
-    the only or the highest way.
-  - **3:** Never quote to a woman, to anyone called low-caste, or to anyone told that a chant is closed to them: the
-    passage speaks of a Brahmin and counts union with a low-caste woman as a sin. Never quote to someone weighed down
-    by guilt, or to someone they have wronged, as a promise that repeating a chant wipes the deed out: killing and
-    theft are named here. Never quote to someone who has left a family, a debt or a duty, or to those they left, as a
-    promise that a chant settles it.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

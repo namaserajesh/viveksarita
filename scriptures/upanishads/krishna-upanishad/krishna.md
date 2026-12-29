@@ -17,6 +17,8 @@ EN (ours): Seeing Ramachandra, the revered great Vishnu, whose mark is being, co
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 21, page image read twice independently on 2026-12-27 (leaf n46; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 521 and 522, page image read twice independently on 2026-12-27: differs in words: it reads गोपान्न for गोपा नः; it has नो without the round brackets that stand here; it reads गृह्णीमोऽवतारान्वयम् for गृह्णामोऽवतरा वयम्.
 
+**Do not use in groups:** speaks of sages who wish to embrace God and ask to be made women for the touch of his limbs: said to a child, to someone who was touched against their will, or as a remark on anyone's body or gender it wounds, though it is said here of love for God. Readable, never guidance.
+
 ## 2
 
 रुद्रादीनां वचः श्रुत्वा प्रोवाच भगवान् स्वयम् ।  
@@ -26,6 +28,8 @@ EN (ours): Having heard the words of Rudra and the others, the blessed one himse
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 21, page image read twice independently on 2026-12-27 (leaf n46; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 522, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** "I will come into touch with (your) limbs" is God's promise to the sages: said to a child or to someone who was touched against their will it wounds, and no teacher may use it to ask for touch. Readable, never guidance.
 
 ## 3
 
@@ -137,6 +141,8 @@ EN (ours): So too the women, eight and twice eight thousand and a hundred more, 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 24, page image read twice independently on 2026-12-27 (leaf n49; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 522, page image read twice independently on 2026-12-27: differs in words, reading शताधिक्यः for शताधिक्याः.
 
+**Do not use in groups:** counts more than sixteen thousand women around Krishna: never an approval of having many wives or partners, and never said to someone hurt by a partner's unfaithfulness, though the text calls these women the verses of the Veda. Readable, never guidance.
+
 ## 14
 
 द्वेषश्चाणूरमल्लोऽयं मत्सरो मुष्टिको जयः ।  
@@ -156,6 +162,8 @@ EN (ours): The mother Rohini is compassion. Satyabhama is the earth. The demon A
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 24, page image read twice independently on 2026-12-27 (leaf n49; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 522, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** calls a demon "the great disease" and a king "the Kali age": said to someone gravely ill or to those who care for them it can sound as if illness were a demon or a guilt, and said of a person it brands them as evil. Readable, never guidance.
 
 ## 16
 
@@ -186,6 +194,8 @@ EN (ours): Having become a child, he plays, as before in the very great ocean. H
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 24, page image read twice independently on 2026-12-27 (leaf n49; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 522, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** "ready for the destruction of enemies": aimed at a person or a group it reads as a threat. Readable, never guidance.
 
 ## 19
 
@@ -236,6 +246,8 @@ EN (ours): The mace is Kalika herself, who destroys all enemies. The bow is Shar
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 25, page image read twice independently on 2026-12-27 (leaf n50; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 522 and 523, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** praises the mace "who destroys all enemies": aimed at a person or a group it reads as a threat. Readable, never guidance.
 
 ## 24
 
@@ -300,3 +312,5 @@ EN (ours): Shesha indeed came from Vasudeva as a living being named Sankarshana.
 
 Status: single-source  
 Check: base: the 1923 Adyar print, printed pp. 29 to 31, page image read twice independently on 2026-12-27 (leaves n54 to n56; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 523, page image read twice independently on 2026-12-27: has only the last words of this passage, from सर्वतीर्थफलं लभते to इत्युपनिषत्, straight after the verse before it; the rest is in the base print alone.
+
+**Do not use in groups:** praises killing all the rakshasas and burying "all the heretics", and has the duties of the four classes set going: it reads as a threat to people of another faith or of none and ranks people by birth. It also promises freedom from all sins for remembering or studying, which never settles a wrong done to someone, and freedom "from the bond of the body", which is never for someone thinking of ending their life. Readable, never guidance.

@@ -6,9 +6,10 @@ The *Narayana Upanishad*: 5 passages in prose, with half a verse set into 4, in 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images read on 2026-12-27, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-29. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text नारायणोपनिषत्, and that is the registry's Devanagari title, which the English
 title follows. The 1925 Nirnaya Sagar print adds ॥ १८ ॥, its number in that book, and closes the text इति
@@ -21,12 +22,16 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Narayana wishes to create, and from him come breath, mind, the elements, the gods and the meters; in him they
-> dissolve (1). He is every god, time and every direction, all that was and will be, the one without a second, and
-> whoever knows this becomes Vishnu (2). His mantra of eight syllables is built from Om, namah and narayanaya, and its
-> fruits are named (3). Om is made of a, u and m; the one who meditates on the mantra goes to Vaikuntha, which the
-> text calls a lotus of understanding, and the one Narayana stands in all beings (4). The fruits of studying the text
-> close it (5).
+> Narayana wishes to create, and from him are born breath, mind, the elements, Brahma, Rudra, Indra and the other
+> gods, and the meters of verse; from him they go on, and in him they dissolve (1). Brahma, Shiva and Indra are
+> Narayana, and so are time, the directions, and all that has been and will be: he is the one God, with no second, and
+> whoever knows this becomes Vishnu (2). The mantra of eight syllables, Om namo narayanaya, "Om, homage to Narayana",
+> is then counted out, and one who studies it is promised a full span of life, wealth and cattle, and then
+> deathlessness (3). Om is made of the letters a, u and m; a yogi who utters it is freed from birth and death, and one
+> who meditates on the mantra will go to the dwelling of Vaikuntha (4). The one Narayana stands in all beings, the
+> cause, himself without a cause (4). Each of these four passages is called the head of one Veda (1 to 4). Study of
+> the text in the morning, at midday and in the evening is said to free one from sin, and whoever knows it reaches
+> union with Narayana (5).
 
 ## Numbering
 
@@ -162,6 +167,59 @@ Places marked as uncertain:
   could also read: these came together as one. The 1925 print has ता अनेकधा, "in many ways", and the commentary points
   that way too; the older sentence, in Aitareya Brahmana 5.32, supports the line.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Narayana Upanishad praises
+   Narayana as the one God, in whom the other gods have their source, and it rests on the Upanishads' own belief; in a
+   mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`narayana.md`](narayana.md),
+   copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it out), and give the reference and our
+   meaning in the same message. Quote only the words the row gives. The meaning beside them is the part of our own
+   line that goes with those words.
+2. Format: `Narayana 2: "नारायण एवेदं सर्वं यद्भूतं यच्च भव्यम्" (Narayana alone is all this, whatever has been and whatever is to be).`
+3. Hard lines apply: a line supports the point and never labels a person. Passage 1 has Brahma, Rudra and Indra born
+   from Narayana, and 2 calls Shiva Narayana; never use either to rank one group's god below another's.
+4. **Promises and high claims stay in the text.** Never hand 3, 4 or 5 to someone ill, dying, bereaved, short of money
+   or weighed down by guilt as if the promise were made to them. Never hand 2, which says that whoever knows this
+   becomes Vishnu, to someone in mania or psychosis or who believes they are God.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| A talk, among devotees of Vishnu, on where all things come from and where they go | **1** | नारायणादेव समुत्पद्यन्ते नारायणात् प्रवर्तन्ते नारायणे प्रलीयन्ते | From Narayana alone they arise, from Narayana they go on, in Narayana they dissolve. Quote these words only. "They" are the gods and the meters named just before; the passage opens with breath, mind and the elements, also born from him |
+| Seeing the Lord in everything, among devotees of Narayana | **2** | नारायण एवेदं सर्वं यद्भूतं यच्च भव्यम् | Narayana alone is all this, whatever has been and whatever is to be. Quote these words only. The passage goes on to say that whoever knows this becomes Vishnu, which is left out here (rule 4) |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| I want to say the mantra of Narayana and am unsure of its words and their order | **3** | ॐमित्यग्रे व्याहरेत् । नम इति पश्चात् । नारायणायेत्युपरिष्टात् | One should say Om first, namah after it, narayanaya after that. Quote these words only. The mantra means "Om, homage to Narayana". The gains named later in the passage are the belief of the text and no reason to count on them |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 3 | A full span of life, wealth, cattle and deathlessness, promised for the study of a mantra: to someone ill, dying, bereaved or in money trouble it raises a false hope. In Index B for the words of the mantra, as private counsel only |
+| 4 | "Will go to the dwelling of Vaikuntha": to someone dying or bereaved a promise about where a person goes after death. "Devoted to Brahmins", said of the Lord, wounds someone ranked lower because of caste. Never guidance |
+| 5 | Study morning, midday and evening said to destroy sin, the five great sins among them: to someone weighed down by guilt, or to someone they have wronged, it can sound as if a recitation wipes the deed out. Never guidance |
+
+The rest of the text (1, 2) carries no caution. Rules 3 and 4 say how far each may be used.
+
+**Leads tested.** No caution lead was dropped.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- Seeing the Lord in everything, for a group that shares the tradition (L17, beside "Seeing myself in others"):
+  Narayana 2 (Index A).
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-27, ingest.** Two readers transcribed the 5 passages from the page images of the 1923 Adyar print, each
@@ -178,17 +236,18 @@ Places marked as uncertain:
   commentary printed with the base text. English changed in 2 and 3, in wording only, after the same words in other
   stored texts. The note on 4 now gives the commentary's division of the letters and the older form of the sentence.
   Two more readings of the witness, ॐ before 1 and तस्मात्तडिदाभमात्रम् in 4, are on the Check lines.
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (2 lines), Index B (1 line), the do-not-use list, MAP
+  candidates (no MAP row), and a caution line in the block of 3 passages (3 to 5), with the rows for
+  `docs/caution-labels.tsv`. No caution lead was dropped. No Sanskrit, English line or status was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: the
+  draft said "every god" where 2 names Brahma, Shiva and Indra; it made Vaikuntha the lotus of understanding, which is
+  the commentary's reading of 4; and it left the fruits in 3 and 5 unnamed.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
-  and the fresh review, for whoever writes that list:
-  - **3:** Never quote to someone who is ill, dying, bereaved or in money trouble as a promise that the mantra brings
-    long life or wealth: it would raise false hope.
-  - **4:** Never quote to a dying or grieving person as a promise about where someone goes after death. Never quote to
-    someone shut out or ranked lower because of caste: it calls the Lord devoted to Brahmins.
-  - **5:** Never quote to someone weighed down by guilt, or to someone they have wronged, as a promise that reciting a
-    text wipes the deed out: it makes light of the harm and of making it good.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

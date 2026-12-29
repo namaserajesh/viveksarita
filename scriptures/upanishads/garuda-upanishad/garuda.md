@@ -13,6 +13,8 @@ EN (ours): Om. I will declare the Garuda knowledge of Brahman, the knowledge tha
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 32, page image read twice independently on 2026-12-27 (leaf n57; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 543, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** hands down a rite against poison, given to students "who wished to live": to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
+
 ## 2
 
 अस्याः श्रीमहागरुडब्रह्मविद्याया ब्रह्मा ऋषिः । गायत्री  
@@ -23,6 +25,8 @@ EN (ours): Of this knowledge of Brahman of the revered great Garuda, the seer is
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 33, page image read twice independently on 2026-12-27 (leaf n58; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 543, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** gives the rite its use, "to destroy all poison for me": to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
 
 ## 3
 
@@ -72,6 +76,8 @@ EN (ours): The right foot is (set in) the svastika way, and the left foot is ben
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed pp. 33 and 34, page image read twice independently on 2026-12-27 (leaves n58 and n59; see README.md), the two reads differing on the word ध्यानम्, a label set in the margin of the print, which is not stored. The print has पाण्ड्रकालिकनागाभ्यां, a slip of type; पौण्ड्रकालिकनागाभ्यां is stored, with the witness; the head line is broken over the first letter, and the same print has पौण्ड्र in 21 and 24. The print has कुङ्कुमारुणमाकन्थं, a slip of type; कुङ्कुमारुणमाकण्ठं is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed pp. 543 and 544, page image read twice independently on 2026-12-27: differs in words, reading तक्षकाः for तक्षकः; नादाभरणभूषितम् for नागाभरणभूषितम्; तूलरशिमिवानलः for तूलराशिमिवानलः.
 
+**Do not use in groups:** a meditation on Garuda, which says that he "quickly destroys poison": to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
+
 ## 6
 
 ओमीमों नमो भगवते श्रीमहागरुडाय पक्षीन्द्राय विष्णु-  
@@ -87,6 +93,8 @@ EN (ours): Om, im, Om. Homage to the blessed one, to the revered great Garuda, k
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 35, page image read twice independently on 2026-12-27 (leaf n60; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 544, page image read twice independently on 2026-12-27: differs in words: it reads ओमीकेह्येहि for ओमीमेह्येहि; it lacks विषं between स्पृष्टानां and नाशय.
 
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
+
 ## 7
 
 चन्द्रमण्डलसंकाश सूर्यमण्डलमुष्टिक । पृथ्वीमण्डलमुद्राङ्ग  
@@ -97,6 +105,8 @@ EN (ours): You who look like the disk of the moon, who hold the disk of the sun 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 35, page image read twice independently on 2026-12-27 (leaf n60; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 544, page image read twice independently on 2026-12-27: differs in words, reading श्रीमहागरुडाय for श्रीमहागरुड.
 
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
+
 ## 8
 
 ॐ क्षिप स्वाहा ॥ ८ ॥  
@@ -105,6 +115,8 @@ EN (ours): Om, kshipa, svaha.
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 35, page image read twice independently on 2026-12-27 (leaf n60; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 544, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** the root mantra of this rite against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
 
 ## 9
 
@@ -118,6 +130,8 @@ EN (ours): Om, im: he moves, he moves. (She is) the doer of that, the doer of mi
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 35, page image read twice independently on 2026-12-27 (leaf n60; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 544, page image read twice independently on 2026-12-27: differs in words, reading तत्कारी मत्कारी for तत्कारि मत्कारि.
 
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
+
 ## 10
 
 ॐ नमो भगवते महागरुडाय विष्णुवाहनाय त्रैलोक्यपरि-  
@@ -128,6 +142,8 @@ EN (ours): Om. Homage to the blessed great Garuda, the mount of Vishnu, worshipe
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 35, page image read twice independently on 2026-12-27 (leaf n60; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 544, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
 
 ## 11
 
@@ -153,6 +169,8 @@ EN (ours): Om, im. On the day of the new moon (he) spoke the knowledge of Brahma
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 36, page image read twice independently on 2026-12-27 (leaf n61; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 544, page image read twice independently on 2026-12-27: differs in words: it adds पौर्णमास्यां before पुरोवाच; it reads तत्कारी मत्कारी for तत्कारि मत्कारि; it reads प्रनष्टं for प्रणष्टं.
 
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
+
 ## 13
 
 तत्स्त्र्यम् । यद्यनन्तकदूतोऽसि यदि वाऽनन्तकः स्वयं स  
@@ -164,6 +182,8 @@ EN (ours): That is stryam. If you are the messenger of Anantaka, or if (you are)
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 36, page image read twice independently on 2026-12-27 (leaf n61; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 544 and 545, page image read twice independently on 2026-12-27: differs in words, reading तस्त्र्यम्(?), with that print's own question mark, for तत्स्त्र्यम्; तत्कारी मत्कारी for तत्कारि मत्कारि.
+
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
 
 ## 14
 
@@ -177,6 +197,8 @@ EN (ours): If you are the messenger of Vasuki, or if (you are) Vasuki himself: h
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 36, page image read twice independently on 2026-12-27 (leaf n61; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 544 and 545, page image read twice independently on 2026-12-27: differs in words, reading तत्कारी मत्कारी for तत्कारि मत्कारि.
 
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
+
 ## 15
 
 यदि तक्षकदूतोऽसि यदि वा तक्षकः स्वयं स चरति स चरति  
@@ -188,6 +210,8 @@ EN (ours): If you are the messenger of Takshaka, or if (you are) Takshaka himsel
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed pp. 36 and 37, page image read twice independently on 2026-12-27 (leaves n61 and n62; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 544 and 545, page image read twice independently on 2026-12-27: differs in words: it lacks तक्षकदूतोऽसि यदि after यदि; it reads तत्कारी मत्कारी for तत्कारि मत्कारि; it lacks ते before ब्रह्मणा; it reads विषमिन्द्रिस्य for विषमिन्द्रस्य.
+
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
 
 ## 16
 
@@ -201,6 +225,8 @@ EN (ours): If you are the messenger of Karkotaka, or if (you are) Karkotaka hims
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 37, page image read twice independently on 2026-12-27 (leaf n62; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 545, page image read twice independently on 2026-12-27: differs in words, reading तत्कारी मत्कारी for तत्कारि मत्कारि.
 
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
+
 ## 17
 
 यदि पद्मकदूतोऽसि यदि वा पद्मकः स्वयं स चरति स चरति  
@@ -212,6 +238,8 @@ EN (ours): If you are the messenger of Padmaka, or if (you are) Padmaka himself:
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 37, page image read twice independently on 2026-12-27 (leaf n62; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 545, page image read twice independently on 2026-12-27: differs in words, reading तत्कारी मत्कारी for तत्कारि मत्कारि.
+
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
 
 ## 18
 
@@ -225,6 +253,8 @@ EN (ours): If you are the messenger of Mahapadmaka, or if (you are) Mahapadmaka 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 37, page image read twice independently on 2026-12-27 (leaf n62; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 545, page image read twice independently on 2026-12-27: differs in words, reading तत्कारी मत्कारी for तत्कारि मत्कारि.
 
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
+
 ## 19
 
 यदि शङ्खकदूतोऽसि यदि वा शङ्खकः स्वयं स चरति स चरति  
@@ -236,6 +266,8 @@ EN (ours): If you are the messenger of Shankhaka, or if (you are) Shankhaka hims
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 37, page image read twice independently on 2026-12-27 (leaf n62; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 545, page image read twice independently on 2026-12-27: differs in words: it reads तत्कारी मत्कारी for तत्कारि मत्कारि; it lacks विषहारिणी after विषदूषिणी.
+
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
 
 ## 20
 
@@ -249,6 +281,8 @@ EN (ours): If you are the messenger of Gulika, or if (you are) Gulika himself: h
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed pp. 37 and 38, page image read twice independently on 2026-12-27 (leaves n62 and n63; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 545, page image read twice independently on 2026-12-27: differs in words, reading तत्कारी मत्कारी for तत्कारि मत्कारि.
 
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
+
 ## 21
 
 यदि पौण्ड्रकालिकदूतोसि यदि वा पौण्ड्रकालिकः स्वयं  
@@ -260,6 +294,8 @@ EN (ours): If you are the messenger of Paundrakalika, or if (you are) Paundrakal
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 38, page image read twice independently on 2026-12-27 (leaf n63; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 545, page image read twice independently on 2026-12-27: differs in words, reading तत्कारी मत्कारी for तत्कारि मत्कारि.
+
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
 
 ## 22
 
@@ -273,6 +309,8 @@ EN (ours): If you are the messenger of Nagaka, or if (you are) Nagaka himself: h
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 38, page image read twice independently on 2026-12-27 (leaf n63; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 545, page image read twice independently on 2026-12-27: differs in words, reading तत्कारी मत्कारी for तत्कारि मत्कारि; विदूषिणी for विषदूषिणी.
 
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
+
 ## 23
 
 यदि लूतानां प्रलूतानां यदि वृश्चिकानां यदि घोटकानां यदि  
@@ -284,6 +322,8 @@ EN (ours): If (it is the poison) of spiders (or) of pralutas, if of scorpions, i
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 38, page image read twice independently on 2026-12-27 (leaf n63; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 545 and 546, page image read twice independently on 2026-12-27: differs in words, reading तत्कारी मत्कारी for तत्कारि मत्कारि.
+
+**Do not use in groups:** a spell against poison: to anyone bitten, stung or poisoned, or caring for such a person, it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
 
 ## 24
 
@@ -306,6 +346,8 @@ EN (ours): Of these divine great Nagas, Ananta, Vasuki, Takshaka, Karkotaka, Pad
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed pp. 38 and 39, page image read twice independently on 2026-12-27 (leaves n63 and n64; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 545 and 546, page image read twice independently on 2026-12-27: differs in words, reading वृक्षकोटरस्थानां for वृक्षकोटररतानां; जम्बुक for जम्बूक; प्रनष्टं for प्रणष्टं.
 
+**Do not use in groups:** a spell against poisons, those of wounds, boils and sores among them, and against spirits: to anyone bitten, stung, poisoned or with a wound or a sore, it can take the place of the treatment they need at once, and to someone who believes that spirits are after them it can feed the fear. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.
+
 ## 25
 
 य इमां ब्रह्मविद्याममावास्यायां पठेच्छृणुयाद्वा यावज्जीवं  
@@ -318,3 +360,5 @@ EN (ours): Whoever recites or hears this knowledge of Brahman on the day of the 
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 40, page image read twice independently on 2026-12-27 (leaf n65; see README.md), the two reads agreeing on every letter. The print has काष्ठान्, a slip of type; काष्ठे न is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed pp. 545 and 546, page image read twice independently on 2026-12-27: differs in words, reading भगवान्ब्रह्मेत्युपनिषम् for भगवान् ब्रह्मेत्युपनिषत्.
+
+**Do not use in groups:** promises that "snakes do not harm" one who recites or hears this, and that one may free a person from poison with a blade of grass, the eye or the mind: near snakes it is a false safety, and to anyone bitten, stung or poisoned it can take the place of the treatment they need at once. A mantra is no treatment; go to a doctor or a hospital. Readable, never guidance.

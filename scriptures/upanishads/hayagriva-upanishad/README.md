@@ -6,9 +6,10 @@ The *Hayagriva Upanishad*: 20 numbered passages, prose with verses (3 to 5, the 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images read on 2026-12-27, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-29. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text हयग्रीवोपनिषत्, and that is the registry's Devanagari title, which the English
 title follows: Hayagriva, "the horse-necked", is Vishnu with the head of a horse. The 1925 Nirnaya Sagar print adds ॥
@@ -20,12 +21,18 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Narada asks Brahma for the knowledge of Brahman, and Brahma gives the mantras of Hayagriva (1 to 2): three verses of
-> homage (3 to 5), their seers, meters, deity and meditation (6), then a fourth and a fifth mantra counted by
-> syllables (7 to 8). The one syllable hlaum is the king of mantras (9); two short mantras follow (10 to 11). Knowing
-> them brings purity and entry into the highest self (12), and they mean what the great sayings mean (13 to 14). Four
-> old verses praise Speech (15 to 18). The text ends with the fruit of recitation and a prayer not to forget (19 to
-> 20).
+> Narada asks Brahma for the knowledge of Brahman, by which evil is soon put away (1). Brahma answers with the mantras
+> of Hayagriva and says that whoever knows them knows the sacred books (2). Three verses do homage to Hayagriva, who
+> is Vishnu with the head of a horse: he is the king of knowledge, he brought back the Vedas, and he is asked to make
+> one know everything (3 to 5). The seers, the meters and the deity of these verses are named, and a picture for
+> meditation is given: Hayagriva like the full moon, four-armed, with conch, discus and book (6). Two longer mantras
+> are counted out syllable by syllable; both ask for intelligence and wisdom (7, 8). One syllable, hlaum, is called
+> the king of mantras: those who murmur it are promised wealth and learning, and those who know its nature liberation
+> (9). Two short mantras follow (10, 11). Whoever knows the mantras is said to be freed even from grave sins and, at
+> the end of the body, to enter the highest self (12); their meaning is that of the great sayings, such as "This self
+> is Brahman" (13). Four verses praise Speech, the queen of the gods (15 to 18). Reciting the text on the eleventh day
+> of the lunar fortnight is said to bring liberation in this life (19), and a prayer asks that what the ears have
+> heard may not fall away (20).
 
 ## Numbering
 
@@ -201,6 +208,68 @@ Places marked as uncertain:
   3.53.15, and the English follows them. The commentary does not explain the verse.
 - 20: ममामुष्यम् is taken with the commentary as a wish for what lies beyond.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Hayagriva Upanishad gives the
+   mantras of Hayagriva, Vishnu with the head of a horse, as lord of knowledge and speech, and it rests on the
+   Upanishads' own belief; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`hayagriva.md`](hayagriva.md),
+   copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it out), and give the reference and our
+   meaning in the same message. Quote only the words the row gives. The meaning beside them is the part of our own
+   line that goes with those words.
+2. Format: `Hayagriva 3: "विश्वोत्तीर्णस्वरूपाय चिन्मयानन्दरूपिणे । तुभ्यं नमो हयग्रीव विद्याराजाय विष्णवे" (To you whose own nature has gone beyond the universe, whose form is bliss made of consciousness, homage, Hayagriva, to the king of knowledge, to Vishnu).`
+3. Hard lines apply: a line supports the point and never labels a person. Never use the words on "the fallen" or on
+   impurity (12) about anyone.
+4. **The gains promised for the mantras (1, 2, 9, 10, 12, 19) are the belief of the text.** Never hand them to someone
+   ill, in debt, failing at studies or weighed down by guilt as if the promise were made to them. Never hand 13, or
+   the words "I am that" in 6, to someone in mania or psychosis or who believes they are God.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Opening a time of study among devotees of Hayagriva | **3** | विश्वोत्तीर्णस्वरूपाय चिन्मयानन्दरूपिणे । तुभ्यं नमो हयग्रीव विद्याराजाय विष्णवे | To you whose own nature has gone beyond the universe, whose form is bliss made of consciousness, homage, Hayagriva, to the king of knowledge, to Vishnu. Quote the two lines without the closing svaha svaha namah, which belongs to the mantra as it is recited |
+| Someone in a group of Vishnu's devotees asks who Hayagriva is | **4** | ऋग्यजुःसामरूपाय वेदाहरणकर्मणे । प्रणवोद्गीथवपुषे महाश्वशिरसे नमः | To the one whose form is Rig, Yajus and Saman, whose work was bringing back the Vedas, whose body is the pranava and the udgitha, to the one with the great head of a horse, homage. Quote the two lines. The pranava is Om and the udgitha the high chant of the Samaveda. The text does not tell the story of how the Vedas were lost |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| About to study something hard, and asking for understanding | **5** | सर्वं बोधय बोधय | make (me) know everything, make (me) know. Quote these words only, as a prayer to Hayagriva. It asks for understanding; the study is still one's own to do |
+| About to speak or teach, and asking for the right words | **17** | चारु मामिह वादये | may she make me speak beautifully here. Quote these words only. "She" is Speech, the ruler of all speech. The verse is a prayer said for oneself |
+| Afraid of forgetting what I have learned | **20** | धारणं मे अस्त्वनिराकरणं धारयिता भूयासं कर्णयोः श्रुतं मा च्योढ्वं | May I have the holding (of it in the heart); may I be one who holds it without casting it off. Do not let what my ears have heard fall away. Quote these words only. The verse is a prayer said for oneself, about sacred teaching one has heard |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 2 | "All lordship", promised to one who knows the mantras: read as a guarantee it misleads. Never guidance |
+| 9 | Wealth, learning and power over kings and the sun, promised for one syllable: a false hope for someone in debt, out of work or failing at studies, and it can feed the delusion of someone in mania. Never guidance |
+| 10 | Speech, prosperity and a prayer for deathlessness: a false hope for someone who cannot speak, or who faces death or poverty. Never guidance |
+| 12 | A forbidden sexual act and killing said to be wiped away by knowing mantras: it wounds anyone who suffered such a wrong. "Talking with the fallen" shuts people out, and singling out the killing of a Brahmin ranks lives by caste. Never guidance |
+| 13 | "I am Brahman", "You are that", said of the inward self: to someone in mania or psychosis, or who believes they are God, they can feed the delusion. Never guidance |
+| 17 | A prayer for beautiful speech: aimed at someone who stammers or cannot speak it can sound like a taunt. In Index B, as private counsel only |
+| 20 | A prayer that nothing heard may fall away: aimed at someone losing their memory or hearing it wounds. In Index B, as private counsel only |
+
+The rest of the text (1, 3 to 8, 11, 14 to 16, 18, 19) carries no caution. 1 is Narada's request, 6 to 8 and 11 give
+the setting and the syllables of the mantras, 14 divides them into vowels and consonants, 15, 16 and 18 are riddling
+verses on Speech, and 19 names the fruit of reciting; they are in no index.
+
+**Leads tested.** One caution lead was dropped: 1, where Narada only asks for a knowledge "by which one soon puts away
+all evil", in the words of Kaivalya 1, which carries no caution. A caution was added for 2.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- Forgetting what one has learned: Hayagriva 20 (Index B).
+- Opening a time of study, for a group that shares the tradition: Hayagriva 3 (Index A); no row in the map fits yet.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-27, ingest.** Two readers transcribed the 20 passages from the page images of the 1923 Adyar print, each
@@ -217,25 +286,20 @@ Places marked as uncertain:
 - **2026-12-29, fresh review.** Reviewers who had not worked on the text read every passage, the statuses and the
   commentary printed with the base text. English changed in 6 and 10, in wording only. The note on 9 now says that the
   commentary as printed has s, corrected by the editor to l; a caution lead was added for 13.
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (2 lines), Index B (3 lines), the do-not-use list, MAP
+  candidates (no MAP row), and a caution line in the block of 7 passages (2, 9, 10, 12, 13, 17, 20), with the rows for
+  `docs/caution-labels.tsv`. One caution lead was dropped: 1, where Narada only asks for a knowledge "by which one
+  soon puts away all evil", in the words of Kaivalya 1, which carries no caution. A caution was added for 2. No
+  Sanskrit, English line or status was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: the
+  draft did not say who Hayagriva is; it said that knowing the mantras "brings purity", where 12 names grave sins; it
+  now says what 7 to 9 ask for and promise, and which great saying is meant.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
-  and the fresh review, for whoever writes that list:
-  - **1:** Never quote to anyone burdened by guilt: it promises that all evil is soon put away by a teaching.
-  - **9:** Never quote to someone in debt, out of work or failing at studies: it promises wealth, learning and power
-    over kings from murmuring one syllable.
-  - **10:** Never quote to a person who has lost speech or cannot speak, to the parent of such a child, or to someone
-    facing death or poverty: it promises speech, prosperity and deathlessness from murmuring a mantra.
-  - **12:** Never quote to anyone who has been sexually abused or who has harmed another, to the family of someone
-    killed, to an outcast person, or to the dying: it says forbidden sexual acts and killing are wiped away by knowing
-    mantras, and that talk with some people makes one impure.
-  - **13:** Never quote to someone in a state of mania or who has lost hold of who they are: it says flatly "I am
-    Brahman".
-  - **17:** Never quote to a person who has lost speech, stammers or cannot speak, or to the parent of such a child:
-    it is a prayer for beautiful speech and can sound like a taunt.
-  - **20:** Never quote to a person losing their memory or hearing, or to their family: it is a prayer that nothing
-    heard be forgotten.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

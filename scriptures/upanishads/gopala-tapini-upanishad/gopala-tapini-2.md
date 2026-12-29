@@ -13,6 +13,8 @@ EN (ours): Once the women of Vraja, full of desire, having stayed the night, spo
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 58, page image read twice independently on 2026-12-27 (leaf n83; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: differs in words: it has ॐ before एकदा; it reads कृष्ण for कृष्णः before अमुकस्मै.
 
+**Do not use in groups:** speaks of women "full of desire" after a night: said to or about a woman or girl it reads as a sexual remark, though here it only opens a sacred story. Readable, never guidance.
+
 ## 2.2
 
 कथं यास्यामो जलं तीर्त्वा यमुनायाः यतः श्रेयो भवति ।  
@@ -26,6 +28,8 @@ EN (ours): (The women said:) How shall we go across the water of the Yamuna (to 
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed pp. 58 and 59, page image read twice independently on 2026-12-27 (leaves n83 and n84; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: differs in words, reading स्मृत्वाऽगाधतः स्पर्शरहितापि for स्मृत्वाऽगाधतलस्पर्शरहिता अपि; सरिद्गाधा भवति for सरिद्गाधा भवन्ति.
+
+**Do not use in groups:** says that by remembering Krishna the unfordable becomes fordable and the impure pure: never a guide at deep or fast water, above all for a child, and never a word to someone who was wronged, or who has been called impure for their birth, body or illness. Readable, never guidance.
 
 ## 2.3
 
@@ -49,6 +53,8 @@ EN (ours): They said: How shall we go, having crossed the daughter of the sun? T
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 60, page image read twice independently on 2026-12-27 (leaf n85; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: differs in words: it lacks ता ऊचुः before कथं; it reads कथं यास्यामो तीर्त्वा सौर्याम् for कथं यास्यामो वयं सौर्यां तीर्त्वा; it reads दुर्वासनं for दूर्वाशिनं.
 
+**Do not use in groups:** says that a river will give a way to those who remember the sage as one who eats only grass: never a guide at deep or fast water, above all for a child, and never a model for someone who fasts too much or struggles with eating. Readable, never guidance.
+
 ## 2.5
 
 तासां मध्ये हि श्रेष्ठा गान्धर्वी ह्युवाच तं हि वै ताभिरेवं  
@@ -71,6 +77,8 @@ EN (ours): Space has sound. (The self) is different from sound and from space. S
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 60, page image read twice independently on 2026-12-27 (leaf n85; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** "how can I become the enjoyer?" is said of the self, by a sage who has just eaten: never an excuse for a teacher, a partner or anyone else who took what they wanted and harmed someone, and "I am that self" can feed a delusion in someone who believes they are God. Readable, never guidance.
+
 ## 2.7
 
 स्पर्शवान् वायुः । स्पर्शवायुभ्यां भिन्नः । तस्मिन्वायुस्तिष्ठति ।  
@@ -81,6 +89,8 @@ EN (ours): Air has touch. (The self) is different from touch and from air. Air r
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 61, page image read twice independently on 2026-12-27 (leaf n86; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** "how can I become the enjoyer?" is said of the self, by a sage who has just eaten: never an excuse for a teacher, a partner or anyone else who took what they wanted and harmed someone, and "I am that self" can feed a delusion in someone who believes they are God. Readable, never guidance.
 
 ## 2.8
 
@@ -93,6 +103,8 @@ EN (ours): This light has form. (The self) is different from form and from fire.
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 61, page image read twice independently on 2026-12-27 (leaf n86; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: differs in words, reading भिन्नम् for भिन्नः.
 
+**Do not use in groups:** "how can I become the enjoyer?" is said of the self, by a sage who has just eaten: never an excuse for a teacher, a partner or anyone else who took what they wanted and harmed someone, and "I am that self" can feed a delusion in someone who believes they are God. Readable, never guidance.
+
 ## 2.9
 
 रसवत्य आपः । रसाद्भ्यो भिन्नः । तस्मिन्नापस्तिष्ठन्ति ।  
@@ -103,6 +115,8 @@ EN (ours): Water has taste. (The self) is different from taste and from water. W
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 61, page image read twice independently on 2026-12-27 (leaf n86; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: differs in words, reading आपो रसाद्भ्यां भिन्नाः for आपः रसाद्भ्यो भिन्नः; तास्वापस्तिष्ठन्ति for तस्मिन्नापस्तिष्ठन्ति; तिष्ठत्सु for तिष्ठति.
+
+**Do not use in groups:** "how can I become the enjoyer?" is said of the self, by a sage who has just eaten: never an excuse for a teacher, a partner or anyone else who took what they wanted and harmed someone, and "I am that self" can feed a delusion in someone who believes they are God. Readable, never guidance.
 
 ## 2.10
 
@@ -115,6 +129,8 @@ EN (ours): This earth has smell. (The self) is different from smell and from ear
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 61, page image read twice independently on 2026-12-27 (leaf n86; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: differs in words, reading भिन्ना तस्यां for भिन्नः तस्मिन्.
 
+**Do not use in groups:** "how can I become the enjoyer?" is said of the self, by a sage who has just eaten: never an excuse for a teacher, a partner or anyone else who took what they wanted and harmed someone, and "I am that self" can feed a delusion in someone who believes they are God. Readable, never guidance.
+
 ## 2.11
 
 इदं हि मन एवेदं मनुते । तानीदं हि गृह्णाति । यत्र  
@@ -125,6 +141,8 @@ EN (ours): For it is this mind alone that thinks this (thought: I am the enjoyer
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 61, page image read twice independently on 2026-12-27 (leaf n86; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: differs in words, reading मनसैवेदं for मन एवेदं; तानिदं for तानीदं; कुत्र वा मनुते for वा कुत्र मनुते; कथं वा for क्व वा.
+
+**Do not use in groups:** "how can I become the enjoyer?" is said of the self, by a sage who has just eaten: never an excuse for a teacher, a partner or anyone else who took what they wanted and harmed someone, and "I am that self" can feed a delusion in someone who believes they are God. Readable, never guidance.
 
 ## 2.12
 
@@ -171,6 +189,8 @@ EN (ours): Whoever longs for desires with desire, that person is one who desires
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed pp. 62 and 63, page image read twice independently on 2026-12-27 (leaves n87 and n88; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** "whoever longs for desires without desire, that person is one who does not desire": never an excuse for a teacher, a partner or anyone else who claims to stand above desire and harms someone. Readable, never guidance.
 
 ## 2.16
 
@@ -229,6 +249,8 @@ EN (ours): With (the fruit of) desire and without (the fruit of) desire it is, f
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 65, page image read twice independently on 2026-12-27 (leaf n90; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** speaks of Mathura as a holy city, "guarded by the discus": brought into a dispute over who may live, build or worship in a place, it sets people against each other, though the text is speaking to devotees about the home of their god. Readable, never guidance.
 
 ## 2.21
 
@@ -300,6 +322,8 @@ EN (ours): So in the forests, so in Mathura, there are twelve forms. One of them
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 67, page image read twice independently on 2026-12-27 (leaf n92; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: differs in words, reading एकादशीतिस्वपदानुगा for एकादशमिति स्वपदानुगा; द्वादशीति for द्वादशमिति.
 
+**Do not use in groups:** promises worshipers that they "cross over death", and calls the womb, birth, old age and death a sorrow: said to someone dying or gravely ill it reads as a promise that they will live, and said to someone old, pregnant or bereaved it wounds. Readable, never guidance.
+
 ## 2.27
 
 तदप्येते श्लोका भवन्ति—  
@@ -310,6 +334,8 @@ EN (ours): On this there are also these verses: Having reached lovely Mathura, p
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 68, page image read twice independently on 2026-12-27 (leaf n93; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 517 to 519, page image read twice independently on 2026-12-27: differs in words, reading सदा ब्रह्मादिवन्दिताम् for ब्रह्मरुद्रादिवन्दिताम्.
+
+**Do not use in groups:** speaks of Mathura as a holy city, guarded by the conch, the discus, the mace, the bow and the club: brought into a dispute over who may live, build or worship in a place, it sets people against each other, though the text is speaking to devotees about the home of their god. Readable, never guidance.
 
 ## 2.28
 
@@ -345,6 +371,8 @@ EN (ours): Therefore, being sure (of this): the one beyond rajas, I am that, one
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 69, page image read twice independently on 2026-12-27 (leaf n94; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 519, page image read twice independently on 2026-12-27: differs in words: it reads स गोपालो ह्योम्, with ( ह्यों भवति ) after it in round brackets, for स गोपालो भवति ह्यों; it reads नित्यानन्दैक्यस्वरूपः for नित्यानन्दैकस्वरूपः; it lacks ओं before तत् सद्गोपालोऽहमेव.
 
+**Do not use in groups:** tells the worshiper to hold the thought "I am Gopala": the one highest Brahman is meant, and said to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 2.31
 
 मथुरायां स्थितिर्ब्रह्मन् सर्वदा मे भविष्यति ।  
@@ -354,6 +382,8 @@ EN (ours): Brahma, my dwelling will always be in Mathura, mine who wear the conc
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 69, page image read twice independently on 2026-12-27 (leaf n94; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 519, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** speaks of Mathura as a holy city, where Krishna's dwelling "will always be": brought into a dispute over who may live, build or worship in a place, it sets people against each other, though the text is speaking to devotees about the home of their god. Readable, never guidance.
 
 ## 2.32
 
@@ -396,6 +426,8 @@ EN (ours): I am Gopala, unborn, eternal. I am Pradyumna, everlasting. I am Rama.
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 70, page image read twice independently on 2026-12-27 (leaf n95; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 519, page image read twice independently on 2026-12-27: differs in words, reading चार्चयेद्बुधः for ह्यर्चयेद्बुधः.
 
+**Do not use in groups:** "I am Gopala, unborn, eternal" is said by the god Narayana: quoted alone to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 2.36
 
 मयोक्तेन स धर्मेण निष्कामेन विभागशः ।  
@@ -415,6 +447,8 @@ EN (ours): Those who lack the path of that dharma but have me as their last refu
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 70, page image read twice independently on 2026-12-27 (leaf n95; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 519, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** private counsel only: aimed at a person it calls them one without dharma or swallowed by the Kali age, and aimed at a family that someone left it can sound as if devotion made up for what was owed to them.
 
 ## 2.38
 
@@ -448,6 +482,8 @@ EN (ours): He said to him: In the beginning there was Brahman, one only, without
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 71, page image read twice independently on 2026-12-27 (leaf n96; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 519, page image read twice independently on 2026-12-27: differs in words, reading स होवाच हि तं for स होवाच तं हि; ओंकारोऽयम् for ओंकारोऽहम्.
+
+**Do not use in groups:** "undying, without fear, deathless" and "I am the imperishable" are said of Brahman and the syllable Om: to someone in mania or psychosis, or who believes they cannot die, they can feed the delusion, and to someone dying or bereaved they deny the loss. Readable, never guidance.
 
 ## 2.41
 
@@ -500,6 +536,8 @@ EN (ours): Therefore Gopala, born of the syllable Om, stands in the universe. An
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 71, page image read twice independently on 2026-12-27 (leaf n96; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 519 and 520, page image read twice independently on 2026-12-27: differs in words, reading क्लीमोंकारस्यैकतत्वं for क्लीमोंकारस्य चैकत्वं.
+
+**Do not use in groups:** promises liberation for meditating on Krishna "in Mathura above all": said to someone too poor, ill or old to travel, or dying far from there, it can sound as if release were out of their reach. Readable, never guidance.
 
 ## 2.46
 

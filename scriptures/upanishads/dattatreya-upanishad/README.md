@@ -12,9 +12,10 @@ The *Dattatreya Upanishad*: 9 passages in three khandas, prose with one verse, i
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images read on 2026-12-27, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-29. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text दत्तात्रेयोपनिषत्, and that is the registry's Devanagari title, which the English
 title follows. The 1925 Nirnaya Sagar print adds ॥ १०५ ॥, its number in that book, and closes the text इति
@@ -26,11 +27,16 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Brahma asks Narayana for the mantra that carries across, and is told to meditate on his abode with the thought: I am
-> Datta (1.1). The mantras of Dattatreya follow, with their meters, seers, deities and, for some, their placing on the
-> body: of one syllable (1.2), six (1.3), eight (1.4), twelve (1.5) and sixteen, which is to be guarded (1.6), and one
-> in the Anushtubh meter (1.7). A long garland of epithets and calls comes next (2.1). The last passage gives the
-> fruits of daily study and ends with liberation while living (3.1).
+> Brahma asks Narayana for the taraka, the mantra that carries across, and is told to meditate on Narayana's abode,
+> made of truth, bliss and consciousness; those who always say "I am Datta", that is, Dattatreya, are free of the
+> round of birth and death (1.1). Brahma meditates on Dattatreya as Vishnu and Narayana (1.1). The mantras of
+> Dattatreya follow. The whole world stands in the seed of his one-syllabled mantra, like what stands in the seed of a
+> banyan (1.2), and then come mantras of six, eight, twelve and sixteen syllables (1.3 to 1.6). The last of these is
+> to be told only to a devoted student of good qualities; one may sooner give breath or eyes, the text says, than give
+> it away (1.6). A mantra in verse calls on him as Hari, Krishna, mad one, child and ocean of knowledge (1.7). A long
+> mantra then does homage to the son of Atri, who is content with being remembered and no more; it asks him to take
+> away disease, sorrow and poverty, and it also has calls to bring others under control, to drive away and to kill
+> (2.1). Whoever studies this daily is said to be freed from all sins and to become liberated while living (3.1).
 
 ## Numbering
 
@@ -178,6 +184,66 @@ Places marked as uncertain:
 - 3.1: प्रपापानतः read as प्रपा-पानतः, by the drinking at water booths; no witness explains it.
 - 3.1: अभक्ष्यभक्ष्य read as eating what is not to be eaten.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Dattatreya Upanishad gives the
+   mantras of Dattatreya, worshiped as Vishnu, and it rests on the Upanishads' own belief; in a mixed-faith thread,
+   use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`dattatreya.md`](dattatreya.md), copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it out),
+   and give the reference and our meaning in the same message. Quote only the words the row gives. The meaning beside
+   them is the part of our own line that goes with those words.
+2. Format: `Dattatreya 1.2: "वटबीजस्थमिव दत्तबीजस्थं सर्वं जगत्" (like what stands in the seed of a banyan, the whole world stands in the seed of Datta).`
+3. Hard lines apply: a line supports the point and never labels a person. In 1.7 and 2.1 "mad one" and "pishacha" (a
+   kind of demon) are names for the guises of Dattatreya; never use them of anyone.
+4. **Never act on the calls in 2.1, or on the strong words in 1.6.** The first are formulas of ritual magic aimed at
+   other people; the second are an extreme way to say that a mantra is to be guarded. Never hand "I am Datta" (1.1) to
+   someone in mania or psychosis or who believes they are God. In 1.2 the mantra carries one "across the womb", which
+   means across being born again; never quote those words to someone who is pregnant or has lost a pregnancy.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| The Lord as the source of the whole world, among devotees of Dattatreya | **1.2** | वटबीजस्थमिव दत्तबीजस्थं सर्वं जगत् | Like what stands in the seed of a banyan, the whole world stands in the seed of Datta. Quote these words only. "Seed" is also the word for the seed syllable of his mantra, and the text plays on both |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| I say "homage to Dattatreya" and want to mean the words | **1.4** | दत्तात्रेयायेति सत्यानन्दचिदात्मकम् । नम इति पूर्णानन्दैकविग्रहम् | Dattatreyaya is what is made of truth, bliss and consciousness. Namah is what has full bliss as its one body. Quote these words only. Dattatreyaya namah means "homage to Dattatreya"; the line says what to hold in mind with each word |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 1.1 | "I am Datta", to be said always: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Never guidance |
+| 1.3 | A mantra that "makes all prosperity grow": a false hope for someone in debt or money trouble, or for a gambler. Never guidance |
+| 1.6 | Breath, eyes and sixteen heads named as things to give up sooner than a mantra: to anyone suicidal, violent or under the hold of a teacher or a group it can sound like a command. Never guidance |
+| 1.7 | "The faults of a birth without Brahman" can be read as a verdict on birth outside the Brahmin class, and "mad one" is said of the deity: it wounds someone hurt by talk of caste, or living with a mental illness. Never guidance |
+| 2.1 | Calls to control, make hostile, drive away and kill others, beside calls to end disease and poverty: they can feed harm against a person, and they are no cure. The words on Dattatreya as content with being remembered stand in the same passage, so they are in no index either. Never guidance |
+| 3.1 | Daily study said to free one from killing and from every sin: it replaces neither justice nor making amends, and singling out the killing of a Brahmin ranks lives by caste. Never guidance |
+
+The rest of the text (1.2, 1.4, 1.5) carries no caution. 1.5 gives the mantra of twelve syllables and its placing on
+the body, so it is in no index.
+
+**Leads tested.** One caution lead was dropped: 1.2, "it carries across the womb and the rest". The womb there is that
+of one's own next birth, listed by the commentary with birth, old age and death, and nothing is said of a mother or a
+child; the index quotes only the words on the banyan, and rule 4 keeps the others from someone who is pregnant or has
+lost a pregnancy.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- The Lord as the source of the world, for a group that shares the tradition: Dattatreya 1.2 (Index A); no row in the
+  map fits yet.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-27, ingest.** Two readers transcribed the 9 passages from the page images of the 1923 Adyar print, each
@@ -193,28 +259,21 @@ Places marked as uncertain:
 - **2026-12-29, fresh review.** Reviewers who had not worked on the text read every passage, the statuses and the
   commentary printed with the base text. English changed in 1.2, 2.1 and 3.1: the calls in 2.1 to draw near and make
   still are said of others; in 3.1 "the syllable Om" is worded as in Tarasara 3.10.
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (1 line), Index B (1 line), the do-not-use list, MAP
+  candidates (no MAP row), and a caution line in the block of 6 passages (1.1, 1.3, 1.6 to 3.1), with the rows for
+  `docs/caution-labels.tsv`. One caution lead was dropped: 1.2, "it carries across the womb and the rest". The womb
+  there is that of one's own next birth, listed by the commentary with birth, old age and death, and nothing is said
+  of a mother or a child; the index quotes only the words on the banyan, and rule 4 keeps the others from someone who
+  is pregnant or has lost a pregnancy. No Sanskrit, English line or status was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: the
+  draft called 2.1 "a long garland of epithets and calls" and did not say that some of the calls are to harm others;
+  it now says so, and it gives what 1.1, 1.2 and 1.6 say in plain words.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
-  and the fresh review, for whoever writes that list:
-  - **1.1:** Never quote to someone in a mental health crisis who believes they are a god or a saint: it tells people
-    to say, I am Datta, and that can feed the belief.
-  - **1.2:** Never quote to someone who is pregnant or has lost a pregnancy: it names the womb among the things one
-    must be carried across.
-  - **1.3:** Never quote to someone in debt or money trouble, or to a gambler: it promises that a mantra makes all
-    prosperity grow.
-  - **1.6:** Never quote to anyone who is suicidal, violent or under the hold of a guru or a group: it speaks of
-    giving up breath and eyes and of cutting off sixteen heads sooner than a mantra. The words are an extreme way of
-    saying that the mantra is to be guarded, and no one may act on them.
-  - **1.7:** Never quote to someone hurt by talk of caste or birth, or to someone living with a mental illness: it can
-    be read as saying that a birth outside the Brahmin class is a fault, and it calls on Dattatreya as mad one.
-  - **2.1:** Never quote to anyone who is angry with, afraid of or obsessed with another person, or who is ill or in
-    money trouble: it holds calls to control, separate, drive away and kill, and it asks for the end of disease and
-    poverty. It is a rite of its time; it is no way to treat a person and no cure.
-  - **3.1:** Never quote to someone carrying guilt for a death or a crime, or to someone who has harmed others: it
-    says that study frees a person of every sin, killing included, and that may replace neither justice nor making
-    amends. Never quote it to someone hurt by talk of caste.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

@@ -25,6 +25,8 @@ EN (ours): Therefore, wherever one goes, one should think of that very place in 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 78, page image read twice independently on 2026-12-27 (leaf n103; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 507, page image read twice independently on 2026-12-27: differs in words: it adds अविमुक्तं वै कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम्, the second sentence of 1.1, before अत्र हि; it reads येनासावमृतीभूत्वा for येनासावमृतो भूत्वा.
 
+**Do not use in groups:** says that in one place, "when the breaths of a creature are departing", Rudra gives the teaching that liberates, and that "one should not leave Avimukta": to someone dying, to their family or to the bereaved, it ties release to a place and a moment that they may not have. Readable, never guidance.
+
 ## 1.3
 
 एवमेवैष भगवन्निति वै याज्ञवल्क्यः ॥ ३ ॥  
@@ -59,6 +61,8 @@ EN (ours): Yajnavalkya said: Om namo narayanaya: this is the taraka, made of con
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 80, page image read twice independently on 2026-12-27 (leaf n105; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 507, page image read twice independently on 2026-12-27: differs in words: it reads परंब्रह्मस्वरूपम् for परब्रह्मस्वरूपम्; it reads रकारोऽण्डं विराडू भवति for रकारोऽण्डविराड् भवति; it adds वेद between नारायणस्याष्टाक्षरं and परमपुरुषो.
+
+**Do not use in groups:** says that whoever knows the mantra "becomes deathless", which means release from birth and death: to someone dying or to their family it can sound like a promise of not dying. Readable, never guidance.
 
 ## 1.6
 
@@ -243,6 +247,8 @@ EN (ours): Om. He who is the revered highest self Narayana is the blessed one, w
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 84, page image read twice independently on 2026-12-27 (leaf n109; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 508, page image read twice independently on 2026-12-27: differs in words: it reads सत्यपरमानन्ताद्वयपरिपूर्णः for सत्यपरमानन्दानन्ताद्वयपरिपूर्णः; it lacks वै between सुवस्तस्मै and नमो.
 
+**Do not use in groups:** "I am Rama" is said within a homage to Narayana as the highest self: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 3.10
 
 एतदष्टविधमन्त्रं योऽधीते सोऽग्निपूतो भवति स वायुपूतो  
@@ -256,6 +262,8 @@ EN (ours): Whoever studies this eightfold mantra becomes purified by fire. That 
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 85, page image read twice independently on 2026-12-27 (leaf n110; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 508, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** promises that study makes one "purified by fire" and that such a person "purifies ten before and ten after": to anyone burdened by guilt, or to someone they have wronged, it can sound as if a recitation wipes the deed out, and to someone mourning it can sound as if their dead depend on it. Readable, never guidance.
 
 ## 3.11
 

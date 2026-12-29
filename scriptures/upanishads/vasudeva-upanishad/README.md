@@ -6,9 +6,10 @@ The *Vasudeva Upanishad*: 28 numbered passages, prose with verses set among it (
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images read on 2026-12-27, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-29. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-29. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text वासुदेवोपनिषत्, and that is the registry's Devanagari title, which the English
 title follows: Vasudeva is Krishna, who answers Narada's question. The 1925 Nirnaya Sagar print adds ॥ ५९ ॥, its
@@ -20,12 +21,19 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Narada asks for the rule of the upright mark (1), and Vasudeva tells of gopichandana and how it is taken up and worn
-> (2 to 4), by student, householder, forest dweller and ascetic (5 to 7). The mark is explained through sets of three
-> and Om (8, 9). A paramahamsa may wear a single mark (10). Then comes meditation: the flame in the heart and the
-> highest self in it (11 to 15), the one Vishnu in all beings as oil is in sesame (17, 18). Devotion brings the
-> knowledge (16, 21). Tulasi earth may stand in for the clay, and ash is added (23, 24). The fruits close the text (26
-> to 28).
+> Narada asks Vasudeva, who is Krishna, for the rule of the urdhvapundra, the upright mark that worshipers of Vishnu
+> wear on the forehead and body (1). Vasudeva tells of gopichandana, the yellow clay for the mark, so called because
+> the cowherd women washed it from his body, and of the prayer and the mantras that go with it (2 to 4). The places
+> for it are named for a student, a householder, a forest dweller and an ascetic (5 to 7), and a paramahamsa, a
+> renouncer of the highest order, may wear a single mark (10). The mark is explained through sets of three, among them
+> the three times and the three letters of Om, and it leads upward (8, 9). In the middle of it, or of the lotus of the
+> heart, one may meditate on him (12): a flame thin as the beard of wild rice stands there, and in it the highest self
+> (13). Step by step one brings to mind one's own self as Hari (14), and whoever meditates on Hari with a one-pointed
+> mind is liberated (15). His form is Brahman without a second, known by devotion (16), and this knowledge comes of
+> itself through devotion to him (21); the one Vishnu dwells in all beings, as oil in sesame seeds and scent in
+> flowers (17, 18). Where there is no gopichandana, earth from the root of the tulasi is worn (23), and ash is dusted
+> on as well (24). Whoever does this, or studies it, is said to be purified of all sins and to reach union with Vishnu
+> (26, 28).
 
 ## Numbering
 
@@ -196,6 +204,69 @@ Places marked as uncertain:
   printed, because it can be read with "(with)" supplied.
 - 26: the lone वा. Chosen: (does this) or studies (this).
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Vasudeva Upanishad teaches the
+   upright mark of the worshipers of Vishnu and devotion to Krishna, and it rests on the Upanishads' own belief; in a
+   mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`vasudeva.md`](vasudeva.md),
+   copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it out), and give the reference and our
+   meaning in the same message. Quote only the words the row gives. The meaning beside them is the part of our own
+   line that goes with those words.
+2. Format: `Vasudeva 17: "एको विष्णुरनेकेषु जङ्गमस्थावरेषु च । अनुस्यूतो वसत्यात्मा" (the one Vishnu dwells as the self, threaded through the many (beings), moving and unmoving).`
+3. Hard lines apply: a line supports the point and never labels a person. The mark is a sign of one's own devotion:
+   never use the text to judge someone who wears another mark or none, and never use "one who is fit for the syllable
+   Om" (9) to tell anyone that Om is closed to them.
+4. **In 11 to 19 "me" and "I" are Krishna, and the meditation brings one's own self to mind as him.** Never hand 14 or
+   15 to someone in mania or psychosis or who believes they are God. The mark is called a means of liberation (2);
+   that is a word to devotees, and never a promise to someone ill, dying or weighed down by guilt.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Someone in a group of Vishnu's devotees asks why the yellow clay is called gopichandana | **2** | गोपीभिः प्रक्षालनाद्गोपीचन्दनमाख्यातं | is called gopichandana because the cowherd women washed it off. Quote these words only. Gopi is a cowherd woman and chandana sandal paste. This is the story of the text about the name |
+| A talk on the one Lord in every living thing | **17** | एको विष्णुरनेकेषु जङ्गमस्थावरेषु च । अनुस्यूतो वसत्यात्मा | The one Vishnu dwells as the self, threaded through the many (beings), moving and unmoving. Quote these words. "Moving and unmoving" takes in people, animals and plants alike. How we should treat them is the speaker's own step; the verse does not say it |
+| How the Lord can be in all beings: a picture to explain it | **18** | तैलं तिलेषु काष्ठेषु वह्निः क्षीरे घृतं यथा । गन्धः पुष्पेषु भूतेषु तथाऽऽत्माऽवस्थितो ह्यहम् | As oil in sesame seeds, fire in wood, ghee in milk, scent in flowers, so do I, the self, stand in beings. The whole verse. "I" is Krishna, who speaks here |
+| Whether devotion or knowledge comes first (a talk among devotees) | **21** | इत्येतन्निश्चितं ज्ञानं मद्भक्त्या सिध्यति स्वयम् | So this settled knowledge comes about of itself through devotion to me. Quote the first half only; the second half speaks of wearing gopichandana. "Me" is Krishna |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| My mind wanders when I meditate on Hari | **15** | एकाग्रमनसा यो मां ध्यायते हरिमव्ययम् | Whoever meditates with a one-pointed mind on me, Hari, the undecaying. Quote the first line. It names the way, one-pointed attention on Hari; the second line goes on to the lotus of the heart and to liberation |
+| I wear the mark, and I have no gopichandana with me | **23** | यो गोपीचन्दनाभावे तुलसीमूलमृत्तिकाम् । मुमुक्षुर्धारयेन्नित्यमपरोक्षात्मसिद्धये | One who seeks liberation should, where there is no gopichandana, always wear earth from the root of the tulasi, for the gaining of the self that is directly known. The whole verse. Tulasi is the holy basil |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 3 | The clay called "destroyer of sin" and "a giver of liberation" by being worn: to someone weighed down by guilt, or to someone they have wronged, it can sound as if a mark wipes the deed out. Never guidance |
+| 14 | "One's own self as me, the highest Hari", a step of meditation: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Never guidance |
+| 20 | "Seed drawn upward", the continence of an ascetic: to someone married or troubled about sexual desire it can sound like a rule for living. Never guidance |
+| 22 | The mark laid down "for all Brahmins who follow the Veda": to someone shut out because of caste it says that the rule was made for others. Never guidance |
+| 26, 28 | Whoever does or studies this said to be purified of all sins: to someone weighed down by guilt, or to someone they have wronged, it can sound as if a rite or a text wipes the deed out. Never guidance |
+
+The rest of the text (1, 2, 4 to 13, 15 to 19, 21, 23 to 25, 27) carries no caution. 2, 19 and 21 connect the clay
+with liberation, the highest and steady devotion; they promise no worldly gain and no pardon for a wrong, so rule 4
+covers them. 1, 4 to 13, 19, 24, 25 and 27 give the rule of the mark and the meditation, and 16 says that the form of
+Krishna is Brahman, known by devotion; they are in no index.
+
+**Leads tested.** No caution lead was dropped; a caution was added for 14.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- Seeing the same Lord in every being, for a group that shares the tradition (L17, beside "Seeing myself in others"):
+  Vasudeva 17 and Vasudeva 18 (Index A).
+- Devotion as a way to freedom (L18): Vasudeva 21 (Index A).
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-27, ingest.** Two readers transcribed the 28 passages from the page images of the 1923 Adyar print, each
@@ -211,19 +282,19 @@ Places marked as uncertain:
 - **2026-12-29, fresh review.** Reviewers who had not worked on the text read every passage, the statuses and the
   commentary printed with the base text. English changed in 28, which is word for word Kalagnirudra 10; the lead on
   guilt now covers 28 too.
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (4 lines), Index B (2 lines), the do-not-use list, MAP
+  candidates (no MAP row), and a caution line in the block of 6 passages (3, 14, 20, 22, 26, 28), with the rows for
+  `docs/caution-labels.tsv`. No caution lead was dropped; a caution was added for 14. No Sanskrit, English line or
+  status was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: the
+  draft did not say what the upright mark, gopichandana or a paramahamsa is; it now names the clay and its story (2),
+  the form of Krishna as Brahman (16) and what 26 and 28 promise.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
-  and the fresh review, for whoever writes that list:
-  - **3:** Never quote to someone weighed down by guilt, or to someone they have wronged, as a promise that wearing a
-    mark wipes the deed out: it makes light of the harm and of making it good.
-  - **20:** Never quote to a married person, or to someone troubled about sexual desire, as a rule for living: it
-    describes an ascetic.
-  - **22:** Never quote to someone who has been shut out, or told they rank lower, because of caste: it lays the mark
-    down for Brahmins.
-  - **26, 28:** Never quote to someone weighed down by guilt, or to someone they have wronged, as a promise that a
-    rite or a text wipes the deed out: it makes light of the harm and of making it good.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

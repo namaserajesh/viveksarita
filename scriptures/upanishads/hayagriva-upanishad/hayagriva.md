@@ -23,6 +23,8 @@ EN (ours): Brahma said: Whoever knows the mantras whose deity is Hayagriva knows
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 383, page image read twice independently on 2026-12-27 (leaf n408; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 539 and 540, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** religion-specific, and a promised result, "comes to have all lordship": read as a guarantee it misleads. Readable, never guidance.
+
 ## 3
 
 त एते मन्त्राः—  
@@ -110,6 +112,8 @@ EN (ours): By the one syllable of Hayagriva I will declare the knowledge of Brah
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed pp. 385 and 386, page image read twice independently on 2026-12-27 (leaves n410 and n411; see README.md), the two reads differing in one letter, settled on the enlarged page image as मन्त्रराजात्मकं, the ज being broken. Witness: the 1925 Nirnaya Sagar print, printed p. 540, page image read twice independently on 2026-12-27: differs in words, reading हकारोंसकारोमकारों for हकारों लकारोमुकारों; ल्हौ ( ह्सौं ) and ल्हौं ( ह्सौं ) for ह्लौं.
 
+**Do not use in groups:** promises "wealth and the gift of Sarasvati", and power over kings and over the course of the sun, to those who murmur one syllable: to someone in debt, out of work or failing at studies it raises a false hope, and to someone in mania it can feed the delusion. Readable, never guidance.
+
 ## 10
 
 अमृतं कुरु कुरु स्वाहा । तज्जापकानां वाक्सिद्धिः श्रीसिद्धि-  
@@ -119,6 +123,8 @@ EN (ours): Make (the one who meditates) deathless, make (so), svaha. Those who m
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 387, page image read twice independently on 2026-12-27 (leaf n412; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 540, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** promises "accomplishment in speech" and "accomplishment in prosperity" from murmuring a mantra that asks for deathlessness: to someone who has lost speech or cannot speak, to the parent of such a child, or to someone facing death or poverty, it raises a false hope. Readable, never guidance.
 
 ## 11
 
@@ -141,6 +147,8 @@ EN (ours): Whoever knows these mantras, if impure, becomes pure. One who does no
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 387, page image read twice independently on 2026-12-27 (leaf n412; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 540, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** says that knowing these mantras purifies one of "going to one who must not be gone to", a forbidden sexual act, and frees one "from the killing of a Brahmin and other sins": to anyone who was sexually abused, to the family of someone killed, or to the one who did the harm, it can sound as if a mantra wipes the deed out. It also counts "talking with the fallen" as a stain, which shuts people out, and singling out the killing of a Brahmin ranks lives by caste. What it says of "the end of the body" is a promise to press on no one who is dying. Readable, never guidance.
+
 ## 13
 
 प्रज्ञानं ब्रह्म । अहं ब्रह्मास्मि । तत्त्वमसि । अयमात्मा ब्रह्मेति  
@@ -150,6 +158,8 @@ EN (ours): Knowing is Brahman. I am Brahman. You are that. This self is Brahman:
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 387, page image read twice independently on 2026-12-27 (leaf n412; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 540, page image read twice independently on 2026-12-27: differs in words: it reads प्रज्ञानमानन्दं ब्रह्म for प्रज्ञानं ब्रह्म; it sets अहं ब्रह्मास्मि last, after अयमात्मा ब्रह्म.
+
+**Do not use in groups:** "I am Brahman" and "You are that" are great sayings about the inward self: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
 
 ## 14
 
@@ -191,6 +201,8 @@ EN (ours): Lidded by the lips, the mongoose, ringed round by the teeth, the thun
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 388, page image read twice independently on 2026-12-27 (leaf n413; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 541, page image read twice independently on 2026-12-27: differs in words, reading वादयेति च वाग्रसः for वादये.
 
+**Do not use in groups:** private counsel only: a prayer to "speak beautifully", said for oneself; aimed at someone who stammers, has lost speech or cannot speak, or at the parent of such a child, it can sound like a taunt.
+
 ## 18
 
 ससर्परीरमतिं बाधमाना बृहन्मिमाय जमदग्निदत्ता ।  
@@ -220,3 +232,5 @@ EN (ours): Om. Homage to Brahman. May I have the holding (of it in the heart); m
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 389, page image read twice independently on 2026-12-27 (leaf n414; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 541, page image read twice independently on 2026-12-27: differs in words, reading ममामुष्य ओमिति for ममामुष्यमोमिति.
+
+**Do not use in groups:** private counsel only: a prayer that nothing heard may "fall away", said for oneself; aimed at someone who is losing their memory or hearing, or at their family, it wounds.

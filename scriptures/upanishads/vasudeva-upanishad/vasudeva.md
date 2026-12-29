@@ -35,6 +35,8 @@ EN (ours): Then, having bowed to the gopichandana and having taken it up, (one s
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 376, page image read twice independently on 2026-12-27 (leaf n401; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 349 to 351, page image read twice independently on 2026-12-27: differs in words, reading नमस्कृत्वोद्धृत्य for नमस्कृत्योद्धृत्य.
 
+**Do not use in groups:** a prayer to the clay as "destroyer of sin", asked to be "a giver of liberation" by being worn: to someone weighed down by guilt, or to someone they have wronged, it can sound as if a mark wipes the deed out. Readable, never guidance.
+
 ## 4
 
 इमं मे गङ्गे इति जलमादाय विष्णोर्नुकमिति मर्दयेत् ।  
@@ -149,6 +151,8 @@ EN (ours): Therefore one should practice (holding in mind) that one, who stands 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 378, page image read twice independently on 2026-12-27 (leaf n403; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 349 to 351, page image read twice independently on 2026-12-27: differs in words, reading स्वात्मानं for स्वमात्मानं.
 
+**Do not use in groups:** brings to mind "one's own self as me, the highest Hari", as a step of meditation: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 15
 
 एकाग्रमनसा यो मां ध्यायते हरिमव्ययम् ।  
@@ -209,6 +213,8 @@ EN (ours): With staff upright and seed drawn upward, with the urdhvapundra and t
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 380, page image read twice independently on 2026-12-27 (leaf n405; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 349 to 351, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** praises an ascetic's continence ("seed drawn upward"): to someone married, or troubled about sexual desire, it can sound like a rule for living. Readable, never guidance.
+
 ## 21
 
 इत्येतन्निश्चितं ज्ञानं मद्भक्त्या सिध्यति स्वयम् ।  
@@ -228,6 +234,8 @@ EN (ours): But for all Brahmins who follow the Veda an unsurpassed urdhvapundra 
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 380, page image read twice independently on 2026-12-27 (leaf n405; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 349 to 351, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** lays the mark down "for all Brahmins who follow the Veda": to someone shut out, or told that they rank lower because of caste, it says that the rule was made for others. Readable, never guidance.
 
 ## 23
 
@@ -271,6 +279,8 @@ EN (ours): But whoever (does this) or studies (this) becomes purified of all sin
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 381, page image read twice independently on 2026-12-27 (leaf n406; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 349 to 351, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** says that whoever does or studies this "becomes purified of all sins": to someone weighed down by guilt, or to someone they have wronged, it can sound as if a rite or a text wipes the deed out, and it makes light of making it good. Readable, never guidance.
+
 ## 27
 
 इत्याह भगवान् वासुदेवः ॥ २७ ॥  
@@ -288,3 +298,5 @@ EN (ours): But whoever even studies this, that person too becomes just so. Om. (
 
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 382, page image read twice independently on 2026-12-27 (leaf n407; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 349 to 351, page image read twice independently on 2026-12-27: agrees in words.
+
+**Do not use in groups:** says that one who even studies this "becomes just so", purified of all sins as passage 26 has it: to someone weighed down by guilt, or to someone they have wronged, it can sound as if a text wipes the deed out. Readable, never guidance.
