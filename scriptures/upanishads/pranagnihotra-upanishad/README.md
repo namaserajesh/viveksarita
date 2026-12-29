@@ -6,7 +6,8 @@ The *Pranagnihotra Upanishad*: 23 numbered passages, prose and verse mixed, all 
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are
-listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft waiting for approval. The text is registered
+listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the
+Corrections log). The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text प्राणाग्निहोत्रोपनिषत्, so the registry's Devanagari title is
@@ -17,7 +18,7 @@ inside 23; the closing line of the commentary counts it number 94.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Pranagnihotra Upanishad turns a meal into a sacrifice offered to the breaths. It opens by promising to
 > explain the sacrifice in the body, by which the round of births ends in this very body, even without the
@@ -317,8 +318,11 @@ form.
   MAP candidates in this README with no MAP row added, and a caution line in the block of 15 passages, with
   their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against the passage; the
   lead for 9 was carried to 10 to 13 as it directed. The draft introduction was reviewed sentence by sentence
-  and rewritten; it is still a draft waiting for approval. In `docs/texts.json` the unit is set to `parts`,
+  and rewritten. In `docs/texts.json` the unit is set to `parts`,
   since the text is held in one file. No Sanskrit, English line or status was changed.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 - **2026-12-29, cross review.** A second reader tested the introduction, the caution lines and the indexes against
   every passage. The introduction was corrected at 7, 14 and 22, and it and the caution on 5 now say that the herb
   charm is no treatment. Caution lines changed: 4, 5, 22, 23; labels changed: 9, 22, 23. Index rows changed: 6, 8,
@@ -329,5 +333,4 @@ form.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
-- **Introduction:** the draft above waits for approval after a cross review.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

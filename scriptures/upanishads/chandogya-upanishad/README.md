@@ -20,7 +20,8 @@ choice holds for the Chandogya is inferred from that decision and not yet confir
 2026-12-23: every passage has our one-line English, drafted adhyaya by adhyaya (see Meanings below). Stage 5 (a
 fresh-context review, one reviewer to an adhyaya, then one pass across the eight for terms) was done on 2026-12-23 and
 its fixes are in the files. Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below.
-The introduction below is a draft waiting for approval.
+The introduction below is approved after cross review (see the
+Corrections log).
 The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** The 1925 Nirnaya Sagar print heads the text छान्दोग्योपनिषत् ॥ ९ ॥ (the ninth Upanishad in its book) and
@@ -31,7 +32,7 @@ an edition of the commentary, heads its half title छान्दोग्य�
 Guide with a `Guide: yes` line. Twelve short excerpts of this Upanishad were already in the Vedic selection
 (`scriptures/vedic/`); they stay there with their own numbers and English, and this copy does not replace them.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > Eight chapters, called adhyayas, make up the Chandogya. The first two dwell on the sung chant: a Saman is
 > sung upon a verse of the Rigveda (1.6.1), and the Udgitha is one of its parts (2.2.1). The later ones turn
@@ -2136,6 +2137,9 @@ be searched for within.
   introduction was reviewed sentence by sentence against the passages it names and rewritten where a sentence
   was unsupported, overstated or unclear; it still waits for approval. No Sanskrit, English line or status was
   changed.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 - **2026-12-23, ingest.** Sixteen readers, two for each adhyaya, transcribed the 629 passages from the page images,
   each without seeing the other's work. The script comparison found five passages differing by one mark (1.6.4, 7.1.2,
   7.1.4, 7.7.1, 8.6.5); each was settled on the page image, as said under Edition and conventions. A first attempt on
@@ -2191,5 +2195,4 @@ be searched for within.
 - **Terms across the eight adhyayas:** stage 5 was done adhyaya by adhyaya; one more pass should read the whole text for a term given two English words in two adhyayas.
 - **A second witness** of Shankara's text, to sort the recorded readings.
 - **Confirm the base print** (Rajesh Namase to decide): that the Vani Vilas print is the base for the Chandogya is inferred from his choice for the other Upanishads.
-- **Introduction:** the draft above waits for approval after a cross review.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

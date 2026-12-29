@@ -6,7 +6,8 @@ The *Akshi Upanishad*: 49 passages in two khandas: one of prose, then 48 verses,
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are
-listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft waiting for approval. The text is registered
+listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the
+Corrections log). The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text अक्ष्युपनिषत्, so the registry's Devanagari title is अक्ष्युपनिषत्. The 1925 print
@@ -16,7 +17,7 @@ adds ॥ ७५ ॥, its number in that book, and closes the text इत्य�
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Akshi Upanishad has two khandas, or sections. In the first, the venerable Samkriti goes to the world of
 > Aditya, the sun, and praises him with the Chakshushmati knowledge, a prayer for sight. The sun is pleased and
@@ -351,6 +352,9 @@ words suited to place and time; 2.13, casting off pride and envy like a snake it
   draft introduction was reviewed sentence by sentence and rewritten; it is still a draft waiting for
   approval. In `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit,
   English line or status was changed.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 - **2026-12-29, cross review.** A second reader tested the introduction, the caution lines and the indexes against
   every passage. The introduction and the caution on 1.1 now say that the promise about eye disease is not true,
   and the introduction names the Lord (2.21 to 2.25) and Vasudeva (2.46). Caution lines changed: 1.1, 2.3, 2.6,
@@ -362,5 +366,4 @@ words suited to place and time; 2.13, casting off pride and envy like a snake it
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
-- **Introduction:** the draft above waits for approval after a cross review.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).
