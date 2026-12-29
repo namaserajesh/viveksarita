@@ -49,7 +49,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 252, page image read twice in
 श्चक्षुः श्रोत्रं च ते प्रीताः प्राणं स्तुन्व-  
 न्ति ॥ ४ ॥  
 
-EN (ours): Out of pride it made as if to rise up and go out; as it went out, all the others went out, and as it settled back, all the others settled back, as bees go out when their king goes out and settle when he settles. So speech, mind, eye and ear, pleased, praise breath.
+EN (ours): Out of pride it made as if to rise up and go out; as it went out, all the others went out, and as it settled, all the others settled, as bees go out when their king goes out and settle when he settles. So speech, mind, eye and ear, pleased, praise breath.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 253, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 252), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 271), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: वाङ्मनश्चक्षुः for वाङ्मनः चक्षुः, and स्तुन्वन्ति for स्तुवन्-/न्ति. The other marks supplied from the witnesses on 2026-12-14 are printed in the second scan. The print writes the Vedic nasal sign in तस्मिꣳश्च (twice), written ं here. Witnesses, page images checked again on 2026-12-22: Roer PDF 185: reads उत्क्रमत for उत्क्रामत; otherwise agrees in words, including स्तुन्वन्ति and वाङ्मनश्चक्षुः. Basu PDF 176: reads उत्क्रमत for उत्क्रामत, प्रतिष्ठन्ते for प्रातिष्ठन्ते, एवमस्मिंश्च for the second तस्मिंश्च, and प्रतिष्ठ त (a letter dropped) for प्रातिष्ठन्त; has वाङ्मनश्चक्षुः and स्तुन्वन्ति as the base does (स्तुवन्ति in its gloss). Both witnesses open the passage with तेऽश्रद्दधाना बभूवुः (see 2.3).
@@ -61,7 +61,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 253, page image read twice in
 एष पृथिवी रयिर्देवः  
 सदसच्चामृतं च यत् ॥ ५ ॥  
 
-EN (ours): It burns as fire, it is the sun, it is the rain cloud, the mighty one, the wind; it is earth and matter and god, what is and what is not, and the deathless.
+EN (ours): It burns as fire, it is the sun, it is the rain cloud, Maghavan (Indra), the wind; it is earth and matter and god, what is and what is not, and the deathless.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 254, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 253), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 272), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: सूर्य एष, without visarga, for सूर्यः एष. The other marks supplied from the witnesses on 2026-12-14 are printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 186: agrees in words, वायुरेष joined, सदसच्चामृतञ्च spelling. Basu PDF 177: reads सदासच्चामृतं for सदसच्चामृतं, a likely misprint (its gloss has सदसत्); otherwise agrees in words, वायुरेष joined.
@@ -85,7 +85,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 254-255, page image read twic
 तुभ्यं प्राण प्रजास्त्विमा बलिं हरन्ति  
 यः प्राणैः प्रतितिष्ठसि ॥ ७ ॥  
 
-EN (ours): As Prajapati you move in the womb and you yourself are born again; to you, breath, these creatures bring their offerings, to you who stand firm with the other breaths.
+EN (ours): As Prajapati you move in the womb and you yourself are born again; to you, breath, these creatures bring tribute, to you who stand firm with the breaths.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 255, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 254), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 273), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 in तुभ्यं, बलिं and यः are printed in the second scan; the visarga then named in प्राणः is not, and the print has प्राण. Witnesses, page images checked again on 2026-12-22: Roer PDF 186-187: reads प्राणः for प्राण; otherwise agrees in words, including प्रजास्त्विमा. Basu PDF 177: reads प्राणः for प्राण in the mantra, प्राण in its gloss; its note (PDF 178) gives Madhva's reading as तुभ्यं प्राण प्रजास् त्विमः यत् प्राणैः प्रतितिष्ठसि.
@@ -97,7 +97,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 255, page image read twice in
 ऋषीणां चरितं सत्य-  
 मथर्वाङ्गिरसामसि ॥ ८ ॥  
 
-EN (ours): You are the best bearer of offerings for the gods and the first offering for the fathers; you are the true work of the seers, of the Atharvangirasas.
+EN (ours): You are the best bearer (of offerings) for the gods and the first svadha (offering) for the fathers; you are the true conduct of the seers, of the Atharvangirasas.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 256, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 255), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 274), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 187: agrees in words, ऋषीणाञ्चरितं joined. Basu PDF 178: agrees, पितृणां spelling.
@@ -109,7 +109,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 256, page image read twice in
 त्वमन्तरिक्षे चरसि  
 सूर्यस्त्वं ज्योतिषां पतिः ॥ ९ ॥  
 
-EN (ours): Breath, you are Indra in your brightness and Rudra the protector; you move in the sky, and you are the sun, lord of lights.
+EN (ours): Breath, you are Indra in your might and Rudra the protector; you move in the space between, and you are the sun, lord of lights.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 256-257, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 255-256), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 274-275), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 187-188: agrees in words, ज्योतिषाम्पतिः joined. Basu PDF 179: agrees in words, प्राणतेजसा joined.
@@ -133,7 +133,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 257, page image read twice in
 वयमाद्यस्य दातारः  
 पिता त्वं मातरिश्व नः ॥ ११ ॥  
 
-EN (ours): Breath, you are the vratya, the one seer, the eater of all, the true lord; we give what you eat, and you, Matarishvan, are our father.
+EN (ours): Breath, you are the vratya, the one seer, the eater of all, the lord of all that is; we give what you eat, and you, Matarishvan, are our father.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 258, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 257), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 276), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 189: reads प्राणैकऋषिरत्ता for प्राणैकर्षिरत्ता. Basu PDF 179: reads प्राणैकऋषिरत्ता, and मातरिश्वनः for मातरिश्व नः.

@@ -86,7 +86,7 @@ Check: base: the 1921 Adyar print, printed p. 456, page image read twice indepen
 सविता का सावित्री? मन एव सविता वाक् सावित्री स यत्र वा  
 मनस्तद्वाक् यत्र वा वाक् तन्मनस्ते द्वे योनिस्तदेकं मिथुनम् ॥ ८ ॥  
 
-EN (ours): Who is Savitar, who is Savitri? Mind itself is Savitar, speech is Savitri. Or where that mind is, there is speech; or where speech is, there is mind. These two are the womb; that is one pair.
+EN (ours): Who is Savitar, who is Savitri? Mind itself is Savitar, speech is Savitri. Where that mind is, there is speech; or where speech is, there is mind. These two are the womb; that is one pair.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 456, page image read twice independently on 2026-12-23 (leaf n487; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 450, page image read twice independently on 2026-12-23: differs in words: it lacks वा between यत्र and मनस्तद्वाक्.

@@ -8,7 +8,7 @@ Verses 4.1 to 4.22 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shast
 दधाति । विचैति चान्ते विश्वमादौ स देवः स नो बुद्ध्या शुभया  
 संयुनक्तु ॥ १ ॥  
 
-EN (ours): He who alone, without color himself, makes many colors by joining his power, with a purpose hidden in it, and into whom the world returns at the end as it came at the beginning, he is God; may he join us with a good mind.
+EN (ours): He who alone, without color himself, makes many colors in the beginning by joining his power, with a purpose hidden in it, and at the end takes the world apart, he is God; may he join us with a good mind.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 61, page image read twice independently on 2026-12-14 (spacing only (A and witness वर्णाननेका न्निहितार्थो split as printed, B joined; split stored)). Witness: Nirnaya printed p. 124: agrees in words.
@@ -38,7 +38,7 @@ Check: base: Varma 1916, printed p. 63, page image read twice independently on 2
 नीलः पतङ्गो हरितो लोहिताक्षस्तडिद्गर्भ ऋतवः समुद्राः।  
 अनादिमत्त्वं विभुत्वेन वर्तसे यतो जातानि भुवनानि विश्वा ॥ ४ ॥  
 
-EN (ours): You are the dark blue bee, the green bird with red eyes, the cloud heavy with lightning, the seasons and the seas; without beginning, you are present by your all-pervading power, you from whom all the worlds are born.
+EN (ours): You are the dark blue bird, the green one with red eyes, the (cloud) with lightning in its womb, the seasons and the seas; without beginning, you are present by your all-pervading power, you from whom all the worlds are born.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 63, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words.
@@ -58,7 +58,7 @@ Check: base: Varma 1916, printed p. 64, page image read twice independently on 2
 द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते ।  
 तयोरन्यः पिप्पलं स्वाद्वत्त्यनश्नन्नन्योऽभिचाकशीति ॥ ६ ॥  
 
-EN (ours): Two birds, joined together and friends, cling to the same tree; one of them eats the sweet fig, the other watches without eating.
+EN (ours): Two birds, joined together and friends, hold to one and the same tree; one of the two eats the sweet fig, and the other looks on without eating.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 66, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words.
@@ -78,7 +78,7 @@ Check: base: Varma 1916, printed p. 67, page image read twice independently on 2
 ऋचोऽक्षरे परमे व्योमन्यस्मिन्देवा अधिविश्वे निषेदुः ।  
 यस्तन्न वेद किमृचा करिष्यति य इत्तद्विदुस्त इमे समासते ॥ ८ ॥  
 
-EN (ours): The verses of the Rig rest in the highest imperishable space, where all the gods have taken their seat; what will one who does not know that do with a Rig verse? Those who know it sit together in peace.
+EN (ours): The verses of the Rig rest in the highest imperishable space, where all the gods have taken their seat; what will one who does not know that do with a Rig verse? Those who know it sit here together.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 68, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words.
@@ -128,7 +128,7 @@ Check: base: Varma 1916, printed p. 72, page image read twice independently on 2
 यो देवानामधिपो यस्मिँल्लोका अधिश्रिताः । य ईशेऽस्य  
 द्विपदश्चतुष्पदः कस्मै देवाय हविषा विधेम ॥ १३ ॥  
 
-EN (ours): To the God who is lord of the gods, in whom the worlds rest, who rules over all that has two feet and four feet, to that God let us offer the oblation.
+EN (ours): He who is lord of the gods, in whom the worlds rest, who rules over all that has two feet and four feet: to what God shall we offer the oblation?
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 73, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words.
@@ -148,7 +148,7 @@ Check: base: Varma 1916, printed p. 73, page image read twice independently on 2
 स एव काले भुवनस्य गोप्ता विश्वाधिपः सर्वभूतेषु गूढः ।  
 यस्मिन् युक्ता ब्रह्मर्षयो देवताश्च तमेवं ज्ञात्वा मृत्युपाशांश्चिनत्ति ॥ १५ ॥  
 
-EN (ours): He alone in due time guards the world, ruler of all, hidden in all beings; joined with him, the seers of Brahman and the gods cut the bonds of death when they know him so.
+EN (ours): He alone in due time guards the world, ruler of all, hidden in all beings, he with whom the seers of Brahman and the gods are joined. Knowing him so, one cuts the bonds of death.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 74, page image read twice independently on 2026-12-14 (marks (B enlarged check: print has no dandas round १५, A writes ॥१५॥; number normalized)). Witness: Nirnaya printed p. 124: agrees in words.
@@ -188,7 +188,7 @@ Check: base: Varma 1916, printed p. 76, page image read twice independently on 2
 नैनमूर्ध्वं न तिर्यञ्चं न मध्ये परिजग्रभत् । न तस्य प्रतिमा  
 अस्ति यस्य नाम महद्यशः ॥ १९ ॥  
 
-EN (ours): No one has grasped him above, across or in the middle; there is no likeness of him whose name is great glory.
+EN (ours): Not from above, nor across, nor in the middle has anyone taken hold of him; nothing is a likeness of the one whose name is great glory.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 77, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: agrees in words.

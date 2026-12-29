@@ -5,11 +5,12 @@ one file, [`skanda.md`](skanda.md).
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1925 Nirnaya Sagar print; that choice
-is ours, made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings)
-done 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review of the
-text, the statuses and every English line) done 2026-12-23, its fixes applied the same day (see the Corrections log).
-Stage 4 (indexes, MAP rows, caution lines) is not done. The introduction below is a draft. The text is registered in
-`docs/texts.json` with `released: false`.
+was made for this text on 2026-12-23 (see Edition and conventions) and confirmed by Rajesh Namase, 2026-12-27. Stage 3
+(meanings) done 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context
+review of the text, the statuses and every English line) done 2026-12-23, its fixes applied the same day (see the
+Corrections log). Stage 4 (indexes and caution lines) done 2026-12-27. The introduction below is approved (Rajesh
+Namase, 2026-12-27). The text is registered in `docs/texts.json` and released to the
+public site on 2026-12-27 (Rajesh Namase, 2026-12-27).
 
 **Name.** The base print heads the text स्कन्दोपनिषत् ॥ ५३ ॥ (the fifty-third in its book) and closes it इति
 स्कन्दोपनिषत्समाप्ता, so the registry's Devanagari title is स्कन्दोपनिषत्. The Adyar print heads it the same.
@@ -17,7 +18,7 @@ Stage 4 (indexes, MAP rows, caution lines) is not done. The introduction below i
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved by Rajesh Namase, 2026-12-27)
 
 > The speaker tells Mahadeva that by his compassion he is Achyuta and Shiva, a solid mass of understanding (1),
 > standing as awareness alone, while all that is apart from it perishes like a dream (2, 3). The one who sees the
@@ -98,7 +99,7 @@ is "Achyuta, Hari, Keshava, Nrisimha, Narayana; Mahadeva, Shankara; Virinchi". W
 Notes on single lines:
 
 - **1:** अच्युत, "the unfallen", is a name of Vishnu, and महादेव, "great god", a name of Shiva; both are kept as
-  names. The speaker is not named in the numbered passages.
+  names. The speaker is not named in the numbered passages; the commentary in the Adyar print names Skanda.
 - **2:** अन्तःकरण, "the inner organ", is the mind and its powers taken together. संविद् is "awareness". हरि is a name
   of Vishnu.
 - **3:** जड is "inert", without consciousness. "(from it)", that is, from awareness, is supplied.
@@ -117,7 +118,9 @@ Notes on single lines:
   "liberation" is kept for मोक्ष.
 - **13:** नृसिंह is the man-lion form of Vishnu; विरिञ्चि is Brahma and शंकर is Shiva. चिरायुष्योन्नमः is divided as
   चिरायुष्य, ओम्, नमः. विजानते is taken as "(people) know". इति, which closes the greeting, is carried by the full
-  stop.
+  stop. आत्मक at the end of a compound is "whose nature is". श्रीपरमधाम्ने is taken with the commentary in the Adyar
+  print as "to the one whose abode is glorious and highest", the one god in the three forms. That commentary supplies
+  "sages" (मुनयः) as those who know.
 - **14:** चक्षुस् is "eye"; it can also be "sight". पद is "place"; it can also be "step".
 - **15:** विप्र is "the inspired", the old sense that suits the singing; the word later means a Brahmin. निर्वाण is
   kept as "nirvana".
@@ -131,10 +134,64 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
   match the second half.
 - 9: यथा ... तथा joins seeing no gap to the wish for well-being; the wish is read as following from that seeing.
   स्वस्तिः is unusual in form.
-- 10: one न is taken with both halves, "no gap" and "no differences".
+- 10: one न is taken with both halves, "no gap" and "no differences". The commentary in the Adyar print joins this
+  line to the wish in 9: as inner differences would not be, so between Shiva and Keshava.
 - 13: चिरायुष्योन्नम इति is divided as चिरायुष्य, ओम्, नमः. विजानते may be "they know" or "for the one who knows"; the
   first is chosen, with "(people)" supplied. निजम् is read as "their own".
 - 14: दिवीव चक्षुराततम् may be an eye stretched out in the sky or sight reaching across it; the first is chosen.
+
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Skanda is a teaching on the self
+   as Shiva and as Vishnu, and it rests on the Upanishads' own belief; in a mixed-faith thread, use the references in
+   `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`skanda.md`](skanda.md), copy
+   the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
+   gives, unless the row says otherwise.
+2. Format: `Skanda 8: "शिवस्य हृदयं विष्णुर्विष्णोश्च हृदयं शिवः" (the heart of Shiva is Vishnu, and the heart of Vishnu is Shiva).`
+3. Hard lines apply: a line supports the point and never labels a person. विप्र in 15 is "the inspired"; the word
+   later means a Brahmin, so never bring 15 into a talk of caste.
+4. **"I am Shiva" is said of the one self.** Never hand the passages that speak this way to someone in mania or
+   psychosis or who believes they are God. Two others use images that can do harm to someone in crisis: the
+   destruction of the inner organ (2) and the noose (7). The passages that read worst are in the do-not-use list
+   below; the others are still no answer to someone who is grieving or ill.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Every living being is sacred (a talk on treating people with reverence) | **6** | जीवः शिवः शिवो जीवः | The living being is Shiva, Shiva is the living being; that living being is Shiva alone. Bound by the husk, it is paddy; without the husk, it is rice. Quote these words only. The passage says what the living being is; the step from there to how we treat people is the speaker's own |
+| Shiva or Vishnu: devotees of the two comparing whose god is higher | **8** | शिवस्य हृदयं विष्णुर्विष्णोश्च हृदयं शिवः | (Homage) to Shiva in the form of Vishnu, to Vishnu in the form of Shiva. The heart of Shiva is Vishnu, and the heart of Vishnu is Shiva. Quote the second half. Passage 9 and the opening of 10 say the same: no gap and no differences between the two |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Treating my own body with neglect or contempt | **10** | देहो देवालयः प्रोक्तः | As there is no gap, so there would be no differences between Shiva and Keshava. The body is declared to be the house of a god; that living being is Shiva alone. One should throw away the faded offering of ignorance and worship with the thought: I am he. Quote these words only; for how I treat my own body, never a remark on another person's |
+| Keeping the outward rites while the mind stays as it was | **11** | स्नानं मनोमलत्यागः शौचमिन्द्रियनिग्रहः | Seeing no difference is knowledge; the mind without objects is meditation. Giving up the dirt of the mind is the bath; restraint of the senses is cleanness. Quote the second half, as a check on oneself. It gives the bath and cleanness an inward meaning and says nothing about who is clean |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 1, 5 | "I am Achyuta", "I am Shiva", "I am that Brahman, there is no doubt", said of the one self: to someone in mania or psychosis, or who believes they are God, they can feed the delusion. Never guidance |
+| 2 | "The destruction of the inner organ" (the mind and its powers): to someone who is suicidal or mentally ill it can be heard as a call to harm the mind or oneself. Never guidance |
+| 3 | All that is apart from awareness "perishes like a dream": said to someone bereaved or seriously ill it makes light of the person or the life they are losing. "I am the unborn" carries the same risk as 1 and 5. Never guidance |
+| 7 | The living being bound by a noose and then freed from it: to someone who is suicidal, or who has lost a person to hanging, the image wounds and can harm. Never guidance |
+| 10 | "The body is declared to be the house of a god" honors the body; aimed at someone's body, illness or what was done to them it can shame them. The thought "I am he" carries the same risk as 1 and 5. In Index B for three words, as private counsel only |
+| 11 | "The dirt of the mind" and "cleanness" are inward here; aimed at someone with obsessive thoughts about dirt, at a woman over her monthly cycle or at anyone over caste they can wound. In Index B for its second half, as private counsel only |
+| 12 | Living alone and on alms, as a renouncer does: to someone lonely, withdrawn, poor or not eating enough it can sound like a reason to stay that way. Never guidance |
+
+The rest of the text (4, 6, 8, 9, 13, 14, 15) carries no caution. 4 names the one who sees as Achyuta and Mahadeva, 9
+repeats 8 and adds a wish for well-being, 13 is a greeting and a prayer to Nrisimha, and 14 and 15 praise the highest
+place of Vishnu, so these five are in no index.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
 
 ## Corrections log
 
@@ -151,28 +208,23 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
   added and two words that do not stand in this text taken out. Caution leads added: 1 (and 4 to 5), 10, 11, 15. No Sanskrit was changed.
 - **2026-12-24, one closing, one English.** 15: इत्युपनिषत् is now "This is the Upanishad.", as in the other short
   Upanishads; it was "So (ends) the Upanishad." No Sanskrit was changed.
+- **2026-12-27, stage 4.** Added: How to use a line, Index A (2 passages), Index B (2), the do-not-use list, and a
+  caution line in the block of 8 passages (1, 2, 3, 5, 7, 10, 11, 12), with their rows in `docs/caution-labels.tsv`.
+  Three leads were looked at and given no caution line: 4 (it does not say "I"), 13 (a greeting to the one of the
+  highest abode, which promises no one a long life) and 15 (the caste sense of विप्र is a later one; rule 3 under How
+  to use a line covers it). No Sanskrit, English line or status was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  witness. English changed in 13 ("the one of the glorious highest abode", and "nature" for "self" twice). Notes
+  changed at 1, 10 and 13. No Sanskrit letter and no status changed.
+- **2026-12-27, fresh review of stage 4.** A reviewer who had no part in the work construed every passage again and
+  read the indexes, the caution lines and the approved introduction against it. No English line changed. The caution
+  on 3 now also covers its "I am the unborn".
+- **2026-12-27, released.** Rajesh Namase, 2026-12-27: "Whatever is ready, push and deploy".
 
 ## Not yet done
 
 Stage 5, the fresh-context review, was done on 2026-12-23 (see the Corrections log). Still open:
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
-  and the stage 5 review, for whoever writes that list:
-  - **1 (and 4 to 5):** Never quote to someone in mania or psychosis, or who believes they are God: "I am Achyuta" and
-    "I am Shiva" can feed a delusion.
-  - **2:** Never quote to someone in mental illness or who is suicidal: the destruction of the inner organ can be
-    heard as a call to harm the mind or oneself.
-  - **3:** Never quote to someone bereaved or seriously ill: it says that everything else perishes like a dream.
-  - **7:** Never quote to someone who is suicidal or who has lost a person to hanging: the image is a noose.
-  - **10:** Never quote to shame someone about their body, their illness or what was done to it: "the body is the
-    house of a god" honors the body.
-  - **11:** Never quote to someone with obsessive thoughts about dirt or purity, and never about a woman's monthly
-    cycle or a person's caste: "dirt of the mind" and "cleanness" are inward here.
-  - **12:** Never quote to someone who is lonely, withdrawn, poor or not eating enough: it praises living alone and on
-    alms, and speaks to renouncers.
-  - **13:** Never quote to someone who is ill or dying, or to their family, as a promise of long life: it is a
-    greeting.
-  - **15:** Never use विप्र in a talk of caste: it is "the inspired" here, though the word later means a Brahmin.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Nirnaya Sagar print as the base for
-  this text is ours.
+- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).

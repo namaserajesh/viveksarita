@@ -108,7 +108,7 @@ Notes on single lines:
 - **4:** उन्मनीभाव is "the state beyond mind". पद is "place".
 - **5:** "It" is the mind of passage 4. ग्रन्थविस्तर, "the spreading out of books", means more and more pages.
 - **6:** चिन्त्य, "what can be thought", is "within thought", and अचिन्त्य "beyond thought". "(It is)" is supplied and
-  points to Brahman, named in the second half.
+  points to Brahman, named in the second half. संपद्यते is "one attains", as in passage 8.
 - **7:** स्वर is "sound" and शब्द (15 to 17) "word"; the text does not say which sound is meant. भाव is "state" and
   then "being", and भावयेत् "should bring to mind": the Sanskrit plays on one root, which English cannot do in one
   word.
@@ -132,7 +132,9 @@ Notes on single lines:
 - **17:** शब्दब्रह्म is "Brahman as word", the sacred word itself.
 - **18:** ज्ञानविज्ञानतत्त्वतः, "according to the truth of knowledge and understanding", is taken with the studying.
 - **19:** लिङ्गिन् is one who bears a mark; the text does not say which, and the outward signs of different orders or
-  schools are likely. The subject of पश्यते is not named.
+  schools are likely. The subject of पश्यते is not named. पश्यते is a middle form with the active sense, "sees"; the
+  passive would be दृश्यते, as in passage 12. The commentary in the Adyar print takes the marks as what varies, and
+  knowledge as one through them all.
 - **20:** विज्ञान is "understanding", as in passage 18.
 - **21:** नेत्र is both "eye" and the cord that turns a churning stick; after the churning of passage 20 it is taken
   as the cord. चरेद्वह्निम् is "should work the fire", the fire that churning brings.
@@ -171,6 +173,10 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
   printed pp. 127 and 128) and 22 (the place of the missing च now shown). Looked at again on the page images: the base
   for 14 and the witness for 22. Notes added or corrected: 8, 14, 16, and in the terms मोक्ष added and three words
   that do not stand in this text taken out. Caution leads added: 10, 18, 19, 22. No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  witness. English changed in 6 (one attains Brahman). Notes changed at 6 and 19. No Sanskrit letter and no status
+  changed.
 
 ## Not yet done
 

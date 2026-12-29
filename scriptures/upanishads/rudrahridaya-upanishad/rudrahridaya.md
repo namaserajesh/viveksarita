@@ -375,7 +375,7 @@ Check: base: the 1925 Adyar print, printed p. 153, page image read twice indepen
 धनुस्तारं शरो ह्यात्मा ब्रह्म तल्लक्ष्यमुच्यते ।  
 अप्रमत्तेन वेद्धव्यं शरवत्तन्मयो भवेत् ॥ ३८ ॥  
 
-EN (ours): The syllable that carries across is the bow, the self is the arrow, and Brahman is called the target. It is to be hit by one who does not waver; then, like the arrow in its target, one becomes one with it.
+EN (ours): The syllable that carries across is the bow, the self is the arrow, and Brahman is called the target. It is to be hit by one who does not waver; then, like the arrow (in its target), one becomes one with it.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 153, page image read twice independently on 2026-12-24 (leaf n168; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 479, page image read twice independently on 2026-12-24: agrees in words.

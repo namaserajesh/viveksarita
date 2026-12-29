@@ -190,9 +190,11 @@ words defend, and the stored text is Shankara's):
   away by argument (Roer p. 104, note). Ours: "is not reached by argument", with MM and Whitney.
 - **1.2.10:** the speaker is not named. MM (p. 9) and Whitney (p. 100) give it to Nachiketas; Roer (p. 104), after
   Shankara, gives it to Death, who won his lasting place through the fire. Ours names no speaker.
-- **1.2.13, प्रवृह्य धर्म्यम्:** Shankara (Roer p. 105) and MM (p. 10): drawing the self apart from its attributes;
-  Whitney (p. 100): flinging away what concerns duty. The last quarter, "I think Nachiketas an open dwelling", Shankara
-  reads as a house whose door is open to Brahman (Roer); Whitney emends it. Ours follows Shankara.
+- **1.2.13, प्रवृह्य धर्म्यम्:** Shankara's commentary on the page (printed p. 162) reads धर्म्यम् as "never departing
+  from dharma", said of the self, which is drawn apart from the body and the rest; Roer (p. 105) has the soul "endowed
+  with qualities" set apart from the body; MM (p. 10) separates all qualities from it; Whitney (p. 100): flinging away
+  what concerns duty. In the last quarter the commentary makes Brahman the dwelling, its door open toward Nachiketas,
+  and MM reads it so too; Roer makes Nachiketas the house; Whitney emends it. Ours follows the commentary on the page.
 - **1.2.20, धातुप्रसादात्:** the base, with Shankara, has one compound, "through the calm of the senses" (MM p. 11,
   note), and Shankara's commentary on the page reads धातूनां प्रसादात्; both witnesses, Roer's print of Shankara's text
   and Basu's of Madhva's, read धातुः प्रसादात्, "by the grace of the Creator" (see the recorded readings above), the sense
@@ -210,8 +212,9 @@ words defend, and the stored text is Shankara's):
 - **2.1.5 and 2.1.12, न ततो विजुगुप्सते:** MM (pp. 15, 16): fears no more; Whitney (p. 105): feels no abhorrence; Roer (pp.
   110 to 111), after Shankara: no longer tries to guard the self. Ours: "no longer shrinks from anything".
 - **2.1.6 and 2.1.7:** abrupt and obscure. MM (p. 15, note) supplies "knows" from 2.1.4; Whitney (p. 105) calls 2.1.6
-  nonsense without emendation; Roer (pp. 110 to 111) follows Shankara (Hiranyagarbha, and Aditi as the senses). Ours
-  stays with the words and supplies no verb.
+  nonsense without emendation; Roer (pp. 110 to 111) follows Shankara (Hiranyagarbha, and Aditi as the senses). In
+  2.1.6 the first-born (जातम्, तिष्ठन्तम्) is what is seen, and ours follows the commentary on the page (printed pp. 194 to
+  195): whoever sees him, dwelling with the beings, sees Brahman. In 2.1.7 ours stays with the words and supplies no verb.
 - **2.2.13, नित्यो नित्यानां:** the stored reading, "the eternal among the eternal", is a manuscript reading of Shankara's text,
   but which reading he wrote is not settled (see its Check line and the corrections log); Roer (p. 115) and MM (pp. 19 to 20) translate the witnesses' नित्योऽनित्यानां, "the eternal
   among things that pass". Whitney (p. 109) notes both and leans to the stored one for its match with "the conscious
@@ -269,7 +272,7 @@ words defend, and the stored text is Shankara's):
 | A rift with a parent: wanting their anger gone before anything else | **1.1.10** | शान्तसंकल्पः सुमना यथा स्याद्वीतमन्युर्गौतमो माभिमृत्यो | That Gautama, my father, may be calm in mind and kindly toward me, his anger gone, Death; that he may know me and greet me when you send me back: this I choose as the first of the three boons. (Nachiketas.) The boy whose father gave him away in anger asks first for his father's peace |
 | Whether anything of a person survives death | **1.1.20** | येयं प्रेते विचिकित्सा मनुष्ये अस्तीत्येके नायमस्तीति चैके | When a person has died, there is this doubt: some say that one still is, and some say not. Taught by you, I would know this; of my boons, this is the third. (Nachiketas asking for the third boon.) The Upanishad's answer is its teaching on the self, which is its own belief |
 | A question with no easy answer | **1.1.21** | देवैरत्रापि विचिकित्सितं पुरा न हि सुविज्ञेयमणुरेष धर्मः | Even the gods of old were in doubt about this; it is not easy to know, so subtle is this matter. Choose another boon, Nachiketas; do not hold me to this one; let it go. (Death answering.) Nachiketas refuses every other boon and keeps asking |
-| Tempted by comforts and shows that fade | **1.1.26** | श्वोभावा मर्त्यस्य यदन्तकैतत्सर्वेन्द्रियाणां जरयन्ति तेजः | These things last only until tomorrow, Ender, and they wear down the vigor of all a mortal's senses. Even a whole life is short. Keep your horses; keep your dancing and singing. (Nachiketas.) Quote the first half, on what pleasures cost |
+| Tempted by comforts and shows that fade | **1.1.26** | श्वोभावा मर्त्यस्य यदन्तकैतत्सर्वेन्द्रियाणां जरयन्ति तेजः | These things last only until tomorrow, Ender, and they wear down the vigor of all a mortal's senses. Even a whole life is short. Let the chariots be yours, and the dancing and singing too. (Nachiketas.) Quote the first half, on what pleasures cost |
 | The pull of money | **1.2.3** | नैतां सृङ्कां वित्तमयीमवाप्तो यस्यां मज्जन्ति बहवो मनुष्याः | But you, Nachiketas, have weighed the pleasures that are dear and look dear, and let them go. You did not take up this chain of wealth, in which many people sink. "Chain" renders an obscure word (see Meanings, 1.1.16 and 1.2.3) |
 | Sure of my own learning (a self-check; never at a person) | **1.2.5** | अविद्यायामन्तरे वर्तमानाः स्वयं धीराः पण्डितंमन्यमानाः | Living in the midst of ignorance, yet wise in their own eyes and sure of their learning, fools go round and round, stumbling, like the blind led by the blind. Aimed at anyone it calls them a fool |
 | Choosing the lasting over the passing | **1.2.10** | न ह्यध्रुवैः प्राप्यते हि ध्रुवं तत् | I know that what is called treasure does not last, for what is lasting is not reached by things that pass. So the Nachiketa fire was built by me, and with things that pass I have won what lasts. Quote the second quarter; the second half is about the fire rite, and its speaker is disputed (see Meanings) |
@@ -369,6 +372,12 @@ their copies there, so their blocks here are not proposed.
 - **Page map:** 1.1.23 lies wholly on PDF p. 165, as both readers noted.
 - **Conventions applied to the print** (listed under Edition and conventions): 241 anusvara and visarga marks supplied from
   the witnesses; ꣳ written ं; verse numbers written ॥ N ॥, eleven of them missing in the print.
+- **Outside review (2026-12-27, approved by Rajesh Namase the same day; GitHub issue #229):** five English lines changed to
+  follow the commentary on the page. 1.1.26 has the chariots (वाहाः, glossed रथादयः) for the horses; 1.2.13 draws the self
+  out of the body and makes Brahman the dwelling open to Nachiketas, with its Meanings entry; 1.2.18 says that nothing
+  else came from the self; 1.3.1 no longer gives सुकृतस्य twice; 2.1.6 makes the first-born the one who is seen, and no
+  longer the one who looks, with its Meanings entry. 1.1.17 has the US spelling "forever". No Sanskrit and no status
+  changed.
 
 ## Not yet done
 

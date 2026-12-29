@@ -117,7 +117,7 @@ Check: base: the 1921 Adyar print, printed p. 55, page image read twice independ
 सुखदुःखदशाधीरं साम्यान्न प्रोद्धरन्ति यम् ।  
 निश्वासा इव शैलेन्द्रं चित्तं तस्य मृतं विदुः ॥ १२ ॥  
 
-EN (ours): The one who is steady in the states of happiness and pain, whom (these) do not pull out of evenness, as breaths of wind (do not pull up) a king of mountains: that one's thought, (the wise) know, is dead.
+EN (ours): The one who is steady in the states of happiness and pain, whom (these) do not pull out of evenness, as breaths (of wind do not pull up) a king of mountains: that one's thought, (the wise) know, is dead.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 55, page image read twice independently on 2026-12-24 (leaf n88; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 433, page image read twice independently on 2026-12-24: agrees in words.
@@ -187,7 +187,7 @@ Check: base: the 1921 Adyar print, printed p. 56, page image read twice independ
 विदेहमुक्त एवासौ विद्यते निष्कलात्मकः ।  
 समग्राग्र्यगुणाधारमपि सत्त्वं प्रलीयते ॥ १९ ॥  
 
-EN (ours): This (perishing), whose self is without parts, is found only in one liberated without the body. Even sattva, the support of all the foremost qualities, dissolves (there).
+EN (ours): Such a one, whose self is without parts, is found liberated without the body indeed; (there) even sattva, the support of all the foremost qualities, dissolves.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 56, page image read twice independently on 2026-12-24 (leaf n89; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 433, page image read twice independently on 2026-12-24: agrees in words.
@@ -240,7 +240,7 @@ Check: base: the 1921 Adyar print, printed p. 57, page image read twice independ
 आकाशकोशतनवोऽतनवो महान्त-  
 स्तस्मिन् पदे गलितचित्तलवा भवन्ति ॥ २४ ॥  
 
-EN (ours): (There is a place) where pain has come to full peace, whose self is not dull, a single sleep, slow with bliss, with rajas and tamas gone. In that place the great ones, whose body is the sheath of space, who have no body, have (even) the traces of thought melted away.
+EN (ours): (There is a place) where pain has come to full peace, whose self is not dull, a single sleep, slow with bliss, with rajas and tamas gone. In that place the great ones, whose body is the sheath of space, (even) the traces of their thought melted away, come to be without a body.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 57, page image read twice independently on 2026-12-24 (leaf n90; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 433, page image read twice independently on 2026-12-24: agrees in words.
@@ -779,7 +779,7 @@ Check: base: the 1921 Adyar print, printed p. 65, page image read twice independ
 वासनासंपरित्यागे यदि यत्नं करोषि भोः ।  
 यावद्विलीनं न मनो न तावद्वासनाक्षयः ॥ ७८ ॥  
 
-EN (ours): If you make effort at the full giving up of latent impression, friend, (you reach that place also). As long as the mind is not dissolved, latent impression is not worn away.
+EN (ours): If you make effort at the full giving up of latent impression, friend, (you come to the place without latent impression). As long as the mind is not dissolved, latent impression is not worn away.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed pp. 65 and 67, page image read twice independently on 2026-12-24 (leaves n98 and n100; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 435, page image read twice independently on 2026-12-24: agrees in words.

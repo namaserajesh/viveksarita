@@ -7,7 +7,7 @@ The 186 passages of adhyaya 5 of the Maha Upanishad, from the 1921 Adyar print (
 अथापरं प्रवक्ष्यामि शृणु तात यथातथम् ।  
 अज्ञानभूः सप्तपदा ज्ञभूः सप्तपदैव हि ॥ १ ॥  
 
-EN (ours): Now I will set forth something further. Listen to it, dear son, just as it is. The ground of ignorance has seven steps, and the ground of the knower has seven steps too.
+EN (ours): Now I will set forth something further. Listen to it, dear son, just as it is. The ground of ignorance has seven steps, and the ground of knowledge has seven steps too.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 290, page image read twice independently on 2026-12-24 (leaf n323; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 380, page image read twice independently on 2026-12-24: differs in words: it adds ऋभुः before अथापरं; it reads यथायथम् for यथातथम्.
@@ -27,7 +27,7 @@ Check: base: the 1921 Adyar print, printed pp. 290 and 291, page image read twic
 शुद्धसन्मात्रसंवित्तेः स्वरूपान्न चलन्ति ये ।  
 रागद्वेषादयो भावास्तेषां नाज्ञत्वसंभवाः ॥ ३ ॥  
 
-EN (ours): For those who do not move from their own nature, the awareness of pure being alone, there are none of the states, passion, aversion and the rest, that are born of ignorance.
+EN (ours): In those who do not move from their own nature, the awareness of pure being alone, the states, passion, aversion and the rest, (if they arise,) are not born of ignorance.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 291, page image read twice independently on 2026-12-24 (leaf n324; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 380, page image read twice independently on 2026-12-24: differs in words, reading नाज्ञत्वसंभवः for नाज्ञत्वसंभवाः.
@@ -117,7 +117,7 @@ Check: base: the 1921 Adyar print, printed p. 292, page image read twice indepen
 नवप्रसूतस्य परादयं चाहमिदं मम ।  
 इति यः प्रत्ययः स्वच्छस्तज्जाग्रत् प्रागभावनात् ॥ १२ ॥  
 
-EN (ours): In one newly born from the highest, since it was not dwelt on before, waking is the clear notion: This is I, and this is mine.
+EN (ours): In one newly born, (in the state) after (the seed), since it was not dwelt on before, waking is the clear notion: This is I, and this is mine.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 292, page image read twice independently on 2026-12-24 (leaf n325; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 381, page image read twice independently on 2026-12-24: differs in words, reading स्वस्थस्तज्जाग्रत्प्रागभाबनात् for स्वच्छस्तज्जाग्रत् प्रागभावनात्.
@@ -147,7 +147,7 @@ Check: base: the 1921 Adyar print, printed p. 292, page image read twice indepen
 द्विचन्द्रशुक्तिकारूप्यमृगतृष्णाऽऽदिभेदतः ।  
 अभ्यासं प्राप्य जाग्रत् तत् स्वप्नो नानाविधो भवेत ॥ १५ ॥  
 
-EN (ours): That waking, when it has been repeated, becomes a dream of many kinds, divided into the double moon, the silver (seen) in mother-of-pearl, the mirage and so on.
+EN (ours): That waking, when it has been repeated, becomes a dream of many kinds, by distinctions such as the double moon, the silver (seen) in mother-of-pearl and the mirage.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 293, page image read twice independently on 2026-12-24 (leaf n326; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 381, page image read twice independently on 2026-12-24: differs in words, reading भवेत् for भवेत.
@@ -157,7 +157,7 @@ Check: base: the 1921 Adyar print, printed p. 293, page image read twice indepen
 अल्पकालं मया दृष्टमेतन्नोदेति यत्र हि ।  
 परामर्शः प्रबुद्धस्य स स्वप्न इति कथ्यते ॥ १६ ॥  
 
-EN (ours): That is called dream in which one who has woken reflects: I saw this for a short time, it does not arise (any more).
+EN (ours): That is called dream in which this reflection of one who is awake does not arise: I saw this for a short time.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 293, page image read twice independently on 2026-12-24 (leaf n326; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 381, page image read twice independently on 2026-12-24: agrees in words.
@@ -367,7 +367,7 @@ Check: base: the 1921 Adyar print, printed p. 297, page image read twice indepen
 जीवन्मुक्ता न मज्जन्ति सुखदुःखरसस्थिते ।  
 प्रकृतेनाथ कार्येण किंचित् कुर्वन्ति वा न वा ॥ ३७ ॥  
 
-EN (ours): Those liberated while living do not sink into what stands as the taste of happiness and pain. And with the work at hand, they do something or they do not.
+EN (ours): Those liberated while living do not sink in (the ocean of the round of birth and death), which stands as the taste of happiness and pain. And with the work at hand, they do something or they do not.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 297, page image read twice independently on 2026-12-24 (leaf n330; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 382, page image read twice independently on 2026-12-24: agrees in words.
@@ -1013,7 +1013,7 @@ Check: base: the 1921 Adyar print, printed p. 310, page image read twice indepen
 आकाशशतभागाच्छा ज्ञेषु निष्कलरूपिणी ।  
 सकलाऽमलसंसारस्वरूपैकात्मदर्शिनी ॥ १०१ ॥  
 
-EN (ours): Clear as the hundredth part of space, among those who know it has the form of what is without parts; with parts, it sees the one self that is the own nature of the stainless round of birth and death.
+EN (ours): Clear as the hundredth part of space, among those who know it has the form of what is without parts; with parts, it has the stainless round of birth and death for its own nature and shows the one self.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 310, page image read twice independently on 2026-12-24 (leaf n343; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 384, page image read twice independently on 2026-12-24: differs in words, reading आकाशशतभागाण्छा for आकाशशतभागाच्छा.
@@ -1052,7 +1052,7 @@ Check: base: the 1921 Adyar print, printed p. 311, page image read twice indepen
 अज्ञस्यार्धप्रबुद्धस्य सर्वं ब्रह्मेति यो वदेत् ।  
 महानरकजालेषु स तेन विनियोजितः ॥ १०५ ॥  
 
-EN (ours): Whoever says to one who does not know, who is half awakened: All is Brahman, that person has thereby been consigned to the nets of the great hell.
+EN (ours): If someone says to one who does not know, who is half awakened: All is Brahman, that (listener) has been consigned by that (teacher) to the nets of the great hell.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 311, page image read twice independently on 2026-12-24 (leaf n344; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 385, page image read twice independently on 2026-12-24: agrees in words.
@@ -1452,7 +1452,7 @@ Check: base: the 1921 Adyar print, printed pp. 317 and 318, page image read twic
 लीलयैव यदादत्ते दिक्कालकलितं वपुः ।  
 तदेव जीवपर्यायवासनावेशतः परम् ॥ १४५ ॥  
 
-EN (ours): when it takes on, merely in play, a body shaped by direction and time: that very (truth), then, through the entry of the latent impressions for which living being is another name,
+EN (ours): when it takes on, merely in play, a body shaped by direction and time: that very highest (truth), through the entry of the latent impressions for which living being is another name,
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 318, page image read twice independently on 2026-12-24 (leaf n351; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 386, page image read twice independently on 2026-12-24: agrees in words.
@@ -1602,7 +1602,7 @@ Check: base: the 1921 Adyar print, printed p. 321, page image read twice indepen
 अदृष्टपारपर्यन्ते प्रथमं किं भवेदिति ।  
 इति चिन्तितवान् ब्रह्मा सद्योजातामलात्मदृक् ॥ १६० ॥  
 
-EN (ours): whose far shore and limit are not seen, what should come first? So Brahma thought, and at once the stainless sight of the self was born in him.
+EN (ours): whose far shore and limit are not seen, what should come first? So thought Brahma, whose stainless sight of the self had been born at once.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 321, page image read twice independently on 2026-12-24 (leaf n354; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 387, page image read twice independently on 2026-12-24: agrees in words.

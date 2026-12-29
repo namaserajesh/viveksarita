@@ -19,16 +19,15 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Angiras teaches that the person is threefold (1.1). The first self is the body, a list of parts that is born and
-> dies (1.2). The inner self feels, remembers, hears, acts and understands (1.3). The highest self is imperishable,
-> without qualities or parts, beyond thought, and outside the round of birth and death (1.4). The verses then speak of
-> that one alone. Brahman itself appears as the universe and as every division in it (2.1 to 2.5). The self is ever
-> established and waits for no place, time or purity (2.6, 2.7), and nothing else can light up what lights up
-> everything (2.8 to 2.10). The one who knows it lives content, embodied yet bodiless, as an actor is a man in any
-> costume (2.10 to 2.22). When the limiting conditions dissolve, that person is Brahman, as water poured into water is
-> one (2.22 to 2.24), and does not return again (2.25). Bondage and liberation are fashioned by maya, like the snake
-> seen in a rope, and are not in the self (2.26 to 2.29). In the ultimate truth no one is bound and no one released
-> (2.31).
+> The person is threefold (1.1). The first self is the body, a list of parts that is born and dies (1.2). The inner
+> self feels, remembers, hears, acts and understands (1.3). The highest self is imperishable, without qualities or
+> parts, beyond thought, and outside the round of birth and death (1.4). The verses then speak of that one alone.
+> Brahman itself appears as the universe and as every division in it (2.1 to 2.5). The self is ever established and
+> waits for no place, time or purity (2.6, 2.7), and nothing else can light up what lights up everything (2.8 to
+> 2.10). The one who knows it lives content, embodied yet bodiless, as an actor is a man in any costume (2.10 to
+> 2.22). When the limiting conditions dissolve, that person is Brahman, as water poured into water is one (2.22 to
+> 2.24), and does not return again (2.25). Bondage and liberation are fashioned by maya, like the snake seen in a
+> rope, and are not in the self (2.26 to 2.29). In the ultimate truth no one is bound and no one released (2.31).
 
 ## Numbering
 
@@ -130,11 +129,11 @@ is knowing".
 
 Notes on single lines:
 
-- **1.1:** The verb of saying is supplied, since चेति closes a speech and अङ्गिराः stands with no verb of its own.
-  आत्मन् in this first sense is the body, as 1.2 shows.
-- **1.2:** त्वक् and चर्म both mean skin; the line tells them apart as outer and inner. अङ्गुष्ठ can be the thumb or
-  the big toe. श्रोत्र is "ears" here, in a list of body parts, and "hearing" elsewhere. "The self" here is the bodily
-  self, the first of the three in 1.1.
+- **1.1:** अङ्गिराः is the subject of अजायत, "was born", with the commentary, which explains the name as the highest
+  self (परमात्मा); "(the highest self)" is supplied from it. आत्मन् in this first sense is the body, as 1.2 shows.
+- **1.2:** त्वक् and चर्म both mean skin; the line tells them apart as outer and inner, in words we supply. अङ्गुष्ठ
+  can be the thumb or the big toe. श्रोत्र is "ears" here, in a list of body parts, and "hearing" elsewhere. "The
+  self" here is the bodily self, the first of the three in 1.1.
 - **1.3:** उदात्त and अनुदात्त are the high and low tones of recitation; ह्रस्व, दीर्घ and प्लुत are the three vowel
   lengths. प्रलयाविजृंभित is read as प्रलय with आविजृंभित, "swooning, yawning", close to the variant प्रलयवि-. The
   print's पुराणः goes with पुरुषः, "the ancient person"; the variant पुराणं would instead put the Purana at the head
@@ -143,8 +142,9 @@ Notes on single lines:
 - **1.4:** अक्षर is "the imperishable"; it also means "syllable", and so can point to Om. The compound ending -चिन्तक-
   is taken as the one who reflects, who reaches the self by these images of smallness; "(seed)" is supplied, since
   वटकणिका is only "banyan speck". For नोपलभ्यते, "it is not grasped", three manuscripts read सोपलभ्यते, "it is
-  grasped", which reverses the sense. For स्विद्यते, "sweat", variants give स्थीयते (from "stand") and छिद्यते, "is
-  cut"; for अनिर्वर्ण्यः two manuscripts have निर्वर्ण, "colorless". संसार is "the round of birth and death".
+  grasped", which reverses the sense; the commentary explains that reading, "it is reached". For स्विद्यते, "sweat",
+  variants give स्थीयते (from "stand") and छिद्यते, "is cut"; for अनिर्वर्ण्यः two manuscripts have निर्वर्ण,
+  "colorless". संसार is "the round of birth and death".
 - **2.1:** शिव is kept as "Shiva", the fixed term; as an adjective it means "kindly, blessed". अद्वय is "nondual"
   throughout.
 - **2.2:** जगत् is "the universe", to keep it apart from लोक, "world".
@@ -164,7 +164,7 @@ Notes on single lines:
   being". The sentence runs on to the first half of 2.14.
 - **2.13:** भुज् means both to eat and to enjoy or undergo; "the fruits" are the results of action. The sentence runs
   on to the first half of 2.14.
-- **2.14:** The second half runs on into 2.15.
+- **2.14:** The second half runs on into 2.15. क्वचित् is "at any time"; it can also be "anywhere".
 - **2.15:** The first half completes 2.14; the second, about an eclipse, runs on into 2.16. शुभ and अशुभ are also "the
   lucky and the unlucky".
 - **2.16:** The first half completes 2.15; the second runs on into 2.17.
@@ -199,8 +199,8 @@ Notes on single lines:
 
 Places marked as uncertain:
 
-- 1.1: अङ्गिराः has no verb; read as the speaker, with "(said)" supplied. It could also be read as "the threefold
-  person Angiras was born".
+- 1.1: अङ्गिराः is read with the commentary as the subject of "was born". It could also be the name of the speaker,
+  with a verb of saying supplied.
 - 1.3: loosely built. लिङ्ग is taken as closing the compound of marks; प्रलयाविजृंभित as प्रलय + आविजृंभित, "swooning,
   yawning" (अविजृंभित would be "not yawning"); पुराणः as an adjective of पुरुषः, though the variant पुराणं makes it
   the Purana; the list of books has no construction, and "(with)" is supplied.
@@ -233,6 +233,11 @@ Places marked as uncertain:
   1.4, 2.11, 2.12, 2.13, 2.19, 2.29. Caution leads added: 2.4, 2.8, 2.13, 2.20, 2.27, 2.30. Statuses changed: none;
   the counts stay 30 and 5. The terms list and the sentences on words shared with other stored texts were brought up
   to date. No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 1.1 (the highest self was born as the threefold person; the name is explained so in
+  the commentary), 1.2 and 1.4. Notes changed at 1.1, 1.2, 1.4 and 2.14, and the first sentence of the draft
+  introduction with 1.1. No Sanskrit letter and no status changed.
 
 ## Not yet done
 

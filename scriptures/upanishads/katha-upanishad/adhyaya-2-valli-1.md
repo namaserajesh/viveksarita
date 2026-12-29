@@ -68,7 +68,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 193 to
 गुहां प्रविश्य तिष्ठन्तं  
 यो भूतेभिर्व्यपश्यत । एतद्वै तत् ॥ ६ ॥  
 
-EN (ours): The first-born of austerity, born before the waters, who entered the cave and dwells there, and looked out through the beings: this, truly, is that.
+EN (ours): Whoever sees the first-born of austerity, born before the waters, who entered the cave and dwells there with the beings, (sees Brahman). This, truly, is that.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 194 (leaf n212), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in पूर्वं, गुहां, तिष्ठन्तं; visarga in यः. Witnesses: Roer's 1850 print, PDF p. 132, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 122, page image read once: agrees.

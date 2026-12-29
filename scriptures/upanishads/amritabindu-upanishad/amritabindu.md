@@ -57,7 +57,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice
 नैव चिन्त्यं न चाचिन्त्यमचिन्त्यं चिन्त्यमेव च ।  
 पक्षपातविनिर्मुक्तं ब्रह्म संपद्यते तदा ॥ ६ ॥  
 
-EN (ours): (It is) not within thought and not beyond thought; it is beyond thought and within thought too. Then Brahman, free of all taking sides, is attained.
+EN (ours): (It is) not within thought and not beyond thought; it is beyond thought and within thought too. Then one attains Brahman, free of all taking sides.
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 28, page image read once on 2026-12-23: differs in words, reading चाचिन्त्यं न चिन्त्यं for चाचिन्त्यमचिन्त्यं.

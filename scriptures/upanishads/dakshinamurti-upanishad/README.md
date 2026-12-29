@@ -239,6 +239,10 @@ Places marked as uncertain:
   commentary printed with the base text. English changed in 6, 14, 21, 27, 29, 32 and 33: the rare word in 29 is the
   churning peg, as the commentary explains. 11 became print-checked, the difference recorded there being one of
   sandhi, and a word was added to the Check line of 15.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 32: insight is the way in to beholding Shiva, and he is called Dakshinamukha for that.
+  No Sanskrit letter and no status changed.
 
 ## Not yet done
 

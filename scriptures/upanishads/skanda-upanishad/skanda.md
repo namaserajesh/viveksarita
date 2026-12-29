@@ -12,6 +12,8 @@ EN (ours): I am Achyuta, Mahadeva, by a trace of your compassion. I am a solid m
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 508, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** "I am" is said here of the one self, not of any one person: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 2
 
 न निजं निजवद्भात्यन्तःकरणजृम्भणात् ।  
@@ -22,6 +24,8 @@ EN (ours): What is not one's own appears as one's own, through the opening out o
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 508, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** "the destruction of the inner organ" (the mind and its powers): to someone who is suicidal or mentally ill it can be heard as a call to harm the mind or oneself. Readable, never guidance.
+
 ## 3
 
 संविन्मात्रस्थितश्चाहमजोऽस्मि किमतः परम् ।  
@@ -31,6 +35,8 @@ EN (ours): And I stand as awareness alone; I am the unborn. What is beyond this?
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 508, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** says that all that is apart from awareness is inert and "perishes like a dream": said to someone bereaved or seriously ill it makes light of the person or the life they are losing. "I am the unborn" is said of the one self, and to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
 
 ## 4
 
@@ -52,6 +58,8 @@ EN (ours): He himself is the light of lights; he himself is the highest Lord. He
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 508, page image read once on 2026-12-23: differs in words, reading परं ब्रह्म for परब्रह्म; तद्ब्रह्माहं for तद्ब्रह्याहं.
 
+**Do not use in groups:** "I am" is said here of the one self, not of any one person: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 6
 
 जीवः शिवः शिवो जीवः स जीवः केवलः शिवः ।  
@@ -71,6 +79,8 @@ EN (ours): In the same way, bound, it is the living being; when action is destro
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 509, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** pictures the living being as bound by a noose and then freed from it: to someone who is suicidal, or who has lost a person to hanging, the image wounds and can harm. Readable, never guidance.
 
 ## 8
 
@@ -103,6 +113,8 @@ EN (ours): As there is no gap, so there would be no differences between Shiva an
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 510, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** private counsel only: aimed at someone's body, illness or what was done to them, "the body is declared to be the house of a god" can shame them, and to someone who believes they are God the thought "I am he" can feed the delusion.
+
 ## 11
 
 अभेददर्शनं ज्ञानं ध्यानं निर्विषयं मनः ।  
@@ -112,6 +124,8 @@ EN (ours): Seeing no difference is knowledge; the mind without objects is medita
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 510, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** private counsel only: aimed at someone with obsessive thoughts about dirt, at a woman over her monthly cycle or at anyone over caste, "the dirt of the mind" and "cleanness" can wound, though both are inward here.
 
 ## 12
 
@@ -124,13 +138,15 @@ EN (ours): One should drink the deathless that is Brahman, and go for alms to ke
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 510, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** praises living alone and on alms, as a renouncer does: to someone lonely, withdrawn, poor or not eating enough it can sound like a reason to stay that way. Readable, never guidance.
+
 ## 13
 
 श्रीपरमधाम्ने स्वस्ति चिरायुष्योन्नम इति ।  
 विरिञ्चिनारायणशंकरात्मकं नृसिंह देवेश तव प्रसादतः ।  
 अचिन्त्यमव्यक्तमनन्तमव्ययं वेदात्मकं ब्रह्म निजं विजानते ॥ १३ ॥  
 
-EN (ours): To the glorious highest abode: well-being, long life, Om, homage. Nrisimha, lord of gods, by your grace (people) know as their own the Brahman whose self is Virinchi, Narayana and Shankara, beyond thought, unmanifest, endless, undecaying, whose self is the Veda.
+EN (ours): To the one of the glorious highest abode: well-being, long life, Om, homage. Nrisimha, lord of gods, by your grace (people) know as their own the Brahman whose nature is Virinchi, Narayana and Shankara, beyond thought, unmanifest, endless, undecaying, whose nature is the Veda.
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 511, page image read once on 2026-12-23: agrees in words.

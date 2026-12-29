@@ -83,7 +83,7 @@ line gives the print's own number ("its mantra 4").
 |---|---|---|
 | Base text | *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, with Madhva's commentary, Panini Office, Allahabad, 1911, archive.org `isakenakathapran00basu` (edition `basu-upanishads-1911`), printed pp. 22 to 44 (PDF pp. 38 to 60), page images at 300 dpi, one at 600 dpi | Public domain (published 1911); the Sanskrit is copied from the page images, never from an e-text |
 | Witness | *Works of Sri Sankaracharya* vol. 4, Vani Vilas Press, Srirangam, 1910, archive.org `wg1059`: the Kena with Shankara's word commentary (padabhashya), printed pp. 36 to 75 (PDF pp. 56 to 95), page images read once | Public domain; compared, nothing copied beyond what the base holds |
-| Meanings | Our own, one line per verse. The base print's English gloss was read where it bears on a word (2.1, 3.11, 4.3) | Ours |
+| Meanings | Our own, one line per verse. The base print's English gloss was read where it bears on a word (1.2, 2.1, 3.11, 4.3) | Ours |
 
 No e-text was copied or compared for this text.
 
@@ -109,8 +109,9 @@ tradition with the base reading kept does not lower a status. Every other differ
 No indexes yet. Two verses carry `Guide: yes`, approved by Rajesh Namase on 2026-12-22 for the answer to a doubter asking
 for proof of God: 1.7 (what the eye cannot see, by which one sees the eyes) and 2.3 (known by one who does not claim to
 know it). The second line of 1.7, "not this that people worship here", is never pointed at anyone's worship; quote the
-first line alone to a believer. Choosing further lines, with indexes and cautions, is a separate step (plan v2,
-sections 4 and 7.2).
+first line alone to a believer. The same second line closes 1.5, 1.6, 1.8 and 1.9, which carry a "Do not use in groups"
+line saying so (approved by Rajesh Namase, 2026-12-27). Choosing further lines, with indexes and cautions, is a separate
+step (plan v2, sections 4 and 7.2).
 
 ## Corrections log
 
@@ -134,6 +135,9 @@ sections 4 and 7.2).
   (1.2, 1.8) were read by both as no mark.
 - **Conventions applied to the print** (listed under Edition and conventions): ꣳ written ं; khanda numbers only; prose
   sections on one line; 2.1's runover joined; commas and one danda dropped; 1.1's opening ॐ left out.
+- **Outside review (2026-12-27, approved by Rajesh Namase the same day; GitHub issue #229):** the English of 1.2 says
+  what the wise let go of, "(of the senses as the self)", as both printed commentaries explain अतिमुच्य; "these" had read
+  as if they let go of Brahman. Cautions added on 1.5, 1.6, 1.8 and 1.9. No Sanskrit and no status changed.
 
 ## Not yet done
 

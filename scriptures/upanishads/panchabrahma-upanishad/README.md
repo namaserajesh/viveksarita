@@ -191,7 +191,8 @@ Notes on single lines:
 - **27:** कार्य is "effect", set against कारण "cause" in 37 to 39. वर्तमानं तम् is masculine beside the neuter
   स्मृतम्; the sense is not touched.
 - **28:** ब्रह्मामृतः is one word, "Brahman and deathless"; it can also be "deathless in Brahman".
-- **29:** इति is taken as "so", as taught in the verses before.
+- **29:** इति is taken as "so", as taught in the verses before. The optatives जानीयात् here and भवेत् in 28 are taken
+  as plain statements.
 - **30:** The five syllables are na, mah, shi, va, ya: namah shivaya, "homage to Shiva".
 - **31:** पञ्चात्मक is "having five as its self", in line with पञ्चब्रह्मात्मक. तत्त्व is "truth".
 - **32:** पञ्चात्मकता is the state described in 31.
@@ -236,6 +237,10 @@ Places marked as uncertain:
 - **2026-12-27, fresh review.** A reviewer who had not worked on the text read every passage, the statuses and the
   commentary printed with the base text. English changed in 1, 8, 33, 35 and 41. The commentary explains who speaks:
   Shakala asks and Paippalada answers.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 28 and 29 ("becomes" and "knows" for "would become" and "would know"). No Sanskrit
+  letter and no status changed.
 
 ## Not yet done
 

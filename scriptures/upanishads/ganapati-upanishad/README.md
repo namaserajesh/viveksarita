@@ -163,10 +163,10 @@ Notes on single lines:
   it also means "word". The four levels of speech are named in Akshamalika 15. प्रत्येति is "returns"; it can also
   mean "is known". मूलाधार, "the root support", is the center at the base of the spine. The three powers are usually
   counted as will, action and knowledge; the text does not name them.
-- **7:** The passage builds the seed syllable gam: g, a, the nasal dot, with Om (तार, "the taraka syllable") before
-  it. गणादीन् is plural in the print; the other print has the singular, "the beginning of gana", which is the letter
-  g. वर्ण is "letter". अनुस्वार is "the nasal sound", and the half moon is the curved sign under its dot. मनु is
-  "mantra".
+- **7:** The passage builds the seed syllable gam: g, a, the nasal dot, with Om (तार, "the taraka syllable", the one
+  that carries across) before it. गणादीन् is plural in the print; the other print has the singular, "the beginning of
+  gana", which is the letter g. वर्ण is "letter". अनुस्वार is "the nasal sound", and the half moon is the curved sign
+  under its dot. मनु is "mantra".
 - **8:** The words पूर्वरूप, संधि, संधान, "first form, join, what joins them", are those of Taittiriya 1.3. उत्तररूप
   is "the second form" there; here, after a middle and a last form, it is "the form that follows". संहिता is "the
   joined recitation", with the sounds run together ("the joining" in the Taittiriya).
@@ -213,6 +213,9 @@ Places marked as uncertain:
 - **2026-12-27, fresh review.** A reviewer who had not worked on the text read every passage, the statuses and the
   commentary printed with the base text. English changed in 9, 18 and 19, in wording only; the notes on 2, 9 and 18
   now give the commentary's readings.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. No English line changed; the note on तार now gives its sense. No Sanskrit letter and no status changed.
 
 ## Not yet done
 

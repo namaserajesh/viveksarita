@@ -27,7 +27,7 @@ Check: base: the 1921 Adyar print, printed p. 106, page image read twice indepen
 प्राणः प्रसूतिर्भुवनस्य योनिर्व्याप्तं त्वया एकपदेन विश्वम् ।  
 त्वं विश्वभूत्योनिपरासु गर्भे कुमार एको विशिखः सुधन्वा ॥ ३ ॥  
 
-EN (ours): (You are) breath, birth, the womb of the world; by you everything is pervaded with one step. You, who have become all, (are) in the highest wombs, in the embryo: the one youth, without a topknot, with a fine bow.
+EN (ours): (You are) breath, birth, the womb of the world; by you everything is pervaded with one step. You, who have become all, (are) in the highest wombs, in the embryo: the one youth, with an arrow (in hand), with a fine bow.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 106, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 426, page image read twice independently on 2026-12-23: differs in words, reading विश्वभूर्योनिपारः स्वगर्भे for विश्वभूत्योनिपरासु गर्भे.
@@ -47,7 +47,7 @@ Check: base: the 1921 Adyar print, printed p. 106, page image read twice indepen
 त्वं वज्रभृद्भूतपतिस्त्वमेव कामः प्रजानां निहितोऽसि सोमे ।  
 स्वाहा स्वधा यच्च वषट् करोति रुद्रः पशूनां गुहया निरुग्नः ॥ ५ ॥  
 
-EN (ours): You are the bearer of the thunderbolt, you alone are the lord of beings; (you are) the desire of creatures, you are set in Soma. (You are) Svaha, Svadha and what utters Vashat, Rudra of the cattle, broken down by the cave.
+EN (ours): You are the bearer of the thunderbolt, you alone are the lord of beings; (you are) the desire of creatures, you are set in Soma. (You are) Svaha, Svadha and what utters Vashat, Rudra of the cattle, unbroken in the cave.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 106, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 426, page image read twice independently on 2026-12-23: differs in words, reading निमग्नः for निरुग्नः.
@@ -77,7 +77,7 @@ Check: base: the 1921 Adyar print, printed p. 107, page image read twice indepen
 स एष देवोऽम्बरयानचक्रे अन्येऽभ्यतिष्ठेत तमो निरुन्ध्यः ।  
 हिरण्मयं यस्य विभाति सर्वं व्योमान्तरे रश्मिमिमं सुनाभिः ॥ ८ ॥  
 
-EN (ours): This is that god: on the wheel of the car that goes through the sky he would take his stand, (and) others, holding back the darkness. In the midst of the sky all that is his shines golden; (he holds) this ray, he of the fair navel.
+EN (ours): This is that god: he would take his stand on the wheel of the car that goes through the sky, (and) elsewhere, holding back the darkness. In the midst of the sky all that is his shines golden; (he holds) this ray, he of the fair navel.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 107, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 426, page image read twice independently on 2026-12-23: differs in words, reading देवोऽम्बरगश्च चक्रे for देवोऽम्बरयानचक्रे; अन्येऽभ्यधिष्ठेत for अन्येऽभ्यतिष्ठेत; रश्मिमिवांशुनाभिः for रश्मिमिमं सुनाभिः.
@@ -97,7 +97,7 @@ Check: base: the 1921 Adyar print, printed p. 107, page image read twice indepen
 सामैश्चिदन्तो विरजश्च बाहुं हिरण्मयं वेदविदां वरिष्ठम् ।  
 यमध्वरे ब्रह्मविदः स्तुवन्ति सामैर्यजुर्भिः क्रतुभिस्त्वमेव ॥ १० ॥  
 
-EN (ours): The one whose end is consciousness, (known) by the Samans, and free of dust, the golden arm, the best of the knowers of the Veda, whom the knowers of Brahman praise in the ceremony with Samans, with Yajus formulas, with rites: that one is you alone.
+EN (ours): The one whose end (cannot be known) even by the Samans, and who is free of dust, the golden arm, the best of the knowers of the Veda, whom the knowers of Brahman praise in the ceremony with Samans, with Yajus formulas, with rites: that one is you alone.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 107, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 426, page image read twice independently on 2026-12-23: agrees in words.

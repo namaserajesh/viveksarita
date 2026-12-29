@@ -8,7 +8,7 @@ The second khanda of the third Mundaka of the Mundaka Upanishad (तृतीय
 उपासते पुरुषं ये ह्यकामा-  
 स्ते शुक्रमेतदतिवर्तन्ति धीराः ॥ १ ॥  
 
-EN (ours): Such a one knows that highest abode of Brahman, in which all is set and shines bright. The wise who, free of desire, honor that person pass beyond this seed of birth.
+EN (ours): Such a one knows that highest abode of Brahman, in which all is set and shines bright. The wise who, free of desire, honor that person pass beyond this seed (of birth).
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 71, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n96), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n90), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 321: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 278: agrees.
@@ -52,7 +52,7 @@ Check: base: the 1910 Vani Vilas print, printed pp. 73 and 74, page image read t
 ते सर्वगं सर्वतः प्राप्य धीरा  
 युक्तात्मानः सर्वमेवाविशन्ति ॥ ५ ॥  
 
-EN (ours): Having reached it, the seers, filled with knowledge, their selves made whole, free of passion and at peace, having reached the all-pervading everywhere, wise and steadied in the self, enter into the all.
+EN (ours): Having reached it, the seers, satisfied with knowledge, their selves made whole, free of passion and at peace, having reached the all-pervading everywhere, wise and steadied in the self, enter into the all.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 74, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n99), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n93), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 324 and 325: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 282: agrees in the mantra; its gloss says that Madhva reads "api-yanti" for आविशन्ति, a recorded variant of his recension, the base kept.
@@ -74,7 +74,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 75, page image read twice ind
 कर्माणि विज्ञानमयश्च आत्मा  
 परेऽव्यये सर्व एकीभवन्ति ॥ ७ ॥  
 
-EN (ours): The fifteen parts go back to their sources and all the senses to their gods; deeds and the self made of knowledge all become one in the highest, unchanging.
+EN (ours): The fifteen parts go back to their sources, and all the gods (of the senses) to the gods they answer to; deeds and the self made of knowledge all become one in the highest, unchanging.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed pp. 76 and 77, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaves n101 and n102), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaves n95 and n96), read twice on 2026-12-14, is known to have lost dots. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 326 and 327: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 287: agrees.
@@ -85,7 +85,7 @@ Check: base: the 1910 Vani Vilas print, printed pp. 76 and 77, page image read t
 तथा विद्वान्नामरूपाद्विमुक्तः  
 परात्परं पुरुषमुपैति दिव्यम् ॥ ८ ॥  
 
-EN (ours): As flowing rivers come to rest in the sea, leaving name and form behind, so the knower, freed from name and form, goes to the divine person beyond the beyond.
+EN (ours): As flowing rivers come to rest in the sea, leaving name and form behind, so the knower, set free from name and form, reaches the divine person, higher than the high.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 78, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n103), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n97), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 327 and 328: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 290: reads विमुक्ताः for विमुक्तः (its gloss has विमुक्तः), and नामरूपेऽविहाय, which its gloss explains as अविहाय, "not leaving", for नामरूपे विहाय; otherwise agrees. The first read of Basu did not note the avagraha of नामरूपेऽविहाय; a third, enlarged look on 2026-12-24 shows it.
@@ -96,7 +96,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 78, page image read twice ind
 तरति शोकं तरति पाप्मानं  
 गुहाग्रन्थिभ्यो विमुक्तोऽमृतो भवति ॥ ९ ॥  
 
-EN (ours): Whoever knows that highest Brahman becomes Brahman itself. In that family no one is born who does not know Brahman. Such a one crosses grief, crosses sin and, freed from the knots of the heart, becomes deathless.
+EN (ours): Whoever knows that highest Brahman becomes Brahman itself. In that family no one is born who does not know Brahman. Such a one crosses grief, crosses sin and, freed from the knots in the cave (of the heart), becomes deathless.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 78, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n103), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n97), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Both readers saw a small dot over the second तरति and read it as a speck, not an anusvara. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 328: agrees; Basu's 1911 print (Madhva's text), PDF p. 291: prints तरति once, before शोकं only; otherwise agrees.
@@ -108,7 +108,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 78, page image read twice ind
 तेषामेवैतां ब्रह्मविद्यां वदेत  
 शिरोव्रतं विधिवद्यैस्तु चीर्णम् ॥ १० ॥  
 
-EN (ours): This is said in a verse: Teach this knowledge of Brahman only to those who keep the rites, who know the Veda and are grounded in Brahman, who themselves offer to the one seer, the fire, with faith, and who have kept the vow of the head as the rule requires.
+EN (ours): This is said in a verse: Teach this knowledge of Brahman only to those who keep the rites, who know the Veda and are grounded in Brahman, who themselves offer to the one seer (the fire) with faith, and who have kept the vow of the head as the rule requires.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 79, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n104), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n98), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 328 and 329: agrees in words, जुह्वते एकर्षिं without sandhi and श्रद्धयन्तस्तेषाम् joined, differing otherwise in spelling only; Basu's 1911 print (Madhva's text), PDF p. 293: agrees in the base's words, but prints तदेष श्लोकः, which its gloss calls Madhva's reading, as an alternative to the opening तदेतदृचाऽभ्युक्तं; its gloss also gives Madhva's reading of एकर्षिं as एकऋषीन्.

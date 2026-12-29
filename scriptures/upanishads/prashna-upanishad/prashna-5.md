@@ -45,7 +45,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 284, page image read twice in
 स सोमलोके विभूतिमनुभूय पुनराव-  
 र्तते ॥ ४ ॥  
 
-EN (ours): If someone reaches the mind with two measures, that person is led up by the Yajus verses to the sky, to the world of the moon. Having enjoyed greatness in the world of the moon, that person returns again.
+EN (ours): If someone (meditates) with two measures and becomes one with the mind, that person is led up by the Yajus formulas to the space between, to the world of the moon. Having enjoyed greatness in the world of the moon, that person returns again.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 285, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 284), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 303), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: संपद्यते for सम्पद्यते. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 227-228: reads उन्नीयते । स सोमलोकं स सोमलोके, with an extra स before सोमलोकं; otherwise agrees in words. Basu PDF 201: reads स सोमलोकं, with an extra स, and a double danda after it; otherwise agrees in words.
@@ -60,7 +60,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 285, page image read twice in
 ज्जीवघनात्परात्परं पुरिशयं पुरुषमीक्षते ।  
 तदेतौ श्लोकौ भवतः ॥ ५ ॥  
 
-EN (ours): But who meditates on the highest person with three measures, with this syllable Om, comes to rest in the light, the sun. As a snake is freed from its skin, so that person is freed from evil, and is led up by the Sama verses to the world of Brahma. That person sees the person who lies in the town (the body), higher than this high mass of life. On this there are these two verses:
+EN (ours): But who meditates on the highest person with three measures, with this syllable Om, becomes one with the light, the sun. As a snake comes free of its skin, so that person comes free of evil, and is led up by the Saman chants to the world of Brahma. That person sees the person who lies in the town (the body), higher than this high mass of life. On this there are these two verses:
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 285, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 284), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 303), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: संपन्नः for सम्पन्नः. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 229-231: reads त्रिमात्रेणैवोमित्येतेनैवाक्षरेण, with an extra एव; otherwise agrees in words. Basu PDF 201: reads एतत् for एतं and त्रिमात्रेणैव for त्रिमात्रेण, with a danda after ब्रह्मलोकं; otherwise agrees in words.
@@ -84,7 +84,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 287, page image read twice in
 तमोंकारेणैवायतनेनान्वेति विद्वा-  
 न्यत्तच्छान्तमजरममृतमभयं परं चेति ॥ ७ ॥  
 
-EN (ours): By the Rig verses one reaches this world, by the Yajus verses the sky, by the Sama verses what the poets know. By Om alone as the support, the one who knows reaches that which is peaceful, ageless, deathless, fearless and highest.
+EN (ours): By the Rig verses one reaches this world, by the Yajus formulas the space between, by the Saman chants what the wise know. By Om alone as the support, the one who knows reaches that which is peaceful, ageless, deathless, fearless and highest.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 288, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 287), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 306), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: ओंकारेण, with its anusvara, for ओकारेण. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no number here; numbered 5.7 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 232-233: reads अन्तरिक्षं स सामभिः, with an extra स; otherwise agrees in words, तमोङ्कारेण spelling. Basu PDF 203: reads ससामभिः, with an extra स; otherwise agrees in words, तमोङ्कारेण spelling.

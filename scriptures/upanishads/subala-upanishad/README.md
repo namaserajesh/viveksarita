@@ -12,7 +12,8 @@ in `docs/texts.json` with `released: false`.
 **Name.** Both prints head the text सुबालोपनिषत्, so the registry's Devanagari title is सुबालोपनिषत्. The 1925 print
 adds ॥ ३२ ॥, its number in that book, and closes the text इति सुबालोपनिषत्समाप्ता. The Adyar print has no closing line
 that names the text, only the closing line of the last khanda, इति षोडशः खण्डः; the closing line of the commentary
-counts it number 30. In 16.1 the text calls itself सौबालबीजब्रह्मोपनिषत्, "Subala's Upanishad of Brahman, the seed".
+counts it number 30. In 16.1 the text calls itself सौबालबीजब्रह्मोपनिषत्, the "Upanishad of Brahman, which has
+Subala's (question) as its seed".
 
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
@@ -150,7 +151,9 @@ in 10.1 ("in what are all settled?") is close to the last question of Prashna 4.
 Notes on single lines:
 
 - **1.1:** Neither speaker is named here. From 9.1 on the one who asks is Raikva (रैक्व); the teacher is never named
-  in the text. तत्, "that", in the question is given as "there then". असत् is "non being", as in Taittiriya 2.7.
+  in the text. The commentary names the two speakers here as the seer Subala and Brahma, and from 9.1 on as Raikva and
+  his teacher Ghora Angiras, who is in the line of teachers at 7.2. तत्, "that", in the question is given as "there
+  then". असत् is "non being", as in Taittiriya 2.7.
 - **1.2:** तमस् is the first darkness, out of which the world comes and into which it sinks again (2.4), and not only
   the quality of that name. भूतादि is "the source of the elements". From space to earth the order is that of
   Taittiriya 2.1.
@@ -160,9 +163,9 @@ Notes on single lines:
   name of Shiva and can also mean "whose ax cuts to pieces". For त्र्यक्षम्, "three-eyed", most of the print's other
   sources read त्र्यक्षरम्, "of three syllables".
 - **1.5:** "Him" is death, from 1.4. The second and third sentences have only "he" (सः): the one who enters is taken
-  as death, and the one who creates as Brahma, whose name is supplied. विराजः is taken as "Virajs", the seven whom the
-  sons created; it could also mean "of Viraj". Most of the print's other sources read न तस्य, "Brahma is not afraid of
-  him", the opposite sense.
+  as death, and the one who creates as Brahma, whose name is supplied. The commentary has the same subjects. विराजः is
+  taken as "Virajs", the seven whom the sons created; it could also mean "of Viraj". Most of the print's other sources
+  read न तस्य, "Brahma is not afraid of him", the opposite sense.
 - **1.6:** The first verse is from the Purusha hymn, Rigveda 10.90.12. "That person's" stands for अस्य, "his". राजन्य,
   "the ruler", is another word for the Kshatriya.
 - **2.1:** The body meant is that of the person of 1.3. The Nishadas (निषाद) are a people whom the old books place
@@ -183,26 +186,30 @@ Notes on single lines:
 - **3.2:** The words continue the description of the self in 3.1. अलोहितम् is "not red"; it can also mean "without
   blood". न तदश्नाति किंचन is taken as "it eats nothing", with the self as the one who does not eat, against the next
   clause, where it is not eaten.
-- **3.3:** अनाशक, "fasting", stands twice in the print, so that seven words are named and six are different; the line
-  keeps both. निर्वेदन is taken as "turning away from the world" (compare निर्वेद). "Self-restraint, giving,
-  compassion" is the triad of Brihadaranyaka 5.2.3, in the library's words. The breaths "go out" at death.
+- **3.3:** अनाशक, "not eating", stands twice in the print, so that seven words are named and six limbs are meant. The
+  commentary joins the first to तपस्, "discipline with fasting", and takes the second as keeping from the enjoyment of
+  objects, which makes six; "(from enjoyment)" is supplied from there. निर्वेदन is taken as "turning away from the
+  world" (compare निर्वेद). "Self-restraint, giving, compassion" is the triad of Brihadaranyaka 5.2.3, in the
+  library's words. The breaths "go out" at death.
 - **4.1:** कुमुद is a white water lily that opens at night. The "small lotus" is the one of Chandogya 8.1.1.
 - **4.2:** The Sanskrit has only "it" (सः); "the self" is supplied from 4.3. Vairambha (वैरम्भ) is the name of a sixth
   breath, found again in 9.6 and 15.1. सच्चासच्च सर्वं पश्यति carries the words of Prashna 4.5; सत् and असत् are
   "being" and "non being" elsewhere in this text.
-- **4.3:** शब्दानां च करोति, "and makes of sounds", has no object in the Sanskrit; "(use)" is supplied. The syllable
-  सं before कोशे is taken with the verb "sleeps" and adds nothing the English can show; other sources read यद्वितीये
-  or सद्वितीये. संप्रसाद is "the calm one", as in Chandogya 8.3.4. The number of the branch channels is that of
-  Prashna 3.6.
+- **4.3:** दश दश is "ten times ten", a hundred in the commentary; it could also be "ten each". शब्दानां च करोति, "and
+  makes of sounds", has no object in the Sanskrit; the commentary supplies दर्शनम्, "perception", and the line has
+  "(awareness)" for it. The syllable सं before कोशे is taken with the verb "sleeps" and adds nothing the English can
+  show; other sources read यद्वितीये or सद्वितीये. संप्रसाद is "the calm one", as in Chandogya 8.3.4. The number of
+  the branch channels is that of Prashna 3.6.
 - **4.4:** हिता, the name of the channels, can mean "kindly" or "placed". "Wants no desire and sees no dream" follows
   Mandukya 5. यज्ञा न यज्ञा वा, on the sacrifices, is unclear as it stands; the two "no" words are shared out in the
   line as well as they allow. वनम् usually means "forest" and is taken here as the old word for "water"; the print
-  suggests मग्नं, "sunk", in brackets after it, which would give "water sunk in water". सम्राट्, "sovereign", is taken
-  as the self; it could also be a form of address, "Sovereign!", as to a king.
-- **5.1:** The subject of the first sentence is not named; the self is meant, as the close shows. अध्यात्मम्, अधिभूतम्
-  and अधिदैवतम् are "with regard to the self", "beings" and "the gods". द्रष्टव्यम् is strictly "what is to be seen";
-  it and the matching words up to 5.14 follow the library's Prashna 4.8. This refrain is given in full here, in 5.2
-  and in 5.14; the print abbreviates it in between.
+  suggests मग्नं, "sunk", in brackets after it, which would give "water sunk in water". The commentary also has मग्नं.
+  सम्राट्, "sovereign", is taken as the self, as in the commentary; it could also be a form of address, "Sovereign!",
+  as to a king.
+- **5.1:** The subject of the first sentence is not named; "(The self)" is supplied, as in the commentary and as the
+  close shows. अध्यात्मम्, अधिभूतम् and अधिदैवतम् are "with regard to the self", "beings" and "the gods". द्रष्टव्यम्
+  is strictly "what is to be seen"; it and the matching words up to 5.14 follow the library's Prashna 4.8. This
+  refrain is given in full here, in 5.2 and in 5.14; the print abbreviates it in between.
 - **5.2:** The print has श्रोतव्यम्, "what is heard", first and then श्रोतयितव्ये, "what is made to be heard".
 - **5.3:** From the breath to the word "endless" the print abbreviates; the full refrain is in 5.1.
 - **5.4:** From the breath to the word "endless" the print abbreviates; the full refrain is in 5.1. Varuna is the god
@@ -230,19 +237,23 @@ Notes on single lines:
   elements", beside "made of food"; in Amritabindu 12 the same word is "the self of beings", and in the Maitrayani it
   is "the elemental self". लय is "sinking". सर्वनयनप्रशास्ता is taken as "the ruler who guides all". The closing
   refrain (एतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम्) carries the library's line of Skanda 15.
-- **6.1:** अमूलम्, "without root", is singular and अनाधाराः, "without support", plural; both are taken with the way
-  creatures are born.
+- **6.1:** अमूलम्, "without root", is singular and अनाधाराः, "without support", plural. The first is taken with what
+  was there in the beginning and the second with the creatures, as in the commentary, which adds that they have no
+  support other than the Lord; "(it was)" is supplied.
 - **6.2:** The pairs are those of khanda 5, with घ्राण, "smell", in place of the nose. धाता, विधाता, कर्ता and विकर्ता
   are "the ordainer", "the disposer", "the maker" and "the one who makes otherwise", that is, who changes what is
   made. The last words are those that close Adhyatma 1.1.
 - **6.3:** मन्त्राग्निराज्याहुति is printed as one run, without the ending one expects on its last member; it is taken
-  as "the mantra, the fire, the offering of ghee". संभव is "the arising".
+  with the commentary as four things, "the mantra, the fire, the ghee, the offering"; "the offering of ghee" is also
+  possible. संभव is "the arising".
 - **6.4:** निवास, शरण, सुहृद् and गति carry the words of Bhagavad Gita 9.18.
 - **6.5:** The names are run together in the print, and some can be divided in two ways (Jita or Ajita, Mogha or
   Amogha). They are divided here by the separate forms in khanda 9, where each channel is named in its turn. All are
-  feminine names: Asura is असुरा, not the word for a demon, and Surya is सूर्या. Khanda 9 has सौम्या for सोम्या.
+  feminine names: Asura is असुरा, not the word for a demon, and Surya is सूर्या. Khanda 9 has सौम्या for सोम्या. The
+  commentary explains Amogha, "never in vain", and Shishura where khanda 9 has Mogha and Shishu.
 - **6.6:** The four verbs have no subject in the Sanskrit; "it" is the one named at the end. कवि is "the poet", to
-  keep it apart from ऋषि, "seer". Maghavan, "the bountiful", is Indra. कल्प is "world-age".
+  keep it apart from ऋषि, "seer"; here, beside the moon, the commentary takes it as Shukra, the planet Venus, who has
+  that name. Maghavan, "the bountiful", is Indra. कल्प is "world-age".
 - **6.7:** Three stored lines stand together here and keep the library's English: the first half of Shvetashvatara
   3.15 (with its capital in Person), and Skanda 14 and 15. The refrain opens तदेतत्, "that is this".
 - **7.1:** Except for its opening, where नित्यो यस्य, "eternal, whose", stands for नित्यमस्य, this is Adhyatma 1.1,
@@ -250,20 +261,26 @@ Notes on single lines:
   who moves within the earth, whom the earth does not know"), broken here into short sentences. The cave (गुहा) is a
   hidden place; the text does not say which.
 - **7.2:** The same line of teachers closes the Adhyatma (2.71). The Sanskrit names no first giver, and "(He)" is
-  supplied; Narayana, just named in 7.1, may be meant. इत्येवम्, "such", opens the refrain here.
+  supplied; Narayana, just named in 7.1, may be meant; the commentary has the first Brahma (आदिब्रह्मा), takes
+  Apantaratama as Vishnu, and takes Rama as Parashurama. इत्येवम्, "such", opens the refrain here.
 - **8.1:** The print has आत्या, which is no word that fits; the line reads आत्मा, "self", as the print's own
-  commentary quotes it. A city of the gandharvas is a city seen in the clouds. अत्यन्तोपहित, "utterly limited", is
-  said of the body, hemmed in by limiting adjuncts. तेन लयेन, "by that sinking", points to no sinking named before it.
-  One source reads सर्वरूपम्, "of every form", for अरूपम्, "without form".
+  commentary quotes it. A city of the gandharvas is a city seen in the clouds. सर्वस्य, "of everyone", is taken with
+  the body, as in the commentary; it could also be "this self of all". अत्यन्तोपहित, "utterly beset", is said of the
+  body; the words in parentheses after it are from the commentary, and the word could also be "utterly limited".
+  निःसृतम्, "come out", is said of the self that stands clear of that body; "(it stays pure)" is supplied from the
+  commentary. तेन लयेन, "by that sinking", points to no sinking named before it; the commentary explains it as the
+  sinking of all that is other than the self. One source reads सर्वरूपम्, "of every form", for अरूपम्, "without form".
 - **9.1:** अस्तं गम् and अस्तमि, "go to rest", are the words for the setting of the sun; अप्येति is "enters". The
-  Sanskrit has एव, "itself" or "alone", twice in each member; the line carries it once. Where the thing entered is
-  "what is seen" and the like, the second mention is shortened to "that itself". Viraja (विराजा) is the first of the
-  channels named in 6.5, and each passage up to 9.14 has one of them. तुरीय is "the fourth", the state beyond waking,
-  dream and deep sleep.
+  members form a chain, as the commentary reads them: each clause यश्चक्षुरेवास्तमेति, "whoever goes to rest in
+  sight", opens the next step, and the last step enters the seedless, which answers the question. "(One)" is supplied
+  for the first verb, which has no subject. The Sanskrit has एव, "itself" or "alone", with every noun; the line
+  carries it once in each step and leaves it out before "what is seen" and the like. Viraja (विराजा) is the first of
+  the channels named in 6.5, and each passage up to 9.14 has one of them. तुरीय is "the fourth", the state beyond
+  waking, dream and deep sleep.
 - **9.2:** Sudarshana (सुदर्शना) is a channel. दिशम्, "the direction", is singular here. The members on bliss and the
   fourth, which 9.1 has, are not in this passage.
 - **9.3:** The print abbreviates the close after "that" (तद); it is given in full in 9.1 and 9.2. Jita (जिता) is a
-  channel.
+  channel. "(Whoever goes to rest in understanding enters)" is supplied from 9.2, here and up to 9.13.
 - **9.4:** The print abbreviates the close after "that" (तद); it is given in full in 9.1 and 9.2. Saumya (सौम्या) is a
   channel, printed सोम्या in 6.5.
 - **9.5:** The print abbreviates the close after "that" (तद); it is given in full in 9.1 and 9.2. Mogha (मोघा) is a
@@ -291,8 +308,9 @@ Notes on single lines:
   all"; khanda 15 tells what is burned.
 - **9.16:** The opening recalls Katha 1.2.23; मेधा is "a keen mind" here because बुद्धि, "intellect", stands beside
   it. The Sanskrit sets no stop between the denials and "by teaching, by praise, by rising up"; these three are taken
-  with what follows. व्युत्थान, "rising up", is taken as leaving worldly life, and the words in parentheses are
-  supplied. सांख्यैः, "by the Sankhyas", are the teachings that count out the principles.
+  with what follows, as in the commentary, which explains praise (प्रशंसा) as service of one's teacher. व्युत्थान,
+  "rising up", is taken as leaving worldly life, and the words in parentheses are supplied. सांख्यैः, "by the
+  Sankhyas", are the teachings that count out the principles.
 - **10.1:** Each question after the first is Raikva's too; the Sanskrit does not say so again. प्रपच्छ is a likely
   misprint for पप्रच्छ, "asked", as printed in 9.1. Rasatala (रसातल) is a world below the earth. Bhuh, bhuvah and
   suvah are earth, the space between and the sky; mahah, janah and tapah are the worlds above them, and सत्यलोक is
@@ -302,18 +320,23 @@ Notes on single lines:
   Skanda 15.
 - **11.1:** विज्ञानघन is "a solid mass of understanding", as in Skanda 1. The four channels are named for what they
   do: रमा, "delight" (a feminine word, not the Rama of 7.2), अरमा, "without delight", इच्छा, "wish", and अपुनर्भवा,
-  "no birth again". The words on good and bad deeds follow Prashna 3.7. काशः is taken as "a shining"; one source reads
-  आकाशः, "space". The print has अपुनर्भवाया and suggests अपुनर्भवया in brackets, the regular form for "by
-  Apunarbhava", which the line follows. "It" is the mass of understanding throughout. The closing refrain
-  (एतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम्) carries the library's line of Skanda 15.
+  "no birth again". The words on good and bad deeds follow Prashna 3.7. काशः is taken as आकाशः, "space", which one
+  source reads and the commentary explains; as printed it could be "a shining". The print has अपुनर्भवाया, which the
+  commentary explains as अपुनर्भवायाः, "of Apunarbhava", with its last sign dropped, and the line follows it; the
+  print suggests अपुनर्भवया, "by Apunarbhava", in brackets. "It" is the mass of understanding throughout. The closing
+  refrain (एतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम्) carries the library's line of Skanda 15.
 - **12.1:** The passage has no verb before "one should eat", and the words can be divided in more than one way;
-  "cooked again" is taken each time with the place named before it. महासंवर्तक is the fire that ends a world.
-  क्रव्याद्, "flesh-eating", is a name of the fire that burns the dead. For जाठरेण, "by (the fire) of the belly", most
-  of the print's other sources have a form that gives no clear sense, and for अपक्वम्, "uncooked", several read
-  पक्वम्, "cooked".
-- **13.1:** तिष्ठासेत्, "should wish to abide", is the same verb each time. निरवधिकारतया is taken as "by setting no
-  limits" (अवधि, "limit"); it could also be "by claiming no office" (अधिकार). निगमनः, "who sums up", is an unusual
-  form; other sources join it to Prajapati's name. The words of Prajapati seem to end at इति after "from any side".
+  "cooked again" is taken each time with the place named after it, as in the commentary, which counts four cookings,
+  the last by the fire of the belly. महासंवर्तक is the great dissolution that ends a world. क्लिन्नं पर्युषितम्,
+  "moist, kept overnight", describes the food that one should eat, as the words stand; the commentary understands a
+  "not" there and says that such food is never to be eaten. क्रव्याद्, "flesh-eating", is a name of the fire that
+  burns the dead. For जाठरेण, "by (the fire) of the belly", most of the print's other sources have a form that gives
+  no clear sense, and for अपक्वम्, "uncooked", several read पक्वम्, "cooked".
+- **13.1:** तिष्ठासेत्, "should wish to abide", is the same verb each time. निरवधिकारतया is taken as "by claiming no
+  office" (अधिकार), with the commentary, which explains it as being without the duties of class and stage of life; it
+  could also be "by setting no limits" (अवधि, "limit"). निगमनः is an unusual form, which the commentary explains as
+  one who knows the truth at the end of the Vedas (निगम); it could also be "who sums up"; other sources join it to
+  Prajapati's name. The words of Prajapati seem to end at इति after "from any side".
 - **13.2:** The Sanskrit adds एव to "all" each time, which only strengthens it. सत्त्व is "living things" here, not
   the quality of that name. The closing refrain (एतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम्) carries the
   library's line of Skanda 15.
@@ -322,11 +345,13 @@ Notes on single lines:
   Skanda 15.
 - **15.1:** The fourteen breaths are those of khanda 9, where the tenth is Kurmira (कूर्मिर) and not Kumara (कुमार).
   Krishna is the dark breath, not the god. महतीं च लोकम् joins a feminine "great" to a masculine "world"; it is taken
-  as "the great world". धर्माधर्म is "right and wrong", as in Katha 1.2.14. The closing refrain
-  (एतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम्) carries the library's line of Skanda 15.
-- **16.1:** सौबालबीजब्रह्मोपनिषद् is one long compound, and how its parts join is not certain. The restrictions are
-  close to Shvetashvatara 6.22, and the verse is Shvetashvatara 6.23 without its closing repetition, in the library's
-  words. The print has इत्यतेन्निर्वाण, a likely misprint for इत्येतन्निर्वाण; the refrain is given as elsewhere.
+  as "(this) great world", since the commentary has "this world" (इमं च लोकम्) here. धर्माधर्म is "right and wrong",
+  as in Katha 1.2.14. The closing refrain (एतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम्) carries the library's
+  line of Skanda 15.
+- **16.1:** सौबालबीजब्रह्मोपनिषद् is one long compound; the commentary takes it as the Upanishad of Brahman whose seed
+  is what belongs to Subala, and "(question)" is supplied from its opening words. The restrictions are close to
+  Shvetashvatara 6.22, and the verse is Shvetashvatara 6.23 without its closing repetition, in the library's words.
+  The print has इत्यतेन्निर्वाण, a likely misprint for इत्येतन्निर्वाण; the refrain is given as elsewhere.
 
 Places marked as uncertain:
 
@@ -336,30 +361,37 @@ Places marked as uncertain:
 - 1.4: खण्डपरशु is "with a broken ax" or "whose ax cuts to pieces"; the first is chosen.
 - 2.3: the opening clause (हिरण्यज्योतिर्यस्मिन्नयमात्माऽधिक्षियन्ति भुवनानि विश्वा) is loosely joined; यस्मिन् is
   taken with both the self and the realms, and "(It is)" is supplied.
-- 3.3: अनाशकेन stands twice, giving seven words for "six limbs"; both are kept as "by fasting". निर्वेदन is taken as
-  "turning away from the world".
-- 4.3: शब्दानां च करोति has no object ("(use)" supplied), and सं before कोशे cannot be construed with it; it is taken
-  with the verb and leaves no trace in the line.
+- 3.3: अनाशकेन stands twice, giving seven words for "six limbs"; the first is joined to "discipline" and the second
+  given as "abstaining (from enjoyment)", with the commentary; both could also be plain "fasting". निर्वेदन is taken
+  as "turning away from the world".
+- 4.3: शब्दानां च करोति has no object ("(awareness)" supplied from the commentary), and सं before कोशे cannot be
+  construed with it; it is taken with the verb and leaves no trace in the line.
 - 4.4: यज्ञा न यज्ञा वा cannot be construed cleanly. सलिल एवेदं सलिलं वनम्: सलिल is taken as the locative सलिले and
   वनम् as the old word for water, against the usual "forest". सम्राट् is taken as the self and not as a form of
   address.
-- 5.1: the subject of the first sentence (स्थानानि स्थानिभ्यो यच्छति) is not named; left as "It".
+- 5.1: the subject of the first sentence (स्थानानि स्थानिभ्यो यच्छति) is not named; "(The self)" is supplied, with the
+  commentary.
 - 5.15: सर्वनयनप्रशास्ता is taken as "the ruler who guides all", and अतः परम् as "beyond this", opening that sentence.
-- 6.3: मन्त्राग्निराज्याहुति has no case ending on its last member; read as a list of three.
+- 6.3: मन्त्राग्निराज्याहुति has no case ending on its last member; read as a list of four, with the commentary.
 - 6.5: the names are divided by the forms of khanda 9; शिशुरासुरा is read as Shishu and Asura.
 - 8.1: the printed आत्या cannot be construed; the line reads आत्मा, as the print's commentary quotes it. तेन लयेन
-  refers to nothing named before it.
-- 9.16: "by teaching, by praise, by rising up" is taken with what follows; taken with what goes before, it would be
-  denied too.
-- 11.1: काशः after मध्ये is taken as "a shining"; the variant is "space". The printed अपुनर्भवाया is read as the
-  instrumental that the print's bracket suggests, since the form as it stands cannot be construed with the sentence.
-- 12.1: the division of the clauses around पुनः पक्वम्, and what जाठरेण goes with, are uncertain; "cooked again" is
-  taken with the place before it, and जाठरेण with क्लिन्नम्.
-- 13.1: निरवधिकारतया and निगमनः are both unusual; taken as "by setting no limits" and "who sums up". What उपलभ्यते
-  governs is also open; it is taken with "the aloneness that has been spoken of".
-- 15.1: महतीं च लोकम् does not agree in gender; taken as "the great world".
-- 16.1: the parts of सौबालबीजब्रह्मोपनिषद् can be joined in more than one way; taken as "Subala's Upanishad of
-  Brahman, the seed".
+  refers to nothing named before it; "(of all else)" is supplied from the commentary. सर्वस्य is taken with the body
+  and not with the self.
+- 9.1 to 9.14: the members are read as a chain, with the commentary, each "whoever goes to rest in" clause opening the
+  next step. Taken by itself, a member would be "enters sight itself, whoever goes to rest in sight".
+- 9.16: "by teaching, by praise, by rising up" is taken with what follows, as in the commentary; taken with what goes
+  before, it would be denied too.
+- 11.1: काशः after मध्ये is taken as "space", with the commentary; as printed it could be "a shining". The printed
+  अपुनर्भवाया is read with the commentary as a genitive, "the sheath of Apunarbhava"; the print's bracket suggests the
+  instrumental.
+- 12.1: the division of the clauses around पुनः पक्वम् is uncertain; "cooked again" is taken with the place after it,
+  and जाठरेण with पक्वम्, as in the commentary. For क्लिन्नं पर्युषितम् the commentary understands a "not", which the
+  words do not have.
+- 13.1: निरवधिकारतया and निगमनः are both unusual; taken with the commentary as "by claiming no office" and "(knower)
+  of the Vedas". What उपलभ्यते governs is also open; it is taken with "the aloneness that has been spoken of".
+- 15.1: महतीं च लोकम् does not agree in gender; taken as "(this) great world", with the commentary.
+- 16.1: the parts of सौबालबीजब्रह्मोपनिषद् can be joined in more than one way; taken with the commentary as "Upanishad
+  of Brahman, which has Subala's (question) as its seed". "Subala's Upanishad of Brahman, the seed" is also possible.
 
 ## Corrections log
 
@@ -377,6 +409,13 @@ Places marked as uncertain:
   witness-checked, since a reading of the witness that had been listed under 4.3 stands in its first words; the counts
   are now 33 and 34. Check lines corrected: 1.6, 3.2, 4.3, 4.4, 5.2 (both prints give the refrain there in full) and
   6.3. The sentences on words shared with other stored texts were brought up to date. No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. The commentary had not been read for the meanings before. The sense changed in 3.3, 4.3, 6.1, 8.1, 9.1 to
+  9.14, 11.1, 12.1, 13.1 and 16.1. In 9.1 to 9.14 each clause goes with the next verb, so that the lines are a chain
+  from the sense to the seedless; before, each line said the same thing of itself. In 12.1 the commentary understands
+  a "not" before "moist, kept overnight"; the line keeps to the words and the note says so. English changed as well in
+  5.1, 6.3, 6.6, 9.16 and 15.1. No Sanskrit letter and no status changed.
 
 ## Not yet done
 
@@ -401,8 +440,8 @@ Places marked as uncertain:
   - **4.4:** Never quote "no mother, no father" to someone who has lost a parent or a child: it speaks of deep sleep,
     in which no one is known. Never quote "no thief, no killer of a Brahmin" to excuse a wrong: it speaks of deep
     sleep, in which nobody is anything.
-  - **6.1:** Never quote to someone who feels abandoned or without family: "without root, without support" describes
-    how the world begins, and no one's life.
+  - **6.1:** Never quote to someone who feels abandoned or without family: "without root" and "without support"
+    describe how the world begins, and no one's life.
   - **7.1:** Never quote the member on death to someone who is dying or newly bereaved, as if it explained their loss:
     it speaks of the self within all things.
   - **8.1:** Never quote to someone who is ill, disabled, or ashamed of their body or weight: it describes the body as

@@ -516,7 +516,7 @@
    "url": "scriptures/kaivalya-upanishad",
    "pigment": "kaivalya",
    "icon": null,
-   "unit": "verses",
+   "unit": "parts",
    "numbering": "Cited by passage number: 16 is the sixteenth of the 24 passages of the 1925 Nirnaya Sagar print. The Adyar print counts 26, so quote the Sanskrit with the number.",
    "blurb": "The whole Kaivalya Upanishad: Ashvalayana asks for the knowledge of Brahman and is taught meditation on the Lord in the heart, and the self as the witness without a second.",
    "aliases": [
@@ -526,7 +526,7 @@
     "kaivalya"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "nirnaya-sagar-108-upanishads-1925"
    ],
@@ -578,7 +578,7 @@
    "url": "scriptures/skanda-upanishad",
    "pigment": "skanda",
    "icon": null,
-   "unit": "verses",
+   "unit": "parts",
    "numbering": "Cited by verse number: 6 is the sixth of the 15 verses, as both prints number them. Quote the Sanskrit with the number.",
    "blurb": "The whole Skanda Upanishad: Shiva and Vishnu are each the heart of the other, the living being is Shiva, and the body is the house of a god.",
    "aliases": [
@@ -588,7 +588,7 @@
     "skanda"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "nirnaya-sagar-108-upanishads-1925"
    ],

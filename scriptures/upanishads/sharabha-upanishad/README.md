@@ -150,7 +150,7 @@ Notes on single lines:
 - **1:** ध्येय is "to be meditated on", here and in 9, 33 and 34. तत्त्व is "truth".
 - **2:** The opening words are those of Kaivalya 2 and carry their English. The Grandfather is Brahma.
 - **3:** The print has कृताति, a slip of type for कृतानि, which the other print has. अङ्गज, "born from the body", is a
-  word for a son. हरि is Vishnu.
+  word for a son. हरि is Vishnu. सुरेन्द्र, "the lord of the gods", is Indra again, as the commentary says.
 - **4:** The middle of the verse says what Shvetashvatara 6.18 says and carries its English where the words are the
   same. The whole verse is a string of objects without a verb and runs on into 5.
 - **5:** "(one should know)" is supplied, since the objects of 4 and 5 have no verb. संहृ is "draw in"; it can also be
@@ -183,8 +183,9 @@ Notes on single lines:
 - **17:** The three burnings (तापत्रय) are the troubles that come from oneself, from other beings and from the gods,
   as in Mudgala 4.2.
 - **18:** अङ्गीकरोत् is an odd form for अङ्ग्यकरोत्, "granted".
-- **19:** स्तुत्वा, "having praised", has Vishnu as its doer; the line turns it round for the sake of English. महेशान,
-  "the great Lord", is kept as a name. विभु is "all-pervading".
+- **19:** स्तुत्वा, "having praised", names no doer, and it cannot be Shiva, the subject of the main verb; the line
+  turns it round for that reason. The commentary has first Indra and the other gods praise him, and then Vishnu too.
+  महेशान, "the great Lord", is kept as a name. विभु is "all-pervading".
 - **20:** The verse of Taittiriya 2.4, with its English. इति marks it as quoted.
 - **21:** The same words, in a slightly different order, are Shvetashvatara 3.20, with the same English. The first
   half has the word order of Katha 1.2.20. "Heart" is supplied. अक्रतुम्, "free of desire", belongs to the self that
@@ -208,8 +209,8 @@ Notes on single lines:
   "being" in all three places. The first half has no verb.
 - **28:** The numbers count the syllables of the calls used at a Vedic offering, as the commentary explains: आश्रावय
   (four), अस्तु श्रौषट् (four), यज (two), ये यजामहे (five) and the vashat call (two), seventeen in all (Taittiriya
-  Samhita 1.6.11); and it quotes the saying that the sacrifice is Vishnu. हूयते is "an offering is made" or "he is
-  offered to".
+  Samhita 1.6.11); and it quotes the saying that the sacrifice is Vishnu, from which "(in him, the sacrifice)" is
+  supplied. हूयते is "an offering is made" or "he is offered to".
 - **29:** The verse of Bhagavad Gita 4.24, with its English, except that "his action" there is "action" here. ब्रह्मैव
   is "Brahman alone".
 - **30:** The line explains the name शरभ: शर, the living beings, and भ from भाति, "shines". शर ordinarily means a reed
@@ -243,6 +244,8 @@ Places marked as uncertain:
 - 23: कल्पितमानभूयः is hard; it is taken as "whose measure is imagined, again and again".
 - 25: "a part of me" in Brahma's mouth is strange; it is translated as it stands.
 - 26: the subject of "goes to destruction" is not named; "(the world)" is supplied from 25.
+- 30: तदङ्गेषु can be "in their limbs" or "in his limbs"; the first was chosen, since the name is explained by one who
+  shines in the sharas.
 - 32: the steps of the ladder on परात् पर are uncertain.
 - 37: ब्रह्मकर्मोक्तधीमते is an odd compound; the line gives its parts.
 - 38: यतो नैव as printed leaves a second negative hanging; the other print's यत्नेनैव is smoother.
@@ -260,6 +263,9 @@ Places marked as uncertain:
   commentary printed with the base text. English changed in 14, 21 and 26: in 21 "free of desire" belongs to the self
   that is seen, and in 26 it is the world that goes to destruction. 26 became witness-checked, since the witness adds
   a word there; and the hymn of 9 to 15 is the gods', as the introduction now says.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 3 ("lord", singular) and 28 (the offering is made in Vishnu, the sacrifice). Notes changed at 3, 19, 28 and 30. No Sanskrit letter and no status changed.
 
 ## Not yet done
 

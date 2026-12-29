@@ -15,7 +15,7 @@ The 8 passages of prashna 6 of the Prashna Upanishad, from the 1910 Vani Vilas p
 व्राज । तं त्वा पृच्छामि क्वासौ पुरुष  
 इति ॥ १ ॥  
 
-EN (ours): Then Sukesha Bharadvaja asked him: Sir, Hiranyanabha, a prince of Kosala, came to me and asked this question: Bharadvaja, do you know the person of sixteen parts? I said to the young man: I do not know it. If I knew it, why would I not tell you? Who speaks untruth dries up, root and all, so I must not speak untruth. He went away in silence, mounting his chariot. I ask you: where is that person?
+EN (ours): Then Sukesha Bharadvaja asked him: Sir, Hiranyanabha of Kosala, a king's son, came up to me and put this question: Bharadvaja, do you know the person of sixteen parts? I said to the young man: I do not know it. If I knew it, why would I not tell you? Who speaks untruth dries up, root and all, so I must not speak untruth. He went away in silence, mounting his chariot. I ask you: where is that person?
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 289, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 288), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 307), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: अब्रवं for अब्रुवं, which had been taken from the witnesses. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The comma after नावक्ष्यमिति is the print's. Witnesses, page images checked again on 2026-12-22: Roer PDF 233-235: reads अब्रुवं for अब्रवं, sets a danda after प्रश्नमपृच्छत, and prints तुष्णीं for तूष्णीं; otherwise agrees in words. Basu PDF 205: reads अब्रुवं for अब्रवं, adds the bracketed words तं मह्यं ब्रवीहीति after वेत्थ, sets a double danda after प्रश्नमपृच्छत, and prints इमंवेदिषं for इममवेदिषं, a likely misprint (its gloss has अवेदिषं); otherwise agrees in words.
@@ -98,7 +98,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 304, page image read twice in
 ऽस्माकमविद्यायाः परं पारं तारयसीति ।  
 नमः परमऋषिभ्यो नमः परमऋषिभ्यः ॥ ८ ॥  
 
-EN (ours): They honored him and said: You are our father, who carries us across to the far shore of our ignorance. Reverence to the highest seers, reverence to the highest seers.
+EN (ours): They honored him and said: You are our father, who carries us across to the far shore of our ignorance. Homage to the highest seers, homage to the highest seers.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 305, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 304), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 323), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print sets no number here; numbered 6.8 by its place. Witnesses, page images checked again on 2026-12-22: Roer PDF 261: reads तं for त्वं; otherwise agrees in words. Basu PDF 211: prints अविद्याया without visarga for अविद्यायाः (its gloss has अविद्यायाः); otherwise agrees in words.

@@ -104,10 +104,11 @@ Terms fixed for this text: शारीरयज्ञ is "the sacrifice in the 
 "Ahavaniya, the southern fire, Garhapatya"; एकऋषि is "Ekarshi"; कोष्ठाग्नि is "the belly fire"; प्रायश्चित्ति,
 सर्वप्रायश्चित्तीय is "atonement, the (fire) of all atonement"; बुद्धि is "intellect"; चित्त is "thought"; अहंकार is
 "the sense of I"; इन्द्रिय, कर्मेन्द्रिय is "senses, organs of action"; अहिंसा is "non-harming"; वेदि, अन्तर्वेदि is
-"altar, inner altar"; हविस् is "oblation"; आहुति is "offering"; प्रयाज, अनुयाज, पत्नीसंयाज is "fore-offerings,
-after-offerings, the wives' offerings"; इष्टि is "smaller sacrifice"; दक्षिणा is "the gift to the priests"; अवभृथ is
-"the closing bath"; स्वाहा, वषट् is "svaha, vashat". The library's shared choices hold for आत्मन् "self", ब्रह्म
-"Brahman", प्राण "breath", पुरुष "person". Words in parentheses are supplied.
+"altar, inner altar"; स्रुव is "ladle"; हविस् is "oblation"; आहुति is "offering"; प्रयाज, अनुयाज, पत्नीसंयाज is
+"fore-offerings, after-offerings, the wives' offerings"; इष्टि is "smaller sacrifice"; दक्षिणा is "the gift to the
+priests"; अवभृथ is "the closing bath"; स्वाहा, वषट् is "svaha, vashat". The library's shared choices hold for आत्मन्
+"self", ब्रह्म "Brahman", प्राण "breath", पुरुष "person". Words in parentheses are supplied. "The commentary" in the
+notes is that of Upanishad Brahmayogin, printed below the text in the base print.
 
 **Words shared with other stored texts.** The words भूर्भुवः सुवरों in 8 are also in Shukarahasya 20, 23, 25 and 27,
 and are written "bhuh, bhuvah, suvah, Om" in both texts. अग्निहोत्रं जुहोति in 17 is also in Chandogya 5.24.1 and
@@ -119,7 +120,8 @@ Notes on single lines:
 
 - **1:** अग्निहोत्र is the daily offering into the fire; सांख्य is the way of discriminating knowledge. शारीरयज्ञ is
   "the sacrifice in the body" throughout. Footnote variants read विमुक्ति, "release from the round of births", for
-  निवृत्ति, "coming to an end".
+  निवृत्ति, "coming to an end". यस्मिन्नेव is taken with पुरुषशारीरे, "in this very body of a person", as in the
+  commentary: the round of births ends without the outer Agnihotra, by a sacrifice made in the mind alone.
 - **2:** The three verses are passages 3 to 5 and the two are passages 6 and 7. A footnote variant has अनुमन्त्रयति
   for अभिमन्त्रयति, with nearly the same sense.
 - **3:** शतविचक्षणाः is "seeing in a hundred ways". अंहस् is "distress", the narrow place, and also guilt.
@@ -138,6 +140,7 @@ Notes on single lines:
   ब्रह्म is Brahman.
 - **9:** ब्रह्मणस्पति is the lord of the sacred word. ब्रह्म पूता is read as one compound, "purified by Brahman",
   because पूता is feminine and fits the earth. उच्छिष्ट is food left over from someone's eating, held to be impure.
+  सर्वम्, माम् and प्रतिग्रहम् are all objects of पुनन्तु, "let (the waters) purify".
 - **10:** उपस्तरण is what is spread beneath, said of the water sipped before the meal; its partner is अपिधान, "the
   covering", in passage 13. The compound अमृतोपस्तरणम् could also be "what is spread beneath the deathless", that is,
   beneath the food. A footnote variant has जुहोमि, "I offer", for होम्यम्, "to be offered". Several manuscripts lack
@@ -155,10 +158,14 @@ Notes on single lines:
 - **15:** विश्व is "all" and वैश्वानर "belonging to all people", a name of fire. विश्वरूपं is "that which has every
   form". विश्व is kept as a name in the first sentence and is "the all" in the last. "(go to)" is supplied; त्वाहुतयः
   is read as त्वा आहुतयः.
-- **16:** अङ्गुष्ठ is the thumb and also the big toe. महानवः is read as "great and new". अस्यान्ते is "at the end of
-  this", perhaps of the meal.
+- **16:** अङ्गुष्ठ is the thumb and also the big toe; the commentary has the tips of the two big toes, and quotes the
+  text in which Brahman enters the person by the feet. महानवः is read as "great and new"; the commentary has "new with
+  every breath". अस्यान्ते is "at the end of this", and "(meal)" is supplied from the commentary, which joins these
+  words to the sprinkling.
 - **17:** अनौ is kept as a sound because its sense is uncertain. "(With the word)" follows from इति. "(rite)" is
-  supplied for अस्य, "of this". सूनु is "son".
+  supplied for अस्य, "of this". सूनु is "son". परिवृताः, "surrounded", is feminine plural and describes the offerings.
+  The commentary explains अनौ as "the two marked by movement", makes a person the one who meditates and offers, and
+  takes "the son of all" of the breath, whom all feed like a son.
 - **18:** The print's नारमर्धयाः gives no sense; "(called)" is supplied from passage 19, which answers with names
   (नाम).
 - **19:** एकऋषि, Ekarshi, is "the one seer", the name of a ritual fire. चतुराकृति is "of fourfold shape", here
@@ -192,8 +199,8 @@ Places marked as uncertain:
   आहवनीय, दक्षिणाग्नि, गार्हपत्य) fits the reading of the 1925 print, एकऋषौ, "in the Ekarshi (fire)"; the base is
   kept.
 - 15: विश्वं त्वाहुतयः सर्वा has no verb; "(go to)" is supplied.
-- 16: महानवः may be महा and नव ("great and new") or conceal another reading; सोऽस्यान्ते अमृताय च has no verb and its
-  sense is uncertain.
+- 16: महानवः may be महा and नव ("great and new") or conceal another reading; सोऽस्यान्ते अमृताय च has no verb and is
+  joined to the sentence before it, as in the commentary.
 - 17: अनावित्येष: अनौ is unclear. It could be a locative of अनु or of a word for the living one; it is kept as a
   sound. एष बाह्यात्मा is taken as the subject of ध्यायेत; it could also be what is meditated on. सूनुर्भवतु ("let it
   be the son") and होमयति are translated as they stand.
@@ -221,6 +228,11 @@ Places marked as uncertain:
   corrected: 10 (the two ॐ of the quoted words), 21 (the word division of an unclear reading), 22 (a difference of
   sandhi taken out) and 23 (the witness page). The terms list and the sentences on words shared with other stored
   texts were brought up to date. No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. The sense changed in 1 (in this very body of a person) and 16 (the big toe, and at the end of the meal).
+  English changed as well in 9, 17, 21 and 22 ("ladle", as in the other texts). No Sanskrit letter and no status
+  changed.
 
 ## Not yet done
 

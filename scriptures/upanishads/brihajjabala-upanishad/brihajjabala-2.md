@@ -88,7 +88,7 @@ Check: base: the 1925 Adyar print, printed p. 92, page image read twice independ
 अग्नेरूर्ध्वं भवत्येषा यावत् सौम्यं परामृतम् ।  
 यावदग्न्यात्मकं सौम्यममृतं विसृजत्यधः ॥ ९ ॥  
 
-EN (ours): This (power) is above, from fire up to the highest nectar, that of soma; it sends down the nectar of soma as far as what has fire as its nature.
+EN (ours): This (power) is above fire, as far as the highest nectar, that of soma; it sends down the nectar of soma as far as what has fire as its nature.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 93, page image read twice independently on 2026-12-24 (leaf n110; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 177, page image read twice independently on 2026-12-24: agrees in words.

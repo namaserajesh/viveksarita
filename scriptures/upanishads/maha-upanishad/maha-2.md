@@ -87,7 +87,7 @@ Check: base: the 1921 Adyar print, printed p. 241, page image read twice indepen
 विज्ञानमानन्दं ब्रह्म रातेर्दातुः परायणम् ।  
 सर्वसंकल्पसंन्यासश्चेतसा यत्परिग्रहः ॥ ९ ॥  
 
-EN (ours): Brahman is understanding, bliss, the highest refuge of the giver of the gift. The renunciation of all intentions is the taking hold of it in thought.
+EN (ours): Brahman is understanding, bliss, the highest refuge of the gift (and) of the giver. The renunciation of all intentions, of whatever thought takes hold of, (is the way to reach it).
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 241, page image read twice independently on 2026-12-24 (leaf n274; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 370, page image read twice independently on 2026-12-24: agrees in words.

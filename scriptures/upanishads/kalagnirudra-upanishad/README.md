@@ -118,8 +118,8 @@ shared choices hold for आत्मन् "self", ब्रह्म "Brahman".
 **Words shared with other stored texts.** The text has much in common with the Jabali. In 3 the words from तिस्रो
 रेखाः प्रकुर्वीत to वेदवादिभिरुक्तं भवति also stand in Jabali 19, with the same English for the sentence on the vow of
 Shambhu ("declared in all the Vedas by those who speak the Veda"); the rest of 3 is longer here. 5 is the second
-sentence of Jabali 20 but for आमूर्ध्नोर् ("as far as the head"), which is not there; the English is otherwise the
-same. 6 to 8 are Jabali 21 but for two things: that text gives each line a world as well, and its deities are the god
+sentence of Jabali 20 but for आमूर्ध्नोर् ("up to the head"), which is not there; the English is otherwise the same. 6
+to 8 are Jabali 21 but for two things: that text gives each line a world as well, and its deities are the god
 Prajapati, the god Vishnu and Mahadeva, where they are Maheshvara, Sadashiva and Mahadeva here. The English is the
 same where the words are. 9 has nearly all the clauses of Jabali 22, in another order, with देवान् ज्ञातो ("known all
 the gods") for देवान् ध्यातो ("meditated on all the gods"); the clauses on enjoyments and on union with Shiva are only
@@ -146,10 +146,10 @@ Notes on single lines:
   1925 Nirnaya Sagar print lacks "space is ash" here and adds "the sky is ash" after earth; it also has "among all the
   gods" (देवेषु) for "in all the Vedas". The commentary takes "the three powers" as the mantras of Durga, Lakshmi and
   Sarasvati, or as the powers of action, knowledge and will, and uses all the mantras for the three lines together.
-- **5:** The prefix आ- is taken each time as "as far as", giving the limits of the lines; with an ablative it can also
-  mean "from". The dual मूर्ध्नोः, "of the two heads", is odd and is translated as "the head", perhaps its two sides.
-  भ्रुवोर्मध्यतः is "the middle of the brows". The commentary printed with the text takes it as from the eyes and
-  brows up to the forehead and head.
+- **5:** The prefix आ- with an ablative can mean "from" or "as far as". The line follows the commentary printed with
+  the text, which draws the lines from the eyes and brows up to the forehead and the head (चक्षुर्भ्रूयुगमारभ्य
+  ललाटमस्तकपर्यन्तं). The dual मूर्ध्नोः, "of the two heads", is odd and is translated as "the head", perhaps its two
+  sides. भ्रुवोर्मध्यतः is "the middle of the brows".
 - **6:** "Its" is of the tripundra. The sounds a, u and m of 6 to 8 are those of the syllable Om. स्वात्मन् is "one's
   own self", अन्तरात्मन् "the inner self" (7), परमात्मन् "the highest self" (8). The 1925 Nirnaya Sagar print adds a
   world to each line: the earth here, the space between in 7, the world of heaven in 8, as Jabali 21 also has. Rajas
@@ -165,7 +165,7 @@ Notes on single lines:
 Places marked as uncertain:
 
 - 5: आ- with ablative or locative-genitive forms may give the limit "as far as" or the start "from", and मूर्ध्नोः is
-  an odd dual; "as far as" was chosen throughout.
+  an odd dual; both senses are used here, with the commentary. "As far as" in all four places is also possible.
 
 ## Corrections log
 
@@ -179,6 +179,11 @@ Places marked as uncertain:
 - **2026-12-27, fresh review.** A reviewer who had not worked on the text read every passage, the statuses and the
   commentary printed with the base text. No line of English changed; notes 1, 3 and 5 now give the commentary's
   readings.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 5: the lines run from the eyes and the middle of the brows up to the forehead and the
+  head, as the commentary has it, where the line had "as far as" for all four. Two small corrections in 3. Changed
+  together with Jabali 20. No Sanskrit letter and no status changed.
 
 ## Not yet done
 

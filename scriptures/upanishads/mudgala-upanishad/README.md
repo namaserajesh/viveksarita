@@ -108,7 +108,8 @@ Terms fixed for this text: पुरुषसूक्त is "the Purusha Sukta"
 delusion, pride, envy, jealousy"; विज्ञानमय is "made of understanding"; जाति, वर्ण is "birth group, class";
 स्थावरजङ्गम is "the unmoving and the moving"; पाप, महापातक is "evil, great sin"; पितरः is "the fathers"; गुह्य, रहस्य
 is "secret". The library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman", प्राण "breath". Words in
-parentheses are supplied.
+parentheses are supplied. "The commentary" in the notes is that of Upanishad Brahmayogin, printed below the text in
+the base print.
 
 **Words shared with other stored texts.** The verse named in 1.1 by its first word, सहस्रशीर्षा, is stored at
 Shvetashvatara 3.14, and one beginning वेदाहम्, as in 1.8, at Shvetashvatara 3.8. परमे व्योम्नि in 2.4 has the English
@@ -138,10 +139,13 @@ Notes on single lines:
 - **2.3:** भव्यम्, set between past and future, is taken as "what is"; it can also mean "what is to be". आसीत् is
   "was", or "became". तस्मात् in the last sentence is taken as "than he"; it could also be "therefore".
 - **2.4:** हासीते is an irregular form, taken as "stayed"; another copy reads भासते, "shines". विश्वानि is "all", and
-  "(the worlds)" is supplied.
+  "(the worlds)" is supplied. The commentary explains आसन्, "were", as "came to be" (बभूवुः).
 - **2.5:** "(Brahma)" is supplied from ब्रह्मन्, "Brahma", by which he is addressed. The Sanskrit has a chain of
   "having meditated ... having offered", given here as commands. वज्र is "thunderbolt", the hardest of things.
-  सर्वप्राणिजीवान् is an accusative with no verb to govern it; "(for)" is supplied. जीव is "living being".
+  सर्वप्राणिजीवान् is an accusative with no verb to govern it; "(for)" is supplied. जीव is "living being". हीष्यते is
+  हि and इष्यते, "is indeed held to be"; the commentary explains it of the body's firmness, like a thunderbolt, and
+  its fitness for the work of creation. दृढग्रन्थि is a compound that gives no number, "with a firm knot" or "with
+  firm knots".
 - **2.6:** जीवात्मनोः is dual, "of the living being and the self"; योग is "union".
 - **3.1:** अजायमानः is literally "not being born".
 - **3.2:** "Joins" (युनक्ति) explains the name Yajus. The Yajus has no worshiper of its own; it is taken with the
@@ -206,6 +210,9 @@ Places marked as uncertain:
   2.2, 2.3, 2.5, 3.2, 4.1, 4.10, 4.11. Caution leads added: 2.5, 4.3, 4.7. Statuses changed: none; the counts stay 23
   and 7. The terms list and the sentences on words shared with other stored texts were brought up to date. No Sanskrit
   was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 3.3 ("comes to be of that form"). No Sanskrit letter and no status changed.
 
 ## Not yet done
 

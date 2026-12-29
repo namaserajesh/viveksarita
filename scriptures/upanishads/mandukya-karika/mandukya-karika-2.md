@@ -17,7 +17,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 122, reread 2026-12-22 from t
 अदीर्घत्वाच्च कालस्य गत्वा देहान्न पश्यति ।  
 प्रतिबुद्धश्च वै सर्वस्तस्मिन्देशे न विद्यते ॥ २ ॥  
 
-EN (ours): Because the time is too short, one does not go out of the body and see; and on waking, no one is present in that place.
+EN (ours): Because the time is too short, one does not go out of the body and see; and, on waking, no (dreamer) is found in that place.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 123, reread 2026-12-22 from the second scan of the same edition (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`); two passes by one reader agreed (see README). Witness: Roer's 1850 print, read once; the main variants are listed in the README.
@@ -37,7 +37,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 123, reread 2026-12-22 from t
 अन्तःस्थानात्तु भेदानां तस्माज्जागरिते स्मृतम् ।  
 यथा तत्र तथा स्वप्ने संवृतत्वेन भिद्यते ॥ ४ ॥  
 
-EN (ours): Because the differences are inside, unreality is remembered in waking too; as it is there, so in dream, and it is distinguished by being enclosed.
+EN (ours): Therefore (unreality) is remembered in waking too. As it is there, so it is in dream; but (dream) is set apart, because its different things are inside and enclosed.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 124, reread 2026-12-22 from the second scan of the same edition (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`); two passes by one reader agreed (see README). Witness: Roer's 1850 print, read once; the main variants are listed in the README.
@@ -137,7 +137,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 128, reread 2026-12-22 from t
 चित्तकाला हि येऽन्तस्तु द्वयकालाश्च ये बहिः ।  
 कल्पिता एव ते सर्वे विशेषो नान्यहेतुकः ॥ १४ ॥  
 
-EN (ours): Things within last as long as the mind, and things outside have a double duration; all of them are imagined, and the distinction has no other cause.
+EN (ours): Things within last as long as the mind, and things outside have two times (each measured by the other); all of them are imagined, and the distinction has no other cause.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 129, reread 2026-12-22 from the second scan of the same edition (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`); two passes by one reader agreed (see README). Witness: Roer's 1850 print, read once; the main variants are listed in the README.
@@ -157,7 +157,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 130, reread 2026-12-22 from t
 जीवं कल्पयते पूर्वं ततो भावान्पृथग्विधान् ।  
 बाह्यानाध्यात्मिकांश्चैव यथाविद्यस्तथास्मृतिः ॥ १६ ॥  
 
-EN (ours): The living being is imagined first, and then the various things, external and internal; as the knowledge is, so is the memory.
+EN (ours): He imagines the living being first, and then the various things, external and internal; as the knowledge is, so is the memory.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 130, reread 2026-12-22 from the second scan of the same edition (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`); two passes by one reader agreed (see README). Witness: Roer's 1850 print, read once; the main variants are listed in the README.
@@ -277,7 +277,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 133, reread 2026-12-22 from t
 सृष्टिरिति सृष्टिविदो लय इति च तद्विदः ।  
 स्थितिरिति स्थितिविदः सर्वे चेह तु सर्वदा ॥ २८ ॥  
 
-EN (ours): Knowers of creation call it creation, knowers of dissolution call it dissolution, and knowers of continuance call it continuance; all these views are always here.
+EN (ours): Knowers of creation call it creation, knowers of dissolution call it dissolution, and knowers of continuance call it continuance; all these (views) are always here.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 133, reread 2026-12-22 from the second scan of the same edition (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`); two passes by one reader agreed (see README). Witness: Roer's 1850 print, read once; the main variants are listed in the README.
@@ -297,7 +297,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 134, reread 2026-12-22 from t
 एतैरेषोऽपृथग्भावैः पृथगेवेति लक्षितः ।  
 एवं यो वेद तत्त्वेन कल्पयेत्सोऽविशङ्कितः ॥ ३० ॥  
 
-EN (ours): Though not separate from these things, it is marked out as though separate; one who knows this in truth may imagine without fear.
+EN (ours): Though not separate from these things, it is marked out as though separate; one who knows this in truth may imagine without hesitation.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 134, reread 2026-12-22 from the second scan of the same edition (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`); two passes by one reader agreed (see README). Witness: Roer's 1850 print, read once; the main variants are listed in the README.
@@ -327,7 +327,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 136, reread 2026-12-22 from t
 भावैरसद्भिरेवायमद्वयेन च कल्पितः ।  
 भावा अप्यद्वयेनैव तस्मादद्वयता शिवा ॥ ३३ ॥  
 
-EN (ours): This is imagined as unreal things and as the nondual, and things too are imagined through the nondual alone; therefore nonduality is good.
+EN (ours): This is imagined through unreal things and through the nondual, and things too are imagined through the nondual alone; therefore nonduality is good.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 138, reread 2026-12-22 from the second scan of the same edition (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`); two passes by one reader left भावैर सद्भिरेव, corrected the same day to one word, भावैरसद्भिरेव, from the page image (printed p. 138). Witness: Roer's 1850 print, read once; the main variants are listed in the README.
@@ -357,7 +357,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 140, reread 2026-12-22 from t
 तस्मादेवं विदित्वैनमद्वैते योजयेत्स्मृतिम् ।  
 अद्वैतं समनुप्राप्य जडवल्लोकमाचरेत् ॥ ३६ ॥  
 
-EN (ours): Knowing it in this way, fix the mind on nonduality; having attained nonduality, behave in the world like one insensible.
+EN (ours): Knowing it in this way, fix the mind on nonduality; having attained nonduality, behave in the world like one who is dull.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 141, reread 2026-12-22 from the second scan of the same edition (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`); two passes by one reader agreed (see README). Witness: Roer's 1850 print, read once; the main variants are listed in the README.

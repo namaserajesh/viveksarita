@@ -177,7 +177,7 @@ Check: base: the 1925 Adyar print, printed p. 67, page image read twice independ
 कैस्तिस्रो रेखाः प्रकुर्वीत । व्रतमेतच्छाम्भवं सर्वेषु वेदेषु वेदवादि-  
 भिरुक्तं भवति । तत् समाचरेन्मुमुक्षुर्न पुनर्भवाय ॥ १९ ॥  
 
-EN (ours): Again he said to him: One should gather the ash with the five Brahman mantras that begin with Sadyojata, speak over it this (mantra): Fire is ash, lift it out with (the mantra) Do not (harm) us in our child, mix it with water, and with (the mantra) The threefold life draw three lines on the head, the forehead, the chest and the shoulders, with the three threefold life (verses) and with the Tryambaka (mantras). This is the vow of Shambhu, declared in all the Vedas by those who speak the Veda. One who longs for liberation should practice it, so as not to be born again.
+EN (ours): Again he said to him: One should gather the ash with the five Brahman mantras that begin with Sadyojata, speak over it this (mantra): Fire is ash, lift it out with (the mantra) Do not (harm) us in our child, mix it with water, and with (the mantra) The threefold life, draw three lines on the head, the forehead, the chest and the shoulders, with the three threefold life (verses) and with the Tryambaka (mantras). This is the vow of Shambhu, declared in all the Vedas by those who speak the Veda. One who longs for liberation should practice it, so as not to be born again.
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 67, page image read twice independently on 2026-12-24 (leaf n84; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 547 and 548, page image read twice independently on 2026-12-24: differs in words, reading तिसृभिस्त्र्यायुषैस्त्रियम्बकैस्तिस्रो for तिसृभिस्त्र्यायुषैस्त्र्यम्बकैस्तिस्रो.
@@ -187,7 +187,7 @@ Check: base: the 1925 Adyar print, printed p. 67, page image read twice independ
 अथ सनत्कुमारः प्रमाणं पृच्छति त्रिपुण्ड्रधारणस्य । त्रिधा  
 रेखा आललाटादाचक्षुषोराभ्रुवोर्मध्यतश्च ॥ २० ॥  
 
-EN (ours): Then Sanatkumara asks the measure of the wearing of the tripundra. The line is threefold: as far as the forehead, as far as the eyes, and as far as the middle of the brows.
+EN (ours): Then Sanatkumara asks the measure of the wearing of the tripundra. The line is threefold: from the eyes and from the middle of the brows, up to the forehead.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 68, page image read twice independently on 2026-12-24 (leaf n85; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 547 and 548, page image read twice independently on 2026-12-24: agrees in words.

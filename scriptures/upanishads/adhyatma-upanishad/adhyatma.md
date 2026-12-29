@@ -169,7 +169,7 @@ Check: base: the 1921 Adyar print, printed p. 16, page image read twice independ
 यथाऽपकृष्टं शैवालं क्षणमात्रं न तिष्ठति ।  
 आवृणोति तथा माया प्राज्ञं वाऽपि पराङ्मुखम् ॥ १५ ॥  
 
-EN (ours): As waterweed drawn aside does not stay so even for a moment, so maya covers even a wise person who has turned away.
+EN (ours): As waterweed drawn aside does not stay so even for a moment, so maya covers even a wise person who has turned away (from abiding in Brahman).
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 16, page image read twice independently on 2026-12-23 (leaf n49; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 446, page image read twice independently on 2026-12-23: agrees in words.
@@ -519,7 +519,7 @@ Check: base: the 1921 Adyar print, printed p. 22, page image read twice independ
 अहं ब्रह्मेति विज्ञानात् कल्पकोटिशतार्जितम् ।  
 संचितं विलयं याति प्रबोधात् स्वप्नकर्मवत् ॥ ५० ॥  
 
-EN (ours): Through the knowledge, I am Brahman, stored karma, earned over hundreds of crores of world-ages, goes to dissolution, like deeds in a dream on waking.
+EN (ours): Through the knowledge, I am Brahman, stored karma, earned over a hundred crores of world-ages, goes to dissolution, like deeds in a dream on waking.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 22, page image read twice independently on 2026-12-23 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.

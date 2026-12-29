@@ -100,8 +100,10 @@ Notes on single lines:
 
 - **1:** कथम्, "how", is given as "how is there", since the answers say what each thing is and when it is so called.
   विज्ञान is "understanding", to keep it apart from ज्ञान "knowledge". "The fourth" (तुरीय) is explained in passage 4.
-- **2:** आत्मेश्वरजीवः sets self, Lord and living being side by side in one word; "as" is our reading of how they are
-  joined. अभिमन्यते and अभिमान are "claims" and "claim": taking what is other as oneself or one's own.
+- **2:** आत्मेश्वरजीवः sets self, Lord and living being side by side in one word; "(appearing as)" and "(as)" are
+  supplied from the commentary, in which the self becomes as it were the Lord and as it were the living being, and it
+  is the living being that makes the claim. अभिमन्यते and अभिमान are "claims" and "claim": taking what is other as
+  oneself or one's own.
 - **3:** अविद्या is "ignorance" and विद्या "knowledge".
 - **4:** The fourteen instruments (करण) are not listed in the text; they are usually counted as mind, intellect, ego
   and thought with the five senses and the five organs of action. "(deities)" and "(objects)" are supplied. भाव and
@@ -127,8 +129,9 @@ Notes on single lines:
   You are that.
 - **14:** केवल is "alone" and मात्र "only". सत्ता is "being".
 - **15:** प्रमाण and अप्रमाण are "valid and invalid knowledge". अधिका is "something over and above". निरूप्यमाणा
-  सतीतरलक्षणशून्या is read as निरूप्यमाणा सती + इतरलक्षणशून्या. The three times are past, present and future. सत् and
-  असत् are "existent" and "nonexistent" here, where they are said of a thing.
+  सतीतरलक्षणशून्या is read as निरूप्यमाणा सती + इतरलक्षणशून्या; "(than Brahman)" is supplied from the commentary
+  (ब्रह्मातिरिक्तलक्षणशून्या). The three times are past, present and future. सत् and असत् are "existent" and
+  "nonexistent" here, where they are said of a thing.
 - **16:** The ten senses are the five of knowing and the five of acting.
 - **17:** शुभ्र is "radiant", to keep it apart from शुद्ध, "pure", in passage 19. The Mundaka has the same words,
   अप्राणो ह्यमनाः शुभ्रो (2.1.2), where our line gives शुभ्र as "pure".
@@ -140,7 +143,8 @@ Notes on single lines:
 
 Places the translator marked as uncertain, all read again at the stage 5 review:
 
-- 2: आत्मेश्वरजीवः is an unusual compound; read as the self, the Lord as living being.
+- 2: आत्मेश्वरजीवः is an unusual compound; read with the commentary as the self appearing as the Lord and as the
+  living being.
 - 4: स्वयं भावरहितं: भाव may be "presence", "coming into being" or "state". Chosen: "itself without (such) presence",
   to match भावाभाव just before it.
 - 5: संसक्तं is neuter and does not agree with the self or the sheath; taken with the self. स्वकारणाज्ञाने may be "in
@@ -152,9 +156,9 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
   to the limiting condition.
 - 11: कूटस्थोपहितभेदानाम् may be "the differing conditioned forms of the unchanging one" (chosen) or "the unchanging
   one and the other conditioned kinds".
-- 15: सतीतरलक्षणशून्या may be सती + इतर, "empty of any other mark" when examined (chosen), or "empty of the marks of
-  the existent and of its opposite". स्वयमधिका is obscure; given as "itself something over and above". The last
-  sentence has loose syntax and is divided by sense.
+- 15: सतीतरलक्षणशून्या may be सती + इतर, "empty of any mark other (than Brahman)" when examined (chosen, with the
+  commentary), or "empty of the marks of the existent and of its opposite". स्वयमधिका is obscure; given as "itself
+  something over and above". The last sentence has loose syntax and is divided by sense.
 
 ## Corrections log
 
@@ -171,6 +175,10 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
   stand on p. 216; all had p. 215); 5 for its last reading and 12 for wording. Notes added or changed: 6, 17 and the
   uncertain list on 6, with the Numbering section, the term list, the Verification paragraph and the introduction's
   sentence on passages 6 to 11. Caution lead added: 20.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. English changed in 2 (the self appears as the Lord and as the living being), 15 and 18. Notes changed at
+  2 and 15. No Sanskrit letter and no status changed.
 
 ## Not yet done
 

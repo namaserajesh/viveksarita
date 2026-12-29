@@ -171,7 +171,7 @@ Notes on single lines:
   hear.
 - **1.1.6:** भव is "worldly existence", here and in 2.2.28, to keep it apart from संसार, "the round of birth and
   death".
-- **1.1.7:** The Sanskrit marks no change of speaker here or in 1.1.8, 1.1.10, 1.1.11 and 1.1.15; the names in
+- **1.1.7:** The Sanskrit marks no change of speaker here or in 1.1.8, 1.1.10, 1.1.11, 1.1.15 and 1.1.26; the names in
   parentheses are supplied from the sense.
 - **1.1.8:** अञ्जसा is "plainly"; it can also mean "at once".
 - **1.1.9:** Rama speaks as Vishnu. The Sanskrit has the oil in the seeds, as something held all through them.
@@ -200,7 +200,8 @@ Notes on single lines:
   supplied.
 - **1.1.24:** भ्रमरकीटवत् rests on the old belief that a grub shut up by a bee or wasp keeps its thought on it and
   turns into one. A footnote gives सम्यग्भेजे, "came", for सम्यग्भजेत्.
-- **1.1.26:** The Sanskrit does not say who asks the question; it can be Maruti's or Rama's own.
+- **1.1.26:** The Sanskrit does not say who asks the question. The commentary gives it to the hearer, Maruti, and the
+  answer to Rama; both names are supplied from there.
 - **1.1.27:** The ten are not named here; the first ten names of the list are those of 1.1.30. धामन् is "abode".
 - **1.1.28:** The thirty-two are not named; the first thirty-two names of the list end with 1.1.32. निवर्तय, "put an
   end", has no object; the lack of firmness is taken as what is to end. अञ्जना is Hanuman's mother.
@@ -226,8 +227,9 @@ Notes on single lines:
 - **1.1.38:** Eight names, 98 so far.
 - **1.1.39:** कलि is the Kali age, never the goddess Kali. ऋच is taken as the Bahvricha of 1.2.1. Ten names, which
   make 108.
-- **1.1.40:** The verse does not name either set of three. The three latent impressions may be those of 2.2.2: of the
-  world, of the scriptures and of the body. भावना is "dwelling on" throughout.
+- **1.1.40:** The verse does not name either set of three. The commentary begins the first with असंभावना, "disbelief",
+  and the second with the latent impression of the body, and the words in parentheses come from it. The second set is
+  then that of 2.2.2: of the world, of the scriptures and of the body. भावना is "dwelling on" throughout.
 - **1.1.41:** The bath (स्नात) is the one that closes a student's years with the teacher. The sentence runs on into
   1.1.42.
 - **1.1.42:** The first half needs 1.1.41.
@@ -264,8 +266,9 @@ Notes on single lines:
   सांख्ययोग is read here as two things in a list; in 1.1.16 it is "the yoga of Sankhya". A footnote gives मार्गे for
   मात्रे, that is ज्ञानमार्गेण, "by the path of knowledge".
 - **2.1.1:** This is the opening prose of the second adhyaya, numbered १-१ in the print, before its verses begin again
-  from १. तत्र, and तत् in तत्सिद्धिः and तल्लाभः, show no number in the Sanskrit and are given as "them" or "they",
-  since two liberations are asked about. प्रमाण is "authority". The Jyotishtoma is a soma sacrifice.
+  from १. तत्र, and तत् in तत्सिद्धिः, तल्लाभः and तत् पुरुषप्रयत्नसाध्यम्, show no number in the Sanskrit and are
+  given as "them" or "they", since two liberations are asked about. प्रमाण is "authority". The Jyotishtoma is a soma
+  sacrifice.
 - **2.2.1:** पौरुष is "human effort" and पुरुषप्रयत्न (2.1.1) "a person's effort". परमार्थ is "the highest good" here,
   as what effort aims at.
 - **2.2.2:** The three are लोकवासना, शास्त्रवासना and देहवासना. They match the three followings given up in Adhyatma
@@ -295,12 +298,13 @@ Notes on single lines:
   much the same sense. आशय is "bent of heart".
 - **2.2.20:** अर्थ, "something to gain", is the word used in Bhagavad Gita 3.18 for the same thought.
 - **2.2.21:** A half verse in the print, with its own number.
-- **2.2.22:** The last word, वासनामात्रकारणम्, is an adjective of the senses, "having latent impression alone as their
-  cause", and sits badly with the first half, which says that the senses move even without latent impression. The line
-  gives both as they stand.
+- **2.2.22:** The commentary settles how the halves go together: activity without latent impression does not bind, and
+  latent impression alone decides whether there is bondage. "(Of bondage)" is supplied from there. By grammar
+  वासनामात्रकारणम् could also describe the senses, "having latent impression alone as their cause".
 - **2.2.23:** नीराग is "without passion".
-- **2.2.24:** Every description is in the feminine and belongs to वासना. उत्पत्त्युपरमाम् is taken as "that in which
-  there is the arising and the ceasing".
+- **2.2.24:** Every description is in the feminine and belongs to वासना. उत्पत्त्युपरमाम् is taken with the commentary
+  (चित्तोत्पत्तिप्रयोजनाम्) as "ending in the arising", that is, having the arising of thought as its outcome; it
+  could also be "in which there is the arising and the ceasing".
 - **2.2.26:** प्राणस्पन्द is "the stirring of breath". चित्तबीज is "the seed of thought", since 2.2.27 makes thought
   the tree and these two its seeds; the compound could also be "the seed that is thought". A footnote gives वासनावशतः,
   "by the power of latent impression".
@@ -368,6 +372,8 @@ Notes on single lines:
 - **2.2.72:** The first half is that of Katha 1.3.15 and Paingala 3.12 and carries the English it has there; the
   second half is this text's own. गोत्र is "family line".
 - **2.2.73:** सकृद्विभात is "shining once for all", as in Mandukya Karika 3.36. The print joins ॐ directly to विमुक्त.
+  सकलं विमुक्तः is taken with the commentary as one thought, "liberated from everything", with "(else)", all that is
+  other than the self, supplied from there; by the letters alone it could also be "the whole, liberated".
 - **2.2.74:** "Dwell here on this" stands at the end of the Sanskrit verse, here and in 2.2.75. भूमन् is "the vast",
   as in Chandogya 7.23. विषय is an object that is seen or known.
 - **2.2.75:** अमर is "undying" and अमृत "deathless". न कारणं कार्यमतीत्य is divided after कारणम्; it could also be
@@ -388,8 +394,8 @@ Places marked as uncertain:
   compound कर्मसांख्ययोगोपासनादिभिः is read as a list, "Sankhya, yoga".
 - 1.1.19: ब्रह्मनाल is taken as a place name in Kashi; the text does not explain it.
 - 1.1.23: भावः is a nominative that does not agree with द्विजः; "(whose)" supplied.
-- 1.1.26: the speaker of the question is not marked and none is supplied. The speakers in 1.1.7, 1.1.8, 1.1.10, 1.1.11
-  and 1.1.15 are supplied in parentheses.
+- 1.1.26: the speaker of the question is not marked; Maruti is supplied from the commentary, and Rama for the answer.
+  The speakers in 1.1.7, 1.1.8, 1.1.10, 1.1.11 and 1.1.15 are supplied in parentheses too.
 - 1.1.28: निवर्तय has no object; taken as putting an end to the lack of firmness. It could also be "turn (yourself)
   back", from the world.
 - 1.1.31: the second हंस is taken as the Paramahamsa, and बिन्दु and नाद as the Amritabindu and Amritanada, from 1.2.2
@@ -410,16 +416,17 @@ Places marked as uncertain:
   is already counted as कठवल्ली.
 - 1.2.4: रुद्राक्षजाबालदर्शन is divided as Rudrakshajabala and Darshana; Rudraksha and Jabaladarshana is equally
   possible.
-- 1.1.40: भावनात्रय and वासनात्रय are not explained in the text.
+- 1.1.40: भावनात्रय and वासनात्रय are not explained in the text; the first member of each is supplied from the
+  commentary.
 - 2.2.9: भृशम् can go with the doubt or with the practice (chosen).
 - 2.2.12: संकीर्णता does not construe with मन्त्राः; the sense "mixed up" follows the word's root and the print's
   bracket.
 - 2.2.19: आत्तसर्वेहः is taken as "with all striving taken away"; the letters can also be divided हृदये नात्त-, "has
   not taken up", with much the same sense.
-- 2.2.22: the two halves pull apart: the senses act even without latent impression, yet latent impression alone is
-  their cause. Translated as it stands.
-- 2.2.24: the compounds अनुरूपाम् and उत्पत्त्युपरमाम् are read as descriptions of वासना; the exact relation to
-  चित्तस्य is open.
+- 2.2.22: what वासनामात्रकारणम् is the cause of is not said; taken with the commentary as the cause of bondage, since
+  the first half says that the senses act even without latent impression.
+- 2.2.24: the compounds अनुरूपाम् and उत्पत्त्युपरमाम् are read as descriptions of वासना, the second with the
+  commentary as "ending in the arising" of thought; "the arising and the ceasing" is also possible.
 - 2.2.30: अज्ञाततत्पदः is "not knowing that place"; "not knowing the word That" is possible.
 - 2.2.43: एकाम् is taken with युक्तिम्; its place beside उपविश्य is odd.
 - 2.2.46: चेतसः can go with दीपम् (chosen) or with the restraining.
@@ -451,11 +458,19 @@ Places marked as uncertain:
   passages and widened for 1.2.6. Statuses changed: none; the counts stay 97 and 40. Six Check lines now quote only
   the words that differ (1.2.1, 1.2.3, 1.2.5, 2.2.3, 2.2.15, 2.2.49). No Sanskrit letter was changed; a double space
   in 2.2.11 was closed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. The commentary had not been read for the meanings before. The sense changed in 2.1.1, 2.2.22 (latent
+  impression alone is the cause of bondage), 2.2.24 and 2.2.73. English changed as well in 1.1.26 and 1.1.40, where
+  the speakers and the sets of three are named from the commentary. Four caution leads were added (1.1.14, 2.2.3,
+  2.2.36, 2.2.53). No Sanskrit letter and no status changed.
 
 ## Not yet done
 
 - **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
   for whoever writes that list:
+  - **1.1.14 and 1.1.15:** Never quote to someone who is dying, bereaved or gravely ill as a promise that reading one
+    verse is enough.
   - **1.1.18:** Never quote as leave to do harm, or to someone who has been hurt by another person's bad conduct: it
     speaks of the reach of worship and excuses no act.
   - **1.1.19:** Never quote to someone who is dying, seriously ill, bereaved or thinking of ending their life, or to a
@@ -497,6 +512,8 @@ Places marked as uncertain:
     decided it.
   - **2.2.1:** Never quote against someone of another faith or of none, or to say that a misfortune came from ignoring
     scripture.
+  - **2.2.3 to 2.2.9:** Never quote to someone with intrusive thoughts, obsessive fears or mental illness: a bad
+    latent impression is never a verdict on a person.
   - **2.2.10:** Never quote to someone thinking of ending their life, or living with dementia, brain injury or mental
     illness, or to their family: the perishing of the mind is a stillness reached by practice, never the loss of the
     mind.
@@ -521,6 +538,8 @@ Places marked as uncertain:
     family of someone with dementia: it speaks of a mind gone to peace in one who knows, never of death as release.
   - **2.2.35:** Never quote to someone who is dying, bereaved or thinking of ending their life, or to the family of
     someone with dementia: it speaks of a stillness of mind in one who knows, never of death as release.
+  - **2.2.36 and 2.2.37:** Never quote to someone thinking of ending their life, or living with mental illness, or to
+    their family: it is never to say that their own mind is to blame.
   - **2.2.38:** Never quote to someone thinking of ending their life, or living with depression or mental illness: the
     perishing of the mind is a stillness reached by practice, never an ending of oneself.
   - **2.2.39:** Never quote to someone thinking of ending their life, or living with dementia or mental illness, or to
@@ -533,6 +552,8 @@ Places marked as uncertain:
     anxiety condition, or who is pregnant: breath practice is learned from a teacher in person.
   - **2.2.51 and 2.2.52:** Never quote as an instruction to hold the breath, and never to someone with a heart, lung
     or anxiety condition, or who is pregnant: breath practice is learned from a teacher in person.
+  - **2.2.53 and 2.2.54:** Never quote as a test of how far someone has come, or to support a teacher's claim to have
+    attained samadhi.
   - **2.2.55:** Never quote to someone who feels empty, numb or cut off from themselves, or to the family of someone
     in a coma: the emptiness is a state of meditation in which consciousness remains.
   - **2.2.58:** Never quote to someone with intrusive thoughts, obsessive fears or an illness: it is never to say that

@@ -150,7 +150,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 161 (le
 स मोदते मोदनीयं हि लब्ध्वा  
 विवृतं सद्म नचिकेतसं मन्ये ॥ १३ ॥  
 
-EN (ours): A mortal who has heard this and taken it fully in, has drawn the subtle one apart from all its attributes and reached it, rejoices, having found what is worth rejoicing in. Nachiketas, I think, is a dwelling whose door stands open to it.
+EN (ours): A mortal who has heard this and taken it fully in, has drawn this subtle one, true to what is right, out (of the body) and reached it, rejoices, having found what is worth rejoicing in. For Nachiketas, I think, the dwelling (Brahman) stands open.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 162 (leaf n180), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in नचिकेतसं. Witnesses: Roer's 1850 print, PDF p. 105, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 100, page image read once: agrees in words, differing in spelling only.
@@ -211,7 +211,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 164 to
 अजो नित्यः शाश्वतोऽयं पुराणो  
 न हन्यते हन्यमाने शरीरे ॥ १८ ॥  
 
-EN (ours): The knower is not born and does not die; it came from nowhere and became nothing else. Unborn, eternal, everlasting, ancient, it is not killed when the body is killed.
+EN (ours): The knower is not born and does not die; it came from nowhere, and nothing else came from it. Unborn, eternal, everlasting, ancient, it is not killed when the body is killed.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 165 (leaf n183), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in न्नायं. Witnesses: Roer's 1850 print, PDF p. 108, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 103, page image read once: agrees.

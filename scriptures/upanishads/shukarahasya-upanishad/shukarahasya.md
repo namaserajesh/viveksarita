@@ -101,7 +101,7 @@ Check: base: the 1921 Adyar print, printed p. 431, page image read twice indepen
 कृतकृत्यः शुकस्तत्र समागम्य सुभक्तिमान् ।  
 तस्मात् स प्रणवं लब्ध्वा पुनरेत्याब्रवीच्छिवम् ॥ १० ॥  
 
-EN (ours): Shuka, his purpose fulfilled, full of true devotion, came there. He received the pranava from him, came back again and said to Shiva:
+EN (ours): Shuka, who had done what was to be done, full of true devotion, came there. He received the pranava from him, came back again and said to Shiva:
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 431, page image read twice independently on 2026-12-23 (leaf n462; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 219, page image read twice independently on 2026-12-23: differs in words, reading समागत्य for समागम्य; पुनरित्यब्रवीच्छिवम् for पुनरेत्याब्रवीच्छिवम्.
@@ -225,7 +225,7 @@ Check: base: the 1921 Adyar print, printed p. 433, page image read twice indepen
 एकं नित्यं विमलमचलं सर्वधीसाक्षिभूतं  
 भावातीतं त्रिगुणरहितं सद्गुरुं तं नमामि ॥ २१ ॥  
 
-EN (ours): Meditation verse: Eternal bliss, giver of the highest happiness, alone, whose form is knowledge, beyond the universe, like the sky, the one indicated by You are that and the rest, one, eternal, stainless, unmoving, the witness of every intellect, beyond states, without the three qualities: to that true teacher I bow.
+EN (ours): Meditation verse: Eternal bliss, giver of the highest happiness, alone, whose form is knowledge, beyond the universe, like the sky, the one indicated by You are that and the rest, one, eternal, stainless, unmoving, the witness of every intellect, beyond conceiving, without the three qualities: to that true teacher I bow.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 434, page image read twice independently on 2026-12-23 (leaf n465; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 220, page image read twice independently on 2026-12-23: differs in words, reading नामामि for नमामि.
@@ -343,7 +343,7 @@ Check: base: the 1921 Adyar print, printed p. 437, page image read twice indepen
 येनेक्षते शृणोतीदं जिघ्रति व्याकरोति च ।  
 स्वाद्वस्वादु विजानाति तत् प्रज्ञानमुदीरितम् ॥ ३१ ॥  
 
-EN (ours): That by which one sees, hears this, smells and speaks, and knows what is sweet and what is not sweet, is called knowing.
+EN (ours): That by which one sees, hears this, smells and speaks, and knows what is sweet and what is not sweet, is called Knowing.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 437, page image read twice independently on 2026-12-23 (leaf n468; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: agrees in words.
@@ -353,7 +353,7 @@ Check: base: the 1921 Adyar print, printed p. 437, page image read twice indepen
 चतुर्मुखेन्द्रदेवेषु मनुष्याश्वगवादिषु ।  
 चैतन्यमेकं ब्रह्मातः प्रज्ञानं ब्रह्म मय्यपि ॥ ३२ ॥  
 
-EN (ours): In the four-faced one, in Indra and the gods, in human beings, horses, cows and the rest, the one consciousness is Brahman. So knowing is Brahman in me too.
+EN (ours): In the four-faced one, in Indra and the gods, in human beings, horses, cows and the rest, the one consciousness is Brahman. So Knowing is Brahman in me too.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 437, page image read twice independently on 2026-12-23 (leaf n468; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: agrees in words.
@@ -403,7 +403,7 @@ Check: base: the 1921 Adyar print, printed p. 437, page image read twice indepen
 स्वप्रकाशापरोक्षत्वमयमित्युक्तितो मतम् ।  
 अहंकारादिदेहान्तात् प्रत्यगात्मेति गीयते ॥ ३७ ॥  
 
-EN (ours): By the word This, being self-luminous and immediate is meant. What is inward of all that begins with the sense of I and ends with the body is sung of as the self.
+EN (ours): By the word This, being self-luminous and immediate is meant. What lies inward of (everything) from the sense of I to the body is sung of as the inward self.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 437, page image read twice independently on 2026-12-23 (leaf n468; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: differs in words, reading अहंकारादिदेहान्तं for अहंकारादिदेहान्तात्.
@@ -423,7 +423,7 @@ Check: base: the 1921 Adyar print, printed p. 437, page image read twice indepen
 अनात्मदृष्टेरविवेकनिद्रामहंममस्वप्नगतिं गतोऽहम् ।  
 स्वरूपसूर्येऽभ्युदिते स्फुटोक्तैर्गुरोर्महावाक्यपदैः प्रबुद्धः ॥ ३९ ॥  
 
-EN (ours): From seeing (the self in) what is not the self, I had gone into the sleep of not discerning, into the course of the dream of I and mine. When the sun of my own nature rose, I was awakened by the words of the great sayings, clearly spoken by the teacher.
+EN (ours): With my sight on what is not the self, I had gone into the sleep of not discerning, into the course of the dream of I and mine. When the sun of my own nature rose, I was awakened by the words of the great sayings, clearly spoken by the teacher.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 439, page image read twice independently on 2026-12-23 (leaf n470; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: differs in words, reading स्फुटोक्तेर्गुरोर्महावाक्यपदैः for स्फुटोक्तैर्गुरोर्महावाक्यपदैः.
@@ -435,7 +435,7 @@ Check: base: the 1921 Adyar print, printed p. 439, page image read twice indepen
 वाच्यं तत्पद ईशताकृतमतिर्लक्ष्यं तु सच्चित्सुखा-  
 नन्दब्रह्म तदर्थ एष च तयोरैक्यं त्वसीदं पदम् ॥ ४० ॥  
 
-EN (ours): For the path of meaning of what is stated is twofold: the stated and the indicated. In the word You, the stated (meaning) is what is made of the elements, the senses and the rest too; what is indicated is the (true) meaning of You. In the word That, the stated (meaning) is the one whose notion is shaped by lordship, but the indicated is Brahman, being, consciousness, happiness and bliss, and this is the (true) meaning of That. And the oneness of the two is this word Are.
+EN (ours): For the path of meaning is twofold: the stated and the indicated. As for what is stated in the word You, it is what is made of the elements, the senses and the rest too; what is indicated is the (true) meaning of You. In the word That, the stated (meaning) is the notion shaped by lordship, but the indicated is Brahman, being, consciousness, happiness and bliss, and this is the (true) meaning of That. And the oneness of the two is this word Are.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 440, page image read twice independently on 2026-12-23 (leaf n471; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints वाच्य[क्य]स्य. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: differs in words, reading तत्पदमीशताकृतमतिर्लक्ष्यं for तत्पद ईशताकृतमतिर्लक्ष्यं.
@@ -487,7 +487,7 @@ Check: base: the 1921 Adyar print, printed p. 441, page image read twice indepen
 रहोवाक्यान्युपदिशेत् सषडङ्गानि देशिकः ।  
 केवलं न हि वाक्यानि ब्रह्मणो वचनं यथा ॥ ४५ ॥  
 
-EN (ours): The teacher should teach the secret sayings with their six limbs, and not the bare sayings alone, as Brahma's word (says).
+EN (ours): The teacher should teach the secret sayings with their six limbs, and not the sayings alone, as Brahma's word (says).
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 441, page image read twice independently on 2026-12-23 (leaf n472; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: differs in words, reading महावाक्यान्युपदिशेत्सषडङ्गानि for रहोवाक्यान्युपदिशेत् सषडङ्गानि.

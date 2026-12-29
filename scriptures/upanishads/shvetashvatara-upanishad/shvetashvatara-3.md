@@ -18,7 +18,7 @@ Check: base: Varma 1916, printed p. 43, page image read twice independently on 2
 ईशनीभिः । प्रत्यङ्जनांस्तिष्ठति संचुकोपान्तकाले संसृज्य विश्वा  
 भुवनानि गोपाः ॥ २ ॥  
 
-EN (ours): Rudra is one only; they allow no second. He rules all worlds by his powers; he stands facing people; having created all worlds, the guardian at the end of time rolls them up.
+EN (ours): Rudra is one only; they allow no second. He rules all worlds by his powers; he stands facing people; having created all worlds, he, their guardian, is wrathful at the end of time.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 44, page image read twice independently on 2026-12-14 (marks (A इमाँल्लोकान् and प्रत्यङ्जनास्तिष्ठति, B इमाल्लोकान् and प्रत्यङ्जनांस्तिष्ठति; candrabindu from A and witness, anusvara from B and witness)). Witness: Nirnaya printed p. 123: agrees, including इमाँल्लोकान् and प्रत्यङ्जनांस्तिष्ठति.
@@ -89,7 +89,7 @@ Check: base: Varma 1916, printed p. 49, page image read twice independently on 2
 कश्चित् । वृक्ष इव स्तब्धो दिवि तिष्ठत्येकस्तेनेदं पूर्णं पुरुषेण  
 सर्वम् ॥९॥  
 
-EN (ours): Than whom there is nothing higher or other, nothing smaller or greater, who stands alone, fixed like a tree in the sky: by that Person this whole world is filled.
+EN (ours): Than whom there is nothing higher or other, nothing smaller or greater, the one who stands in heaven alone, still as a tree: by that Person this whole world is filled.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 50, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words (witness transcription has replacement characters in नाणीयो, read as printed).
@@ -109,7 +109,7 @@ Check: base: Varma 1916, printed p. 51, page image read twice independently on 2
 सर्वाननशिरोग्रीवः सर्वभूतगुहाशयः ।  
 सर्वव्यापी स भगवान् तस्मात्सर्वगतः शिवः ॥ ११ ॥  
 
-EN (ours): He has the faces, heads and necks of all; he dwells in the cave of all beings; he pervades all; therefore Shiva is present everywhere.
+EN (ours): All faces, heads and necks are his; he lies in the cave of all beings; he pervades all, the blessed one, and so he is Shiva, present everywhere.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 51, page image read twice independently on 2026-12-14 (spacing only (A सभगवान् joined, B स भगवान् split; B and witness stored)). Witness: Nirnaya printed p. 123: agrees, including स भगवान् split.
@@ -119,7 +119,7 @@ Check: base: Varma 1916, printed p. 51, page image read twice independently on 2
 महान्प्रभुर्वै पुरुषः सत्त्वस्यैष प्रवर्तकः ।  
 सुनिर्मलामिमां प्राप्तिमीशानो ज्योतिरव्ययः ॥१२॥  
 
-EN (ours): The great Lord is the Person; he sets this inner being in motion; he is the pure attainment, the ruler, the undecaying light.
+EN (ours): The Person is the great Lord; he sets the inner being in motion, the ruler of this most pure attainment, the light, undecaying.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 52, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words.
@@ -139,7 +139,7 @@ Check: base: Varma 1916, printed p. 53, page image read twice independently on 2
 सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात् ।  
 स भूमिं विश्वतो वृत्वाऽत्यतिष्ठद्दशाङ्गुलम् ॥१४॥  
 
-EN (ours): The Person has a thousand heads, a thousand eyes, a thousand feet; covering the earth on every side, he stands beyond it by ten fingers' breadth.
+EN (ours): Thousand-headed is the Person, thousand-eyed, thousand-footed; covering the earth on every side, he stands ten fingers' breadth beyond it.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 53, page image read twice independently on 2026-12-14 (marks (A avagraha वृत्वाऽत्यतिष्ठद्, B avagraha noted not transcribed; A stored)). Witness: Nirnaya printed p. 123: reads वृत्वात्यतिष्ठद् without avagraha; otherwise agrees.
@@ -149,7 +149,7 @@ Check: base: Varma 1916, printed p. 53, page image read twice independently on 2
 पुरुष एवेदँ सर्वं यद्भूतं यच्च भव्यम् ।  
 उतामृतत्वस्येशानो यदन्नेनातिरोहति ॥१५॥  
 
-EN (ours): The Person alone is all this, what has been and what will be; he is lord of immortality, and of what grows by food.
+EN (ours): All this is the Person alone, whatever has been and whatever is to be; he is lord of immortality too, and of what grows by food.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 54, page image read twice independently on 2026-12-14 (marks/spacing (A एवेदँसर्वं joined, B एवेदं सर्वं with candrabindu noted; stored एवेदँ सर्वं as witness)). Witness: Nirnaya printed p. 123: agrees, including एवेदँ सर्वं split with candrabindu.
@@ -189,7 +189,7 @@ Check: base: Varma 1916, printed p. 57, page image read twice independently on 2
 अपाणिपादो जवनो ग्रहीता पश्यत्यचक्षुः स शृणोत्यकर्णः ।  
 स वेत्ति वेद्यं न च तस्यास्ति वेत्ता तमाहुरग्र्यं पुरुषं महान्तम् ॥१९॥  
 
-EN (ours): Without hands or feet he grasps and hastens; without eyes he sees, without ears he hears; he knows what is to be known, and no one knows him; they call him the first, the great Person.
+EN (ours): Without hands or feet he grasps and hastens; without eyes he sees, without ears he hears; he knows whatever can be known, yet there is no one who knows him; he is called the foremost, the great Person.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 58, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words.
@@ -200,7 +200,7 @@ Check: base: Varma 1916, printed p. 58, page image read twice independently on 2
 जन्तोः । तमक्रतुं पश्यति वीतशोको धातुः प्रसादान्महिमान-  
 मीशम् ॥२०॥  
 
-EN (ours): The self, smaller than small, greater than great, is set in the cave of this creature's heart; one free of sorrow sees it, the one free of desire, the Lord, (its) greatness, by the grace of the creator.
+EN (ours): Smaller than the small, greater than the great, the self is set in the cave of this creature's heart; one free of sorrow sees it, the one free of desire, the Lord, (its) greatness, by the grace of the creator.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 58, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123, carried to p. 124: agrees in words (महिमानमीशम् joined across the print hyphen).
@@ -210,7 +210,7 @@ Check: base: Varma 1916, printed p. 58, page image read twice independently on 2
 वेदाहमेतमजरं पुराणं सर्वात्मानं सर्वगतं विभुत्वात् ।  
 जन्मनिरोधं प्रवदन्ति यस्य ब्रह्मवादिनो हि प्रवदन्ति नित्यम् ॥२१॥  
 
-EN (ours): I know this undecaying, ancient one, the self of all, present everywhere through his pervading power, of whom they declare that birth is stopped, and whom speakers of Brahman declare eternal.
+EN (ours): I know him, ancient and free from decay, the self of all, present everywhere through his pervading power, of whom they declare that birth is stopped, and whom speakers of Brahman declare eternal.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 59, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words.

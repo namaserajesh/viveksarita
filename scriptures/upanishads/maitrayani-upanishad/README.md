@@ -127,11 +127,11 @@ is "determination"; अभिमान, अभिमानित्व is "self-
 fruits of action"; सदसद्योनि is "a good or a bad womb"; योनि is "womb; source"; द्वन्द्व is "the pairs of opposites";
 चित्त, चेतस् is "thought"; वृत्ति is "movement"; प्रसाद, प्रसन्न is "calm"; शान्त is "at peace"; अक्षय्य, अव्यय is
 "undecaying"; विषय is "object of sense; object in 4.3.11, as in Amritabindu 2"; इन्द्रियार्थ is "object of sense";
-अमनीभाव is "the state of no mind"; लय, विक्षेप is "sinking, scattering"; अन्तःकरण is "the inner instrument"; मुक्ति is
-"release"; परं पदम्, परमं पदम् is "the highest place"; स्वधर्म is "one's own dharma"; आश्रम is "stage of life"; अज्ञान
-is "lack of knowledge"; प्रभु is "master"; रश्मि is "rein"; सिरा is "vein"; नानात्व is "being many"; वैश्वानर is
-"Vaishvanara"; सत्त्व, रजस्, तमस् is "sattva, rajas, tamas". The library's shared choices hold for आत्मन् "self",
-ब्रह्म "Brahman", प्राण "breath", पुरुष "person". Words in parentheses are supplied.
+अमनीभाव is "the state of no mind"; लय, विक्षेप is "sinking, scattering"; समाधि is "samadhi"; अन्तःकरण is "the inner
+instrument"; मुक्ति is "release"; परं पदम्, परमं पदम् is "the highest place"; स्वधर्म is "one's own dharma"; आश्रम is
+"stage of life"; अज्ञान is "lack of knowledge"; प्रभु is "master"; रश्मि is "rein"; सिरा is "vein"; नानात्व is "being
+many"; वैश्वानर is "Vaishvanara"; सत्त्व, रजस्, तमस् is "sattva, rajas, tamas". The library's shared choices hold for
+आत्मन् "self", ब्रह्म "Brahman", प्राण "breath", पुरुष "person". Words in parentheses are supplied.
 
 **Words shared with other stored texts.** The second half of 2.2, from य एष संप्रसादो to ब्रह्मेति, is word for word
 the first part of Chandogya 8.3.4, and the English is the same. मनोमयः प्राणशरीरो and सत्यसंकल्प in 2.9 are also in
@@ -150,10 +150,13 @@ second line here; the English differs. The word अमनीभाव in 4.3.7 (
 
 Notes on single lines:
 
-- **1.1:** सहस्रस्य has no noun, so "(days or years)" is supplied and leaves the unit open. तत्त्ववित् is "knower of
-  the truth", beside आत्मवित् "knower of the self". The footnote reading मुनेः has Shakayanya come near "the sage",
-  that is, the king. अशक्यं is taken with प्रश्नम्, "a question that cannot be (answered)". The speaker of the refusal
-  is not named; "(Shakayanya said:)" is supplied. गाथा is "verse", though what follows (1.2 to 1.7) is set as prose.
+- **1.1:** सहस्रस्य has no noun; "(years)" is supplied from the commentary. What his brilliance burns is not said; the
+  commentary makes it the king's own lack of knowledge. तत्त्ववित् is "knower of the truth", beside आत्मवित् "knower
+  of the self". The footnote reading मुनेः has Shakayanya come near "the sage", that is, the king. एतद्वृत्तं
+  पुरस्तात् is taken with the commentary as "this matter (of the self), first", the thing not to be asked about; it
+  could also be a sentence of its own, "this took place long ago". अशक्यं is taken with प्रश्नम्, "a question that
+  cannot be (answered)". The speaker of the refusal is not named; "(Shakayanya said:)" is supplied. गाथा is "verse",
+  though what follows (1.2 to 1.7) is set as prose.
 - **1.2:** किं कामोपभोगैः is "what does one gain by enjoying desires?" here and in 1.3 and 1.7. संघात is "heap".
   श्लेष्मन् is "mucus" and कफ "phlegm", two words for nearly the same thing.
 - **1.4:** नश्यतया is an unusual form, taken as "by being perishable".
@@ -162,52 +165,63 @@ Notes on single lines:
   footnote readings (सेनोथ, सेनादयोथ) make Ukshasena himself one of the kings. अननूक्त and स्वयाति are taken as names.
 - **1.6:** निरोधन is "stopping", their being brought to an end. ग्रह is "seizing spirits", beings thought to take hold
   of a person. भूत is "ghosts" here, in a list of such beings, and "beings" or "elements" elsewhere.
-- **1.7:** संसार, literally "flowing on", is "the round of birth and death". अस्थानं वा तरूणां is read as it stands,
-  "trees losing their place", literally their not being in place; the footnote reading स्थानं would give trees their
-  "standing". सोऽहम् is taken as the thought by which one names oneself, as अहं सो ममेदम् in 3.2. अन्धूदपान joins two
-  words for a well; the footnote reading अन्धोदपान is "a blind well". गति is "way" here and in 3.1.
+- **1.7:** संसार, literally "flowing on", is "the round of birth and death". अस्थानं वा is taken with the pole star
+  before it, "or its losing its place", and तरूणां with निमज्जनम्, "the sinking of trees and of the earth", as the
+  commentary divides the words; "trees losing their place" is also possible. The footnote reading स्थानं would give
+  trees their "standing". सोऽहम् is taken as the thought by which one names oneself, as अहं सो ममेदम् in 3.2.
+  अन्धूदपान joins two words for a well; the footnote reading अन्धोदपान is "a blind well". गति is "way" here and in
+  3.1.
 - **2.1:** कतमो भगवान्वर्ण्यः is translated as it stands, with भगवान् as the self that is asked about. The print's
   bracket [वा ३] suggests भगवा३, a call with a drawn-out vowel: "Which one, blessed one, is to be described?" The
   Sanskrit does not mark the change of speaker; "(The king said:)" is supplied.
 - **2.2:** From अथ य एष संप्रसादः the passage is word for word Chandogya 8.3.4 and carries the library's line there.
-  बाह्यावष्टम्भन is taken as "holding back what is outer". व्यथमानोऽव्यथमानः is "shaken and yet not shaken". तमस् is
-  "darkness" here, and keeps its name tamas where it is one of the three qualities (3.5, 4.5).
+  बाह्यावष्टम्भन is taken with the commentary as "the support of what is outer", the chariot on which the sun, its
+  picture of the self here, has gone up; it could also be "holding back what is outer". व्यथमानोऽव्यथमानः is "shaken
+  and yet not shaken". तमस् is "darkness" here, and keeps its name tamas where it is one of the three qualities (3.5,
+  4.5).
 - **2.3:** The Valakhilyas are a group of seers. ऊर्ध्वरेतस्, "their seed drawn upward", means that they live in
   chastity. चेतनवत् is "as if conscious" and प्रचोदयितृ "mover", here and in 2.4, 2.5 and 2.9.
-- **2.4:** वाचोपरिस्थः is taken as वाचः with उपरिस्थः, "standing above speech". अनीशात्मा is read as a self that has
-  no lord. शून्य is "empty".
+- **2.4:** वाचोपरिस्थः is divided as वाचा and उपरिस्थः, the regular sandhi, "heard of through speech as standing
+  above"; "(the Upanishads)" and "(all)" are supplied from the commentary. अनीशात्मा is taken with it as a self that
+  has nothing to be lord over. शून्य is "empty".
 - **2.5:** बुद्धिपूर्वम् is "by intent", literally "with understanding going before". क्षेत्रज्ञ is "the knower of the
   field", the field being the body. अभिमान is "self-regard", the thought of I and mine (3.2). The description of the
-  part comes again in 4.5.
+  part comes again in 4.5. इहैवावर्तते is taken with the commentary (वर्तमानः) as "is present right here", in the
+  body; the verb can also be "turns here". तेन चेतनेन is "by that conscious one", the self itself.
 - **2.6:** स एको नाविशत् stands beside प्राविशत् just before it; it is taken as "not as one", since he enters divided
   five ways. अस्मै is "before him", literally "for him". अभिध्या is "fix one's thought on".
 - **2.7:** सिरा is "veins"; the Prashna's नाडी is "channel". समं नयति, "carries evenly", explains the name समान, as in
   Prashna 3.5.
-- **2.8:** Upamshu and Antaryama are the names of two Soma cups of the sacrifice, which stand here for two breaths.
-  The first sentence does not construe as it stands. Outside the brackets it has अन्तर्यामी, "the inner ruler", and
-  then अन्तर्यामम् and उपांशुम् as objects. The print's brackets suggest अन्तर्यामम् and अन्तर्याम उपांशुम्: "the
-  Upamshu overcomes the Antaryama, the Antaryama the Upamshu". The words in parentheses come from that suggestion.
-  They are a deliberate exception: the print's bracketed suggestions are otherwise kept out of the English, but as
-  printed this sentence has one verb and two objects and does not make sense without them. "Cooked" is पच्यते,
-  digested. Vaishvanara is the fire that belongs to all people.
+- **2.8:** Upamshu and Antaryama are the names of two Soma cups of the sacrifice, which stand here for two breaths;
+  the commentary has the two overcome each other. The first sentence does not construe as it stands. Outside the
+  brackets it has अन्तर्यामी and then अन्तर्यामम् and उपांशुम् as objects. The print's brackets suggest अन्तर्यामम्
+  and अन्तर्याम उपांशुम्: "the Upamshu overcomes the Antaryama, the Antaryama the Upamshu". The line follows them,
+  takes अन्तर्यामी as the name and not as "the inner ruler", and sets the second half in parentheses. This is a
+  deliberate exception: the print's bracketed suggestions are otherwise kept out of the English, but as printed this
+  sentence has one verb and two objects and does not make sense without them. "Cooked" is पच्यते, digested.
+  Vaishvanara is the fire that belongs to all people.
 - **2.9:** मनोमयः प्राणशरीरः and सत्यसंकल्पः stand also in Chandogya 3.14.2 and carry its words; there the text has
   भारूपः, "light for its form", as two manuscripts do here, where the print has बहुरूपः. "(of the heart)" is supplied
-  from the next sentence. There अस्य, "of this", is taken as the body, and "(body)" is supplied. अर्थानसानि is "let me
-  be" with "objects" as its object; "(with)" is supplied. The footnote readings with अश्नामि mean "I enjoy the
-  objects". स्वानीमानि is "these its own"; "(openings)", the senses, is supplied. रश्मि means both "rein" and "ray".
-  The print's bracket [स्तेन] suggests प्रतोदस्तेन: "its goad is made of nature; driven by it". The editor's footnote
-  says that चक्रमिव follows the commentary, and prefers Ramatirtha's reading, a wheel turned by the potter.
+  from the next sentence. There अस्य, "of this", is taken as the body, and "(body)" is supplied. अर्थानसानि is
+  literally "let me be", with "objects" as its object; the commentary explains it as प्राप्नुवानि, "let me reach". The
+  footnote readings with अश्नामि mean "I enjoy the objects". स्वानीमानि is "these its own"; "(bodies)" is supplied
+  from the commentary. रश्मि means both "rein" and "ray". प्रकृतिमयः is given to the goad, as in the commentary; it
+  could also go with the mind. The print's bracket [स्तेन] suggests प्रतोदस्तेन: "its goad is made of nature; driven
+  by it". The editor's footnote says that चक्रमिव follows the commentary, and prefers Ramatirtha's reading, a wheel
+  turned by the potter.
 - **2.10:** अदोवशं is taken as "under the power of that", and "(body)" is supplied from 2.9. White and black fruits
   are the good and bad results of deeds. इव, "as if", is said each time: the binding and the doing are only apparent.
 - **2.11:** स्वस्य चरितभुक् is "experiencing its own conduct". गुण is "quality": sattva (clearness), rajas (restless
   activity) and tamas (darkness, inertia). The closing word is said twice, as the text ends its second part.
 - **3.1:** सदसद्योनि is "a good or a bad womb", that is, birth. द्वन्द्व is "the pairs of opposites", such as heat and
-  cold, pleasure and pain. गति is "way", as in 1.7.
-- **3.2:** भूतात्मन् is "the elemental self", and the passage explains the name from भूत, "element". बिन्दु is "a drop
-  of water" and पुष्कर "a lotus": the drop rests on it and does not wet it. The print has प्रयात्यसंमूढत्वात्, which
-  gives असंमूढत्वात्, "from being undeluded"; it is joined to the master who stands in the self. Read without that अ,
-  the words would say that it does not see him because it is deluded. तृप्यमान is "sating itself". The qualities are
-  sattva, rajas and tamas.
+  cold, pleasure and pain. गति is "way", as in 1.7. अन्यो वा परः is taken with the commentary as a statement, that the
+  highest self is another than the one that suffers; the question starts at कोऽयम्, "who is this".
+- **3.2:** अपरः is "lower", as the commentary explains it (अश्रेष्ठः), against परः in 3.1; it could also be
+  "different". भूतात्मन् is "the elemental self", and the passage explains the name from भूत, "element". बिन्दु is "a
+  drop of water" and पुष्कर "a lotus": the drop rests on it and does not wet it. The print has प्रयात्यसंमूढत्वात्,
+  which gives असंमूढत्वात्, "from being undeluded"; it is joined to the master who stands in the self, as in the
+  commentary. Read without that अ, the words would say that it does not see him because it is deluded. तृप्यमान is
+  "sating itself". The qualities are sattva, rajas and tamas.
 - **3.3:** करणैः, "by means of the instruments" (the senses and organs), is taken with कारयिता; it could also go with
   the one who acts. कर्तृभिः, "by those who work it", are the smiths. नानात्व is "being many", the taking of many
   forms. चतुरशीतिलक्ष is literally "eighty-four hundred thousand", that is, eighty-four times 100,000, the traditional
@@ -217,19 +231,20 @@ Notes on single lines:
   womb. कोश is "storehouse" here, because it is filled; as a term it is "sheath". अवसन्न is "sunk down". Ramatirtha's
   reading in the footnote, वसुना, gives "like a storehouse with wealth".
 - **3.5:** तमस् is the quality of darkness and inertia, रजस् the quality of restless activity. अज्ञान is "lack of
-  knowledge", since "ignorance" is kept for अविद्या. वैकारिण्य is "changeableness"; the footnote reading वैकारुण्य is
-  "pitilessness". दृष्टि, "seeing", is "looking about" in this list. The closing word is said twice, as the text ends
-  its third part.
+  knowledge", since "ignorance" is kept for अविद्या. निकृतत्व is "deceitfulness", as the commentary explains it
+  (शठत्वम्). वैकारिण्य is "changeableness"; the footnote reading वैकारुण्य is "pitilessness". दृष्टि, "seeing", is
+  "looking about" in this list. The closing word is said twice, as the text ends its third part.
 - **4.1:** The passage has no noun for what it describes; "it" is the elemental self with its body, as in the passages
   before, and "(It is)" is supplied. निवर्तकम् is "turns (it) back", as printed. विपद्दष्टं is "bitten by misfortune".
   यम is the god of death. इन्द्रजाल is "a conjurer's show". अर्था अनर्था इव is a play on words: objects (अर्थ) that
   are like what is worthless (अनर्थ). A footnote gives an added opening found in some copies, in which the seers bow
   and ask how the elemental self can be left behind for union with the self.
 - **4.2:** स्वधर्म is "one's own dharma"; आश्रम is "stage of life" (student, householder, forest dweller, renouncer).
-  स्तम्भशाखा is "a branch of a post". ऊर्ध्वभाज् is "comes to share in what is above". सत्त्व is the quality of
-  clearness. निवर्तते is "turns back", from the round of birth and death; the verse does not say from what. The print
-  has ह्मात्मा in the last line, read as हि with आत्मा. For आत्मज्ञाने the footnote has आत्मध्याने, "meditation on the
-  self".
+  स्तम्भशाखा is "a branch of a post"; the commentary pictures the middle branch, which bears the branches on both
+  sides, and "(middle)" and "(holds up)" come from there. ऊर्ध्वभाज् is "comes to share in what is above". सत्त्व is
+  the quality of clearness. निवर्तते is "turns back"; the verse does not say from what, and "(from the round of birth
+  and death)" is supplied from the commentary. The print has ह्मात्मा in the last line, read as हि with आत्मा. For
+  आत्मज्ञाने the footnote has आत्मध्याने, "meditation on the self".
 - **4.3.1:** चित्त is "thought" in 4.3, since "mind" is kept for मनस्. योनि is "source" here, of fire and of thought;
   it is "womb" in 3.1 to 3.3. वृत्ति is "movement".
 - **4.3.2:** The words divide as इन्द्रियार्थ and अविमूढस्य, "not deluded by the objects of sense". अनृताः, "untrue",
@@ -241,7 +256,7 @@ Notes on single lines:
   fixed on objects, if it were so on Brahman.
 - **4.3.6:** This is Amritabindu 1 without its opening Om, and the English is the same.
 - **4.3.7:** लय is "sinking", the mind's dropping off as in sleep, and विक्षेप "scattering". अमनीभाव is "the state of
-  no mind". The subject of याति can be the mind or the person.
+  no mind". The subject of याति is the mind in the commentary; it could also be the person.
 - **4.3.8:** "It" is the mind of 4.3.7. तावदेव is "only until". ग्रन्थविस्तर is "a spreading out of books".
   Amritabindu 5 is close, with the words in another order.
 - **4.3.9:** चेतस् is "thought", like चित्त. अन्तःकरण is "the inner instrument", the mind and its powers taken
@@ -263,25 +278,30 @@ Notes on single lines:
 
 Places marked as uncertain:
 
-- 1.1: सहस्रस्य has no noun of time (days or years supplied); एतद्वृत्तं पुरस्तादशक्यं मा पृच्छ प्रश्नम् is divided
-  after पुरस्तात्, with अशक्यं taken with प्रश्नम्; it could also stand alone, "it is impossible".
+- 1.1: सहस्रस्य has no noun of time (years supplied from the commentary); एतद्वृत्तं पुरस्तात् is taken with मा पृच्छ,
+  as in the commentary, and could also stand alone, "this took place long ago"; अशक्यं is taken with प्रश्नम्, and
+  could also stand alone, "it is impossible".
 - 1.4: नश्यतया is irregular; taken as "by being perishable".
 - 1.5: उक्षसेनोत्थ is translated as it stands, "the one sprung from Ukshasena"; it could instead describe Marutta, or
   hide a slip for a list of names (footnote readings). अननूक्त and स्वयाति are taken as names; अननूक्त could also mean
   "not mentioned".
-- 1.7: the pairing of the genitives (trees with अस्थानम्, earth with निमज्जनम्) and सोऽहम् before इत्येतद्विधे; सोऽहम्
-  is taken as the thought "I am he", on the pattern of 3.2.
+- 1.7: the pairing of the genitives (the pole star with अस्थानम्, trees and earth with निमज्जनम्, as in the
+  commentary; trees could also go with अस्थानम्) and सोऽहम् before इत्येतद्विधे; सोऽहम् is taken as the thought "I am
+  he", on the pattern of 3.2.
 - 2.1: कतमो भगवान्वर्ण्य इति does not run smoothly; translated with भगवान् as the self asked about. ध्वजशीर्षात्मज्ञः
   is divided as ध्वजशीर्ष and आत्मज्ञ.
-- 2.2: बाह्यावष्टम्भनेन can be "by holding back what is outer" (chosen) or "by the support of what is outer".
-- 2.4: वाचोपरिस्थः is taken as वाचः and उपरिस्थः with irregular sandhi, "standing above speech"; by regular sandhi it
-  is वाचा, "heard of through speech as standing above". अनीशात्मा can also be "a self that is not a lord".
+- 2.2: बाह्यावष्टम्भनेन can be "by the support of what is outer" (chosen, with the commentary) or "by holding back
+  what is outer".
+- 2.4: वाचोपरिस्थः is taken as वाचा and उपरिस्थः, with the commentary; read as वाचः with irregular sandhi it would be
+  "standing above speech". अनीशात्मा is "a self that is lord over nothing"; "a self with no lord over it" is also
+  possible.
 - 2.5: सुषुप्तस्यैव with निबोधयति: the genitive is taken as the object, "wakes even one who is fast asleep".
 - 2.6: स एको नाविशत् contradicts प्राविशत् if taken alone; read as "as one he did not enter".
-- 2.8: the first sentence does not construe outside the brackets; the line keeps अन्तर्यामी as printed and supplies
-  the second half from the print's bracket, in parentheses.
-- 2.9: अर्थानसानि as printed is "let me be" with an accusative; "(with)" supplied. प्रकृतिमयः is joined to the mind
-  and प्रतोदनेन to "driven", which construes without the bracket.
+- 2.8: the first sentence does not construe outside the brackets; the line takes अन्तर्यामी as the name Antaryama,
+  with the commentary, and supplies the second half from the print's bracket, in parentheses.
+- 2.9: अर्थानसानि as printed is "let me be" with an accusative; given as "let me reach", with the commentary.
+  प्रकृतिमयः is joined to the goad, with "(its goad)" supplied, as the commentary and the print's bracket have it; it
+  could also describe the mind.
 - 2.10: अदोवशम् is taken as one compound, "under the power of that"; "(body)" supplied.
 - 3.2: प्रयात्यसंमूढत्वात् gives असंमूढत्वात्, "from being undeluded"; joined to the master who stands in the self.
   The expected sense, "because it is deluded, it did not see", needs संमूढत्वात्. जालेनेव is left as "as if with a
@@ -293,8 +313,9 @@ Places marked as uncertain:
   desire".
 - 4.1: निवर्तकम् is translated as printed, "turns it back"; the neuter participles have no noun, and "it" is taken as
   the elemental self with its body.
-- 4.2: स्तम्भशाखेवेतराणि, singular branch with plural others, is translated as it stands; निवर्तते has no stated
-  object; ह्मात्मा is read as हि and आत्मा.
+- 4.2: स्तम्भशाखेवेतराणि is read with the commentary as the branch that holds up the others; it could also be "the
+  others are like a branch of a post". निवर्तते has no stated object ("(from the round of birth and death)" supplied);
+  ह्मात्मा is read as हि and आत्मा.
 - 4.3.2: अनृताः has no noun; "the things" supplied by the English plural.
 - 4.3.5: with यदा the first half has no main clause; left open with a colon.
 - 4.3.10: अग्निः is nominative where the verb wants an object, and चित्तं has no verb of its own; न लक्षयेत् is
@@ -317,6 +338,11 @@ Places marked as uncertain:
   Caution leads added: 2.4, 4.3.5. Statuses changed: none; the counts stay 15 and 26. Check lines corrected: 3.3 (the
   witness adds one word there) and 4.5 (which of two places differs). The terms list and the sentences on words shared
   with other stored texts were brought up to date. No Sanskrit was changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. The commentary had not been read for the meanings before, and it settles many hard words. The sense
+  changed in 1.1, 1.7, 2.2, 2.4, 2.5, 2.8, 2.9, 3.1, 3.2 and 4.2, and one word in 3.5. No Sanskrit letter and no
+  status changed.
 
 ## Not yet done
 

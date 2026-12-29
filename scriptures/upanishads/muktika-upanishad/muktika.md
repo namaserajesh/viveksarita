@@ -258,7 +258,7 @@ Check: base: the 1921 Adyar print, printed p. 348, page image read twice indepen
 इयं कैवल्यमुक्तिस्तु केनोपायेन सिध्यति ।  
 माण्डूक्यमेकमेवालं मुमुक्षूणां विमुक्तये ॥ २६ ॥  
 
-EN (ours): But by what means is this liberation of aloneness accomplished? The Mandukya, one alone, is enough for the liberation of those who long for liberation.
+EN (ours): (Maruti said:) But by what means is this liberation of aloneness accomplished? (Rama said:) The Mandukya, one alone, is enough for the liberation of those who long for liberation.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 349, page image read twice independently on 2026-12-24 (leaf n382; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 557, page image read twice independently on 2026-12-24: agrees in words.
@@ -399,7 +399,7 @@ Check: base: the 1921 Adyar print, printed p. 350, page image read twice indepen
 एवमष्टोत्तरशतं भावनात्रयनाशनम् ।  
 ज्ञानवैराग्यदं पुंसां वासनात्रयनाशनम् ॥ ४० ॥  
 
-EN (ours): In this way the hundred and eight destroy the three kinds of dwelling (on things), give people knowledge and dispassion, and destroy the three latent impressions.
+EN (ours): In this way the hundred and eight destroy the three kinds of (wrong) dwelling (disbelief and the rest), give people knowledge and dispassion, and destroy the three latent impressions (of the body and the rest).
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 350, page image read twice independently on 2026-12-24 (leaf n383; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 557, page image read twice independently on 2026-12-24: agrees in words.
@@ -631,7 +631,7 @@ Check: base: the 1921 Adyar print, printed p. 354, page image read twice indepen
 ज्योतिष्टोमेन स्वर्गं तथा पुरुषप्रयत्नसाध्यवेदान्तश्रवणादिजनितसमा-  
 धिना जीवन्मुक्त्यादिलाभो भवति । सर्ववासनाक्षयात्तल्लाभः ॥ १ ॥  
 
-EN (ours): In the same way Maruti asked him, the revered Ramachandra: What is this liberation while living, (and what is) liberation without the body? What is the authority for them? How are they accomplished? And what purpose is there in accomplishing them? The revered Rama said: For a person, the property of thought that is marked by being a doer, being an enjoyer, happiness, pain and the rest is bondage, because its form is affliction. The stopping of it is liberation while living. Liberation without the body comes from the wearing away of begun karma, like the space in a pot freed from its limiting adjunct. For liberation while living and liberation without the body the hundred and eight Upanishads are the authority. The purpose is the attaining of eternal bliss, by way of the ending of the pain of being a doer and the rest. It is to be accomplished by a person's effort. As a son (is gained) by the rite for one who desires a son, wealth by trade and the like, and heaven by the Jyotishtoma, so liberation while living and the rest are gained through the samadhi that is born from the hearing of the Vedanta and the rest, which is accomplished by a person's effort. They are gained from the wearing away of all latent impressions.
+EN (ours): In the same way Maruti asked him, the revered Ramachandra: What is this liberation while living, (and what is) liberation without the body? What is the authority for them? How are they accomplished? And what purpose is there in accomplishing them? The revered Rama said: For a person, the property of thought that is marked by being a doer, being an enjoyer, happiness, pain and the rest is bondage, because its form is affliction. The stopping of it is liberation while living. Liberation without the body comes from the wearing away of begun karma, like the space in a pot freed from its limiting adjunct. For liberation while living and liberation without the body the hundred and eight Upanishads are the authority. The purpose is the attaining of eternal bliss, by way of the ending of the pain of being a doer and the rest. They are to be accomplished by a person's effort. As a son (is gained) by the rite for one who desires a son, wealth by trade and the like, and heaven by the Jyotishtoma, so liberation while living and the rest are gained through the samadhi that is born from the hearing of the Vedanta and the rest, which is accomplished by a person's effort. They are gained from the wearing away of all latent impressions.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 355 and 356, page image read twice independently on 2026-12-24 (leaves n388 and n389; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 559, page image read twice independently on 2026-12-24: differs in words: it lacks जीवन्मुक्तिः विदेहमुक्तिः किं वा तत्र प्रमाणं कथं after केयं.
@@ -852,7 +852,7 @@ Check: base: the 1921 Adyar print, printed p. 362, page image read twice indepen
 वासनाहीनमप्येतच्चक्षुरादीन्द्रियं स्वतः ।  
 प्रवर्तते बहिः स्वार्थे वासनामात्रकारणम् ॥ २२ ॥  
 
-EN (ours): Even without latent impression, these senses, sight and the others, go outward of themselves to their own objects; latent impression alone is their cause.
+EN (ours): Even without latent impression, these senses, sight and the others, go outward of themselves to their own objects; latent impression alone is the cause (of bondage).
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 362, page image read twice independently on 2026-12-24 (leaf n395; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 560, page image read twice independently on 2026-12-24: agrees in words.
@@ -872,7 +872,7 @@ Check: base: the 1921 Adyar print, printed p. 362, page image read twice indepen
 भावसंवित्प्रकटितामनुरूपां च मारुते ।  
 चित्तस्योत्पत्त्युपरमां वासनां मुनयो विदुः ॥ २४ ॥  
 
-EN (ours): Sages know latent impression, Maruti, as what is brought to light by the awareness of things and is in keeping with them, and as that in which thought has its arising and its ceasing.
+EN (ours): Sages know latent impression, Maruti, as what is brought to light by the awareness of things and is in keeping with them, and as that which ends in the arising of thought.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 363, page image read twice independently on 2026-12-24 (leaf n396; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 560, page image read twice independently on 2026-12-24: differs in words, reading भावसंवित्प्रकटितामनुरूपा for भावसंवित्प्रकटितामनुरूपां; चित्तस्योत्पत्त्युपरमा for चित्तस्योत्पत्त्युपरमां.
@@ -1364,7 +1364,7 @@ Check: base: the 1921 Adyar print, printed p. 375, page image read twice indepen
 दृशिस्वरूपं गगनोपमं परं सकृद्विभातं त्वजमेकमक्षरम् ।  
 अलेपकं सर्वगतं यदद्वयं तदेव चाहं सकलं विमुक्तॐ ॥ ७३ ॥  
 
-EN (ours): That whose own nature is seeing, like the sky, supreme, shining once for all, unborn, one, imperishable, unsmeared, gone everywhere, without a second: that very thing I am, the whole, liberated. Om.
+EN (ours): That whose own nature is seeing, like the sky, supreme, shining once for all, unborn, one, imperishable, unsmeared, gone everywhere, without a second: that very thing I am, liberated from everything (else). Om.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 375, page image read twice independently on 2026-12-24 (leaf n406; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 563, page image read twice independently on 2026-12-24: agrees in words.

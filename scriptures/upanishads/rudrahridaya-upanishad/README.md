@@ -178,7 +178,8 @@ Notes on single lines:
 - **30:** "(reckoning time by the sky)" and "(is reached)" come from Mundaka 1.1.5. बुद्धयः, the plural of the word
   for intellect, is "thoughts", its single acts. अक्षर is "the imperishable".
 - **31:** 31 and 32 are close to Mundaka 1.1.6 and carry its English where the words agree, except अव्ययम्,
-  "undecaying", which follows Maha 4.86. The sentence runs on into 32.
+  "undecaying", which follows Maha 4.86. अत्यर्थम्, "exceedingly", is not in the Mundaka; it is taken with
+  अचक्षुःश्रोत्रम् as "wholly". The sentence runs on into 32.
 - **32:** The first half has the words of Maha 4.86, with its English. आत्मानमात्मनि is "the self in the self"; it
   could also be "the self within themselves".
 - **33:** Close to Mundaka 1.1.9. सर्वविद्यः is "who has all knowledge"; Mundaka has सर्ववित्. अत्त्रन्न is अत्तृ and
@@ -195,7 +196,8 @@ Notes on single lines:
 - **39:** सर्वगतो मुखः is odd, since मुख is neuter as a rule; it is taken as the arrow's point. It could also be "the
   arrow has its point everywhere". "The one who hits" is वेद्धा.
 - **40:** The same verse as Annapurna 4.30, with its English word for word. विरजाः is printed where Annapurna has
-  विरजः; the sense is the same.
+  विरजः; the sense is the same. कृतभावभूतः is obscure, and "who has become the state that is brought about" gives its
+  parts one by one.
 - **41:** The same verse as Annapurna 4.32, with its English, except that महेश्वर is "Maheshvara" throughout this
   text, where Annapurna has "the great Lord".
 - **42:** The words of the first part of Annapurna 4.33, with its English, except for the name Maheshvara and the
@@ -219,8 +221,10 @@ Places marked as uncertain:
 - 24: ईशपार्वती is not a regular accusative; it is taken as the object, "the Lord and Parvati".
 - 25: सार्धम् has nothing to go with; it is taken as "all together", the whole mantra.
 - 39: सर्वगतो मुखः, with मुख masculine, is taken as the arrow's point.
+- 40: कृतभावभूतः is obscure; its parts are given one by one.
 - 41 and 42: the binding term "Maheshvara" is used where the stored Annapurna lines have "the great Lord".
 - 43: परमौ, the dual "the highest two", and कल्पितौ twice are translated as they stand.
+- 45: जडरूपतः can close the first clause or open the next; it is taken with the first, with "(only)" supplied.
 
 ## Corrections log
 
@@ -234,6 +238,11 @@ Places marked as uncertain:
 - **2026-12-27, fresh review.** A reviewer who had not worked on the text read every passage, the statuses and the
   commentary printed with the base text. English changed in 7, 15 and 27, in wording only; three caution leads were
   added.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. No English line changed; notes changed at 31, 40 and 45. No Sanskrit letter and no status changed.
+- **2026-12-27, English of one line.** In 38 "(in its target)" is now marked as supplied, together with Mundaka 2.2.4,
+  which has the same verse.
 
 ## Not yet done
 

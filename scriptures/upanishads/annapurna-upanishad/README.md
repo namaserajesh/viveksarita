@@ -141,21 +141,21 @@ is "state; condition in 2.12"; अनुसंधान is "holding the attentio
 असंवित् is "non-awareness, without awareness"; सम्यज्ज्ञान is "right knowledge"; व्यवहार is "everyday dealings"; स्फार
 is "broad"; निर्वृति is "fulfillment"; चिकित्स् is "treat"; उपासना is "worship"; अधिष्ठान is "ground"; प्रतिष्ठा, आधार
 is "support"; साक्षिन् is "witness"; नाश is "perishing"; क्षय, परिक्षय, क्षीण is "wearing away, full wearing away,
-worn away"; अक्षय is "undiminishing"; लय, विलय, विलीन is "dissolution, dissolving, dissolved"; गलित is "melted away";
-अचित्तत्व, अमनस्ता, अचित्तक is "state of no thought, state of no mind, without thought"; मनस्ता is "state of being
-mind"; मूढ, मूढता is "deluded, deluded state"; सिद्धि is "attainment"; जाल is "web; net in 3.15"; युक्ति is "method";
-प्रयोग is "use; practice in 4.44"; प्राणायाम is "breath control"; रोध, निरोध is "stopping"; संरोध is "full stopping";
-पूरक is "the filling"; कोश is "sheath in 4.24, storehouse in 4.40"; व्रतति is "creeper"; नभस्, अम्बर, ख is "sky"; गोचर
-is "range"; विषय is "object of sense; concern in 4.3, domain in 4.20, reach in 5.86 and 5.96"; लिप्, लेप, अलेपक is
-"stain, unstained"; अमल, विमल is "spotless"; निष्कलङ्क, निरञ्जन is "stainless"; अच्छ, स्वच्छ is "clear"; प्रशान्त,
-संशान्त is "fully at peace"; उपशान्त, उपशान्ति is "stilled, stilling"; परित्याग, परित्यज् is "full giving up, give up
-fully"; सार is "essence"; श्री is "fortune"; धीर is "wise; steady in 2.31, 2.32 and 4.12"; प्राज्ञ, बुध is "wise, the
-wise"; ज्ञ, तज्ज्ञ, अभिज्ञ is "one who knows"; ज्ञानिन् is "the knower"; निश्चय, निश्चित्य is "certainty, being
-certain"; मत्वा is "thinking so; knowing this, before न शोचति"; भव is "worldly existence"; प्रमाण, मान is "authority
-in 4.34, measure in 3.23"; तादात्म्य is "identity"; समरस is "of one even taste"; अनामय, निरामय is "without
-affliction"; समाश्रय, उपाश्रय is "take refuge in"; आभास is "appearance"; विभ्रम is "error"; कैवल्य, केवल is
-"aloneness, alone"; आस्था is "reliance"; आशय is "bent of heart; heart in 2.32"; वाञ्छा is "desire"; वैवश्य is
-"helplessness"; दीनता, दैन्य is "wretchedness"; विषाद is "dejection"; दुःख, सुख is "pain, happiness"; खेद is
+worn away"; अक्षय is "undiminishing; that does not wear away in 4.75"; लय, विलय, विलीन is "dissolution, dissolving,
+dissolved"; गलित is "melted away"; अचित्तत्व, अमनस्ता, अचित्तक is "state of no thought, state of no mind, without
+thought"; मनस्ता is "state of being mind"; मूढ, मूढता is "deluded, deluded state"; सिद्धि is "attainment"; जाल is
+"web; net in 3.15"; युक्ति is "method"; प्रयोग is "use; practice in 4.44"; प्राणायाम is "breath control"; रोध, निरोध
+is "stopping"; संरोध is "full stopping"; पूरक is "the filling"; कोश is "sheath in 4.24, storehouse in 4.40"; व्रतति is
+"creeper"; नभस्, अम्बर, ख is "sky"; गोचर is "range"; विषय is "object of sense; concern in 4.3, domain in 4.20, reach
+in 5.86 and 5.96"; लिप्, लेप, अलेपक is "stain, unstained"; अमल, विमल is "spotless"; निष्कलङ्क, निरञ्जन is "stainless";
+अच्छ, स्वच्छ is "clear"; प्रशान्त, संशान्त is "fully at peace"; उपशान्त, उपशान्ति is "stilled, stilling"; परित्याग,
+परित्यज् is "full giving up, give up fully"; सार is "essence"; श्री is "fortune"; धीर is "wise; steady in 2.31, 2.32
+and 4.12"; प्राज्ञ, बुध is "wise, the wise"; ज्ञ, तज्ज्ञ, अभिज्ञ is "one who knows"; ज्ञानिन् is "the knower"; निश्चय,
+निश्चित्य is "certainty, being certain"; मत्वा is "thinking so; knowing this, before न शोचति"; भव is "worldly
+existence"; प्रमाण, मान is "authority in 4.34, measure in 3.23"; तादात्म्य is "identity"; समरस is "of one even taste";
+अनामय, निरामय is "without affliction"; समाश्रय, उपाश्रय is "take refuge in"; आभास is "appearance"; विभ्रम is "error";
+कैवल्य, केवल is "aloneness, alone"; आस्था is "reliance"; आशय is "bent of heart; heart in 2.32"; वाञ्छा is "desire";
+वैवश्य is "helplessness"; दीनता, दैन्य is "wretchedness"; विषाद is "dejection"; दुःख, सुख is "pain, happiness"; खेद is
 "distress"; आह्लाद is "delight"; उन्मेष, निमेष is "opening, closing"; अकृत्रिम is "uncontrived"; कला is "part";
 मौनिन्, महामौनिन् is "silent, one of great silence"; अन्तःकरण is "the inner instrument"; अहंमति is "the notion of I";
 अनहंभाव is "the absence of the sense of I"; ग्राह्य, ग्राहक is "what is grasped, the grasper"; कूटस्थ is "immovable";
@@ -255,7 +255,9 @@ Notes on single lines:
   mind without latent impressions is called steady, and that itself is meditation. केवलीभाव is "aloneness".
 - **1.30:** अकर्तृपदम् is printed as one word, "the place of the non-doer". Divided अकर्तृ पदम्, the line would say:
   the mind without latent impressions is no doer, and from that the place is reached.
-- **1.31:** घन, "dense", is set against तनु, "thin", in 1.30. मनस् (1.30) is "mind" and चेतस् "thought".
+- **1.31:** घन, "dense", is set against तनु, "thin", in 1.30. मनस् (1.30) is "mind" and चेतस् "thought". The print
+  joins चेतःकर्तृत्वभावनम्, so "(mind)" is supplied from 1.30; divided as चेतः कर्तृत्वभावनम् it would be "this
+  thought ... dwells on being a doer", with the same sense.
 - **1.32:** The first half verse is also that of Maha 4.8 and has the same English there. आकाशता is "being space":
   open and without anything to hold.
 - **1.33:** लोक is "people" here. असत्सम is "the same as unreal". The commentary explains that this is how the market
@@ -298,7 +300,9 @@ Notes on single lines:
 - **1.53:** पारमेश्वरी तनुः is "the body of the supreme Lord". गति is "goal" here and "course" in 1.50.
 - **1.54:** The print gives no number after this verse; the next is numbered 55. समता is "evenness".
 - **1.55:** "Changed" takes up the change into one's own nature in 1.54. स्वयम् is "of himself", without anything else
-  to show him; the masculine follows देवदेवः, "the god of gods".
+  to show him; the masculine follows देवदेवः, "the god of gods". Both locatives, "firmly changed" and "stilled toward
+  the outside", are taken with चेतसि, "thought"; the commentary speaks of the latent impressions within and without
+  wearing away together.
 - **1.56:** संसार्यविस्फुटम् is divided संसारि अविस्फुटम्: such thought seems to be in the round, though not plainly
   so. युक्त is "yoked" in both lines, first in yoga, then to discipline (तपस्). For "motionless" two manuscripts read
   निर्मलम्, "spotless".
@@ -320,7 +324,9 @@ Notes on single lines:
   "supposition".
 - **2.9:** रस, "taste", stands twice: नीरस, "without taste for", and आत्मरस, "whose taste is the self". चैत्य is "an
   object of consciousness", as in 1.24. सर्वत्र ... इह is "for anything here", literally "everywhere here".
-- **2.10:** व्यवहार is "everyday dealings". स्वात्मरतिक्रिय is "whose action is delight in its own self".
+- **2.10:** व्यवहार is "everyday dealings". स्वात्मरतिक्रिय is "whose action is delight in its own self". The verb
+  करोतु has no subject of its own: "it" is taken as the mind of 2.9, and it could also be the living being of the
+  second half.
 - **2.11:** चिद्घन is "solid consciousness", as in Adhyatma 2.61. "That part" is the hold on an object of
   consciousness allowed in 2.9.
 - **2.12:** चित्त and चेतस् are both "thought". The condition of having an object is चैत्यदशा. एव is "even": deep
@@ -370,7 +376,8 @@ Notes on single lines:
 - **2.33:** परिस्पन्द is "stirring". प्राण is "breath", in the plural. प्रशम is "stillness". The commentary says that
   the mind stirs only as the breath stirs.
 - **2.34:** "From which words turn back" is from Taittiriya 2.4 and 2.9 and carries the English it has there. विकल्प
-  is "imagining", कलना "supposition", पद "place".
+  is "imagining", कलना "supposition", पद "place". अन्विताः, "together with", goes with the words: the suppositions
+  turn back along with them.
 - **2.35:** अवभास is "shining". स्फार is "broad", as in 2.43. सम्यज्ज्ञान is "right knowledge"; the last words stand
   also in 5.33.
 - **2.36:** भुवनत्रय is "the three worlds", जगत् "the world". "(that comes)" is supplied.
@@ -407,7 +414,7 @@ Notes on single lines:
   distress.
 - **3.10:** His own words end with the first half; the second half tells what happened to him, and its simile follows
   in 3.11.
-- **3.11:** The first half completes 3.10. "Like a fire whose fuel is burnt" is also the image of Shvetashvatara 6.19.
+- **3.11:** The first half completes 3.10. A fire that has burnt up its fuel is also the image of Shvetashvatara 6.19.
   The second half has no subject; the commentary takes it of the sage, who has a body and senses and yet does not act
   as people do. ज्वालाजाल is "web of flames"; जाल is "web" throughout, but "net" in 3.15. The second half can also be
   read with 3.12, as his own words.
@@ -469,8 +476,9 @@ Notes on single lines:
   have there; the words between them, भवत्युत्तमवासनम्, are this text's own.
 - **4.18:** The first half is that of Muktika 2.2.35, with the English it has there. अदेहमुक्तिक is taken as the
   person who has that liberation. Nidagha is the pupil.
-- **4.19:** विदेहमुक्त before एव is taken as a locative, विदेहमुक्ते. It could also be a nominative: "Such a one is
-  found liberated without the body, a self without parts", which is how the commentary takes it. सत्त्व is the clear
+- **4.19:** विदेहमुक्त before एव is taken as a nominative, with the commentary, which hears the verse as telling what
+  the one liberated without the body is like. It could also be a locative, विदेहमुक्ते, beside 4.18: "This
+  (perishing), whose self is without parts, is found only in one liberated without the body". सत्त्व is the clear
   quality of the mind, which stays in the liberation of 4.17.
 - **4.20:** A chain of locatives that runs on into 4.21. विषय is "domain" here.
 - **4.21:** The verse completes 4.20. विरूप, "formless", is the अरूप of 4.14. श्री is "fortune", worldly wealth in the
@@ -478,9 +486,10 @@ Notes on single lines:
 - **4.22:** The pair हर्ष and अमर्ष is "joy" and "indignation". तमस् is "darkness" here, set against light, and keeps
   its name as a quality in 4.24. "(between them)" follows the commentary (तयोः मध्यम्). The verse completes 4.21.
 - **4.23:** आडम्बर is "show", noise and display. स्फार is "broad". अम्बर is "sky".
-- **4.24:** "(There is a place)" is supplied so that the relative clause can stand by itself. The commentary reads two
-  steps: those "whose body is the sheath of space" are liberated while living, and there they become "without a body".
-  एकसुप्त is taken as "a single sleep", unbroken. गलित is "melted away", as in 4.57.
+- **4.24:** "(There is a place)" is supplied so that the relative clause can stand by itself. The line follows the
+  commentary, which reads two steps: those "whose body is the sheath of space" are liberated while living, and there,
+  with the traces of thought melted away, they become "without a body" (अतनवः). एकसुप्त is taken as "a single sleep",
+  unbroken. गलित is "melted away", as in 4.57.
 - **4.25:** समाधाय, "having gathered", is from the same root as समाधि. बलात् is "by force", as in 4.74; Muktika 2.2.46
   warns against forcing thought (हठात्) without method. Four sources read समादाय, "having taken hold of".
 - **4.26:** भान is "light", a shining. The pronoun changes from neuter to masculine at स एव, looking to साक्षी, "the
@@ -520,7 +529,8 @@ Notes on single lines:
 - **4.42:** नाडी is "channel", as in Paingala 2.12. संवेदन is "awareness".
 - **4.43:** The first half is that of Muktika 2.2.49, but for बोध्यते, "is awakened", where the Muktika has चाल्यते,
   "is set moving". In the second half two sources read प्राणाद्यस्पन्दनम्, "the not stirring of breath and the rest",
-  which turns the sense about and suits 4.44; the print's own words are translated.
+  which turns the sense about and suits 4.44; the print's own words are translated. The commentary has the same turn:
+  when the stirring of breath is stopped thought is stopped, and when thought is stopped breath is.
 - **4.44:** प्राणायाम is "breath control" and प्राणरोधन "the stopping of breath". प्रयोग is "practice" here, a thing
   carried out, and "use" in 4.73.
 - **4.45:** "(it)" is the stopping of breath, named in the second half. स्वास्थ्य is "being at rest in itself"; it is
@@ -582,9 +592,9 @@ Notes on single lines:
   the one before.
 - **4.77:** The third way. उच्चैः is taken with the effort, "greater still"; it could also be "on high". संवित्तत्त्व
   is "the truth of awareness".
-- **4.78:** The first half has a condition and no conclusion. "(you reach that place also)" is taken from 4.77; the
-  commentary supplies "you come to the place without latent impressions". The print sets commentary and a new heading
-  between the two halves, so the second half begins the next topic. भोः is "friend", a word of address.
+- **4.78:** The first half has a condition and no conclusion. "(you come to the place without latent impression)" is
+  supplied from the commentary (निर्वासनपदं भजसि). The print sets commentary and a new heading between the two halves,
+  so the second half begins the next topic. भोः is "friend", a word of address.
 - **4.79:** शाम्यति is "grows still" and शम "stillness", from one root.
 - **4.80:** तत्त्ववेदन is "knowing of the truth". The three lines, with 4.78 and 4.79, form a circle: each of the
   three waits on the others.
@@ -683,11 +693,14 @@ Notes on single lines:
 - **5.35:** पिशाच is a flesh-eating "demon". अकल्याण is "no blessing, ill-omened". The closing words योऽसि सोऽसि
   स्थिरो भव are also in Maha 5.51 and 6.5.
 - **5.36:** The print has चिद्व्योमेव, "as it were the space of consciousness"; the commentary printed below it cites
-  the words as चिद्व्योमैव, "the space of consciousness alone". चैत्य is "object of consciousness". किल is "they say".
+  the words as चिद्व्योमैव, "the space of consciousness alone". चैत्य is "object of consciousness". असंभवत् is "cannot
+  arise", as असंभव is in 5.109. किल is "they say".
 - **5.37:** वाञ्छा is "desire", as in the fixed phrase "desires nothing here". तुष्टि is "contentment".
 - **5.38:** निराशात्व is "being without hope", free of expecting anything. For तव, "as you", one source reads तथा,
   "likewise". "(on things)" is supplied.
-- **5.39:** ख is "the sky" here and in 5.65; आकाश and व्योमन् are "space".
+- **5.39:** ख is "the sky" here and in 5.65; आकाश and व्योमन् are "space". अन्तर् is taken by itself, "within", since
+  actions are done with all the senses; joined to the next word it would be "with inner senses free of latent
+  impressions".
 - **5.40:** उन्मेष and निमेष are the opening and closing of the eyes. The Sanskrit names dissolution before arising
   (प्रलयोदयौ); the line pairs opening with arising and closing with dissolving, which the sense needs, here and in
   5.41 and 5.42.
@@ -707,16 +720,18 @@ Notes on single lines:
 - **5.48:** घनवासना is "dense latent impression", as in 1.31. किंचिद्भावनाकारम् is taken with न: "in no way having the
   form of dwelling on (things)".
 - **5.49:** सांख्य is the way of knowledge, set beside the way of yoga in 5.50. अवरोध is "holding in", so "holding
-  fast". The last words, ते सांख्या योगिनः परे, could also be "they are the Sankhyas; the others are yogis". एकसमाधि
-  could also be "samadhi on the one".
+  fast". The last words, ते सांख्या योगिनः परे, are divided as the commentary divides them: the Sankhyas know through
+  knowledge (it calls them yogis of knowledge), and the others, the yogis, through practice, of whom 5.50 speaks. Read
+  together the words could be "they are the yogis of Sankhya, the foremost". एकसमाधि could also be "samadhi on the
+  one".
 - **5.50:** अनिल is "wind": the breaths are the winds of the body. युक्ति is "method".
 - **5.51:** "(The ways are)" is supplied: the Sanskrit only sets the three side by side, and 5.52 says that when one
   is accomplished all are.
 - **5.52:** The "one" is one of the three ways named in 5.51. परस्परम् is "through one another". अविनाभाविनी is "not
   existing one without the other".
 - **5.53:** "These two" are breath and thought (5.52). The print has एकभावे, "in their being one"; the image of
-  support and supported would suit एकाभावे, "when one of them is absent". कार्य is "effect", what is to be brought
-  about.
+  support and supported would suit एकाभावे, "when one of them is absent", but the commentary speaks of the two
+  dissolving in one object (एकार्थलय), which bears out the print. कार्य is "effect", what is to be brought about.
 - **5.54:** धी is "intellect": the giving up is done by it. अहंकार is "ego".
 - **5.55:** महासत्ता is "the great being", with सत्ता as "being". निष्कलङ्क is "stainless".
 - **5.56:** सकृद्विभाता is "shining once for all", as in Mandukya Karika 3.36. The subject is the great consciousness
@@ -766,13 +781,15 @@ Notes on single lines:
   things, "dispassion and practice". Two of the print's sources read वैराग्यरस, "the flavor of dispassion".
 - **5.82:** The print has साङ्गभावना, "dwelling on with its limbs"; "(on it)" is supplied. With a short vowel
   (तृतीयाऽसङ्गभावना) it would be "the third is dwelling on being unattached", which would match Akshi 2.15 and 2.18,
-  where the third stage is non-contact and non-attachment. The line follows the print.
+  where the third stage is non-contact and non-attachment. The line follows the print, and the commentary has the same
+  word at 5.87 (सांगभावना).
 - **5.83:** अर्धसुप्तप्रबुद्ध is "half asleep, (half) awake".
 - **5.84:** असंवेदन is the absence of संवेदन, "awareness" of objects. स्थिति is "state".
 - **5.85:** The Sanskrit does not say whether the first half still speaks of the sixth stage, which 5.88 calls the
   fourth, or already of the seventh; the line keeps the two halves apart. सौम्या is "gentle".
 - **5.86:** The word परा, "the highest", stands twice in the Sanskrit. विषय is "reach". In Akshi 2.40 the seventh
-  stage is liberation without the body.
+  stage is liberation without the body, and the commentary says the same here: it is not within reach of those
+  liberated while living.
 - **5.87:** The same matching of stages with waking and dream is in Akshi 2.31 and 2.32.
 - **5.88:** "Whose shape is one solid mass of bliss" is said here of the fifth stage, and in 5.84 of the sixth.
 - **5.89:** सत् is "being" here.
@@ -869,7 +886,7 @@ Places marked as uncertain:
 - 4.1: किम् may ask "what is the mark?" or open one yes-or-no question; the first was chosen.
 - 4.16: मनस्ताम् may be one word ("the state of being mind") or मनः ताम् ("the mind to be that"); the first was
   chosen, beside अमनस्ता in 4.48.
-- 4.19: विदेहमुक्त एव may be a locative (chosen, parallel to 4.18) or a nominative (the commentary).
+- 4.19: विदेहमुक्त एव may be a nominative (chosen, with the commentary) or a locative, parallel to 4.18.
 - 4.30: कृतभावभूतः is obscure and the commentary does not explain it; its parts are given one by one. "(shine)" is
   supplied for the deities, who have no verb.
 - 4.33: विना भोगो is irregular (one source has भोगं). The last clause is very brief and follows the commentary; its
@@ -882,8 +899,8 @@ Places marked as uncertain:
 - 4.62: तत् in तदप्यन्तर्विलीयते is taken as the non-awareness of 4.61; अनाद्यन्ते has no noun beside it.
 - 4.72: अवगतविगतैकतत्स्वरूपः is a dense compound; it is split as known (one own nature) and gone (all else), with the
   commentary.
-- 4.78: the condition in the first half has no conclusion in the text; "(you reach that place also)" is supplied from
-  4.77.
+- 4.78: the condition in the first half has no conclusion in the text; "(you come to the place without latent
+  impression)" is supplied from the commentary.
 - 4.86: अचिच्चताम् (print) is no regular form; taken as अचित्तताम्, the word of Muktika 2.2.28.
 - 4.89: स्पस्द (print) is taken as स्पन्द.
 - 5.9: मुक्तामुक्तवपुः is translated as it stands, "whose body is both liberated and not liberated"; joined with
@@ -900,10 +917,10 @@ Places marked as uncertain:
   the stirring of non-awareness".
 - 5.44: तदन्तैकान्तसंवित्त्या, "with awareness set solely on the end of that": what "that" is (the meeting of the seen
   and the seeing) is a choice.
-- 5.49: सांख्या योगिनः परे is taken as "the yogis of Sankhya, the foremost"; it could be "the Sankhyas; the others are
-  yogis". एकसमाधिना and अवरोधेन are also open.
+- 5.49: सांख्या योगिनः परे is taken with the commentary as "the Sankhyas; the others are the yogis"; it could be "the
+  yogis of Sankhya, the foremost". एकसमाधिना and अवरोधेन are also open.
 - 5.53: एकभावे, "in being one", is translated as printed, "when they become one"; एकाभावे, "when one is absent", would
-  suit the image better.
+  suit the image, but the commentary bears out the print.
 - 5.58: the second half quotes a thought with no verb; "(As for the thought,)" is supplied and the line runs on into
   5.59. The printed number is ५९, repeated.
 - 5.62: सवासनं मनो ज्ञानम् is translated as printed in both prints, "the mind with latent impressions is knowledge";
@@ -934,6 +951,13 @@ Places marked as uncertain:
   file against the Sanskrit. English lines, notes and terms were corrected where they found a word read wrongly, a
   supplied word not marked, or one Sanskrit term given in two ways without a reason; the list of terms was made one
   list. No letter of the stored Sanskrit and no status changed.
+- **2026-12-27, outside reading.** An outside reader wrote out a meaning of every passage from the Sanskrit and
+  compared it with ours. A fresh reader checked each point against the Sanskrit and the commentary printed with the
+  base text. Of 25 points, 3 were accepted, 12 in part and 4 rejected; 6 asked for no change. The sense changed in
+  4.19 and 4.24 (the great ones become bodiless) and in 5.49 (these are the Sankhyas, the others are the yogis), where
+  the lines went against the commentary. English changed as well in 1.31, 2.34, 4.12, 4.78, 5.36 and 5.119, the last
+  together with Shvetashvatara 6.22, and notes at the same places and at others. No Sanskrit letter and no status
+  changed.
 
 ## Not yet done
 

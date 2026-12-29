@@ -9,7 +9,7 @@ The 12 mantras of the Mandukya Upanishad, from the 1910 Vani Vilas print of Shan
 कार एव । यच्चान्यत्त्रिकालातीतं तदप्यों-  
 कार एव ॥ १ ॥  
 
-EN (ours): Om, this syllable, is all this. Its explanation: what has been, what is and what will be, all is Om; and whatever else is beyond the three times, that too is Om.
+EN (ours): Om, this syllable, is all this. Its explanation: what has been, what is and what will be, all is Om alone; and whatever else is beyond the three times, that too is Om alone.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 89, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n114), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf 109), is known to have lost dots. The marks supplied from the witnesses at stage 2 are all printed in the second scan. The print writes the Vedic nasal sign in इदꣳ (written ं). Witnesses, page images read once, as recorded at stage 2, not rechecked: Roer's 1850 print, PDF pp. 335 and 336: agrees in words, writing सर्वमोङ्कार where the base writes सर्वमोंकार; Basu's 1911 print (Madhva's text), PDF p. 301: agrees in words, writing सर्वमोङ्कार and तदप्योङ्कार, and the Vedic nasal sign in इदꣳ as the base does.
@@ -83,7 +83,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 96, page image read twice ind
 न्तं शिवमद्वैतं चतुर्थं मन्यन्ते स आत्मा  
 स विज्ञेयः ॥ ७ ॥  
 
-EN (ours): They hold the fourth to be not knowing turned inward, not knowing turned outward, not knowing turned both ways, not a mass of knowing, not knowing, not unknowing: not to be seen, beyond dealing, ungraspable, without mark, unthinkable, unnameable, its essence the certainty of the one self, the stilling of the spread-out world, peaceful, good, without a second. That is the self; that is to be known.
+EN (ours): They hold the fourth to be not knowing turned inward, not knowing turned outward, not knowing turned both ways, not a mass of knowing, not knowing, not unknowing: not to be seen, beyond all dealings, ungraspable, without mark, unthinkable, unnameable, its essence the certainty of the one self, the stilling of the spread-out world, peaceful, good, without a second. That is the self; that is to be known.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 103, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n128), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf 123), is known to have lost dots. The marks supplied from the witnesses at stage 2 are all printed in the second scan. The base prints अदृश्यम्, and Shankara's commentary on it repeats अदृश्यम् (printed p. 107, leaf n132). Witnesses: Roer's 1850 print, PDF pp. 373 to 376, and Basu's 1911 print (Madhva's text), PDF p. 314, both read अदृष्टम् for अदृश्यम् and एकात्म्यप्रत्ययसारं for एकात्मप्रत्ययसारं (looked at again at the stage 5 review, 2026-12-22); the base is kept. As recorded at stage 2, not rechecked: Roer reads नाप्रज्ञं for नाप्रज्ञम् and divides नान्तः प्रज्ञं, न बहिः प्रज्ञं, नोभयतः प्रज्ञं, न प्रज्ञानघनं and न प्रज्ञं; Basu divides न बहिःप्रज्ञं, न प्रज्ञानघनं and न प्रज्ञं; otherwise both agree in words.
@@ -145,7 +145,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 115, page image read twice in
 मः शिवोऽद्वैत एवमोंकार आत्मैव संवि-  
 शत्यात्मनात्मानं य एवं वेद ॥ १२ ॥  
 
-EN (ours): Without measure is the fourth: beyond dealing, the stilling of the spread-out world, good, without a second. Thus Om is the self itself. Who knows this enters the self by the self.
+EN (ours): Without measure is the fourth: beyond all dealings, the stilling of the spread-out world, good, without a second. Thus Om is the self itself. Who knows this enters the self by the self.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 118, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n143), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf 138), is known to have lost dots. The marks supplied from the witnesses at stage 2 are all printed in the second scan. The base prints ओंकार, with its dot, and य एवं वेद once. Witnesses: Roer's 1850 print, PDF pp. 400 and 401: reads एवमोङ्कार, संविशत्यात्मनाऽऽत्मानं and य एवं वेद twice at the end (as recorded at stage 2, not rechecked); Basu's 1911 print (Madhva's text), PDF p. 333: य एवं वेद twice at the end (looked at again at the stage 5 review, 2026-12-22), एवमोङ्कार and संविशत्यात्मनाऽऽत्मानं (as recorded at stage 2, not rechecked). The base's single य एवं वेद is kept.

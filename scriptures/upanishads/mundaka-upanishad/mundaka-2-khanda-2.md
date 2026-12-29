@@ -8,7 +8,7 @@ The second khanda of the second Mundaka of the Mundaka Upanishad (द्वि�
 एजत्प्राणन्निमिषच्च यदेतज्जानथ सदसद्वरेण्यं  
 परं विज्ञानाद्यद्वरिष्ठं प्रजानाम् ॥ १ ॥  
 
-EN (ours): Shining and near, moving in the cave (of the heart), is the great abode; in it is set all that moves, breathes and blinks. Know it as what is and what is not, the most to be desired, beyond the knowing of creatures, the highest.
+EN (ours): Manifest and near, known as the one that moves in the cave (of the heart), it is the great abode; in it is set all that moves, breathes and blinks. Know it as what is and what is not, to be desired, beyond the knowing of creatures, the best of all.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 44, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n69), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n63), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 299 and 300: reads परविज्ञानात् for परं विज्ञानात्, no anusvara printed; otherwise agrees in words, गुहाचरन्नाम joined by sandhi; Basu's 1911 print (Madhva's text), PDF p. 254: agrees in words, गुहाचरन्नाम joined by sandhi; its gloss explains सर्वम् अर्पितम् and names समर्पितम्, which its mantra has, as another reading.
@@ -21,7 +21,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 44, page image read twice ind
 तदेतत्सत्यं तदमृतं  
 तद्वेद्धव्यं सोम्य विद्धि ॥ २ ॥  
 
-EN (ours): That which is radiant and finer than the finest, in which the worlds and those who live in them rest: that is the imperishable Brahman; it is breath, speech and mind; it is the true, the deathless. It is the target to be pierced: pierce it, my dear.
+EN (ours): That which is radiant and finer than the finest, in which the worlds and those who live in them rest: that is the imperishable Brahman; it is breath, speech and mind; it is the true, the deathless. It is (the target) to be pierced: pierce it, my dear.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 45, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n70), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n64), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 300 and 301: omits च after यदणुभ्योऽणु; otherwise agrees in words, यस्मिन् लोका without sandhi; Basu's 1911 print (Madhva's text), PDF p. 255: omits च after यदणुभ्योऽणु in the mantra (its gloss has च); otherwise agrees in words, printing बिद्धि for विद्धि. Roer and Basu omit च after यदणुभ्योऽणु; the Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 30, page image read once, has it, as the base does.
@@ -32,7 +32,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 45, page image read twice ind
 आयम्य तद्भावगतेन चेतसा  
 लक्ष्यं तदेवाक्षरं सोम्य विद्धि ॥ ३ ॥  
 
-EN (ours): Take up the great weapon, the bow of the Upanishad, and set on it an arrow sharpened by worship; draw it with a mind given wholly to that, and know that imperishable as the target, my dear.
+EN (ours): Take up the great weapon, the bow of the Upanishad, and set on it an arrow sharpened by meditation; draw it with a mind given wholly to that, and pierce the target, that same imperishable, my dear.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 46, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n71), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n65), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The second scan prints संदधीत with its anusvara, the form Shankara's commentary on the page explains (read in the first scan, its dots lost, as सदधीत सधान कुर्यात्, that is संदधीत संधानं कुर्यात्). Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF p. 302: reads सन्धीयत for संदधीत and सौम्य for सोम्य; otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 256: reads संधयीत for संदधीत in the mantra and in its gloss, which names संदधीत as another reading; otherwise agrees in words. The first read of Basu had सन्धीयत, and that of Roer did not note सौम्य; a third, enlarged look on 2026-12-24 shows संधयीत in Basu and सौम्य in Roer. The Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 31, page image read once, reads संधयीत and records संधीयत from four manuscripts and संदधीत as a written reading. What the base reads is not in doubt; the readings give the same sense, and the base is kept.
@@ -43,7 +43,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 46, page image read twice ind
 अप्रमत्तेन वेद्धव्यं  
 शरवत्तन्मयो भवेत् ॥ ४ ॥  
 
-EN (ours): Om is the bow, the self is the arrow, and Brahman is called the target. It is to be hit by one who does not waver; then, like the arrow in its target, one becomes one with it.
+EN (ours): Om is the bow, the self is the arrow, and Brahman is called the target. It is to be hit by one who does not waver; then, like the arrow (in its target), one becomes one with it.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 47, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n72), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n66), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 302 and 303: agrees; Basu's 1911 print (Madhva's text), PDF p. 256: agrees.
@@ -65,7 +65,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 48, page image read twice ind
 ओमित्येवं ध्यायथ आत्मानं  
 स्वस्ति वः पाराय तमसः परस्तात् ॥ ६ ॥  
 
-EN (ours): Where the channels of the body meet like spokes at a hub, within (the heart), it moves, born in many ways. Meditate on the self as Om. May you cross safely to the far shore beyond darkness.
+EN (ours): Where the channels (of the body) meet like spokes at a hub, there, within (the heart), it moves, born in many ways. Meditate on the self as Om. May you cross safely to the far shore beyond darkness.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 49, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaf n74), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaf n68), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 304 and 305: agrees in words, writing ओम् with the sign ॐ; Basu's 1911 print (Madhva's text), PDF p. 258: agrees in the mantra, writing ओम् with the sign ॐ; its gloss names पराय as another reading for पाराय, the base kept.
@@ -80,7 +80,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 49, page image read twice ind
 तद्विज्ञानेन परिपश्यन्ति धीरा  
 आनन्दरूपममृतं यद्विभाति ॥ ७ ॥  
 
-EN (ours): The one who knows all and understands all, whose greatness this is on earth, is set in the space within the divine city of Brahman (the heart). Made of mind, guiding breath and body, it rests in food, close to the heart. By knowing it, the wise see shining forth that deathless form of bliss.
+EN (ours): The one who knows all and understands all, whose greatness this is on earth, is set in the space within the divine city of Brahman (the heart). Made of mind, guiding breath and body, it rests in food, having set the heart (in the hollow of its lotus). By knowing it, the wise see shining forth that deathless form of bliss.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed pp. 49 to 51, page image read twice independently on 2026-12-22 from the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaves n74 to n76), the two reads agreeing on every letter. The scan first used, archive.org `wg1060` (leaves n68 to n70), read twice on 2026-12-14, is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print reads व्योमन्यात्मा, in both reads of each scan, a letter short of the locative व्योम्नि; व्योम्न्यात्मा stored, corrected from Roer and Basu. Witnesses, each page image read twice independently on 2026-12-14 and 2026-12-24: Roer's 1850 print, PDF pp. 305 to 307: agrees in words, differing in spelling only, including व्योम्न्यात्मा; Basu's 1911 print (Madhva's text), PDF p. 259: agrees, including व्योम्न्यात्मा. The print numbers this verse 7 and 8, setting ॥ ७ ॥ after its fourth line and ॥ ८ ॥ at its end; it is one verse in Shankara's numbering, as Roer and Basu print it (Basu: "MANTRA 7 (continued.)"), and both marks are written ॥ ७ ॥ here. The Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 33, page image read once: one verse, with व्योम्न्यात्मा, as stored.
