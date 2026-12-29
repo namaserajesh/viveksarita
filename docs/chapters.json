@@ -8023,6 +8023,103 @@
    }
   }
  },
+ "scriptures/niti/garuda-niti-sara/chapter-108.md": {
+  "intro": [
+   "Chapter 108 only, 29 verses, from the Khemraj print (see README.md), folio 69 (leaf 157, verses 1 to 20 and the start of 21) and folio 70 (leaf 158, the rest). Read twice on 2026-12-29 by one agent, then read afresh by a reviewer and corrected to the page; no verse is print-checked. Witness: the Jivananda Vidyasagara print of 1890, printed pp. 266 to 268 (leaves n285 to n287), compared verse by verse. No English meanings yet: stage 3 is not done. The speaker line सूत उवाच stands before verse 1 in both prints and is not stored as a verse."
+  ],
+  "sections": [],
+  "text": "Garuda Niti-sara",
+  "title": "Garuda Purana Niti-sara, chapter 108",
+  "verses": {
+   "101": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: differs in words: परदारं परार्थञ्च परिहासं परस्त्रिया for परीवादं परार्थं च परिहासं परस्त्रियम्; the base reading is kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "109": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "117": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "125": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "13": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "133": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "141": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words; its third सा is printed मा. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "149": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: differs in words: हिता स्नाता for नित्य स्नाता and अल्पभक्ताल्पभाषिणी for अल्पभुक्ताल्पभाषी च; the base readings are kept. The base print's footnotes give हितास्नाता and भाषिणी as other readings. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "157": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: differs in words: ऋतुकामिनी for त्वृतुकामिनी; the base reading is kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "165": {
+    "check": "base: the Khemraj print, folios 69 and 70, leaves 157 and 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: differs in word order: देवेन्द्रो न स मानुषः for स देवेन्द्रो न मानुषः; the base reading is kept. The base prints भवेद्भाय्या without the reph, a slip of type; भवेद्भार्य्या is stored, as the witness has it. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "173": {
+    "check": "base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words; it prints वादास्या as one word. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "181": {
+    "check": "base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed pp. 267 and 268 (leaves n286 and n287), read once on 2026-12-29: differs in words: श्रितान्यत्र for श्रितान्यञ्च; the base reading is kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "189": {
+    "check": "base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "197": {
+    "check": "base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: agrees in words; ससर्पे is printed ममर्पे there. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "205": {
+    "check": "base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "21": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: differs in words: दुष्टस्य चैव for अदुष्टस्य तु; the base reading is kept, though the witness reading is the one the sense expects. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "213": {
+    "check": "base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: differs in words: व्यालीकण्ठप्रदेशादपि च फणभृतो भीषणा for व्यालीकण्ठप्रदेशाह्यपि च फणभृद्भीषणा; the base reading is kept. Two slips of type in the base are corrected: फणभृंद्भीषणा, with a stray dot, to फणभृद्भीषणा, and विराक्त to विरक्ता, as the witness has it. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "223": {
+    "check": "base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: does not have this verse; its verse 28 is the base print's verse 29. The base print sets a parenthetical passage and a question mark in this verse, both kept as printed. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "231": {
+    "check": "base: the Khemraj print, folio 70, leaf 158, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 268 (leaf n287), read once on 2026-12-29: its verse 28; differs in words: धृतिः कः for धृतिं कः; the base reading is kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "29": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "37": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "45": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "5": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "53": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "61": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: differs in words: चरते for हरते and वर्द्धते for वर्तते; the base readings are kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "69": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 266 (leaf n285), read once on 2026-12-29: differs in words: सूक्ष्माचारान्तरेण for सूक्ष्मचारान्तरेण; the base reading is kept. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "77": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed pp. 266 and 267 (leaves n285 and n286), read once on 2026-12-29: agrees in words; इममूचे is printed इममूचै there. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "85": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   },
+   "93": {
+    "check": "base: the Khemraj print, folio 69, leaf 157, read twice by one agent on 2026-12-29, then read afresh from the enlarged page by a reviewer the same day and corrected to the page (see README.md, Corrections log). Witness: the Jivananda print of 1890, printed p. 267 (leaf n286), read once on 2026-12-29: agrees in words. Chanakya parallel not checked: no pre-1930 Chanakya print was opened in this build."
+   }
+  }
+ },
  "scriptures/niti/krishna-niti/karna-8-49-truth-and-falsehood.md": {
   "intro": [
    "**Context.** On the seventeenth day of the war, Yudhishthira, wounded by Karna, taunts Arjuna for not having killed Karna yet and tells him to hand his bow Gandiva to someone else. Arjuna has a secret vow to kill anyone who says that, and he draws his sword on his eldest brother. Krishna stops him with a lesson on dharma: a vow kept to the letter can be the greater wrong; non-violence ranks above literal truth; there are cases where a lie is the right act and the plain truth a sin. He tells two stories: Balaka the hunter, who went to heaven for killing a creature bent on destroying all life, and Kaushika the ascetic, who went to hell for truthfully telling robbers where their victims were hiding. He then gives Arjuna a way to keep his vow without murder: insult the king once by calling him \"you\" (त्वम्), which for an elder is a kind of death, and then fall at his feet and apologize. (Arjuna does so, then threatens to kill himself, and Krishna gives a second remedy, self-praise: 8.49.72 onward, not stored.)",

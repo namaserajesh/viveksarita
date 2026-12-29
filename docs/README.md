@@ -10,8 +10,8 @@ Every edge says how we know it:
 
 | Basis | Meaning | Edges |
 |---|---|---|
-| `text` | the files' own structure | 8,972 |
-| `derived` | a fixed rule anyone can rerun | 1,482 |
+| `text` | the files' own structure | 9,001 |
+| `derived` | a fixed rule anyone can rerun | 1,486 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,148 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,454 |
 
@@ -23,12 +23,12 @@ Every edge says how we know it:
 | feeling | 33 |
 | saying | 268 |
 | situation | 253 |
-| text | 80 |
+| text | 81 |
 | theme | 41 |
-| verse | 8,972 |
+| verse | 9,001 |
 
-**Repeated lines (derived):** 506 verse pairs share an identical half-line and 976 share a
-near-identical one (4-gram overlap of at least 0.6). Negative controls: 1 of
+**Repeated lines (derived):** 510 verse pairs share an identical half-line and 976 share a
+near-identical one (4-gram overlap of at least 0.6). Negative controls: 0 of
 200,000 fixed pseudo-random line pairs and 256 of 945 near pairs re-scored against the
 next verse reached the threshold.
 
@@ -756,7 +756,7 @@ flowchart TD
 
 ## The same line in two texts
 
-346 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
+350 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
 
 | Verse | Also in | Match |
 |---|---|---|
@@ -1000,6 +1000,8 @@ flowchart TD
 | [Brihajjabala 8.9](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L101) | [Paingala 4.30](../scriptures/upanishads/paingala-upanishad/paingala.md#L802) | identical |
 | [Brihajjabala 8.9](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L101) | [Skanda 14](../scriptures/upanishads/skanda-upanishad/skanda.md#L154) | identical |
 | [Brihajjabala 8.9](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L101) | [Subala 6.7](../scriptures/upanishads/subala-upanishad/subala.md#L450) | identical |
+| [Chanakya 1.4](../scriptures/niti/chanakya-niti/chapter-01.md#L34) | [Garuda Niti-sara 108.4](../scriptures/niti/garuda-niti-sara/chapter-108.md#L29) | identical |
+| [Chanakya 1.5](../scriptures/niti/chanakya-niti/chapter-01.md#L43) | [Garuda Niti-sara 108.25](../scriptures/niti/garuda-niti-sara/chapter-108.md#L197) | identical |
 | [Chanakya 1.6](../scriptures/niti/chanakya-niti/chapter-01.md#L54) | [Vidura 5.37.17](../scriptures/niti/vidura-niti/chapter-37.md#L176) | identical |
 | [Chanakya 10.2](../scriptures/niti/chanakya-niti/chapter-10.md#L14) | [Uddhava 11.18.16](../scriptures/gita/uddhava-gita/chapter-18.md#L162) | identical |
 | [Chanakya 10.7](../scriptures/niti/chanakya-niti/chapter-10.md#L61) | [Niti Shataka 13](../scriptures/niti/niti-shataka/section-01.md#L145) | identical |
@@ -1007,11 +1009,13 @@ flowchart TD
 | [Chanakya 12.6](../scriptures/niti/chanakya-niti/chapter-12.md#L66) | [Niti Shataka 93](../scriptures/niti/niti-shataka/section-09.md#L62) | identical |
 | [Chanakya 13.12](../scriptures/niti/chanakya-niti/chapter-13.md#L104) | [Maitrayani 4.3.11](../scriptures/upanishads/maitrayani-upanishad/maitrayani.md#L443) | identical |
 | [Chanakya 13.18](../scriptures/niti/chanakya-niti/chapter-13.md#L158) | [Niti Shataka 89](../scriptures/niti/niti-shataka/section-09.md#L17) | identical |
+| [Chanakya 14.20](../scriptures/niti/chanakya-niti/chapter-14.md#L184) | [Garuda Niti-sara 108.26](../scriptures/niti/garuda-niti-sara/chapter-108.md#L205) | identical |
 | [Chanakya 16.1](../scriptures/niti/chanakya-niti/chapter-16.md#L5) | [Vairagya Shataka 11](../scriptures/kavya/vairagya-shataka/verses-011-020.md#L5) | identical |
 | [Chanakya 17.12](../scriptures/niti/chanakya-niti/chapter-17.md#L122) | [Niti Shataka 71](../scriptures/niti/niti-shataka/section-07.md#L17) | identical |
 | [Chanakya 17.4](../scriptures/niti/chanakya-niti/chapter-17.md#L36) | [Niti Shataka 55](../scriptures/niti/niti-shataka/section-05.md#L42) | identical |
 | [Chanakya 3.10](../scriptures/niti/chanakya-niti/chapter-03.md#L92) | [Krishna Niti 5.126.48](../scriptures/niti/krishna-niti/udyoga-5-126-reply-and-counsel-to-elders.md#L393) | identical |
 | [Chanakya 3.10](../scriptures/niti/chanakya-niti/chapter-03.md#L92) | [Vidura 5.37.16](../scriptures/niti/vidura-niti/chapter-37.md#L165) | identical |
+| [Chanakya 6.7](../scriptures/niti/chanakya-niti/chapter-06.md#L67) | [Garuda Niti-sara 108.7](../scriptures/niti/garuda-niti-sara/chapter-108.md#L53) | identical |
 | [Garuda 4](../scriptures/upanishads/garuda-upanishad/garuda.md#L44) | [Shukarahasya 27](../scriptures/upanishads/shukarahasya-upanishad/shukarahasya.md#L296) | identical |
 | [Gita 13.13](../scriptures/gita/bhagavad-gita/chapter-13.md#L111) | [Shvetashvatara 3.16](../scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-3.md#L165) | identical |
 | [Gita 13.14](../scriptures/gita/bhagavad-gita/chapter-13.md#L119) | [Shvetashvatara 3.17](../scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-3.md#L175) | identical |
