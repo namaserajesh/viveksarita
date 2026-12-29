@@ -125,6 +125,8 @@ EN (ours): The one master over the many who do not act, who makes one seed many:
 Status: witness-checked
 Check: base: Varma 1916, printed p. 108, page image read twice independently on 2026-12-14 (letters (A file garbled at बीजं, B and witness agree; B stored)). Witness: Nirnaya printed p. 126: agrees in words.
 
+**Do not use in groups:** lasting happiness for the wise who see him within, "and no one else": never pointed at someone on another path or without belief, or at someone unhappy as if the fault were theirs. Readable, never guidance.
+
 ## 6.13
 
 नित्यो नित्यानां चेतनश्चेतनानामेको बहूनां यो विदधाति  
@@ -156,6 +158,8 @@ EN (ours): One swan in the midst of this world, he alone is the fire set in the 
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 112, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: reads हँसो with candrabindu for base हंसो; otherwise agrees in words.
+
+**Do not use in groups:** "one goes beyond death; there is no other path": said to someone dying or bereaved it reads as a promise of escape from death, and said to someone on another path it puts their faith down. Readable, never guidance.
 
 ## 6.16
 
@@ -207,6 +211,8 @@ EN (ours): Only when people can roll up space like a skin will there be an end o
 Status: print-checked
 Check: base: Varma 1916, printed p. 116, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 127: agrees in words.
 
+**Do not use in groups:** an end of sorrow without knowing God is set beside rolling up space like a skin, as a thing that cannot be: never said to someone in sorrow or without belief, as if their sorrow could not end. Readable, never guidance.
+
 ## 6.21
 
 तपःप्रभावाद्देवप्रसादाच्च ब्रह्म ह श्वेताश्वतरोऽथ विद्वान् ।  
@@ -227,6 +233,8 @@ EN (ours): The highest secret in the Vedanta, taught in an earlier age, must not
 Status: print-checked
 Check: base: Varma 1916, printed p. 118, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 127: agrees in words.
 
+**Do not use in groups:** the highest secret must not be given to one whose mind is not calmed, and never to anyone who is neither son nor pupil: a rule of that time about whom to teach, never a reason to keep this teaching from anyone, or a word against a person without children or a teacher. Readable, never guidance.
+
 ## 6.23
 
 यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ । तस्यैते कथिता  
@@ -236,3 +244,5 @@ EN (ours): For the great self who has highest devotion to God, and as to God so 
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 119, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 127: agrees in words.
+
+**Do not use in groups:** highest devotion to God, "and as to God so to the teacher": never a reason to obey, pay or stay with a teacher who harms, or to keep silent about one. Readable, never guidance.

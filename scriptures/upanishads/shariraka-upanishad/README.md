@@ -5,8 +5,8 @@ The *Shariraka Upanishad*: 20 numbered passages: prose, with verses at 8 to 11 a
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
-not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29: Index A (3 passages), Index B (2), the do-not-use list and 9 caution lines, with MAP candidates listed below and no MAP rows yet. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the
+Corrections log). The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text शारीरकोपनिषत् (the 1925 print adds ॥ ६५ ॥, its number in that book, and closes it
@@ -17,17 +17,18 @@ again in the commentary's closing line, शारीरकोपनिषद्�
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
-> The Shariraka Upanishad sets out what a person is made of, as a set of lists. The body is a coming together of
-> earth, water, fire, air and space (1). The five organs of knowledge and the five organs of action have their objects
-> in these elements (2 to 3), and the inner instrument is fourfold: mind, intellect, ego and thought (4). Parts and
-> states of the body are shared out among the elements (5), and each element has its own qualities, from five in earth
-> to one in space (6). Next come the three qualities, sattva, rajas and tamas, with the marks of each (7 to 13). Four
-> states follow, waking, dream, deep sleep and the fourth, told apart by the instruments at work in them (14). The
-> living self is named the knower of the field (15), and the subtle body is made of seventeen parts (16). The text
-> ends with a count: eight natures and their modifications make twenty-three principles (17 to 19), the unmanifest is
-> the twenty-fourth, and the person is beyond (20).
+> The Shariraka Upanishad sets out what a person is made of, as a set of lists (1, 17 to 20). The body is a coming
+> together of earth, water, fire, air and space (1). The five organs of knowledge and the five organs of action have
+> their objects in these elements (2 to 3), and the inner instrument is fourfold: mind, intellect, ego and thought
+> (4). Parts and states of the body are shared out among the elements (5), and each element has its own qualities,
+> from five in earth to one in space (6). Next come three qualities of another kind, sattva (clarity), rajas (drive)
+> and tamas (dullness), with the marks of each (7 to 13). Four states follow, waking, dream, deep sleep and the
+> fourth, told apart by the instruments at work in them (14). The living self is named the knower of the field, which
+> is the body (15), and the subtle body is made of seventeen parts (16). The text ends with a count: eight natures,
+> ten organs and five objects make twenty-three principles (17 to 19), the unmanifest is the twenty-fourth, and the
+> person is beyond (20).
 
 ## Numbering
 
@@ -182,6 +183,60 @@ Places marked as uncertain:
   nature).
 - 20: चतुर्विंशतिः is a cardinal, twenty-four; taken as the twenty-fourth.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Shariraka is an old set of lists of the body, the organs, the three qualities and the principles, inside the Upanishads' own account of a person; it is not medical knowledge, and in a mixed-faith thread the references in `../../../sayings/` are the ones to use instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`shariraka.md`](shariraka.md),
+   copy the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
+   gives, unless the row says otherwise.
+2. Format: `Shariraka 1: "यत् कठिनं सा पृथिवी" (What is hard is earth).`
+3. Hard lines apply: a line supports the point and never labels a person. The three qualities (7 to 13) are never quoted to call anyone sattvic, rajasic or tamasic, and nothing here is quoted as medical fact or as a diagnosis.
+4. **Never hand the lists of marks (8, 9, 11) to someone ill, exhausted, depressed or grieving, or about their sexual life, possessions or belief, as a verdict on them,** and never quote 12 or 13 to rank people, families or castes. The passages that read worst that way are in the do-not-use list below.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| The body as a coming together of the five elements, as this text lists them | **1** | अथातः पृथिव्यादिमहाभूतानां समवायं शरीरम् | Now, then: the body is a coming together of the great elements, earth and the rest. What is hard is earth, what is liquid is water, what is hot is fire, what moves about is air, what is hollow is space. Quote the first sentence only; the rest says what is hard is earth, what is liquid is water, and so on. An old list, never a statement about anyone's body or health |
+| Five qualities in earth down to one in space, in a talk on the elements | **6** | शब्दस्पर्शरूपरसगन्धाः पृथिवीगुणाः । शब्दस्पर्शरूपरसाश्चापां गुणाः । शब्दस्पर्शरूपाण्यग्निगुणाः । शब्दस्पर्शाविति वायुगुणौ । शब्द एक आकाशस्य | Sound, touch, form, taste and smell are the qualities of earth. Sound, touch, form and taste are the qualities of water. Sound, touch and form are the qualities of fire. Sound and touch are the two qualities of air. Sound alone is (the quality) of space. The whole passage. Sound, touch, form, taste and smell are shared out among the elements in a pattern; never quote the pattern as physics or as a remark on anyone's senses |
+| Four states named: waking, dream, deep sleep and the fourth | **14** | जाग्रत्स्वप्नसुषुप्तितुरीयमिति चतुर्विधा अवस्थाः | Waking, dream, deep sleep and the fourth: the states are of four kinds. Waking is joined with fourteen instruments: the organs of knowledge, the organs of action and the fourfold inner instrument. Dream is joined with the fourfold inner instrument alone. Deep sleep has thought as its one instrument. The fourth is joined with the bare living being alone. Quote the first sentence only; the rest tells the states apart by the instruments at work in them. Never use the list to diagnose anyone's sleep or state of mind |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Naming the inner instrument: mind, intellect, ego and thought | **4** | मनोबुद्धिरहंकारश्चित्तमित्यन्तःकरणचतुष्टयम् | Mind, intellect, ego and thought: this is the fourfold inner instrument. Of these, in order, these objects have the nature of intention and wavering, determination, self-regard, and retention. The place of the mind is the end of the throat, of the intellect the face, of the ego the heart, of thought the navel. Quote the first sentence only; the rest gives their objects and their places in the body. A list for noticing one's own mind at work, never a diagnosis and never a label for another person |
+| Noticing self-regard in oneself: "I am the doer, I am the enjoyer" | **10** | अहं कर्ताऽस्म्यहं भोक्ताऽस्म्यहं वक्ताऽभिमानवान् | I am the doer, I am the enjoyer, I (am) the speaker, full of self-regard: these are declared by the best knowers of Brahman to be the qualities of the rajasic (one). Quote the first half only; the second half declares these the qualities of the rajasic one. For one's own decisions only: never call oneself or anyone else rajasic, or any fixed kind of person, from this list |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 3 | The anus and generative organ named, with discharge and joy: never to a child or as a remark on a body. Never guidance |
+| 5 | Bodily fluids, sexual union, hunger, fear and anger listed as plain matter: never to a child, and no verdict on fear, anger, appetite or fatigue. Never guidance |
+| 8 | Chastity and not hoarding among the marks of goodness: no verdict on anyone's sexual life or possessions. Never guidance |
+| 9 | Belief among the marks of goodness: no judgment on someone who does not believe. Never guidance |
+| 10 | "I am the doer, I am the enjoyer", the marks of the rajasic: no verdict on anyone's character. In Index B for its first half, as private counsel only |
+| 11 | Sleep, tiredness and sexual union beside theft as marks of darkness: no verdict on someone ill, exhausted, depressed or grieving, or on a sexual life. Never guidance |
+| 12 | Above, middle and below for the three kinds: never to rank people, families or castes. Never guidance |
+| 13 | Blindness as a figure for the lowest state, and dharma knowledge ranked below right knowledge: wounds someone blind or losing sight, and is never leave to drop a duty. Never guidance |
+| 18 | The anus and generative organ named again, in the count of the organs: never to a child or as a remark on a body. Never guidance |
+
+The rest of the text (1, 2, 4, 6, 7, 14, 15, 16, 17, 19, 20) carries no caution line. Of these, 2, 7, 15, 16, 17, 19 and 20 are in no index: 7 is the heading for the three qualities, and 17, 19 and 20 belong to the closing count of the principles.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
+**MAP candidates.** No rows are added to `MAP.md` yet. Candidates for a later change, from the indexes above:
+
+- The elements and their qualities, as old lists for discussion: Shariraka 1 and Shariraka 6 (Index A).
+- Waking, dream, deep sleep and the fourth, named: Shariraka 14 (Index A).
+- The inner instrument, and noticing self-regard in oneself: Shariraka 4 and Shariraka 10 (Index B).
+
 ## Corrections log
 
 - **2026-12-23, ingest.** Two readers transcribed the 20 passages from the page images of the 1921 Adyar print, each
@@ -201,23 +256,15 @@ Places marked as uncertain:
   base text. The sense changed in 9 (doing no harm to the self) and 15 (the living being and the supreme self both
   stand in the middle). English changed as well in 2, 7 and 18. No Sanskrit letter and no status changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (2), the do-not-use list, MAP candidates (no MAP rows), and a caution line in the block of 9 passages, with their rows in `docs/caution-labels.tsv`. Every caution lead under Not yet done was tested against its passage; no lead was dropped. The introduction stays a draft, waiting for approval. In `docs/texts.json` the unit is now `parts`, since the text is held in one file. No Sanskrit, English line or status was changed, and no `Guide: yes` line, release or cover was added.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
+
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **3:** Never quote to a child, or to anyone as a remark on their body: it names excretion and the sexual organ.
-  - **5:** Never quote to a child, or to someone struggling with fear, anger, appetite or fatigue as a verdict on
-    them: it lists bodily fluids, sexual union and these states as plain matter.
-  - **8:** Never quote to anyone as a verdict on their sexual life or their possessions: it counts chastity and not
-    hoarding among the marks of goodness.
-  - **9:** Never quote to someone who does not believe, as a judgment on their character: it counts belief among the
-    marks of goodness.
-  - **11:** Never quote to someone who is ill, exhausted, depressed or grieving, or to anyone about their sexual life:
-    it sets sleep, tiredness and sexual union beside theft as marks of darkness.
-  - **12:** Never quote to rank people, families or castes: it places kinds of people higher and lower.
-  - **13:** Never quote to someone who is blind or losing their sight: it uses blindness as a figure for the lowest
-    state. Never quote it to anyone as a reason to drop their duties: it ranks knowledge of dharma below right
-    knowledge.
+- **MAP rows:** none yet; the candidates are listed above, under MAP candidates.
+
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.

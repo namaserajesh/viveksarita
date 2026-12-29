@@ -56,3 +56,5 @@ EN (ours): By this knowing self he rose up from this world, won all he desired i
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 293, page image read twice independently on 2026-12-22 from the clear scan (leaf n318; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 30, page image read once on 2026-12-22: adds इत्योम् after the last समभवत्; otherwise agrees in words, writing आप्त्वाऽमृतः with an avagraha.
+
+**Do not use in groups:** rising from this world to a heavenly world, all desires won and deathlessness: never a word for someone bereaved, ill or in crisis, as a promise about what follows death. Readable, never guidance.

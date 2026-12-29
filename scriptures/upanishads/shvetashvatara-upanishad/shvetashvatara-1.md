@@ -113,6 +113,8 @@ EN (ours): Knowing God, all bonds fall away; with afflictions worn out, birth an
 Status: print-checked
 Check: base: Varma 1916, printed p. 19, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words.
 
+**Do not use in groups:** an end of birth and death, and lordship over all "at the breaking of the body": to someone dying or bereaved it reads as a promise about what follows death, and to someone in crisis as an invitation. Readable, never guidance.
+
 ## 1.12
 
 एतज्ज्ञेयं नित्यमेवाऽऽत्मसंस्थं नातः परं वेदितव्यं हि किंचित् ।  

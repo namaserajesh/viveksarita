@@ -6,8 +6,9 @@ The *Vajrasuchika Upanishad*: 9 numbered passages, one verse and eight of prose,
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review) done
-2026-12-23, its fixes applied the same day (see the Corrections log). Stage 4 (indexes, MAP rows, caution lines) is not
-done. The introduction below is a draft. The text is registered in `docs/texts.json` with `released: false`.
+2026-12-23, its fixes applied the same day (see the Corrections log). Stage 4 (indexes and caution lines) done
+2026-12-29; no MAP row is added, and MAP candidates are listed below. The introduction below is approved after cross review (see the
+Corrections log). The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text वज्रसूचिकोपनिषत् (the 1925 print adds ॥ ३८ ॥, its number in that book, and closes
 it इति वज्रसूच्युपनिषत्समाप्ता), so the registry's Devanagari title is वज्रसूचिकोपनिषत्.
@@ -15,17 +16,20 @@ it इति वज्रसूच्युपनिषत्समाप्त�
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
-> The Vajrasuchika, the diamond needle, calls itself a teaching that splits ignorance open (1). It starts from the
-> four classes and the saying that the Brahmin is chief among them, and asks who a Brahmin is, offering six answers
-> (2). It rejects each. The living being is of one form through all its bodies (3). The body is made of the same five
-> elements in everyone, and no rule ties a color to a class (4). Birth fails because great seers were born of animals,
-> grass, an anthill or a jar (5). Knowledge fails because many Kshatriyas and others see the highest truth too (6).
-> Action drives all creatures alike (7), and many who are not Brahmins give gold as the righteous do (8). The text
-> then gives its own answer: a Brahmin is whoever has directly realized the self that is without a second, and so
-> lives free of desire, envy, delusion and ego; in no other way is being a Brahmin established. It ends by telling the
-> hearer to contemplate the self as Brahman (9).
+> The Vajrasuchika, the diamond needle, calls itself a teaching that splits ignorance open (1). It names the four
+> classes, Brahmin, Kshatriya, Vaishya and Shudra, and reports the saying of the Veda and the smritis, the remembered
+> texts, that the Brahmin is chief among them. Then it asks who is called a Brahmin, and offers six answers (2). It
+> rejects each in turn (3 to 8). The living being is of one form through all its bodies (3). The body is made of the
+> same five elements in everyone, and no rule ties a color to a class (4). Birth fails because great seers were born of
+> animals, grass, an anthill or a jar, and many stand at the front as seers by knowledge, even without Brahmin birth
+> (5). Knowledge fails because many Kshatriyas and others see the highest truth too (6), action because it drives all
+> creatures alike (7), and the righteous person because many Kshatriyas and others are givers of gold (8). The text
+> then gives its own answer: a Brahmin is whoever has directly realized the self, which is without a second and
+> without birth, and so lives free of desire, envy, delusion and ego; in no other way is being a Brahmin established
+> (9). It leaves the saying about the Brahmin's rank as it stands, and answers only who the word names (2, 9). It ends
+> by telling the hearer to contemplate the self as Brahman (9).
 
 ## Numbering
 
@@ -134,6 +138,63 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
 - 9: भाव in भावमात्सर्यतृष्णा...रहितः is unusual in a list of faults; given as "the (six) states" with the commentary
   (षड्भावः). "Feeling" is the other sense of the word.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Vajrasuchika asks who is
+   called a Brahmin and sets aside living being, body, birth, knowledge, action and the righteous person before
+   answering by realization of the self; it speaks from within the tradition whose classes it names; in a mixed-faith
+   thread, use the references in `../../../sayings/` instead.
+1. Index A is empty, so no line here is for a group. For your own decisions, pick from Index B, open
+   [`vajrasuchika.md`](vajrasuchika.md), copy the Sanskrit exactly, and give the reference and our meaning in the same
+   message. Quote only the line the row gives, unless the row says otherwise.
+2. Format: `Vajrasuchika 9: "सच्चिदानन्दमात्मानमद्वितीयं ब्रह्म भावयेदात्मानं सच्चिदानन्दं ब्रह्म भावयेदित्युपनिषत्" (one should
+   contemplate the self as Brahman, being, consciousness and bliss, without a second; one should contemplate the self
+   as Brahman, being, consciousness and bliss. This is the Upanishad), for one's own reading only.`
+3. Hard lines apply: a line supports the point and never labels a person. Index A is empty, so no line here is for
+   a group. Every passage is in the do-not-use list below, and the one Index B line is for one's own decisions only.
+4. Never quote any passage to a person about their caste, class, birth, parentage or skin color, and never to tell
+   a person that they are, or are not, a real Brahmin. Passage 2, which names the four classes and the Brahmin as
+   chief, is never quoted alone or cut off from passages 3 to 9, which set birth and the rest aside.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+None. Every passage argues about who is called a Brahmin, naming the classes, birth, parentage or the definition
+itself, so no line is offered for a group; see the do-not-use list below.
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Contemplating the self as Brahman, for oneself | **9** | सच्चिदानन्दमात्मानमद्वितीयं ब्रह्म भावयेदात्मानं सच्चिदानन्दं ब्रह्म भावयेदित्युपनिषत् | Then who is called a Brahmin? Whoever has made the self directly evident, like an amalaka fruit in the palm of the hand: the self without a second, without birth, quality or deed, free of all faults such as the six waves and the six states, whose own nature is truth, knowledge, bliss and the endless, in itself without distinctions, the support of every imagining, present as the inner ruler of all beings without exception, running through (all) within and without like space, whose nature is unbroken bliss, beyond measure, to be known by experience alone, shining as directly present; and who, having thereby reached the goal, lives free of faults such as desire and passion, endowed with calm, self-control and the like, free of the (six) states, envy, thirst, hope, delusion and the like, with a mind untouched by show, ego and the rest: that one alone, who has the marks thus stated, is a Brahmin. This is the intent of shruti, smriti, Purana and Itihasa. For in any other way being a Brahmin is not established at all. One should contemplate the self as Brahman, being, consciousness and bliss, without a second; one should contemplate the self as Brahman, being, consciousness and bliss. This is the Upanishad. Quote these closing words only. The whole passage defines a Brahmin by direct realization of the self and stays out of groups; never use it to tell a person that they are, or are not, a real Brahmin. |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 1 | A reproach to those without knowledge: never to someone as a way of calling them ignorant. Never guidance |
+| 2 | The four classes, with the Brahmin said to be chief, before the question is raised: never alone, and never to anyone about their caste or class, since cut off from 3 to 9, where birth is said not to be the Brahmin, it reads as a plain claim that one caste ranks above others. Never guidance |
+| 3 | The living being set aside, of one form through many bodies: never as a remark on a person's caste, and take care with someone in grief. Never guidance |
+| 4 | The body set aside as of one form in all, with the Chandala named as the lowest limit, a color for each class listed only to say there is no such rule, and the guilt that burning a father's body would bring if the body were the Brahmin: never about caste, class or skin color, and never to someone in mourning or who has cremated a parent. Never guidance |
+| 5 | Birth set aside, with seers born of animals, of a fisherman's daughter and of Urvashi: never about caste, parentage or the circumstances of a birth, where the list could be a taunt. Never guidance |
+| 6 | Knowledge set aside, since many Kshatriyas and others see the highest truth: never about caste or class, and never to belittle a person's learning. Never guidance |
+| 7 | Action set aside, all creatures alike in action begun, stored and to come: never to someone suffering, ill or bereaved as if past action explained their pain, and never about caste. Never guidance |
+| 8 | The righteous person set aside, since many Kshatriyas and others give gold: never about caste or class, and never to belittle a person's giving. Never guidance |
+| 9 | A Brahmin defined by direct realization, free of desire, envy, delusion and ego, in no other way established: never to tell a person they are, or are not, a real Brahmin. In Index B for its closing contemplation words, as private counsel only |
+
+No caution lead was dropped: each lead from the translator and the review was tested against its passage and held, so every passage
+carries a caution line.
+
+**MAP candidates.** No MAP row is added at stage 4. No candidate is offered: Index A is empty, because every passage
+argues about who is called a Brahmin, and no line here is for a group. The Index B contemplation words in 9 stay
+private counsel.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-23, ingest.** Two readers transcribed the 9 passages from the page images of the 1921 Adyar print, each
@@ -155,27 +216,19 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
   base text. English changed in 5 (the spelling Vasistha only), 7 (action that has begun to bear fruit) and 9 (the six
   states). Notes changed at 9. No Sanskrit letter and no status changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (0 passages), Index B (1), the do-not-use list, MAP
+  candidates in this README with no MAP row added, and a caution line in the block of 9 passages (1, 2, 3, 4, 5, 6, 7,
+  8, 9), with their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against the passage.
+  Two sentences of the draft introduction were given their passage numbers, so every sentence stands on a named
+  passage. In `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit, English
+  line or status was changed.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
+
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
-  and the stage 5 review, for whoever writes that list:
-  - **1:** Never quote to someone as a way of calling them ignorant: the verse says the teaching is a reproach to
-    those without knowledge.
-  - **2:** Never quote alone, and never to anyone about their caste or class: cut off from passages 3 to 9 it reads as
-    a plain claim that one caste ranks above others, while the text goes on to say that birth does not make a Brahmin.
-  - **3:** Never quote to a person as a remark on their caste; and take care with someone in grief, since it speaks of
-    one living being passing through many bodies.
-  - **4:** Never quote to anyone about their caste, class or skin color, and never to someone in mourning or who has
-    cremated a parent: it names the Chandala as the lowest limit, lists colors by class, and speaks of burning a
-    father's body and of guilt.
-  - **5:** Never quote to anyone about their caste, their parentage or the circumstances of their birth: it lists
-    seers born of animals, of a fisherman's daughter and of Urvashi, and could be used as a taunt.
-  - **6:** Never quote to anyone about their caste or class, or to belittle a person's learning.
-  - **7:** Never quote to someone who is suffering, ill or bereaved, as if past action explained their pain, or to
-    anyone about their caste.
-  - **8:** Never quote to anyone about their caste or class, or to belittle a person's giving.
-  - **9:** Never quote to tell a person that they are, or are not, a real Brahmin: the passage defines the word by
-    realization and could be turned into an insult about someone's caste or community.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
+- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Indexes, caution lines and introductions for fifteen unreleased Upanishads (GitHub issue #235, batches D1 to D3):
+  Aitareya, Taittiriya, Shvetashvatara, Amritabindu, Vajrasuchika, Niralamba, Sarvasara, Atma, Atmabodha, Ekakshara,
+  Garbha, Mantrika, Shariraka, Surya and Savitri; 222 caution lines are new. A second reader read every passage
+  against them, and the introductions are approved after that cross review (Rajesh Namase, 2026-12-29). No Sanskrit,
+  English line or status changed, and nothing is released.
 - Five sections (samasas) of the Dasbodh: 4.3 on remembering the name, 4.8 on friendship with God, 6.1 on the search for
   God, 11.8 on the inner self and 20.4 on the self, 143 ovis; the selection now holds eight samasas and 243 ovis (Rajesh
   Namase, 2026-12-01: "the Dasbodh God sections"; 6.1: Rajesh Namase, 2026-12-27). Each ovi was read twice in S. S.

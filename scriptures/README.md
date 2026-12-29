@@ -33,25 +33,25 @@ never to use in a group.
 | Upanishads | [Mandukya Upanishad](upanishads/mandukya-upanishad/README.md) | 12 (the whole text; unreleased: Sanskrit and our English, with indexes) | Mantra number (`Mandukya 7`); Gaudapada's karikas are stored separately, see below |
 | Upanishads | [Mandukya Karika](upanishads/mandukya-karika/README.md) | 215 (the whole text; unreleased: Sanskrit and our English, reading layer, never guidance) | Chapter and verse (`Mandukya Karika 3.6`) |
 | Upanishads | [Prashna Upanishad](upanishads/prashna-upanishad/README.md) | 67 (the whole text; unreleased: Sanskrit and our English, with indexes) | prashna.passage in Shankara's numbering (`Prashna 3.6`) |
-| Upanishads | [Taittiriya Upanishad](upanishads/taittiriya-upanishad/README.md) | 31 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | valli.anuvaka (`Taittiriya 2.1`) |
-| Upanishads | [Shvetashvatara Upanishad](upanishads/shvetashvatara-upanishad/README.md) | 113 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | chapter.verse (`Shvetashvatara 4.3`) |
-| Upanishads | [Aitareya Upanishad](upanishads/aitareya-upanishad/README.md) | 33 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.khanda.passage (`Aitareya 3.1.3`) |
+| Upanishads | [Taittiriya Upanishad](upanishads/taittiriya-upanishad/README.md) | 31 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | valli.anuvaka (`Taittiriya 2.1`) |
+| Upanishads | [Shvetashvatara Upanishad](upanishads/shvetashvatara-upanishad/README.md) | 113 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | chapter.verse (`Shvetashvatara 4.3`) |
+| Upanishads | [Aitareya Upanishad](upanishads/aitareya-upanishad/README.md) | 33 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | adhyaya.khanda.passage (`Aitareya 3.1.3`) |
 | Upanishads | [Kaivalya Upanishad](upanishads/kaivalya-upanishad/README.md) | 24 (the whole text; released 2026-12-27) | passage number (`Kaivalya 16`) |
-| Upanishads | [Amritabindu Upanishad](upanishads/amritabindu-upanishad/README.md) | 22 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Amritabindu 12`) |
+| Upanishads | [Amritabindu Upanishad](upanishads/amritabindu-upanishad/README.md) | 22 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage number (`Amritabindu 12`) |
 | Upanishads | [Skanda Upanishad](upanishads/skanda-upanishad/README.md) | 15 (the whole text; released 2026-12-27) | passage number (`Skanda 6`) |
-| Upanishads | [Vajrasuchika Upanishad](upanishads/vajrasuchika-upanishad/README.md) | 9 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Vajrasuchika 9`) |
-| Upanishads | [Niralamba Upanishad](upanishads/niralamba-upanishad/README.md) | 40 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Niralamba 16`) |
-| Upanishads | [Sarvasara Upanishad](upanishads/sarvasara-upanishad/README.md) | 21 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Sarvasara 8`) |
+| Upanishads | [Vajrasuchika Upanishad](upanishads/vajrasuchika-upanishad/README.md) | 9 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage number (`Vajrasuchika 9`) |
+| Upanishads | [Niralamba Upanishad](upanishads/niralamba-upanishad/README.md) | 40 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage number (`Niralamba 16`) |
+| Upanishads | [Sarvasara Upanishad](upanishads/sarvasara-upanishad/README.md) | 21 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage number (`Sarvasara 8`) |
 | Upanishads | [Chandogya Upanishad](upanishads/chandogya-upanishad/README.md) | 629 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.khanda.passage (`Chandogya 6.8.7`) |
 | Upanishads | [Brihadaranyaka Upanishad](upanishads/brihadaranyaka-upanishad/README.md) | 435 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.brahmana.passage (`Brihadaranyaka 4.4.5`) |
-| Upanishads | [Atma Upanishad](upanishads/atma-upanishad/README.md) | 35 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | part.passage (`Atma 2.5`) |
-| Upanishads | [Atmabodha Upanishad](upanishads/atmabodha-upanishad/README.md) | 39 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | part.passage (`Atmabodha 2.10`) |
-| Upanishads | [Ekakshara Upanishad](upanishads/ekakshara-upanishad/README.md) | 13 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | verse number (`Ekakshara 5`) |
-| Upanishads | [Garbha Upanishad](upanishads/garbha-upanishad/README.md) | 22 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Garbha 3`) |
-| Upanishads | [Mantrika Upanishad](upanishads/mantrika-upanishad/README.md) | 20 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | verse number (`Mantrika 8`) |
-| Upanishads | [Shariraka Upanishad](upanishads/shariraka-upanishad/README.md) | 20 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Shariraka 4`) |
-| Upanishads | [Surya Upanishad](upanishads/surya-upanishad/README.md) | 8 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Surya 3`) |
-| Upanishads | [Savitri Upanishad](upanishads/savitri-upanishad/README.md) | 15 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Savitri 9`) |
+| Upanishads | [Atma Upanishad](upanishads/atma-upanishad/README.md) | 35 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | part.passage (`Atma 2.5`) |
+| Upanishads | [Atmabodha Upanishad](upanishads/atmabodha-upanishad/README.md) | 39 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | part.passage (`Atmabodha 2.10`) |
+| Upanishads | [Ekakshara Upanishad](upanishads/ekakshara-upanishad/README.md) | 13 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | verse number (`Ekakshara 5`) |
+| Upanishads | [Garbha Upanishad](upanishads/garbha-upanishad/README.md) | 22 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage number (`Garbha 3`) |
+| Upanishads | [Mantrika Upanishad](upanishads/mantrika-upanishad/README.md) | 20 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | verse number (`Mantrika 8`) |
+| Upanishads | [Shariraka Upanishad](upanishads/shariraka-upanishad/README.md) | 20 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage number (`Shariraka 4`) |
+| Upanishads | [Surya Upanishad](upanishads/surya-upanishad/README.md) | 8 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage number (`Surya 3`) |
+| Upanishads | [Savitri Upanishad](upanishads/savitri-upanishad/README.md) | 15 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage number (`Savitri 9`) |
 | Upanishads | [Akshi Upanishad](upanishads/akshi-upanishad/README.md) | 49 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | khanda.passage (`Akshi 2.5`) |
 | Upanishads | [Adhyatma Upanishad](upanishads/adhyatma-upanishad/README.md) | 72 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | part.passage (`Adhyatma 2.10`) |
 | Upanishads | [Pranagnihotra Upanishad](upanishads/pranagnihotra-upanishad/README.md) | 23 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Pranagnihotra 8`) |
