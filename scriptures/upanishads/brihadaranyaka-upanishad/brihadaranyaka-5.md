@@ -16,6 +16,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 685, page image read twice independently on 2026-12-24 (leaf n14; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone who has just lost a person or a livelihood, as proof that nothing has been taken away: the fullness meant is that of Brahman, and the loss is real. Readable, never guidance.
+
 ## 5.2.1
 
 त्रयाः प्राजापत्याः प्रजापतौ पितरि  
@@ -46,6 +48,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 697, page image read twice independently on 2026-12-24 (leaf n26; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to press someone for money or a gift, or to a person who has little: it is an answer people find for themselves. Readable, never guidance.
+
 ## 5.2.3
 
 अथ हैनमसुरा ऊचुर्ब्रवीतु नो भवा-  
@@ -63,6 +67,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 697, page image read twice independently on 2026-12-24 (leaves n26 and n27; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तदेतत्त्रयꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to call a person or a group demons: the three answers are for everyone. Readable, never guidance.
+
 ## 5.3.1
 
 एष प्रजापतिर्यद्धृदयमेतद्ब्रह्मैतत्सर्वं त-  
@@ -78,6 +84,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 701, page image read twice independently on 2026-12-24 (leaf n30; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तदेतत्त्र्यक्षरꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: differs in words, reading हृश्चेत्येकमक्षरमभिहरन्त्यस्मै for हृ इत्येकमक्षरमभिहरन्त्यस्मै.
 
+**Do not use in groups:** Never quote as a promise of gifts or of heaven. Readable, never guidance.
+
 ## 5.4.1
 
 तद्वै तदेतदेव तदास सत्यमेव स यो  
@@ -91,6 +99,8 @@ EN (ours): That (heart) was indeed just this: truth itself. Whoever knows this g
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 703, page image read twice independently on 2026-12-24 (leaf n32; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: differs in words, reading तदेव for तदेतदेव; इन्वसावसद्य for इन्न्वसावसद्य; एवमेतं महद्यक्षं for एवमेतन्महद्यक्षं.
+
+**Do not use in groups:** Never quote as a means or a promise of defeating an enemy, or about a real opponent: the text wishes that the enemy be no more. Readable, never guidance.
 
 ## 5.5.1
 
@@ -109,6 +119,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 705, page image read twice independently on 2026-12-24 (leaf n34; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in प्रजापतिर्देवाꣳस्ते, तदेतत्त्र्यक्षरꣳ, परिगृहीतꣳ, विद्वाꣳसमनृतꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: differs in words, reading तदेतत्त्रयक्षरꣳ for तदेतत्त्र्यक्षरꣳ; तदेतदमृतमुभयतः for तदेतदनृतमुभयतः; नैनं for नैवं.
 
+**Do not use in groups:** Never quote to excuse a lie because truth surrounds it, or to tell someone hurt by a lie that it did no harm. Readable, never guidance.
+
 ## 5.5.2
 
 तद्यत्तत्सत्यमसौ स आदित्यो य एष  
@@ -124,6 +136,8 @@ EN (ours): What that truth is, that is the sun yonder. The person who is in that
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 707, page image read twice independently on 2026-12-24 (leaf n36; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 110, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone who is dying, or to those who watch by them, as a sign to look for: it describes how the sun is seen before death, and that is no medical sign. Readable, never guidance.
 
 ## 5.5.3
 
@@ -180,6 +194,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 712, page image read twice independently on 2026-12-24 (leaf n41; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: differs in words, reading विद्युद्ब्रह्येति for विद्युद्ब्रह्मेति.
 
+**Do not use in groups:** Never quote to or about someone hurt or bereaved by lightning. Readable, never guidance.
+
 ## 5.8.1
 
 वाचं धेनुमुपासीत तस्याश्चत्वारः स्त-  
@@ -209,6 +225,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 714, page image read twice independently on 2026-12-24 (leaf n43; see README.md), the two reads agreeing on every letter. The print writes ꣳ in घोषꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone who is ill, dying or losing their hearing: it makes the loss of a sound in the ears a sign of death, which it is not. Readable, never guidance.
+
 ## 5.10.1
 
 यदा वै पुरुषोऽस्माल्लोकात्प्रैति स वायु-  
@@ -227,6 +245,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 715, page image read twice independently on 2026-12-24 (leaf n44; see README.md), the two reads differing in one damaged letter (गच्छत्स and गच्छत्य), settled on the enlarged page image as a broken त्य. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to the newly bereaved as a certainty about where their dead have gone, or to anyone thinking of ending their life: it paints what follows death as a place without sorrow. Readable, never guidance.
+
 ## 5.11.1
 
 एतद्वै परमं तपो यद्व्याहितस्तप्यते  
@@ -241,6 +261,8 @@ EN (ours): This is indeed the highest discipline: what one suffers when one is i
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 717, page image read twice independently on 2026-12-24 (leaf n46; see README.md), the two reads agreeing on every letter. The print numbers this passage ११; it is numbered 5.11.1 by its place. The print writes ꣳ in परमꣳ, प्रेतमरण्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: differs in words: it lacks य between जयति and एवं, the first and second times.
+
+**Do not use in groups:** Never quote to someone who is ill, dying or bereaved: it calls their suffering a discipline and speaks of the corpse. It is never a reason to refuse treatment or relief from pain. Readable, never guidance.
 
 ## 5.12.1
 
@@ -265,6 +287,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 718, page image read twice independently on 2026-12-24 (leaf n47; see README.md), the two reads agreeing on every letter. The print writes ꣳ in किꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 111 and 112, page image read twice independently on 2026-12-24: differs in words, reading प्रातृदः कस्त्वेनयोरेकधाभूयं for प्रातृद कस्त्वेनयोरेकधाभूयं.
 
+**Do not use in groups:** Never quote to someone who is fasting, starving or living with an eating disorder. The words on harm never excuse harming anyone. Readable, never guidance.
+
 ## 5.13.1
 
 उक्थं प्राणो वा उक्थं प्राणो हीदं  
@@ -277,6 +301,8 @@ EN (ours): The uktha: breath is indeed the uktha, for breath makes all this rise
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 721, page image read twice independently on 2026-12-24 (leaf n50; see README.md), the two reads agreeing on every letter. The print writes ꣳ in हीदꣳ, सायुज्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone who has no son or has lost a child, as a promise or as a sign of what they did not know. Readable, never guidance.
 
 ## 5.13.2
 
@@ -318,6 +344,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 723, page image read twice independently on 2026-12-24 (leaf n52; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सायुज्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: differs in words: it lacks प्राणो between क्षत्त्रं and हि; it lacks वै क्षत्त्रं between हि and त्रायते; it reads क्षणितो प्रक्षत्रमन्नमाप्नोति for क्षणितोः प्र क्षत्त्रमत्रमाप्नोति.
 
+**Do not use in groups:** Never quote to someone who is ill or wounded as a promise that the breath will heal them. Readable, never guidance.
+
 ## 5.14.1
 
 भूमिरन्तरिक्षं द्यौरित्यष्टावक्षराण्यष्टा-  
@@ -331,6 +359,8 @@ Status: print-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 724, page image read twice independently on 2026-12-24 (leaf n53; see README.md), the two reads agreeing on every letter. The print writes ꣳ in द्यौरित्यष्टावक्षराण्यष्टाक्षरꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote as a promise of wealth or power from knowing a verse. Readable, never guidance.
+
 ## 5.14.2
 
 ऋचो यजूंषि सामानीत्यष्टावक्षरा-  
@@ -343,6 +373,8 @@ EN (ours): The Rig verses, the Yajus formulas, the Samans (richah, yajumshi, sam
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 725, page image read twice independently on 2026-12-24 (leaf n54; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in यजूꣳषि, सामानीत्यष्टावक्षराण्यष्टाक्षरꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: differs in words, reading एतात्स for एतत्स.
+
+**Do not use in groups:** Never quote as a promise of gain from knowing a verse. Readable, never guidance.
 
 ## 5.14.3
 
@@ -362,6 +394,8 @@ EN (ours): Breath, down-breath, through-breath (prana, apana, vyana): these are 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 726, page image read twice independently on 2026-12-24 (leaf n55; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इत्यष्टावक्षराण्यष्टाक्षरꣳ, तपत्येवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote as a promise of fame or prosperity. Readable, never guidance.
 
 ## 5.14.4
 
@@ -386,6 +420,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 727, page image read twice independently on 2026-12-24 (leaves n56 and n57; see README.md), the two reads agreeing on every letter. The print writes ꣳ in गायत्र्येतस्मिꣳस्तुरीये, तस्मादाहुर्बलꣳ, गयाꣳस्तत्रे, गयास्तत्प्राणाꣳस्तत्रे, तद्यद्गयाꣳस्तत्रे, यामेवामूꣳ, प्राणाꣳस्त्रायते (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: differs in words: it reads गायत्र्यैतस्मिꣳस्तुरीये for गायत्र्येतस्मिꣳस्तुरीये; it reads सत्यादोजीय for सत्यादोगीय; it reads इत्येवंवैषा for इत्येवम्वेषा; it lacks सा between सावित्रीमन्वाहैषैव and स.
 
+**Do not use in groups:** Never quote "strength is mightier than truth" to defend force or a lie: strength here is the breath that holds truth up. Never quote it to make a person who cannot see seem less trustworthy. Readable, never guidance.
+
 ## 5.14.5
 
 तां हैतामेके सावित्रीमनुष्टुभमन्वा-  
@@ -399,6 +435,8 @@ EN (ours): Some recite this Savitri (to the student) as an Anushtubh, (saying:) 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 730, page image read twice independently on 2026-12-24 (leaves n59 and n60; see README.md), the two reads agreeing on every letter. The print writes ꣳ in ताꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 112, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to justify a teacher or priest in taking large gifts. Readable, never guidance.
 
 ## 5.14.6
 
@@ -418,6 +456,8 @@ Status: witness-checked
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 731, page image read twice independently on 2026-12-24 (leaves n60 and n61; see README.md), the two reads agreeing on every letter. The print writes ꣳ in इमाꣳस्त्रीँल्लोकान्पूर्णान्प्रतिगृह्णीयात्सोऽस्या (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 112 and 113, page image read twice independently on 2026-12-24: differs in words, reading यावदितं for यावदिदं.
 
+**Do not use in groups:** Never quote to justify a teacher or priest in taking large gifts. Readable, never guidance.
+
 ## 5.14.7
 
 तस्या उपस्थानं गायत्र्यस्येकपदी द्वि-  
@@ -433,6 +473,8 @@ EN (ours): Her worship is (this): Gayatri, you have one foot, two feet, three fe
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 733, page image read twice independently on 2026-12-24 (leaf n62; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 113, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote as a way to harm or block another person: part of it is a curse on someone hated. Never quote it to someone who fears a curse. Readable, never guidance.
 
 ## 5.14.8
 
@@ -451,6 +493,8 @@ EN (ours): About this Janaka of Videha said to Budila Ashvatarashvi: Now then! Y
 Status: print-checked  
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 734, page image read twice independently on 2026-12-24 (leaves n63 and n64; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कथꣳ, मुखꣳ, तत्संदहत्येवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 113, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to excuse a wrong, one's own or a teacher's, or to someone who was wronged: it says that evil is burned away for one who knows, and the harm done to others remains. Readable, never guidance.
 
 ## 5.15.1
 
@@ -471,3 +515,5 @@ EN (ours): The face of truth is covered by a golden vessel; uncover it, Pushan, 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
 Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 736, page image read twice independently on 2026-12-24 (leaf n65; see README.md), the two reads agreeing on every letter. The print writes ꣳ in भस्मान्तꣳ, कृतꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 113, page image read twice independently on 2026-12-24: differs in words, reading दृष्टयो for दृष्टये.
+
+**Do not use in groups:** Never quote to someone who is ill or dying unless they ask for it, and never to the newly bereaved: it is a prayer said at the hour of death and speaks of the body turning to ashes. Readable, never guidance.

@@ -259,4 +259,4 @@ The rest of the text is verse 8 alone, which carries no caution line and is the 
 - **MAP rows:** none yet; the candidates are listed above, under MAP candidates.
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
+- **Cover:** painted (2026-12-29): the fair-winged bird before the sun.

@@ -197,6 +197,8 @@ EN (ours): The first deathless (essence) is what the Vasus live on, with Agni as
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 148, page image read twice independently on 2026-12-23 (leaf n312; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to someone with an eating disorder, or who is fasting to the point of harm or going hungry: it says the gods neither eat nor drink. Readable, never guidance.
+
 ## 3.6.2
 
 त एतदेव रूपमभिसंविशन्त्येतस्मा-  
@@ -240,6 +242,8 @@ EN (ours): Now the second deathless (essence) is what the Rudras live on, with I
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 151, page image read twice independently on 2026-12-23 (leaf n315; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 43, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to someone with an eating disorder, or who is fasting to the point of harm or going hungry: it says the gods neither eat nor drink. Readable, never guidance.
 
 ## 3.7.2
 
@@ -286,6 +290,8 @@ EN (ours): Now the third deathless (essence) is what the Adityas live on, with V
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 152, page image read twice independently on 2026-12-23 (leaf n316; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 43, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to someone with an eating disorder, or who is fasting to the point of harm or going hungry: it says the gods neither eat nor drink. Readable, never guidance.
+
 ## 3.8.2
 
 त एतदेव रूपमभिसंविशन्त्येतस्माद्रू-  
@@ -331,6 +337,8 @@ EN (ours): Now the fourth deathless (essence) is what the Maruts live on, with S
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 154, page image read twice independently on 2026-12-23 (leaf n318; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 43, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to someone with an eating disorder, or who is fasting to the point of harm or going hungry: it says the gods neither eat nor drink. Readable, never guidance.
+
 ## 3.9.2
 
 त एतदेव रूपमभिसंविशन्त्येतस्मा-  
@@ -375,6 +383,8 @@ EN (ours): Now the fifth deathless (essence) is what the Sadhyas live on, with B
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 155, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 43, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to someone with an eating disorder, or who is fasting to the point of harm or going hungry: it says the gods neither eat nor drink. Readable, never guidance.
 
 ## 3.10.2
 
@@ -453,6 +463,8 @@ EN (ours): Brahma told this to Prajapati, Prajapati to Manu, and Manu to his off
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 157, page image read twice independently on 2026-12-23 (leaf n321; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to a daughter, a younger child or anyone refused teaching, as a reason they may not learn: it tells of the teaching handed by a father to his eldest son. Readable, never guidance.
+
 ## 3.11.5
 
 इदं वाव तज्ज्येष्ठाय पुत्राय पिता ब्र-  
@@ -462,6 +474,8 @@ EN (ours): This, then, is the Brahman that a father should tell to his eldest so
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 158, page image read twice independently on 2026-12-23 (leaf n322; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to a daughter, a younger child or anyone refused teaching, as a reason they may not learn: the passage keeps the teaching to an eldest son or a resident student. Readable, never guidance.
 
 ## 3.11.6
 
@@ -473,6 +487,8 @@ EN (ours): and to no one else at all, even if someone should give him (the teach
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 158, page image read twice independently on 2026-12-23 (leaf n322; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to someone who has asked to be taught and been refused, or who feels shut out of sacred learning: it says to tell no one else. Readable, never guidance.
 
 ## 3.12.1
 
@@ -645,6 +661,8 @@ EN (ours): These five persons of Brahman are the doorkeepers of the world of hea
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 168 and 169, page image read twice independently on 2026-12-23 (leaves n332 and n333; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to someone who is childless, has lost a child or has only daughters, nor to the dying or the bereaved: it promises a hero born in the family and heaven to the one who knows. Readable, never guidance.
+
 ## 3.13.7
 
 अथ यदतः परो दिवो ज्योतिर्दीप्यते  
@@ -671,6 +689,8 @@ EN (ours): This is the seeing of it: when, by touch, one knows the warmth in thi
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 171, page image read twice independently on 2026-12-23 (leaf n335; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सꣳस्पर्शेनोष्णिमानं (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words (its 3.13.7 and 3.13.8).
 
+**Do not use in groups:** Never quote to someone who has ringing in the ears or a fever, who is deaf or losing hearing, or who is anxious about the body, as a sign of anything: the passage reads the body's warmth and the sound in closed ears as signs of the inner light. Readable, never guidance.
+
 ## 3.14.1
 
 सर्वं खल्विदं ब्रह्म तज्जलानिति शान्त  
@@ -682,6 +702,8 @@ EN (ours): All this is truly Brahman. Calm, one should meditate on it as tajjala
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 173, page image read twice independently on 2026-12-23 (leaf n337; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading उपसीत (joined with the next word as उपसीताथ) for उपासीत.
+
+**Do not use in groups:** Never quote to the dying, the bereaved, someone in despair or anyone thinking of ending their life: it says that what a person becomes after death follows the purpose held in life, and can be heard as a judgment on the dead. Readable, never guidance.
 
 ## 3.14.2
 
@@ -722,6 +744,8 @@ EN (ours): Having all action, all desire, all scent, all taste, reaching through
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 177, page image read twice independently on 2026-12-23 (leaf n341; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to anyone thinking of ending their life, nor to the dying or the bereaved unless they hold this faith themselves: it speaks of what is reached after death and praises having no doubt. Readable, never guidance.
+
 ## 3.15.1
 
 अन्तरिक्षोदरः कोशो भूमिबुध्नो न  
@@ -748,6 +772,8 @@ EN (ours): Its eastern direction is named Juhu, the southern is named Sahamana, 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 180, page image read twice independently on 2026-12-23 (leaf n344; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पुत्ररोदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to anyone who has lost a child or whose child is ill: it says that the one who knows this does not weep for a dead son, and can be heard as blame. Readable, never guidance.
+
 ## 3.15.3
 
 अरिष्टं कोशं प्रपद्येऽमुनामुनामुना प्रा-  
@@ -759,6 +785,8 @@ EN (ours): I take refuge in the unharmed chest, with such a one, such a one, suc
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 181, page image read twice independently on 2026-12-23 (leaf n345; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to a parent whose child is ill or has died, as a protection that works or should have worked: it is a prayer for a son's long life. Readable, never guidance.
 
 ## 3.15.4
 
@@ -817,6 +845,8 @@ EN (ours): A person is truly a sacrifice. That person's (first) twenty-four year
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 183, page image read twice independently on 2026-12-23 (leaf n347; see README.md), the two reads agreeing on every letter. The print writes ꣳ in चतुर्विꣳशति, चतुर्विꣳशत्यक्षरा, हीदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to someone grieving a person who died young, or who is ill: with 3.16.3 and 3.16.5 it counts a full life as 116 years. Readable, never guidance.
+
 ## 3.16.2
 
 तं चेदेतस्मिन्वयसि किंचिदुपतपेत्स  
@@ -829,6 +859,8 @@ EN (ours): If anything should afflict that person at this age, let that person s
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 184, page image read twice independently on 2026-12-23 (leaf n348; see README.md), the two reads agreeing on every letter. The print writes ꣳ in माध्यंदिनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to anyone who is ill or caring for the ill, nor as a treatment: it promises recovery to one who says the words, and saying words cures no illness. It can also hurt the family of someone who died young. Readable, never guidance.
 
 ## 3.16.3
 
@@ -843,6 +875,8 @@ EN (ours): Now the (next) forty-four years are the midday pressing. The Trishtub
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 185, page image read twice independently on 2026-12-23 (leaf n349; see README.md), the two reads agreeing on every letter. The print writes ꣳ in चतुश्चत्वारिꣳशद्वर्षाणि, तन्माध्यंदिनꣳ, चतुश्चत्वारिꣳशदक्षरा, माध्यंदिनꣳ, हीदꣳ, सर्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to the bereaved: it says that the breaths make everyone weep. Readable, never guidance.
+
 ## 3.16.4
 
 तं चेदेतस्मिन्वयसि किंचिदुपतपेत्स  
@@ -855,6 +889,8 @@ EN (ours): If anything should afflict that person at this age, let that person s
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 185 and 186, page image read twice independently on 2026-12-23 (leaves n349 and n350; see README.md), the two reads agreeing on every letter. The print writes ꣳ in माध्यंदिनꣳ, प्राणानाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to anyone who is ill or caring for the ill, nor as a treatment: it promises recovery to one who says the words, and saying words cures no illness. It can also hurt the family of someone who died young. Readable, never guidance.
 
 ## 3.16.5
 
@@ -869,6 +905,8 @@ EN (ours): Now the (next) forty-eight years are the third pressing. The Jagati h
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 186, page image read twice independently on 2026-12-23 (leaf n350; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यान्यष्टाचत्वारिꣳशद्वर्षाणि, तत्तृतीयसवनमष्टाचत्वारिꣳशदक्षरा, हीदꣳ (written ं). The nasal sign after हीद is printed without its tail (so also in a second scan, archive.org `wg1061`, leaf n368); by its place and size it is the ꣳ sign. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तृतीयसवनमष्टाचत्वारिꣳशदक्षरा for तत्तृतीयसवनमष्टाचत्वारिꣳशदक्षरा.
 
+**Do not use in groups:** Never quote to someone grieving a person who died young, or who is ill: with 3.16.1 and 3.16.3 it counts a full life as 116 years. Readable, never guidance.
+
 ## 3.16.6
 
 तं चेदस्मिन्वयसि किंचिदुपतपेत्स  
@@ -881,6 +919,8 @@ EN (ours): If anything should afflict that person at this age, let that person s
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 186, page image read twice independently on 2026-12-23 (leaf n350; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading चेदेतस्मिन्वयसि for चेदस्मिन्वयसि.
+
+**Do not use in groups:** Never quote to anyone who is ill or caring for the ill, nor as a treatment: it promises recovery to one who says the words, and saying words cures no illness. It can also hurt the family of someone who died young. Readable, never guidance.
 
 ## 3.16.7
 
@@ -895,6 +935,8 @@ EN (ours): It was knowing this that Mahidasa Aitareya used to say: Why do you af
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 187, page image read twice independently on 2026-12-23 (leaf n351; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to anyone who is ill, dying or bereaved: it defies illness and promises 116 years to the one who knows, which no knowledge can give. Readable, never guidance.
+
 ## 3.17.1
 
 स यदशिशिषति यत्पिपासति यन्न  
@@ -904,6 +946,8 @@ EN (ours): That a person is hungry, that a person is thirsty, that a person find
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 188, page image read twice independently on 2026-12-23 (leaf n352; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to anyone who is going hungry, who has an eating disorder, or who is depressed or grieving: it calls hunger, thirst and joylessness a consecration. Readable, never guidance.
 
 ## 3.17.2
 
@@ -925,6 +969,8 @@ EN (ours): And that a person laughs, that a person feasts, that a person has int
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 188, page image read twice independently on 2026-12-23 (leaf n352; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading स्तुतशस्त्रैव for स्तुतशस्त्रैरेव.
 
+**Do not use in groups:** Never quote to a child, nor to anyone who has been harmed or pressured sexually: it speaks of a sexual matter. Readable, never guidance.
+
 ## 3.17.4
 
 अथ यत्तपो दानमार्जवमहिंसा सत्य-  
@@ -945,6 +991,8 @@ EN (ours): Therefore they say (the same words of a mother and of one who presses
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 189, page image read twice independently on 2026-12-23 (leaf n353; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तन्मरणमेवास्यावभृथः for तन्मरणमेवावभृथः.
 
+**Do not use in groups:** Never quote to anyone who is dying, bereaved or thinking of ending their life, nor to anyone who has lost a pregnancy: it speaks of birth and calls death the closing bath. Readable, never guidance.
+
 ## 3.17.6
 
 तद्धैतद्घोर आङ्गिरसः कृष्णाय देवकी-  
@@ -957,6 +1005,8 @@ EN (ours): Ghora Angirasa told this to Krishna, the son of Devaki, and Krishna b
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 189, page image read twice independently on 2026-12-23 (leaf n353; see README.md), the two reads agreeing on every letter. The print writes ꣳ in प्राणसꣳशितमसीति (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to anyone thinking of ending their life, nor to the dying or their family unless they ask for it: it gives words for the final hour. Readable, never guidance.
 
 ## 3.17.7
 
@@ -1055,6 +1105,8 @@ EN (ours): The sun is Brahman: this is the teaching. Its further explanation (is
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 196, page image read twice independently on 2026-12-23 (leaf n360; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to someone who is pregnant or has lost a pregnancy: it pictures the world as an egg that breaks open. Readable, never guidance.
+
 ## 3.19.2
 
 तद्यद्रजतं सेयं पृथिवी यत्सुवर्णं  
@@ -1066,6 +1118,8 @@ EN (ours): The silver one is this earth, the golden one is the sky. The outer me
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 198, page image read twice independently on 2026-12-23 (leaf n362; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तद्यद्रजतꣳ, यत्सुवर्णꣳ, यदुल्बꣳ, यद्वास्तेयमुदकꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading धनसनयस्ता for धमनयस्ता.
+
+**Do not use in groups:** Never quote to someone who is pregnant or has lost a pregnancy: it pictures the world as the broken egg and membranes of a birth. Readable, never guidance.
 
 ## 3.19.3
 

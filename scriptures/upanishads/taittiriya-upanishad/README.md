@@ -13,7 +13,7 @@ The *Taittiriya Upanishad*: three vallis, 31 anuvakas, all stored, one file per 
 2026-12-29; no MAP row is added, and MAP candidates are listed below. The introduction below is approved after cross review (see the
 Corrections log). Stage 5 (the final review) and a second pair of blind reads of the base print done 2026-12-29.
 Registered in `docs/texts.json` and released
-to the public site on 2026-12-29, in the `reading` layer, with no guide lines or painted cover. The base print is confirmed
+to the public site on 2026-12-29, in the `reading` layer, with no guide lines. The base print is confirmed
 (Rajesh Namase, 2026-12-29).
 Passages already in the Vedic selection (1.11.1, 1.11.2, and excerpts of 1.11.3 and 3.10.1) stay there; stage 3 reuses
 their approved English word for word where the words are the same. The peace chant kept there, सह नाववतु, is not stored
@@ -342,4 +342,4 @@ line.
 
 ## Not yet done
 
-- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
+- **Cover:** painted (2026-12-29): the teacher's parting counsel (1.11).

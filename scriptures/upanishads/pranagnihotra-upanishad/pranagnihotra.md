@@ -13,6 +13,8 @@ EN (ours): Now, then, we will explain the essence of all the Upanishads, beyond 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 217, page image read twice independently on 2026-12-23 (leaf n250; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words, reading पुरुषः शरीरे for पुरुषशारीरे; सांख्ययोगेन for सांख्येन; संसारविमुक्तिर्भवतीति for संसारनिवृत्तिर्भवतीति.
 
+**Do not use in groups:** Never quote to anyone whose own rites or worship would be belittled by it: it says the round of births ends even without the Agnihotra. Never quote it to anyone thinking of ending their life: "the round of births comes to an end" speaks of release and gives no praise to dying. Readable, never guidance.
+
 ## 2
 
 स्वेन विधिनाऽन्नं भूमौ निक्षिप्य या ओषधयः सोमराज्ञीरिति  
@@ -33,6 +35,8 @@ EN (ours): The herbs whose king is Soma, many, seeing in a hundred ways, sent fo
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 218, page image read twice independently on 2026-12-23 (leaf n251; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to anyone ill as if it were a cure: it is a prayer to healing herbs and no substitute for treatment. Readable, never guidance.
+
 ## 4
 
 याः फलिनीर्या अफला अपुष्पा याश्च पुष्पिणीः ।  
@@ -43,6 +47,8 @@ EN (ours): Those that bear fruit and those without fruit, those without flowers 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 218, page image read twice independently on 2026-12-23 (leaf n251; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to anyone ill as if it were a cure: it is a prayer to herbs of every kind and no substitute for treatment. Readable, never guidance.
+
 ## 5
 
 जीवला नघारिषां मा ते बध्नाम्योषधीः ।  
@@ -52,6 +58,8 @@ EN (ours): Life-giving, one that does no harm: I bind the herbs on for you. May 
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 218, page image read twice independently on 2026-12-23 (leaf n251; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words, reading बध्नाम्योषधिम् for बध्नाम्योषधीः.
+
+**Do not use in groups:** Never quote to anyone ill or to their family as if it were a cure: it is a charm that asks a herb tied on the body to bring life and to drive away harmful spirits. A herb tied on treats nothing, and illness does not come from spirits; an ill person needs a doctor. Readable, never guidance.
 
 ## 6
 
@@ -72,6 +80,8 @@ EN (ours): Whatever food fire (has taken), unfit in many ways, the creatures' ha
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 218, page image read twice independently on 2026-12-23 (leaf n251; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words, reading विराद्धि for विरुद्धं; प्रजग्धं for प्रजार्धं.
+
+**Do not use in groups:** Never quote to anyone frightened of spirits, or anxious about whether food is safe: it speaks of food taken by flesh-eating spirits. Readable, never guidance.
 
 ## 8
 
@@ -96,6 +106,8 @@ EN (ours): Let the waters purify the earth; let the earth, purified, purify me. 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 219, page image read twice independently on 2026-12-23 (leaf n252; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to anyone shamed about food, eating, poverty, or caste and ideas of purity: it treats some food and some givers as impure. Never quote it to anyone with an eating disorder: its impure food can feed fear of food. Readable, never guidance.
+
 ## 10
 
 अमृतमस्त्वमृतोपस्तरणमस्यमृतं प्राणे होम्यमाशिष्य-  
@@ -108,6 +120,8 @@ EN (ours): Let it be deathless. You are the deathless spread beneath. The deathl
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 219, page image read twice independently on 2026-12-23 (leaf n252; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words, reading अमृतमस्य मृतोपस्तरणमस्यमृतं for अमृतमस्त्वमृतोपस्तरणमस्यमृतं; जुहोम्यमाशिष्यान्तोऽसि for होम्यमाशिष्यन्तोऽसि; स्वाहा इति for स्वाहा ॐ ब्रह्मणे स्वाहा ॐ ब्रह्मणि म आत्माऽमृतत्वायेति.
 
+**Do not use in groups:** Never quote to anyone with an eating disorder, or anxious about whether food is safe: the counted offerings to the five breaths can feed fear of food. Readable, never guidance.
+
 ## 11
 
 कनिष्ठिकाङ्गुल्याऽङ्गुष्ठेन प्राणे जुहोति अनामिकयाऽपाने मध्यमिकया  
@@ -117,6 +131,8 @@ EN (ours): With the little finger and the thumb one offers in the breath, with t
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 219, page image read twice independently on 2026-12-23 (leaf n252; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words: it adds च between कनिष्ठिकाङ्गुल्याऽङ्गुष्ठेन and प्राणे; it reads मध्यमया for मध्यमिकया.
+
+**Do not use in groups:** Never quote to anyone with an eating disorder, or anxious about whether food is safe: the set fingers for each breath can feed fear of food. Readable, never guidance.
 
 ## 12
 
@@ -129,6 +145,8 @@ EN (ours): Silently one offers one (offering), with a single verse; two in the A
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 219, page image read twice independently on 2026-12-23 (leaf n252; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words, reading तूष्णीमेकामेकऋषौ for तूष्णीमेकामेकऋचा.
 
+**Do not use in groups:** Never quote to anyone with an eating disorder, or anxious about whether food is safe: the counted offerings into the fires can feed fear of food. Readable, never guidance.
+
 ## 13
 
 अथापिधानमस्यमृतत्वायोपस्पृश्य  
@@ -138,6 +156,8 @@ EN (ours): Then, (saying) You are the covering, for deathlessness, one sips (wat
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 219, page image read twice independently on 2026-12-23 (leaf n252; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words, reading पुनरुपस्पृशेत् for पुनः स्पृशेत्.
+
+**Do not use in groups:** Never quote to anyone with an eating disorder, or anxious about whether food is safe: the sipping and touching of water to close the meal can feed fear of food. Readable, never guidance.
 
 ## 14
 
@@ -150,6 +170,8 @@ EN (ours): Taking water in the left hand and touching the heart, one should repe
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 219, page image read twice independently on 2026-12-23 (leaf n252; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words, reading स ते for सव्ये; प्राणा वाऽऽपो for पाणावापो.
+
+**Do not use in groups:** Never quote to anyone in real danger or living with abuse: "for me there is no fear at any time" could be heard as telling them not to fear. Never quote it to anyone with panic or anxiety as if fear were a failing. Readable, never guidance.
 
 ## 15
 
@@ -205,6 +227,8 @@ EN (ours): Of these, the one named the sun fire, shaped like the disk of the sun
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 221, page image read twice independently on 2026-12-23 (leaf n254; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 513, page image read twice independently on 2026-12-23: differs in words, reading सूर्योऽग्निर्नाम for सूर्याग्निर्नाम; कोष्ठाग्निर्नामाशितपीतलीढखादितानि सम्यग् व्यष्ट्यां for कोष्ठाग्निर्नामाशितपीतलीढस्वादितं सम्यग्व्यष्ट्यं; श्रपयित्वा for विषयित्वा.
 
+**Do not use in groups:** Never quote to anyone ill or aging as a statement about health: the fire that drives off old age and the belly fire are images of a rite, with no medical meaning. Readable, never guidance.
+
 ## 20
 
 प्रायश्चित्तयस्त्वधस्तात्तिर्यक् तिस्रो हिमांशुः प्रभुः  
@@ -214,6 +238,8 @@ EN (ours): But the atonements are below, across, three (of them); the cool-rayed
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 221, page image read twice independently on 2026-12-23 (leaf n254; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 513, page image read twice independently on 2026-12-23: differs in words, reading हिमांशुप्रभाभिः for हिमांशुः प्रभुः.
+
+**Do not use in groups:** Never quote to anyone grieving over childlessness or a lost pregnancy: it speaks of a power whose work is begetting. Readable, never guidance.
 
 ## 21
 
@@ -252,6 +278,8 @@ EN (ours): Of this sacrifice in the body, which is not adorned with a post and a
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 223 and 224, page image read twice independently on 2026-12-23 (leaves n256 and n257; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 513 and 514, page image read twice independently on 2026-12-23: differs in words: it reads नासिकोत्तरवेदिः for नासिकाऽन्तर्वेदिः; it reads सव्यहस्त for सव्य; it adds भूतानि before गुणा; it reads बुद्धीन्द्रियाणि for इन्द्रियाणि; it reads सर्वा ह्यस्मिन्देवताः for सर्वाण्यस्मिन् देवता.
 
+**Do not use in groups:** Never quote to anyone dying, gravely ill, bereaved or thinking of ending their life: it has the closing bath of the sacrifice come from death. Never quote it to a woman as a statement of her place: the wife here is a role in the rite. Readable, never guidance.
+
 ## 23
 
 वाराणस्यां मृतो वाऽपि इदं वा ब्राह्मणः पठेत् ।  
@@ -261,3 +289,5 @@ EN (ours): Whether one has died in Varanasi or a Brahmin reads this, in a single
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 224, page image read twice independently on 2026-12-23 (leaf n257; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 514, page image read twice independently on 2026-12-23: differs in words, reading ब्रह्म यः for ब्राह्मणः; प्राप्नुयादिति मोक्षं च प्राप्नुयादित्युपनिषत् for प्राप्नुयादित्युपनिषत्.
+
+**Do not use in groups:** Never quote to anyone dying, bereaved or thinking of ending their life: it promises liberation to one who dies in Varanasi, which is never a reason to stop treatment or to seek death. Never quote it to anyone made to feel shut out by birth: it names only the Brahmin as the reader. Readable, never guidance.

@@ -5,6 +5,16 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Indexes, caution lines and introductions for six more unreleased Upanishads (GitHub issue #235, batches D4, D6 and D7):
+  Brihadaranyaka, Chandogya, Akshi, Adhyatma, Pranagnihotra and Mudgala; 646 passages now carry a caution line. A second
+  reader read every passage against them: false claims about health and the body are called wrong, the violence of
+  Brihadaranyaka 6.4 is named, and the introductions are approved after that cross review (Rajesh Namase, 2026-12-29). No
+  Sanskrit, English line or status changed, and nothing is released.
+- Painted covers for the twenty Upanishads on the shelf that still had a drawn one (Rajesh Namase, 2026-12-29: "Create images
+  for each like homepage images"; "Add all the missing images"), each a scene from the text itself, in the house style and
+  the Upanishads' olive gold. They stand on the home page, the Scriptures shelf and the text's own band.
+- Sanskrit names on the Mundaka and Prashna cards, मुण्डकोपनिषत् and प्रश्नोपनिषत् (Rajesh Namase, 2026-12-29), each as
+  its colophon in the 1925 print of the 108 Upanishads has it.
 - Thirteen Upanishads released, 297 passages: Aitareya, Amritabindu, Vajrasuchika, Niralamba, Sarvasara, Atma, Atmabodha,
   Ekakshara, Garbha, Mantrika, Shariraka, Surya and Savitri. Their base prints are confirmed (Rajesh Namase, 2026-12-29).
   They are in the reading section, with no guide lines.
@@ -39,6 +49,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   reading on its Check line, and 1 single-source: the last section of the Krishna, of which the witness has only the
   closing words. 14 slips of type in the base are corrected, each named. Every passage has our own one-line English.
   A fresh review of every passage is applied.
+- Garuda Purana Niti-sara, chapter 108 only (GitHub issue #234, batch C1), stages 1 and 2, unreleased: 29 verses
+  from the Khemraj print (colophon Samvat 1963, Shaka 1828), folios 69 and 70, read twice by one agent, not
+  independent readers, then read afresh by a reviewer on 2026-12-29, who found wrong letters in ten verses and
+  unmarked changes of spelling or word division in nine more, all corrected to the page, and compared verse by
+  verse with the Jivananda print of 1890 (printed pp. 266 to 268), which
+  has 28 verses in the chapter. 28 verses are witness-checked and 108.28 is doubtful. No meanings, indexes or
+  caution lines yet, and no Chanakya parallel is named, since no pre-1930 Chanakya print was opened. The batch B1
+  sample verse for this chapter was wrong and its folio incomplete; the correction is in the text's corrections log.
 - Kaivalya and Skanda Upanishads released (Rajesh Namase, 2026-12-27): approved introductions and base print, how to
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
@@ -49,6 +67,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   readers had not reported are named on the Check lines of Niti Shataka 57, 63, 77 and 106, Vairagya Shataka 52, Raghuvamsha
   1.10, 1.22 and 1.28 and Sarvadarshanasangraha 1.p9; three misprints wrongly reported for the Yoga Vasistha are withdrawn.
   Statuses are recounted.
+- A text's own page: a long Sanskrit name ("तैत्तिरीयोपनिषत्") is set as large as its column allows and is no longer broken
+  before its last letter, the rule chapter pages already had.
 - Taittiriya and Shvetashvatara, read twice again, blind, from the page images of their base prints, and
   once more from the 1925 print they are compared with. The first readings had agreed on letters the pages do not have.
   The Sanskrit now follows the print in 4 anuvakas and 20 verses, misprints of the prints are named where the corrected
