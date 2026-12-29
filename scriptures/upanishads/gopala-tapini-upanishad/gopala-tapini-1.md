@@ -243,7 +243,7 @@ Check: base: the 1923 Adyar print, printed p. 48, page image read twice independ
 यो ब्रह्माणं विदधाति पूर्वं यो विद्यास्तस्मै गोपायति स्म कृष्णः ।  
 तं ह देवमात्मबुद्धिप्रकाशं मुमुक्षुः शरणं व्रजेत् ॥ २२ ॥  
 
-EN (ours): Krishna, who first made Brahma and guarded the kinds of knowledge for him: seeking release, one should go for refuge to that God, who lights up knowledge of the self by understanding.
+EN (ours): Krishna, who first made Brahma and guarded the kinds of knowledge for him: seeking release, one should go for refuge to that God, who lights up the understanding of the self.
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 48, page image read twice independently on 2026-12-27 (leaf n73; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 515, page image read twice independently on 2026-12-27: differs in words, reading विद्यां तस्मै for विद्यास्तस्मै; गोपयति for गोपायति.

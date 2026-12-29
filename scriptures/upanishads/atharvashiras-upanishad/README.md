@@ -155,14 +155,15 @@ is "the crown of the head". The library's shared choices hold for आत्म�
 half of 64, तमात्मस्थं येऽनुपश्यन्ति धीरास्तेषां शान्तिः शाश्वती नेतरेषाम्, is word for word the second half of Katha
 2.2.13, with the same English but for "him", which is "it" there. As far as धीरास्तेषां the words also stand in Katha
 2.2.12 and Shvetashvatara 6.12. The verse in 55 is close to Shvetashvatara 3.2. It differs in एक एव (there एको हि),
-इमान् लोकान् (य इमाँल्लोकान्), ईशनीयुर्जननीयुः (ईशनीभिः), प्रत्यञ्जनास् (प्रत्यङ्जनांस्), सञ्चुकोचान्तकाले
+इमान् लोकान् (य इमाँल्लोकान्), ईशनीयुर्जननीयुः (ईशनीभिः), प्रत्यञ्जनास् (प्रत्यङ्जनास्), सञ्चुकोचान्तकाले
 (संचुकोपान्तकाले) and गोप्ता (गोपाः), and the English follows the stored line where the words agree. The words
 लोकानीशत ईशनीभिः in 56 stand in Shvetashvatara 3.1 and 3.2. The verse in 61 is close to Shvetashvatara 2.16, which has
 ह twice for हि, स एव जातः for स विजायमानः, प्रत्यङ्जनांस् for प्रत्यङ्जनास् and सर्वतोमुखः for विश्वतोमुखः; the
 English differs only with the words. The first quarter of 65, यो योनिं योनिमधितिष्ठत्येको, opens Shvetashvatara 4.11
 and 5.2, with the same English ("who alone rules over every source"). Its third quarter is that of 4.11 with पुरुषं
-for वरदं, and its last words, शान्तिमत्यन्तमेति, also close 4.11 and 4.14 ("reaches peace forever") and Katha 1.1.17
-("comes to this peace forever"). Clauses of 68 stand in the closing passages of other texts. सोऽग्निपूतो भवति स
+for वरदं, and its last words, शान्तिमत्यन्तमेति, also close 4.14 ("reaches peace forever"), and, with इमां before
+them, 4.11 ("reaches this peace forever") and Katha 1.1.17 ("comes to this peace forever").
+Clauses of 68 stand in the closing passages of other texts. सोऽग्निपूतो भवति स
 वायुपूतो भवति is in Kaivalya 24, Mudgala 4.10, Niralamba 40, Paingala 4.29 and Maha 6.83; स आदित्यपूतो भवति in Mudgala
 4.10 and Paingala 4.29; स सोमपूतो भवति स सत्यपूतो भवति स सर्वपूतो भवति and स सर्वैर्देवैर्ज्ञातो भवति in Maha 6.83; स
 सर्वेषु तीर्थेषु स्नातो भवति in both of these last two; and स सर्वेषु वेदेष्वधीतो भवति स सर्ववेदव्रतचर्यासु चरितो भवति

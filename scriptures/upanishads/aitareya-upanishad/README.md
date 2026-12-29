@@ -10,14 +10,13 @@ The *Aitareya Upanishad* of the Rigveda: three adhyayas, five khandas, 33 passag
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-22, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1910 Vani Vilas print of Shankara's
-text, the print already chosen for the Katha, Mundaka, Prashna and Mandukya (Rajesh Namase, 2026-12-03); that the same
-choice holds for the Aitareya is inferred from that decision and not yet confirmed. Stage 3 (meanings) done
+text, the print already chosen for the Katha, Mundaka, Prashna and Mandukya (Rajesh Namase, 2026-12-03);
+confirmed for the Aitareya too (Rajesh Namase, 2026-12-29). Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review of every
 English line, the statuses and this file) was done 2026-12-23 and its findings applied (see the corrections log).
 Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below.
 The introduction below is approved after cross review (see the
-Corrections log). The text is registered in
-`docs/texts.json` with `released: false`.
+Corrections log). The text is registered in `docs/texts.json` and released to the public site on 2026-12-29.
 
 **Name.** The print heads its first page of text ॥ ऐतरेयोपनिषत् ॥ (leaf n264, the page before printed p. 240, read by
 both readers), so the registry's Devanagari title is ऐतरेयोपनिषत्.
@@ -288,10 +287,11 @@ nothing here to call another; 3.1.1, who is this self that we meditate on, for t
   base text. Of 12 points, 4 were accepted in part and 4 rejected; 4 asked for no change. English changed in 1.3.11
   and in 3.1.1 ("which of the two"). Notes were added at 1.3.10, 1.3.13 and 2.1.5. No Sanskrit letter and no status
   changed.
+- **2026-12-29, base print and release.** Rajesh Namase, 2026-12-29, confirmed the base print. Released to
+  the public site with twelve other Upanishads.
 
 ## Not yet done
 
 - **Meanings against a public-domain translation** (Max Müller 1879, Roer 1853), as was done for the Prashna.
 - **A second witness** of Shankara's text, to sort the eight recorded readings.
-- **Base decision:** confirmation from Rajesh Namase that the 1910 Vani Vilas print is the base here too.
-- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).
+- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).

@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Thirteen Upanishads released, 297 passages: Aitareya, Amritabindu, Vajrasuchika, Niralamba, Sarvasara, Atma, Atmabodha,
+  Ekakshara, Garbha, Mantrika, Shariraka, Surya and Savitri. Their base prints are confirmed (Rajesh Namase, 2026-12-29).
+  They are in the reading section, with no guide lines.
+- Taittiriya and Shvetashvatara Upanishads released, 144 passages, after a second reading of every letter (see Fixed). Their
+  base prints are confirmed (Rajesh Namase, 2026-12-29). They are in the reading section, with no guide lines.
 - Indexes and 102 caution lines for the ten unreleased Vaishnava Upanishads, and introductions rewritten so that every
   sentence stands on a passage (GitHub issue #235, batch D13). The introductions stay drafts until a second reader has
   checked them. No Sanskrit, English line or status changed.
@@ -38,6 +43,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
 ### Fixed
+- Taittiriya and Shvetashvatara, read twice again, blind, from the page images of their base prints, and
+  once more from the 1925 print they are compared with. The first readings had agreed on letters the pages do not have.
+  The Sanskrit now follows the print in 4 anuvakas and 20 verses, misprints of the prints are named where the corrected
+  word is stored, and wrong statements about the 1925 print are corrected. 37 English lines changed, most of them from a
+  final review of every line, among them Shvetashvatara 2.2, 3.2, 4.17, 5.9 and 5.11. Statuses recounted: Taittiriya
+  14 print-checked and 17 witness-checked, Shvetashvatara 77 and 36. The English of Gopala Tapini 1.22 changed with 6.18.
 - Leaf by leaf: the string hole is punched through the leaf and the pile, so what lies under them shows through it, also
   while a leaf turns; the red line stops at its edge (Rajesh Namase, 2026-12-29). On a phone the arrow forward and the close
   button were pushed off the right edge of the screen by the title in the top bar; they are inside it again.

@@ -4,12 +4,13 @@ The *Atma Upanishad*: 35 numbered passages: four of prose, then 31 verses, all s
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
-made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
+made for this text on 2026-12-23 (see Edition and conventions), and is
+confirmed (Rajesh Namase, 2026-12-29). Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done
 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context review) done
 2026-12-24. The introduction below is approved after cross review (see the
-Corrections log). The text is registered in `docs/texts.json` with
-`released: false`.
+Corrections log). The text is registered in `docs/texts.json` and released to the
+public site on 2026-12-29.
 
 **Name.** Both prints head the text आत्मोपनिषत् (the 1925 print adds ॥ ७९ ॥, its number in that book, and closes it
 इत्यात्मोपनिषत्समाप्ता), so the registry's Devanagari title is आत्मोपनिषत्. In the larger type the 1921 print closes
@@ -122,7 +123,7 @@ supplied.
 **Words shared with other stored texts.** 2.31 is word for word Mandukya Karika 2.32 and carries the same English.
 Amritabindu 10 is a near twin of 2.31, with the same first and last quarters and other words between; its English is
 its own, and has "the highest truth" where 2.31 keeps the Karika's "the ultimate truth". The first half of 2.30 has
-the five words of the first half of Shvetashvatara 6.19 (निष्कलं निष्क्रियं शान्तं निरवद्यं निरञ्जनम्) in another
+the five words of the first half of Shvetashvatara 6.19 (निष्कलं निष्क्रियँ शान्तं निरवद्यं निरञ्जनम्) in another
 case; the English there has "calm, blameless, stainless" and here "at peace, without fault, without stain", because
 निरञ्जन is "without stain" in 1.4 too and the run of "without" goes on to "without a second". The bodiless one whom
 the pleasant and the unpleasant do not touch (2.14, 2.15) stands in nearly the same words at the close of Chandogya
@@ -317,10 +318,10 @@ established, for what shines when knowledge is there.
 - **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
   caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
   after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
+- **2026-12-29, base print and release.** Rajesh Namase, 2026-12-29, confirmed the base print. Released to
+  the public site with twelve other Upanishads.
 
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
-  is ours.
-- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).
+- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).

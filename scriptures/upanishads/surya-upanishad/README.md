@@ -4,10 +4,12 @@ The *Surya Upanishad*: 8 numbered passages, mostly prose, with the Gayatri at 2 
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
-made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
+made for this text on 2026-12-23 (see Edition and conventions), and is
+confirmed (Rajesh Namase, 2026-12-29). Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29: Index A (2 passages), Index B (2), the do-not-use list and 4 caution lines, with MAP candidates listed below and no MAP rows yet. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the
 Corrections log). The text is registered
-in `docs/texts.json` with `released: false`.
+in `docs/texts.json` and released to the
+public site on 2026-12-29.
 
 **Name.** Both prints head the text सूर्योपनिषत् (the 1925 print adds ॥ ७४ ॥, its number in that book, and closes it
 इति सूर्योपनिषत्समाप्ता), so the registry's Devanagari title is सूर्योपनिषत्. The 1921 print closes with इत्युपनिषत्
@@ -112,8 +114,8 @@ the base print.
 **Words shared with other stored texts.** The Gayatri verse of 2 is taken apart foot by foot in the Savitri Upanishad,
 10 to 12, and its words stand again inside the mantra of 14 there; the English words are the same in both texts. The
 opening words of that verse, तत्सवितुर्वरेण्यं, are also in the Shvetashvatara Upanishad, 4.18, read there as "the
-choiceworthy light of the sun". त्वमेव प्रत्यक्षं ब्रह्मासि in 4 is said to Vayu in the Taittiriya Upanishad, 1.1 and
-1.12, and is read there as "You are Brahman seen face to face"; the note on 4 gives the reason for "Brahma" here. The
+choiceworthy (light) of Savitar". त्वमेव प्रत्यक्षं ब्रह्मासि in 4 is said to Vayu in the Taittiriya Upanishad, 1.1 and
+1.12, and is read there as "You yourself are Brahman seen face to face"; the note on 4 gives the reason for "Brahma" here. The
 list of the organs of action in 5 (वाक्पाणिपादपायूपस्थ) is also in the Shariraka Upanishad, 3, in the same English; in
 the list of their works the Shariraka has गमन, "going", for आगमन, "coming", and आनन्द is "bliss" here and "joy" there.
 
@@ -241,11 +243,12 @@ The rest of the text (2, 3, 4, 7) carries no caution line, and all four passages
 - **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
   caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
   after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
+- **2026-12-29, base print and release.** Rajesh Namase, 2026-12-29, confirmed the base print. Released to
+  the public site with twelve other Upanishads.
 
 ## Not yet done
 
 - **MAP rows:** none yet; the candidates are listed above, under MAP candidates.
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
-  is ours.
+- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).
