@@ -6,8 +6,9 @@ The *Niralamba Upanishad*: 40 numbered passages, prose with two verses, all stor
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review) done
-2026-12-23, its fixes applied the same day (see the Corrections log). Stage 4 (indexes, MAP rows, caution lines) is not
-done. The introduction below is a draft. The text is registered in `docs/texts.json` with `released: false`.
+2026-12-23, its fixes applied the same day (see the Corrections log). Stage 4 (indexes and caution lines) done
+2026-12-29; no MAP row is added, and MAP candidates are listed below. The introduction below is a draft waiting for
+approval. The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text निरालम्बोपनिषत् (the 1925 print adds ॥ ३६ ॥, its number in that book), so the
 registry's Devanagari title is निरालम्बोपनिषत्.
@@ -15,7 +16,7 @@ registry's Devanagari title is निरालम्बोपनिषत्.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (draft, waiting for approval)
 
 > The Niralamba sets out a long list of questions, from what Brahman is to who the renouncer is (1 to 2), and answers
 > most of them in turn. Brahman is consciousness without a second (3). The Lord, the living being, primal nature and
@@ -191,6 +192,76 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
   first.
 - 31: विद्याध्वस्तप्रपञ्चावगाहितज्ञानावशिष्टं is a hard compound; अवगाहित is taken with ज्ञान as "plunged into".
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Niralamba is a teaching on
+   Brahman, bondage and liberation in short answers, and it rests on the Upanishads' own belief about birth, heaven,
+   hell and release; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`niralamba.md`](niralamba.md), copy the Sanskrit exactly, and give the reference and our meaning in the same
+   message. Quote only the line the row gives, unless the row says otherwise.
+2. Format: `Niralamba 15: "ज्ञात्वाऽऽनन्दरूपो यः स्थितिः सैव सुखम्" (the abiding that has the form of bliss, that itself is
+   happiness).`
+3. Hard lines apply: a line supports the point and never labels a person. Much of the text calls things bondage,
+   notion, ignorance or deluded (14, 18 to 28 and 33); never aim those words at a person, their family, their worship,
+   their yoga, their fear or their longing for liberation.
+4. Never hand a passage on heaven, hell, attachment, the world as false, or study and no birth again (16, 17, 19,
+   29, 35, 38 and 40) to someone grieving, dying, ill or in despair as if their pain or loss did not matter. Those
+   passages are in the do-not-use list below.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Happiness named without a promise attached | **15** | ज्ञात्वाऽऽनन्दरूपो यः स्थितिः सैव सुखम् | As for happiness: having known one's own nature as being, consciousness and bliss, the abiding that has the form of bliss, that itself is happiness. Quote these words only; the passage begins by knowing one's own nature as being, consciousness and bliss. It defines happiness, and is never a measure of whether someone in grief should feel happy. |
+| The wise one, and the awareness within all | **32** | सर्वान्तरस्थस्वसंविद्रूपविद्विद्वान् | As for the wise one: the wise one is the one who knows the form of their own awareness, which stands within all. Quote the closing words; the passage answers who the wise one is. Never use it to rank one person's knowing over another's. |
+| What is to be accepted, without limits of place or time | **37** | देशकालवस्तुपरिच्छेदराहित्यचिन्मात्रस्वरूपं ग्राह्यम् | As for what is to be accepted: what is to be accepted is one's own nature as consciousness alone, without limits of place, time and thing. Quote these words only. What is to be accepted is one's own nature as consciousness alone; the next passage, on the world not being true, stays out of groups. |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Acting, and noticing the thought "I do" | **11** | निष्ठतया कृतं कर्मैव कर्म | As for action: action is just that action which is done by the senses at work while one is settled in the inner self, (with the thought): I do actions. Quote these words only; the passage begins with the senses at work and the thought: I do actions. For oneself, to notice the doer thought, never to aim at someone about their work. |
+| The ego of being the doer, noticed in oneself | **20** | कर्तृत्वाद्यहंकारसंकल्पो बन्धः | Bondage is the notion of ego, of being the doer and the rest. The whole passage. For oneself only; never aim the word bondage at someone else's ego or work. |
+| Wanting powers, and seeing the wanting | **21** | अणिमाद्यष्टैश्वर्याशासिद्धसंकल्पो बन्धः | Bondage is the notion formed by hope for the eight lordly powers, beginning with becoming minute. The whole passage. For oneself only; never use it to mock someone's hopes or practice. |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 1 | Ignorant creatures, and quieting every misfortune: never to call someone ignorant, and never as a promise that misfortune or illness will end. Never guidance |
+| 5 | "I am gross": never about a person's body or weight. Never guidance |
+| 8 | Women and the Brahmins and the rest in a list that follows the questions: never to a woman, or about caste or class, as if the list ranked people. Never guidance |
+| 9, 10 | "Nothing here that is many", and birth belonging neither to body nor self: never to deny caste, sex or community discrimination, or to wave away harm suffered. Never guidance |
+| 12, 22, 26 | Rites, sacrifice, vow, discipline, giving and the desire to revere called non-action or bondage: never to belittle a person's vow, rite, gift, worship or devotion. Never guidance |
+| 14 | Ignorance made up out of differences of woman, man, class and stage of life: never to tell someone their being a woman, their caste, or what they suffered for either, is only their mistake. Never guidance |
+| 16, 17 | Heaven and hell as the company one keeps: never to someone dying or in mourning, and never about family, friends or community as if they were hell. Never guidance |
+| 18, 28 | Bondage as the notion "I was born", and bondage from notion alone: never to someone in despair, at risk of harming themselves, imprisoned, oppressed or ill. Never guidance |
+| 19, 29 | Attachment to family and the sense of mine as bondage, and liberation as its wasting away: never to someone grieving or caring for family. Never guidance |
+| 23 | The yoga of eight limbs as a notion and bondage: never to put someone off a yoga practice that helps them. Never guidance |
+| 24 | Duties and actions of class and stage of life as bondage: never about anyone's caste or class. Never guidance |
+| 25 | Command, fear and doubt as qualities of the self, a notion: never to someone with fear or anxiety as a fault in their thinking. Never guidance |
+| 27 | Looking for liberation as the mere notion that is bondage: never to belittle a longing for liberation, least of all someone dying. Never guidance |
+| 30 | The teacher to be revered: never to press obedience to a teacher, or to someone a teacher has harmed. Never guidance |
+| 33, 34 | The deluded one, and discipline for power with hatred and show called demonic: never to call a person deluded, and never about fasting, prayer or a vow kept in good faith. Never guidance |
+| 35, 38 | The world as false, and the thought that the world is true not to be accepted: never to someone in grief, pain or despair. Never guidance |
+| 39 | The renouncer who has given up all duties, ending "that person is the Brahmin": never to urge leaving family, work, treatment or duties, and never to say who is or is not a real Brahmin. Never guidance |
+| 40 | Study purifying, no return and no birth again: never as a promise of reward, or to someone dying or in mourning about rebirth. Never guidance |
+
+No caution lead was dropped: each lead under "Not yet done" was tested against its passage and held. The rest of the
+text (2, 3, 4, 6, 7, 11, 13, 15, 20, 21, 31, 32, 36, 37) carries no caution.
+
+**MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 15, happiness
+as abiding in bliss, for happiness without a promise; 32, the wise one, for the awareness within all; 37, what is to
+be accepted, for one's own nature as consciousness alone.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-23, ingest.** Two readers transcribed the 40 passages from the page images of the 1921 Adyar print, each
@@ -213,51 +284,17 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
   base text. English changed in 6 (able through the presence of Brahman), 27 (bondage is the mere notion of looking
   for liberation) and 34 ("harm"). Notes changed at 6, 27, 31 and 34. No Sanskrit letter and no status changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (3), the do-not-use list, MAP
+  candidates in this README with no MAP row added, and a caution line in the block of 26 passages (1, 5, 8, 9, 10, 12,
+  14, 16, 17, 18, 19, 22, 23, 24, 25, 26, 27, 28, 29, 30, 33, 34, 35, 38, 39, 40), with their rows in
+  `docs/caution-labels.tsv`. No caution lead was dropped after testing against the passage. The draft introduction was
+  checked sentence by sentence, and every sentence stands on a named passage. In `docs/texts.json` the unit is set to
+  `parts`, since the text is held in one file. No Sanskrit, English line or status was changed.
+
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
-  and the stage 5 review, for whoever writes that list:
-  - **1:** Never quote to someone as a way of calling them ignorant, and never as a promise that misfortune or illness
-    will end.
-  - **5:** Never quote about a person's body or weight: "I am gross", cut off from its passage, reads as an insult.
-  - **8:** Never quote to a woman, or about a caste or class, as if the list ranked people: women stand in it between
-    human beings and animals only because it follows the order of the questions.
-  - **9:** Never quote to someone who speaks of being treated differently for caste, sex or community: "there is
-    nothing here that is many" can sound like a denial of what happened to them.
-  - **10:** Never quote to someone to wave away caste discrimination they have suffered: the passage denies that birth
-    belongs to body or self, and it does not say that the harm is unreal.
-  - **12:** Never quote to belittle a person's vow, rite or gift.
-  - **14:** Never quote to tell someone that their being a woman, or their caste, or what they have suffered for
-    either, is only a mistake of theirs.
-  - **16:** Never quote to someone who is dying or in mourning: it explains heaven as the company one keeps and could
-    sound like a denial of their hope for the dead.
-  - **17:** Never quote to or about a person's family, friends or community, as if they were hell, and never to
-    someone in mourning.
-  - **18:** Never quote to someone in despair or at risk of harming themselves: it calls "I was born" a notion and a
-    bondage.
-  - **19:** Never quote to someone grieving a parent, partner or child, or to someone caring for family: it calls
-    attachment to them bondage.
-  - **22:** Never quote to belittle a person's worship or devotion.
-  - **23:** Never quote to put someone off a practice of yoga that helps them.
-  - **24:** Never quote to anyone about their caste or class.
-  - **25:** Never quote to someone living with fear or anxiety, as if it were a fault in their thinking.
-  - **26:** Never quote to belittle a person's vow, rite or gift.
-  - **27:** Never quote to belittle someone's longing for liberation, least of all someone dying: it lists that longing
-    as a bondage.
-  - **28:** Never quote to someone who is imprisoned, oppressed or ill, as if their hardship were only in the mind.
-  - **29:** Never quote to someone in mourning: it calls the loosening of attachment liberation.
-  - **30:** Never quote to press someone into obeying a teacher, or to someone whom a teacher has harmed.
-  - **33:** Never quote to call a person deluded, least of all someone with a mental illness.
-  - **34:** Never quote to someone who fasts, prays or keeps a vow in good faith, as if their practice were demonic;
-    the passage speaks only of what is done for power, with hatred and show.
-  - **35:** Never quote to someone in grief, pain or despair: the statement that the world is false can sound as if
-    their life or loss did not matter.
-  - **38:** Never quote to someone in grief, pain or despair: to say the world is not to be taken as true can sound as
-    if their suffering did not count.
-  - **39:** Never quote to urge someone to leave their family, work, treatment or duties, and never to say who is or
-    is not a real Brahmin.
-  - **40:** Never quote as a promise of reward for reading, and never to someone dying or in mourning as an assurance
-    about rebirth.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
+- **Introduction:** the draft above waits for Rajesh Namase's approval.
+- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

@@ -240,3 +240,19 @@ EN (ours): I am not the body: how could birth and death be mine? I am not breath
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 453, page image read twice independently on 2026-12-23 (leaf n484; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** bondage as claiming the body and the rest as the self: never to someone ill, disabled or in pain, as if their trouble came from holding on to the body. Readable, never guidance.
+
+**Do not use in groups:** the doer, happiness and suffering, and the conditioned living being joining a body following good and evil action: never to someone ill, disabled or bereaved, as if their body or suffering were the result of evil action. Readable, never guidance.
+
+**Do not use in groups:** maya as void and not existing in any of the three times, yet real to the untaught: never to call someone simple or untaught, and never to someone in grief or despair as if their world were nothing. Readable, never guidance.
+
+**Do not use in groups:** "I am not the body", nor the senses, intellect, mind or ego: never to someone ill, in pain, at risk of harming themselves, or feeling cut off from their own body, where it could deepen that feeling. Readable, never guidance.
+
+**Do not use in groups:** "I am without breath and without mind", always the witness: never to someone dying, struggling for breath or in mourning, where "without breath" can be heard as speaking of death. Readable, never guidance.
+
+**Do not use in groups:** "I am not the doer, and not the enjoyer either", with the body acting through nearness: never to excuse a harm someone has done, as if no one had done it. Readable, never guidance.
+
+**Do not use in groups:** "I am Brahman itself" and "I am not form, I am not name, I am not action": never to someone who feels cut off from their own body or identity, where it could deepen that distress, and never to excuse a harm someone has done. Readable, never guidance.
+
+**Do not use in groups:** birth and death, hunger and thirst, grief and delusion, bondage and liberation said to be not one's own: never to someone dying, bereaved, hungry, depressed or in pain, or to a woman who has lost a child, where it could sound as if their suffering were denied. Readable, never guidance.

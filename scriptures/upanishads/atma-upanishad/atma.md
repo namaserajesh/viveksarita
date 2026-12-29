@@ -362,3 +362,45 @@ EN (ours): There is no dissolution and no origination, none bound and none striv
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 97, page image read twice independently on 2026-12-23 (leaf n130; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 453, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** the body listed part by part, the generative organ among them, and said to be born and to die: never to someone grieving a death, gravely ill, or distressed about their body. Readable, never guidance.
+
+**Do not use in groups:** "no knowledge and no ignorance, no universe and nothing else": never to someone who feels unreal or cut off from the world, where it can deepen that state. Readable, never guidance.
+
+**Do not use in groups:** the insight "I am Brahman", said of the knower of Brahman: never to someone in mania or psychosis, or who believes they are God, where it can feed a delusion. Readable, never guidance.
+
+**Do not use in groups:** hunger and the body's pain set aside, as a child plays with some thing: never to someone hungry, in pain or ill, or to the parent of a sick child. Readable, never guidance.
+
+**Do not use in groups:** the sage content with the self alone, without wealth and without a helper: never to someone in poverty or left without help, since it praises the sage's contentment and does not tell the needy to be content. Readable, never guidance.
+
+**Do not use in groups:** "not a doer though doing, not an enjoyer though enjoying", said of the sage content with the self alone: never to someone who has done wrong, as an excuse, or to someone who has been harmed, to brush them off. Readable, never guidance.
+
+**Do not use in groups:** the pleasant and the unpleasant, the good and the evil, said not to touch the knower of Brahman: never to someone who has harmed others, as an excuse, or to someone who has been harmed, since it does not pardon wrong. Readable, never guidance.
+
+**Do not use in groups:** the body of the one set free staying like the cast skin of a snake: never to someone grieving, dying or in despair about their life. Readable, never guidance.
+
+**Do not use in groups:** the body moved here and there by the wind of breath, as wood is carried by a stream: never to someone seriously ill, disabled or dying, as if their body were a thing moved about. Readable, never guidance.
+
+**Do not use in groups:** the body carried by destiny to what it is to undergo: never to someone ill, bereaved or struck by misfortune, as if destiny explained it. Readable, never guidance.
+
+**Do not use in groups:** "is Shiva himself", said of one who abides as the self alone: never to someone in mania or psychosis, or who believes they are God, where it can feed a delusion. Readable, never guidance.
+
+**Do not use in groups:** the limiting conditions perishing and the knower going into Brahman, as an actor is a man with or without his costume: never to someone grieving a death or thinking of ending their life, since the perishing is that of the limits placed on the self and it does not recommend death. Readable, never guidance.
+
+**Do not use in groups:** the pot destroyed and its space becoming simply space: never to someone grieving a death, where the broken pot stands for the body. Readable, never guidance.
+
+**Do not use in groups:** the limiting conditions dissolving, as milk, oil and water are poured into their own kind: never to someone grieving a death, where the dissolving can be heard as a remark on the loss. Readable, never guidance.
+
+**Do not use in groups:** joining and going to oneness, and bodiless aloneness: never to someone grieving, or thinking of ending their life, as a word about freedom without the body. Readable, never guidance.
+
+**Do not use in groups:** the ascetic who has reached Brahman not returning again: never to someone grieving a death or thinking of ending their life. Readable, never guidance.
+
+**Do not use in groups:** bondage and liberation, fashioned by maya, said not to be in one's own self: never to someone held captive, abused or oppressed, as if their suffering were unreal. Readable, never guidance.
+
+**Do not use in groups:** the semblance of a snake and its going away in the rope, and bondage and liberation spoken of by a covering: never to someone held captive, abused or oppressed, as if their suffering were unreal. Readable, never guidance.
+
+**Do not use in groups:** bondage and liberation fashioned by maya and not in the self, the notions "it is" and "it is not" belonging to the intellect: never to someone held captive, abused or oppressed, as if their suffering were unreal. Readable, never guidance.
+
+**Do not use in groups:** no imagining in the supreme truth, without parts, action, fault or a second: never to someone who feels unreal or cut off from the world, where it can deepen that state. Readable, never guidance.
+
+**Do not use in groups:** "none bound and none striving, none seeking release and none released", said of the ultimate truth: never to someone held captive, abused, or struggling and asking for help, as if their bondage or effort were nothing. Readable, never guidance.

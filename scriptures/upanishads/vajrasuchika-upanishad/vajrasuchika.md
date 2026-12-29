@@ -112,3 +112,21 @@ EN (ours): Then who is called a Brahmin? Whoever has made the self directly evid
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed pp. 419 and 420, page image read twice independently on 2026-12-23 (leaves n450 and n451; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 222 and 223, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** the teaching called a reproach to those without knowledge: never to someone as a way of calling them ignorant. Readable, never guidance.
+
+**Do not use in groups:** the four classes named, with the Brahmin said to be chief among them, before the question who a Brahmin is: never alone, and never to anyone about their caste or class, since cut off from passages 3 to 9 it reads as a plain claim that one caste ranks above others. Readable, never guidance.
+
+**Do not use in groups:** the living being set aside as the Brahmin because it is of one form through many bodies: never to a person as a remark on their caste, and take care with someone in grief, since it speaks of one living being passing through many bodies. Readable, never guidance.
+
+**Do not use in groups:** the body set aside as the Brahmin, with the Chandala named as the lowest limit, colors listed by class, and guilt spoken of in burning a father's body: never to anyone about their caste, class or skin color, and never to someone in mourning or who has cremated a parent. Readable, never guidance.
+
+**Do not use in groups:** birth set aside as the Brahmin, with seers listed as born of animals, of a fisherman's daughter and of Urvashi: never to anyone about their caste, their parentage or the circumstances of their birth, where the list could be used as a taunt. Readable, never guidance.
+
+**Do not use in groups:** knowledge set aside as the Brahmin because many Kshatriyas and others see the highest truth: never to anyone about their caste or class, and never to belittle a person's learning. Readable, never guidance.
+
+**Do not use in groups:** action set aside as the Brahmin, with all creatures alike in action that has begun to bear fruit, action stored up and action to come: never to someone suffering, ill or bereaved, as if past action explained their pain, and never to anyone about their caste. Readable, never guidance.
+
+**Do not use in groups:** the righteous person set aside as the Brahmin because many Kshatriyas and others give gold: never to anyone about their caste or class, and never to belittle a person's giving. Readable, never guidance.
+
+**Do not use in groups:** a Brahmin defined by direct realization of the self, free of desire, envy, delusion and ego, with no other way for being a Brahmin to be established: never to tell a person that they are, or are not, a real Brahmin, or as an insult about someone's caste or community. In Index B for its closing contemplation words, as private counsel only.

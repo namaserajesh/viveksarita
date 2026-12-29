@@ -7,8 +7,9 @@ reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 
 is ours, made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings)
 done 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review of the
 text, the statuses and every English line) done 2026-12-23, its fixes applied the same day (see the Corrections log).
-Stage 4 (indexes, MAP rows, caution lines) is not done. The introduction below is a draft. The text is registered in
-`docs/texts.json` with `released: false`.
+Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. The
+introduction below is a draft waiting for approval. The text is registered in `docs/texts.json` with `released:
+false`.
 
 **Name.** The base print heads the text ब्रह्मबिन्दूपनिषत् ॥ १२ ॥ (the twelfth in its book) and closes it
 इत्यथर्ववेदीया ब्रह्मबिन्दूपनिषत्समाप्ता ॥ १२ ॥, while the editor's verse above it names it अमृतबिन्दूपनिषत्; the
@@ -18,7 +19,7 @@ Adyar print heads it अमृतबिन्दूपनिषत्. The libra
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (draft, waiting for approval)
 
 > The text begins with the mind, pure or impure (1), and says that the mind alone is the cause of bondage and
 > liberation (2). It is to be made without objects and held back in the heart until it comes to its end (3 to 5). Then
@@ -159,6 +160,66 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
 - 21: नेत्र may be "eye" or "cord"; "cord" chosen because of passage 20. चरेद्वह्निमतः परम् is hard as printed: चरेत्
   with वह्निम् is read as "work the fire", and अतः परम् as "then".
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Amritabindu is a teaching on
+   the mind, Brahman and release, and it rests on the Upanishads' own belief about bondage, liberation and birth
+   again; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`amritabindu.md`](amritabindu.md), copy the Sanskrit exactly, and give the reference and our meaning in the same
+   message. Quote only the line the row gives, unless the row says otherwise.
+2. Format: `Amritabindu 12: "एकधा बहुधा चैव दृश्यते जलचन्द्रवत्" (it is seen as one and as many, like the moon in
+   water).`
+3. Hard lines apply: a line supports the point and never labels a person. Two passages speak in the first person of
+   the one self (8 and 22, and 21 in the same words); never hand any of them to someone in mania or psychosis or who
+   believes they are God, and never use them to deny a loss or excuse a wrong.
+4. Never hand a passage on the mind coming to its end, no release, no birth again, or the jar that dissolves (2, 4,
+   5, 10, 11, 13 and 14) to someone with an illness of the mind, suicidal, bereaved, dying or in crisis as if their
+   pain did not matter. Those passages are in the do-not-use list below.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| A talk that has hardened into taking sides | **6** | पक्षपातविनिर्मुक्तं ब्रह्म संपद्यते तदा | (It is) not within thought and not beyond thought; it is beyond thought and within thought too. Then one attains Brahman, free of all taking sides. Quote the second half only; the first half says it is not within thought and not beyond thought, and beyond thought and within thought too. |
+| One self seen as many, in a group that shares the tradition | **12** | एक एव हि भूतात्मा भूते भूते व्यवस्थितः । एकधा बहुधा चैव दृश्यते जलचन्द्रवत् | One alone, indeed, is the self of beings, settled in being after being. It is seen as one and as many, like the moon in water. The whole passage. The moon in water is its image for one seen as many; never use it to deny the differences people live with. |
+| Study that begins with words, and what lies beyond them | **17** | द्वे विद्ये वेदितव्ये तु शब्दब्रह्म परं च यत् । शब्दब्रह्मणि निष्णातः परं ब्रह्माधिगच्छति | But two knowledges are to be known: Brahman as word, and that which is supreme. One well versed in Brahman as word reaches the supreme Brahman. The whole passage. It names two knowledges to be known; never use it to rank one person's study over another's. |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Noticing desire at work in my own resolves | **1** | अशुद्धं कामसंकल्पं शुद्धं कामविवर्जितम् | Om. The mind is indeed declared to be of two kinds, the pure and the impure. The impure is the one whose resolves are desires; the pure is free of desire. Quote the second half only. Pure and impure are said here of the mind and its resolves, never as labels for a person. |
+| Words covering, and a darkness breaking, in my own reading | **15** | भिन्ने तमसि चैकत्वमेकमेवानुपश्यति | As long as it is covered by the maya of words, so long it stays in the lotus. And when the darkness is broken, it sees oneness, the one alone. Quote the second half only; the first half speaks of being covered by the maya of words and staying in the lotus. |
+| Keeping up a practice, as churning what is hidden | **20** | सततं मन्थयितव्यं मनसा मन्थानभूतेन | Like ghee hidden in milk, understanding dwells in being after being. It must always be churned with the mind, which is the churning stick. Quote the second half only; the first half is ghee hidden in milk, and understanding dwelling in being after being. The text does not say how long the churning takes, and it never means that a practice clears a wrong done to someone. |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here.
+
+| Passages | Why |
+|---|---|
+| 2 | The mind alone as the cause of bondage and liberation: never to someone with depression, anxiety or any illness of the mind, or trapped or mistreated by others, as if their own mind were to blame. Never guidance |
+| 4, 5 | The mind held back in the heart, going beyond mind and coming to its end there: never to someone in mental illness, in crisis, suicidal or in mental distress, where it can be heard as losing, ending or being called to end oneself. Never guidance |
+| 10 | "No one to be revered and no command" and "no release", said of the highest truth: never to someone in despair or a hard recovery, and never to set aside parents, teachers, law or duty. Never guidance |
+| 11 | "No birth again", said of one beyond waking, dream and deep sleep: never to someone bereaved, dying or suicidal, as a promise about a death. Never guidance |
+| 13, 14 | The living being as a jar that dissolves, and what has shapes broken again and again: never to someone newly bereaved, facing death or seriously ill. Never guidance |
+| 18 | The book given up like straw after study: never to a student who wants to drop their studies, and never to belittle books or scripture. Never guidance |
+| 19 | Those who bear the marks compared to cows of many colors: never about people of another faith or order. Never guidance |
+| 22 | "I, Vasudeva, am that": never to someone in mania or psychosis, or who believes they are God. Never guidance |
+
+No caution lead was dropped: each lead under "Not yet done" was tested against its passage and held. The rest of the
+text (1, 3, 6, 7, 8, 9, 12, 15, 16, 17, 20, 21) carries no caution.
+
+**MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 12, the moon
+in water, for one self seen as many; 6, free of all taking sides, for a talk that has hardened; 17, two knowledges,
+for study that begins with words.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-23, ingest.** Two readers transcribed the 22 passages from the page images of the 1925 Nirnaya Sagar
@@ -178,32 +239,20 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
   witness. English changed in 6 (one attains Brahman). Notes changed at 6 and 19. No Sanskrit letter and no status
   changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (3), the do-not-use list, MAP
+  candidates in this README with no MAP row added, and a caution line in the block of 10 passages (2, 4, 5, 10, 11,
+  13, 14, 18, 19, 22), with their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against
+  the passage. The draft introduction was checked sentence by sentence, and every sentence stands on a named passage.
+  In `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit, English line or
+  status was changed.
+
 ## Not yet done
 
 Stage 5, the fresh-context review, was done on 2026-12-23 (see the Corrections log). Still open:
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
-  and the stage 5 review, for whoever writes that list:
-  - **2:** Never quote to someone with depression, anxiety or any illness of the mind, or to someone trapped or
-    mistreated by others: it can be heard as saying that their own mind is to blame.
-  - **4:** Never quote to someone in mental illness or in a crisis: going beyond the mind here is a yogi's stillness,
-    and can be heard as losing or ending the mind.
-  - **5:** Never quote to someone who is suicidal or in mental distress: the mind coming to its end can be heard as a
-    call to end oneself.
-  - **10:** Never quote to someone in despair, or in the middle of a hard recovery: "no release" can be heard as no
-    way out. Never quote it to set aside parents, teachers, law or duty: "no one to be revered and no command" is said
-    of the highest truth.
-  - **11:** Never quote to someone bereaved, dying or suicidal: "no birth again" is said of one who has gone beyond
-    the three states, and is no promise about a death.
-  - **13:** Never quote to someone newly bereaved or facing death: it compares a living being to a jar that is broken.
-  - **14:** Never quote to someone bereaved or seriously ill: it speaks of what lives as a thing broken again and
-    again.
-  - **18:** Never quote to a student who wants to drop their studies, or to belittle books or scripture: the book is
-    given up only after it has been studied.
-  - **19:** Never quote about people of another faith or order: "those who bear the marks" are compared to cows of
-    many colors.
-  - **22:** Never quote to someone in mania or psychosis, or who believes they are God: "I, Vasudeva, am that" can
-    feed a delusion.
+
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Nirnaya Sagar print as the base for
   this text is ours.
+- **Introduction:** the draft above waits for Rajesh Namase's approval.
+- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).
