@@ -16,7 +16,8 @@ reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 
 the print already chosen for the Katha, Mundaka, Prashna and Mandukya (Rajesh Namase, 2026-12-03); that the same
 choice holds for the Brihadaranyaka is inferred from that decision and not yet confirmed. Stage 3 (meanings) done
 2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below.
-Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is a draft waiting for approval. The text is registered
+Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is approved after cross review (see the
+Corrections log). The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** The 1925 Nirnaya Sagar print heads the text बृहदारण्यकोपनिषत्, counts it number १० in its book and closes it
@@ -29,7 +30,7 @@ Guide with a `Guide: yes` line. Three short excerpts of this Upanishad (1.3.28, 
 Vedic selection (`scriptures/vedic/`); they stay there with their own numbers, print and English, and this copy does
 not replace them.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The first adhyaya (chapter) opens by seeing the world as the horse fit for sacrifice: dawn is its head, the sun
 > its eye, the air its breath, the year its body (1.1.1). Hunger, which is Death, covers everything in the beginning
@@ -1708,6 +1709,9 @@ for the teaching that will not name what it points to; 4.3.6, the self itself is
   passages say, and 6.3.12 also names its closing rule (see the do-not-use list). The draft introduction was
   reviewed sentence by sentence against the passages it names and rewritten where a sentence was unsupported,
   overstated or unclear; it still waits for approval. No Sanskrit, English line or status was changed.
+- **2026-12-29, review of stage 4.** A second reader read every passage against the introduction, the indexes and the
+  caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
+  after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 - **2026-12-27, wording of 6.1.8 to 6.1.12.** "How were you able to live without me?", with the simple past of the
   Sanskrit, where the line had "have you been"; changed together with Chandogya 5.1.8 to 5.1.11, which tell the same story.
 - **2026-12-24, ingest.** Two readers for each part transcribed the 435 passages from the page images of the 1910
@@ -1742,5 +1746,4 @@ for the teaching that will not name what it points to; 4.3.6, the self itself is
   Prashna and Mandukya, is also the base for this text is our inference.
 - **The meter check** skips this folder, as it does the Chandogya's: the text is prose with a few quoted verses
   (Rajesh Namase to confirm).
-- **Introduction:** the draft above waits for approval after a cross review.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).
