@@ -21,21 +21,35 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Sages who live in the forest see Rama and are filled with wonder at his beauty. They wish to embrace him, and he
-> promises that they will do so in another birth, as cowherd women, when he comes down to earth as Krishna (1, 2).
+> This short Upanishad says what each person, place and thing in Krishna's story is (3 to 26). It opens with sages who
+> lived in the forest seeing Ramachandra, whom it calls the great Vishnu, beautiful in every limb, and being filled
+> with wonder (1). They say "We embrace you"; he answers that in another birth, in his descent as Krishna, they will
+> become cowherd women and embrace him. They ask to be made women, for the touch of his limbs (1), and he says: "I
+> will come into touch with (your) limbs" (2). No one may use these words to excuse touching another person.
 >
-> The text then goes through the people, places and things of Krishna's story and says what each one is. His foster
-> father Nanda is the highest bliss, and his foster mother Yashoda is the lady of the house of liberation (3). The
-> cowherd women and the cows are verses of the Rigveda, his flute is Rudra, and Gokula is Vaikuntha, the heaven of
-> Vishnu, as a forest (8, 9). Krishna himself is everlasting Brahman, wearing the body of a cowherd by maya, the power
-> that deludes the world (10, 12). His enemies are hatred, envy, arrogance and pride (14). Rohini, the mother of his
-> brother, is compassion (15), and those close to him are calm, truth and self-control (16). He plays as a child, and
-> he is the protector of all beings, out of compassion (18, 19). All this is not different from him, and yet not
-> simply the same (25). And the whole of Vaikuntha was brought down to earth (26).
+> The text calls Nanda the highest bliss and Yashoda the lady of the house of liberation (3). It calls the cowherd
+> women and the cows verses of the Rigveda, Krishna's staff Brahma, his flute Rudra and his horn Indra (8), and Gokula
+> the forest Vaikuntha, the heaven of Vishnu (9). It calls the women around him, more than sixteen thousand, verses of
+> the Rigveda and the Upanishads (13). That is never an approval of having many wives or partners. It says that Hari
+> himself has the form of a cowherd, wearing a body by maya, the power that deludes the world (10), and that Krishna
+> is everlasting Brahman, the highest reality, itself (12). It calls the wrestler Chanura hatred, Mushtika envy,
+> Kuvalayapida arrogance and the bird Baka pride (14). It calls the mother Rohini compassion, the demon Agha the great
+> disease and King Kamsa the Kali age (15), and the friend Sudama calm, Akrura truth and Uddhava self-control (16). An
+> illness is no demon; it needs a doctor. It says that, having become a child, he plays, and that he stands ready for
+> the destruction of enemies and for protection (18); it calls him the protector, for the sake of compassion toward
+> all beings (19), and his mace Kalika, "who destroys all enemies" (23). These are words about a god; they are no
+> threat for anyone to use against another person. It says that all this is not different from him, nor is it not
+> different (25), and that all Vaikuntha was brought down to the earth (26).
 >
-> A closing section in prose tells of Shesha, the serpent who holds the earth on one head and is born again age after
-> age, as Rama's brother Lakshmana and as Krishna's brother Balarama among others (27). Of the two prints compared
-> here, one has only the last words of this section.
+> A closing section in prose tells of Shesha, the serpent who holds the whole earth on one head and is born again age
+> after age: as the son of Sumitra, who kills all the rakshasas and sets going the duties of the four classes; as the
+> son of Rohini; and, in the fourth age, in a family of Brahmins, where he buries "all the heretics" (27). These are
+> the text's stories: killing and the burying of people of another faith are never a model, and the four classes are
+> no measure of anyone's worth. The section says that remembering him frees one from all sins and that studying it
+> destroys the sin done by night and by day (27). That is not true: remembering or studying undoes no wrong deed. It
+> also says that chanting his name brings union with Vishnu, that he alone gives liberation, and that whoever knows
+> this is freed from the bond of the body (27). We do not promise that, and those last words are never for someone who
+> thinks of ending their life. Of the two prints compared here, one has only the last words of this section.
 
 ## Numbering
 

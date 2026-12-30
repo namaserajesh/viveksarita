@@ -27,18 +27,24 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Brihaspati tells Yajnavalkya that Avimukta, "the place never left", is the true Kurukshetra, the field where the
-> gods sacrifice and the seat of Brahman for all beings (1.1). There, when a creature's breaths are departing, Rudra
-> explains the taraka, the Brahman that carries across, and by it that creature becomes deathless and is liberated
-> (1.2). Bharadvaja asks what the taraka is, and Yajnavalkya answers with the mantra of eight syllables, Om namo
-> narayanaya, "Om, homage to Narayana", and says what each syllable is, from Brahma to the highest self (1.4, 1.5). Om
-> by itself is the subtle form of the same mantra, and it too has eight parts (2.1). In the verses that follow, the
-> parts are the companions of Rama and Rama himself: Jambavan, the leader of the monkeys, Hanuman, Shatrughna,
-> Bharata, Lakshmana and Sita, with Rama as the highest self (2.2 to 2.5). Asked which mantras please the highest
-> self, Yajnavalkya gives eight, one for each, all of them homage to Narayana; the last says: I am Rama (3.1 to 3.9).
-> Their study is said to make one pure and to purify ten before and ten after in the family, and whoever knows them
-> reaches the place of Narayana (3.10). Two verses on the highest place of Vishnu, which the wise always see, stand
-> near the end (3.11, 3.12).
+> This short Upanishad teaches the taraka, "that which carries across": a mantra, a sacred formula for reciting, by
+> which, it says, a person becomes deathless (1.2, 1.5, 2.1). Brihaspati tells Yajnavalkya that Avimukta, "the place
+> never left", is Kurukshetra, the gods' place of sacrifice and the seat of Brahman, the highest reality, for all
+> beings (1.1). The text says that there, when a creature's breaths are departing, Rudra explains the taraka, by which
+> that creature becomes deathless and is liberated, and that one should therefore resort to Avimukta and not leave it
+> (1.2). We do not promise that: it is the text's word about death, and no place makes a death better. Bharadvaja asks
+> what the taraka is, and Yajnavalkya answers with the mantra of eight syllables, Om namo narayanaya, "Om, homage to
+> Narayana"; he says what each syllable is, from Brahma to the highest self, and that whoever knows this becomes
+> deathless (1.4, 1.5). The text then calls Om by itself the highest Brahman and the subtle form of the same mantra,
+> with eight parts of its own (2.1). In the verses that follow, the eight parts are Brahma, who bears the name
+> Jambavan, Upendra, the leader of the monkeys, Shiva, remembered as Hanuman, Shatrughna, Bharata, Lakshmana, Sita,
+> and beyond them the highest self, Rama (2.2 to 2.5). Asked by which mantras the highest self is pleased, Yajnavalkya
+> gives eight, one for each part, all of them homage to Narayana; the last says: I am the highest self, Brahman alone;
+> I am Rama (3.1 to 3.9). The text says that whoever studies this eightfold mantra becomes purified by fire, by air
+> and by the sun and purifies ten before and ten after, and that whoever knows it reaches the place of Narayana
+> (3.10). That is not true of purity: no study purifies a person, or anyone before or after them. We do not promise
+> the place of Narayana. Two verses on the highest place of Vishnu, which the wise always see, stand near the end
+> (3.11, 3.12).
 
 ## Numbering
 

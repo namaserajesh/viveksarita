@@ -22,16 +22,23 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Narayana wishes to create, and from him are born breath, mind, the elements, Brahma, Rudra, Indra and the other
-> gods, and the meters of verse; from him they go on, and in him they dissolve (1). Brahma, Shiva and Indra are
-> Narayana, and so are time, the directions, and all that has been and will be: he is the one God, with no second, and
-> whoever knows this becomes Vishnu (2). The mantra of eight syllables, Om namo narayanaya, "Om, homage to Narayana",
-> is then counted out, and one who studies it is promised a full span of life, wealth and cattle, and then
-> deathlessness (3). Om is made of the letters a, u and m; a yogi who utters it is freed from birth and death, and one
-> who meditates on the mantra will go to the dwelling of Vaikuntha (4). The one Narayana stands in all beings, the
-> cause, himself without a cause (4). Each of these four passages is called the head of one Veda (1 to 4). Study of
-> the text in the morning, at midday and in the evening is said to free one from sin, and whoever knows it reaches
-> union with Narayana (5).
+> This short Upanishad calls Narayana the source of all things and counts out his mantra, a sacred formula for
+> reciting (1 to 5). It says that Narayana wished to create creatures, and that breath, mind, the senses, space, air,
+> fire, water and earth, the gods Brahma, Rudra, Indra and Prajapati, the Adityas, the Rudras, the Vasus and all the
+> meters of verse are born from him, go on from him and dissolve in him (1). It says that Brahma, Shiva, Shakra, time
+> and every direction are Narayana, that he alone is all that has been and will be, the one God with no second, and it
+> promises that whoever knows this becomes Vishnu (2). It then counts out the mantra of eight syllables, Om namo
+> narayanaya, "Om, homage to Narayana", and promises one who studies it a full span of life, the state of Prajapati,
+> more wealth, lordship of cattle and then deathlessness (3). That is not true of life, wealth or cattle: studying a
+> mantra gives no one a longer life or more wealth. The text says that Om is made of the letters a, u and m, that a
+> yogi, one who practices meditation, is freed by uttering it from the bondage of birth, and that one who meditates on
+> the mantra will go to the dwelling of Vaikuntha (4). We do not promise deathlessness or Vaikuntha; these are the
+> text's words about what lies beyond death. It calls the son of Devaki "devoted to Brahmins", and it calls the one
+> Narayana, who stands in all beings, the cause that has no cause, the supreme Brahman, the highest reality (4). Each
+> of these four passages is called the head of one Veda (1 to 4). The text says that study in the morning, in the
+> evening and at midday destroys sin, even the five great sins, and that whoever knows it gains the merit of reciting
+> all the Vedas and reaches union with Narayana (5). That is not true of sin: reciting a text does not undo a wrong
+> deed. We do not promise the union.
 
 ## Numbering
 
