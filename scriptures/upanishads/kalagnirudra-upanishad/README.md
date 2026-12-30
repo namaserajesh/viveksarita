@@ -5,9 +5,10 @@ The *Kalagnirudra Upanishad*: 10 numbered passages, all in prose, in one file, [
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-27 from page images read on 2026-12-24, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text कालाग्निरुद्रोपनिषत्, so that is the registry's Devanagari title. The 1925 Nirnaya
 Sagar print adds ॥ ३० ॥, its number in that book, repeats that number after the last sentence, and closes the text इति
@@ -21,12 +22,26 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> The text names its seer, meter, deity and use (1). Sanatkumara asks Kalagnirudra for the rule of the tripundra: its
-> substance, place, measure, lines, mantras, power, deity, doer and fruit (2). The substance is ash. With mantras it
-> is taken up and mixed with water, and three lines are drawn across on head, forehead, chest and shoulders: the vow
-> of Shambhu (3). Asked for the measure (4), he gives the limits of the lines (5). Each line is matched with a fire, a
-> sound of Om, a quality, a self, a power, a Veda, a pressing and a deity (6 to 8). Whoever carries out the rule is
-> said to be purified of sins and to go to union with Shiva (9), and so is whoever studies the text (10).
+> The Kalagnirudra Upanishad is a short text that gives the rule of the tripundra, the three lines of ash that
+> worshipers of Shiva draw across the forehead and body (2, 3). It opens by naming its seer, the Samvartaka fire, its
+> meter and its deity, and says that it is repeated to please the revered Kalagnirudra, whose name means Rudra as the
+> fire of time (1). Sanatkumara asks him for the rule and what it means: which substance, how large a place, what
+> measure, which lines, which mantras (sacred words), what power, which deity, who the doer is, and what fruit (2).
+> The substance is ash that comes from fire (3). One takes it up with mantras, says over it that fire, air, space,
+> water and earth are ash, lifts it out with a mantra that asks for no harm to our child or offspring, mixes it with
+> water and draws three lines across on the head, the forehead, the chest and the shoulders (3). This is called the
+> vow of Shambhu, a name of Shiva, and one who longs for liberation is told to practice it so as not to be born again
+> (3). Sanatkumara asks for the measure (4), and the lines are said to reach from the eyes and the middle of the brows
+> up to the forehead and the head (5).
+>
+> Each line then gets a meaning. The first is the sound a of the syllable Om, one's own self and the power of action
+> (6); the second is the sound u, the inner self and the power of will (7); the third is the sound m, the highest self
+> and the power of knowledge (8). The text says that whoever knows this and wears the lines, whether student,
+> householder, forest dweller or ascetic, is purified of great and lesser sins, has bathed in all the sacred fords,
+> has studied all the Vedas (the oldest sacred collections), has known all the gods, enjoys all enjoyments, and after
+> death goes to union with Shiva and does not return (9). It says the same of one who only studies the text (10).
+> These promises are not true: ash purifies no one of a sin, wipes away no wrong done to anyone, brings no gain, takes
+> the place of no study, and settles nothing about what follows death.
 
 ## Numbering
 
@@ -167,6 +182,62 @@ Places marked as uncertain:
 - 5: आ- with ablative or locative-genitive forms may give the limit "as far as" or the start "from", and मूर्ध्नोः is
   an odd dual; both senses are used here, with the commentary. "As far as" in all four places is also possible.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Kalagnirudra Upanishad teaches
+   the wearing of the tripundra, the three lines of ash of the worshipers of Shiva, and it rests on the Upanishads'
+   own belief; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`kalagnirudra.md`](kalagnirudra.md), copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it
+   out), and give the reference and our meaning in the same message. Quote only the words the row gives. The meaning
+   beside them is the part of our own line that goes with those words.
+2. Format: `Kalagnirudra 6: "याऽस्य प्रथमा रेखा सा गार्हपत्यश्चाकारो रजः स्वात्मा क्रियाशक्तिर्ऋग्वेदः प्रातःसवनं महेश्वरो देवतेति" (Its first line is the Garhapatya fire, the sound a, rajas, one's own self, the power of action, the Rigveda, the morning pressing, and Maheshvara is its deity).`
+3. Hard lines apply: a line supports the point and never labels a person. The lines of ash are the sign of one
+   tradition; never use the text to tell anyone that they must wear them, or to rank them over the mark of another
+   tradition.
+4. **The ash is a sign, not a cure and not a cleansing of guilt.** Never put ash on a wound or give it to eat, and
+   never use ash that may still be hot. Never hand 3, 9 or 10 to someone ill, dying or bereaved, or to someone who did
+   or suffered a wrong, as if a mark on the skin settled it.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Someone asks what the first of the three lines of ash stands for (a group that shares the tradition) | **6** | याऽस्य प्रथमा रेखा सा गार्हपत्यश्चाकारो रजः स्वात्मा क्रियाशक्तिर्ऋग्वेदः प्रातःसवनं महेश्वरो देवतेति | Its first line is the Garhapatya fire, the sound a, rajas, one's own self, the power of action, the Rigveda, the morning pressing, and Maheshvara is its deity. The whole passage. "Its" is of the tripundra; the Garhapatya is the fire of the house, and rajas the quality of stir |
+| The same question, of the second line | **7** | याऽस्य द्वितीया रेखा सा दक्षिणाग्निरुकारः सत्त्वमन्तरात्मा चेच्छाशक्तिर्यजुर्वेदो माध्यंदिनं सवनं सदाशिवो देवतेति | Its second line is the southern fire, the sound u, sattva, the inner self, the power of will, the Yajurveda, the midday pressing, and Sadashiva is its deity. The whole passage. Sattva is the quality of clarity |
+| The same question, of the third line | **8** | याऽस्य तृतीया रेखा साऽऽहवनीयो मकारस्तमः परमात्मा ज्ञानशक्तिः सामवेदस्तृतीयसवनं महादेवो देवतेति | Its third line is the Ahavaniya fire, the sound m, tamas, the highest self, the power of knowledge, the Samaveda, the third pressing, and Mahadeva is its deity. The whole passage. Tamas is the quality of darkness, set here beside the highest self; it is no word against anyone |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| I wear a sign of my tradition out of habit and want to know what it means | **2** | अधीहि भगवंस्त्रिपुण्ड्रविधिं सतत्त्वं | Teach (me), Blessed one, the rule of the tripundra together with its reality. Quote these words only. "Together with its reality" is the point: Sanatkumara asks for the meaning along with the rule |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here. The table is made from the caution lines in the verse file by a script, so the two agree.
+
+| Passages | Why |
+|---|---|
+| 3 | Tells one who longs for liberation to wear the ash "so as not to be born again": to someone ill, dying or bereaved it reads as a promise about what follows death, and no mark on the skin can give that. It also names a mantra that begins "Do not (harm) us in our child": to someone who has lost a child it can sound as if the right rite would have kept the child safe, which is not true. Never guidance |
+| 9 | Says that one who wears the three lines of ash "becomes purified of great sins and lesser sins", "enjoys all enjoyments" and after death "goes to union with Shiva": to someone who did or suffered a grave wrong it can sound as if ash wiped the deed out, and to someone in need, dying or bereaved it raises a false hope. None of this is promised by us, and a wrong still has to be made good. Never guidance |
+| 10 | Says that whoever only studies this text "becomes just so", with all that passage 9 promises, freedom from great sins and union with Shiva after death: to someone who did or suffered a wrong, or who is dying or bereaved, it is a false comfort. It is not promised by us. Never guidance |
+
+The rest of the text (1, 2, 4 to 8) carries no caution. Of it, 6 to 8 are in Index A and 2 in Index B. 1 names the
+seer, meter and deity, 4 is a question and 5 gives the length of the lines; they are in no index.
+
+**Leads tested.** Both caution leads held (3 and 9). One caution was added: 10, which gives the promises of 9 to
+anyone who studies the text.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- The meaning of a sign or rite that I keep out of habit: Kalagnirudra 2 (Index B).
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-24, ingest.** Two readers transcribed the 10 passages from the page images of the 1925 Adyar print, each
@@ -184,15 +255,19 @@ Places marked as uncertain:
   base text. English changed in 5: the lines run from the eyes and the middle of the brows up to the forehead and the
   head, as the commentary has it, where the line had "as far as" for all four. Two small corrections in 3. Changed
   together with Jabali 20. No Sanskrit letter and no status changed.
+- **2026-12-29, stage 4.** Every passage was read for cautions, not only the leads. Added: How to use a line, Index A
+  (3 lines), Index B (1 line), the do-not-use list, MAP candidates (no MAP row), and a caution line in the block of 3
+  passages (3, 9, 10), with their rows in `docs/caution-labels.tsv`. No Sanskrit, English line or status was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
+  opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
+  ours.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **3:** Never quote to a person who is ill, dying or bereaved as a promise that marking the body with ash ends
-    rebirth: it is a rule for a rite of one tradition.
-  - **9:** Never quote to someone who has done or suffered a grave wrong, as if ash wiped it away, nor to a dying or
-    bereaved person as a promise: it is praise of a rite.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
+  second reader has yet checked the indexes.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
   is ours.

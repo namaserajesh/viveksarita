@@ -1518,7 +1518,7 @@
    "url": "scriptures/akshamalika-upanishad",
    "pigment": "akshamalika",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by passage number: 5 is the fifth passage of the 1925 Adyar print. The 1925 Nirnaya Sagar print has no numbers, so quote the Sanskrit with the number.",
    "blurb": "Guha tells Prajapati what a string of prayer beads is made of, how it is washed and worshiped, and how the letters of the alphabet are set in its fifty beads and its crest jewel.",
    "aliases": [
@@ -1555,7 +1555,7 @@
    "url": "scriptures/atharvashikha-upanishad",
    "pigment": "atharvashikha",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by khanda and passage: 2.5 is passage 5 of the second khanda of the 1925 Adyar print. The 1925 Nirnaya Sagar print numbers only the three khandas, so quote the Sanskrit with the number.",
    "blurb": "A short prose Upanishad on the syllable Om: its four measures with their Vedas, gods and colors, its names explained one by one, and Shiva as the one to be meditated on.",
    "aliases": [
@@ -1590,7 +1590,7 @@
    "url": "scriptures/atharvashiras-upanishad",
    "pigment": "atharvashiras",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by passage number: 43 is passage 43 of the 1925 Adyar print. The 1925 Nirnaya Sagar print has another form of the text, in seven sections, so quote the Sanskrit with the number.",
    "blurb": "The gods ask Rudra who he is and praise him as all that is; the names of Om and of Rudra are explained one by one, and the Pashupata vow of ash is given.",
    "aliases": [
@@ -1628,7 +1628,7 @@
    "url": "scriptures/kalagnirudra-upanishad",
    "pigment": "kalagnirudra",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by passage number: 3 is the third passage of the 1925 Adyar print. The 1925 Nirnaya Sagar print has no numbers, so quote the Sanskrit with the number.",
    "blurb": "Kalagnirudra tells Sanatkumara the rule of the tripundra, the three lines of ash: its mantras, the places and measure of the lines, what each line stands for, and its fruit.",
    "aliases": [
@@ -1662,7 +1662,7 @@
    "url": "scriptures/ganapati-upanishad",
    "pigment": "ganapati",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by passage number: 6 is the sixth passage of the 1925 Adyar print. The 1925 Nirnaya Sagar print has only one number, so quote the Sanskrit with the number.",
    "blurb": "A hymn to Ganapati as the maker, the self and Brahman, with his seed syllable, his Gayatri, a picture of him for meditation, and the fruits of study and of rites.",
    "aliases": [
@@ -1702,7 +1702,7 @@
    "url": "scriptures/jabali-upanishad",
    "pigment": "jabali",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by passage number: 11 is passage 11 of the 1925 Adyar print. The 1925 Nirnaya Sagar print has no numbers, so quote the Sanskrit with the number.",
    "blurb": "Jabali tells Paippaladi what the living being, the bound creature and the Lord are, and gives the wearing of ash in three lines as the way to that knowledge.",
    "aliases": [
@@ -1736,7 +1736,7 @@
    "url": "scriptures/dakshinamurti-upanishad",
    "pigment": "dakshinamurti",
    "icon": null,
-   "unit": "passages",
+   "unit": "parts",
    "numbering": "Cited by passage number: 12 is the twelfth of the 34 passages. The 1925 Adyar print has the number 7 twice, so its own number is one lower from our 8 on; quote the Sanskrit with the number.",
    "blurb": "The long-lived Markandeya tells the seers of Shiva as Dakshinamurti: five mantras given in code, a verse of praise for each, an inner form of worship, and the lamp of knowing.",
    "aliases": [

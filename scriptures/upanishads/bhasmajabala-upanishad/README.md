@@ -46,24 +46,25 @@ Guide with a `Guide: yes` line.
 > In part 2 Shiva speaks of himself. He describes the daily worship (2.2 to 2.4) and says that he is Soma, the
 > begetter of the earth, the sun, Indra and Vishnu too, the self within all, the one in whom all is founded, and that
 > one who knows him alone goes to deathlessness and crosses sorrow (2.5 to 2.11). We do not promise that: knowing this
-> spares nobody from dying or from grief. Then he turns to Kashi. Those who settle in Kashi and die there, it says,
-> enter into him alone and do not get such a body again (2.15). He brings the Shaivas, the worshipers of Shiva, who
-> have died in Kashi, adorned with ash and rudraksha beads, sets them on his lap and teaches them the mantra that
-> carries across, so that there is no birth and death for them; they enter into him and do not return, and he says
-> that this is not for others (2.28). It is a comfort to those who hold this faith, and a hard word for a family whose
-> dead died elsewhere. We do not promise it: nobody's death is worth less for its place, and no place makes a death
-> better. The linga of Vishveshvara, a sign of Shiva, is to be bathed and worshiped before one eats or drinks.
-> Drinking the bathing liquid is said to free one of great sins and of sorrow, and one who eats before worship is
-> called an eater of seed, one who drinks a drinker of pus, and is threatened with torment after death (2.18 to 2.21).
-> Bathing the linga with milk, curds, ghee, honey and white sugar is said to purify one of killing a Brahmin, drinking
-> liquor, stealing gold, "going to a teacher's wife" and killing any living being (2.22), and bathing it with hundreds
-> of measures of grain to win one world after another, up to Shiva's own (2.25). That is not true: no offering undoes
-> a killing or ends sorrow. We do not promise any world after death, for grain or for anything else. Last come
-> torments after death for those who void excrement in Kashi, who delight in taking gifts, or who have given up ash,
-> rudraksha, the Monday vow or the worship: they undergo "the torment of Bhairava" and then, purified, come to him
-> too, and one who fouls the Inner House is thrown by Bhairava into pits of blazing fire (2.30). These are threats of
-> their time and we do not repeat them as true. Two things stay, each from the middle of a rule that we do not pass
-> on: that one must never stray from truth (2.16), and that leaves, fruit or water are enough for worship (2.21).
+> spares nobody from dying or from grief. Then he turns to Kashi. The text promises union with Shiva to those who die
+> in Kashi: those who settle there and die there, it says, enter into him alone and do not get such a body again
+> (2.15). He brings the Shaivas, the worshipers of Shiva, who have died in Kashi, adorned with ash and rudraksha
+> beads, sets them on his lap and teaches them the mantra that carries across, so that there is no birth and death for
+> them; they enter into him and do not return, and he says that this is not for others (2.28). It is a comfort to
+> those who hold this faith, and a hard word for a family whose dead died elsewhere. We do not promise that union:
+> nobody's death is worth less for its place, and no place makes a death better. The linga of Vishveshvara, a sign of
+> Shiva, is to be bathed and worshiped before one eats or drinks. Drinking the bathing liquid is said to free one of
+> great sins and of sorrow, and one who eats before worship is called an eater of seed, one who drinks a drinker of
+> pus, and is threatened with torment after death (2.18 to 2.21). Bathing the linga with milk, curds, ghee, honey and
+> white sugar is said to purify one of killing a Brahmin, drinking liquor, stealing gold, "going to a teacher's wife"
+> and killing any living being (2.22), and bathing it with hundreds of measures of grain to win one world after
+> another, up to Shiva's own (2.25). That is not true: no offering undoes a killing or ends sorrow. We do not promise
+> any world after death, for grain or for anything else. Last come torments after death for those who void excrement
+> in Kashi, who delight in taking gifts, or who have given up ash, rudraksha, the Monday vow or the worship: they
+> undergo "the torment of Bhairava" and then, purified, come to him too, and one who fouls the Inner House is thrown
+> by Bhairava into pits of blazing fire (2.30). These are threats of their time and we do not repeat them as true. Two
+> things stay, each from the middle of a rule that we do not pass on: that one must never stray from truth (2.16), and
+> that leaves, fruit or water are enough for worship (2.21).
 
 ## Numbering
 
