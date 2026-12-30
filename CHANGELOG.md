@@ -5,6 +5,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Indexes and 238 caution lines for two unreleased Upanishads, and introductions rewritten so that every sentence stands
+  on a passage (GitHub issue #235, batch D10): Muktika and Annapurna, 475 passages. A second reader checked the
+  introductions and read every passage for a missing caution; the introductions stay drafts until they are approved. No
+  Sanskrit, English line or status changed.
 - Indexes and 149 caution lines for five unreleased Upanishads, and introductions rewritten so that every sentence stands
   on a passage (GitHub issue #235, batch D5): Paingala, Shukarahasya, Maitrayani, Subala and Kaushitaki, 286 passages.
   Promises of children, victory, a long life and freedom from sin are called not true or not promised by us, and the lines
