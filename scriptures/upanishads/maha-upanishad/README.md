@@ -29,11 +29,11 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (draft, waiting for approval)
 
-> The Maha Upanishad is a long teaching that begins with Narayana alone and then gives Janaka's teaching to Shuka and Ribhu's teaching to Nidagha on the marks of one liberated while living and the stilling of the mind (1.2, 2.36, 3.1 to 3.3). Narayana is alone at first (1.2), and from his meditation come fourteen persons and the elements (1.4 and
+> The Maha Upanishad is a long teaching that begins with Narayana alone and then gives Janaka's teaching to Shuka and Ribhu's teaching to Nidagha on the marks of one liberated while living and the stilling of the mind (1.2, 2.36, 4.1). Narayana is alone at first (1.2), and from his meditation come fourteen persons, one girl and the elements (1.4 and
 > 1.5), a three-eyed person with a trident in his hand (1.7), and four-faced Brahma in a golden egg (1.8).
 > Shuka, who reached what is true as soon as he was born (2.1) but did not come to trust within himself (2.13),
-> is sent by his father Vyasa to King Janaka (2.16 to 2.18), who tests him and teaches the marks of one
-> liberated while living (2.22 to 2.77). Nidagha comes home from bathing at the sacred fords and tells Ribhu
+> is sent by his father Vyasa to King Janaka (2.18 to 2.20), who tests him (2.22 to 2.27) and teaches the marks of one
+> liberated while living (2.36 to 2.73); Shuka then grows still in samadhi (deep stillness of thought) (2.74 to 2.77). Nidagha comes home from bathing at the sacred fords and tells Ribhu
 > the inquiry that has appeared in his mind (3.1 to 3.3): nothing in the world lasts, and he asks how this pain
 > is stilled (3.4 to 3.57). Ribhu answers from the fourth adhyaya (chapter) on (4.1). He names four gatekeepers of liberation:
 > stillness, inquiry, contentment and the company of good people (4.2). The universe is made of mind (4.50),
@@ -43,7 +43,7 @@ Guide with a `Guide: yes` line.
 > and how consciousness, slightly ruffled, becomes mind, living beings and Brahma, who fashions scriptures
 > (5.118 to 5.163). The sixth adhyaya teaches evenness (6.1 to 6.4), four certainties (6.54 to 6.60) and life
 > in the world without attachment (6.63 to 6.71); for those of noble conduct the earth itself is family
-> (6.72). Nidagha's lament calls women flames of the fire of wrongdoing, fuel of the fires of hell, nets and bait for men (3.43 to 3.48), and speaks of the body with disgust (3.27 to 3.32). Its close promises that daily study purifies a Brahmin by fire, air and sun (6.83); studying a text does not purify a person in that way, and that promise is not true.
+> (6.72). Nidagha's lament calls a woman a puppet of flesh, pictures her corpse eaten by dogs, and calls women flames of the fire of wrongdoing, fuel of the fires of hell, nets and bait for men (3.39 to 3.48), and it speaks of the body with disgust (3.27 to 3.32). No woman is any of these, no body is loathsome, and those claims are not true. Its close promises that daily study purifies a Brahmin by fire, air and sun (6.83); studying a text does not purify a person in that way, and that promise is not true. It praises bearing sword blows, burning and beheading as if they were pleasures (4.25.1), which is a picture and never something to do. It calls other schools error (4.74), likens those who follow another god to someone who throws away a gem (6.20), and names people called mlecchas (outsiders) together with animals (5.39); none of that is a judgment we make of anyone.
 
 ## Numbering
 
@@ -1419,7 +1419,7 @@ Places marked as uncertain:
 3. Hard lines apply: a line supports the point and never labels a person. Much of this text is in the
    do-not-use list below, among it Nidagha's lament on the body, old age and women (3.27 to 3.48), the passages
    that call other schools error (4.74) or scorn another god (6.20), and the many lines on cutting or slaying
-   the mind (4.91 to 4.94, 6.27, 6.33), which are never about harming oneself or another. The verses on women
+   the mind (4.91, 4.93, 4.94, 6.27, 6.33), which are never about harming oneself or another. The verses on women
    in 3.39 to 3.48 and 6.23 speak in the terms of their age and are never guidance about any woman.
 4. Never hand a passage on death, grief or liberation without the body to someone who is grieving, ill or in
    crisis as if their pain did not matter, and never use "I am Brahman" (2.11, 4.72) or "I alone am
@@ -1429,10 +1429,10 @@ Places marked as uncertain:
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| The best giving up is the giving up of latent impressions without remainder | **2.39** | अशेषेण परित्यागो वासनाया य उत्तमः | The best giving up, the giving up of latent impressions without remainder, is called liberation by the good. That alone is the stainless way. Quote the first line only; the second calls it liberation and the stainless way. Janaka says it to Shuka, and it is never a reason to drop a duty to others. |
+| The best giving up is the giving up of latent impressions without remainder | **2.39** | अशेषेण परित्यागो वासनाया य उत्तमः । मोक्ष इत्युच्यते सद्भिः स एव विमलक्रमः | The best giving up, the giving up of latent impressions without remainder, is called liberation by the good. That alone is the stainless way. Quote the whole verse. Janaka says it to Shuka, and it is never a reason to drop a duty to others. |
 | They shine through friendliness and the other good qualities, even and gentle | **4.19** | आकृत्यैव विराजन्ते मैत्र्यादिगुणवृत्तिभिः | They shine by their very form, through the movements of friendliness and the other good qualities: even, of one taste, gentle, always good in their ways. Quote the first line only; the second calls them even, of one taste, gentle and always good in their ways. |
 | Like the ocean they keep their bounds, and their hearts are clear | **4.20** | अब्धिवद्धृतमर्यादा भवन्ति विशदाशयाः | Like the ocean they keep their bounds, and their hearts are clear. The great, like the sun, never leave their set course. Quote the first line only; the second says that the great, like the sun, never leave their set course. |
-| As the moment, the scripture, the place and ease allow, inquire until there is rest in the self | **4.39** | यथाक्षणं यथाशास्त्रं यथादेशं यथासुखम् | As the moment, the scripture, the place and ease allow, with the company of the good as far as it can be had, the wise person should inquire into this course of the path to liberation until there is rest in the self. Quote the first line only; the verse adds the company of the good as far as it can be had, and inquiry until there is rest in the self. |
+| As the moment, the scripture, the place and ease allow, inquire until there is rest in the self | **4.39** | यथाक्षणं यथाशास्त्रं यथादेशं यथासुखम् । यथासंभवसत्सङ्गमिमं मोक्षपथक्रमम् । तावद्विचारयेत् प्राज्ञो यावद्विश्रान्तमात्मनि | As the moment, the scripture, the place and ease allow, with the company of the good as far as it can be had, the wise person should inquire into this course of the path to liberation until there is rest in the self. Quote the whole verse. |
 | Thought alone is the round of birth and death; freed of afflictions, it is called the end of worldly existence | **4.66** | चित्तमेव हि संसारो रागादिक्लेशदूषितम् | For thought alone is the round of birth and death, spoiled by passion and the other afflictions. That same (thought), freed of them, is called the end of worldly existence. Quote the first line only; the second says that the same thought, freed of passion and the other afflictions, is called the end of worldly existence. Never quote it to someone ill or suffering as if their suffering were only their thinking. |
 | Steadiness, friendliness, contentment, gentleness and kind speech stay with the wise | **6.30** | धृतिर्मैत्री मनस्तुष्टिर्मृदुता मृदुभाषता | steadiness, friendliness, contentment of mind, gentleness and kind speech stay with the wise person who is free of grasping and rejecting and of latent impression. Quote the first line only; the second says they stay with the wise person who is free of grasping and rejecting and of latent impression. |
 | For those of noble conduct the earth itself is family | **6.72** | उदारचरितानां तु वसुधैव कुटुम्बकम् | But for those of noble conduct the earth itself is family. Freed from dwelling on worldly existence, without old age and death, Quote the first line only; the second speaks of one freed from dwelling on worldly existence, without old age and death, and that stays out of the quote. |
@@ -1445,7 +1445,7 @@ Places marked as uncertain:
 | How did this great show arise, and how is it stilled? | **2.15** | संसाराडम्बरमिदं कथमभ्युत्थितं मुने | Sage, how did this great show of the round of birth and death arise? And how is it stilled? How large is it, whose is it, and when (does it end)? Tell me. Quote the first line only, for oneself; Shuka asks it of his father Vyasa, and the second line asks how large it is, whose it is, and when it ends. |
 | Restlessness is the mind's property, as heat is fire's property | **4.98** | चञ्चलत्वं मनोधर्मो वह्नेर्धर्मो यथोष्णता | For nowhere is a mind seen without restlessness. Restlessness is the mind's property, as heat is fire's property. Quote the second line only, for oneself; the first says that nowhere is a mind seen without restlessness. Never quote it to someone with anxiety as a reproach. |
 | Only the mind is able to hold the mind firmly in check | **4.104** | मन एव समर्थं हि मनसो दृढनिग्रहे | For only the mind is able to hold the mind firmly in check. Who that is not a king would be able for the work of holding a king in check? Quote the first line only, for oneself; the second asks who that is not a king would be able for the work of holding a king in check. Never quote it to press anyone to master distressing thoughts by force. |
-| At work with neither wish nor unwillingness, knowing stays unstained, like a lotus leaf | **5.173** | यस्य नेच्छा तथाऽनिच्छा ज्ञस्य कर्मणि तिष्ठतः | The wise person who stays at work with neither wish nor unwillingness keeps a knowing that nothing stains, as water leaves a lotus leaf untouched. Quote the first line only, for oneself; the second compares the wise person's knowing to a lotus leaf that water leaves untouched. |
+| At work with neither wish nor unwillingness, knowing stays unstained, like a lotus leaf | **5.173** | यस्य नेच्छा तथाऽनिच्छा ज्ञस्य कर्मणि तिष्ठतः । न तस्य लिप्यते प्रज्ञा पद्मपत्रमिवाम्बुभिः | The wise person who stays at work with neither wish nor unwillingness keeps a knowing that nothing stains, as water leaves a lotus leaf untouched. Quote the whole verse, for oneself. |
 
 ## Do not use in groups
 
@@ -1460,9 +1460,11 @@ that verse does not say.
 
 | Passages | Why |
 |---|---|
+| 1.12 | Never quote as an account of the real heart: the lotus and the flame are an old picture for meditation. That picture is not true of the real heart. Never guidance |
+| 1.13 | Never quote as an account of the real heart: the lotus and the flame are an old picture for meditation. That picture is not true of the real heart. Never guidance |
 | 2.11 | Never quote to someone in mania or psychosis, or who believes they are God: "I am Brahman alone" is Shuka's settled certainty, beyond the reach of words. Never guidance |
 | 2.17 | Never quote to a young person at odds with a parent or a teacher: it could be used to excuse contempt for them. Never guidance |
-| 2.22 | Never quote to excuse a teacher, a parent or an employer who humbles or ignores someone "to test them": the disregard here is one king's trial of one sage. Never guidance |
+| 2.22 | Never quote to excuse a teacher, a parent or an employer who humbles or ignores someone to test them: the disregard here is one king's trial of one sage. Never guidance |
 | 2.25 | Never quote to a woman, or to anyone who has been treated as an object, as a picture of what women are: women are listed here with foods and enjoyments as part of a king's test. Never guidance |
 | 2.38 | Never quote to someone to whom the world already feels unreal: it says that the seen is not. Never guidance |
 | 2.40 | Never quote to someone who is expecting a child, has just had one or has lost one: it calls birth a harm, and means only being born again. Never guidance |
@@ -1480,7 +1482,7 @@ that verse does not say.
 | 2.59 | Never quote to someone bereaved or to new parents: it asks for the same mind at a birth and at a death. Never guidance |
 | 2.63 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the body as entry into liberation, and only for one already liberated while living. Never guidance |
 | 2.64 | Never quote to someone who feels that they do not exist, or who is dying, bereaved or thinking of ending their life: "not I, and not another" is said of one liberated without the body. Never guidance |
-| 2.70 | Never quote to someone held captive, abused or ill: "bound by one's own intention" would put the blame on them. Never guidance |
+| 2.70 | Never quote to someone held captive, abused or ill: "By force of one's own intention one is bound" would put the blame on them. Never guidance |
 | 2.71 | Never quote to someone whom depression has left without delight in anything: it praises the lack of delight in all that is seen, and theirs may be an illness that needs care. Never guidance |
 | 2.76 | Never quote to someone thinking of ending their life, or to someone bereaved: the lamp that goes out without oil is an image of a sage's stilling, and could be heard as praise of dying. No one stays in samadhi for thousands of years; that claim is not true. Never guidance |
 | 2.77 | Never quote to someone thinking of ending their life, or to someone bereaved: the drop lost in the ocean is an image of a sage's oneness, and could be heard as praise of dying. Never guidance |
@@ -1495,6 +1497,7 @@ that verse does not say.
 | 3.14 | Never quote to an old person, or to anyone as a verdict on their life: it calls everyone who is not freed from rebirth an old donkey. Never guidance |
 | 3.15 | Never quote to anyone in despair or in constant pain: it calls the mind and the body a burden. Never guidance |
 | 3.16 | Never quote to anyone suffering from anxiety or depression: it lays every torment of the mind to ego, and it could be heard as blame. Never guidance |
+| 3.19 | Never quote to or about a wife or any woman: thirst is called a wife only as an image, and it is an insulting one. Never guidance |
 | 3.21 | Never quote to anyone living with a mental illness: the cure meant here is a spiritual practice, and it takes the place of no treatment. Never guidance |
 | 3.26 | Never quote to anyone who is ill or has an anxiety disorder: the sickness and the mantra are figures of speech, and it cures no illness. Never guidance |
 | 3.27 | Never quote to anyone who is ashamed of their body, or who is ill, disabled or struggling with eating: it calls the body low and pitiable. Never guidance |
@@ -1551,6 +1554,7 @@ that verse does not say.
 | 4.79 | Never quote to someone living with anxiety: it could be heard as saying that their fear is their own fault. Never guidance |
 | 4.80 | Never quote to a person who is blind or losing their sight, because it uses blindness as its picture of ignorance. Never guidance |
 | 4.81 | Never quote to someone who is dying, gravely ill or bereaved as a promise that death will not come: "deathless" is said of one who knows Brahman. Never guidance |
+| 4.82 | Never quote to someone who has harmed another, or to the person harmed: "one's deeds wear away" would sound like release from answering for it. Never guidance |
 | 4.85 | Never quote to someone in mania or psychosis, or who believes they are God: it says that the knower of Brahman is Shiva himself. Never guidance |
 | 4.88 | Never quote to someone living with a mental illness, or in place of medical care, because it speaks of a disease of the mind and offers giving things up as the cure. Never guidance |
 | 4.89 | Never quote to someone struggling with addiction, loss or low self-worth, because it heaps shame on a person who finds giving up hard. Never guidance |
@@ -1625,6 +1629,8 @@ that verse does not say.
 | 5.184 | Never quote to someone living with intrusive thoughts, a mental illness or a sense that the world is unreal: "what is hard in just this?" would sound like a reproach. Never guidance |
 | 5.186 | Never quote to someone who has been called impure for their birth, caste or body: it speaks of an inborn stain, which here is intention and the like in every living being. Never guidance |
 | 6.2 | Never quote to someone looking for an excuse to do harm or to deny what they did: "I am no doer" is a thought for one's own meditation, and it frees no one from answering for their acts. Never guidance |
+| 6.5 | Never quote to someone who may harm themselves or who lives with a mental illness: "having drunk up the mind" is said of a stillness reached in meditation. Never guidance |
+| 6.8 | Never quote to someone in mania or psychosis, or who believes they are God: "the highest Lord" is said of one who has given up every latent impression. Never guidance |
 | 6.11 | Never quote to someone in mania or psychosis, or who believes they are God: "There is nothing in which I am not" is a meditation on the self of all. Never guidance |
 | 6.13 | Never quote to someone in grief, or to someone old or ill: it says that grief and old age do not exist. Never guidance |
 | 6.14 | Never quote to someone who is ill: the fever here is the mind's, and it could sound like blame. Never guidance |
@@ -1661,7 +1667,7 @@ that verse does not say.
 | 6.81 | Never quote to someone in mania or psychosis, or who believes they are God: it speaks of awareness itself, "the great". Never guidance |
 | 6.83 | Never quote to someone who was kept from study by caste or gender, as if the text were closed to them, and never as a promised reward: it speaks of a Brahmin, and of fruits won by murmuring. Daily study does not purify a person by fire, air or sun and does not make the unlearned learned; that promise is not true. Never guidance |
 
-The rest of the text (349 passages) carries no caution line. That is not a finding that every one of them is
+The rest of the text (343 passages) carries no caution line. That is not a finding that every one of them is
 fit for a group: Index A above is the group list, and a passage in no index stays out of groups until it is
 chosen for one.
 
@@ -1673,6 +1679,10 @@ allow, for practice fitted to a life; 6.72, the earth itself is family, for nobl
 
 ## Corrections log
 
+- **2026-12-30, first review of stage 4.** Six caution lines added (1.12, 1.13, 3.19, 4.82, 6.5 and 6.8),
+  206 passages in all; labels corrected for 3.35, 3.41, 3.51, 3.52, 4.22, 5.83, 5.105, 6.31 and 6.83; the
+  introduction, rule 3, Index A 2.39 and 4.39, Index B 5.173 and the cautions at 2.22 and 2.70 corrected;
+  a blank line put after every caution line. No Sanskrit, English line or status was changed.
 - **2026-12-29, stage 4.** Added: How to use a line, Index A (7 passages), Index B (5), the do-not-use list,
   MAP candidates in this README with no MAP row added, and a caution line in the block of 200 passages, with
   their rows in `docs/caution-labels.tsv`. No caution lead was dropped; the leads for 2.11, 3.7 and 4.41 were reworded to their verses (see
