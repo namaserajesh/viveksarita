@@ -5,8 +5,8 @@ The *Maitrayani Upanishad*: 41 passages in four prapathakas: 26 of prose, two of
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-24, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-24 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
-not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are
+listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft waiting for approval. The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text मैत्रायण्युपनिषत्, so the registry's Devanagari title is मैत्रायण्युपनिषत्. The
@@ -18,17 +18,31 @@ line of the commentary counts it number 24 and calls it by a second form of the 
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (draft, waiting for approval)
 
-> King Brihadratha gives his kingdom to his son, goes to the forest, and asks the sage Shakayanya about the self
-> (1.1). In a body made of such things, in a world where kings, seas and mountains pass away, he asks what one gains
-> by enjoying desires (1.2 to 1.7). Shakayanya passes on what Prajapati told the Valakhilyas. The self stands in its
-> own greatness and sets up the body as if conscious (2.3, 2.4). It enters creatures as the five breaths (2.6, 2.7)
-> and drives the body like a chariot, yet only seems to act (2.9 to 2.11). Another self, the elemental self, is
-> overcome by the qualities and wanders through births (3.1 to 3.5). Its remedy is knowledge, one's own dharma and the
-> stages of life (4.2). Verses then teach the stilling of thought and call the mind the cause of bondage and
-> liberation (4.3.1 to 4.3.11). A hymn praises the one who is all the gods (4.4.1 to 4.4.4), and the close tells how
-> the three qualities arose and how the one self became many (4.5).
+> The Maitrayani Upanishad is a dialogue in which the sage Shakayanya teaches King Brihadratha what the self is (1.1, 2.1). King Brihadratha has his eldest son set over the kingdom, goes to the forest, and stands gazing at the sun
+> with arms raised until the sage Shakayanya comes and offers a boon; the king asks to be told of the self
+> (1.1). In a body foul-smelling and without substance, in a world where kings, seas and mountains pass away,
+> he asks what one gains by enjoying desires, and asks to be lifted out of the round of birth and death (1.2
+> to 1.7).
+>
+> Shakayanya tells him: this is your self, the deathless, the fearless, Brahman (2.1, 2.2), and passes on the
+> knowledge of Brahman explained by Maitreya, in which the Valakhilyas ask Prajapati what being sets up the
+> body, without consciousness like a cart, as if conscious (2.3). The self stands in its own greatness and
+> sets up the body as if conscious (2.4); with a part of itself it wakes even one fast asleep (2.5). Prajapati
+> creates creatures, finds them without breath, and enters them divided five ways as the breaths (2.6, 2.7);
+> the fire Vaishvanara within cooks the food, and its sound is heard on covering the ears (2.8). The self
+> drives the body like a chariot, the senses its reins and the mind its driver, yet stands as if a doer, not a
+> doer, like a spectator (2.9 to 2.11).
+>
+> Another self, the elemental self, is overcome by the qualities and by the fruits of action, and wanders to a
+> good or bad womb (3.1 to 3.5); images of waves, a prison, a snake bite and a conjurer's show follow (4.1).
+> Its remedy is the gaining of knowledge, the practice of one's own dharma (duty), and going in order through one's
+> own stages of life (4.2). Verses then teach the stilling of thought, as a fire without fuel comes to rest in
+> its source, and call the mind alone the cause of bondage and liberation (4.3.1 to 4.3.11). Kautsayani's hymn
+> praises the one who is all the gods (4.4.1 to 4.4.4), and the close tells how tamas (darkness), rajas (stir) and sattva (clarity), the three qualities arose,
+> how Brahma, Rudra and Vishnu are the foremost bodies of the one part, and how the one self became many
+> (4.5), with Brahma from rajas, Rudra from tamas and Vishnu from sattva; that ranks no god or worship above another. It calls the body foul and, in a quoted passage, hell itself (1.2, 3.4); the body is not hell and is not foul by being born, and that claim is not true. The king's standing and gazing at the sun (1.1) is a story, not an instruction, and gazing at the sun injures the eyes.
 
 ## Numbering
 
@@ -323,6 +337,95 @@ Places marked as uncertain:
 - 4.5: तमस् comes both first and third in the series, as printed; परेण can be "by the highest" (chosen) or "by
   another".
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Maitrayani teaches the
+   self that moves the body and the elemental self that wanders, and it rests on the Upanishads' own belief
+   about karma, rebirth and the qualities; in a mixed-faith thread, use the references in `../../../sayings/`
+   instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`maitrayani.md`](maitrayani.md), copy the Sanskrit exactly, and give the reference and our meaning in the
+   same message. Quote only the line the row gives, unless the row says otherwise.
+2. Format: `Maitrayani 4.4.4: "नमः शान्तात्मने तुभ्यं नमो गुह्यतमाय च" (homage to you, whose self is at peace,
+   and homage to the most secret one).`
+3. Hard lines apply: a line supports the point and never labels a person. The king's question calls the body
+   foul and without substance (1.2) and lists hunger, old age, disease and grief (1.3): never quote those
+   passages to someone ill, old, bereaved, hungry, depressed or ashamed of their body. The elemental self
+   coming to a good or bad womb by the fruits of action (3.1, 3.2) is never a word about anyone's birth,
+   caste, family, disability or illness.
+4. Never hand the stilling of thought (4.3.1 to 4.3.11) to someone thinking of ending their life or living
+   with mental illness as if the state of no mind were the loss of the mind, and never use "one's own dharma"
+   (4.2) to tell anyone to keep to the duties of a caste or stay in a harmful household.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| The body as chariot, the mind its driver | **2.9** | रथः शरीरं मनो नियन्ता | This one, having divided itself five ways, is hidden in the cave (of the heart), made of mind, with breath for its body, of many forms, whose resolve is true: the self. Standing within the heart of this (body), its purpose not attained, it thought: Let me reach the objects. So, having broken through these (bodies) of its own, it has risen, and with five reins it eats the objects of sense. These senses of knowledge are its reins, the organs of action its horses, the body its chariot, the mind its driver, (its goad) made of nature. Driven by its goad, this body turns round like a wheel. By this one alone this body is set up as if conscious, and it is the body's mover. Quote these words only; the long passage has the self hidden in the cave of the heart, the senses of knowledge as reins and the organs of action as horses, and the body turning like a wheel. |
+| You are Brahma, Vishnu, Rudra, Prajapati | **4.4.1** | त्वं च ब्रह्मा त्वं च वै विष्णुस्त्वं रुद्रस्त्वं प्रजापतिः | Now this is Kautsayani's hymn of praise: You are Brahma, and you indeed are Vishnu; you are Rudra, you are Prajapati; you are Agni, Varuna, Vayu; you are Indra, you are the moon. Quote the second line only; the passage is Kautsayani's hymn of praise and goes on to Agni, Varuna, Vayu, Indra and the moon. Never to rank one god or one worship above another. |
+| Homage to the self at peace, the most secret one | **4.4.4** | नमः शान्तात्मने तुभ्यं नमो गुह्यतमाय च | Homage to you, whose self is at peace, and homage to the most secret one, beyond thought, beyond measure, without beginning or end. Quote the first line only; the second line adds beyond thought, beyond measure, without beginning or end. |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| Happiness that cannot be described in speech | **4.3.9** | न शक्यते वर्णयितुं गिरा तदा स्वयं तदन्तःकरणेन गृह्यते | The happiness that comes to thought whose stains samadhi has washed away, and which is settled in the self, cannot then be described in speech. It is grasped by oneself, by the inner instrument. Quote the second line only, for oneself; the first line speaks of the happiness of thought whose stains samadhi has washed away and which is settled in the self. |
+| Lord of all, self of all, doer of all works | **4.4.3** | विश्वेश्वर नमस्तुभ्यं विश्वात्मा विश्वकर्मकृत् | Lord of all, homage to you. You are the self of all, the doer of all works, the enjoyer of all, the one of all maya, whose delight is in the play of all, the master. Quote the first line only, for oneself; the second line calls him the enjoyer of all, the one of all maya, whose delight is in the play of all. |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in
+its block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out
+of guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
+above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
+"Not yet done", each tested against its passage; no lead was dropped.
+
+| Passages | Why |
+|---|---|
+| 1.1 | Never quote to someone tempted to walk out on family or duties, or drawn to harsh practices: standing for years and gazing at the sun injure the body and the eyes, and this is a story, never an instruction. Never guidance |
+| 1.2 | Never quote to someone with an eating disorder, shame or distress about the body, an illness or disability, or depression: it calls the body foul-smelling and without substance. Never guidance |
+| 1.3 | Never quote to someone who is ill, old, bereaved, hungry or depressed: it lists their suffering as a reason to take no joy in life. Never guidance |
+| 1.4 | Never quote to someone bereaved or in despair: it compares all that lives to gadflies and mosquitoes that arise and perish. Never guidance |
+| 1.5 | Never quote to someone dying or newly bereaved: it speaks of great kings giving up splendor and going from this world while their kin look on. Never guidance |
+| 1.6 | Never quote to someone frightened of spirits or possession, or living with delusions: it speaks of gandharvas, demons, yakshas, rakshasas, ghosts and pishachas as real. Never guidance |
+| 1.7 | Never quote to someone in despair or thinking of suicide, or who has lived through a flood, an earthquake or another disaster: it asks what is gained by any enjoyment and pictures oceans drying and mountains falling. Never guidance |
+| 2.2 | Never quote to someone who is dying, bereaved or thinking of suicide: rising up from the body to the highest light is never a promise about a death or a reason to seek one. Never guidance |
+| 2.3 | Never quote to someone paralyzed, or to the family of a person in a coma or with dementia: it likens the body to a cart without consciousness. Never guidance |
+| 2.4 | Never quote to someone who feels empty or numb, or who is dying or newly bereaved: "empty, at peace, without breath" is said of the self and is never a picture of death or of their own state. Never guidance |
+| 2.5 | Never quote to the family of someone in a coma or who died in sleep: the waking of one fast asleep is never a promise that a person will wake. Never guidance |
+| 2.6 | Never quote to someone who has lost a baby or is grieving a stillbirth: it speaks of creatures standing lifeless and without breath until they are entered. Never guidance |
+| 2.7 | Never quote as an explanation of anyone's breathing trouble, vomiting or digestion, and never to someone with an eating disorder: it is an old picture of the body and no medical advice. Never guidance |
+| 2.8 | Never quote to someone who is dying, deaf, losing their hearing or troubled by ringing in the ears, or to their family: the sound heard or not heard is never a sign of how near death is. A fire within cooking the food is an old picture of the body, not how the body works; that picture is not true. Never guidance |
+| 2.10 | Never quote to someone ill, disabled, bereaved or poor as a reason for their state: the fruits of action are never an explanation of a person's suffering. Never quote it to excuse a wrong with the words not a doer. Never guidance |
+| 2.11 | Never quote to someone who feels cut off from their own life or body, or who should act to stop a harm: standing like a spectator is said of the self and is never advice to do nothing. Never guidance |
+| 3.1 | Never quote about anyone's birth, caste, family or disability, and never to someone who is pregnant or has lost a child: no person's birth is to be called a bad womb or the fruit of their deeds. Never guidance |
+| 3.2 | Never quote about anyone's birth, caste, family, disability or illness: no person's birth or suffering is to be called the fruit of their deeds. Never guidance |
+| 3.3 | Never quote to someone who has been beaten or abused: being struck is an image for the qualities at work, never a good or a lesson, and never a reason to say that the person within was not hurt. Never guidance |
+| 3.4 | Never quote to someone with an eating disorder, shame about the body or about sex, an illness, or a history of sexual abuse, and never to someone pregnant, giving birth or newly a parent: it calls the body, sex and birth foul. The body is not hell and is not foul by being born; that claim is not true. Never guidance |
+| 3.5 | Never quote to someone who is grieving, depressed, ill, old, hungry or unable to sleep or wake: it lists these states beside faults such as anger and arrogance, and none of them is a fault. Never guidance |
+| 4.1 | Never quote to someone dying or bereaved, in prison, struggling with drink or drugs, bitten or poisoned, or in despair: it says that death cannot be held off and calls life a false show. Never guidance |
+| 4.2 | Never quote to tell anyone to keep to the duties of a caste, a birth or a role, or to stay in a harmful marriage or household, and never to say that someone who left a way of life will fall: one's own dharma is spoken of here in the terms of its time. Never guidance |
+| 4.3.1 | Never quote to someone thinking of suicide: the fire going out is the quieting of thought and never the ending of a life. Never guidance |
+| 4.3.2 | Never quote to excuse a wrong, or to tell someone that what happened to them was not real: it calls the things that follow in the power of action untrue for a mind at rest. Never guidance |
+| 4.3.3 | Never quote to someone with intrusive thoughts, obsessive fears or mental illness: a thought does not make the person. Never guidance |
+| 4.3.4 | Never quote to excuse a wrong, or to tell someone that guilt for a harm done needs no amends: it says calm of thought destroys action, good and bad. Never guidance |
+| 4.3.5 | Never quote to someone struggling with an addiction or a compulsion, as if they had only to turn their thought elsewhere. Never guidance |
+| 4.3.6 | Never quote to someone ashamed of their desires, their sexuality or their thoughts: impure here means moved by desire and is never a verdict on a person. Never guidance |
+| 4.3.7 | Never quote to someone thinking of suicide, or living with dementia, brain injury or mental illness, or to their family: the state of no mind is a stillness reached in meditation and never the loss of the mind. Never guidance |
+| 4.3.8 | Never quote to someone in mental distress as a way to suppress it, and never to a student as a reason to give up study: it holds thought back in the heart until it has come to its end. Never guidance |
+| 4.3.10 | Never quote to someone thinking of suicide or bereaved: the merging is of thought in meditation and never a picture of death. Never guidance |
+| 4.3.11 | Never quote to someone with a mental illness, in prison, or held or abused by another: it is never to say that their own mind is the cause of what binds them. Never guidance |
+| 4.5 | Never quote to rank one god or one tradition of worship above another, and never to a devotee of Shiva as a slight: tamas is named here as a power at work in the world. Never guidance |
+
+No caution lead was dropped: each lead under "Not yet done" was tested against its passage and held. The rest
+of the text carries no caution.
+
+**MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 2.9,
+the body as chariot and the mind its driver; 4.4.1, you are Brahma, Vishnu, Rudra and Prajapati, for the one
+praised as all the gods; 4.4.4, homage to the self at peace.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-24, ingest.** Two readers transcribed the 41 passages from the page images of the 1921 Adyar print, each
@@ -344,77 +447,17 @@ Places marked as uncertain:
   changed in 1.1, 1.7, 2.2, 2.4, 2.5, 2.8, 2.9, 3.1, 3.2 and 4.2, and one word in 3.5. No Sanskrit letter and no
   status changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (2), the do-not-use list,
+  MAP candidates in this README with no MAP row added, and a caution line in the block of 34 passages, with
+  their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against the passage. The
+  draft introduction was reviewed sentence by sentence and rewritten; it is still a draft waiting for
+  approval. In `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit,
+  English line or status was changed.
+
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **1.1:** Never quote to someone tempted to walk out on family or duties, or drawn to harsh practices: standing for
-    years and gazing at the sun injure the body and the eyes, and this is a story, never an instruction.
-  - **1.2:** Never quote to someone with an eating disorder, shame or distress about the body, an illness or
-    disability, or depression: it calls the body foul and without substance.
-  - **1.3:** Never quote to someone who is ill, old, bereaved, hungry or depressed: it lists their suffering as a
-    reason to take no joy in life.
-  - **1.4:** Never quote to someone bereaved or in despair: it compares all that lives to insects that arise and
-    perish.
-  - **1.5:** Never quote to someone dying or newly bereaved: it speaks of death leaving family and fortune behind.
-  - **1.6:** Never quote to someone frightened of spirits or possession, or living with delusions: it speaks of such
-    beings as real.
-  - **1.7:** Never quote to someone in despair or thinking of suicide, or who has lived through a flood, an earthquake
-    or another disaster: it asks what is gained by any enjoyment and pictures the world breaking up.
-  - **2.2:** Never quote to someone who is dying, bereaved or thinking of suicide: the rising up from the body is
-    never a promise about a death or a reason to seek one.
-  - **2.3:** Never quote to someone paralyzed, or to the family of a person in a coma or with dementia: it likens the
-    body to a cart without consciousness.
-  - **2.4:** Never quote to someone who feels empty or numb, or who is dying or newly bereaved: "empty, at peace,
-    without breath" is said of the self and is never a picture of death or of their own state.
-  - **2.5:** Never quote to the family of someone in a coma or who died in sleep: the waking of the sleeper is never a
-    promise that a person will wake.
-  - **2.6:** Never quote to someone who has lost a baby or is grieving a stillbirth: it speaks of creatures standing
-    lifeless and without breath until they are entered.
-  - **2.7:** Never quote as an explanation of anyone's breathing trouble, vomiting or digestion, and never to someone
-    with an eating disorder: it is an old picture of the body and no medical advice.
-  - **2.8:** Never quote to someone who is dying, deaf, losing their hearing or troubled by ringing in the ears, or to
-    their family: the sound heard or not heard is never a sign of how near death is.
-  - **2.10:** Never quote to someone ill, disabled, bereaved or poor as a reason for their state: the fruits of action
-    are never an explanation of a person's suffering. Never quote it to excuse a wrong with the words not a doer.
-  - **2.11:** Never quote to someone who feels cut off from their own life or body, or who should act to stop a harm:
-    standing like a spectator is said of the self and is never advice to do nothing.
-  - **3.1:** Never quote about anyone's birth, caste, family or disability, and never to someone who is pregnant or
-    has lost a child: no person's birth is to be called a bad womb or the fruit of their deeds.
-  - **3.2:** Never quote about anyone's birth, caste, family, disability or illness: no person's birth or suffering is
-    to be called the fruit of their deeds.
-  - **3.3:** Never quote to someone who has been beaten or abused: being struck is an image for the qualities at work,
-    never a good or a lesson, and never a reason to say that the person within was not hurt.
-  - **3.4:** Never quote to someone with an eating disorder, shame about the body or about sex, an illness, or a
-    history of sexual abuse, and never to someone pregnant, giving birth or newly a parent: it calls the body, sex and
-    birth foul.
-  - **3.5:** Never quote to someone who is grieving, depressed, ill, old, hungry or unable to sleep or wake: it lists
-    these states beside faults such as anger and arrogance, and none of them is a fault.
-  - **4.1:** Never quote to someone dying or bereaved, in prison, struggling with drink or drugs, bitten or poisoned,
-    or in despair: it says that death cannot be held off and calls life a false show.
-  - **4.2:** Never quote to tell anyone to keep to the duties of a caste, a birth or a role, or to stay in a harmful
-    marriage or household, and never to say that someone who left a way of life will fall: one's own dharma is spoken
-    of here in the terms of its time.
-  - **4.3.1:** Never quote to someone thinking of suicide: the fire going out is the quieting of thought and never the
-    ending of a life.
-  - **4.3.2:** Never quote to excuse a wrong, or to tell someone that what happened to them was not real.
-  - **4.3.3:** Never quote to someone with intrusive thoughts, obsessive fears or mental illness: a thought does not
-    make the person.
-  - **4.3.4:** Never quote to excuse a wrong, or to tell someone that guilt for a harm done needs no amends.
-  - **4.3.5:** Never quote to someone struggling with an addiction or a compulsion, as if they had only to turn their
-    thought elsewhere.
-  - **4.3.6:** Never quote to someone ashamed of their desires, their sexuality or their thoughts: impure here means
-    moved by desire and is never a verdict on a person.
-  - **4.3.7:** Never quote to someone thinking of suicide, or living with dementia, brain injury or mental illness, or
-    to their family: the state of no mind is a stillness reached in meditation and never the loss of the mind.
-  - **4.3.8:** Never quote to someone in mental distress as a way to suppress it, and never to a student as a reason
-    to give up study.
-  - **4.3.10:** Never quote to someone thinking of suicide or bereaved: the merging is of thought in meditation and
-    never a picture of death.
-  - **4.3.11:** Never quote to someone with a mental illness, in prison, or held or abused by another: it is never to
-    say that their own mind is the cause of what binds them.
-  - **4.5:** Never quote to rank one god or one tradition of worship above another, and never to a devotee of Shiva as
-    a slight: tamas is named here as a power at work in the world.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
+- **Introduction:** the draft above waits for approval after a cross review.
+- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

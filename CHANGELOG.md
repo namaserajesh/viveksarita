@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Indexes and 149 caution lines for five unreleased Upanishads, and introductions rewritten so that every sentence stands
+  on a passage (GitHub issue #235, batch D5): Paingala, Shukarahasya, Maitrayani, Subala and Kaushitaki, 286 passages.
+  Promises of children, victory, a long life and freedom from sin are called not true or not promised by us, and the lines
+  that rank people by birth are named as such. A second reader checked the introductions and read every passage for a
+  missing caution; the introductions stay drafts until they are approved. No Sanskrit, English line or status changed.
 - Indexes and 157 caution lines for six unreleased Shaiva Upanishads, and introductions rewritten so that every sentence
   stands on a passage (GitHub issue #235, batch D9): Panchabrahma, Rudrahridaya, Sharabha, Rudrakshajabala, Brihajjabala
   and Bhasmajabala, 399 passages. Promises for ash, beads and names are called what they are, not true or not promised by
