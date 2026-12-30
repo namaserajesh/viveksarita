@@ -208,7 +208,7 @@ EN (ours): Now these channels are ten times ten. For each single one of them the
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 470, page image read twice independently on 2026-12-24 (leaf n501; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 206, page image read twice independently on 2026-12-24: differs in words, reading तासामेकैकस्य for तासामेकैकस्या; यद्द्वितीये for द्वितीये.
 
-**Do not use in groups:** Never quote to someone who hears or sees things others do not, or who is frightened of spirits: the self is said to know all sounds. Never quote it as an account of the real heart or blood vessels: the channels of green, blue and yellow blood are an old picture of the body. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who hears or sees things others do not, or who is frightened of spirits: the self is said to know all sounds. Never quote it as an account of the real heart or blood vessels: the channels of green, blue and yellow blood are an old picture of the body. That picture is not true of real blood vessels. Readable, never guidance.
 
 ## 4.4
 

@@ -20,7 +20,7 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (draft, waiting for approval)
 
-> The Shukarahasya Upanishad is a secret teaching in which Shiva teaches Shuka the four great sayings and the rite for repeating them (14, 22). The secret Upanishad is a teaching the divine seers ask Brahma for, and Brahma begins by telling of Vyasa (1
+> The Shukarahasya Upanishad is a secret teaching in which Shiva teaches Shuka the four great sayings and the rite for repeating them (14, 20 to 22). The secret Upanishad is a teaching the divine seers ask Brahma for, and Brahma begins by telling of Vyasa (1
 > to 3). Vyasa asks Shiva to teach Brahman to his son Shuka at the boy's initiation (the rite that begins a boy's study); Shiva warns that the son
 > will then leave everything and go of himself to the light, and Vyasa accepts it (4 to 8). Shiva takes his
 > seat to teach (9), Shuka receives the syllable Om (the sacred sound) and asks for the great sayings with their six limbs (the parts of the rite that go with a saying) (10 to
@@ -38,8 +38,7 @@ Guide with a `Guide: yes` line.
 > reflection and deep meditation are the cause of full awareness (43); mastery of other knowledge perishes
 > (44), and the teacher should teach the sayings with their six limbs, not alone (45). At the end Shiva closes
 > the teaching (46 to 48), Shuka gives up every possession and goes, Vyasa follows calling and the whole world
-> answers, and father and son reach the highest bliss (49 to 52). Whoever studies the secret Upanishad by the
-> teacher's grace is freed from all evil (53). Its close promises that whoever studies it is freed from all evil (53); study does not free a person from all evil, and that promise is not true.
+> answers, and father and son reach the highest bliss (49 to 52). Its close promises that whoever studies it is freed from all evil (53); study does not free a person from all evil, and that promise is not true. It also says that one repetition gives what a hundred autumns of inquiry give (19); we do not promise that.
 
 ## Numbering
 

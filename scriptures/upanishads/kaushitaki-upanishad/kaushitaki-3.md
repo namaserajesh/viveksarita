@@ -41,7 +41,7 @@ EN (ours): He said: I am breath, the self of knowing. Meditate on me, who am tha
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 171, page image read twice independently on 2026-12-24 (leaf n183; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed pp. 140, 141, 143 and 144, page image read twice independently on 2026-12-24: differs in words, reading प्राण उवा अमृतं for उवाचामृतं; सत्यसंकल्पः for सत्यसंकल्पं; आप्नोत्यमृतत्वमक्षितिं for एवाप्नोत्यमृतत्वमक्षितिं; ध्यातमिति एकभूयं for ध्यानमित्येकभूयं; प्राणा एकैकं for प्राणा भूत्वा एकैकं; वदन्तीं for वदतीं; निःश्रेयसमिति for निःश्रेयसादानमिति.
 
-**Do not use in groups:** Never quote to someone who is ill, or to a family that has lost someone young: it promises the full span of life to one who meditates so, and would sound like blame. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who is ill, or to a family that has lost someone young: it promises the full span of life to one who meditates so, and would sound like blame. No meditation gives a full span of life; that promise is not true. Readable, never guidance.
 
 ## 3.3
 

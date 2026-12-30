@@ -88,7 +88,7 @@ EN (ours): Balaki said: The very person who is in the air, that very one I medit
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 158, page image read twice independently on 2026-12-24: differs in words, reading पराजिष्णुरन्यतस्त्यजाया भवति for पराजिष्णुरन्यतरस्य ज्ज्यायान्भवति.
 
-**Do not use in groups:** Never quote to someone in a quarrel, a lawsuit or a war: it promises victory to one who meditates so. Readable, never guidance.
+**Do not use in groups:** Never quote to someone in a quarrel, a lawsuit or a war: it promises victory to one who meditates so. No meditation gives victory; that promise is not true. Readable, never guidance.
 
 ## 4.8
 
@@ -100,6 +100,8 @@ EN (ours): Balaki said: The very person who is in the fire, that very one I medi
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 159, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone in a quarrel, or to support anyone who claims power over others: it promises that one who meditates so overpowers. Readable, never guidance.
 
 ## 4.9
 
@@ -125,7 +127,7 @@ EN (ours): Balaki said: The very person who is in the mirror, that very one I me
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. The print has पुरुषस्तभेवाहमुपास, a slip of type; पुरुषस्तमेवाहमुपास is stored, with the witness. The print has होवाचाजातुशत्रुर्मामैतस्मिन्, a slip of type; होवाचाजातशत्रुर्मामैतस्मिन् is stored, with the witness. Witness: the 1921 Adyar print, printed p. 159, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to the parent of an adopted child, or to anyone whose child does not resemble them, and never to question whose child someone is: it promises offspring who are like the parent. Readable, never guidance.
+**Do not use in groups:** Never quote to the parent of an adopted child, or to anyone whose child does not resemble them, and never to question whose child someone is: it promises offspring who are like the parent. No meditation gives children or shapes them; that promise is not true. Readable, never guidance.
 
 ## 4.11
 
@@ -139,7 +141,7 @@ EN (ours): Balaki said: The very person who is in the echo, that very one I medi
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. The print has बालकिर्य, a slip of type; बालाकिर्य is stored, with the witness. The print has प्रतिश्रुत्काया, a slip of type; प्रतिश्रुत्कायां is stored, the locative of the passages around it; the witness has प्रातिश्रुत्कायां. Witness: the 1921 Adyar print, printed p. 160, page image read twice independently on 2026-12-24: differs in words, reading प्रातिश्रुत्कायां for प्रतिश्रुत्कायां; द्वितीयं द्वितीयवान् भवति for द्वितीयाद्द्वितीयवान्भवति.
 
-**Do not use in groups:** Never quote to someone who is widowed, separated or alone against their wish: it promises a companion who does not go away to one who meditates so. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who is widowed, separated or alone against their wish: it promises a companion who does not go away to one who meditates so. No meditation gives a companion; that promise is not true. Readable, never guidance.
 
 ## 4.12
 
@@ -181,7 +183,7 @@ EN (ours): Balaki said: The very person who is in the body, that very one I medi
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 161, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone who longs for a child or has lost one: it promises offspring to one who meditates so. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who longs for a child or has lost one: it promises offspring to one who meditates so. No meditation gives children or shapes them; that promise is not true. Readable, never guidance.
 
 ## 4.15
 

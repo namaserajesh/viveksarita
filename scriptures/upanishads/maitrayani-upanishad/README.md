@@ -42,7 +42,7 @@ Guide with a `Guide: yes` line.
 > its source, and call the mind alone the cause of bondage and liberation (4.3.1 to 4.3.11). Kautsayani's hymn
 > praises the one who is all the gods (4.4.1 to 4.4.4), and the close tells how tamas (darkness), rajas (stir) and sattva (clarity), the three qualities arose,
 > how Brahma, Rudra and Vishnu are the foremost bodies of the one part, and how the one self became many
-> (4.5). It calls the body foul and, in a quoted passage, hell itself (1.2, 3.4); the body is not hell and is not foul by being born, and that claim is not true. The king's standing and gazing at the sun (1.1) is a story, not an instruction, and gazing at the sun injures the eyes.
+> (4.5), with Brahma from rajas, Rudra from tamas and Vishnu from sattva; that ranks no god or worship above another. It calls the body foul and, in a quoted passage, hell itself (1.2, 3.4); the body is not hell and is not foul by being born, and that claim is not true. The king's standing and gazing at the sun (1.1) is a story, not an instruction, and gazing at the sun injures the eyes.
 
 ## Numbering
 

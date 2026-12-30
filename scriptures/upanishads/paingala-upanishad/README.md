@@ -41,10 +41,9 @@ Guide with a `Guide: yes` line.
 > chariot is told (4.3 to 4.5), life goes on while begun karma (action and its fruit) lasts (4.6), and the knower's death needs no
 > impurity, fire rite, rice ball or shraddha (the rite for the dead) (4.7 to 4.10). Serving the teacher (4.11), nothing to be done for
 > the yogi satisfied with knowledge (4.13), and the oneness of the living self and the highest self, as water
-> poured into water (4.15), follow. Meditation is set above thousands of years of discipline and above the end
-> of the scriptures (4.21 to 4.23); rites and journeys go on until one finds the real (4.24); the thought
+> poured into water (4.15), follow. Meditation is set above thousands of years of discipline (4.21); the end of the scriptures is not reached even in a thousand years, so the truth is to be meditated on (4.22, 4.23); rites and journeys go on until one finds the real (4.24); the thought
 > "Mine" binds and the thought "Not mine" frees (4.25, 4.26). The close gives the fruits of daily study (4.29)
-> and two verses on Vishnu's highest place (4.30, 4.31). It also gives the knower's death place as the house of a dog-cooker, an insulting caste name (4.7), and promises that daily study purifies a person by fire, air and sun (4.29); studying a text does not purify a person in that way, and that promise is not true.
+> and two verses on Vishnu's highest place (4.30, 4.31). It says the knower goes to aloneness whether the body is given up at a sacred ford or in the house of a dog-cooker, an insulting caste name (4.7), and promises that daily study purifies a person by fire, air and sun (4.29); studying a text does not purify a person in that way, and that promise is not true. It says that a knower of Brahman carries a hundred and one generations of the family across (4.2); we do not promise that.
 
 ## Numbering
 
@@ -386,7 +385,8 @@ These passages stay readable in the Reading Room. Each one below carries its "Do
 its block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out
 of guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
 above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
-"Not yet done", each tested against its passage; no lead was dropped.
+"Not yet done", each tested against its passage; no lead was dropped. Cautions for 3.2, 4.12 and 4.14
+were added on review (2026-12-29).
 
 | Passages | Why |
 |---|---|
@@ -399,18 +399,21 @@ above covers that, so it is not listed as a reason here. The reasons are the cau
 | 2.15 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of the fear of death and of casting off the body. Never guidance |
 | 2.16 | Never quote to someone who is dying, bereaved or thinking of ending their life: it ties the dead person's onward path to their past karma and says there is no rest. Never guidance |
 | 2.17 | Never quote to someone mistreated or exploited by a teacher: "by long service" would be used to demand obedience. Never guidance |
+| 3.2 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 3.8 | Never quote to tell anyone that this practice is closed to them by birth: the line names the Brahmin, and it has been used to shut others out. Never guidance |
 | 3.11 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the body as entry into liberation, and only for one already liberated while living. Never guidance |
-| 4.2 | Never quote to a grieving family as a promise about their dead, or to press anyone toward religious life for their family's sake: it speaks of carrying generations of the family across. Never guidance |
+| 4.2 | Never quote to a grieving family as a promise about their dead, or to press anyone toward religious life for their family's sake: it speaks of carrying generations of the family across. We do not promise that. Never guidance |
 | 4.6 | Never quote to someone who has lost their home: "has no home" is said in praise of the liberated knower and would hurt them. Never guidance |
 | 4.7 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of giving up the body as the way to aloneness. Never quote it to or about anyone by caste: श्वपच is an insulting caste name. Never guidance |
 | 4.8 | Never quote to the bereaved or as advice on how to treat a body. Never quote it to a woman to say that renunciation is closed to her: the verse speaks of whose body is treated so, and says nothing on who may go forth. Never guidance |
 | 4.9 | Never quote to a grieving family who are performing, or were unable to perform, the rites for their dead: it speaks only of a renouncer who has become Brahman. Never guidance |
 | 4.10 | Never quote to a grieving family or near a cremation: it speaks only of the knower, and its image of burning would hurt. Never guidance |
 | 4.11 | Never quote to someone mistreated or exploited by a teacher or a teacher's family: serving the teacher, and the teacher's wife and sons as the teacher, would be used to demand obedience. Never guidance |
-| 4.13 | Never quote to someone neglecting duties, treatment or people who depend on them, or to belittle another's study of the Vedas: "nothing to be done" is said only of the satisfied knower. Never guidance |
+| 4.12 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
+| 4.13 | Never quote to someone neglecting duties, treatment or people who depend on them, or to belittle another's study of the Vedas: "nothing at all to be done" is said only of the satisfied knower. Never guidance |
+| 4.14 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Private counsel only. Never guidance |
 | 4.19 | Never quote to someone who is dying, bereaved or thinking of ending their life: "by whatever death" is said of the knower only and must never sound like leave to die. Never guidance |
-| 4.23 | Never quote to someone facing a serious illness or a recent death: "life is unsteady" is a spur to a seeker and would hurt them. Never quote it to belittle someone's study: "leaving the nets of the scriptures" is said to a seeker who is to meditate on the truth. Never guidance |
+| 4.23 | Never quote to someone facing a serious illness or a recent death: "life, too, is unsteady" is a spur to a seeker and would hurt them. Never quote it to belittle someone's study: "leaving the nets of the scriptures" is said to a seeker who is to meditate on the truth. Never guidance |
 | 4.24 | Never quote to mock someone's rites or pilgrimage: endless rites, purity, murmured prayer, sacrifice and journeys to the sacred fords go on as long as one does not find the real. Never guidance |
 | 4.25 | Never quote to someone grieving a person, or who has lost a home or property: it makes "Mine" the word of bondage and would sound as if their attachment were the fault. Never guidance |
 | 4.26 | Never quote to someone grieving a person, or who has lost a home or property: "With (the thought) Mine a creature is bound" would sound as if their attachment were the fault. Never guidance |

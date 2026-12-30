@@ -46,7 +46,7 @@ Guide with a `Guide: yes` line.
 > (2.14), and a father's handing over of speech, breath, sight and the rest to his son (2.15).
 >
 > Indra, who has killed the three-headed son of Tvashtri and given the ascetics to the wild dogs, tells
-> Pratardana to understand him alone as breath, the self of knowing, life and the deathless (3.1, 3.2). Breath
+> Pratardana to understand him alone as breath, the self of knowing, life and the deathless (3.1, 3.2). Indra also says that no deed harms the world of one who understands him, not the killing of a mother, a father or an unborn child (3.1); understanding excuses no killing and no theft, and that claim is not true. Breath
 > and knowing are one, as dreamless sleep and dying show (3.3, 3.4), and speech, nose, sight, hearing, tongue,
 > hands, body, organ of generation, feet and mind are limbs of knowing, each with its measure of beings (3.5
 > to 3.7), so one should know the speaker, not speech, and the knower (3.8, 3.9).
@@ -57,7 +57,7 @@ Guide with a `Guide: yes` line.
 > each aside with his own meditation and its fruit (4.2 to 4.17). Balaki is silent and comes as a student, and
 > beside a sleeper Ajatashatru teaches the self that becomes one in breath in dreamless sleep and spreads out
 > again on waking, as sparks from a blazing fire, entered into the body to the tips of the nails (4.18, 4.19),
-> on which the selves depend as a chief's people on a chief (4.20). Its rites promise a treasure, another person's love, a son's hundred years and no death before its time (2.3, 2.4, 2.11, 4.13); no rite or meditation gives those things, and those promises are not true. Its blessings name sons and no daughters (2.10, 2.11).
+> on which the selves depend as a chief's people on a chief (4.20). Its rites and meditations promise a treasure, another person's love, children who do not die first, a son's hundred years, victory and no death before its time (2.3, 2.4, 2.8, 2.10, 2.11, 4.6, 4.7, 4.13, 4.14); no rite or meditation gives those things, and those promises are not true. Its blessings name sons and no daughters (2.10, 2.11). A moon rite wishes that an enemy's life, children and animals waste away, and calls the Brahmin the mouth that eats kings and the king the mouth that eats the people (2.9); another passage says that the enemies of one who knows die around that person (2.13).
 
 ## Numbering
 
@@ -521,7 +521,6 @@ Places marked as uncertain:
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
 | Brahman shining and dying with fire, sun, moon and lightning | **2.12** | एतद्वै ब्रह्म दीप्यते यदग्निर्ज्वलत्यथैतन्म्रियते यन्न ज्वलति | Now, then, the dying that goes around, of the gods. This Brahman indeed shines when fire blazes. Then it dies when (fire) does not blaze. Its brilliance goes to the sun alone, its breath to air. This Brahman indeed shines as the sun is seen. Then it dies when (the sun) is not seen. Its brilliance goes to the moon alone, its breath to air. This Brahman indeed shines when the moon is seen. Then it dies when (the moon) is not seen. Its brilliance goes to the lightning alone, its breath to air. This Brahman indeed shines when lightning flashes. Then it dies when (lightning) does not flash. Its brilliance goes to air alone, its breath to air. All these deities, having entered air alone, having crept into air, do not faint away; from it alone they rise again. So much with regard to the gods. Now with regard to the self. Quote the opening words only, for oneself; the passage goes on through sun, moon, lightning and air, into which all the deities enter and from which they rise again. |
-| The person in the sun, that very one I meditate on | **4.2** | य एवैष आदित्ये पुरुषस्तमेवाहमुपास इति | Balaki said: The very person who is in the sun, that very one I meditate on. Ajatashatru said to him: Do not, do not discuss this one (with me). I indeed meditate on this one as the one in great pale robes, who stands above all beings, the head of all beings. Whoever meditates on this one in this way becomes one who stands above all beings, the head of all beings. Quote these words only, for oneself; Ajatashatru sets this meditation aside and meditates on the one in great pale robes who stands above all beings. Never to rank anyone above another. |
 
 ## Do not use in groups
 
@@ -530,7 +529,8 @@ its block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer
 of guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
 above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
 "Not yet done", each tested against its passage; no lead was dropped. Leads that named two passages together
-(2.1 and 2.2; 4.16 and 4.17) carry a line in each passage.
+(2.1 and 2.2; 4.16 and 4.17) carry a line in each passage. A caution for 4.8 was added on review
+(2026-12-29).
 
 | Passages | Why |
 |---|---|
@@ -546,7 +546,7 @@ above covers that, so it is not listed as a reason here. The reasons are the cau
 | 2.4 | Never quote to someone in love, rejected, or separated from a partner, nor to anyone who is following or pressing another person: it is a rite for making another person long for one, and it speaks of seeking touch. Affection and touch need the other's free consent. A rite does not make another person long for one; that promise is not true. Never guidance |
 | 2.6 | Never quote as a promise of rank or fame, or to say that one person stands above others: it promises honor, joining and bowing for being the best. Never guidance |
 | 2.7 | Never quote to someone who has done harm to another person, as if a rite could clear it without making amends: it asks the sun to remove and gather in evil. The sun does not remove a person's evil; that claim is not true. Never guidance |
-| 2.8 | Never quote to a parent who has lost a child or fears for one, or to someone without children or without a son: it promises that offspring do not die before one who performs a rite. Never guidance |
+| 2.8 | Never quote to a parent who has lost a child or fears for one, or to someone without children or without a son: it promises that offspring do not die before one who performs a rite. No rite keeps a child from dying; that promise is not true. Never guidance |
 | 2.9 | Never quote to anyone in a quarrel: it wishes that an enemy's life, children and animals waste away. Never quote it as if it approved of rulers or the privileged living off the people, or to someone who feels used in that way. Never quote to or about anyone by caste: it calls the Brahmin the mouth that eats kings, and the king the mouth that eats the people. Never guidance |
 | 2.10 | Never quote to a parent who has lost a child or fears for one, or to a couple without children: it promises that offspring do not die before one who performs a rite. Never quote to a wife or a couple in difficulty: it speaks of a husband touching his wife as they lie down. No rite keeps offspring from dying before a parent; that promise is not true. Never guidance |
 | 2.11 | Never quote to a parent who has lost a child, to someone without children, or to a family as a reason to prefer sons: it blesses a living son with a hundred years and names no daughter. A blessing does not give a son a hundred years; that promise is not true. Never guidance |
@@ -554,7 +554,7 @@ above covers that, so it is not listed as a reason here. The reasons are the cau
 | 2.14 | Never quote to someone who is dying or gravely ill, to those at the side of a person who cannot move or speak, or to the bereaved: it describes a body lying like wood until the breath comes back, and the going out of the body at death. Never quote it to anyone who speaks of wanting to die. Never guidance |
 | 2.15 | Never quote to someone who is dying or to that person's family, or to a parent and child who are estranged: it has a sick father give over speech, breath, mind and all his powers to his son, and says that if he recovers he should live under the son's lordship or leave home. Never quote to a family as a reason to pass over daughters. Never guidance |
 | 3.1 | Never quote to anyone who has done, suffered or is weighing violence, or to anyone grieving a pregnancy that ended: it says that no deed, not even the killing of a parent or of an unborn child, harms the world of one who understands Indra, and it could be used to excuse a crime or would wound. Never guidance |
-| 3.2 | Never quote to someone who is ill, or to a family that has lost someone young: it promises the full span of life to one who meditates so, and would sound like blame. Never guidance |
+| 3.2 | Never quote to someone who is ill, or to a family that has lost someone young: it promises the full span of life to one who meditates so, and would sound like blame. No meditation gives a full span of life; that promise is not true. Never guidance |
 | 3.3 | Never quote to someone who is seriously ill or dying, or to a family beside a deathbed or in grief: it describes how hearing, sight and speech leave a dying person. Never quote it to someone who is mute, blind or deaf or has lost a limb, or to those close to them: it uses them as proof that a person can live without these. Never guidance |
 | 3.4 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the body and of what is attained then. Never guidance |
 | 3.5 | Never quote to a child, or to someone hurting over the loss of a sense, a limb or the ability to have children: it counts the organs, the organ of generation among them, as limbs of knowing. Never guidance |
@@ -563,12 +563,13 @@ above covers that, so it is not listed as a reason here. The reasons are the cau
 | 3.8 | Never quote to someone in pain, or to someone whose suffering needs to be heard: "One should not seek to understand happiness and pain" would dismiss it. Never guidance |
 | 3.9 | Never quote to someone who has done wrong or has been wronged, or to someone weighed down by guilt: "it is this that makes a person do a bad deed" could be used to excuse the harm, or heard as being cast off. Never guidance |
 | 4.6 | Never quote to someone who longs for a child or has lost one, or to a family in which someone died young: it promises offspring and no death before its time to one who meditates so, and would sound like blame. Meditation does not prevent death before its time; that promise is not true. Never guidance |
-| 4.7 | Never quote to someone in a quarrel, a lawsuit or a war: it promises victory to one who meditates so. Never guidance |
-| 4.10 | Never quote to the parent of an adopted child, or to anyone whose child does not resemble them, and never to question whose child someone is: it promises offspring who are like the parent. Never guidance |
-| 4.11 | Never quote to someone who is widowed, separated or alone against their wish: it promises a companion who does not go away to one who meditates so. Never guidance |
+| 4.7 | Never quote to someone in a quarrel, a lawsuit or a war: it promises victory to one who meditates so. No meditation gives victory; that promise is not true. Never guidance |
+| 4.8 | Never quote to someone in a quarrel, or to support anyone who claims power over others: it promises that one who meditates so overpowers. Never guidance |
+| 4.10 | Never quote to the parent of an adopted child, or to anyone whose child does not resemble them, and never to question whose child someone is: it promises offspring who are like the parent. No meditation gives children or shapes them; that promise is not true. Never guidance |
+| 4.11 | Never quote to someone who is widowed, separated or alone against their wish: it promises a companion who does not go away to one who meditates so. No meditation gives a companion; that promise is not true. Never guidance |
 | 4.12 | Never quote to someone caring for a person who is unconscious or has lost their mind, or to a family in which someone died young: it promises that this does not come before its time to one who meditates so. Meditation does not prevent unconsciousness or death before its time; that promise is not true. Never guidance |
 | 4.13 | Never quote to someone who is seriously ill or afraid of dying, or to anyone who has lost a child or a young person: it promises no death before its time to one who meditates so, and would sound like blame. Meditation does not prevent death before its time; that promise is not true. Never guidance |
-| 4.14 | Never quote to someone who longs for a child or has lost one: it promises offspring to one who meditates so. Never guidance |
+| 4.14 | Never quote to someone who longs for a child or has lost one: it promises offspring to one who meditates so. No meditation gives children or shapes them; that promise is not true. Never guidance |
 | 4.15 | Never quote to someone who is afraid of dying in their sleep, or whose loved one died so: it calls the self that moves in dream King Yama, who is Death. Never guidance |
 | 4.16 | Never quote to support a teacher who claims to stand above other people, or to someone in mania or with delusions of greatness: meditating so, one becomes the self of name, fire and light. Never guidance |
 | 4.17 | Never quote to support a teacher who claims to stand above other people, or to someone in mania or with delusions of greatness: meditating so, one becomes the self of truth, lightning and brilliance. Never guidance |

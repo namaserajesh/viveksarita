@@ -396,6 +396,8 @@ EN (ours): Yajnavalkya said: One should dwell on this: You are that. That is wha
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 204, page image read twice independently on 2026-12-23 (leaf n237; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 365 and 366, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Readable, never guidance.
+
 ## 3.3
 
 तत्र परोक्ष्यशबलः सर्वज्ञत्वादिलक्षणो मायोपाधिः सच्चि-  
@@ -539,7 +541,7 @@ EN (ours): Yajnavalkya said: One who longs for liberation, endowed with freedom 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 209, page image read twice independently on 2026-12-23 (leaf n242; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 366, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to a grieving family as a promise about their dead, or to press anyone toward religious life for their family's sake: it speaks of carrying generations of the family across. Readable, never guidance.
+**Do not use in groups:** Never quote to a grieving family as a promise about their dead, or to press anyone toward religious life for their family's sake: it speaks of carrying generations of the family across. We do not promise that. Readable, never guidance.
 
 ## 4.3
 
@@ -654,6 +656,8 @@ EN (ours): Of pure mind, of the form of pure consciousness, patient, I am that o
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 211, page image read twice independently on 2026-12-23 (leaf n244; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 367, page image read twice independently on 2026-12-23: agrees in words.
 
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Readable, never guidance.
+
 ## 4.13
 
 अमृतेन तृप्तस्य पयसा किं प्रयोजनम् ? एवं स्वात्मानं  
@@ -667,7 +671,7 @@ EN (ours): What use is milk to one satisfied with the deathless (drink)? In the 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 212, page image read twice independently on 2026-12-23 (leaf n245; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 367, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to someone neglecting duties, treatment or people who depend on them, or to belittle another's study of the Vedas: "nothing to be done" is said only of the satisfied knower. Readable, never guidance.
+**Do not use in groups:** Never quote to someone neglecting duties, treatment or people who depend on them, or to belittle another's study of the Vedas: "nothing at all to be done" is said only of the satisfied knower. Readable, never guidance.
 
 ## 4.14
 
@@ -678,6 +682,8 @@ EN (ours): Having made the heart stainless, and having also thought on what is f
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 212, page image read twice independently on 2026-12-23 (leaf n245; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 367, page image read twice independently on 2026-12-23: agrees in words.
+
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Private counsel only. Readable, never guidance.
 
 ## 4.15
 
@@ -771,7 +777,7 @@ EN (ours): What is to be known is the imperishable alone, and life, too, is unst
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 214, page image read twice independently on 2026-12-23 (leaf n247; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 367, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to someone facing a serious illness or a recent death: "life is unsteady" is a spur to a seeker and would hurt them. Never quote it to belittle someone's study: "leaving the nets of the scriptures" is said to a seeker who is to meditate on the truth. Readable, never guidance.
+**Do not use in groups:** Never quote to someone facing a serious illness or a recent death: "life, too, is unsteady" is a spur to a seeker and would hurt them. Never quote it to belittle someone's study: "leaving the nets of the scriptures" is said to a seeker who is to meditate on the truth. Readable, never guidance.
 
 ## 4.24
 
