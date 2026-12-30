@@ -129,6 +129,8 @@ EN (ours): And the heart, face down, hangs like the bud of a lotus, looking like
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 239, page image read twice independently on 2026-12-24 (leaf n272; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 369, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote as an account of the real heart: the lotus and the flame are an old picture for meditation. That picture is not true of the real heart. Readable, never guidance.
+
 ## 1.13
 
 तस्य मध्ये महानर्चिर्विश्वार्चिर्विश्वतोमुखम् ।  
@@ -138,6 +140,8 @@ EN (ours): In its middle is a great flame, flaming everywhere, facing every way.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 239, page image read twice independently on 2026-12-24 (leaf n272; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 369, page image read twice independently on 2026-12-24: differs in words, reading महानर्चिर्विश्वर्चिर्विश्वतोमुखम् for महानर्चिर्विश्वार्चिर्विश्वतोमुखम्.
+
+**Do not use in groups:** Never quote as an account of the real heart: the lotus and the flame are an old picture for meditation. That picture is not true of the real heart. Readable, never guidance.
 
 ## 1.14
 

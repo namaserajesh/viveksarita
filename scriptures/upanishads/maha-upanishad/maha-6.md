@@ -22,6 +22,8 @@ EN (ours): That evenness alone remains whose name is the highest nectar, by this
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 326, page image read twice independently on 2026-12-24 (leaf n359; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 388, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone looking for an excuse to do harm or to deny what they did: "I am no doer" is a thought for one's own meditation, and it frees no one from answering for their acts. Readable, never guidance.
+
 ## 6.3
 
 खेदोल्लासविलासेषु स्वात्मकर्तृतयैकया ।  
@@ -51,6 +53,8 @@ EN (ours): Or else, sage, having given up everything, being the doer of all and 
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 327, page image read twice independently on 2026-12-24 (leaf n360; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 388, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone who may harm themselves or who lives with a mental illness: "having drunk up the mind" is said of a stillness reached in meditation. Readable, never guidance.
 
 ## 6.6
 
@@ -82,6 +86,8 @@ EN (ours): One who has fully given up from the heart all the rows of latent impr
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 327, page image read twice independently on 2026-12-24 (leaf n360; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints सर्वा[र्वां]वासनपङ्क्तयः and [ङ्क्तिकाम्]. Witness: the 1925 Nirnaya Sagar print, printed p. 388, page image read twice independently on 2026-12-24: differs in words, reading सर्ववासनपङ्क्तयः for सर्वावासनपङ्क्तयः.
 
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: "the highest Lord" is said of one who has given up every latent impression. Readable, never guidance.
+
 ## 6.9
 
 दृष्टं द्रष्टव्यमखिलं भ्रान्तं भ्रान्त्या दिशो दश ।  
@@ -112,6 +118,8 @@ EN (ours): There is nothing in which I am not; there is nothing that is not made
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 328, page image read twice independently on 2026-12-24 (leaf n361; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 388, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: "There is nothing in which I am not" is a meditation on the self of all. Readable, never guidance.
+
 ## 6.12
 
 समस्तं खल्विदं ब्रह्म सर्वमात्मेदमाततम् ।  
@@ -132,6 +140,8 @@ EN (ours): In Brahman, spread out, solid, eternal, supposed things do not come t
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 328, page image read twice independently on 2026-12-24 (leaf n361; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 388, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone in grief, or to someone old or ill: it says that grief and old age do not exist. Readable, never guidance.
+
 ## 6.14
 
 यदस्तीह तदेवास्ति विज्वरो भव सर्वदा ।  
@@ -142,6 +152,8 @@ EN (ours): What is here, that alone is. Be free of fever always, by experiencing
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 329, page image read twice independently on 2026-12-24 (leaf n362; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 388, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone who is ill: the fever here is the mind's, and it could sound like blame. Readable, never guidance.
+
 ## 6.15
 
 त्यागादानपरित्यागी विज्वरो भव सर्वदा ।  
@@ -151,6 +163,8 @@ EN (ours): Giving up (both) giving up and taking, be free of fever always. You o
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 329, page image read twice independently on 2026-12-24 (leaf n362; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 388, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone who is dying or in danger: it speaks of a person's last birth. Readable, never guidance.
 
 ## 6.16
 
@@ -202,6 +216,8 @@ EN (ours): Those who leave the Lord who dwells in the cave of the heart and go a
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 330, page image read twice independently on 2026-12-24 (leaf n363; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 389, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone about the god they worship or the faith they hold: it can sound like scorn. Readable, never guidance.
+
 ## 6.21
 
 उत्थितानुत्थितानेतानिन्द्रियारीन् पुनः पुनः ।  
@@ -211,6 +227,8 @@ EN (ours): These enemies, the senses, risen and not (yet) risen, one should stri
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 330, page image read twice independently on 2026-12-24 (leaf n363; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 389, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone who hurts themselves or is at war with their body: the enemies to be struck down are the senses' pull, never the body. Readable, never guidance.
 
 ## 6.22
 
@@ -222,6 +240,8 @@ EN (ours): In the bad dream of the night that is the round of birth and death, i
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 331, page image read twice independently on 2026-12-24 (leaf n364; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 389, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone who is ill, or ashamed of their body: it calls the body an error and all that is seen impure. Readable, never guidance.
+
 ## 6.23
 
 अज्ञानोपहतो बाल्ये यौवने वनिताहतः ।  
@@ -231,6 +251,8 @@ EN (ours): Struck down by ignorance in childhood, struck down by a woman in yout
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 331, page image read twice independently on 2026-12-24 (leaf n364; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 389, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to a woman, or to anyone about a wife or a partner: it speaks of women as what strikes a man down. Never quote to someone old who looks back with regret. Readable, never guidance.
 
 ## 6.24
 
@@ -242,6 +264,8 @@ EN (ours): On the head of being stands non-being; on the head of lovely things, 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 331, page image read twice independently on 2026-12-24 (leaf n364; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 389, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone who is depressed or without hope: it sees pain standing over every happiness. Readable, never guidance.
+
 ## 6.25
 
 येषां निमेषणोन्मेषौ जगतः प्रलयोदयौ ।  
@@ -251,6 +275,8 @@ EN (ours): Persons whose closing and opening of the eyes are the dissolution and
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 331, page image read twice independently on 2026-12-24 (leaf n364; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 389, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone near death or in mourning, or to someone who feels worthless: it says that people like the speaker do not count. Readable, never guidance.
 
 ## 6.26
 
@@ -262,6 +288,8 @@ EN (ours): The round of birth and death itself is called the utmost limit of pai
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 331, page image read twice independently on 2026-12-24 (leaf n364; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 389, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone who is depressed or in pain: it asks how happiness could be reached at all. Readable, never guidance.
+
 ## 6.27
 
 प्रबुद्धोऽस्मि प्रबुद्धोऽस्मि दुष्टश्चोरोऽयमात्मनः ।  
@@ -271,6 +299,8 @@ EN (ours): I have awakened, I have awakened. This is the wicked thief of the sel
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 331, page image read twice independently on 2026-12-24 (leaf n364; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 389, page image read twice independently on 2026-12-24: differs in words, reading चिरं हृतः for चिरं हतः.
+
+**Do not use in groups:** Never quote to someone who may harm themselves or who lives with a mental illness: it speaks of striking down the mind. Readable, never guidance.
 
 ## 6.28
 
@@ -292,6 +322,8 @@ EN (ours): Freedom from hope, freedom from fear, constancy, evenness, wisdom, fr
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 332, page image read twice independently on 2026-12-24 (leaf n365; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 389, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone without hope: "freedom from hope" is freedom from expecting things. Readable, never guidance.
+
 ## 6.30
 
 धृतिर्मैत्री मनस्तुष्टिर्मृदुता मृदुभाषता ।  
@@ -311,6 +343,8 @@ EN (ours): The net of latent impressions that the huntress, thirst, has taken up
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 332, page image read twice independently on 2026-12-24 (leaf n365; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 389, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone of a forest or tribal community as if it described them: the Sanskrit takes a woman of the Shabara people as its image for thirst. Readable, never guidance.
 
 ## 6.32
 
@@ -332,6 +366,8 @@ EN (ours): Having cut down the mind with the mind itself, as a tree with an axe,
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 332, page image read twice independently on 2026-12-24 (leaf n365; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 389, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone who may harm themselves or who lives with a mental illness: it speaks of cutting down the mind. Readable, never guidance.
+
 ## 6.34
 
 तिष्ठन् गच्छन् स्वपन् जाग्रन्निवसन्नुत्पतन् पतन् ।  
@@ -341,6 +377,8 @@ EN (ours): Standing, walking, sleeping, waking, staying, rising up, falling, hav
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 332, page image read twice independently on 2026-12-24 (leaf n365; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 389, page image read twice independently on 2026-12-24: differs in words, reading असदेवेदमित्यन्तं निश्चित्यास्थां for असदेवेदमित्यन्तर्निश्चित्यास्थां; परित्यज for परित्यज्य.
+
+**Do not use in groups:** Never quote to someone to whom the world already feels unreal: it asks them to be certain that it is. Readable, never guidance.
 
 ## 6.35
 
@@ -361,6 +399,8 @@ EN (ours): Stand unmoving as a mountain, meditating: Not I, not this. (Stand) be
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 333, page image read twice independently on 2026-12-24 (leaf n366; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 389, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone who has lost the sense of who they are: it asks for the thought "Not I". Readable, never guidance.
 
 ## 6.37
 
@@ -391,6 +431,8 @@ EN (ours): Those bound by ropes are set free; those bound by thirst (are set fre
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 333, page image read twice independently on 2026-12-24 (leaf n366; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 389, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone struggling with an addiction, or in need of help: "by no one" sounds like a verdict that no help exists. Readable, never guidance.
 
 ## 6.40
 
@@ -442,6 +484,8 @@ EN (ours): One who, with evenness of intellect toward everything, has brought ab
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 334, page image read twice independently on 2026-12-24 (leaf n367; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 390, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone who is dying or who may harm themselves: it praises leaving the body. Readable, never guidance.
+
 ## 6.45
 
 अहंकारमयीं त्यक्त्वा वासनां लीलयैव यः ।  
@@ -461,6 +505,8 @@ EN (ours): One who has given up supposition and latent impression, leaving no ro
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 335, page image read twice independently on 2026-12-24 (leaf n368; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 390, page image read twice independently on 2026-12-24: differs in words, reading ज्ञेयं त्यागमिमं for नेयत्यागमिमं.
+
+**Do not use in groups:** Never quote to someone as a claim about caste: the best of Brahmins here is whoever is liberated. Readable, never guidance.
 
 ## 6.47
 
@@ -491,6 +537,8 @@ EN (ours): who moves about as if in deep sleep, is called liberated while living
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 336, page image read twice independently on 2026-12-24 (leaf n369; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 390, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone living with depression, numbness or dissociation: it praises moving about "as if in deep sleep". Readable, never guidance.
 
 ## 6.50
 
@@ -552,6 +600,8 @@ EN (ours): From feet to head I was made by mother and father: this is one certai
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 337, page image read twice independently on 2026-12-24 (leaf n370; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 390, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone mourning a parent: it counts the thought of being one's parents' child as bondage. Readable, never guidance.
+
 ## 6.56
 
 अतीतः सर्वभावेभ्यो वालाग्रादप्यहं तनुः ।  
@@ -561,6 +611,8 @@ EN (ours): I am beyond all things, finer even than the tip of a hair: this secon
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 337, page image read twice independently on 2026-12-24 (leaf n370; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 390, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: "I am beyond all things" is a certainty taught to a student. Readable, never guidance.
 
 ## 6.57
 
@@ -572,6 +624,8 @@ EN (ours): I am the self of the things in the net of the world, I am indeed ever
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 337, page image read twice independently on 2026-12-24 (leaf n370; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 390, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: "I am indeed everything" is a certainty taught to a student. Readable, never guidance.
+
 ## 6.58
 
 अहं जगद्वा सकलं शून्यं व्योम समं सदा ।  
@@ -581,6 +635,8 @@ EN (ours): I, or the whole world, (am) the void, space, always even: such is thi
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 337, page image read twice independently on 2026-12-24 (leaf n370; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 390, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone who feels that they or the world are not real: it says that they are the void. Readable, never guidance.
 
 ## 6.59
 
@@ -601,6 +657,8 @@ EN (ours): And there is the certainty, you of great understanding: I alone am ev
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 338, page image read twice independently on 2026-12-24 (leaf n371; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 390, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone who is depressed, as if the right view would have kept them from despair. Never quote to someone in mania or psychosis, or who believes they are God: "I alone am everything" is a certainty taught to a student. Readable, never guidance.
 
 ## 6.61
 
@@ -672,6 +730,8 @@ EN (ours): Inside, with every hope given up entirely, with passion gone, without
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 340, page image read twice independently on 2026-12-24 (leaf n373; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 391, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone without hope: "every hope given up" is freedom from expecting things. Readable, never guidance.
+
 ## 6.68
 
 बहिः कृत्रिमसंरम्भो हृदि संरम्भवर्जितः ।  
@@ -681,6 +741,8 @@ EN (ours): Outside, with pretended fervor; in the heart, without fervor; outside
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 340, page image read twice independently on 2026-12-24 (leaf n373; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 391, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone looking for an excuse to do harm or to deny what they did, or as praise of pretense. Readable, never guidance.
 
 ## 6.69
 
@@ -711,6 +773,8 @@ EN (ours): holding dispassion within, while outwardly showing hopeful effort, (m
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 340, page image read twice independently on 2026-12-24 (leaf n373; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 391, page image read twice independently on 2026-12-24: differs in words, reading गणना for कलना.
+
+**Do not use in groups:** Never quote to someone keeping away from a relative who harms them, or mourning one: it calls telling kin from others the thinking of small minds. Readable, never guidance.
 
 ## 6.72
 
@@ -752,6 +816,8 @@ EN (ours): one should raise up that mind by oneself alone, for the sake of movin
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 340, page image read twice independently on 2026-12-24 (leaf n373; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 391, page image read twice independently on 2026-12-24: differs in words, reading यत्संकल्पहरार्थं for यत्नोपविहरार्थं.
 
+**Do not use in groups:** Never quote to someone who may harm themselves or who lives with a mental illness: it speaks of the perishing of the mind. Readable, never guidance.
+
 ## 6.76
 
 आशया रिक्ततामेति शरदीव सरोऽमलम् ।  
@@ -761,6 +827,8 @@ EN (ours): Through hope it comes to emptiness, like a stainless lake in autumn. 
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 341, page image read twice independently on 2026-12-24 (leaf n374; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 391, page image read twice independently on 2026-12-24: differs in words, reading रक्ततामेति for रिक्ततामेति; भुक्तिविरसं for भुक्तविरसं.
+
+**Do not use in groups:** Never quote to someone who is ill or holding on to hope: it says that hope leaves the mind empty. Readable, never guidance.
 
 ## 6.77
 
@@ -772,6 +840,8 @@ EN (ours): day after day: why is a wise person not ashamed of doing it? Bondage 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 341, page image read twice independently on 2026-12-24 (leaf n374; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 391, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone worn down by daily work: it asks why they are not ashamed of doing the same things each day. Readable, never guidance.
+
 ## 6.78
 
 चिदचैत्याऽखिलात्मेति सर्वसिद्धान्तसंग्रहः ।  
@@ -782,6 +852,8 @@ EN (ours): Consciousness without an object is the self of all: this is the summi
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 341, page image read twice independently on 2026-12-24 (leaf n374; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 391, page image read twice independently on 2026-12-24: differs in words, reading चिदचैत्या किलात्मेति for चिदचैत्याऽखिलात्मेति; धियेद्धया for धियेच्छया.
 
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: "the self of all" is said of consciousness, not of one person above others. Readable, never guidance.
+
 ## 6.79
 
 स्वयमेवात्मनाऽऽत्मानमानन्दं पदमाप्स्यसि ।  
@@ -791,6 +863,8 @@ EN (ours): By yourself alone, through the self, you will reach the self, the pla
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 341, page image read twice independently on 2026-12-24 (leaf n374; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 391, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: "I am consciousness" is said here of every creature alike. Readable, never guidance.
 
 ## 6.80
 
@@ -811,6 +885,8 @@ EN (ours): whose form is consciousness freed of any object, whose own nature is 
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 341, page image read twice independently on 2026-12-24 (leaf n374; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 391, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: it speaks of awareness itself, "the great". Readable, never guidance.
 
 ## 6.82
 
@@ -839,3 +915,5 @@ EN (ours): Whatever Brahmin studies this Maha Upanishad daily: one not learned i
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 343, page image read twice independently on 2026-12-24 (leaf n376; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 391 and 392, page image read twice independently on 2026-12-24: differs in words: it adds इति before य; it reads वायुपूतो for वायुपूतो भवति स सूर्यपूतो; it lacks रुद्राणां between इतिहासपुराणानां and शतसहस्राणि; it reads जप्येनामृतत्वं for जाप्येनामृतत्वं; it reads गच्छतीत्युपनिषत् for गच्छतीति महोपनिषत्.
+
+**Do not use in groups:** Never quote to someone who was kept from study by caste or gender, as if the text were closed to them, and never as a promised reward: it speaks of a Brahmin, and of fruits won by murmuring. Daily study does not purify a person by fire, air or sun and does not make the unlearned learned; that promise is not true. Readable, never guidance.

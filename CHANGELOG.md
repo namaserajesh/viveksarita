@@ -5,6 +5,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Indexes and 207 caution lines for the unreleased Maha Upanishad, 549 passages, and an introduction rewritten so that
+  every sentence stands on a passage (GitHub issue #235, batch D11). A second reader checked the introduction and read
+  every passage for a missing caution; the introduction stays a draft until it is approved. No Sanskrit, English line or
+  status changed.
 - Indexes and 238 caution lines for two unreleased Upanishads, and introductions rewritten so that every sentence stands
   on a passage (GitHub issue #235, batch D10): Muktika and Annapurna, 475 passages. A second reader checked the
   introductions and read every passage for a missing caution; the introductions stay drafts until they are approved. No
