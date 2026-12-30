@@ -5,12 +5,12 @@ Verses 4.1 to 4.100 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas pri
 ## 4.1
 
 ज्ञानेनाकाशकल्पेन धर्मान्यो गगनोपमान् ।  
-ज्ञेयाभिन्नेन सम्बुद्धस्तं वन्दे द्विपदां वरम् ॥ १ ॥  
+ज्ञेयाभिन्नेन संबुद्धस्तं वन्दे द्विपदां वरम् ॥ १ ॥  
 
 EN (ours): I bow to the best of men, who fully knew by knowledge like space, not different from what is known, that things are like the sky.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, printed p. 180, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 180, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README. Two blind readings of the second scan on 2026-12-30 (see README) both have संबुद्धस्तं with anusvara, and the text now follows them.
 
 ## 4.2
 
@@ -50,7 +50,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 182, read 2026-12-15 and chec
 EN (ours): We approve the no birth that they declare; we do not dispute with them, so learn this freedom from dispute.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, printed p. 183, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 183, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README. Two blind readings of the second scan on 2026-12-30 (see README): one has निवोधत; the page (leaf n208) has व there, the same letter as in विवदामो on that line, a printer's slip. The text keeps निबोधत, as the commentary reads below the verse.
 
 ## 4.6
 
@@ -80,7 +80,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 183, read 2026-12-15 and chec
 EN (ours): For one who holds that a thing immortal by nature passes into mortality, how will that thing, immortal only as something made, stay unmoving?
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, printed pp. 183 to 184, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed pp. 183 to 184, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README. Two blind readings of the second scan on 2026-12-30 (see README) both have मर्त्यतात् at the end of the first line (leaf n208), a printer's slip. The text keeps मर्त्यताम्, the same line as 3.22.
 
 ## 4.9
 
@@ -235,12 +235,12 @@ Check: base: the 1910 Vani Vilas print, printed p. 192, read 2026-12-15 and chec
 ## 4.24
 
 प्रज्ञप्तेः सनिमित्तत्वमन्यथा द्वयनाशतः ।  
-सङ्क्लेशस्योपलब्धेश्च परतन्त्रास्तिता मता ॥ २४ ॥  
+संक्लेशस्योपलब्धेश्च परतन्त्रास्तिता मता ॥ २४ ॥  
 
 EN (ours): Designation is held to have a basis, otherwise duality would be destroyed, and because defilement is found, dependent existence is accepted.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, printed p. 193, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 193, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README. Two blind readings of the second scan on 2026-12-30 (see README) both have संक्लेशस्य with anusvara, and the text now follows them.
 
 ## 4.25
 
@@ -600,7 +600,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 210, read 2026-12-15 and chec
 EN (ours): For all unborn things the names permanent and impermanent do not apply; where words do not operate, no distinction is spoken of.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, printed pp. 210 to 211, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed pp. 210 to 211, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README. Two blind readings of the second scan on 2026-12-30 (see README): one has तत्न, with a doubt; the page (leaf n236) has a sort there that differs from the त्र of यत्र in the same line and looks like त्न, a printer's slip. The text keeps तत्र, as the commentary reads below the verse.
 
 ## 4.61
 
@@ -710,7 +710,7 @@ Check: base: the 1910 Vani Vilas print, printed pp. 213 to 214, read 2026-12-15 
 EN (ours): No living being is born at all, and it has no arising; this is the highest truth, in which nothing at all is born.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, printed p. 214, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 214, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README. Two blind readings of the second scan on 2026-12-30 (see README): one has यत्न, with a doubt; the page (leaf n239) has the same sort as in 4.60, a printer's slip. The text keeps यत्र.
 
 ## 4.72
 
@@ -855,12 +855,12 @@ Check: base: the 1910 Vani Vilas print, printed p. 221, read 2026-12-15 and chec
 ## 4.86
 
 विप्राणां विनयो ह्येष शमः प्राकृत उच्यते ।  
-दमः प्रकृतिदान्तत्वादेवं विद्वाञ्छमं व्रजेत् ॥ ८६ ॥  
+दमः प्रकृतिदान्तत्वादेवं विद्वाञ्शमं व्रजेत् ॥ ८६ ॥  
 
 EN (ours): This is the discipline of brahmanas, called natural calm; self-control comes from being naturally tamed, and knowing this the wise one should go to calm.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, printed p. 221, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 221, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README. Two blind readings of the second scan on 2026-12-30 (see README) both have विद्वाञ्शमं, and the text now follows them.
 
 ## 4.87
 
@@ -954,13 +954,13 @@ Check: base: the 1910 Vani Vilas print, printed p. 226, read 2026-12-15 and chec
 
 ## 4.96
 
-अजेष्वजमसङ्क्रान्तं धर्मेषु ज्ञानमिष्यते ।  
+अजेष्वजमसंक्रान्तं धर्मेषु ज्ञानमिष्यते ।  
 यतो न क्रमते ज्ञानमसङ्गं तेन कीर्तितम् ॥ ९६ ॥  
 
 EN (ours): Knowledge among unborn things is accepted as unborn and not passing over, and since knowledge does not step across, it is called unattached.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, printed p. 227, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 227, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README. Two blind readings of the second scan on 2026-12-30 (see README) both have असंक्रान्तं with anusvara, and the text now follows them.
 
 ## 4.97
 
