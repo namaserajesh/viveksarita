@@ -89,6 +89,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
 ### Fixed
+- Mandukya Karika (unreleased): all 215 verses were copied twice more from the page images, blind, by separate readers,
+  and compared by script (GitHub issue #235, F3). 209 verses agree in every letter; the page was looked at again for the
+  other six. Six spellings that waited for two reads now follow the print (3.10, 3.45, 4.1, 4.24, 4.86, 4.96), and four
+  printer's slips are recorded on the Check lines with the text unchanged (4.5, 4.8, 4.60, 4.71). No status moved.
 - Chanakya Niti and Krishna Niti read whole against old prints (Rajesh Namase, 2026-12-29), 913 verses and passages. Forty-three had a wrong
   letter or word and now follow the print, 23 in the Chanakya Niti and 20 in the Krishna Niti; the two READMEs list each one. Three
   English lines follow: Chanakya 12.13 (battle, not Krishna's feet, is the festival), Chanakya 16.6 and Krishna Niti 2.13.61. The Check
@@ -184,6 +188,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Chandogya Upanishad, adhyayas 5 to 8 (unreleased): the English compared with Max Muller's 1879 translation, as adhyayas
   1 to 4 were. 23 lines reworded where they stood close to it, and four passages changed in sense to follow the commentary
   in the base print (5.24.4, 6.7.3, 6.7.5, 6.13.2). One question, shared with Brihadaranyaka 6.1.8 to 6.1.12, changed there too.
+- The draft introductions of ten unreleased Vaishnava Upanishads rewritten after a second reader marked 80 of their 96
+  sentences (GitHub issue #235): Narayana, Vasudeva, Avyakta, Tarasara, Gopala Tapini, Krishna, Hayagriva, Dattatreya,
+  Garuda and Kalisantarana. Every sentence now names the passage it stands on, promises are given as what the text
+  says and answered, and the lines that rank people by birth or call for harm are named. A third reader then checked
+  every sentence against its passage. They stay drafts until approved. No Sanskrit, English line, caution or status
+  changed.
 - Chandogya Upanishad, adhyayas 5 to 8 (unreleased; GitHub issue #229, batch 2): an outside reader's 51 points were
   checked one by one against the Sanskrit and the commentary in the base print. 12 held in whole or in part: 14 English
   lines and their notes changed, two of them in sense (5.11.7, 7.22.1). No Sanskrit letter and no status changed.

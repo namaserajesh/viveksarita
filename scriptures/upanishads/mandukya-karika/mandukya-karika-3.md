@@ -94,13 +94,13 @@ Check: base: the 1910 Vani Vilas print, printed p. 152, read 2026-12-15 and chec
 
 ## 3.10
 
-संघाताः स्वप्नवत्सर्वे आत्ममायाविसर्जिताः ।  
+संघाताः स्वप्नवत्सर्व आत्ममायाविसर्जिताः ।  
 आधिक्ये सर्वसाम्ये वा नोपपत्तिर्हि विद्यते ॥ १० ॥  
 
 EN (ours): All the aggregates are like things in a dream, projected by the self's maya; whether some are superior or all are equal, there is no ground (for their being real).
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, printed p. 152, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 152, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README. Two blind readings of the second scan on 2026-12-30 (see README): one has सर्व and one सर्वे; the page (leaf n177), looked at again beside the सर्वे of 3.5, has सर्व with no vowel mark, and the text now follows it (सर्वे before आ becomes सर्व by sandhi).
 
 ## 3.11
 
@@ -444,13 +444,13 @@ Check: base: the 1910 Vani Vilas print, printed p. 176, read 2026-12-15 and chec
 
 ## 3.45
 
-नास्वादयेत्सुखं तत्र निः सङ्गः प्रज्ञया भवेत् ।  
+नास्वादयेत्सुखं तत्र निःसङ्गः प्रज्ञया भवेत् ।  
 निश्चलं निश्चरच्चित्तमेकीकुर्यात्प्रयत्नतः ॥ ४५ ॥  
 
 EN (ours): Do not taste the pleasure there; be unattached through discernment. When the steadied mind goes out, make it one (again) with effort.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, printed p. 177, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 177, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README. Two blind readings of the second scan on 2026-12-30 (see README) both have निःसङ्गः as one word, and the text now follows them.
 
 ## 3.46
 

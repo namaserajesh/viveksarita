@@ -30,19 +30,42 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> In the beginning there was no sky and no earth, only what has the form of light and is made of bliss (1.1). A golden
-> egg grew, and from it was born Prajapati, who is to make the world (1.2, 1.3). He asks what his family and his task
-> are, and a voice tells him that he comes from the unmanifest and that the manifest, the world, is his task (1.3,
-> 3.1). After a thousand years of discipline he sees a verse in the Anushtubh meter, sings it for two thousand more,
-> and sees the one it praises (1.3 to 2.2): Nrisimha, with the face of a beast and the body of a man, embraced by the
-> goddess Shri (2.2). Prajapati praises him word by word, as fierce, terrible and auspicious (2.3). Nrisimha teaches
-> him the sacrifice of meditation, in which one offers one's own self, in thought alone, with Nrisimha as the fire
-> (3.2), and Prajapati carries it out (4.1). From the verse he then makes the worlds, the gods, day and night, the
-> Vedas and the meters (5.1 to 5.5); its story of the classes of people calls the Brahmin foremost and the Shudra
-> without knowledge (5.3). When the creatures are still not being born, a god who is both female and male appears and
-> is divided between women and men (6.1). Through the verse Indra, the last born of the gods, becomes their overlord
-> (6.2), and one whose trust in the highest self is shaken by rivals is told to take a stand on it (6.3). At the end
-> come the gains promised for study (7.1) and a list of those who are not to be taught (7.2).
+> This Upanishad tells how Prajapati, the lord of creatures, came to be and made the world with one verse (1.1 to
+> 6.3). It says that in the beginning there was no sky, no space between and no earth, only what has the form of
+> light, formless and yet having form, not to be known, made of bliss (1.1). What was other than that became two, one
+> red, the form of the male, and one green, the form of maya, the power that deludes; from their seed a golden egg
+> grew, and from it Parameshthin was born (1.2), whom a voice then calls Prajapati (1.3). He asks what his family and
+> his task are, and a voice tells him that he comes from the unmanifest and that the manifest, the world, is his task
+> (1.3, 3.1). After a thousand years of the student's life of chastity he sees a verse in the Anushtubh meter, and he
+> sings it for two thousand years more, first word by word and then syllable by syllable (1.3 to 2.2). Of one who does
+> not know this verse the text asks what that person will do with the other Vedas (2.1). That is its praise of the
+> verse; no other study is made useless by it. Then he sees one made of light, embraced by the goddess Shri, with the
+> face of a beast and the body of a man (2.2), whom the verse names Nrisimha, the man-lion (2.3). Prajapati praises
+> him with the verse word by word, among them the fierce, the hero, the great Vishnu, the terrible, the auspicious and
+> the death of death (2.3). Nrisimha teaches him the sacrifice of meditation: to meditate on his own self as the
+> offering and on Nrisimha as the fire (3.2), and Prajapati carries it out with the mind (4.1). This is a rite of
+> thought alone; it is never a call to harm oneself. The text promises that whoever knows this obtains all desires,
+> wins all worlds, comes to him alone and does not return (3.3). That is not true of desires and worlds: no knowledge
+> gives anyone all that they wish for. We do not promise what lies beyond death. The text says that by it Prajapati
+> knew everything and could do everything, and that whoever carries it out becomes all-knowing (4.1, 4.2). That is not
+> true: no meditation makes anyone all-knowing. From the verse he then makes the three worlds, the gods, day and night
+> and the four Vedas, and the text says that this one verse is all the meters (5.1 to 5.5). It promises that whoever
+> knows this would become "the greater among equals" (5.1, 5.2). That is not true: no knowledge sets one person above
+> others. The same story brings forth the Brahmin from the first twelve syllables, the Vaishya and the Kshatriya from
+> ten each, and the Shudra in silence, and says that the Brahmin is therefore foremost and the Shudra without
+> knowledge (5.3). That ranks people by caste, and it is not true: nobody is foremost or without knowledge by birth.
+> When the creatures, though created, are not being born, a god who has the form of female and male appears; Prajapati
+> divides him and places the female form in women and the male form in the male, and from their longing for each
+> other, the text says, creatures are born (6.1). Indra, the last born of the gods, is consecrated by Prajapati and
+> given the verse, and the gods then accept him as their overlord; the text promises that whoever knows this would
+> become a self-ruler, becomes the overlord of both worlds and wins the earth (6.2). That promise is not true: no
+> knowledge makes anyone a ruler. One who thinks the highest self unestablished because of rivals is told to take a
+> stand on it and so become more excellent than the rivals (6.3). At the end the text promises whoever studies it
+> freedom from great and lesser sins, the purifying of the family before and after, that epilepsy and the other
+> diseases will not take hold, that kings will carry out that person's commands, and liberation while living (7.1).
+> None of that is true of sin, of families, of illness or of kings: study undoes no wrong deed and keeps no disease
+> away, and an illness needs a doctor. We do not promise liberation. The text says that this knowledge is not to be
+> told to one without faith, to one not devoted to Vishnu, to one not initiated, and to others it lists (7.2).
 
 ## Numbering
 

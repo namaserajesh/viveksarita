@@ -31,7 +31,7 @@ chapters 3 and 4 were checked once against it for dropped marks, and twelve of t
 from it, blind, after the stage 5 review. In that scan the leaf number is the printed page plus 25. Witness: the 1850 Bibliotheca Indica
 print (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`), printed pp. 330 to 598, read once.
 Basu's 1911 print has the Agama chapter only. Line breaks follow the base print. Print readings are kept
-as printed in the second scan, apart from the six spellings listed under Not yet done; witness variants are recorded,
+as printed in the second scan, apart from the five printer's slips listed in the corrections log (2.7, 4.5, 4.8, 4.60, 4.71); witness variants are recorded,
 not adopted. Only a Sanskrit witness changes
 a word. Earlier claims that प्रविचिक्त (1.3, 1.4), स्वप्र- (1.7, 2.31), जागरिने (2.4) and कल्पिन (2.10) were
 print readings were wrong: they were damage and misreadings from the first scan. The print reads
@@ -68,11 +68,37 @@ text on 2026-12-22; spot checks that day confirmed Roer readings at 1.28, 3.9 an
 recorded variant below with the base reading kept. That comparison did not record the slips in those twelve verses, so
 it does not vouch for every letter, and the stage 5 reviewers did not open Roer. They compared all 215 verses with the
 online texts named above, and looked once at every verse of chapters 3 and 4 in the second scan (in chapter 4 with the
-stored text in view); in chapters 1 and 2 they looked at a sample of pages. Two independent reads of the whole text are still owed before
-any status rises further.
+stored text in view); in chapters 1 and 2 they looked at a sample of pages.
+
+**Two blind readings of the whole text (2026-12-30).** All 215 verses were copied twice from the page images of the
+second scan (leaves n113 to n255), each time without the stored text, any e-text or the scan's text layer. Reading 1
+was made in one session. Reading 2 was made by five fresh readers, each with one share of the pages (chapter 1, chapter
+2, chapter 3, chapter 4 verses 1 to 50 and 51 to 100), who were given only the page images and the copying rules, and
+saw neither reading 1 nor each other's work. A script then compared the two letter by letter, spacing left aside:
+
+- 209 verses are the same in every letter and mark. The script also looked for a final virama dropped on one side
+  (none: 93 on each side) and for ळ against ड (neither reading has ळ).
+- 6 verses differ, and only there was the page looked at again: 3.10 (सर्व or सर्वे: the page has सर्व), 4.5 (निबोधत or
+  निवोधत: the page has व), 4.60 and 4.71 (त्र or त्न: the page has the त्न sort), and 3.24 and 4.85, where the letters are
+  the same and reading 2 only marked a doubt (a speck over नानेति; ब्र or व्र in ब्राह्मण्यं). In 4.5, 4.60 and 4.71 reading 1
+  had written the expected word, not the printed one.
+- Against the stored text, both readings agree with it in 205 verses. The other ten are the six spellings that waited
+  for two reads (3.10, 3.45, 4.1, 4.24, 4.86, 4.96), now changed to what the print has, and four printer's slips (4.5,
+  4.8, 4.60, 4.71) where the text keeps the right word, as it already did in 2.7. The corrections log has each.
+- Both readings found the same seventeen verses without a printed number, the ones listed under Numbering.
+
+Every status stays `witness-checked`. `print-checked` is given only after the maintainer's own reading of the printed
+page, and both of these readings were made by readers who know the text by heart, which is the reason the three
+places above went wrong in reading 1.
 
 ## Corrections log
 
+- 2026-12-30, after two blind readings of the whole text (see Verification). Six spellings now follow the print:
+  3.10 सर्वे आत्म- to सर्व आत्म- (printed p. 152); 3.45 निः सङ्गः to निःसङ्गः (p. 177); 4.1 सम्बुद्धस्तं to संबुद्धस्तं (p. 180);
+  4.24 सङ्क्लेशस्य to संक्लेशस्य (p. 193); 4.86 विद्वाञ्छमं to विद्वाञ्शमं (p. 221); 4.96 असङ्क्रान्तं to असंक्रान्तं (p. 227). The sense is
+  the same in all six. Four printer's slips are recorded on the Check lines and the text keeps the right word: 4.5
+  निवोधत for निबोधत (p. 183); 4.8 मर्त्यतात् for मर्त्यताम् (p. 183), which the entry of 2026-12-22 below had from one reader and
+  both readings now have; 4.60 तत्न for तत्र (p. 211); 4.71 यत्न for यत्र (p. 214). No status moved.
 - 2026-12-22, stage 5 review, twelve verses of chapters 3 and 4. The reviewers found letters and marks that the second
   scan does not have. Two independent readers then read the twelve verses from the page images of that scan, blind to the
   stored text and to each other; they agree on every letter, and the text now follows them:
@@ -213,10 +239,7 @@ word does not move).
 
 ## Not yet done
 
-- Reread all 215 verses against the second scan, two independent reads: prakaranas 1 and 2 were only sampled at the
-  stage 5 review, and the review of prakarana 4 looked at the second scan once.
-- Six spellings where the stage 5 reviewers, looking once, saw the print differ from the stored text. The sense is the
-  same; each needs two reads before a change: 3.10 सर्व आत्म- for सर्वे आत्म-; 3.45 निःसङ्गः for निः सङ्गः; 4.1 संबुद्धस्तं for सम्बुद्धस्तं;
-  4.24 संक्लेशस्य for सङ्क्लेशस्य; 4.86 विद्वाञ्शमं for विद्वाञ्छमं; 4.96 असंक्रान्तं for असङ्क्रान्तं.
+- The maintainer's own reading of the printed page, which alone can raise a verse to `print-checked`.
+- The Roer witness was read once. A second reading of it would settle the recorded variants.
 
 No stage 4 is planned: this text is never guidance.
