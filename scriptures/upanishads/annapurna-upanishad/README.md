@@ -32,13 +32,13 @@ Guide with a `Guide: yes` line.
 > that the truth of the self appear in his mind (1.9 to 1.12), and how five errors then ceased (1.13 to 1.16).
 > Then he teaches dwelling on Brahman (1.18 to 1.22), samadhi (deep stillness of thought) and coolness within (1.28 to 1.37), the inquiry
 > into the self (1.40 to 1.43) and what the word samadhi means (1.48 to 1.50). Attachment and its end (2.1 to
-> 2.12), the fourth and what is beyond it (2.13 to 2.22), the person liberated while living (2.27 to 2.32) and
+> 2.12), the fourth (the state beyond waking, dream and deep sleep) and what is beyond it (2.13 to 2.22), the person liberated while living (2.27 to 2.32) and
 > what remains when breath and imagining are stilled (2.33 and 2.34) follow. Mandavya draws in his senses and
 > comes to the one spotless place (3.2 to 3.24). Wonders are no mark of the liberated (4.1 to 4.10); thought
 > perishes with form and without form (4.14 to 4.24); and knowledge of the truth, the perishing of the mind and
 > the wearing away of latent impression (the traces past experience leaves in the mind) are practiced together (4.81 to 4.84). The last adhyaya (chapter) points to the
 > self at the turn of the two breaths (5.25 to 5.32), lets Ribhu tell how he lives (5.57 to 5.61), lists the
-> seven stages (5.81 to 5.89), describes the fourth (5.107 to 5.111) and says who may be taught (5.119). Its mantra asks Annapurna for food (1.8); repeating words does not bring food, and that promise is not true. It says the knower digests poisoned and rotten food as choice food (5.3); no one does, and that claim is not true. It also lets the liberated person give up the body at a sacred ford or in the house of a dog-cooker, an insulting caste name (5.101).
+> seven stages (5.81 to 5.89), describes the fourth (5.107 to 5.111) and says who may be taught (5.119). Its mantra asks Annapurna for food (1.8); repeating words does not bring food, and that promise is not true. It says the knower digests poisoned and rotten food as choice food (5.3); no one does, and that claim is not true. It also lets the liberated person give up the body at a sacred ford or in the house of a dog-cooker, an insulting caste name (5.101). It grants that substances, mantras and rites give powers such as roaming the sky, though it sets no value on them (4.2, 4.6); they do not, and that claim is not true.
 
 ## Numbering
 
@@ -269,8 +269,8 @@ Notes on single lines:
 - **1.36:** The number stands after this half verse in the print. It gives the reason for 1.35.
 - **1.37:** The opening words are close to Bhagavad Gita 3.17 ("the person who delights in the self alone"). समाहित is
   "in samadhi".
-- **1.38:** The two quarters of the first line are also in Chanakya Niti 12.14, in the other order (there लोष्टवत्;
-  the 1925 print here spells it लोष्ठवत्). The last words, यः पश्यति स पश्यति, literally "whoever sees, that one sees",
+- **1.38:** The two quarters of the first line are also in Chanakya Niti 12.14, in the other order (there लोष्ठवत्,
+  the spelling of the 1925 print here). The last words, यः पश्यति स पश्यति, literally "whoever sees, that one sees",
   are those of Bhagavad Gita 13.27 and carry the English they have there.
 - **1.39:** कल्पान्त is the end of a world-age and निचय "heap". "That person" is the one of 1.37 and 1.38.
 - **1.40:** कथमिदम् is literally "how (is) this", with "this" meaning the world. वेत्थम् is divided वा इत्थम्, "or in
@@ -944,10 +944,9 @@ Places marked as uncertain:
 1. Pick a line from Index A for a group, or from Index B for your own decisions; open the adhyaya file, copy
    the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the
    row gives, unless the row says otherwise.
-2. Format: `Annapurna 1.38: "आत्मवत् सर्वभूतानि" (whoever sees all beings as oneself).`
+2. Format: `Annapurna 1.38: "आत्मवत् सर्वभूतानि परद्रव्याणि लोष्टवत् । स्वभावादेव न भयाद्यः पश्यति स पश्यति"` (whoever sees all beings as oneself and other people's property as a clod of earth, by nature alone and not out of fear, truly sees).
 3. Hard lines apply: a line supports the point and never labels a person. Much of this text is in the
-   do-not-use list below, among it the mantra that asks Annapurna for food (1.8), the passages on the perishing
-   of thought and liberation without the body (4.14 to 4.24), the breath passages (4.43 to 4.45, 5.28 to 5.51),
+   do-not-use list below, among it the mantra that asks Annapurna for food (1.8), most of the passages on the perishing of thought and liberation without the body (4.14 to 4.24), the breath passages (4.43 to 4.45, 5.28, 5.30 to 5.32, 5.40, 5.41, 5.43, 5.50, 5.51),
    and the old rule about who may be taught (5.119). Breath practice is learned from a teacher in person; no
    line here is an instruction to hold or stop the breath.
 4. Never hand a passage on death, grief or the state beyond the body to someone who is grieving, ill or in
@@ -958,7 +957,7 @@ Places marked as uncertain:
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| Seeing all beings as oneself, and other people's property as a clod of earth | **1.38** | आत्मवत् सर्वभूतानि परद्रव्याणि लोष्टवत् | Whoever sees all beings as oneself and other people's property as a clod of earth, by nature alone and not out of fear, truly sees. Quote the first line only; the second adds that this seeing is by nature alone, and not out of fear. |
+| Seeing all beings as oneself, and other people's property as a clod of earth | **1.38** | आत्मवत् सर्वभूतानि परद्रव्याणि लोष्टवत् । स्वभावादेव न भयाद्यः पश्यति स पश्यति | Whoever sees all beings as oneself and other people's property as a clod of earth, by nature alone and not out of fear, truly sees. Quote the whole verse; the second line adds that this seeing is by nature alone, and not out of fear. |
 | Even, and not clinging to works or to being without them | **2.5** | नाभिनन्दति नैष्कर्म्यं न कर्मस्वनुषज्यते | One who does not delight in being without works and does not cling to works, who is quite even and gives up fully, is held to be unattached. Quote the first line only; the second calls such a person unattached, quite even and giving up fully. |
 | Delighting in the self within, and desiring nothing here | **2.27** | अध्यात्मरतिराशान्तः पूर्णः पावनमानसः | Delighting in the self within, wholly at peace, full, with a mind that purifies, (such a person), having found the rest that nothing surpasses, desires nothing here. Quote the first line only; the second says that such a person, having found the rest that nothing surpasses, desires nothing here. Never quote it to someone who has gone numb after a loss. |
 | When the whole web of wishes has come to peace, the self is gained | **4.8** | सर्वेच्छाजालसंशान्तावात्मलाभो भवेन्मुने | When the whole web of wishes has come to full peace, the self is gained, sage. How, how could that one, who is without thought, desire webs of attainments? Quote the first line only; "sage" is Ribhu's word to Nidagha, and the second line asks how such a one could desire webs of attainments. |
@@ -973,7 +972,7 @@ Places marked as uncertain:
 | Even the thought "let me be liberated" can stir the mind again | **2.24** | मोक्षो मेऽस्त्विति चिन्ताऽन्तर्जाता चेदुत्थितं मनः | If the thought, Let me be liberated, arises within, the mind has stirred again; and when the mind rises with thinking, this is the firm bondage of the round of birth and death. Quote the first line only, for oneself; the second calls the risen mind the firm bondage of the round of birth and death. |
 | Telling my own senses to give up their agitation, slowly | **3.8** | हन्तेन्द्रियगणा यूयं त्यजथाकुलतां शनैः | Come, you hosts of senses, give up your agitation slowly. I, the self that is consciousness, the Blessed one, abide as the witness of all. Quote the first line only, for oneself; Mandavya says it in samadhi, and the second line names the witness of all. |
 | A wish is still there, and attainments follow it | **4.7** | यस्येच्छा विद्यते काचित्स सिद्धिं साधयत्यहो | One in whom any wish is found achieves an attainment, ah! For one without wishes, who is wholly full, no wish ever arises. Quote the first line only, for oneself; the second says that for one without wishes, wholly full, no wish ever arises. |
-| Giving up latent impressions after knowing them fully | **5.15** | परिज्ञाय परित्यागो वासनानां य उत्तमः | The best full giving up of latent impressions, which follows on knowing them fully, is what (the wise) know as the place of aloneness, because its form is being in general. Quote the first line only, for oneself; the second calls this the place of aloneness. |
+| Giving up latent impressions after knowing them fully | **5.15** | परिज्ञाय परित्यागो वासनानां य उत्तमः । सत्तासामान्यरूपत्वात्तत् कैवल्यपदं विदुः | The best full giving up of latent impressions, which follows on knowing them fully, is what (the wise) know as the place of aloneness, because its form is being in general. Quote the whole verse, for oneself; the second line calls this the place of aloneness. |
 
 ## Do not use in groups
 
@@ -985,13 +984,15 @@ above covers that, so it is not listed as a reason here. The reasons are the cau
 passage says: 1.15 now names the fifth error, 1.27 no longer calls its state beyond the fourth, 3.19 no
 longer says that all schools name the same thing, 4.69 no longer adds "through samadhi", and 5.50 and 5.51
 no longer add a teacher whom those verses do not name; 5.41 and 5.119 are likewise said as their verses say
-them.
+them. Cautions added at the stage 4 review are in the list below.
 
 | Passages | Why |
 |---|---|
 | 1.8 | Never quote to someone who is hungry or in want as if repeating these words would bring food, because that puts a chant in the place of help. Repeating words does not bring food; that promise is not true. Never guidance |
 | 1.15 | Never quote to someone who feels that nothing around them is real, or who is unwell in that way: it calls the belief that the world, different from its cause, is true the fifth error, and that can deepen the fear. Never guidance |
+| 1.19 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 1.20 | Never quote to someone who feels that nothing around them is real, or who is grieving a loss, because it can deepen the fear or make light of the grief. Never guidance |
+| 1.22 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 1.23 | Never quote to someone who is depressed, feels unreal or is thinking of ending their life: it praises thought worn away by dwelling on absence. Never guidance |
 | 1.27 | Never quote to someone who can no longer feel joy: its bliss is "the same as no bliss", said of the sage whose thinking has worn away, not of numbness. Never guidance |
 | 1.33 and 1.34 | Never quote to someone who is lonely or drawing away from others, because it can make cutting ties look like wisdom. Never guidance |
@@ -1005,7 +1006,7 @@ them.
 | 1.51 | Never quote to tell anyone that this vision is closed to them by birth or schooling: the line names those "who best know the Veda". Never guidance |
 | 1.53 | Never quote to someone who is unwell in mind or thinking of harming themselves, because it speaks of cutting off the mind. Never guidance |
 | 1.57 | Never quote to someone who has hurt another as a way out of answering for it, because it says that such a person is not a doer. Never guidance |
-| 2.4 | Never quote to someone who feels unreal or cut off from themselves, because it says: I am not. Never guidance |
+| 2.4 | Never quote to someone who feels unreal or cut off from themselves, because it says: I am not. Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 2.10 | Never quote to someone neglecting duties, treatment or people who depend on them: it is said of one whose delight is in the self. Never guidance |
 | 2.14 and 2.15 | Never quote to someone who can no longer feel joy: "no bliss" is said of a state beyond the fourth, not of numbness. Never guidance |
 | 2.16 | Never quote to someone who is dying, bereaved or thinking of ending their life: the self dissolving like salt in water is said of one liberated. Never guidance |
@@ -1032,10 +1033,11 @@ them.
 | 4.6 | Never quote to someone who is being sold mantras, rites or substances for special powers: the first sentence taken alone would recommend them. Never quote it to mock someone's rites. Never guidance |
 | 4.10 | Never quote to someone who feels that nothing around them is real, because it can deepen the fear. Never guidance |
 | 4.12 | Never quote to someone who feels numb or empty, or who is thinking of ending their life: it praises one whose thought is "dead", and means only thought that is no longer shaken. Never guidance |
-| 4.13 | Never quote to someone in misfortune or poverty as a reproach for being shaken by it, or to someone who is thinking of ending their life: "that one's mind has perished" is said of the liberated. Never guidance |
+| 4.13 | Never quote to someone in misfortune or poverty as a reproach for being shaken by it, or to someone who is thinking of ending their life: "that one's mind, (the wise) know, has perished" is said of the liberated. Never guidance |
 | 4.14 | Never quote to someone who is thinking of ending their life: "liberation from the body" is said of one already liberated. Never guidance |
-| 4.15 | Never quote to someone who is depressed or thinking of ending their life: "the perishing of thought (leads) to happiness" is about the stilling of the mind in one who lives. Never guidance |
+| 4.15 | Never quote to someone who is depressed or thinking of ending their life: "the perishing of thought to happiness" is about the stilling of the mind in one who lives. Never guidance |
 | 4.16 | Never quote to someone living with a mental illness or thinking of ending their life: it calls the state of being mind deluded and speaks of its perishing. Never guidance |
+| 4.17 | Never quote to someone who is dying, bereaved or thinking of ending their life: "freed from any further birth" is said of one liberated while living, never of death as release. Never guidance |
 | 4.18 | Never quote to someone dying, bereaved or thinking of ending their life: it speaks of liberation without the body. Never guidance |
 | 4.19 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of liberation without the body, and only for one already liberated while living. Never guidance |
 | 4.20 | Never quote to someone who is dying, bereaved or thinking of ending their life: it praises the state beyond the body. Never guidance |
@@ -1043,7 +1045,7 @@ them.
 | 4.22 | Never quote to someone who feels empty or without hope, or who is thinking of ending their life: the list of denials describes the state beyond the body. Never guidance |
 | 4.24 | Never quote to someone who is dying, bereaved or thinking of ending their life: it likens the state beyond the body to a sleep of bliss. Never guidance |
 | 4.25 | Never quote to someone fighting distressing thoughts, or to press them to master the mind by force: the text itself asks for method (4.44, 4.90). Never guidance |
-| 4.28 | Never quote to someone neglecting duties, treatment or people who depend on them: "has done what was to be done" is said of one who knows Brahman. Never guidance |
+| 4.28 | Never quote to someone neglecting duties, treatment or people who depend on them: "has done what was to be done" is said of one who knows Brahman. Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 4.31 | Never quote to someone who has harmed another, or to the person harmed: "one's deeds wear away" would sound like release from answering for it. Never guidance |
 | 4.32 | Never quote to someone bereaved, ill or suffering: "eats the fruit of karma" would sound as if they were to blame for it. Never guidance |
 | 4.34 | Never quote to someone bereaved: "one does not grieve" would sound as if their grief were a want of knowledge. Never guidance |
@@ -1055,6 +1057,7 @@ them.
 | 4.43 | Never quote as an instruction to stop awareness or the breath, or to someone who may harm themselves: it says that the full stopping of awareness is better. Never guidance |
 | 4.44 | Never quote as an instruction to hold the breath, least of all to someone with an illness of the lungs or heart, to someone pregnant, or to someone who may harm themselves. Never guidance |
 | 4.45 | Never quote as an instruction to hold the breath, or as a promise of health, to someone ill, pregnant or likely to harm themselves. Never guidance |
+| 4.48 | Never quote to someone thinking of ending their life, or living with dementia, brain injury or mental illness, or to their family: the state of no mind is reached in meditation and is never the loss of the mind. Never guidance |
 | 4.52 | Never quote to someone who longs for a child or has lost one: "a roasted seed, not to be born again" is said of latent impression only. Never guidance |
 | 4.53 | Never quote to someone who is dying, bereaved or thinking of ending their life: "at the end of the body they have the form of space" is said only of those already liberated while living. Never guidance |
 | 4.54 | Never quote to someone who may harm themselves, or to someone short of breath: the perishing of "the stirring of breath" is a teaching on the stilling of thought. Never guidance |
@@ -1067,6 +1070,8 @@ them.
 | 4.69 | Never quote to someone who is dying, bereaved or thinking of ending their life: the promise of no more pain is made of one who has gained a place where awareness dissolves and stays, free of imagining. Never guidance |
 | 4.73 | Never quote to someone ill, bereaved or suffering as a promise of quick relief. Never guidance |
 | 4.74 | Never quote to press someone to master distressing thoughts by force. Never guidance |
+| 4.81 | Never quote to someone thinking of ending their life, or living with dementia, brain injury or mental illness, or to their family: the perishing of the mind is a stillness reached by practice, never the loss of the mind. Never guidance |
+| 4.83 | Never quote to someone thinking of ending their life, or living with dementia, brain injury or mental illness, or to their family: the perishing of the mind is a stillness reached by practice, never the loss of the mind. Never guidance |
 | 4.85 | Never quote as an instruction to hold the breath, least of all to someone ill, pregnant or likely to harm themselves. Never guidance |
 | 4.86 | Never quote as leave to do whatever one likes: the choice is between two practices. Never quote it as an instruction to hold the breath. Never guidance |
 | 4.87 | Never quote as an instruction to hold the breath or cut down on food, least of all to someone ill, pregnant, with an eating disorder or likely to harm themselves; and never to demand obedience to a teacher. Never guidance |
@@ -1078,12 +1083,14 @@ them.
 | 5.3 | Never quote to anyone as advice about food, medicine or fasting, and least of all to someone who is ill or tempted to harm themselves: it is praise of the knower, and taken as fact it could kill. No one digests poisoned or rotten food as choice food; that claim is not true. Never guidance |
 | 5.4 | Never quote to someone as a reason to leave a family or drop those who depend on them: the next verse says that attachment here means an impure latent impression. Never guidance |
 | 5.7 | Never quote to someone in pain, ill or grieving, as if they ought not to feel it: it is a teacher's word to a pupil who is being taught non-attachment. Never guidance |
+| 5.8 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 5.10 | Never quote to someone in mental distress, or who feels unreal or worthless: it denies the mind and the separate being as a teaching on Brahman. Never guidance |
 | 5.13 | Never quote to someone who is losing their memory, to their family, or to someone living with painful memories. Never guidance |
 | 5.14 | Never quote to someone who is ill, or to their family, as if a mantra or scripture could cure cholera or any disease: the sickness here is an image for craving. Never guidance |
 | 5.17 | Never quote to someone recovering from an illness, or living with what is left of one, or in debt: "even a very small remainder does harm" would only frighten them. Never guidance |
 | 5.18 | Never quote to someone who is dying, in pain or bereaved as a promise that pain ends: it speaks only of one whose latent impressions are burned up. Never guidance |
 | 5.20 | Never quote to someone who has been harmed by another person, as a reason to excuse the harm or to stay near them: it speaks of what all things are, and it excuses no act. Never guidance |
+| 5.21 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 5.24 | Never quote to someone who is dying, bereaved or thinking of ending their life: it sets life and death level, and it speaks of the wise, who are past liking and blaming. Never guidance |
 | 5.28 | Never quote to someone with a heart, lung or anxiety illness as a breathing exercise: it only names a part of the breath. Never guidance |
 | 5.30 to 5.32 | Never quote to someone who is dying, bereaved or short of breath, or to anyone as an instruction to hold the breath: the setting of the breath here is the natural turn between one breath and the next. Never guidance |
@@ -1098,12 +1105,14 @@ them.
 | 5.50 | Never quote to someone who is seriously ill or dying, or to anyone as a practice of stopping the breath: it speaks of yogis who have come by method to the place without affliction, when the winds are fully at peace. Never guidance |
 | 5.51 | Never quote to anyone as a practice of holding the breath to try alone: it lists the stopping of the breath among the ways to be taken up. Never guidance |
 | 5.53 | Never quote to someone who is dying, bereaved or thinking of ending their life: "by their own perishing they bring about the best effect, named liberation" could be heard as praise of death. Never guidance |
+| 5.54 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 5.57 | Never quote to someone in grief as a reproach for remembering, or to someone who has harmed another as leave to forget it: the teacher speaks of himself. Never guidance |
 | 5.59 | Never quote to someone who has just met with loss or bad news, as if they ought not to be distressed: the teacher speaks of himself. Never guidance |
-| 5.60 | Never quote to someone who is ill as a promise of health or long life: अनामय can also mean "free of illness", and the teacher speaks of a mind at peace. Never guidance |
+| 5.60 | Never quote to someone who is ill as a promise of health or long life: "without affliction" is said by the teacher of a mind at peace. Never guidance |
 | 5.61 | Never quote to someone who has been left or neglected by their family, or as a reason to leave one's own: it speaks of a mind that no longer divides people into mine and not mine. Never guidance |
 | 5.62 | Never quote to someone who is old, seriously ill, dying or bereaved as a promise of escape from age and death: it speaks of the mind. Never guidance |
-| 5.68 | Never quote to someone who is ill as a promise of health: "without affliction" is said of Brahman. Never guidance |
+| 5.65 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
+| 5.68 | Never quote to someone who is ill as a promise of health: "without affliction" is said of Brahman. Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 5.69 | Never quote to someone who is ill, who neglects food, sleep or care, or who is thinking of harming themselves: giving up the body here is done by the intellect. Never guidance |
 | 5.70 | Never quote to someone who is in pain, grieving or has been wronged, as if their own likes and dislikes had caused it. Never guidance |
 | 5.72 | Never quote to someone who is ill as if it offered a cure: the medicine here is for the round of birth and death. Never guidance |
@@ -1123,7 +1132,7 @@ them.
 | 5.105 | Never quote to someone who is depressed or has lost interest in life: "nothing pleases you" could be heard as praise of their illness. Never guidance |
 | 5.106 | Never quote to someone who is depressed, has lost interest in life or neglects their body: it could be heard as advice to care for nothing. Never guidance |
 | 5.110 | Never quote to someone who feels that nothing around them is real, because it can deepen the fear. Never guidance |
-| 5.111 | Never quote to someone who fears losing their mind: "thought made to fall apart" is said of a yogi's stillness. Never guidance |
+| 5.111 | Never quote to someone who fears losing their mind: "thought has been made to fall apart" is said of a yogi's stillness. Never guidance |
 | 5.114 | Never quote to someone who is depressed or thinking of ending their life: "giving up everything" is said of a mind come to rest. Never guidance |
 | 5.115 | Never quote to, or about, a person who is mute, blind or deaf: it uses them as a likeness. Never guidance |
 | 5.116 | Never quote to someone made to feel shut out by birth, as if the teaching were for the twice-born only: the word is an address to one pupil. Never guidance |
@@ -1132,7 +1141,7 @@ them.
 | 5.119 | Never quote to a woman, or to anyone without a teacher, as a bar to reading or study: it is an old rule that names only a son or a pupil as one who may be taught the secret. Never guidance |
 | 5.120 | Never quote to anyone as a promise that reading a text is enough, and never to someone who is ill or dying: it praises study with a teacher's grace. Never guidance |
 
-The rest of the text (189 passages) carries no caution line. That is not a finding that every one of them is
+The rest of the text (179 passages) carries no caution line. That is not a finding that every one of them is
 fit for a group: Index A above is the group list, and a passage in no index stays out of groups until it is
 chosen for one.
 
@@ -1143,6 +1152,13 @@ at peace, for wanting itself; 4.11, knots cut and standing in the body, for free
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
 
 ## Corrections log
+
+- **2026-12-30, stage 4 review.** Introduction, rule 3 and index lines corrected as the review directed;
+  caution lines added for 1.19, 1.22, 4.17, 4.48, 4.81, 4.83, 5.8, 5.21, 5.54 and 5.65, completed for 2.4,
+  4.28 and 5.68, corrected for 4.13, 4.15, 5.60 and 5.111, and labels corrected for 5.101, 5.116 and 5.119,
+  in the verse files, the do-not-use list and `docs/caution-labels.tsv`; a blank line now stands after every
+  caution line. 159 passages carry a caution line. No Sanskrit, English line or status was changed; the
+  Sanskrit lines in Index A and B are copied from the verse files.
 
 - **2026-12-29, stage 4.** Added: How to use a line, Index A (6 passages), Index B (5), the do-not-use list,
   MAP candidates in this README with no MAP row added, and a caution line in the block of 149 passages, with

@@ -25,8 +25,7 @@ Guide with a `Guide: yes` line.
 > says that each branch of the four Vedas has its Upanishad (1.1.11 to 1.1.14). Liberation is then said to be of
 > four kinds, sharing Rama's world, sharing his form, nearness to him and union with him, coming about through
 > meditating on him (1.1.17 to 1.1.25); the liberation of aloneness, by contrast, is reached by reading the
-> Mandukya, or the ten, or the thirty-two, or the hundred and eight Upanishads, as knowledge firms (1.1.26 to
-> 1.1.29). Rama names the hundred and eight in order (1.1.30 to 1.1.39), says how they are received and to whom
+> Mandukya, or the ten, or the thirty-two, until knowledge is firm (1.1.26 to 1.1.28); the hundred and eight are for one who wishes for liberation without the body (1.1.29). Rama names the hundred and eight in order (1.1.30 to 1.1.39), says how they are received and to whom
 > they may and may not be given (1.1.40 to 1.1.52), and gives the peace chant for each Veda's group (1.2.1 to
 > 1.2.5). The first adhyaya (chapter) ends by saying that the liberation of aloneness comes by knowledge alone (1.2.7).
 >
@@ -36,7 +35,7 @@ Guide with a `Guide: yes` line.
 > forms of the perishing of thought, with form and without form (2.2.32 and 2.2.35), ways of conquering the
 > mind, with a warning against mere force (2.2.38 to 2.2.50), breath and samadhi (deep stillness of thought) (2.2.51 to 2.2.56), and latent
 > impression itself, pure and impure (2.2.57 to 2.2.71). The text closes with Rama's formless nature, words to
-> dwell on as one's own self, and liberation without the body (2.2.72 to 2.2.77). It promises liberation to one who dies in Kashi (1.1.19, 1.1.20), gives its teaching to the twice-born and withholds it from others it names (1.1.42, 1.1.47, 1.1.48), and calls the body utterly impure (2.2.67); no body is utterly impure, and that claim is not true.
+> dwell on as one's own self, and liberation without the body (2.2.72 to 2.2.77). It promises liberation to one who dies in Kashi (the city of Varanasi) (1.1.19 to 1.1.21), and we do not promise that; gives its teaching to the twice-born (men of the three upper classes, by the old rule) and withholds it from others it names (1.1.42, 1.1.47, 1.1.48), and calls the body utterly impure (2.2.67); no body is utterly impure, and that claim is not true. It says that hearing the hundred and eight once cuts away the whole flood of evil (1.1.44); hearing a text does not undo a wrong, and that promise is not true.
 
 ## Numbering
 
@@ -462,9 +461,9 @@ Places marked as uncertain:
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| The four Vedas and their many branches, each with its Upanishad | **1.1.11** | ऋग्वेदादिविभागेन वेदाश्चत्वार ईरिताः | (Rama said:) By the division into the Rigveda and the rest, the Vedas are declared to be four. Their branches are many indeed, and so are the Upanishads in them. Quote the whole verse; it is Rama's answer to Maruti's question in 1.1.10, and the counts of the branches follow in 1.1.12 and 1.1.13. |
-| Three practices that bear fruit only together, again and again | **2.2.11** | त्रयमेते समं यावन्नाभ्यस्ताश्च पुनः पुनः | As long as these three are not practiced together, again and again, the place is not reached, even in hundreds of years. Quote the whole verse; "these three" are the wearing away of latent impressions, understanding and the perishing of the mind, named in 2.2.10. Never quote it to someone ill or worn out as a reproach for resting. |
-| Effort that discerns, and leaving the wish for enjoyment far behind | **2.2.15** | तस्मात् सोम्य प्रयत्नेन पौरुषेण विवेकिना | Therefore, my dear, with human effort that discerns, leave the wish for enjoyment far behind and take refuge in these three alone. Quote the first line only; the second tells Maruti to take refuge in the three practices of 2.2.10, and "my dear" is Rama's word to him. |
+| The four Vedas and their many branches, each with its Upanishad | **1.1.11** | ऋग्वेदादिविभागेन वेदाश्चत्वार ईरिताः । तेषां शाखा ह्यनेकाः स्युस्तासूपनिषदस्तथा | (Rama said:) By the division into the Rigveda and the rest, the Vedas are declared to be four. Their branches are many indeed, and so are the Upanishads in them. Quote the whole verse; it is Rama's answer to Maruti's question in 1.1.10, and the counts of the branches follow in 1.1.12 and 1.1.13. |
+| Three practices that bear fruit only together, again and again | **2.2.11** | त्रयमेते समं यावन्नाभ्यस्ताश्च पुनः पुनः । तावन्न पदसंप्राप्तिर्भवत्यपि समाशतैः | As long as these three are not practiced together, again and again, the place is not reached, even in hundreds of years. Quote the whole verse; "these three" are the wearing away of latent impressions, understanding and the perishing of the mind, named in 2.2.10. Never quote it to someone ill or worn out as a reproach for resting. |
+| Effort that discerns, and leaving the wish for enjoyment far behind | **2.2.15** | तस्मात् सोम्य प्रयत्नेन पौरुषेण विवेकिना । भोगेच्छां दूरतस्त्यक्त्वा त्रयमेव समाश्रय | Therefore, my dear, with human effort that discerns, leave the wish for enjoyment far behind and take refuge in these three alone. Quote the whole verse; the second line tells Maruti to take refuge in the three practices of 2.2.10, and "my dear" is Rama's word to him. |
 | When latent impression dissolves, thought comes to stillness, like a lamp | **2.2.17** | वासनाविलये चेतः शममायाति दीपवत् | Through full and true seeing, latent impression dissolves. When latent impression is dissolved, thought comes to stillness, like a lamp. Quote the second line only; the first says that latent impression dissolves through full and true seeing. |
 | A cycle that feeds itself: latent impression and the stirring of breath | **2.2.26** | वासनाऽऽवेशतः प्राणस्पन्दस्तेन च वासना | From the entering in of latent impression comes the stirring of breath, and by that, latent impression is made. By this (goes on) the course of seed and sprout, for the seed of thought. Quote the first line only; the second calls it the course of seed and sprout for the seed of thought. Never quote it as a breathing instruction. |
 | Meditation on what is left over: consciousness alone, consciousness and bliss | **2.2.50** | परिशिष्टं च चिन्मात्रं चिदानन्दं विचिन्तय | the means to it, meditation, is now taught as it should be. Having dissolved every change, in the reverse order of its arising, think on what is left over: consciousness alone, consciousness and bliss. Quote the last line only; the verse first teaches meditation as the means, after every change has been dissolved in the reverse order of its arising. |
@@ -473,8 +472,8 @@ Places marked as uncertain:
 
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
-| When my understanding is not yet firm, and more study is the answer | **1.1.28** | तथाऽपि दृढता नो चेद्विज्ञानस्याञ्जनासुत | If even so (your) understanding is not firm, son of Anjana, study thoroughly the Upanishads called the thirty-two, and put an end (to that). Quote the first line only, for oneself; the second tells Maruti, son of Anjana, to study the thirty-two Upanishads thoroughly. |
-| Doing one practice at a time and wondering why nothing changes | **2.2.12** | एकैकशो निषेव्यन्ते यद्येते चिरमप्यलम् | If these are followed one by one, even fully and for long, they do not give success, like mantras that are mixed up. Quote the first line only, for oneself; "these" are the three practices of 2.2.10, and the verse compares them to mantras that are mixed up. |
+| When my understanding is not yet firm, and more study is the answer | **1.1.28** | तथाऽपि दृढता नो चेद्विज्ञानस्याञ्जनासुत । द्वात्रिंशाख्योपनिषदं समभ्यस्य निवर्तय | If even so (your) understanding is not firm, son of Anjana, study thoroughly the Upanishads called the thirty-two, and put an end (to that). Quote the whole verse, for oneself; the second line tells Maruti, son of Anjana, to study the thirty-two Upanishads thoroughly. |
+| Doing one practice at a time and wondering why nothing changes | **2.2.12** | एकैकशो निषेव्यन्ते यद्येते चिरमप्यलम् । तन्न सिद्धिं प्रयच्छन्ति मन्त्राः संकीर्णता इव | If these are followed one by one, even fully and for long, they do not give success, like mantras that are mixed up. Quote the whole verse, for oneself; "these" are the three practices of 2.2.10, and the verse compares them to mantras that are mixed up. |
 | Nothing to gain from works, and nothing to gain from being without them | **2.2.20** | नैष्कर्म्येण न तस्यार्थस्तस्यार्थोऽस्ति न कर्मभिः | One whose mind is without latent impressions has nothing to gain from being without works, and nothing to gain from works, nor from concentration and murmured prayer. Quote the first line only, for oneself; it is said of one whose mind is without latent impressions, and it is never a reason to drop a duty to others. |
 | Taking a thing to be simply real, and being deluded by it | **2.2.59** | संपश्यति यदैवैतत् सद्वस्त्विति विमुह्यति | For a person of such a form, made helpless by latent impression, is deluded as soon as they look on this, (thinking): It is a real thing. Quote the second line only, for oneself; the first speaks of a person made helpless by latent impression. |
 | Giving up even the seeking of liberation | **2.2.68** | वासनास्त्वं परित्यज्य मोक्षार्थित्वमपि त्यज | One bound by latent impressions is bound indeed; liberation is the wearing away of latent impressions. Give up latent impressions, and give up even the seeking of liberation. Quote the second line only, for oneself; the first says that one bound by latent impressions is bound, and liberation is their wearing away. |
@@ -496,7 +495,7 @@ passage says: 2.2.31 and 2.2.70 no longer speak of acting with friendliness, whi
 | 1.1.18 | Never quote as leave to do harm, or to someone who has been hurt by another person's bad conduct: it speaks of the reach of worship and excuses no act. Never guidance |
 | 1.1.19 | Never quote to someone who is dying, seriously ill, bereaved or thinking of ending their life, or to a family deciding where a sick person should be taken: it is a promise about dying in one place. Never guidance |
 | 1.1.20 | Never quote to someone who is dying, seriously ill, bereaved or thinking of ending their life: it promises liberation to those who die in Kashi. Never guidance |
-| 1.1.21 | Never quote to someone who is dying or bereaved, and never of someone who died elsewhere: it is a promise about death in Kashi. Never guidance |
+| 1.1.21 | Never quote to someone who is dying or bereaved, and never of someone who died elsewhere: it is a promise about death in Kashi. Dying in one place does not undo a wrong; we do not promise that. Never guidance |
 | 1.1.22 | Never quote to tell someone that their birth or caste shuts them out of liberation: it names the twice-born in the terms of its time. Never guidance |
 | 1.1.23 | Never quote to tell someone that their birth or caste shuts them out of liberation: it continues 1.1.22, which names the twice-born in the terms of its time. Never guidance |
 | 1.1.24 | Never quote to tell someone that their birth or caste shuts them out of union with God: it names the twice-born in the terms of its time. Never guidance |
@@ -509,15 +508,17 @@ passage says: 2.2.31 and 2.2.70 no longer speak of acting with friendliness, whi
 | 1.1.47 | Never quote to shame a doubter or someone of another faith, or to keep a person from study: it is an old rule about who may be taught. Never guidance |
 | 1.1.48 | Never quote against another faith or school, or to press someone into obeying a teacher who harms them. Never guidance |
 | 1.1.49 | Never quote about anyone's birth, family or ability to learn: it is an old rule about who may be taught. Never guidance |
+| 1.1.50 | Never quote to someone who is dying, bereaved or gravely ill as a promise that reading or hearing a text is enough; we do not promise that. Never guidance |
 | 1.1.51 | Never quote to say that learning belongs to Brahmins, or to keep anyone from it: it is an old verse about guarding a teaching. Never guidance |
 | 1.1.52 | Never quote to shame anyone about marriage or their sexual life, or to keep a person from study: it is an old rule about who may be taught. Never guidance |
 | 1.2.6 | Never quote to someone who is dying, bereaved or thinking of ending their life: the breaking up of the three bodies is the end of begun karma for one who knows, never a death to be sought. Never quote it to say that a teacher must come of a certain birth or family: it names the teacher in the terms of its time. Never guidance |
 | 1.2.7 | Never quote to belittle another person's work, worship or practice. Never guidance |
-| 2.1.1 | Never quote to someone who longs for a child, has lost one, or is being pressed to have a son: the rite is named only as a comparison and promises nothing. Never quote to someone who is ill or poor as if effort alone decided it. Never guidance |
+| 2.1.1 | Never quote to someone who longs for a child, has lost one, or is being pressed to have a son: the rite is named only as a comparison and promises nothing. Never quote to someone who is ill or poor as if effort alone decided it. No rite gives a son; that claim is not true. Never guidance |
 | 2.2.1 | Never quote against someone of another faith or of none, or to say that a misfortune came from ignoring scripture. Never guidance |
 | 2.2.3 to 2.2.9 | Never quote to someone with intrusive thoughts, obsessive fears or mental illness: a bad latent impression is never a verdict on a person. Never guidance |
 | 2.2.10 | Never quote to someone thinking of ending their life, or living with dementia, brain injury or mental illness, or to their family: the perishing of the mind is a stillness reached by practice, never the loss of the mind. Never guidance |
 | 2.2.14 | Never quote as an explanation of someone's suffering, illness or birth. Never guidance |
+| 2.2.18 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 2.2.19 | Never quote to excuse someone from a duty to others or from making good a harm done. Never guidance |
 | 2.2.21 | Never quote to silence someone who speaks of a harm done to them: the silence is that of latent impressions. Never guidance |
 | 2.2.25 | Never quote to someone who is ill, old, dying or bereaved as a reason for their state: it speaks of how thought keeps the round of births going. Never guidance |
@@ -553,7 +554,7 @@ passage says: 2.2.31 and 2.2.70 no longer speak of acting with friendliness, whi
 | 2.2.75 | Never quote to someone in mania or with delusions of being unable to die, or to someone taking risks with their life: it is said of the self and never of the body. Never guidance |
 | 2.2.76 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the body as entry into liberation, and only for one already liberated while living. Never guidance |
 
-The rest of the text (65 passages) carries no caution line. That is not a finding that every one of them is
+The rest of the text (63 passages) carries no caution line. That is not a finding that every one of them is
 fit for a group: Index A above is the group list, and a passage in no index stays out of groups until it is
 chosen for one.
 
@@ -566,10 +567,16 @@ for what is left when every change is dissolved.
 
 ## Corrections log
 
+- **2026-12-30, stage 4 review.** Introduction and index lines corrected as the review directed; caution lines
+  added for 1.1.50 and 2.2.18, completed for 1.1.21 and 2.1.1, and labels corrected for 1.1.49, 1.2.6 and
+  2.2.1, in the verse file, the do-not-use list and `docs/caution-labels.tsv`; a blank line now stands after
+  every caution line. 74 passages carry a caution line. No Sanskrit, English line or status was changed; the
+  Sanskrit lines in Index A and B are copied from the verse file.
+
 - **2026-12-29, stage 4.** Added: How to use a line, Index A (6 passages), Index B (5), the do-not-use list,
   MAP candidates in this README with no MAP row added, and a caution line in the block of 72 passages, with
   their rows in `docs/caution-labels.tsv`. No caution lead was dropped; the leads for 2.2.31 and 2.2.70 were reworded to their verses, and
-  1.1.23's line was narrowed (see the do-not-use list). The draft introduction was
+  1.1.23's line was narrowed (see the do-not-use list). Cautions added at the stage 4 review (1.1.50 and 2.2.18) are in the list below. The draft introduction was
   reviewed sentence by sentence against the passages it names and rewritten where a sentence was unsupported,
   overstated or unclear; it still waits for approval. No Sanskrit, English line or status was changed.
 - **2026-12-24, ingest.** Two readers transcribed the 137 passages from the page images of the 1921 Adyar print, each
