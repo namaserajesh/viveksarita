@@ -25,23 +25,27 @@ Guide with a `Guide: yes` line.
 ## Introduction (DRAFT, not yet approved)
 
 > The Panchabrahma Upanishad is a short text about five names of the god Shiva, which it calls the five Brahmans (26).
-> Brahman is the Upanishads' word for the highest reality. It opens with questions to Paippalada: what was there in
-> the beginning, and what was born? He answers with the names Sadyojata, Aghora, Vamadeva, Tatpurusha and Ishana (1).
-> Then Mahesha, the great Lord, who is Shiva, speaks (4). Each name is matched with other things, among them an
-> element: Sadyojata with earth, Aghora with water, Vamadeva with fire, Tatpurusha with air and Ishana with space (5
-> to 20). The text also says that these names give the fruit of every wish, good fortune and lordship, and it calls
+> Brahman is the Upanishads' word for the highest reality. It opens with questions: what was there in the beginning,
+> and what was born? The answers are the names Sadyojata, Aghora, Vamadeva, Tatpurusha and Ishana (1). The commentary
+> takes Shakala as the one who asks and Paippalada as the one who answers; the words can also be read with Paippalada
+> asking. Then Mahesha, the great Lord, who is Shiva, speaks (4). Each name is matched with other things, among them
+> an element: Sadyojata with earth, Aghora with water, Vamadeva with fire, Tatpurusha with air and Ishana with space
+> (5 to 20). The text also says that these names give the fruit of every wish, good fortune and lordship, and it calls
 > one of them a medicine for all ailments (6, 9, 13, 17). That is praise and it is not true as a promise: a name heals
 > no illness and brings no wealth.
 >
 > Beyond the five is one who shines by his own light and through no other cause (22, 23), and all the gods, the text
-> says, are deluded and do not know him (24). Whatever is seen and heard has the five as its self (26). The one who
-> knows is to think "I am that", and such a person is called deathless and liberated (28, 29). The mantra (sacred
-> words) of five syllables, which begins with na and ends with ya, is to be murmured (30). The last part gives
-> reasons. From one lump of clay all that is made of clay is understood, since the thing made is not different from
-> what it is made of (35); in the same way the cause of everything is one, and difference is only a false appearance
-> (37 to 39). That teaching is about the one cause, and it does not make the differences between people's lives, or a
-> wrong done to someone, unreal. The text ends in the heart: the small space within it is Shiva (40), who stands there
-> as the witness of all, without distinction (41).
+> says, are deluded and do not know him (24). Whatever is seen and heard has the five as its self (26). One who has
+> dissolved in the self all that has the five as its self is to know "I am that"; the text says that such a person
+> becomes Brahman, deathless, and is liberated, with no doubt (28, 29). We do not promise that, and knowing this
+> spares nobody from dying. The mantra (sacred words) of five syllables, which begins with na and ends with ya, is to
+> be murmured, after one has known Shambhu, a name of Shiva, whose own nature is the highest Brahman (30). The last
+> part gives reasons. From one lump of clay all that is made of clay is understood, since the thing made is not
+> different from what it is made of (35); in the same way the cause of everything is one, and difference is only a
+> false appearance (37 to 39). That teaching is about the one cause, and it does not make the differences between
+> people's lives, or a wrong done to someone, unreal. The text ends in the heart: the small space within it is Shiva,
+> being, consciousness and bliss (40), who stands there as the witness of all, without distinction, and whom the text
+> calls the one who frees from the round of birth and death (41). We do not promise that freedom.
 
 ## Numbering
 
@@ -331,7 +335,8 @@ sentence runs on. Added on reading every passage: 24 (the gods called deluded), 
 ## Not yet done
 
 - **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **A fresh review of stage 4:** a second reader (Muse, 2026-12-30) checked the introduction, and the corrections are in. No
+  second reader has yet checked the indexes and the caution lines.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

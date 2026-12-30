@@ -26,19 +26,28 @@ Guide with a `Guide: yes` line.
 > The Rudrakshajabala Upanishad is about the rudraksha, the rough brown seed that worshipers of Shiva wear as beads.
 > The word means "the eye of Rudra", and Rudra is a name of Shiva. Bhusunda asks Kalagnirudra, whose name means Rudra
 > as the fire of time, how the beads arose and what comes from wearing them (1). The answer is a story: he closed his
-> eyes for the slaying of the demons of the three cities, drops of water fell from them, and trees grew where the
-> teardrops fell (2, 4, 5). Then the text sorts the beads. It gives their sizes (8, 9), says which are good and which
-> to avoid (13 to 17), and tells how many to wear and where (17 to 22) and with which mantras, sacred words (23 to
-> 25). It names a deity for each bead of one to fourteen faces, the lines that run down the seed (27 to 42).
+> eyes for the slaying of the demons of the three cities, drops of water fell from them and became the rudrakshas (2);
+> his eye was held open for thousands of divine years, and the teardrops became great rudraksha trees (4, 5). Then the
+> text sorts the beads. It gives their sizes (8, 9), says which are good and which to avoid (13 to 17), and tells how
+> many to wear and where, "asleep or drinking, at all times", with three hundred called the lowest number and a
+> thousand the highest (17 to 22) and with which mantras, sacred words (23 to 25). It goes through the beads of one to
+> fourteen faces, the lines that run down the seed, and says for each what it is or which deity goes with it (27 to
+> 42).
 >
-> The text makes large promises for the beads. Wearing one brings merit counted in crores, tens of millions (6 to 8).
-> A bead drives away the sin of killing a man (31), gives prosperity and health (32, 34), intelligence and knowledge
-> (33, 35), and takes away every disease (42). None of this is true as a promise: a seed cures nothing, undoes no
-> killing and brings no money, and a costly bead does no more than a cheap one. There is a second hard part. The text
-> says that the trees were born in four classes by Shiva's command, sorts the beads by color into the same four, and
-> gives each class of people its own (10 to 12). We do not share that ranking. At the end the sages ask once more, the
-> name is explained again (46, 47), and great fruits are promised for wearing the beads (48) and for studying the text
-> (49).
+> The text makes large promises for the beads. Merely saying the name is said to give the fruit of giving ten cows
+> (2), and wearing one brings merit counted in crores, tens of millions (6 to 8). The five-faced bead is said to drive
+> away even the killing of a man (31), the six-faced and the seven-faced to give great prosperity and health (32, 34)
+> and intelligence, knowledge and purity (33, 35), and the fourteen-faced to take away every disease (42). None of
+> this is true as a promise: a seed cures nothing, undoes no killing and brings no money, and a costly bead or a
+> thousand beads do no more than one cheap bead. There is a second hard part. The text says that the trees were born
+> in four classes by Shiva's command, sorts the beads by color into the same four, white for Brahmins, red for
+> Kshatriyas, yellow for Vaishyas and black for Shudras, and tells each to wear its own (10 to 12). We do not share
+> that ranking. At the end Sanatkumara and others ask once more, the name is explained again (46, 47), and wearing the
+> beads is said to give the fruit of giving thousands of cows, up to a crore (48). A Brahmin who studies the text is
+> promised that he is purified of killing a Brahmin, drinking liquor, stealing gold, "going to the teacher's wife" and
+> talking with "the fallen", gains union with Shiva and does not return (49). That is not true: no reading undoes a
+> killing or a theft. We do not promise anything after death, and we do not share the limit by birth or the shunning
+> of those it calls fallen.
 
 ## Numbering
 
@@ -351,7 +360,8 @@ Added on reading every passage: 2 (merit for saying the name), 22 (more beads, m
 ## Not yet done
 
 - **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **A fresh review of stage 4:** a second reader (Muse, 2026-12-30) checked the introduction, and the corrections are in. No
+  second reader has yet checked the indexes and the caution lines.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

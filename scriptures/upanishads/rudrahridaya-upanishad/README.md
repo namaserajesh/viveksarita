@@ -25,19 +25,25 @@ Guide with a `Guide: yes` line.
 > that it finds in Shiva and in every living being. Shuka bows to his father Vyasa and asks which god is in all the
 > gods (1). Vyasa answers that Rudra has the nature of all the gods, and all the gods have the nature of Shiva (3).
 > Those who bow to Govinda, a name of Vishnu, bow to Shankara, a name of Shiva (5). The other side of this is hard:
-> those who do not know Rudra, it says, do not know Vishnu either (6). Then Rudra and the goddess Uma, his wife, are
-> greeted as pairs: man and woman, sun and shadow, day and night, scent and flower (17 to 23). Some of these pairs
-> give the woman the lesser part, as people of that time saw it. The text says that calling Rudra's name frees one
-> from all sins (16), and even that a killer of a Brahmin is freed by this mantra in the middle of water (25). That is
-> not true: no word undoes a killing, and nobody should go into deep water for it.
+> those who hate Virupaksha, a name of Shiva, it says, hate Janardana, a name of Vishnu, and those who do not know
+> Rudra do not know Vishnu either (6). Then Rudra and the goddess Uma, his wife, are greeted as pairs, among them man
+> and woman, sun and shadow, day and night, sacrifice and altar, tree and vine, scent and flower, and the linga, a
+> sign of Shiva, and its base (17 to 23). In several of these pairs Uma is given the lesser place, as shadow to the
+> sun and night to the day, in the terms of that time. The text says that whoever says "Revered Rudra, Rudra, Rudra"
+> is freed from all sins (16), and even that a killer of a Brahmin is freed by this mantra (sacred words) in the
+> middle of water (25). That is not true: no word undoes a killing, and nobody should go into deep water for it.
 >
 > From 26 the text turns to knowledge. The highest Brahman, the highest reality, is the ground of all and out of the
-> range of speech and mind (26). Two kinds of knowledge are named, a lower one, the Vedas and the studies that go with
-> them, and a higher one by which the self is reached (28 to 30). The round of birth and death, it says, ends only
-> through knowledge and never through action (35). Three old pictures explain this. The syllable is the bow, the self
-> the arrow and Brahman the target (38). Two birds stand together in one body, and only one of them eats the fruit of
-> its deeds (41). The space in a pot and the space in a hut are one space (43). So consciousness is always one (45),
-> and the one who knows it does not grieve (46). The hard part is that last step: people who know a great deal still
+> range of speech and mind (26). Two kinds of knowledge are named, a lower one, the Vedas (the oldest sacred
+> collections) and the studies that go with them, and a higher one by which the self is reached (28 to 30). The round
+> of birth and death, it says, ends only through knowledge and never through action, and one should go in due form to
+> a teacher learned in the Veda and grounded in Brahman (35). That puts no teacher beyond question. Three old pictures
+> explain this. The syllable that carries across is the bow, the self the arrow and Brahman the target; one who does
+> not waver hits it and becomes one with it, like the arrow in its target (38). Two birds stand together in one body,
+> and only one of them eats the fruit of its deeds (41). The space in a pot and the space in a hut are supposed by a
+> division of space, and in the same way, it says, the living being and Shiva are supposed (43). So, the text says,
+> consciousness is always one (45), and one who fully knows that oneness does not grieve, is not deluded, and goes to
+> Shiva alone, nondual, the highest bliss (46). The hard part is that last step: people who know a great deal still
 > grieve, and grief is no sign of a failed faith or a poor understanding.
 
 ## Numbering
@@ -339,7 +345,8 @@ Added on reading every passage: 6 (a reproach to worshipers of Vishnu), 8 (all t
 ## Not yet done
 
 - **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **A fresh review of stage 4:** a second reader (Muse, 2026-12-30) checked the introduction, and the corrections are in. No
+  second reader has yet checked the indexes and the caution lines.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

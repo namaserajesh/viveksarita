@@ -29,22 +29,41 @@ Guide with a `Guide: yes` line.
 ## Introduction (DRAFT, not yet approved)
 
 > The Bhasmajabala Upanishad is a prose text about ash, the worship of Shiva and the city of Kashi, which is Varanasi.
-> Bhusunda Jabala bows to Mahadeva, who is Shiva, and asks for the rule of the tripundra, the three lines of ash
-> (1.1). Part 1 tells how the ash is made from cow dung, blessed, and put on the body with a mantra (sacred words) for
-> each place (1.3 to 1.6). Brahmins, it says, must wear it three times a day and may not eat or pray without it, and
-> one who leaves it off falls into fault and has to stand in water and fast (1.7 to 1.9). This is a duty set for one
-> caste, and we put it on nobody. The text says that ash purifies one of theft and of killing a mother or father
-> (1.11). That is not true: no rite undoes a killing.
+> Bhusunda Jabala bows to Mahadeva, who is Shiva, described as beyond Brahma, Vishnu and Rudra, and asks for the rule
+> of the tripundra, the three lines of ash, "from which, with no need of anything else, liberation is attained" (1.1).
+> Part 1 tells how the ash is made from cow dung, blessed, and put on the body with a mantra (sacred words) for each
+> place; at the end the ash is washed off and the water is drunk (1.3 to 1.6). Ash in water is no medicine, and nobody
+> should drink it. Brahmins, it says, must wear it at the three times of day, and without it may not take water or
+> food, murmur the Gayatri, a verse of the Veda, or offer into the fire; it calls this duty the destroyer of all sin
+> and the cause of liberation. One who leaves it off through carelessness falls into fault and has to stand in the
+> middle of water, murmur the Gayatri a hundred and eight times and fast, and ascetics who leave it off are
+> threatened: Indra throws them down to the wild dogs (1.7 to 1.9). This is a duty set for one caste, and we put it on
+> nobody. Nobody should stand in deep water or go without food over a missed rite. The text says that one who uses
+> this is purified of drinking liquor, stealing gold, and killing a Brahmin, a cow, a horse, a teacher, a mother or a
+> father, and gains the full span of life, more wealth and lordship of cattle (1.11). That is not true: no rite undoes
+> a killing or a theft, or brings a long life, wealth or cattle.
 >
-> In part 2 Shiva speaks of himself. He describes the daily worship (2.2 to 2.4) and says that he is Soma, the self
-> within all, the one in whom all is founded (2.5 to 2.11). Then he turns to Kashi. Those who die there enter into him
-> (2.15). He sets them on his lap and teaches them the mantra that carries across, and he says that this is not for
-> others (2.28). It is a comfort to those who hold this faith, and a hard word for a family whose dead died elsewhere;
-> nobody's death is worth less for its place. The linga of Vishveshvara, a sign of Shiva, is to be bathed and
-> worshiped before one eats (2.18 to 2.21), and the bathing is said to clear away killing and adultery (2.22) and,
-> with large amounts of grain, to win one world after another (2.25). Last come torments after death for those who
-> break the rules of the city (2.30). These are threats of their time and we do not repeat them as true. Two things
-> stay: that one must never stray from truth (2.16), and that leaves, fruit or water are enough for worship (2.21).
+> In part 2 Shiva speaks of himself. He describes the daily worship (2.2 to 2.4) and says that he is Soma, the
+> begetter of the earth, the sun, Indra and Vishnu too, the self within all, the one in whom all is founded, and that
+> one who knows him alone goes to deathlessness and crosses sorrow (2.5 to 2.11). We do not promise that: knowing this
+> spares nobody from dying or from grief. Then he turns to Kashi. Those who settle in Kashi and die there, it says,
+> enter into him alone and do not get such a body again (2.15). He brings the Shaivas, the worshipers of Shiva, who
+> have died in Kashi, adorned with ash and rudraksha beads, sets them on his lap and teaches them the mantra that
+> carries across, so that there is no birth and death for them; they enter into him and do not return, and he says
+> that this is not for others (2.28). It is a comfort to those who hold this faith, and a hard word for a family whose
+> dead died elsewhere. We do not promise it: nobody's death is worth less for its place, and no place makes a death
+> better. The linga of Vishveshvara, a sign of Shiva, is to be bathed and worshiped before one eats or drinks.
+> Drinking the bathing liquid is said to free one of great sins and of sorrow, and one who eats before worship is
+> called an eater of seed, one who drinks a drinker of pus, and is threatened with torment after death (2.18 to 2.21).
+> Bathing the linga with milk, curds, ghee, honey and white sugar is said to purify one of killing a Brahmin, drinking
+> liquor, stealing gold, "going to a teacher's wife" and killing any living being (2.22), and bathing it with hundreds
+> of measures of grain to win one world after another, up to Shiva's own (2.25). That is not true: no offering undoes
+> a killing or ends sorrow. We do not promise any world after death, for grain or for anything else. Last come
+> torments after death for those who void excrement in Kashi, who delight in taking gifts, or who have given up ash,
+> rudraksha, the Monday vow or the worship: they undergo "the torment of Bhairava" and then, purified, come to him
+> too, and one who fouls the Inner House is thrown by Bhairava into pits of blazing fire (2.30). These are threats of
+> their time and we do not repeat them as true. Two things stay, each from the middle of a rule that we do not pass
+> on: that one must never stray from truth (2.16), and that leaves, fruit or water are enough for worship (2.21).
 
 ## Numbering
 
@@ -436,7 +455,8 @@ Shaiva and calls no other mantra higher; rule 3 covers it.
 ## Not yet done
 
 - **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **A fresh review of stage 4:** a second reader (Muse, 2026-12-30) checked the introduction, and the corrections are in. No
+  second reader has yet checked the indexes and the caution lines.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

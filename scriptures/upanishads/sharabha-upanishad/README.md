@@ -25,21 +25,31 @@ Guide with a `Guide: yes` line.
 
 > The Sharabha Upanishad praises Shiva as the highest of the gods. Paippalada asks Brahma, the creator, which of
 > Brahma, Vishnu and Rudra is the greater one, who should be meditated on (1). Rudra is another name of Shiva. Brahma
-> answers that the highest Lord made him, gave him the Vedas and is the father of the gods (3 to 5). Then come stories
-> of Shiva's strength. In the form named Sharabha he killed Nrisimha, the man-lion form of Vishnu (6). He tore Vishnu
-> with his claws "out of compassion" (8), drank the burning poison halahala (11), received Vishnu's eye in worship and
-> gave him the discus (12), bound Vishnu with serpents (13), and turned to ash the forms of Vishnu from the fish to
-> the dwarf (15). These are the text's own claims of rank, told from the side of Shiva's worshipers. To a worshiper of
-> Vishnu they are painful, and we do not repeat them as true or as fair.
+> answers that the highest Lord can be reached only by one who has done many deeds of merit, that Brahma himself,
+> Hari, who is Vishnu, and the gods led by Indra were born from his body, and that the gods do not know him, out of
+> delusion (3). He made Brahma, gave him the Vedas (the oldest sacred collections), is the father of the gods and the
+> begetter of Vishnu too, and at the time of the end drew in all the worlds (4, 5). Then come stories of Shiva's
+> strength. In the terrible guise named Sharabha he killed Nrisimha, the man-lion form of Vishnu, whom the passage
+> calls "the slayer of the world" (6). He tore Vishnu with sharp claws "out of compassion" (8), killed Kala, who is
+> Death, with his left foot, drank the burning poison halahala and killed Apasmriti with his right foot (11), was
+> worshiped on the left foot with Vishnu's eye and gave him the discus (12), conquered the gods at Daksha's sacrifice
+> and bound Vishnu with serpents (13), and turned to ash the forms of Vishnu from the fish to the dwarf, "distressed
+> and tormented", and also Manmatha and Yama (15). Harm is not compassion, and no worship asks for an injury. These
+> are the text's own claims of rank, told from the side of Shiva's worshipers. To a worshiper of Vishnu they are
+> painful, and we do not repeat them as true or as fair.
 >
 > The gods then ask for forgiveness (16), and Shiva grants their prayer and protects all creatures (18). The rest is
-> calmer in part: one who knows the bliss of Brahman, the highest reality, fears nothing (20), the self is smaller
-> than the small and greater than the great (21), and Vishnu too is praised, as the self of beings (27), and asked to
-> be gracious (28). But the text goes back to ranking: none is equal to Shiva (32), all other gods are to be given up
-> (33), and he alone is to be meditated on (34). It is not to be given to just anyone, and one who denies is named
-> beside the ungrateful and the evil (35). At the end it promises that a "twice-born person", a man of the three upper
-> castes, who studies it is freed from births and purified of drink, theft and killing (39). That is not true: no
-> reading undoes a killing. We do not promise an end to births, and we do not share the limit by birth.
+> calmer in part: the text says that one who knows the bliss of Brahman, the highest reality, fears nothing ever (20),
+> and that the self, smaller than the small and greater than the great, is set in the cave of the heart (21), and
+> Vishnu too is praised, as the self of beings who pervades the three worlds (27), and asked to be gracious (28). But
+> the text goes back to ranking: none is equal to Shiva or greater (32), Shiva alone is eternal and everything else is
+> false, so all other gods, "Vishnu and the rest", are to be given up (33), and he alone is to be meditated on, as the
+> one who frees from the whole round of birth and death (34). It is not to be given to just anyone, and one who denies
+> is named beside the ungrateful and the evil (35). At the end it promises that a "twice-born person", a man of the
+> three upper castes, who studies it or has it heard is freed from births and deaths and from dwelling in the womb, is
+> purified of drinking liquor, stealing gold, killing a Brahmin and "going to the teacher's bed", and of all great and
+> lesser sins, and goes to union with Shiva and does not return (39). That is not true: no reading undoes a killing or
+> a theft. We do not promise an end to births or anything after death, and we do not share the limit by birth.
 
 ## Numbering
 
@@ -367,7 +377,8 @@ and 38 (devotion to the teacher and secrecy). 20 says that the knower fears noth
 ## Not yet done
 
 - **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **A fresh review of stage 4:** a second reader (Muse, 2026-12-30) checked the introduction, and the corrections are in. No
+  second reader has yet checked the indexes and the caution lines.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

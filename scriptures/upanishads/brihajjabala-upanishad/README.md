@@ -36,26 +36,42 @@ Guide with a `Guide: yes` line.
 
 > The Brihajjabala Upanishad is a long text about ash: how worshipers of Shiva make it, what it stands for, and how
 > they wear it. Bhusunda asks Kalagnirudra, whose name means Rudra as the fire of time, and Rudra is a name of Shiva,
-> for this teaching (1.3 to 1.9). Ash has five names, and one of them, vibhuti, also means splendor or power (1.15).
-> The world, it says, is made of fire and soma, the drink of the gods and a name of the moon, and ash is the strength
-> of fire (2.3 to 2.13). Part 3 tells how ash is made from cow dung, with a fast, a fire and many mantras, sacred
-> words (3.2 to 3.38). Part 4 gives the bath of ash, which means dusting the body with it (4.1 to 4.12), and the
-> tripundra, three lines drawn on the body (4.13 to 4.41). This is a rite and no treatment: ash, dung and urine can
-> carry infection and do not belong on a wound or on a newborn child.
+> to tell the greatness of vibhuti, ash, and of the rudraksha, a seed worn as beads, and to teach him "the scripture
+> of liberation called the Brihajjabala" (1.3 to 1.9). Ash has five names, and the text gives a reason for each:
+> vibhuti, which also means splendor or power, because ash causes lordly power, bhasma because it eats up all evil,
+> and raksha because it guards against the fear of spirits, ghosts, epilepsy and worldly existence (1.15). That is not
+> true: ash guards against nothing, and epilepsy is an illness to be treated, not a spirit. The world, it says, has
+> fire and soma as its nature, and soma here is made of the nectar of Shakti, the power of Shiva. Nothing is
+> unpervaded by Shiva and Shakti, and the world, burned by fire again and again, has turned to ash, which is the
+> strength of fire (2.3 to 2.13). Part 3 tells how ash is made from cow dung kneaded with cow urine, with a fast, a
+> fire and many mantras, sacred words. It first leaves aside cows it calls unfit, among them one with misshapen limbs,
+> a sick one and one without a calf, and it ends by saying that such ash would cut away all sin and gives liberation
+> (3.2 to 3.38). Part 4 gives the bath of ash, which means dusting the body with it, and says that the powder gives
+> knowledge (4.1 to 4.12), and the tripundra, three lines drawn on the body, which is said to destroy all sin, even
+> from another birth, and place by place the sin done by the arms, the mind, the penis and the anus, and "embracing
+> another's wife" (4.13 to 4.41). This is a rite and no treatment: ash, dung and urine can carry infection and do not
+> belong on a wound or on a newborn child.
 >
-> Much of the text is hard to read today. It gives different ash to different classes of people and stages of life
-> (5.3 to 5.7). It counts touching a woman, or a person who is neither man nor woman, among the things that call for a
-> bath (4.9), and forbids dusting at the sight of a person called lowest-born (4.10). Those who reject ash, it says,
-> have no release from birth and death (5.10), are burdened with great sins (5.15), and come from mixed or low birth
-> (5.12, 5.14). These are insults of their time and we share none of them. In its stories ash brings a dead man back
-> to life (6.2 to 6.5) and quiets the sin of killing (6.6), and it turns the god Vishnu white (6.13).
+> Much of the text is hard to read today. It gives the three upper castes ash from the Agnihotra, a fire offering,
+> Shudras ash from the cooking fire in the house of one learned in the Veda, and those beyond caste and stage of life
+> ash from the cremation ground (5.3 to 5.7). It puts touching a woman, or a person who is neither man nor woman, in
+> one list with touching a vulture, a cat, a heron or a mouse, as things that call for a bath (4.9), and forbids
+> dusting at the sight of a person called lowest-born, as on impure ground (4.10). Those who give up wearing ash, it
+> says, have no release from birth and death, even in crores, tens of millions, of births (5.10). Anger at the sight
+> of ash is taken as a sign of mixed birth (5.12) and of great sins (5.15), and striking a wearer of ash as a sign of
+> birth from a Chandala, a person placed lowest by birth (5.14). These are insults of their time and we share none of
+> them. In its stories ash brings back to life a husband who had been cursed to be a fly and killed in oil (6.2 to
+> 6.5), quiets "the killing of a Brahmin and the rest" (6.6), and turns the god Vishnu the color of a pearl when he
+> eats it (6.11 to 6.13).
 >
 > In part 7 the sage Yajnavalkya tells King Janaka that wearing ash is enough for liberation (7.4), and rudraksha
-> beads are praised with large figures (7.17). In part 8 daily study of the text is said to hold fire, water and
-> poison still (8.3) and to carry one across every killing (8.4). None of this is true as a promise: ash raises no one
-> from the dead, undoes no wrong and saves no one from poison. What stays for a reader without the rite is smaller:
-> the word follows the mind and the deed follows the word (1.1), one does what place and time allow (4.31), and a
-> verse is of little use to one who does not know what it rests on (6.17).
+> beads are praised with large figures (7.17). In part 8 daily study of the text is said to hold fire, air, the sun,
+> water, the planets and poison still (8.3) and to carry one across death, sin, the killing of a Brahmin, of an unborn
+> child and of a hero, and all killing (8.4). None of this is true as a promise: ash raises no one from the dead,
+> undoes no wrong, saves no one from poison, treats no illness and gives no knowledge, and it is not to be eaten. We
+> do not promise liberation by it. What stays for a reader without the rite is smaller: the word follows the mind and
+> the deed follows the word (1.1), one does what place and time allow (4.31), and a verse is of little use to one who
+> does not know what it rests on (6.17).
 
 ## Numbering
 
@@ -785,7 +801,8 @@ Cow urine in 3.8 and 3.9 and the feeding of Brahmins in 3.23 are steps of the ri
 ## Not yet done
 
 - **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
+- **A fresh review of stage 4:** a second reader (Muse, 2026-12-30) checked the introduction, and the corrections are in. No
+  second reader has yet checked the indexes and the caution lines.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
