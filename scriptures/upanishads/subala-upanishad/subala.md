@@ -43,6 +43,8 @@ EN (ours): First (that person) created the death of beings, three-eyed, three-he
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 462, page image read twice independently on 2026-12-24 (leaf n493; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 205, page image read twice independently on 2026-12-24: differs in words, reading मृत्युमसृजत्त्र्यक्षरं for मृत्युमसृजत् त्र्यक्षं.
 
+**Do not use in groups:** Never quote to someone who is dying or bereaved: it pictures death as an armed figure, three-eyed and three-headed with a broken ax, made to come for all beings. Readable, never guidance.
+
 ## 1.5
 
 तस्य ब्रह्मा बिभेति स ब्रह्माणमेव विवेश । स मानसान्  
@@ -65,6 +67,8 @@ EN (ours): The Brahmin was that person's mouth; the arms were made the ruler; th
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 463, page image read twice independently on 2026-12-24 (leaf n494; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 205, page image read twice independently on 2026-12-24: differs in words: it adds चन्द्रमा मनसो जातश्चक्षोः सूर्यो अजायत after शूद्रो अजायत.
 
+**Do not use in groups:** Never quote to anyone as a ranking of people by birth, and never to someone who has been demeaned because of caste: the image of mouth and feet has been used to call some people lower than others. Readable, never guidance.
+
 ## 2.1
 
 अपानान्निषादा यक्षराक्षसगन्धर्वाश्चास्थिभ्यः पर्वता लोमभ्य  
@@ -74,6 +78,8 @@ EN (ours): From the down-breath come the Nishadas, and the yakshas, rakshasas an
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 463, page image read twice independently on 2026-12-24 (leaf n494; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 205, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to or about anyone from a tribal or oppressed community: it derives a real people from the lower breath and lists them beside spirits, which demeans them. Readable, never guidance.
 
 ## 2.2
 
@@ -115,6 +121,8 @@ EN (ours): At the end it becomes Vaishvanara and burns up all beings completely.
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 465, page image read twice independently on 2026-12-24 (leaf n496; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 205 and 206, page image read twice independently on 2026-12-24: differs in words, reading प्रलीयन्ते तेजो for लीयन्ते तेजो; सन्नासन्नासदसदित्येतन्निर्वाणानुशासनमिति for सन्नासन्न सदसदित्येतन्निर्वाणानुशासनमिति.
 
+**Do not use in groups:** Never quote to people who have lived through a fire, a flood or another disaster, or who fear the end of the world: it tells of all beings being burned and sinking back. Readable, never guidance.
+
 ## 3.1
 
 असद्वा इदमग्र आसीदजातमभूतमप्रतिष्ठितमशब्दमस्पर्शम-  
@@ -125,6 +133,8 @@ EN (ours): In the beginning this was non being. Not born, not come into being, r
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 466, page image read twice independently on 2026-12-24 (leaf n497; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 206, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone in grief as if the wise ought not to grieve: knowing the self so, the wise do not grieve. Readable, never guidance.
 
 ## 3.2
 
@@ -138,6 +148,8 @@ EN (ours): Without breath, without mouth, without hearing, without speech, witho
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 467, page image read twice independently on 2026-12-24 (leaf n498; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 206, page image read twice independently on 2026-12-24: differs in words: it adds अप्रतर्क्यम् between अनपावृतम् and अप्रकाश्यम्.
 
+**Do not use in groups:** Never quote "It eats nothing at all" to someone who struggles with eating: it is said of the self. Readable, never guidance.
+
 ## 3.3
 
 एतद्वै सत्येन दानेन तपसाऽनाशकेन ब्रह्मचर्येण निर्वेदनेना-  
@@ -150,6 +162,8 @@ EN (ours): This, indeed, one should win by truth, by giving, by discipline with 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 468, page image read twice independently on 2026-12-24 (leaf n499; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 206, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote the words on fasting to someone who is ill or who struggles with eating, and never quote the words on the breaths to someone who is dying, as if the manner of a death showed what a person knew. Readable, never guidance.
+
 ## 4.1
 
 हृदयस्य मध्ये लोहितं मांसपिण्डं यस्मिंस्तद्दहरं पौण्डरीकं  
@@ -160,6 +174,8 @@ EN (ours): In the middle of the heart is a red lump of flesh, in which is that s
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 469, page image read twice independently on 2026-12-24 (leaf n500; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 206, page image read twice independently on 2026-12-24: differs in words, reading पुण्डरीकं for पौण्डरीकं.
+
+**Do not use in groups:** Never quote as an account of the real heart: the ten openings are an old picture of the body. That picture is not true of the real heart. Readable, never guidance.
 
 ## 4.2
 
@@ -176,6 +192,8 @@ EN (ours): When (the self) is joined with the breath, then it sees rivers and ci
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 469 and 470, page image read twice independently on 2026-12-24 (leaves n500 and n501; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 206, page image read twice independently on 2026-12-24: differs in words, reading यक्षराक्षसगन्धर्वान्यदा दानेन for यक्षराक्षसगन्धर्वान् यदोदानेन.
 
+**Do not use in groups:** Never quote to someone who hears or sees things others do not, or who is frightened of spirits: the self is said to see yakshas, rakshasas and gandharvas. Readable, never guidance.
+
 ## 4.3
 
 अथेमा दश दश नाड्यो भवन्ति तासामेकैकस्या द्वा-  
@@ -189,6 +207,8 @@ EN (ours): Now these channels are ten times ten. For each single one of them the
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 470, page image read twice independently on 2026-12-24 (leaf n501; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 206, page image read twice independently on 2026-12-24: differs in words, reading तासामेकैकस्य for तासामेकैकस्या; यद्द्वितीये for द्वितीये.
+
+**Do not use in groups:** Never quote to someone who hears or sees things others do not, or who is frightened of spirits: the self is said to know all sounds. Never quote it as an account of the real heart or blood vessels: the channels of green, blue and yellow blood are an old picture of the body. That picture is not true of real blood vessels. Readable, never guidance.
 
 ## 4.4
 
@@ -204,6 +224,8 @@ EN (ours): Now where this small lotus is, opened out in many ways like a night l
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 471, page image read twice independently on 2026-12-24 (leaf n502; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints वनं[मग्नं]. Witness: the 1925 Nirnaya Sagar print, printed p. 206, page image read twice independently on 2026-12-24: differs in words, reading अथात्रैतद्दहरं for अथ यत्रैतद्दहरं.
+
+**Do not use in groups:** Never quote "no mother, no father" to someone who has lost a parent or a child: it speaks of deep sleep, in which no one is known. Never quote "no thief, no killer of a Brahmin" to excuse a wrong: it speaks of deep sleep, in which nobody is anything. Readable, never guidance.
 
 ## 5.1
 
@@ -391,6 +413,8 @@ EN (ours): Nothing at all was here in the beginning; (it was) without root. With
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 478, page image read twice independently on 2026-12-24 (leaf n507; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 208, page image read twice independently on 2026-12-24: differs in words, reading आसीदमूलमनाधारमिमाः for आसीदमूलमनाधारा इमाः.
 
+**Do not use in groups:** Never quote to someone who feels abandoned or without family: "without root" and "without support" describe how the world begins, and no one's life. Readable, never guidance.
+
 ## 6.2
 
 चक्षुश्च द्रष्टव्यं च नारायणः श्रोत्रं च श्रोतव्यं च नारायणो  
@@ -483,6 +507,8 @@ EN (ours): Within the body, set in the cave, is the one unborn, the eternal. The
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed pp. 481 and 482, page image read twice independently on 2026-12-24 (leaves n510 and n511; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 208, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote the member on death to someone who is dying or newly bereaved, as if it explained their loss: it speaks of the self within all things. Readable, never guidance.
+
 ## 7.2
 
 एतां विद्यामपान्तरतमाय ददावपान्तरतमो ब्रह्मणे ददौ ब्रह्मा  
@@ -509,6 +535,8 @@ EN (ours): Within the body, set in the cave, pure, is this self. In the middle o
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 483, page image read twice independently on 2026-12-24 (leaf n512; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 209, page image read twice independently on 2026-12-24: differs in words, reading सोऽयमात्मा for सोऽयमात्या; शरीरमध्येऽत्यन्तोपहते for शरीरमध्येऽत्यन्तोपहिते.
 
+**Do not use in groups:** Never quote to someone who is ill, disabled, or ashamed of their body or weight: it describes the body as fat and flesh without worth, to turn the mind to the self. Readable, never guidance.
+
 ## 9.1
 
 अथ हैनं रैक्वः पप्रच्छ भगवन् कस्मिन् सर्वेऽस्तं गच्छन्तीति ।  
@@ -523,6 +551,8 @@ EN (ours): Then Raikva asked him: Blessed one, in what do all go to rest? To him
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 484 and 485, page image read twice independently on 2026-12-24 (leaves n513 and n514; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 209, page image read twice independently on 2026-12-24: differs in words, reading यच्चक्षुरेवास्तमेति for यश्चक्षुरेवास्तमेति; विराजमेवाप्येति for विराजामेवाप्येति; विराजमेवास्तमेति for विराजामेवास्तमेति; तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति for तदमृतमभयमशोकमनन्तं निर्बीजमेवाप्येतीति.
+
+**Do not use in groups:** Never quote to someone who is dying or bereaved as an account of where a person who has died has gone: it tells the chains in which all go to rest in the seedless. Readable, never guidance.
 
 ## 9.2
 
@@ -621,6 +651,8 @@ EN (ours): (One) enters the organ of excretion itself; whoever goes to rest in t
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 486, page image read twice independently on 2026-12-24 (leaf n515; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 210, page image read twice independently on 2026-12-24: agrees in words. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
 
+**Do not use in groups:** Never quote the member on death to someone who is dying or bereaved, or to someone who speaks of wanting to die: "goes to rest in death" could be heard as an invitation. Readable, never guidance.
+
 ## 9.10
 
 उपस्थमेवाप्येति य उपस्थमेवास्तमेत्यानन्दयितव्यमेवाप्येति  
@@ -695,6 +727,8 @@ EN (ours): Whoever knows the seedless in this way becomes seedless indeed. That 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 489, page image read twice independently on 2026-12-24 (leaf n518; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 210, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone who is dying, bereaved or gravely ill, or to anyone who may take it as a promise that fire or a blade cannot harm them: the seedless is not born, does not die, is not burned, is not cut. Readable, never guidance.
+
 ## 9.16
 
 नैवमात्मा प्रवचनशतेनापि लभ्यते न बहुश्रुतेन न  
@@ -708,6 +742,8 @@ EN (ours): This self is not won in this way, not even by a hundred teachings, no
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 490, page image read twice independently on 2026-12-24 (leaf n519; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 210, page image read twice independently on 2026-12-24: differs in words, reading ब्राह्मणा for ब्राह्मणाः.
+
+**Do not use in groups:** Never quote to anyone as proof that only Brahmins can find the self, and never to a student whose study or practice is being belittled: it says the self is not won by teachings, learning, Vedas, sacrifices or disciplines. Readable, never guidance.
 
 ## 10.1
 
@@ -762,6 +798,8 @@ EN (ours): Then Raikva asked him: Blessed one, this solid mass of understanding,
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 493, page image read twice independently on 2026-12-24 (leaf n522; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints अपुनर्भवा[व]या. Witness: the 1925 Nirnaya Sagar print, printed p. 211, page image read twice independently on 2026-12-24: differs in words: it reads भगवन्वोऽयं for भगवन् योऽयं; it reads कोशस्तस्मिन्नाड्यश्चतस्रो for काशस्तस्मिन्नाड्यश्चतस्रो; it lacks तत्र between भवन्ति and रमाऽरमेच्छाऽपुनर्भवेति; it reads अपुनर्भवया for अपुनर्भवाया; it reads भिनत्त्यापो for भिनत्त्यपो.
 
+**Do not use in groups:** Never quote to someone who is dying, bereaved or thinking of ending their life, and never as a verdict on a person who has died: it speaks of good and bad worlds and of the breaking of the skull. Readable, never guidance.
+
 ## 12.1
 
 नारायणाद्वा अन्नमागतमपक्वं ब्रह्मलोके महासंवर्तके पुनः  
@@ -772,6 +810,8 @@ EN (ours): From Narayana, indeed, food has come, uncooked in the world of Brahma
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 495, page image read twice independently on 2026-12-24 (leaf n524; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 211, page image read twice independently on 2026-12-24: differs in words, reading अन्नमागतं पक्वं for अन्नमागतमपक्वं; जालकिलक्लिन्नं for जाठरेण क्लिन्नं.
+
+**Do not use in groups:** Never quote to someone who is hungry, poor or in need of help, as if asking for food were wrong, nor to someone who struggles with eating; and never as advice that food kept overnight is safe. Food kept overnight is not made pure or safe by this rule; that claim is not true. Readable, never guidance.
 
 ## 13.1
 
@@ -790,6 +830,8 @@ EN (ours): One should wish to abide by childlikeness, with a child's nature, una
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 496, page image read twice independently on 2026-12-24 (leaf n525; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 211 and 212, page image read twice independently on 2026-12-24: differs in words, reading निरवधिकारतयोपलभ्येत for निरवधिकारतयोपलभ्यते; निगमनं for निगमनः; कम्पेतोत्पलमिव for कम्पेतोपलमिव.
 
+**Do not use in groups:** Never quote "even when cut, one should not be angered" to anyone who is being abused, hurt or bullied, and never quote the life under a tree to someone who is homeless or poor. It is no advice about wild animals. Readable, never guidance.
+
 ## 13.2
 
 सर्वेषामेव गन्धानां पृथिवी हृदयं सर्वेषामेव रसानामापो  
@@ -803,6 +845,8 @@ EN (ours): Earth is the heart of all smells; water is the heart of all tastes; f
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 498, page image read twice independently on 2026-12-24 (leaf n527; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 211 and 212, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote "death is the heart of all living things" to someone who is dying, bereaved or low in spirits. Readable, never guidance.
 
 ## 14.1
 
@@ -818,6 +862,8 @@ EN (ours): Earth, indeed, is food; water is the eater of food. Water, indeed, is
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 499, page image read twice independently on 2026-12-24 (leaf n528; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 212, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone who is dying or bereaved: it calls death an eater, at the end of the chain of food and eater. Readable, never guidance.
 
 ## 15.1
 
@@ -836,6 +882,8 @@ EN (ours): Then Raikva asked him: Blessed one, this solid mass of understanding,
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 499 and 500, page image read twice independently on 2026-12-24 (leaves n528 and n529; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 212, page image read twice independently on 2026-12-24: differs in words: it reads पृथिव्यापस्तेजोवाय्वाकाशं for पृथिव्यापस्तेजोवायुराकाशं; it lacks च between सुषुप्तं and तुरीयं; it reads महतां for महतीं.
 
+**Do not use in groups:** Never quote to someone who is dying, bereaved or present at a cremation, nor to a survivor of a fire; and never quote "it burns right and wrong" as an excuse for doing wrong. Readable, never guidance.
+
 ## 16.1
 
 सौबालबीजब्रह्मोपनिषन्नाप्रशान्ताय दातव्या नापुत्राय  
@@ -850,3 +898,5 @@ EN (ours): This Upanishad of Brahman, which has Subala's (question) as its seed,
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 500 and 501, page image read twice independently on 2026-12-24 (leaves n529 and n530; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 212, page image read twice independently on 2026-12-24: differs in words, reading महात्मन इत्येतन्निर्वाणानुशासनमिति for महात्मनः इत्यतेन्निर्वाणानुशासनमिति.
+
+**Do not use in groups:** Never quote to anyone as a reason to shut them out for their family, caste, sex or lack of a teacher: it is an old rule about handing on a secret teaching. Readable, never guidance.

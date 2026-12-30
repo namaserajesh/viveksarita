@@ -5,9 +5,10 @@ The *Akshamalika Upanishad*: 16 numbered passages, all in prose, in one file, [`
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-27 from page images read on 2026-12-24, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text अक्षमालिकोपनिषत्, so that is the registry's Devanagari title. The 1925 Nirnaya
 Sagar print adds ॥ ७० ॥, its number in that book, and closes the text इत्यक्षमालिकोपनिषत्समाप्ता. The base print has
@@ -21,12 +22,27 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Prajapati asks Guha about the string of beads: its kinds, threads, letters, deity and fruit (1). Guha names ten
-> materials and three threads, how to join the beads (2) and what each part stands for (3). The string is washed,
-> scented and worshiped (4). A letter is called into each of fifty beads, and ksha into the crest jewel (5). Homage
-> goes to the gods of earth, the space between and heaven (6 to 8), to mantras and knowledges (9), to Brahma, Vishnu
-> and Rudra (10), to the principles (11), to the followers of Shiva, Vishnu and Shakti (12) and to the powers of Death
-> (13). The string is touched a hundred and eight times (14) and praised as a goddess (15). The fruit is told (16).
+> The Akshamalika Upanishad is a short text on how a string of prayer beads is made, blessed and used (1 to 16).
+> Prajapati, the lord of creatures, asks the blessed Guha what kinds of string there are, how one is put together,
+> what its letters are, which deity presides over it and what its fruit is (1). Guha names ten kinds of bead, among
+> them coral, pearl, sandalwood and rudraksha (a seed used for beads), and three threads, of gold, silver and copper
+> (2). Each part stands for something: the inner thread is Brahman, the highest reality, the face of the bead is the
+> goddess Sarasvati, and its hole is knowledge (3). The string is purified and bathed with the five products of the
+> cow, urine and dung among them, and with scented water, and is worshiped with rice and flowers (4). That is for the
+> string, never for a person to drink or put on the body.
+>
+> Then each letter of the alphabet is called into its own bead, fifty beads and a crest jewel (5). Many of these calls
+> name powers: to take away poison, fever and all diseases and to destroy death, but also to bring persons under
+> control, to cause hatred and to drive away (5). These are formulas of ritual magic, and they are not true as
+> promises: no letter, bead or mantra (sacred words) cures a fever, an illness or a poisoning or keeps death away, and
+> none gives power over another person. A poisoning needs a doctor at once. Homage goes to the gods of earth, of the
+> space between and of heaven (6 to 8), to the mantras and the knowledges (9), to the gods Brahma, Vishnu and Rudra, a
+> name of Shiva (10), to the principles of Samkhya, a school of thought (11), to the followers of Shiva, of Vishnu and
+> of the goddess Shakti together (12) and to the powers of Death (13). The string is touched a hundred and eight times
+> (14) and praised as a goddess, the mother of mantras, who brings all under control, brings everything to a
+> standstill and drives away (15). At the end the text says that one who studies it morning and evening becomes free
+> of sin, and that a mantra murmured with the string gives accomplishment at once (16). None of that is true as a
+> promise: no recitation undoes a wrong, makes a wish come true or gives power over anyone.
 
 ## Numbering
 
@@ -208,6 +224,63 @@ Places marked as uncertain:
 - 15: सकललोकदक्षादिके, taken as "Daksha and the rest for all the worlds"; विश्वामृत्यो, taken as "deathless one for
   all", could also be "death of all".
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Akshamalika Upanishad teaches the
+   making, blessing and use of a string of beads for the murmuring of mantras, and it rests on the Upanishads' own
+   belief; in a mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`akshamalika.md`](akshamalika.md), copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it
+   out), and give the reference and our meaning in the same message. Quote only the words the row gives. The meaning
+   beside them is the part of our own line that goes with those words.
+2. Format: `Akshamalika 3: "यदस्यान्तरं सूत्रं तद्ब्रह्म" (Its inner thread is Brahman).`
+3. Hard lines apply: a line supports the point and never labels a person. The text is about a string of beads of one
+   tradition; never use it to say that prayer without beads, or with other beads, is worth less.
+4. **The letters and beads are no cure and no weapon.** Never act on the calls in 5 or 15 to control, drive away or
+   cause hatred, and never offer a letter, a bead or a mantra in place of a doctor. The five products of the cow in 4,
+   cow urine and cow dung among them, are for bathing the string, never for a person to drink or to put on a wound.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Someone asks what holds a string of prayer beads together, among people who use one | **3** | यदस्यान्तरं सूत्रं तद्ब्रह्म | Its inner thread is Brahman. Quote these words only. The next words give the threads on the right and the left to Shiva and to Vishnu |
+| A gathering of worshipers of Shiva, of Vishnu and of the goddess, each greeting the others | **12** | ये शैवा वैष्णवाः शाक्ताः शतसहस्रशस्तेभ्यो नमो नमो भगवन्तोऽनुमदन्त्वनुगृह्णन्तु | Those of Shiva, those of Vishnu and those of Shakti, in hundreds of thousands, to them homage, homage. May the blessed ones approve; may they show favor. The whole call but for "Then he said". It names three groups of one tradition; the step from there to other faiths is the speaker's own |
+| Someone asks where the count of a hundred and eight comes in the use of the beads | **14** | तन्मयीं महोपहारैरुपहृत्यादिक्षान्तैरक्षैरक्षमालामष्टोत्तरशतं स्पृशेत् | having presented it, made of that, with great offerings, one should touch the string of beads, with the beads from a to ksha, a hundred and eight times. Quote these words only. The text gives the count and no reason for it; the commentary explains it by the letters. No number of repetitions brings a result by itself |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| My fingers move over the beads while my mind is elsewhere | **4** | प्रत्यक्षमादिक्षान्तैर्वर्णैर्भावयेत् | one should contemplate it, bead by bead, with the letters from a to ksha. Quote these words only. प्रत्यक्षम् is read as "bead by bead"; the common word means "before the eyes" (see Meanings) |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here. The table is made from the caution lines in the verse file by a script, so the two agree.
+
+| Passages | Why |
+|---|---|
+| 5 | Calls a power into each letter, "remover of all diseases", "who strikes down poison and fever", "conqueror of death", and also "who causes hatred" and "who brings persons under control": to someone ill, bitten or poisoned, dying or afraid of spirits it raises a false hope, and to someone who was controlled or driven out it wounds. This is not true: no letter cures, wards off death or rules another person, and an illness or a poisoning needs a doctor at once. Never guidance |
+| 13 | Does homage to the powers "of Death that have breath" and asks them to "be kind": to someone dying, or to the newly bereaved, it can sound as if death could have been turned aside by a prayer. Never guidance |
+| 15 | Praises the string of beads as a power "who bring all under control", "who bring everything to a standstill" and "who drive away": to someone who is or was controlled, silenced or driven out it wounds, and to someone fixed on another person it can feed harm. No string of beads gives power over anyone. Never guidance |
+| 16 | Says that study "destroys the sin done at night" and that a mantra murmured on the beads "gives accomplishment at once": to someone who did or suffered a wrong it can sound as if a recitation wipes the deed out, and to someone in need it raises a false hope. Neither is promised by us, and a wrong still has to be made good. Never guidance |
+
+The rest of the text (1 to 4, 6 to 12, 14) carries no caution. Of it, 3, 12, 14 are in Index A and 4 in Index B. 1 is
+the question, 2 the materials, 6 to 11 are calls of homage to gods, mantras and principles; they are in no index.
+
+**Leads tested.** The four caution leads held (5, 13, 15 and 16) and none was dropped. Every other passage was read
+for a caution as well, and none was added. The cow products in 4 are covered by rule 4.
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- Keeping the mind on a prayer or a practice: Akshamalika 4 (Index B).
+- Worshipers of different gods together, for a group that shares the tradition: Akshamalika 12 (Index A).
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-24, ingest.** Two readers transcribed the 16 passages from the page images of the 1925 Adyar print, each
@@ -225,20 +298,20 @@ Places marked as uncertain:
   reported 22 points. A fresh reader checked each against the Sanskrit and the commentary printed with the base text.
   No English line changed; the note on 5 now says that nearly every letter carries the nasal dot in the calls. No
   Sanskrit letter and no status changed.
+- **2026-12-29, stage 4.** Every passage was read for cautions, not only the leads. Added: How to use a line, Index A
+  (3 lines), Index B (1 line), the do-not-use list, MAP candidates (no MAP row), and a caution line in the block of 4
+  passages (5, 13, 15, 16), with their rows in `docs/caution-labels.tsv`. No Sanskrit, English line or status was
+  changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
+  opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
+  ours.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **5:** Never quote to someone who is ill, feverish, bitten or poisoned, as if a letter were a cure; nor to anyone
-    who fears sorcery or has been controlled, hated or driven out by others, since many clauses speak of bringing
-    people under control, causing hatred and driving away. Nor to anyone afraid of spirits.
-  - **13:** Never quote to someone who is dying or newly bereaved, since it does homage to the powers of Death and
-    asks them to be kind.
-  - **15:** Never quote to someone who is or has been controlled, silenced or driven out by another person, since it
-    praises a power that brings all under control and drives away.
-  - **16:** Never quote to someone who has harmed another, or to the one harmed, as if recitation made the wrong
-    undone; nor as a promise that a mantra works at once.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
+  second reader has yet checked the indexes.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
   is ours.

@@ -84,6 +84,8 @@ EN (ours): Come, you hosts of senses, give up your agitation slowly. I, the self
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 49, page image read twice independently on 2026-12-24 (leaf n82; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 431, page image read twice independently on 2026-12-24: differs in words, reading त्यजताकुलतां for त्यजथाकुलतां.
 
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Readable, never guidance.
+
 ## 3.9
 
 तेनात्मना बहुज्ञेन निर्ज्ञाताश्चक्षुरादयः ।  
@@ -258,3 +260,6 @@ EN (ours): The unborn, the undying, without beginning, the first, the one, the s
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 51, page image read twice independently on 2026-12-24 (leaf n84; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 432, page image read twice independently on 2026-12-24: differs in words: it lacks इति after क्षणेन.
+
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: it says of one who stood as the self that he was the Lord. Readable, never guidance.
+

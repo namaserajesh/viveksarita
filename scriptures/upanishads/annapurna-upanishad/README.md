@@ -1022,12 +1022,14 @@ them. Cautions added at the stage 4 review are in the list below.
 | 2.42 | Never quote to someone in the middle of a disaster as if they need not be troubled by it, because it makes light of what they are going through. Never guidance |
 | 2.43 | Never quote to someone who has broken down under loss, illness or abuse, as if better inquiry would have kept them whole. Never guidance |
 | 3.4 | Never quote as a posture to take to someone whose injury, illness or age makes the lotus posture unsafe or impossible. Never guidance |
+| 3.8 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 3.9 | Never quote to someone who has a fever or a grave illness, or to their family: "free of fever" is said of inner distress and would sound like a promise of cure. Never guidance |
 | 3.10 | Never quote to someone who is dying, bereaved or short of breath: it tells of a breath that grows still, and says it of one sage in samadhi. Never guidance |
 | 3.11 | Never quote to someone who is dying, bereaved or short of breath: it likens a breath that grows still to a fire gone out. Never guidance |
 | 3.15 | Never quote to someone who feels cut off from their body, or who is dying or bereaved: it praises a sage for leaving the awareness of the body. Never guidance |
 | 3.16 | Never quote to or about someone whose mind is impaired by illness or age, or to parents who have lost a newborn: the image of the newborn's knowledge is praise of a sage and would hurt them. Never guidance |
 | 3.19 | Never quote to weigh one religion or school against another: the verse names the same truth the void for those who speak of the void, and Brahman for those who know Brahman. Never guidance |
+| 3.24 | Never quote to someone in mania or psychosis, or who believes they are God: it says of one who stood as the self that he was the Lord. Never guidance |
 | 4.2 | Never quote to someone who is being sold mantras, rites or substances for special powers: it says that such powers can be had, and its point is that they are worth nothing for liberation. Substances, mantras and rites do not give roaming the sky or other powers; that claim is not true. Never guidance |
 | 4.5 | Never quote to mock someone's intelligence or practice, or to someone who is being sold special powers: it says that such powers can be gained, and calls the one who wants them deluded. Never guidance |
 | 4.6 | Never quote to someone who is being sold mantras, rites or substances for special powers: the first sentence taken alone would recommend them. Never quote it to mock someone's rites. Never guidance |
@@ -1091,6 +1093,7 @@ them. Cautions added at the stage 4 review are in the list below.
 | 5.18 | Never quote to someone who is dying, in pain or bereaved as a promise that pain ends: it speaks only of one whose latent impressions are burned up. Never guidance |
 | 5.20 | Never quote to someone who has been harmed by another person, as a reason to excuse the harm or to stay near them: it speaks of what all things are, and it excuses no act. Never guidance |
 | 5.21 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
+| 5.22 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 5.24 | Never quote to someone who is dying, bereaved or thinking of ending their life: it sets life and death level, and it speaks of the wise, who are past liking and blaming. Never guidance |
 | 5.28 | Never quote to someone with a heart, lung or anxiety illness as a breathing exercise: it only names a part of the breath. Never guidance |
 | 5.30 to 5.32 | Never quote to someone who is dying, bereaved or short of breath, or to anyone as an instruction to hold the breath: the setting of the breath here is the natural turn between one breath and the next. Never guidance |
@@ -1116,6 +1119,7 @@ them. Cautions added at the stage 4 review are in the list below.
 | 5.69 | Never quote to someone who is ill, who neglects food, sleep or care, or who is thinking of harming themselves: giving up the body here is done by the intellect. Never guidance |
 | 5.70 | Never quote to someone who is in pain, grieving or has been wronged, as if their own likes and dislikes had caused it. Never guidance |
 | 5.72 | Never quote to someone who is ill as if it offered a cure: the medicine here is for the round of birth and death. Never guidance |
+| 5.74 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 5.80 | Never quote to someone who is lonely or drawing away from people: "alone" here is said of oneness with the highest. Never guidance |
 | 5.84 | Never quote to the family of a person who is unconscious, in a coma or dying, as if it told what that person feels: it describes a stage of yoga. Never guidance |
 | 5.86 | Never quote to someone who is dying, bereaved or thinking of ending their life: it says that the highest stage is out of reach of the living, and could be heard as praise of death. Never guidance |
@@ -1124,6 +1128,7 @@ them. Cautions added at the stage 4 review are in the list below.
 | 5.92 | Never quote to someone who is grieving, as if a person who knows would not grieve. Never guidance |
 | 5.93 | Never quote to someone who is grieving or dying, as if a person who knows would not grieve or could not die. Never guidance |
 | 5.94 | Never quote to someone who is grieving, as if a person who knows would not grieve. Never guidance |
+| 5.95 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 5.97 | Never quote to someone as leave to do wrong or to excuse harm already done: it speaks of one who has given up all works. Never guidance |
 | 5.98 | Never quote to someone who has harmed another as a way out of answering for it: it speaks of one who knows Brahman. Never guidance |
 | 5.99 | Never quote to someone who has been hurt or abused, who is in pain, or who harms themselves: it speaks of not minding when the body is cut. Never guidance |
@@ -1152,6 +1157,11 @@ at peace, for wanting itself; 4.11, knots cut and standing in the body, for free
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
 
 ## Corrections log
+
+- **2026-12-30, second reading for cautions.** The 179 passages without a caution line were read once more.
+  Five more carry one now: 3.8, 3.24, 5.22, 5.74 and 5.95, where "I am Brahman" or "he (was) the Lord" is
+  said, as in the passages beside them that already had the line. 164 passages carry a caution line. No
+  Sanskrit, English line or status was changed.
 
 - **2026-12-30, stage 4 review.** Introduction, rule 3 and index lines corrected as the review directed;
   caution lines added for 1.19, 1.22, 4.17, 4.48, 4.81, 4.83, 5.8, 5.21, 5.54 and 5.65, completed for 2.4,

@@ -5,8 +5,8 @@ The *Subala Upanishad*: 67 passages in sixteen khandas, prose with a few verses,
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-24, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-24 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
-not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are
+listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft waiting for approval. The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text सुबालोपनिषत्, so the registry's Devanagari title is सुबालोपनिषत्. The 1925 print
@@ -18,17 +18,30 @@ Subala's (question) as its seed".
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (draft, waiting for approval)
 
-> The Subala Upanishad answers a series of questions. What was there at first? Neither being, nor non being, nor both
-> (1.1). From that come darkness, the elements and an egg holding a heavenly person, from whom creatures and the Vedas
-> arise (1.2 to 2.3); at the end all sinks back again (2.4). The self is then described by what it is not, with the
-> means of reaching it (3.1 to 3.3). Next come the heart, its channels, dream and deep sleep (4.1 to 4.4), and the one
-> self that moves in every sense and organ (5.1 to 5.14). That one is Narayana (6.2), the inner self of all beings
-> (7.1), pure within the body (8.1). Raikva asks where all go to rest, and hears of the seedless (9.1 to 9.15); he
-> asks what the worlds are woven in, and hears of the self (10.1). The last khandas speak of the way out at death
-> (11.1), food (12.1), a childlike, unshaken life (13.1), the burning of everything (15.1), and who may be taught
-> (16.1).
+> The Subala Upanishad is a teaching in sixteen khandas (sections) that answers questions about what was there at first, the self in the body, and who may be taught (1.1, 16.1). What was there then? Neither being, nor non being, nor
+> being and non being together (1.1). From that come darkness, the source of the elements, space, air, fire,
+> water and earth, and an egg holding the heavenly person with a thousand heads (1.2, 1.3), who creates death, whom Brahma fears (1.4, 1.5); the classes come from mouth, arms, thighs and feet (1.6), and all beings follow (2.1 to 2.3); at the end all is burned
+> and sinks back, darkness becoming one in the highest god (2.4).
+>
+> The self is then described by what it is not, and the wise who know it so do not grieve (3.1, 3.2), with the
+> means of winning it: truth, giving, discipline, chastity, turning away and abstaining (3.3). Next come the
+> heart with its ten openings, its channels, dream and deep sleep (4.1 to 4.4), and the one self that moves in
+> sight, hearing, nose, tongue, skin, mind, intellect, ego, thinking mind, speech, hands, feet and the organs
+> of excretion and generation (5.1 to 5.14), the knower and lord of all, the inner ruler (5.15). That one is
+> Narayana, in every sense and what it grasps (6.1 to 6.7), the inner self of all beings, whose body is earth,
+> waters, fire, air, space, mind, intellect, ego, thinking mind, the unmanifest, the imperishable and death
+> (7.1), with a line of teachers after it (7.2), and pure within the body (8.1).
+>
+> Raikva asks in what all go to rest, and hears the chains through sense, object, god, channel and breath to
+> the seedless, which the knower becomes (9.1 to 9.16); he asks in what the worlds are woven, warp and weft,
+> and hears: in the self, in Brahman, like gems on a cord (10.1, 10.2). The last khandas (sections) speak of the way out
+> at death, breaking through skull, earth, water, fire, air, space, mind and death itself (11.1), food cooked
+> again and again and eaten unasked (12.1), a childlike, unshaken life, like a tree, a stone and space even
+> when cut (13.1), the heart of all smells, tastes, forms, touches, sounds and living things (13.2), food and
+> eater in a chain up to death (14.1), the burning of everything, right and wrong included (15.1), and who may
+> be taught (16.1). Its picture of the heart with ten openings and channels of colored blood (4.1 to 4.4) is an old picture of the body and is not true of the real heart, and its rule for one who lives on unasked food says to eat even food kept overnight (12.1); food kept overnight can be unsafe, and the rule does not make it safe. It has the Brahmin come from the mouth and the Shudra from the feet (1.6), and derives the Nishadas, a real people, from the lower breath (2.1); no one is higher or lower by birth, and that ranking is not true.
 
 ## Numbering
 
@@ -395,6 +408,87 @@ Places marked as uncertain:
 - 16.1: the parts of सौबालबीजब्रह्मोपनिषद् can be joined in more than one way; taken with the commentary as "Upanishad
   of Brahman, which has Subala's (question) as its seed". "Subala's Upanishad of Brahman, the seed" is also possible.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Subala teaches the one
+   self that moves in every sense and Narayana as the inner self of all beings, and it rests on the
+   Upanishads' own belief about creation, dissolution and liberation; in a mixed-faith thread, use the
+   references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open
+   [`subala.md`](subala.md), copy the Sanskrit exactly, and give the reference and our meaning in the same
+   message. Quote only the line the row gives, unless the row says otherwise.
+2. Format: `Subala 6.4: "माता पिता भ्राता निवासः शरणं सुहृद्गतिर्नारायणः" (mother, father, brother, abode,
+   refuge, friend, goal: Narayana).`
+3. Hard lines apply: a line supports the point and never labels a person. The classes born from mouth, arms,
+   thighs and feet (1.6) and the Nishadas derived from the lower breath beside spirits (2.1) are never quoted
+   as a ranking of people by birth or about any community. The teaching shut to one who is not a son or pupil,
+   or whose family and conduct are not known (16.1), is never a reason to shut anyone out.
+4. Never hand the way out at death (11.1), the burning of everything (15.1) or the seedless who is not born
+   and does not die (9.15) to someone who is dying, bereaved or thinking of ending their life, and never quote
+   "even when cut, one should not be angered" (13.1) to anyone who is being abused, hurt or bullied.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| The knower of all, the lord of all, the inner ruler | **5.15** | एष सर्वज्ञ एष सर्वेश्वर एष सर्वाधिपतिरेषोऽन्तर्याम्येष योनिः | This is the knower of all, this is the lord of all, this is the overlord of all, this is the inner ruler, this is the womb of all. All happiness waits upon it, and it does not wait upon any happiness; the Vedas and the scriptures wait upon it, and it does not wait upon the Vedas and the scriptures. All this is its food, and it does not become food. Beyond this, it is the ruler who guides all. Made of food, it is the self of the elements; made of breath, the self of the senses; made of mind, the self of intention; made of understanding, the self of time; made of bliss, the self of sinking. There is no oneness; from where, then, duality? There is nothing mortal; from where, then, the deathless? It is not knowing turned inward, not knowing turned outward, not knowing turned both ways, not a mass of knowing, not knowing, and not unknowing either, nor is it known; there is nothing to be known. This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda. Quote the opening words only; the long passage goes on to say all happiness and the Vedas wait upon it, and ends: there is nothing to be known. |
+| Mother, father, brother, abode, refuge, friend, goal | **6.4** | माता पिता भ्राता निवासः शरणं सुहृद्गतिर्नारायणः | Mother, father, brother, abode, refuge, friend, goal: Narayana. Quote the whole line; it is the whole passage. Never to someone who feels abandoned or without family as if the words denied their loss. |
+| All the worlds woven in the self, like gems on a cord | **10.1** | सर्वलोका आत्मनि ब्रह्मणि मणय इवौताश्च प्रोताश्चेति | Then Raikva asked him: Blessed one, in what are all settled? In the worlds of Rasatala, he said. In what are the worlds of Rasatala woven, warp and weft? In the worlds of bhuh, he said. In what are the worlds of bhuh woven, warp and weft? In the worlds of bhuvah, he said. In what are the worlds of bhuvah woven, warp and weft? In the worlds of suvah, he said. In what are the worlds of suvah woven, warp and weft? In the worlds of mahah, he said. In what are the worlds of mahah woven, warp and weft? In the worlds of janah, he said. In what are the worlds of janah woven, warp and weft? In the worlds of tapah, he said. In what are the worlds of tapah woven, warp and weft? In the worlds of truth, he said. In what are the worlds of truth woven, warp and weft? In the worlds of Prajapati, he said. In what are the worlds of Prajapati woven, warp and weft? In the worlds of Brahman, he said. In what are the worlds of Brahman woven, warp and weft? All the worlds are woven, warp and weft, in the self, in Brahman, like gems (on a cord), he said. Quote these words only; the long passage climbs from the worlds of Rasatala through bhuh, bhuvah, suvah, mahah, janah, tapah, truth, Prajapati and Brahman before this answer. |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| The Vedas and all beings breathed out by the great being | **2.2** | तस्यैतस्य महतो भूतस्य निश्वसितमेतद्यदृग्वेदो यजुर्वेदः | This is what has been breathed out by this great being: the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda, phonetics, ritual, grammar, etymology, meter, the course of the lights (of the sky), Nyaya (logic), Mimamsa (inquiry into the Veda), the books of dharma, the explanations and the further explanations, and all beings. Quote these words only, for oneself; the passage goes on through the Samaveda, Atharvaveda, the limbs of learning, Nyaya, Mimamsa, the books of dharma and all beings. |
+| All this is the Person alone, whatever has been and is to be | **6.7** | पुरुष एवेदं सर्वं यद्भूतं यच्च भव्यम् | All this is the Person alone, whatever has been and whatever is to be. The wise always see that highest place of Vishnu, like an eye stretched out in the sky. The inspired, singing praise, wide awake, kindle it: that which is the highest place of Vishnu. This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda. Quote the first line only, for oneself; the passage goes on to the highest place of Vishnu, seen by the wise like an eye stretched out in the sky. |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in
+its block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out
+of guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
+above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
+"Not yet done", each tested against its passage; no lead was dropped. The lead for 4.2 and 4.3 was narrowed to
+each passage: 4.2 sees yakshas, rakshasas and gandharvas, and 4.3 has the channels of colored blood and the
+knowing of all sounds.
+
+| Passages | Why |
+|---|---|
+| 1.4 | Never quote to someone who is dying or bereaved: it pictures death as an armed figure, three-eyed and three-headed with a broken ax, made to come for all beings. Never guidance |
+| 1.6 | Never quote to anyone as a ranking of people by birth, and never to someone who has been demeaned because of caste: the image of mouth and feet has been used to call some people lower than others. Never guidance |
+| 2.1 | Never quote to or about anyone from a tribal or oppressed community: it derives a real people from the lower breath and lists them beside spirits, which demeans them. Never guidance |
+| 2.4 | Never quote to people who have lived through a fire, a flood or another disaster, or who fear the end of the world: it tells of all beings being burned and sinking back. Never guidance |
+| 3.1 | Never quote to someone in grief as if the wise ought not to grieve: knowing the self so, the wise do not grieve. Never guidance |
+| 3.2 | Never quote "It eats nothing at all" to someone who struggles with eating: it is said of the self. Never guidance |
+| 3.3 | Never quote the words on fasting to someone who is ill or who struggles with eating, and never quote the words on the breaths to someone who is dying, as if the manner of a death showed what a person knew. Never guidance |
+| 4.1 | Never quote as an account of the real heart: the ten openings are an old picture of the body. That picture is not true of the real heart. Never guidance |
+| 4.2 | Never quote to someone who hears or sees things others do not, or who is frightened of spirits: the self is said to see yakshas, rakshasas and gandharvas. Never guidance |
+| 4.3 | Never quote to someone who hears or sees things others do not, or who is frightened of spirits: the self is said to know all sounds. Never quote it as an account of the real heart or blood vessels: the channels of green, blue and yellow blood are an old picture of the body. That picture is not true of real blood vessels. Never guidance |
+| 4.4 | Never quote "no mother, no father" to someone who has lost a parent or a child: it speaks of deep sleep, in which no one is known. Never quote "no thief, no killer of a Brahmin" to excuse a wrong: it speaks of deep sleep, in which nobody is anything. Never guidance |
+| 6.1 | Never quote to someone who feels abandoned or without family: "without root" and "without support" describe how the world begins, and no one's life. Never guidance |
+| 7.1 | Never quote the member on death to someone who is dying or newly bereaved, as if it explained their loss: it speaks of the self within all things. Never guidance |
+| 8.1 | Never quote to someone who is ill, disabled, or ashamed of their body or weight: it describes the body as fat and flesh without worth, to turn the mind to the self. Never guidance |
+| 9.1 | Never quote to someone who is dying or bereaved as an account of where a person who has died has gone: it tells the chains in which all go to rest in the seedless. Never guidance |
+| 9.9 | Never quote the member on death to someone who is dying or bereaved, or to someone who speaks of wanting to die: "goes to rest in death" could be heard as an invitation. Never guidance |
+| 9.15 | Never quote to someone who is dying, bereaved or gravely ill, or to anyone who may take it as a promise that fire or a blade cannot harm them: the seedless is not born, does not die, is not burned, is not cut. Never guidance |
+| 9.16 | Never quote to anyone as proof that only Brahmins can find the self, and never to a student whose study or practice is being belittled: it says the self is not won by teachings, learning, Vedas, sacrifices or disciplines. Never guidance |
+| 11.1 | Never quote to someone who is dying, bereaved or thinking of ending their life, and never as a verdict on a person who has died: it speaks of good and bad worlds and of the breaking of the skull. Never guidance |
+| 12.1 | Never quote to someone who is hungry, poor or in need of help, as if asking for food were wrong, nor to someone who struggles with eating; and never as advice that food kept overnight is safe. Food kept overnight is not made pure or safe by this rule; that claim is not true. Never guidance |
+| 13.1 | Never quote "even when cut, one should not be angered" to anyone who is being abused, hurt or bullied, and never quote the life under a tree to someone who is homeless or poor. It is no advice about wild animals. Never guidance |
+| 13.2 | Never quote "death is the heart of all living things" to someone who is dying, bereaved or low in spirits. Never guidance |
+| 14.1 | Never quote to someone who is dying or bereaved: it calls death an eater, at the end of the chain of food and eater. Never guidance |
+| 15.1 | Never quote to someone who is dying, bereaved or present at a cremation, nor to a survivor of a fire; and never quote "it burns right and wrong" as an excuse for doing wrong. Never guidance |
+| 16.1 | Never quote to anyone as a reason to shut them out for their family, caste, sex or lack of a teacher: it is an old rule about handing on a secret teaching. Never guidance |
+
+No caution lead was dropped: each lead under "Not yet done" was tested against its passage and held. The rest
+of the text carries no caution.
+
+**MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above: 5.15,
+the knower and lord of all, the inner ruler; 6.4, mother, father, brother, refuge and goal; 10.1, all the
+worlds woven in the self like gems on a cord.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-24, ingest.** Two readers transcribed the 67 passages from the page images of the 1921 Adyar print, each
@@ -419,55 +513,18 @@ Places marked as uncertain:
   a "not" before "moist, kept overnight"; the line keeps to the words and the note says so. English changed as well in
   5.1, 6.3, 6.6, 9.16 and 15.1. No Sanskrit letter and no status changed.
 
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (3 passages), Index B (2), the do-not-use list,
+  MAP candidates in this README with no MAP row added, and a caution line in the block of 25 passages, with
+  their rows in `docs/caution-labels.tsv`. No caution lead was dropped after testing against the passage; the
+  lead for 4.2 and 4.3 was narrowed to each passage. The draft introduction was reviewed sentence by sentence
+  and rewritten; it is still a draft waiting for approval. In `docs/texts.json` the unit is set to `parts`,
+  since the text is held in one file. No Sanskrit or status was changed; the Meanings notes carried in are
+  fresh main f34d8be, verified 2026-12-29.
+
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **1.4:** Never quote to someone who is dying or bereaved: it pictures death as an armed figure made to come for
-    all beings.
-  - **1.6:** Never quote to anyone as a ranking of people by birth, and never to someone who has been demeaned because
-    of caste: the image of mouth and feet has been used to call some people lower than others.
-  - **2.1:** Never quote to or about anyone from a tribal or oppressed community: it derives a real people from the
-    lower breath and lists them beside spirits, which demeans them.
-  - **2.4:** Never quote to people who have lived through a fire, a flood or another disaster, or who fear the end of
-    the world: it tells of all beings being burned.
-  - **3.1:** Never quote to someone in grief as if the wise ought not to grieve.
-  - **3.2:** Never quote "It eats nothing at all" to someone who struggles with eating: it is said of the self.
-  - **3.3:** Never quote the words on fasting to someone who is ill or who struggles with eating, and never quote the
-    words on the breaths to someone who is dying, as if the manner of a death showed what a person knew.
-  - **4.1:** Never quote as an account of the real heart: the ten openings are an old picture of the body.
-  - **4.2 and 4.3:** Never quote to someone who hears or sees things others do not, or who is frightened of spirits:
-    the self is said to see yakshas, rakshasas and gandharvas and to know all sounds. Never quote it as an account of
-    the real heart or blood vessels: the channels of green, blue and yellow blood are an old picture of the body.
-  - **4.4:** Never quote "no mother, no father" to someone who has lost a parent or a child: it speaks of deep sleep,
-    in which no one is known. Never quote "no thief, no killer of a Brahmin" to excuse a wrong: it speaks of deep
-    sleep, in which nobody is anything.
-  - **6.1:** Never quote to someone who feels abandoned or without family: "without root" and "without support"
-    describe how the world begins, and no one's life.
-  - **7.1:** Never quote the member on death to someone who is dying or newly bereaved, as if it explained their loss:
-    it speaks of the self within all things.
-  - **8.1:** Never quote to someone who is ill, disabled, or ashamed of their body or weight: it describes the body as
-    fat and flesh without worth, to turn the mind to the self.
-  - **9.1:** Never quote to someone who is dying or bereaved as an account of where a person who has died has gone.
-  - **9.9:** Never quote the member on death to someone who is dying or bereaved, or to someone who speaks of wanting
-    to die: "goes to rest in death" could be heard as an invitation.
-  - **9.15:** Never quote to someone who is dying, bereaved or gravely ill, or to anyone who may take it as a promise
-    that fire or a blade cannot harm them.
-  - **9.16:** Never quote to anyone as proof that only Brahmins can find the self, and never to a student whose study
-    or practice is being belittled.
-  - **11.1:** Never quote to someone who is dying, bereaved or thinking of ending their life, and never as a verdict
-    on a person who has died: it speaks of good and bad worlds and of the breaking of the skull.
-  - **12.1:** Never quote to someone who is hungry, poor or in need of help, as if asking for food were wrong, nor to
-    someone who struggles with eating; and never as advice that food kept overnight is safe.
-  - **13.1:** Never quote "even when cut, one should not be angered" to anyone who is being abused, hurt or bullied,
-    and never quote the life under a tree to someone who is homeless or poor. It is no advice about wild animals.
-  - **13.2:** Never quote "death is the heart of all living things" to someone who is dying, bereaved or low in
-    spirits.
-  - **14.1:** Never quote to someone who is dying or bereaved: it calls death an eater.
-  - **15.1:** Never quote to someone who is dying, bereaved or present at a cremation, nor to a survivor of a fire;
-    and never quote "it burns right and wrong" as an excuse for doing wrong.
-  - **16.1:** Never quote to anyone as a reason to shut them out for their family, caste, sex or lack of a teacher: it
-    is an old rule about handing on a secret teaching.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
+- **Introduction:** the draft above waits for approval after a cross review.
+- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

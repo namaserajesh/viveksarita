@@ -101,6 +101,8 @@ EN (ours): Om, letter a, conqueror of death, all-pervading: be established in th
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed pp. 3 to 5, page image read twice independently on 2026-12-24 (leaves n20 to n22; see README.md), the two reads differing in one letter (भुक्तिमुक्तिप्रद and मुक्तिमुक्तिप्रद), settled on the enlarged page image as भुक्तिमुक्तिप्रद, the head line standing open as in भ. Witness: the 1925 Nirnaya Sagar print, printed pp. 420 to 423, page image read twice independently on 2026-12-24: differs in words: it reads मोहक नवमेऽक्षे for शूहक नवमेऽक्षे; it lacks शान्त between वश्यकर and चतुर्दशेऽक्षे.
 
+**Do not use in groups:** calls a power into each letter, "remover of all diseases", "who strikes down poison and fever", "conqueror of death", and also "who causes hatred" and "who brings persons under control": to someone ill, bitten or poisoned, dying or afraid of spirits it raises a false hope, and to someone who was controlled or driven out it wounds. This is not true: no letter cures, wards off death or rules another person, and an illness or a poisoning needs a doctor at once. Readable, never guidance.
+
 ## 6
 
 अथोवाच ये देवाः पृथिवीषदस्तेभ्यो नमो भगवन्तोऽनुमदन्तु  
@@ -181,6 +183,8 @@ EN (ours): Then he said: And those (powers) of Death that have breath, to them h
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 7, page image read twice independently on 2026-12-24 (leaf n24; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 420 to 423, page image read twice independently on 2026-12-24: differs in words, reading नमोनमस्तेनैतं for नमो नमस्तेनैतां.
 
+**Do not use in groups:** does homage to the powers "of Death that have breath" and asks them to "be kind": to someone dying, or to the newly bereaved, it can sound as if death could have been turned aside by a prayer. Readable, never guidance.
+
 ## 14
 
 पुनरेतस्यां सर्वात्मकत्वं भावयित्वा भावेन पूर्वमालिकामुत्पाद्या-  
@@ -210,6 +214,8 @@ EN (ours): Then, having raised it up again and walked around it, keeping it on t
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 8, page image read twice independently on 2026-12-24 (leaf n25; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints सकललोकद[र]क्षादिके. Witness: the 1925 Nirnaya Sagar print, printed pp. 420 to 423, page image read twice independently on 2026-12-24: differs in words, reading सकललोकोद्दीपिनि for सकलोद्दीपिनि; सकललोकरक्षाधिके for सकललोकदक्षादिके; सकललोकोत्पादिके for सकलोत्पादिके; नद्यन्तरं यासि for नद्यन्तरयासि; देशान्तरं यासि for देशान्तरयासि; द्वीपान्तरं यासि for द्वीपान्तरयासि; लोकान्तरं यासि for लोकान्तरयासि; वाससि for वासयसि; मुनिनोपजीव्यमाने for मुनिनोपसेव्यमाने.
 
+**Do not use in groups:** praises the string of beads as a power "who bring all under control", "who bring everything to a standstill" and "who drive away": to someone who is or was controlled, silenced or driven out it wounds, and to someone fixed on another person it can feed harm. No string of beads gives power over anyone. Readable, never guidance.
+
 ## 16
 
 प्रातरधीयानो रात्रिकृतं पापं नाशयति । सायमधीयानो  
@@ -221,3 +227,5 @@ EN (ours): One who studies it in the morning destroys the sin done at night. One
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 9, page image read twice independently on 2026-12-24 (leaf n26; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 420 to 423, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that study "destroys the sin done at night" and that a mantra murmured on the beads "gives accomplishment at once": to someone who did or suffered a wrong it can sound as if a recitation wipes the deed out, and to someone in need it raises a false hope. Neither is promised by us, and a wrong still has to be made good. Readable, never guidance.

@@ -6,9 +6,10 @@ The *Jabali Upanishad*: 23 numbered passages of prose, most of them short questi
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-27 from page images read on 2026-12-24, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
-Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP
-rows, caution lines) is not done. Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is a draft.
-The text is registered in `docs/texts.json` with `released: false`.
+Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
+caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
+review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
+`docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text जाबाल्युपनिषत्, so that is the registry's Devanagari title. The 1925 Nirnaya Sagar
 print adds ॥ १०८ ॥, its number in that book, and closes the text इति श्रीजाबाल्युपनिषत्समाप्ता. The base print has no
@@ -22,12 +23,24 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Paippaladi asks Jabali for the secret of the highest reality: the living being, the bound creature, the Lord and the
-> means to liberation (1, 2). Jabali agrees to tell (3), and says how the knowledge came to him: from the six-faced
-> one, who had it from Ishana by meditating on him (4 to 9). Pashupati, entered by the sense of I, is the living
-> being, the bound creature; the all-knowing Lord is Pashupati (11). Living beings are bound creatures as cattle are,
-> and he is their lord (12 to 15). That knowledge comes by the wearing of ash alone (16, 17). The mantras and places
-> (18, 19), the measure (20) and the meaning of the three lines (21) follow, then the fruit (22) and the close (23).
+> The Jabali Upanishad is a short talk in question and answer about the soul, its Lord and the wearing of ash (1 to
+> 23). Paippaladi asks Jabali for the secret of the highest reality: what the reality is, what the living being is,
+> what the bound creature is, who the Lord is, and what the means to liberation is (1, 2). "Well asked", says Jabali
+> (3). Paippaladi then asks where he has it from, and Jabali names the line: from the six-faced one, who had it from
+> Ishana, whose name means the Lord, by meditating on him (4 to 9).
+>
+> The answer is that Pashupati, the lord of bound creatures, when the sense of "I" has entered him, is himself the
+> living being that goes round through birth and death; the all-knowing Lord of all is Pashupati (11). Living beings
+> are called "bound creatures" with a word that also means cattle, and the text draws the picture out: cattle eat
+> grass, have no discernment, are sent about by others, are put to plowing and other work, bear every pain and are
+> tied by their masters, and as cattle have masters, so living beings have the Lord (12 to 15). The picture is of the
+> soul; it never means that any person or group is like cattle or may be owned. The knowledge of this is said to come
+> by the wearing of ash alone (17). The text gives the mantras (sacred words) and the places for the three lines of
+> ash, one mantra asking for no harm to our child, and calls this the vow of Shambhu, a name of Shiva, for one who
+> longs not to be born again (19). It gives the measure of the lines (20) and what each line stands for (21). Whoever
+> knows this and wears them, it says, is purified of great sins and lesser sins, has studied all the Vedas (the oldest
+> sacred collections), has bathed in all the sacred fords and does not return again (22). That is not true: ash gives
+> no knowledge by itself, purifies no one of a sin, undoes no wrong, and settles nothing about what follows death.
 
 ## Numbering
 
@@ -178,6 +191,70 @@ Places marked as uncertain:
   is not; "the three threefold life (verses)" was chosen.
 - 20: आ- may be "from" or "as far as"; both senses are used, as in Kalagnirudra 5.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Jabali Upanishad teaches Shiva as
+   Pashupati, the lord of bound creatures, and the wearing of ash, and it rests on the Upanishads' own belief; in a
+   mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`jabali.md`](jabali.md), copy
+   the Sanskrit exactly (a hyphen at a line end is the print's; leave it out), and give the reference and our meaning
+   in the same message. Quote only the words the row gives. The meaning beside them is the part of our own line that
+   goes with those words.
+2. Format: `Jabali 3: "साधु पृष्टं सर्वं निवेदयामि" (Well asked. I make known (to you) everything).`
+3. Hard lines apply: a line supports the point and never labels a person. Never call a person or a people पशु, "bound
+   creature", "cattle" or "animal", with this text or without it.
+4. **The ash is a sign of one tradition.** Never use 17 ("by the wearing of vibhuti alone") to tell anyone that study,
+   treatment or another way of worship is useless. Never hand 19 or 22 to someone ill, dying or bereaved, or to
+   someone who did or suffered a wrong, as if ash settled it.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| Someone asks a question that others think too simple | **3** | साधु पृष्टं सर्वं निवेदयामि | Well asked. I make known (to you) everything. Quote these words only; or the first two alone, साधु पृष्टं, "Well asked" |
+| A teaching or a claim is passed on and nobody says where it is from | **4** | कुतस्त्वया ज्ञातमिति | From where did you come to know it? Quote these words only. A fair question that Jabali answers at once, naming his teacher; ask it openly, never as a taunt |
+| Someone asks what the three lines of ash stand for (a group that shares the tradition) | **21** | याऽस्य प्रथमा रेखा सा गार्हपत्यश्चाकारो रजो भूर्लोकः स्वात्मा क्रियाशक्तिः ऋग्वेदः प्रातःसवनं प्रजापतिर्देवो देवतेति | Its first line is the Garhapatya fire, the sound a, rajas, the world of earth, one's own self, the power of action, the Rigveda, the morning pressing, and the god Prajapati is its deity. The first of three sentences; the second and third lines follow in the same form, with Vishnu and Mahadeva as their deities. Kalagnirudra 6 to 8 gives other gods for the first two |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| I notice how much of what I do turns around "I" | **11** | पशुपतिरहंकाराविष्टः संसारी जीवः | Pashupati, entered by the sense of I, is the living being in the round of birth and death. Quote these words only, and only of oneself. The point is the sense of I that binds; it never means that I, this person, am God |
+| I want to understand something and have only been told about it | **9** | तदुपासनादिति | By meditating on him. The answer to how the six-faced one came to know it from Ishana: he stayed with it himself |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its block,
+with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of guidance until a
+passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0 above covers that, so it is
+not listed as a reason here. The table is made from the caution lines in the verse file by a script, so the two agree.
+
+| Passages | Why |
+|---|---|
+| 11 | Private counsel only, and only of oneself: it says that Pashupati, "entered by the sense of I, is the living being", which can feed the delusion of someone in mania or psychosis, or who believes they are God, and it calls that living being "the bound creature", a word that also means an animal. In Index B, never guidance |
+| 13 | Says that "Living beings are called bound creatures", with a word that also means an animal: to someone who was treated as less than human it wounds, and aimed at a person or a group it is an insult. It is said of every soul before its Lord, never of some people. Never guidance |
+| 14 | Asks "How are living beings bound creatures?", with a word that also means an animal: to someone who was treated as less than human it wounds, and aimed at a person or a group it is an insult. It is said of every soul before its Lord, never of some people. Never guidance |
+| 15 | Likens living beings to cattle that "are without discernment", "are put to plowing and other work, bear every pain and are tied by their own masters": to someone who is or was enslaved, exploited at work or abused it wounds, and it never means that any person may own or drive another. The picture is of the soul and its Lord. Never guidance |
+| 17 | Says that the knowledge of the Lord comes "By the wearing of vibhuti alone", vibhuti being ash: to someone who prays, studies or seeks in another way it says that their way is useless. That is this text's belief and is not true as a fact: ash on the skin gives no knowledge. Never guidance |
+| 19 | Tells one who longs for liberation to wear the ash "so as not to be born again": to someone ill, dying or bereaved it reads as a promise about what follows death, and no mark on the skin can give that. It also names a mantra that begins "Do not (harm) us in our child": to someone who has lost a child it can sound as if the right rite would have kept the child safe, which is not true. Never guidance |
+| 22 | Says that one who wears the three lines of ash "becomes purified of great sins and lesser sins" and "does not return again": to someone who did or suffered a grave wrong it can sound as if ash wiped the deed out, and to someone dying or bereaved it is a promise nobody can make. It is not promised by us, and a wrong still has to be made good. Never guidance |
+
+The rest of the text (1 to 10, 12, 16, 18, 20, 21, 23) carries no caution. Of it, 3, 4, 21 are in Index A and 9 in
+Index B. 1, 2, 5 to 8, 10, 12, 16 and 18 are short questions and answers, 20 gives the length of the lines and 23 the
+close; they are in no index.
+
+**Leads tested.** All the caution leads held (13 and 14, 15, 19 and 22). Two cautions were added on reading every
+passage: 11 (the living being as God himself, and the word for a bound creature) and 17 ("by the wearing of vibhuti
+alone").
+
+**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
+
+- Asking for the source of a claim: Jabali 4 (Index A).
+- A question asked in good faith is welcome: Jabali 3 (Index A).
+- Ego and the sense of "I": Jabali 11 (Index B).
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
 - **2026-12-24, ingest.** Two readers transcribed the 23 passages from the page images of the 1925 Adyar print, each
@@ -194,19 +271,20 @@ Places marked as uncertain:
   base text. English changed in 20: the lines run from the eyes and the middle of the brows up to the forehead, with
   the commentary on Kalagnirudra 5, whose English changed with it. A comma was added in 19. No Sanskrit letter and no
   status changed.
+- **2026-12-29, stage 4.** Every passage was read for cautions, not only the leads. Added: How to use a line, Index A
+  (3 lines), Index B (2 lines), the do-not-use list, MAP candidates (no MAP row), and a caution line in the block of 7
+  passages (11, 13 to 15, 17, 19, 22), with their rows in `docs/caution-labels.tsv`. No Sanskrit, English line or
+  status was changed.
+- **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
+  opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
+  ours.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **13 and 14:** Never quote to a person who has been treated as less than human: apart from its image of the soul
-    and its Lord, the word can be heard as calling people animals.
-  - **15:** Never quote to someone who is or has been enslaved, exploited at work or abused: cattle beaten to work are
-    the picture here, and it is about the soul, never about any class of people.
-  - **19:** Never quote to a person who is ill, dying or bereaved as a promise that marking the body with ash ends
-    rebirth: it is a rule for a rite of one tradition.
-  - **22:** Never quote to someone who has done or suffered a grave wrong, as if ash wiped it away, nor to a dying or
-    bereaved person as a promise: it is praise of a rite.
+- **Introduction:** a draft, waiting for approval.
+- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
+  second reader has yet checked the indexes.
+- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
   is ours.

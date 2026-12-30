@@ -104,6 +104,8 @@ EN (ours): Asked by him, he made everything known, the reality: Pashupati, enter
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 66, page image read twice independently on 2026-12-24 (leaf n83; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 547 and 548, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** private counsel only, and only of oneself: it says that Pashupati, "entered by the sense of I, is the living being", which can feed the delusion of someone in mania or psychosis, or who believes they are God, and it calls that living being "the bound creature", a word that also means an animal. Readable, never guidance.
+
 ## 12
 
 के पशव इति पुनः स तमुवाच ॥ १२ ॥  
@@ -122,6 +124,8 @@ EN (ours): Living beings are called bound creatures. Because he is their lord, h
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 66, page image read twice independently on 2026-12-24 (leaf n83; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 547 and 548, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that "Living beings are called bound creatures", with a word that also means an animal: to someone who was treated as less than human it wounds, and aimed at a person or a group it is an insult. It is said of every soul before its Lord, never of some people. Readable, never guidance.
+
 ## 14
 
 स पुनस्तं होवाच कथं जीवाः पशव इति । कथं तत्पतिरिति ॥ १४ ॥  
@@ -130,6 +134,8 @@ EN (ours): He said to him again: How are living beings bound creatures? How is h
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 66, page image read twice independently on 2026-12-24 (leaf n83; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 547 and 548, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** asks "How are living beings bound creatures?", with a word that also means an animal: to someone who was treated as less than human it wounds, and aimed at a person or a group it is an insult. It is said of every soul before its Lord, never of some people. Readable, never guidance.
 
 ## 15
 
@@ -141,6 +147,8 @@ EN (ours): He said to him: Just as cattle and the rest, which eat grass, are wit
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 66, page image read twice independently on 2026-12-24 (leaf n83; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 547 and 548, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** likens living beings to cattle that "are without discernment", "are put to plowing and other work, bear every pain and are tied by their own masters": to someone who is or was enslaved, exploited at work or abused it wounds, and it never means that any person may own or drive another. The picture is of the soul and its Lord. Readable, never guidance.
 
 ## 16
 
@@ -159,6 +167,8 @@ EN (ours): Again he said to him: By the wearing of vibhuti alone.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 67, page image read twice independently on 2026-12-24 (leaf n84; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 547 and 548, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that the knowledge of the Lord comes "By the wearing of vibhuti alone", vibhuti being ash: to someone who prays, studies or seeks in another way it says that their way is useless. That is this text's belief and is not true as a fact: ash on the skin gives no knowledge. Readable, never guidance.
 
 ## 18
 
@@ -181,6 +191,8 @@ EN (ours): Again he said to him: One should gather the ash with the five Brahman
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 67, page image read twice independently on 2026-12-24 (leaf n84; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 547 and 548, page image read twice independently on 2026-12-24: differs in words, reading तिसृभिस्त्र्यायुषैस्त्रियम्बकैस्तिस्रो for तिसृभिस्त्र्यायुषैस्त्र्यम्बकैस्तिस्रो.
+
+**Do not use in groups:** tells one who longs for liberation to wear the ash "so as not to be born again": to someone ill, dying or bereaved it reads as a promise about what follows death, and no mark on the skin can give that. It also names a mantra that begins "Do not (harm) us in our child": to someone who has lost a child it can sound as if the right rite would have kept the child safe, which is not true. Readable, never guidance.
 
 ## 20
 
@@ -218,6 +230,8 @@ EN (ours): Whoever, knowing (this), makes the tripundra with ash, whether a stud
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 68, page image read twice independently on 2026-12-24 (leaf n85; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 547 and 548, page image read twice independently on 2026-12-24: differs in words, reading सर्वान्देवान्ध्यातो for सर्वान् वेदानधीतो भवति स सर्वान् देवान् ध्यातो.
+
+**Do not use in groups:** says that one who wears the three lines of ash "becomes purified of great sins and lesser sins" and "does not return again": to someone who did or suffered a grave wrong it can sound as if ash wiped the deed out, and to someone dying or bereaved it is a promise nobody can make. It is not promised by us, and a wrong still has to be made good. Readable, never guidance.
 
 ## 23
 

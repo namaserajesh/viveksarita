@@ -22,6 +22,8 @@ EN (ours): Brahmins and Kshatriyas alike make (the marks of) The threefold life 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 111, page image read twice independently on 2026-12-24 (leaf n128; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 180, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** names "Brahmins and Kshatriyas alike" and no one else for the marks of ash: to someone told that their birth gives them less it wounds. 7.8 names all four classes. Readable, never guidance.
+
 ## 5.3
 
 त्रैवर्णिकानां सर्वेषामग्निहोत्रसमुद्भवम् ।  
@@ -31,6 +33,8 @@ EN (ours): For all of the three (upper) classes (the ash is) that arising from t
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 111, page image read twice independently on 2026-12-24 (leaf n128; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 180 and 181, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** gives the chief ash to "all of the three (upper) classes": to someone told that their birth shuts them out it wounds. Nobody's birth sets their worth. Readable, never guidance.
 
 ## 5.4
 
@@ -52,6 +56,8 @@ EN (ours): That arising from the fire of fuel sticks is to be worn by a student.
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 112, page image read twice independently on 2026-12-24 (leaf n129; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** gives Shudras the ash "from the cooking fire in the house of one learned in the Veda": it hands people a lesser thing by birth, which wounds, and nobody's place is set by birth. Readable, never guidance.
+
 ## 5.6
 
 अन्येषामपि सर्वेषां धार्यं चैवानलोद्भवम् ।  
@@ -62,6 +68,8 @@ EN (ours): For all others as well, that arising from fire is to be worn. For asc
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 112, page image read twice independently on 2026-12-24 (leaf n129; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** speaks of ash "from the fire of the cremation ground": to someone newly bereaved it wounds. Readable, never guidance.
 
 ## 5.7
 
@@ -84,6 +92,8 @@ EN (ours): On this there are these verses: That Brahmin who has worn on the head
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 112, page image read twice independently on 2026-12-24 (leaf n129; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: differs in words, reading तत्रैते for अत्रैते.
 
+**Do not use in groups:** says of "that Brahmin who has worn on the head the tripundra" that such a one has studied and carried out all: it names one class only, and it can tell a student that a mark stands in for the work. Readable, never guidance.
+
 ## 5.9
 
 त्यक्तवर्णाश्रमाचारो लुप्तसर्वक्रियोऽपि यः ।  
@@ -104,6 +114,8 @@ EN (ours): Human beings who do rites having given up the wearing of ash: for the
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 113, page image read twice independently on 2026-12-24 (leaf n130; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that for those who give up the wearing of ash "there is no release from the round of birth and death, even in crores of births": to someone of another faith, or who has stopped a practice, it is a threat. We do not share it. Readable, never guidance.
+
 ## 5.11
 
 महापातकयुक्तानां पूर्वजन्मार्जितागसाम् ।  
@@ -113,6 +125,8 @@ EN (ours): In those burdened with great sins, who have gathered offenses in earl
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 113, page image read twice independently on 2026-12-24 (leaf n130; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: differs in words, reading त्रिपुण्ड्रोद्धूलनद्वेषो for त्रिपुण्ड्रोद्धूलने द्वेषो.
+
+**Do not use in groups:** says that dislike of the ash mark arises "in those burdened with great sins, who have gathered offenses in earlier births": to someone who does not wear ash, or who suffers, it is an accusation nobody can answer. Readable, never guidance.
 
 ## 5.12
 
@@ -124,6 +138,8 @@ EN (ours): Those in whom anger arises, Brahmin, at the sight of ash on the foreh
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 113, page image read twice independently on 2026-12-24 (leaf n130; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says of those who are angered by ash that one "should infer a mixing in their birth": it insults a person through their parents' marriage, and every child of parents from different castes or communities with them. Never to or about anyone. Readable, never guidance.
+
 ## 5.13
 
 येषां नास्ति मुने श्रद्धा श्रौते भस्मनि सर्वदा ।  
@@ -133,6 +149,8 @@ EN (ours): Those who at no time have faith, sage, in the ash laid down by the Ve
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 113, page image read twice independently on 2026-12-24 (leaf n130; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says of those without faith in ash that their rites of life "do not exist": to someone who does not wear it, or to parents about a child, it says that their dearest days counted for nothing. Readable, never guidance.
 
 ## 5.14
 
@@ -144,6 +162,8 @@ EN (ours): Men who strike a wearer of ash on seeing (that person): their birth f
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 113, page image read twice independently on 2026-12-24 (leaf n130; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says of men who strike a wearer of ash that "their birth from a Chandala" is to be inferred: it uses the name of a people held down by caste as an insult, and to a Dalit reader it is hate. Violence has nothing to do with birth. Never to or about anyone. Readable, never guidance.
+
 ## 5.15
 
 येषां क्रोधो भवेद्भस्मधारणे तत्प्रमाणके ।  
@@ -153,6 +173,8 @@ EN (ours): Those in whom anger arises at the wearing of ash, which has that (the
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 113, page image read twice independently on 2026-12-24 (leaf n130; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that those angered by the wearing of ash "are burdened with great sins: this is certain in scripture": to someone who objects, or who is of another faith, it is a brand and not an answer. Readable, never guidance.
 
 ## 5.16
 
@@ -164,6 +186,8 @@ EN (ours): Those who revile the tripundra revile Shiva himself. And those who we
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 113, page image read twice independently on 2026-12-24 (leaf n130; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that "those who revile the tripundra revile Shiva himself": it turns a remark about a mark into an insult to God, and such a charge can put a person in danger. Readable, never guidance.
+
 ## 5.17
 
 धिग्भस्मरहितं फालं धिग्ग्राममशिवालयम् ।  
@@ -173,6 +197,8 @@ EN (ours): Shame on a forehead without ash. Shame on a village without a temple 
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 113, page image read twice independently on 2026-12-24 (leaf n130; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: differs in words, reading भालं for फालं; धिग्विद्यामशिवाश्रयाम् for धिग्विद्यामशिवात्मिकाम्.
+
+**Do not use in groups:** cries shame on "a forehead without ash", "a village without a temple of Shiva" and knowledge that is not of Shiva: it shames a person, a family or a village for another faith or for none. Readable, never guidance.
 
 ## 5.18
 
@@ -184,6 +210,8 @@ EN (ours): The supreme strength of the fire of Rudra is declared to be ash. Ther
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 114, page image read twice independently on 2026-12-24 (leaf n131; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that "one joined with ash has strength at all times": to someone weak or ill it raises a false hope, and it can sound as if they lacked devotion. Ash gives no strength to the body. Readable, never guidance.
+
 ## 5.19
 
 भस्मनिष्ठस्य दह्यन्ते दोषा भस्माग्निसंगमात् ।  
@@ -194,6 +222,8 @@ EN (ours): For one steadfast in ash, faults are burned away by contact with the 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 114, page image read twice independently on 2026-12-24 (leaf n131; see README.md), the two reads differing in one dot (विशुद्धात्मा and विशुंद्धात्मा), settled as विशुद्धात्मा, the dot being absent in the second scan of the print, archive.org `in.ernet.dli.2015.345350`. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** praises one who dusts the whole body with ash or lies down on it: to someone with burns, a skin illness or trouble breathing it is dangerous as advice, and no fault is burned away by it. It is a practice of ascetics of one tradition. Readable, never guidance.
+
 ## 5.20
 
 भस्मसंदिग्धसर्वाङ्गो भस्मदीप्तत्रिपुण्ड्रकः ।  
@@ -203,3 +233,5 @@ EN (ours): And the person whose whole body is smeared with ash, whose tripundra 
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 114, page image read twice independently on 2026-12-24 (leaf n131; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** praises one who dusts the whole body with ash or lies down on it: to someone with burns, a skin illness or trouble breathing it is dangerous as advice, and no fault is burned away by it. It is a practice of ascetics of one tradition. Readable, never guidance.

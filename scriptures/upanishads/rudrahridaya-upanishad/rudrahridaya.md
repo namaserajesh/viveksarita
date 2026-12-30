@@ -62,6 +62,8 @@ EN (ours): Those who hate Virupaksha hate Janardana. Those who do not know Rudra
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 149, page image read twice independently on 2026-12-24 (leaf n164; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 478, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that "those who do not know Rudra do not know Keshava": to someone who worships Vishnu alone it says that they do not know their own god, and "those who hate" turns a difference of worship into an accusation. Readable, never guidance.
+
 ## 7
 
 रुद्रात् प्रवर्तते बीजं बीजयोनिर्जनार्दनः ।  
@@ -81,6 +83,8 @@ EN (ours): Rudra is made of Brahma and Vishnu; the world has the nature of Agni 
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 149, page image read twice independently on 2026-12-24 (leaf n164; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 478, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** sorts all there is into two, "everything male is Ishana" and everything female Uma: to an intersex or transgender person it can sound as if there were no place for them, and it is never a rule for what men and women should be. Readable, never guidance.
 
 ## 9
 
@@ -161,6 +165,8 @@ EN (ours): Whatever discerning person says to him: Revered Rudra, Rudra, Rudra, 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 150, page image read twice independently on 2026-12-24 (leaf n165; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 478, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that one who calls "Revered Rudra, Rudra, Rudra" is "freed from all sins": to someone who did or suffered a wrong it can sound as if a name wiped the deed out. That is not promised by us, and a wrong still has to be made good. Readable, never guidance.
+
 ## 17
 
 रुद्रो नर उमा नारी तस्मै तस्यै नमो नमः ॥ १७ ॥  
@@ -189,6 +195,8 @@ EN (ours): Rudra is the sun, Uma is the shadow: to him, to her, we bow, we bow. 
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 150, page image read twice independently on 2026-12-24 (leaf n165; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 478, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** greets Rudra as the sun and says that "Uma is the shadow": taken as a word about husbands and wives it makes the woman the shadow of the man. It is praise of a divine pair in the terms of its time. Readable, never guidance.
 
 ## 20
 
@@ -249,6 +257,8 @@ EN (ours): Wherever one may be, one should utter this mantra, all together. And 
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 151, page image read twice independently on 2026-12-24 (leaf n166; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 479, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that a "killer of a Brahmin", uttering the mantra "in the middle of water, is freed from all sins": to the family of someone killed it wounds, and to someone who did harm it can sound like leave. It is never a practice to try: deep water is a danger, above all to someone thinking of ending their life. Readable, never guidance.
 
 ## 26
 
@@ -340,6 +350,8 @@ EN (ours): All that appears as if true, standing there like the snake in a rope.
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 152, page image read twice independently on 2026-12-24 (leaf n167; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 479, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that all things appear "as if true", "like the snake in a rope": to someone for whom the world feels unreal, or who sees or hears what others do not, it can make that worse, and to someone in real danger it can sound as if the danger were imagined. Readable, never guidance.
+
 ## 35
 
 ज्ञानादेव हि संसारविनाशो नैव कर्मणा ।  
@@ -349,6 +361,8 @@ EN (ours): For the round of birth and death is destroyed only through knowledge,
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 152, page image read twice independently on 2026-12-24 (leaf n167; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 479, page image read twice independently on 2026-12-24: differs in words, reading ज्ञानेनैव for ज्ञानादेव.
+
+**Do not use in groups:** says that the round of birth and death is destroyed "only through knowledge, never through action": to someone whose life is work and care for others it can sound as if what they do were worth nothing. It speaks of liberation alone, and it is no reason to put a teacher beyond question. Readable, never guidance.
 
 ## 36
 
@@ -461,6 +475,8 @@ EN (ours): Since the oneness of consciousness is established both by reasoning a
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 154, page image read twice independently on 2026-12-24 (leaf n169; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 479 and 480, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that one who knows the oneness of consciousness is free of grief: to someone bereaved or in depression it can sound as if grief were a lack of understanding. That the sage is the ground of the whole world is said of the one self; to someone in mania or psychosis it can feed the delusion. Readable, never guidance.
+
 ## 47
 
 अधिष्ठानं समस्तस्य जगतः सत्यचिद्घनम् ।  
@@ -471,6 +487,8 @@ EN (ours): Being certain, I am the ground of the whole world, a solid mass of tr
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 154, page image read twice independently on 2026-12-24 (leaf n169; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 480, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that one who knows the oneness of consciousness is free of grief: to someone bereaved or in depression it can sound as if grief were a lack of understanding. That the sage is the ground of the whole world is said of the one self; to someone in mania or psychosis it can feed the delusion. Readable, never guidance.
+
 ## 48
 
 स्वशरीरे स्वयं ज्योतिस्स्वरूपं सर्वसाक्षिणम् ।  
@@ -480,6 +498,8 @@ EN (ours): In their own body those whose faults have worn away see the witness o
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 154, page image read twice independently on 2026-12-24 (leaf n169; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 480, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that those "whose faults have worn away" see the witness within, and that others, "covered over by maya, do not": to someone who sees nothing in meditation, or does not share the faith, it calls that a fault of their own. Readable, never guidance.
 
 ## 49
 
@@ -510,3 +530,5 @@ EN (ours): The sage who indeed knows that highest Brahman becomes Brahman itself
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 155, page image read twice independently on 2026-12-24 (leaf n170; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 480, page image read twice independently on 2026-12-24: differs in words, reading सच्चिदानन्दमातृकः for सच्चिदानन्दमात्रकः.
+
+**Do not use in groups:** says that one who knows "becomes Brahman itself": to someone who believes they are God it can feed the delusion. It is said of the one self, not of any one person. Readable, never guidance.

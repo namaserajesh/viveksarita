@@ -20,6 +20,8 @@ EN (ours): Pratardana, the son of Divodasa, came to the dear abode of Indra by b
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed pp. 170 and 171, page image read twice independently on 2026-12-24 (leaves n182 and n183; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed pp. 140 and 141, page image read twice independently on 2026-12-24: differs in words: it reads सत्या देवतेयाय for सत्यादेव नेयाय; it reads त्वाष्ट्रमहनमरुङ्मुखान् यतीन् सालावृकेभ्यः for त्वाष्ट्रमहनमवाङ्मुखान्यतीन्सालावृकेभ्यः; it reads कालकाश्यांतस्य for कालकाश्यांस्तस्य; it reads मीयते स for नामीयते स; it lacks न between मातृवधेन and पितृवधेन; it reads मुखं नीलं for मुखान्नीलं.
 
+**Do not use in groups:** Never quote to anyone who has done, suffered or is weighing violence, or to anyone grieving a pregnancy that ended: it says that no deed, not even the killing of a parent or of an unborn child, harms the world of one who understands Indra, and it could be used to excuse a crime or would wound. Readable, never guidance.
+
 ## 3.2
 
 स  
@@ -38,6 +40,8 @@ EN (ours): He said: I am breath, the self of knowing. Meditate on me, who am tha
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 171, page image read twice independently on 2026-12-24 (leaf n183; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed pp. 140, 141, 143 and 144, page image read twice independently on 2026-12-24: differs in words, reading प्राण उवा अमृतं for उवाचामृतं; सत्यसंकल्पः for सत्यसंकल्पं; आप्नोत्यमृतत्वमक्षितिं for एवाप्नोत्यमृतत्वमक्षितिं; ध्यातमिति एकभूयं for ध्यानमित्येकभूयं; प्राणा एकैकं for प्राणा भूत्वा एकैकं; वदन्तीं for वदतीं; निःश्रेयसमिति for निःश्रेयसादानमिति.
+
+**Do not use in groups:** Never quote to someone who is ill, or to a family that has lost someone young: it promises the full span of life to one who meditates so, and would sound like blame. No meditation gives a full span of life; that promise is not true. Readable, never guidance.
 
 ## 3.3
 
@@ -62,6 +66,8 @@ EN (ours): One lives with speech gone: we see the mute. One lives with sight gon
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed pp. 171 and 172, page image read twice independently on 2026-12-24 (leaves n183 and n184; see README.md), the two reads agreeing on every letter. The print has तदैनं वाव सर्वैर्नामभिः (the second time, of the dying person), a slip of type; तदैनं वाक्सर्वैर्नामभिः is stored, with the witness. Witness: the 1921 Adyar print, printed pp. 143 to 146, page image read twice independently on 2026-12-24: differs in words: it reads इति प्राण for इत्यथ खलु प्राण; it adds अथ खलु before तस्मादेतमेवोक्थमुपासीत; it reads यथाऽग्नेर्विस्फुलिङ्गा विप्रतिष्ठेरन्नेवमेवैतस्मादात्मनः for यथाग्नेर्ज्वलतो विस्फुलिङ्गा विप्रतिष्ठेरन्नेवमेवैतस्मादात्मनः; it reads लोकाः तस्यैवैष for लोकास्तस्यैषैव; it reads नेति for नैति; it reads न वाचं वदति अथास्मिन् प्राण for वाचा वदत्यथास्मिन्प्राण; it reads यथाऽग्नेर्विस्फुलिङ्गा विप्रतिष्ठेरन्नेवमेवैतस्मादात्मनः for यथाग्नेर्ज्वलतो विस्फुलिङ्गा विप्रतिष्ठेरन्नेवमेवैतस्मादात्मनः.
 
+**Do not use in groups:** Never quote to someone who is seriously ill or dying, or to a family beside a deathbed or in grief: it describes how hearing, sight and speech leave a dying person. Never quote it to someone who is mute, blind or deaf or has lost a limb, or to those close to them: it uses them as proof that a person can live without these. Readable, never guidance.
+
 ## 3.4
 
 स यदा-  
@@ -78,6 +84,8 @@ EN (ours): When that one goes out of this body, speech releases all names from i
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 172, page image read twice independently on 2026-12-24 (leaf n184; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed pp. 147 and 148, page image read twice independently on 2026-12-24: differs in words, reading भूतान्येकं भवन्ति for भूतान्येकीभवन्ति.
+
+**Do not use in groups:** Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the body and of what is attained then. Readable, never guidance.
 
 ## 3.5
 
@@ -97,6 +105,8 @@ EN (ours): Speech itself is one limb of it (knowing), held up; its measure of be
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 172, page image read twice independently on 2026-12-24 (leaf n184; see README.md), the two reads agreeing on every letter. The print has वागेवास्मा, a slip of type; वागेवास्या is stored, with the witness; the nine clauses that follow have अस्या. Witness: the 1921 Adyar print, printed pp. 148 and 149, page image read twice independently on 2026-12-24: differs in words, reading विज्ञातव्यकामाः for विज्ञातव्यं कामाः.
 
+**Do not use in groups:** Never quote to a child, or to someone hurting over the loss of a sense, a limb or the ability to have children: it counts the organs, the organ of generation among them, as limbs of knowing. Readable, never guidance.
+
 ## 3.6
 
 प्रज्ञया  
@@ -113,6 +123,8 @@ EN (ours): Having mounted speech by knowing, one attains all Samans by speech. H
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 172, page image read twice independently on 2026-12-24 (leaf n184; see README.md), the two reads agreeing on every letter. The print has जिह्वाया, a slip of type; जिह्वया is stored, with the witness. Witness: the 1921 Adyar print, printed p. 150, page image read twice independently on 2026-12-24: differs in words: it reads नामान्याप्नोति for सामान्याप्नोति; it adds हि between जिह्वया and सर्वानन्नरसानाप्नोति.
+
+**Do not use in groups:** Never quote to a child, or to someone who cannot speak, see, hear or walk or cannot have children: it ties what a person attains to these organs, the organ of generation among them. Readable, never guidance.
 
 ## 3.7
 
@@ -136,6 +148,8 @@ EN (ours): For speech, parted from knowing, would not make any name known. One s
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed pp. 172 and 173, page image read twice independently on 2026-12-24 (leaves n184 and n185; see README.md), the two reads agreeing on every letter. The print has हतौ, a slip of type; हस्तौ is stored, with the witness. Witness: the 1921 Adyar print, printed pp. 150 and 151, page image read twice independently on 2026-12-24: differs in words, reading प्रज्ञापयेदन्यत्र मे for प्रज्ञपयेदन्यत्र मे; प्रज्ञासिषमिति न for प्राज्ञासिषमिति न; प्रज्ञापयेदन्यत्र मे for प्रज्ञपयेदन्यत्र मे; गन्धं प्रज्ञासिषमिति for गन्धं प्राज्ञासिषमिति; प्रज्ञापयेदन्यत्र मे for प्रज्ञपयेदन्यत्र मे; नाहमेतद्रूपं प्रज्ञासिषमिति for नाहमेतद्रूपं प्राज्ञासिषमिति; प्रज्ञापयेदन्यत्र मे for प्रज्ञपयेदन्यत्र मे; शब्दं प्रज्ञासिषमिति for शब्दं प्राज्ञासिषमिति; प्रज्ञापयेदन्यत्र मे for प्रज्ञपयेदन्यत्र मे; नाहमेतमन्नरसं प्रज्ञासिषमिति for नाहमेतमन्नरसं प्राज्ञासिषमिति; प्रज्ञापयेतामन्यत्र मे for प्रज्ञपयेतामन्यत्र मे; नाहमेतत्कर्म प्रज्ञासिषमिति for नाहमेतत्कर्म प्राज्ञासिषमिति; सुखदुःखे किंचन for सुखदुःखं किंचन; प्रज्ञापयेदन्यत्र मे for प्रज्ञपयेदन्यत्र मे; नाहमेतत्सुखदुःखे प्रज्ञासिषमिति for नाहमेतत्सुखदुःखं प्राज्ञासिषमिति; प्रज्ञापयेदन्यत्र मे for प्रज्ञपयेदन्यत्र मे; प्रजातिं प्रज्ञासिषमिति for प्रजातिं प्राज्ञासिषमिति; प्रज्ञापयेतामन्यत्र मे for प्रज्ञपयेतामन्यत्र मे; नाहमेतामित्यां प्रज्ञासिषमिति for नाहमेतामित्यां प्राज्ञासिषमिति.
 
+**Do not use in groups:** Never quote to someone living with memory loss, or to someone who has been abused: "My mind was elsewhere; I did not know", said here of pain and of the organ of generation, could be turned against them. Readable, never guidance.
+
 ## 3.8
 
 न वाचं विजिज्ञासीत वक्तारं विद्यान्न गन्धं विजि-  
@@ -152,6 +166,8 @@ EN (ours): One should not seek to understand speech; one should know the speaker
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 173, page image read twice independently on 2026-12-24 (leaf n185; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed pp. 151 and 152, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone in pain, or to someone whose suffering needs to be heard: "One should not seek to understand happiness and pain" would dismiss it. Readable, never guidance.
+
 ## 3.9
 
 न ह्यन्यतरतो  
@@ -166,3 +182,5 @@ EN (ours): For from either one (alone) no form at all would come about. And this
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 173, page image read twice independently on 2026-12-24 (leaf n185; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed pp. 152 and 153, page image read twice independently on 2026-12-24: differs in words: it reads अर्पिताः स वा एष for अर्पिता एष; it reads यमेभ्यो लोकेभ्य उन्निनीषते एष for यमन्वानुनेषत्येष; it adds उ between यमन्वानुनेषत्येष and एवैनमसाधु.
+
+**Do not use in groups:** Never quote to someone who has done wrong or has been wronged, or to someone weighed down by guilt: "it is this that makes a person do a bad deed" could be used to excuse the harm, or heard as being cast off. Readable, never guidance.

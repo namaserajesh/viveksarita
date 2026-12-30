@@ -246,6 +246,8 @@ EN (ours): The innocent perceiving that comes in a traveler's unprepared glance,
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 72, page image read twice independently on 2026-12-24 (leaf n105; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 437, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Readable, never guidance.
+
 ## 5.23
 
 प्रशान्तसर्वसंकल्पं विगताखिलकौतुकम् ।  
@@ -820,6 +822,8 @@ EN (ours): You of good vows, for the sake of full liberation one should meditate
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 81, page image read twice independently on 2026-12-24 (leaf n114; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 439, page image read twice independently on 2026-12-24: differs in words, reading अहमस्मीत्यभिध्यायेद्ध्येयातीतं for अहमस्मीत्यभिध्यायेद्देहातीतं.
 
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Readable, never guidance.
+
 ## 5.75
 
 समाधिः संविदुत्पत्तिः परजीवैकतां प्रति ।  
@@ -1045,6 +1049,8 @@ EN (ours): Rise up, casting off from all things the dwelling on them, and dwell 
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 84, page image read twice independently on 2026-12-24 (leaf n117; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 440, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Readable, never guidance.
 
 ## 5.96
 
