@@ -189,7 +189,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 चला लक्ष्मीश्चलाः प्राणाश्चले जीवितमन्दिरे ।  
 चलाचले च संसारे धर्म एको हि निश्चलः ॥5.20॥  
 
-EN (ours): Fortune is fleeting, breath is fleeting, life in its bodily dwelling is fleeting; in this ever-changing world righteousness alone stays fixed.
+EN (ours): Fortune is fleeting, breath is fleeting, life and home are fleeting; in this ever-changing world righteousness alone stays fixed.
 
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n32, one reading): agrees apart from spelling.

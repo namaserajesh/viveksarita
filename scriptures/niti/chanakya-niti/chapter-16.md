@@ -119,7 +119,7 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2
 किं तया क्रियते लक्ष्म्या या वधूरिव केवला ।  
 या तु वेश्येव सामान्या पथिकैरपि भुज्यते ॥16.12॥  
 
-EN (ours): What use is wealth that, like a bride, belongs to one man alone? The wealth worth having is the kind that, like a courtesan, is common to all and enjoyed even by passing travelers.
+EN (ours): What use is wealth that, like a bride, belongs to one man alone? But wealth that, like a courtesan, is common to all is enjoyed even by passing travelers.
 
 Status: witness-checked  
 Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n98, one reading): it reads पूज्यते for our भुज्यते; ours kept.

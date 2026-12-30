@@ -57,7 +57,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 न विश्वसेत्कुमित्रे च मित्रे चापि न विश्वसेत् ।  
 कदाचित्कुपितं मित्रं सर्वं गुह्यं प्रकाशयेत् ॥2.6॥  
 
-EN (ours): Do not trust a bad friend, and do not trust even a good friend too far; a friend who turns angry may one day reveal all your secrets.
+EN (ours): Do not trust a bad friend, and do not trust even a friend; a friend who turns angry may one day reveal all your secrets.
 
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.

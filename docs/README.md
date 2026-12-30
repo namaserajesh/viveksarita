@@ -13,7 +13,7 @@ Every edge says how we know it:
 | `text` | the files' own structure | 9,001 |
 | `derived` | a fixed rule anyone can rerun | 1,486 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,234 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,452 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,445 |
 
 | Node type | Count |
 |---|---|
@@ -1001,15 +1001,15 @@ flowchart TD
 | [Brihajjabala 8.9](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L113) | [Skanda 14](../scriptures/upanishads/skanda-upanishad/skanda.md#L156) | identical |
 | [Brihajjabala 8.9](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L113) | [Subala 6.7](../scriptures/upanishads/subala-upanishad/subala.md#L474) | identical |
 | [Chanakya 1.4](../scriptures/niti/chanakya-niti/chapter-01.md#L34) | [Garuda Niti-sara 108.4](../scriptures/niti/garuda-niti-sara/chapter-108.md#L29) | identical |
-| [Chanakya 1.5](../scriptures/niti/chanakya-niti/chapter-01.md#L43) | [Garuda Niti-sara 108.25](../scriptures/niti/garuda-niti-sara/chapter-108.md#L197) | identical |
-| [Chanakya 1.6](../scriptures/niti/chanakya-niti/chapter-01.md#L54) | [Vidura 5.37.17](../scriptures/niti/vidura-niti/chapter-37.md#L176) | identical |
+| [Chanakya 1.5](../scriptures/niti/chanakya-niti/chapter-01.md#L45) | [Garuda Niti-sara 108.25](../scriptures/niti/garuda-niti-sara/chapter-108.md#L197) | identical |
+| [Chanakya 1.6](../scriptures/niti/chanakya-niti/chapter-01.md#L56) | [Vidura 5.37.17](../scriptures/niti/vidura-niti/chapter-37.md#L176) | identical |
 | [Chanakya 10.2](../scriptures/niti/chanakya-niti/chapter-10.md#L14) | [Uddhava 11.18.16](../scriptures/gita/uddhava-gita/chapter-18.md#L162) | identical |
 | [Chanakya 10.7](../scriptures/niti/chanakya-niti/chapter-10.md#L61) | [Niti Shataka 13](../scriptures/niti/niti-shataka/section-01.md#L145) | identical |
 | [Chanakya 12.3](../scriptures/niti/chanakya-niti/chapter-12.md#L29) | [Niti Shataka 22](../scriptures/niti/niti-shataka/section-02.md#L83) | identical |
 | [Chanakya 12.6](../scriptures/niti/chanakya-niti/chapter-12.md#L66) | [Niti Shataka 93](../scriptures/niti/niti-shataka/section-09.md#L62) | identical |
 | [Chanakya 13.12](../scriptures/niti/chanakya-niti/chapter-13.md#L104) | [Maitrayani 4.3.11](../scriptures/upanishads/maitrayani-upanishad/maitrayani.md#L507) | identical |
 | [Chanakya 13.18](../scriptures/niti/chanakya-niti/chapter-13.md#L158) | [Niti Shataka 89](../scriptures/niti/niti-shataka/section-09.md#L17) | identical |
-| [Chanakya 14.20](../scriptures/niti/chanakya-niti/chapter-14.md#L184) | [Garuda Niti-sara 108.26](../scriptures/niti/garuda-niti-sara/chapter-108.md#L205) | identical |
+| [Chanakya 14.20](../scriptures/niti/chanakya-niti/chapter-14.md#L186) | [Garuda Niti-sara 108.26](../scriptures/niti/garuda-niti-sara/chapter-108.md#L205) | identical |
 | [Chanakya 16.1](../scriptures/niti/chanakya-niti/chapter-16.md#L5) | [Vairagya Shataka 11](../scriptures/kavya/vairagya-shataka/verses-011-020.md#L5) | identical |
 | [Chanakya 17.12](../scriptures/niti/chanakya-niti/chapter-17.md#L122) | [Niti Shataka 71](../scriptures/niti/niti-shataka/section-07.md#L17) | identical |
 | [Chanakya 17.4](../scriptures/niti/chanakya-niti/chapter-17.md#L36) | [Niti Shataka 55](../scriptures/niti/niti-shataka/section-05.md#L42) | identical |
@@ -1143,13 +1143,13 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Fear | भय | 8 |
 | Forgiveness and forbearance | क्षमा | 49 |
 | Free while living | स्थितप्रज्ञ | 20 |
-| Friendship | मित्र | 36 |
+| Friendship | मित्र | 34 |
 | Giving | दान | 50 |
 | Gratitude | कृतज्ञता | 12 |
 | Greed | लोभ | 31 |
 | Grief | शोक | 12 |
-| Impermanence | अनित्य | 58 |
-| Leadership | नेतृत्व | 44 |
+| Impermanence | अनित्य | 57 |
+| Leadership | नेतृत्व | 43 |
 | Learning | विद्या | 84 |
 | Liberation | मोक्ष | 46 |
 | Lifting oneself | आत्मोद्धार | 20 |
@@ -1167,8 +1167,8 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Self-knowledge | आत्मज्ञान | 38 |
 | Silence | मौन | 15 |
 | Speech | वाक् | 77 |
-| The company one keeps | सङ्ग | 47 |
-| The fool | मूर्ख | 29 |
+| The company one keeps | सङ्ग | 46 |
+| The fool | मूर्ख | 27 |
 | The good person | साधु | 32 |
 | The restless mind | मनस् | 53 |
 | The right time | काल | 26 |

@@ -177,6 +177,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   all 215 verses stay witness-checked.
 
 ### Changed
+- English meanings of 14 Chanakya Niti verses and 11 Krishna Niti blocks, after an outside reader's Sanskrit-first reading
+  of both books (GitHub issue #229, batches 16 and 17). Each reported place was judged against the Sanskrit; five were
+  not taken, and each README says why. Six more Chanakya Niti verses carry a "Do not use in groups" line (115 in all). No
+  Sanskrit letter and no status changed.
 - Chandogya Upanishad, adhyayas 5 to 8 (unreleased): the English compared with Max Muller's 1879 translation, as adhyayas
   1 to 4 were. 23 lines reworded where they stood close to it, and four passages changed in sense to follow the commentary
   in the base print (5.24.4, 6.7.3, 6.7.5, 6.13.2). One question, shared with Brihadaranyaka 6.1.8 to 6.1.12, changed there too.

@@ -179,7 +179,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026
 अस्माकं मधुदानभोगरहितं नष्टं चिरात्सञ्चितं  
 निर्वाणादिति नैजपादयुगलं घर्षन्त्यहो मक्षिकाः ॥11.18॥  
 
-EN (ours): The virtuous should give away food and wealth and never hoard them; the fame of Karna, Bali and Vikramaditya stands even today. Look how the bees rub their feet together in grief that the honey they hoarded so long, never given away or enjoyed, is lost.
+EN (ours): The virtuous should give away food and wealth and never hoard them; the fame of Karna, Bali and Vikramaditya stands even today. Look how the bees rub their feet together over its loss, saying: our honey, hoarded so long and never given away or enjoyed, is gone.
 
 Status: print-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked 2026-11-22 (p. 64, leaf n67; two independent reads agree with this text). Corrected 2026-11-22: धर्षन्त्यहो → घर्षन्त्यहो (rub; 1905 print, whose commentary reads दोनों पाओंको घिसाकरती हैं; the second copy reads घर्षन्यहो).

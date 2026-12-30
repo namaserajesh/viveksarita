@@ -179,7 +179,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026
 यथा सुधायाममरेषु सत्यां  
 स्वर्गाङ्गनानामधरासवे रुचिः ॥10.18॥  
 
-EN (ours): Though my mind delights above all in the language of the gods, I still hanker after other languages, just as the immortals, who have nectar, still relish the wine of heavenly women's lips.
+EN (ours): Though my understanding of the language of the gods is excellent, I still hanker after other languages, just as the immortals, who have nectar, still relish the wine of heavenly women's lips.
 
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n61, one reading): it reads सुराणाममृते च सेविते for our सुधायाममरेषु सत्यां; ours kept.

@@ -288,7 +288,7 @@ Check: small differences from the critical edition (spelling, one word or an end
 तादृशो हन्यते बालो यस्य सत्यमनिश्चितम् ।  
 सत्यानृते विनिश्चित्य ततो भवति धर्मवित् ॥8.49.30॥  
 
-EN (ours): A fool for whom truth is unsettled comes to grief like that; only by settling what is true and what is false does one come to know dharma.
+EN (ours): A fool for whom truth is unsettled is destroyed like that; only by settling what is true and what is false does one come to know dharma.
 
 Status: witness-checked  
 Check: the base wording differs from the critical edition in at least one line; base reading kept.

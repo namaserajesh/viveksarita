@@ -133,6 +133,8 @@ EN (ours): Better no kingdom than a bad king's kingdom, better no friend than a 
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n36, two readings, the second by the main session). Corrected 2026-12-29: कुदारदारः → कुदारदाराः (the 1905 print and the Lahore 1888 print agree; the plural the line needs; both print दारा without the visarga).
 
+**Do not use in groups:** misogyny.
+
 ## 6.14
 कुराजराज्येन कुतः प्रजासुखं  
 कुमित्रमित्रेण कुतोऽभिनिर्वृतिः ।  
@@ -143,6 +145,8 @@ EN (ours): How can subjects be happy in a bad king's kingdom, how can one find p
 
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n37, two readings, the second by the main session). Corrected 2026-12-29: कुशिष्यशिष्यमध्यापयतः → कुशिष्यमध्यापयतः (the 1905 print and the Lahore 1888 print agree; a word was doubled and the line ran two syllables long). It also reads कुतो निवृत्तिः for our कुतोऽभिनिर्वृतिः; ours kept.
+
+**Do not use in groups:** misogyny.
 
 ## 6.15
 सिंहादेकं बकादेकं शिक्षेच्चत्वारि कुक्कुटात् ।  
@@ -187,7 +191,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026
 EN (ours): Mating in secret, storing up from time to time, vigilance, and distrust: learn these five from the crow.
 
 Status: witness-checked  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n38, one reading): it reads गूढं च मैथुनं धार्ष्ट्यं for our गूढमैथुनचारित्वं; काले चालयसंग्रहम् for our काले काले च सङ्ग्रहम्; अप्रमादम् for our अप्रमत्तम्; ours kept.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n38, one reading): it reads गूढं च मैथुनं धार्ष्ट्यं for our गूढमैथुनचारित्वं; काले चालयसंग्रहम् for our काले काले च सङ्ग्रहम्; अप्रमादम् for our अप्रमत्तम्; ours kept. Our reading names four things where the verse says five; the print's reading has boldness (धार्ष्ट्यम्) as one of the five.
 
 **Do not use in groups:** sexual content.
 

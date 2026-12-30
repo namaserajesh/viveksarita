@@ -48,7 +48,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026
 व्योम्नि स्थितं रविशशिग्रहणं प्रशस्तं  
 जानाति यो द्विजवरः स कथं न विद्वान् ॥9.5॥  
 
-EN (ours): No messenger travels through the sky, no news moves there, no one has announced it beforehand and no meeting takes place, yet the excellent brahmin correctly foretells eclipses of the sun and moon; how can he not be learned?
+EN (ours): No messenger travels through the sky, no news moves there, no one has announced it beforehand and no meeting takes place, yet the excellent brahmin knows correctly the eclipse of the sun and moon in the sky; how can he not be learned?
 
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n53, one reading): agrees apart from spelling.

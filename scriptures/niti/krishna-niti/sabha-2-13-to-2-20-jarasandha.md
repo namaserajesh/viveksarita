@@ -287,7 +287,7 @@ Check: the base wording differs from the critical edition in at least one line; 
 तस्यां वयममित्रघ्न निवसामोऽकुतोभयाः ।  
 आलोच्य गिरिमुख्यं तं मागधं तीर्णमेव च ॥2.13.51cd+52ab॥  
 
-EN (ours): We live in it, slayer of foes, with no fear from any side; reflecting on that great mountain, and on the Magadhan threat as now behind them,
+EN (ours): We live in it, slayer of foes, with no fear from any side; reflecting on that great mountain, and on the Magadhan (danger) as now crossed,
 
 Status: witness-checked  
 Check: the base wording differs from the critical edition in at least one line; base reading kept.
@@ -464,7 +464,7 @@ Check: the other lines show small differences from the critical edition (spellin
 साम्राज्यमिच्छतस्ते तु सर्वाकारं युधिष्ठिर ।  
 निग्राह्यलक्षणं प्राप्तिर्धर्मार्थनयलक्षणैः ॥2.14.12ab॥  
 
-EN (ours): But you, Yudhishthira, want empire in every form; it is won through the marks of subduing (enemies), and of right, wealth and policy.
+EN (ours): But you, Yudhishthira, want empire in every form; its attainment is marked by the subduing (of enemies), through the marks of right, wealth and policy.
 
 Status: single-source  
 Check: the other lines show small differences from the critical edition (spelling, one word or an ending); line 1 of this block is not in the critical edition (in the CE apparatus).
@@ -588,7 +588,7 @@ Check: agrees with the critical edition.
 सुनयस्यानपायस्य संयोगे परमः क्रमः ।  
 सङ्गत्या जायतेऽसाम्यं साम्यं च न भवेद्द्वयोः ॥2.16.4॥  
 
-EN (ours): Good policy free of error, applied to the matter, is the best way forward; when two sides meet, one gains the upper hand, for the two do not stay equal.
+EN (ours): In an encounter, good policy free of error is the best way forward; when two sides meet, one gains the upper hand, for the two do not stay equal.
 
 Status: witness-checked  
 Check: the base wording differs from the critical edition in at least one line; base reading kept; line 1 has संयोगे (in the encounter) where the critical edition reads saṃyuge (in battle), and line 2 reads सङ्गत्या जायतेऽसाम्यं (meeting produces inequality) where it reads saṃśayo jāyate sāmye (when they are equal, the outcome is in doubt).

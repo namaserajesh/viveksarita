@@ -110,7 +110,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. 
 दूरागतं पथि श्रान्तं वृथा च गृहमागतम् ।  
 अनर्चयित्वा यो भुङ्क्ते स वै चाण्डाल उच्यते ॥15.11॥  
 
-EN (ours): One who eats without first honoring a guest who has come from far away, tired from the road and arriving unannounced, is called a chandala.
+EN (ours): One who eats without first honoring a guest who has come from far away, tired from the road, and has come to the house with no purpose of his own, is called a chandala.
 
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n91, one reading): agrees apart from spelling.

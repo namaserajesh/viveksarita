@@ -40,6 +40,8 @@ EN (ours): Even a learned man comes to grief by teaching a foolish pupil, by sup
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n7, one reading): agrees apart from spelling.
 
+**Do not use in groups:** misogyny.
+
 ## 1.5
 दुष्टा भार्या शठं मित्रं भृत्यश्चोत्तरदायकः ।  
 ससर्पे च गृहे वासो मृत्युरेव न संशयः ॥1.5॥  
@@ -129,7 +131,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026
 वरयेत्कुलजां प्राज्ञो विरूपामपि कन्यकाम् ।  
 रूपशीलां न नीचस्य विवाहः सदृशे कुले ॥1.14॥  
 
-EN (ours): A wise man should marry a girl of good family even if she is plain, and should not marry a beautiful girl from a low family; marriage belongs between families of equal standing.
+EN (ours): A wise man should marry a girl of good family even if she is plain, and should not marry the beautiful, well-conducted daughter of a low man; marriage belongs between families of equal standing.
 
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n9, one reading): agrees apart from spelling.

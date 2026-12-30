@@ -125,7 +125,7 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2
 मानेन तृप्तिर्न तु भोजनेन  
 ज्ञानेन मुक्तिर्न तु मण्डनेन ॥17.12॥  
 
-EN (ours): Giving adorns the hand more than a bracelet does; bathing purifies more than sandalwood paste; respect satisfies more than food; knowledge, more than adornment, brings liberation.
+EN (ours): The hand (shines) by giving, not by a bracelet; purity comes by bathing, not by sandalwood paste; contentment by respect, not by food; liberation by knowledge, not by adornment.
 
 Status: witness-checked  
 Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: read 2026-12-29 (leaf n104, one reading): agrees apart from spelling.

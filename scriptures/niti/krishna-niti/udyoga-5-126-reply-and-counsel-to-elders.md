@@ -260,7 +260,7 @@ Check: the base wording differs from the critical edition in at least one line; 
 प्रत्यक्षमेतद्भवतां यद्वक्ष्यामि हितं वचः ।  
 भवतामानुकूल्येन यदि रोचेत भारताः ॥5.126.35॥  
 
-EN (ours): What I am about to say for your good is plain before your eyes, if it pleases you, Bharatas.
+EN (ours): What I am about to say for your good is plain before your eyes, with your goodwill, if it pleases you, Bharatas.
 
 Status: witness-checked  
 Check: agrees with the critical edition.
