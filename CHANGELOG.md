@@ -89,6 +89,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
 ### Fixed
+- Mandukya Karika (unreleased): all 215 verses were copied twice more from the page images, blind, by separate readers,
+  and compared by script (GitHub issue #235, F3). 209 verses agree in every letter; the page was looked at again for the
+  other six. Six spellings that waited for two reads now follow the print (3.10, 3.45, 4.1, 4.24, 4.86, 4.96), and four
+  printer's slips are recorded on the Check lines with the text unchanged (4.5, 4.8, 4.60, 4.71). No status moved.
 - Chanakya Niti and Krishna Niti read whole against old prints (Rajesh Namase, 2026-12-29), 913 verses and passages. Forty-three had a wrong
   letter or word and now follow the print, 23 in the Chanakya Niti and 20 in the Krishna Niti; the two READMEs list each one. Three
   English lines follow: Chanakya 12.13 (battle, not Krishna's feet, is the festival), Chanakya 16.6 and Krishna Niti 2.13.61. The Check
