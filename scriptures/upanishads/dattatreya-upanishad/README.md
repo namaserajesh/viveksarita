@@ -27,16 +27,28 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Brahma asks Narayana for the taraka, the mantra that carries across, and is told to meditate on Narayana's abode,
-> made of truth, bliss and consciousness; those who always say "I am Datta", that is, Dattatreya, are free of the
-> round of birth and death (1.1). Brahma meditates on Dattatreya as Vishnu and Narayana (1.1). The mantras of
-> Dattatreya follow. The whole world stands in the seed of his one-syllabled mantra, like what stands in the seed of a
-> banyan (1.2), and then come mantras of six, eight, twelve and sixteen syllables (1.3 to 1.6). The last of these is
-> to be told only to a devoted student of good qualities; one may sooner give breath or eyes, the text says, than give
-> it away (1.6). A mantra in verse calls on him as Hari, Krishna, mad one, child and ocean of knowledge (1.7). A long
-> mantra then does homage to the son of Atri, who is content with being remembered and no more; it asks him to take
-> away disease, sorrow and poverty, and it also has calls to bring others under control, to drive away and to kill
-> (2.1). Whoever studies this daily is said to be freed from all sins and to become liberated while living (3.1).
+> This short Upanishad gives the mantras, the sacred formulas for reciting, of Dattatreya (1.2 to 2.1). Brahma asks
+> Narayana for the taraka, that which carries across, and is told to meditate on Narayana's abode, made of truth,
+> bliss and consciousness; the text says that those who always say "I am Datta", that is, Dattatreya, do not wander in
+> the round of birth and death (1.1). We do not promise that. Brahma meditates on Dattatreya as Vishnu and Narayana
+> (1.1). The mantras of Dattatreya follow. The text says that the whole world stands in the seed of his one-syllabled
+> mantra, like what stands in the seed of a banyan (1.2), and then gives mantras of six, eight, twelve and sixteen
+> syllables (1.3 to 1.6). It says that the six-syllabled mantra makes all prosperity grow (1.3). That is not true: no
+> mantra makes anyone prosper. It says that whoever knows the twelve-syllabled mantra becomes one with him (1.5) and
+> that whoever studies the sixteen-syllabled one daily becomes liberated (1.6); we do not promise that. The
+> sixteen-syllabled mantra is to be told only to a devoted student of good qualities, intent on great service; breath,
+> honor, the eye and the ear may be given, the text says, and one may cut off sixteen heads, but this mantra is not to
+> be given (1.6). That is its way of saying how closely the mantra is guarded; no one may act on those words. A mantra
+> in verse calls on him as Hari, Krishna, mad one, sky-clad one, child, pishacha, a flesh-eating spirit, and ocean of
+> knowledge, and the text says that by it "the faults of a birth without Brahman" are wiped out (1.7). No birth is a
+> fault. A long mantra then does homage to the son of Atri, who is content with being remembered and no more; it has
+> calls to bring others under control, to make them hostile, to drive them away and to kill, and it asks him to turn
+> away diseases and to drive off sorrow and poverty (2.1). No one may use those calls against another person, and none
+> of it is true: a mantra gives no power over anyone, cures no disease and ends no poverty. An illness needs a doctor.
+> The text says that whoever studies this daily purifies a hundred before and a hundred after, is freed from the
+> killing of a Brahmin, the killing of a cow and all sins, that such a person alone is a Brahmin, and that such a
+> person becomes liberated while living (3.1). That is not true of sin: daily study undoes no killing and no other
+> wrong deed, and it makes no one worth more than another. We do not promise liberation.
 
 ## Numbering
 

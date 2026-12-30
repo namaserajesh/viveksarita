@@ -27,28 +27,53 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Sages ask Brahma, the creator, who the highest God is and of what death is afraid (1.2). He answers that Krishna is
-> the highest deity, and that death is afraid of him as Govinda, the one known by the cows, the earth and the Vedas
-> (1.3, 1.5). He describes the form to hold in mind: a cowherd with the luster of a cloud, two-armed, wearing a
-> garland of forest flowers, among cowherds, cowherd women and cows (1.7 to 1.10). He gives a mantra in five parts
-> that carries Krishna's names (1.11 to 1.13), and says that devotion is to fix the mind on him with no hope of gain
-> in this world or the next (1.14). He teaches worship with a drawn diagram as Krishna's seat (1.18), and tells how he
-> made the world from the syllables of the mantra (1.25). His hymn praises Krishna as lord of the universe, flute
-> player and slayer of demons, and asks him for rescue from pain, sickness and the round of birth and death (1.34 to
-> 1.45). The first part ends by naming Krishna alone the highest God (1.49).
+> This Upanishad, in two parts, teaches the worship of Krishna as Gopala, the cowherd, and gives his mantra, a sacred
+> formula for reciting (1.1 to 2.68). Sages ask Brahma who the highest God is, of what death is afraid, by
+> understanding whom everything becomes understood, and by what this universe goes round (1.2). He answers that
+> Krishna is the highest deity and that death is afraid of him as Govinda, the one known by the cows, the earth and
+> the Vedas; whoever meditates on him, sounds his mantra and serves him with devotion, he says, becomes deathless
+> (1.3, 1.5). We do not promise that; it is the text's word about death. He describes the form to hold in mind: in the
+> dress of a cowherd, with the luster of a cloud, two-armed, wearing a garland of forest flowers, among cowherds,
+> cowherd women and cows (1.7 to 1.9), and says that one who thinks of this Krishna becomes free from the round of
+> birth and death (1.10). He gives a mantra in five parts, Krishnaya, Govindaya, Gopijana, Vallabhaya and Svaha, and
+> says that one who murmurs it attains Brahman, the highest reality, that whoever utters it again and again has that
+> goal quickly, and that there can be no other goal (1.11 to 1.13). Devotion, he says, is the fixing of the mind on
+> Krishna "with no expectation of any limiting condition here or hereafter" (1.14). He teaches worship on a seat drawn
+> as a golden lotus of eight petals, and the text promises that by this worship everything comes to be for that person
+> (1.18). That promise is not true: no rite makes everything come to be for anyone. Two verses keep lasting
+> accomplishment and lasting happiness for the wise who serve him on that seat, "and no one else" (1.19, 1.20). That
+> is not true: lasting happiness is not kept for one way of worship. The text promises that he will show the form of
+> his own self to those who murmur the mantra (1.23). We do not promise that. He tells how he made the world from the
+> syllables of the mantra (1.25). His hymn praises Krishna as the Lord of the universe (1.34), as the destroyer of the
+> line of Kamsa and the slayer of Keshin and Chanura (1.38), as the one who delights in the sound of the flute (1.39)
+> and as the destroyer of sin (1.41), and asks him: "The serpent that is pain of mind and sickness of body has bitten
+> me: lift me out" (1.43). This is a prayer, not a cure: sickness of body or of mind needs a doctor. The first part
+> promises that one who murmurs the mantra will cross over the round of birth and death (1.46), and it ends by naming
+> Krishna alone the highest God (1.49). We do not promise that crossing.
 >
-> The second part opens with a story. The women of Vraja, who hold Krishna dearest, are to take food to the sage
-> Durvasas (2.1, 2.12). The river Yamuna will let them cross if they say that Krishna is chaste, and later if they
-> remember the sage, who has just eaten their food, as one who eats only grass (2.2 to 2.4). Gandharvi, the best among
-> them, asks how either can be true (2.5). The sage answers that the self is not the enjoyer, a word that also means
-> the eater (2.6 to 2.11), and that Krishna is the witness (2.13).
+> The second part opens with a story: the women of Vraja, the cowherd country of Krishna, full of desire after staying
+> the night, speak to him, and they are to give alms to a Brahmin, Durvasas (2.1). Krishna tells them that the river
+> Yamuna will give them a way if they say that Krishna is a chaste student; he says that by remembering him the impure
+> becomes pure and even rivers too deep to touch the bottom become fordable (2.2). That is not true: no words make
+> deep or fast water safe to cross, and no remembering makes a person pure. They cross and feed the sage, who tells
+> them to remember him as one who eats only durva grass, and the river will give them a way back (2.3, 2.4).
+> Gandharvi, the best among them, asks how either can be true (2.5). The sage answers that the self is different from
+> space, air, fire, water and earth, and asks: "For I am that self: how can I become the enjoyer?" (2.6 to 2.11). He
+> speaks of two birds, one the enjoyer and the other the witness, who does not enjoy, and says that this other is
+> Krishna (2.13). These words about the self excuse no one who has harmed another person.
 >
-> He then repeats what the god Narayana taught Brahma (2.17, 2.68). Mathura is the city of Gopala, Krishna the
-> cowherd, with forests around it and twelve divine forms (2.20, 2.21, 2.26). The worshiper is to hold the thought: I
-> am Gopala (2.30). The three letters of Om stand for Balarama, Pradyumna and Aniruddha, and its half measure for
-> Krishna (2.42, 2.43). One is to meditate on him in the heart, with four arms or as the cowherd with flute and horn
-> (2.46 to 2.49), and what he wears and holds is given a meaning (2.52 to 2.59). Near the end stand homage to Gopala
-> (2.64), a verse on the one God hidden in all beings (2.65) and homage to all the gods (2.66).
+> He then tells what the god Narayana taught Brahma in the beginning (2.17 to 2.19). Narayana calls Mathura, guarded
+> by the discus, the city of Gopala (2.20), names the twelve forests around it (2.21) and speaks of twelve forms
+> there; those who worship the twelfth, he says, cross over death and gain liberation (2.26). We do not promise that.
+> The worshiper is told to hold the thought "I am Gopala", meant of the highest Brahman, whose self is Krishna, and
+> the text says that such a person reaches liberation and becomes Gopala (2.30). The text says that the son of Rohini
+> is born of the letter a, Pradyumna of u and Aniruddha of m, and that Krishna has the half measure as his self (2.42,
+> 2.43); Gopala, it says, is born of the syllable Om, and one who meditates on him "in Mathura above all" reaches
+> liberation (2.45). We do not promise that, and no place makes a prayer or a death better. One is to meditate on him
+> standing in the lotus of the heart, four-armed and golden, or else as holding the flute and the horn (2.46 to 2.49),
+> and what he wears and holds is given a meaning (2.52 to 2.59). Near the end stand homage to Gopala (2.64), a verse
+> on the one God hidden in all beings (2.65) and homage to all the gods (2.66). The sage says that the teaching came
+> from Brahma to the sons of Brahma, and that he heard it from the sage Narada (2.68).
 
 ## Numbering
 
