@@ -783,14 +783,14 @@ flowchart TD
 | [Annapurna 5.57](../scriptures/upanishads/annapurna-upanishad/annapurna-5.md#L565) | [Yoga Vasistha 6.1.26.8](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L42) | near, 0.7 |
 | [Annapurna 5.81](../scriptures/upanishads/annapurna-upanishad/annapurna-5.md#L805) | [Maha 5.28](../scriptures/upanishads/maha-upanishad/maha-5.md#L275) | near, 0.667 |
 | [Annapurna 5.91](../scriptures/upanishads/annapurna-upanishad/annapurna-5.md#L905) | [Yoga Vasistha 6.1.120.13](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L255) | near, 0.657 |
-| [Atharvashiras 62](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L611) | [Shvetashvatara 3.3](../scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-3.md#L28) | near, 0.651 |
-| [Atharvashiras 67](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L671) | [Bhasmajabala 1.5](../scriptures/upanishads/bhasmajabala-upanishad/bhasmajabala.md#L61) | near, 0.649 |
-| [Atharvashiras 68](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L684) | [Brihajjabala 8.2](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L14) | near, 0.929 |
-| [Atharvashiras 68](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L684) | [Paingala 4.29](../scriptures/upanishads/paingala-upanishad/paingala.md#L785) | near, 0.787 |
-| [Atharvashiras 70](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L713) | [Jabali 23](../scriptures/upanishads/jabali-upanishad/jabali.md#L222) | near, 0.929 |
-| [Atharvashiras 70](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L713) | [Muktika 2.2.77](../scriptures/upanishads/muktika-upanishad/muktika.md#L1403) | near, 0.929 |
-| [Atharvashiras 70](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L713) | [Paingala 4.32](../scriptures/upanishads/paingala-upanishad/paingala.md#L822) | near, 0.929 |
-| [Atharvashiras 70](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L713) | [Rudrakshajabala 49](../scriptures/upanishads/rudrakshajabala-upanishad/rudrakshajabala.md#L500) | near, 0.684 |
+| [Atharvashiras 62](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L635) | [Shvetashvatara 3.3](../scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-3.md#L28) | near, 0.651 |
+| [Atharvashiras 67](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L699) | [Bhasmajabala 1.5](../scriptures/upanishads/bhasmajabala-upanishad/bhasmajabala.md#L61) | near, 0.649 |
+| [Atharvashiras 68](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L714) | [Brihajjabala 8.2](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L14) | near, 0.929 |
+| [Atharvashiras 68](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L714) | [Paingala 4.29](../scriptures/upanishads/paingala-upanishad/paingala.md#L785) | near, 0.787 |
+| [Atharvashiras 70](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L745) | [Jabali 23](../scriptures/upanishads/jabali-upanishad/jabali.md#L236) | near, 0.929 |
+| [Atharvashiras 70](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L745) | [Muktika 2.2.77](../scriptures/upanishads/muktika-upanishad/muktika.md#L1403) | near, 0.929 |
+| [Atharvashiras 70](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L745) | [Paingala 4.32](../scriptures/upanishads/paingala-upanishad/paingala.md#L822) | near, 0.929 |
+| [Atharvashiras 70](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L745) | [Rudrakshajabala 49](../scriptures/upanishads/rudrakshajabala-upanishad/rudrakshajabala.md#L500) | near, 0.684 |
 | [Atmabodha 1.1](../scriptures/upanishads/atmabodha-upanishad/atmabodha.md#L5) | [Narayana 4](../scriptures/upanishads/narayana-upanishad/narayana.md#L51) | near, 0.827 |
 | [Atmabodha 1.5](../scriptures/upanishads/atmabodha-upanishad/atmabodha.md#L50) | [Brihadaranyaka 4.4.19](../scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-4.md#L1123) | near, 0.694 |
 | [Bhasmajabala 2.10](../scriptures/upanishads/bhasmajabala-upanishad/bhasmajabala.md#L272) | [Taittiriya 2.8](../scriptures/upanishads/taittiriya-upanishad/taittiriya-2.md#L152) | near, 0.969 |
@@ -869,12 +869,12 @@ flowchart TD
 | [Gopala Tapini 2.64](../scriptures/upanishads/gopala-tapini-upanishad/gopala-tapini-2.md#L730) | [Tarasara 3.3](../scriptures/upanishads/tarasara-upanishad/tarasara.md#L174) | near, 0.821 |
 | [Gopala Tapini 2.64](../scriptures/upanishads/gopala-tapini-upanishad/gopala-tapini-2.md#L730) | [Tarasara 3.8](../scriptures/upanishads/tarasara-upanishad/tarasara.md#L227) | near, 0.652 |
 | [Hayagriva 19](../scriptures/upanishads/hayagriva-upanishad/hayagriva.md#L216) | [Paingala 3.5](../scriptures/upanishads/paingala-upanishad/paingala.md#L405) | near, 0.75 |
-| [Jabali 20](../scriptures/upanishads/jabali-upanishad/jabali.md#L185) | [Kalagnirudra 5](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L51) | near, 0.68 |
-| [Jabali 21](../scriptures/upanishads/jabali-upanishad/jabali.md#L195) | [Kalagnirudra 6](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L60) | near, 0.647 |
-| [Jabali 21](../scriptures/upanishads/jabali-upanishad/jabali.md#L195) | [Kalagnirudra 7](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L70) | near, 0.875 |
-| [Jabali 21](../scriptures/upanishads/jabali-upanishad/jabali.md#L195) | [Kalagnirudra 8](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L80) | near, 0.872 |
-| [Jabali 22](../scriptures/upanishads/jabali-upanishad/jabali.md#L209) | [Kalagnirudra 9](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L90) | near, 0.84 |
-| [Jabali 23](../scriptures/upanishads/jabali-upanishad/jabali.md#L222) | [Rudrakshajabala 49](../scriptures/upanishads/rudrakshajabala-upanishad/rudrakshajabala.md#L500) | near, 0.65 |
+| [Jabali 20](../scriptures/upanishads/jabali-upanishad/jabali.md#L197) | [Kalagnirudra 5](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L53) | near, 0.68 |
+| [Jabali 21](../scriptures/upanishads/jabali-upanishad/jabali.md#L207) | [Kalagnirudra 6](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L62) | near, 0.647 |
+| [Jabali 21](../scriptures/upanishads/jabali-upanishad/jabali.md#L207) | [Kalagnirudra 7](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L72) | near, 0.875 |
+| [Jabali 21](../scriptures/upanishads/jabali-upanishad/jabali.md#L207) | [Kalagnirudra 8](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L82) | near, 0.872 |
+| [Jabali 22](../scriptures/upanishads/jabali-upanishad/jabali.md#L221) | [Kalagnirudra 9](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L92) | near, 0.84 |
+| [Jabali 23](../scriptures/upanishads/jabali-upanishad/jabali.md#L236) | [Rudrakshajabala 49](../scriptures/upanishads/rudrakshajabala-upanishad/rudrakshajabala.md#L500) | near, 0.65 |
 | [Kaivalya 11](../scriptures/upanishads/kaivalya-upanishad/kaivalya.md#L116) | [Shvetashvatara 1.14](../scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-1.md#L139) | near, 0.684 |
 | [Kaivalya 8](../scriptures/upanishads/kaivalya-upanishad/kaivalya.md#L83) | [Maha 1.14](../scriptures/upanishads/maha-upanishad/maha-1.md#L142) | near, 0.698 |
 | [Kalagnirudra 2](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L15) | [Rudrakshajabala 46](../scriptures/upanishads/rudrakshajabala-upanishad/rudrakshajabala.md#L461) | near, 0.776 |
@@ -935,7 +935,7 @@ flowchart TD
 | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.36.1](../scriptures/niti/vidura-niti/chapter-36.md#L5) | near, 0.622 |
 | [Adhyatma 2.3](../scriptures/upanishads/adhyatma-upanishad/adhyatma.md#L49) | [Akshi 2.41](../scriptures/upanishads/akshi-upanishad/akshi.md#L455) | identical |
 | [Adhyatma 2.3](../scriptures/upanishads/adhyatma-upanishad/adhyatma.md#L49) | [Akshi 2.42](../scriptures/upanishads/akshi-upanishad/akshi.md#L467) | identical |
-| [Akshamalika 16](../scriptures/upanishads/akshamalika-upanishad/akshamalika.md#L213) | [Narayana 5](../scriptures/upanishads/narayana-upanishad/narayana.md#L67) | identical |
+| [Akshamalika 16](../scriptures/upanishads/akshamalika-upanishad/akshamalika.md#L219) | [Narayana 5](../scriptures/upanishads/narayana-upanishad/narayana.md#L67) | identical |
 | [Akshi 2.7](../scriptures/upanishads/akshi-upanishad/akshi.md#L94) | [Yoga Vasistha 6.1.126.11](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L328) | identical |
 | [Amritabindu 1](../scriptures/upanishads/amritabindu-upanishad/amritabindu.md#L5) | [Maitrayani 4.3.6](../scriptures/upanishads/maitrayani-upanishad/maitrayani.md#L393) | identical |
 | [Amritabindu 2](../scriptures/upanishads/amritabindu-upanishad/amritabindu.md#L16) | [Chanakya 13.12](../scriptures/niti/chanakya-niti/chapter-13.md#L104) | identical |
@@ -969,8 +969,8 @@ flowchart TD
 | [Annapurna 4.92](../scriptures/upanishads/annapurna-upanishad/annapurna-4.md#L917) | [Yoga Vasistha 5.93.1](../scriptures/vedanta/yoga-vasistha/upasama-5.md#L427) | identical |
 | [Annapurna 5.100](../scriptures/upanishads/annapurna-upanishad/annapurna-5.md#L995) | [Yoga Vasistha 6.1.122.8](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L275) | identical |
 | [Annapurna 5.58](../scriptures/upanishads/annapurna-upanishad/annapurna-5.md#L575) | [Yoga Vasistha 6.1.26.8](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L42) | identical |
-| [Atharvashiras 64](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L635) | [Katha 2.2.12](../scriptures/upanishads/katha-upanishad/adhyaya-2-valli-2.md#L135) | identical |
-| [Atharvashiras 64](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L635) | [Katha 2.2.13](../scriptures/upanishads/katha-upanishad/adhyaya-2-valli-2.md#L146) | identical |
+| [Atharvashiras 64](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L659) | [Katha 2.2.12](../scriptures/upanishads/katha-upanishad/adhyaya-2-valli-2.md#L135) | identical |
+| [Atharvashiras 64](../scriptures/upanishads/atharvashiras-upanishad/atharvashiras.md#L659) | [Katha 2.2.13](../scriptures/upanishads/katha-upanishad/adhyaya-2-valli-2.md#L146) | identical |
 | [Atma 2.19](../scriptures/upanishads/atma-upanishad/atma.md#L256) | [Maha 4.85](../scriptures/upanishads/maha-upanishad/maha-4.md#L864) | identical |
 | [Atma 2.20](../scriptures/upanishads/atma-upanishad/atma.md#L268) | [Maha 4.85](../scriptures/upanishads/maha-upanishad/maha-4.md#L864) | identical |
 | [Atma 2.31](../scriptures/upanishads/atma-upanishad/atma.md#L398) | [Mandukya Karika 2.32](../scriptures/upanishads/mandukya-karika/mandukya-karika-2.md#L315) | identical |
@@ -1036,9 +1036,9 @@ flowchart TD
 | [Isha 1](../scriptures/upanishads/isha-upanishad/isha.md#L5) | [Isha Upanishad 1](../scriptures/vedic/upanishads.md#L7) | identical |
 | [Isha 2](../scriptures/upanishads/isha-upanishad/isha.md#L14) | [Isha Upanishad 2](../scriptures/vedic/upanishads.md#L17) | identical |
 | [Isha 6](../scriptures/upanishads/isha-upanishad/isha.md#L52) | [Isha Upanishad 6](../scriptures/vedic/upanishads.md#L27) | identical |
-| [Jabali 23](../scriptures/upanishads/jabali-upanishad/jabali.md#L222) | [Muktika 2.2.77](../scriptures/upanishads/muktika-upanishad/muktika.md#L1403) | identical |
-| [Jabali 23](../scriptures/upanishads/jabali-upanishad/jabali.md#L222) | [Paingala 4.32](../scriptures/upanishads/paingala-upanishad/paingala.md#L822) | identical |
-| [Kalagnirudra 10](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L104) | [Vasudeva 28](../scriptures/upanishads/vasudeva-upanishad/vasudeva.md#L293) | identical |
+| [Jabali 23](../scriptures/upanishads/jabali-upanishad/jabali.md#L236) | [Muktika 2.2.77](../scriptures/upanishads/muktika-upanishad/muktika.md#L1403) | identical |
+| [Jabali 23](../scriptures/upanishads/jabali-upanishad/jabali.md#L236) | [Paingala 4.32](../scriptures/upanishads/paingala-upanishad/paingala.md#L822) | identical |
+| [Kalagnirudra 10](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L108) | [Vasudeva 28](../scriptures/upanishads/vasudeva-upanishad/vasudeva.md#L293) | identical |
 | [Katha 1.1.27](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-1.md#L326) | [Katha Upanishad 1.1.27](../scriptures/vedic/upanishads.md#L57) | identical |
 | [Katha 1.2.2](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L17) | [Katha Upanishad 1.2.2](../scriptures/vedic/upanishads.md#L69) | identical |
 | [Katha 1.2.23](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L269) | [Mundaka 3.2.3](../scriptures/upanishads/mundaka-upanishad/mundaka-3-khanda-2.md#L29) | identical |
