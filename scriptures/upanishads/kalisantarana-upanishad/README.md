@@ -22,15 +22,20 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> At the end of the Dvapara age Narada asks Brahma how he may cross over the Kali age as he wanders the earth, and is
-> told that merely by uttering the name of Narayana one shakes it off (1). Asked which name, Brahma gives sixteen, in
-> which Hari, Rama and Krishna are called again and again: Hare Rama, Hare Rama, Rama Rama, Hare Hare; Hare Krishna,
-> Hare Krishna, Krishna Krishna, Hare Hare (2). They destroy the stains of the Kali age and the covering over the
-> living being, he says, and then the highest Brahman shines forth like the sun when the clouds are gone; no higher
-> means, he adds, is seen in all the Vedas (2). Asked for the rule, he says that there is none: a Brahmin who recites
-> the names, always, clean or unclean, comes to share the Lord's world, to be near him, to share his form and to be
-> united with him (3). Thirty-five million repetitions are said to carry one even over killing and theft, and at once
-> one is freed (3).
+> This very short Upanishad gives sixteen names by which, it says, one crosses over the Kali age, the last of the four
+> ages of the world (1, 2). At the end of the Dvapara age Narada asks Brahma how he may cross over the Kali age as he
+> wanders the earth; Brahma calls his answer a secret to be kept hidden, and says that merely by uttering the name of
+> Narayana one shakes off the Kali age (1). Asked which name, Brahma gives sixteen, in which Hari, Rama and Krishna
+> are called again and again: Hare Rama, Hare Rama, Rama Rama, Hare Hare; Hare Krishna, Hare Krishna, Krishna Krishna,
+> Hare Hare (2). He says that these sixteen names destroy the stains of the Kali age and the covering of the living
+> being, that then the highest Brahman, the highest reality, shines forth like the sun when the clouds are gone, and
+> that no higher means is seen in all the Vedas (2). Asked for the rule, he says that there is none; the text promises
+> a Brahmin who recites the names, always, clean or unclean, a share in the Lord's world, nearness to him, his form
+> and union with him (3). It names only a Brahmin there. We do not promise that union to anyone, and birth gives no
+> one a better claim to it. The text says that one who murmurs the sixteen names thirty-five million times crosses
+> over the killing of a Brahmin and the killing of a hero, is purified of stealing gold, of "going to a low-caste
+> woman" and of wrongs done to the fathers, the gods and human beings, and is freed at once (3). That is not true:
+> repeating names undoes no killing, no theft and no other wrong deed, and no woman is low by caste.
 
 ## Numbering
 

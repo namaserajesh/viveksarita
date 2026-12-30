@@ -21,19 +21,27 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Narada asks Vasudeva, who is Krishna, for the rule of the urdhvapundra, the upright mark that worshipers of Vishnu
-> wear on the forehead and body (1). Vasudeva tells of gopichandana, the yellow clay for the mark, so called because
-> the cowherd women washed it from his body, and of the prayer and the mantras that go with it (2 to 4). The places
-> for it are named for a student, a householder, a forest dweller and an ascetic (5 to 7), and a paramahamsa, a
-> renouncer of the highest order, may wear a single mark (10). The mark is explained through sets of three, among them
-> the three times and the three letters of Om, and it leads upward (8, 9). In the middle of it, or of the lotus of the
-> heart, one may meditate on him (12): a flame thin as the beard of wild rice stands there, and in it the highest self
-> (13). Step by step one brings to mind one's own self as Hari (14), and whoever meditates on Hari with a one-pointed
-> mind is liberated (15). His form is Brahman without a second, known by devotion (16), and this knowledge comes of
-> itself through devotion to him (21); the one Vishnu dwells in all beings, as oil in sesame seeds and scent in
-> flowers (17, 18). Where there is no gopichandana, earth from the root of the tulasi is worn (23), and ash is dusted
-> on as well (24). Whoever does this, or studies it, is said to be purified of all sins and to reach union with Vishnu
-> (26, 28).
+> This short Upanishad gives the rule of the urdhvapundra, the upright mark that devotees of Vishnu wear: Narada asks
+> Vasudeva, the Lord of all, for the rule, with its substance, mantra and places (1). Vasudeva tells of gopichandana,
+> which he calls Vishnu's sandal paste, the yellow ointment of his body, so named because the cowherd women washed it
+> off, and he calls it a means of liberation (2). A prayer calls it destroyer of sin and asks it, by being worn, to
+> give liberation (3), and the mantras, the sacred formulas, for taking water, rubbing it and wearing it are named
+> (4). That is not true of sin: no mark destroys a wrong deed. We do not promise liberation. Places on the body are
+> named for a student, a forest dweller, a householder and an ascetic (5 to 7); a paramahamsa, a renouncer of the
+> highest order, may instead wear a single mark on the forehead (10). The mark is explained through sets of three,
+> among them the three times, the three states and the letters a, u and m of Om, and the text says that, because it
+> leads upward, one who is fit for the syllable Om should wear it (8, 9). The text says that a yogi, one who practices
+> meditation, who meditates on Vasudeva in the middle of the mark or of the lotus of the heart reaches union with him
+> (11, 12); a tongue of fire stands there, thin as the beard of wild rice, and in it the highest self (13). One is
+> told to bring to mind, step by step, one's own self as Hari (14), and the text says that whoever meditates so with a
+> one-pointed mind is liberated (15). Vasudeva says that his form is Brahman, the highest reality, without a second,
+> known by devotion (16), that he stands in beings as oil in sesame seeds and scent in flowers (17, 18), and that this
+> knowledge comes of itself through devotion to him (21). The text lays the mark down for all Brahmins who follow the
+> Veda (22). Where there is no gopichandana, one who seeks liberation is told to wear earth from the root of the
+> tulasi, the holy basil (23), and ash from two fire rites is dusted on (24). The text says that whoever does this, or
+> even studies it, becomes purified of all sins, becomes one who has bathed in all the sacred fords, reaches union
+> with Vishnu and does not return (26, 28). That is not true of sin: no mark and no study undoes a wrong deed. We do
+> not promise the union.
 
 ## Numbering
 

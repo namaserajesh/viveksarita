@@ -21,18 +21,29 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> Narada asks Brahma for the knowledge of Brahman, by which evil is soon put away (1). Brahma answers with the mantras
-> of Hayagriva and says that whoever knows them knows the sacred books (2). Three verses do homage to Hayagriva, who
-> is Vishnu with the head of a horse: he is the king of knowledge, he brought back the Vedas, and he is asked to make
-> one know everything (3 to 5). The seers, the meters and the deity of these verses are named, and a picture for
-> meditation is given: Hayagriva like the full moon, four-armed, with conch, discus and book (6). Two longer mantras
-> are counted out syllable by syllable; both ask for intelligence and wisdom (7, 8). One syllable, hlaum, is called
-> the king of mantras: those who murmur it are promised wealth and learning, and those who know its nature liberation
-> (9). Two short mantras follow (10, 11). Whoever knows the mantras is said to be freed even from grave sins and, at
-> the end of the body, to enter the highest self (12); their meaning is that of the great sayings, such as "This self
-> is Brahman" (13). Four verses praise Speech, the queen of the gods (15 to 18). Reciting the text on the eleventh day
-> of the lunar fortnight is said to bring liberation in this life (19), and a prayer asks that what the ears have
-> heard may not fall away (20).
+> This short Upanishad gives the mantras, the sacred formulas for reciting, of Hayagriva, Vishnu with the head of a
+> horse (2 to 11). Narada asks Brahma for the knowledge of Brahman, the highest reality, by which one soon puts away
+> all evil and comes to have lordship (1). Brahma answers that whoever knows the mantras of Hayagriva knows the
+> revealed and the remembered texts, the histories and the Puranas, and comes to have all lordship (2). That is not
+> true: no mantra gives knowledge of books that one has not studied, and none gives lordship. Three verses do homage
+> to Hayagriva as the king of knowledge and as Vishnu, whose work was bringing back the Vedas and who has the great
+> head of a horse, and ask him to make the speaker know everything (3 to 5). The seers, the meters and the deity of
+> these verses are named, and a picture for meditation is given: Hayagriva like the full moon, four-armed, with conch,
+> discus and book (6). Two longer mantras are counted out syllable by syllable; both ask for intelligence and wisdom
+> (7, 8). One syllable, hlaum, is called the king of mantras: the text promises those who murmur it wealth and "the
+> gift of Sarasvati", the goddess of learning, and those who know its nature liberation; it says that such a person
+> becomes the overlord of kings, and that the sun goes about its work at that person's command (9). That is not true:
+> murmuring a syllable gives no one wealth, learning or power over others. Two short mantras follow: one asks to be
+> made deathless, and the text promises those who murmur it accomplishment in speech and in prosperity (10). That
+> promise is not true either. The other says: "With the whole empire bring about accomplishment" (11). The text says
+> that whoever knows these mantras becomes pure, is purified of going to one who must not be gone to and of talking
+> with the fallen, is freed from the killing of a Brahmin and other sins, and at the end of the body enters the
+> highest self (12). That is not true of purity or of sin: knowing a mantra undoes no killing and no other wrong deed.
+> The text says that the mantras set forth the meaning of the great sayings, such as "This self is Brahman" (13). Four
+> verses follow, the first of which praises Speech, the queen of the gods (15 to 18). The text says that whoever
+> recites it on the eleventh day becomes a great person by the power of Hayagriva and is liberated while living (19),
+> and a closing prayer asks that what the ears have heard may not fall away (20). We do not promise liberation, here
+> or at the end of the body.
 
 ## Numbering
 

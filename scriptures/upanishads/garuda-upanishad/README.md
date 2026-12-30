@@ -21,17 +21,22 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> The text hands down a knowledge named after Garuda, the bird that carries Vishnu; it came from Brahma through a line
-> of teachers to Bharadvaja, who gave it to students who wished to live (1). It is to be murmured to please Garuda and
-> to destroy all poison (2). First its words of homage are placed on the fingers and hands, and the directions are
-> bound (3, 4). In the meditation that follows, Garuda wears the great serpents as bracelet, thread, girdle and
-> earrings; he is golden to the knees, white as snow to the hips and red as saffron to the neck (5). Mantras call on
-> him to destroy, to remove and to cut the poison (6 to 8, 10), and one passage praises him as a bird made of the
-> Veda, with chants for wings and the meters for limbs (11). A spell declares that the poison is already slain, by
-> Brahman and by Indra's thunderbolt (9, 12); it is said again against each of ten great serpents (13 to 22), against
-> spiders and scorpions (23), and against a long list of creatures, wounds and spirits (24). Snakes, the text
-> promises, never harm one who recites or hears it on the day of the new moon (25). A bite or a poisoning needs a
-> doctor at once; a mantra is no treatment.
+> This short Upanishad hands down a set of mantras, sacred formulas for reciting, against poison; it calls them the
+> Garuda knowledge of Brahman, the highest reality (1, 2). What it says of poison is not true: a mantra destroys no
+> poison and keeps no snake away. The text says that Brahma taught this knowledge to Narada, and that it came through
+> Brihatsena and Indra to Bharadvaja, who gave it to his students, who wished to live (1). Its stated use is in
+> murmuring, to please Garuda and to destroy all poison (2). First its words of homage are placed on the fingers and
+> hands, and the directions are bound (3, 4). In the meditation that follows, Garuda, whom it calls the mount of
+> Vishnu, wears the great serpents as bracelet, sacred thread, girdle and necklace; he is golden to the knees, white
+> as snow to the hips and red as saffron to the neck, and the text says that he quickly destroys poison, as fire
+> destroys a heap of cotton (5). Mantras call on him to destroy, to remove and to cut the poison (6, 7, 10), and one
+> passage praises him as the fair-winged bird whose head, wings and limbs are hymns, chants and meters (11). A spell
+> declares that the poison is slain, by Brahman and by Indra's thunderbolt (9, 12); it is said again against each of
+> ten great serpents (13 to 22), against spiders, scorpions and other creatures (23), and against a long list of
+> creatures, wounds, sores and spirits (24). The text promises that snakes do not harm, as long as life lasts, one who
+> recites or hears it on the day of the new moon, and that one who has had Brahmins learn it may free a person from
+> poison with a blade of grass, with the eye or with the mind (25). None of these promises is true. A bite or a
+> poisoning needs a doctor at once; a mantra is no treatment.
 
 ## Numbering
 
