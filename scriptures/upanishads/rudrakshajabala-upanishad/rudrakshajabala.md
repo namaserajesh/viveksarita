@@ -24,6 +24,8 @@ EN (ours): The blessed Kalagnirudra said to him: For the slaying of (the demons 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 157, page image read twice independently on 2026-12-24 (leaf n172; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 493, page image read twice independently on 2026-12-24: differs in words, reading नामोच्चारमात्रेण for नामोच्चारणमात्रेण; द्विगुणं फलमत for द्विगुणफलमत.
 
+**Do not use in groups:** speaks of "the slaying of (the demons of) the three cities" and promises the fruit of giving ten cows "by merely uttering their name": to someone in need it raises a false hope, and it can be used to sell beads. No word and no seed does this. Readable, never guidance.
+
 ## 3
 
 तत्रैते श्लोका भवन्ति—  
@@ -65,6 +67,8 @@ EN (ours): Through being worn it takes away the sin of devotees, done by day and
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 157, page image read twice independently on 2026-12-24 (leaf n172; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 493, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that a bead "takes away the sin of devotees, done by day and by night": to someone who was wronged it can sound as if the wrongdoer needed only to wear a seed, and to someone burdened by guilt it takes the place of making amends. This is not promised by us. Readable, never guidance.
+
 ## 7
 
 तस्य कोटिशतं पुण्यं लभते धारणान्नरः ।  
@@ -75,6 +79,8 @@ EN (ours): A person gains from wearing it a merit of a hundred crores. Thousands
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 157, page image read twice independently on 2026-12-24 (leaf n172; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 493, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** counts the merit of wearing a bead and murmuring on it in crores: to someone poor or in trouble it can work as pressure to buy. The figures are praise and are not true as a measure of anything. Readable, never guidance.
+
 ## 8
 
 तज्जपाल्लभते पुण्यं नरो रुद्राक्षधारणात् ।  
@@ -84,6 +90,8 @@ EN (ours): of merit a person gains from murmuring with it, through wearing the r
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 158, page image read twice independently on 2026-12-24 (leaf n173; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 493, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** counts the merit of wearing a bead and murmuring on it in crores: to someone poor or in trouble it can work as pressure to buy. The figures are praise and are not true as a measure of anything. Readable, never guidance.
 
 ## 9
 
@@ -105,6 +113,8 @@ EN (ours): Brahmins, Kshatriyas, Vaishyas and Shudras: by Shiva's command they w
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 158, page image read twice independently on 2026-12-24 (leaf n173; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 493, page image read twice independently on 2026-12-24: differs in words, reading वृथा for वृक्षा.
 
+**Do not use in groups:** sorts beads and people by the four classes and gives each class its own: to someone told what their birth allows them it wounds. Nobody's birth decides what they may wear. Readable, never guidance.
+
 ## 11
 
 श्वेतास्तु ब्राह्मणा ज्ञेयाः क्षत्रिया रक्तवर्णकाः ।  
@@ -115,6 +125,8 @@ EN (ours): The white ones are to be known as Brahmins, the red-colored as Kshatr
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 158, page image read twice independently on 2026-12-24 (leaf n173; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 493, page image read twice independently on 2026-12-24: differs in words, reading पीतास्तु वैश्या for पीता वैश्यास्तु.
 
+**Do not use in groups:** ties a color to each class, white to Brahmins and black to Shudras: to someone hurt over caste or over the color of their skin it wounds. No color is above another. Readable, never guidance.
+
 ## 12
 
 ब्राह्मणो बिभृयाच्छ्वेतान् रक्तान् राजा तु धारयेत् ।  
@@ -124,6 +136,8 @@ EN (ours): A Brahmin should wear white ones, and a king should wear red ones. A 
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 158, page image read twice independently on 2026-12-24 (leaf n173; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 493, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** sorts beads and people by the four classes and gives each class its own: to someone told what their birth allows them it wounds. Nobody's birth decides what they may wear. Readable, never guidance.
 
 ## 13
 
@@ -225,6 +239,8 @@ EN (ours): Three hundred is called the lowest, five hundred middling, a thousand
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 160, page image read twice independently on 2026-12-24 (leaf n175; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** calls three hundred beads the lowest and says that "a thousand is declared the highest": to someone short of money it can sound as if devotion were measured by what one can buy. Readable, never guidance.
+
 ## 23
 
 शिरसीशानमन्त्रेण कण्ठे तत्पुरुषेण तु ।  
@@ -277,6 +293,8 @@ EN (ours): On this there are these verses: The one-faced rudraksha has the highe
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 161, page image read twice independently on 2026-12-24 (leaf n176; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: differs in words, reading एकवक्त्नं for एकवक्त्रं.
 
+**Do not use in groups:** says that one who wears a one-faced bead and has conquered the senses "dissolves into the highest reality": such beads are sold at a high price on words like these, and to someone dying or thinking of ending their life "dissolves" can sound like a call. No bead frees anyone. Readable, never guidance.
+
 ## 28
 
 द्विवक्त्रं तु मुनिश्रेष्ठ चार्धनारीश्वरात्मकम् ।  
@@ -317,6 +335,8 @@ EN (ours): The five-faced rudraksha has the five Brahmans as its own nature. The
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 161, page image read twice independently on 2026-12-24 (leaf n176; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that the five-faced bead "drives away even the killing of a man": to a family that lost someone to a killing it wounds, and to someone who did harm it can sound like leave. This is not true: nothing worn on the body undoes a killing. Readable, never guidance.
+
 ## 32
 
 षड्वक्त्रमपि रुद्राक्षं कार्तिकेयाधिदैवतम् ।  
@@ -326,6 +346,8 @@ EN (ours): The six-faced rudraksha has Kartikeya as its presiding deity. From we
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 161, page image read twice independently on 2026-12-24 (leaf n176; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** promises great prosperity and great health from wearing a bead: to someone ill it can delay real help, and to someone poor it raises a false hope. This is not true: a seed heals nothing and earns nothing. Readable, never guidance.
 
 ## 33
 
@@ -337,6 +359,8 @@ EN (ours): The wise one should wear it for wealth of intelligence and understand
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 161, page image read twice independently on 2026-12-24 (leaf n176; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** promises intelligence, understanding or knowledge from wearing a bead: to a student who struggles, or to the parents of a child who learns slowly, it raises a false hope and can work as pressure to buy. No bead gives knowledge. Readable, never guidance.
+
 ## 34
 
 सप्तवक्त्रं तु रुद्राक्षं सप्तमात्राधिदैवतम् ।  
@@ -347,6 +371,8 @@ EN (ours): The seven-faced rudraksha has the seven Mothers as its presiding deit
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 161, page image read twice independently on 2026-12-24 (leaf n176; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: differs in words, reading सप्तवक्रं for सप्तवक्त्रं; सप्तमालाधिदैवतम् for सप्तमात्राधिदैवतम्.
 
+**Do not use in groups:** promises great prosperity and great health from wearing a bead: to someone ill it can delay real help, and to someone poor it raises a false hope. This is not true: a seed heals nothing and earns nothing. Readable, never guidance.
+
 ## 35
 
 महती ज्ञानसंपत्तिः शुचिर्धारयतः सदा ।  
@@ -356,6 +382,8 @@ EN (ours): For one who always wears it (there is) great wealth of knowledge, (an
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 161, page image read twice independently on 2026-12-24 (leaf n176; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: differs in words, reading शुचिर्धारणतः for शुचिर्धारयतः; रुद्राक्षमष्टमात्राधिदैवतम् for रुद्राक्षमष्टमात्रधिदैवतम्.
+
+**Do not use in groups:** promises intelligence, understanding or knowledge from wearing a bead: to a student who struggles, or to the parents of a child who learns slowly, it raises a false hope and can work as pressure to buy. No bead gives knowledge. Readable, never guidance.
 
 ## 36
 
@@ -387,6 +415,8 @@ EN (ours): The ten-faced rudraksha is declared to have Yama as its deity. From b
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 162, page image read twice independently on 2026-12-24 (leaf n177; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: differs in words, reading यमदैवत्यमीरितम् for यमदैवमुदाहृतम्; दशाप्रशान्तिजनकं for दर्शात् प्रशान्तिजनकं.
 
+**Do not use in groups:** names Yama, the god of death, as the deity of the ten-faced bead: to someone dying, bereaved or afraid of death it frightens. The calm that it promises "there is no doubt" about is not promised by us. Readable, never guidance.
+
 ## 39
 
 एकादशमुखं त्वक्षं रुद्रैकादशदैवतम् ।  
@@ -396,6 +426,8 @@ EN (ours): The eleven-faced bead has the eleven Rudras as its deity. This deity,
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 162, page image read twice independently on 2026-12-24 (leaf n177; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says of the eleven-faced bead that its deity "always increases good fortune": to someone poor, unlucky or longing for a marriage it raises a false hope. This is not promised by us. Readable, never guidance.
 
 ## 40
 
@@ -417,6 +449,8 @@ EN (ours): The thirteen-faced bead gives what is desired, gives accomplishment, 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 162, page image read twice independently on 2026-12-24 (leaf n177; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: differs in words, reading त्वक्षं for चाक्षं.
 
+**Do not use in groups:** says that the thirteen-faced bead "gives what is desired" and that Kamadeva, the god of desire, becomes gracious: to someone longing for a cure, a child, a partner or money it raises a false hope. No bead wins another person or grants a wish. Readable, never guidance.
+
 ## 42
 
 चतुर्दशमुखं चाक्षं रुद्रनेत्रसमुद्भवम् ।  
@@ -426,6 +460,8 @@ EN (ours): The fourteen-faced bead arose from Rudra's eye. It takes away every d
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 162, page image read twice independently on 2026-12-24 (leaf n177; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that the fourteen-faced bead "takes away every disease, and one would always gain health": to someone ill, or to those who care for them, it is dangerous. This is not true: an illness needs a doctor. Readable, never guidance.
 
 ## 43
 
@@ -437,6 +473,8 @@ EN (ours): Liquor and meat, garlic, onion and shigru, shleshmataka, the village 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 162, page image read twice independently on 2026-12-24 (leaf n177; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** lists liquor, meat, garlic, onion and "the village pig" as "what is not to be eaten": it is a rule for wearers of the beads, and turned on others it shames people and whole communities for their food. Readable, never guidance.
+
 ## 44
 
 ग्रहणे विषुवे चैवमयने संक्रमेऽपि च ।  
@@ -447,6 +485,8 @@ EN (ours): At an eclipse, at the equinox, at the solstice, at the sun's passing 
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 163, page image read twice independently on 2026-12-24 (leaf n178; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 494 and 495, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that one who wears a bead on certain days "is at once freed from all sins": to someone who was wronged it can sound as if the wrong were wiped away, and to someone burdened by guilt it takes the place of making amends. This is not promised by us. Readable, never guidance.
 
 ## 45
 
@@ -497,6 +537,8 @@ EN (ours): When that rudraksha is made an object of speech, the fruit that one g
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed pp. 163 and 164, page image read twice independently on 2026-12-24 (leaves n178 and n179; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 495, page image read twice independently on 2026-12-24: differs in words, reading एष भस्मज्योती for एव भस्मज्योती.
 
+**Do not use in groups:** promises "the fruit of giving a crore of cows" and more for a bead worn in the right place: to someone poor or in trouble it can work as pressure to buy. The figures are praise and are not true as a measure of anything. Readable, never guidance.
+
 ## 49
 
 य इमां रुद्राक्षजाबालोपनिषदं नित्यमधीते बालो वा युवा  
@@ -517,3 +559,5 @@ EN (ours): Whoever studies this Rudrakshajabala Upanishad daily, a child or a yo
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 164, page image read twice independently on 2026-12-24 (leaf n179; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 495, page image read twice independently on 2026-12-24: differs in words: it reads रक्षोघ्नं for राक्षोघ्नं; it lacks प्रातरधीयानो रात्रिकृतं पापं नाशयति between ब्राह्मणः and सायमधीयानो; it reads दिवसकृतं पापं for दिवसकृतपापं; it reads षड्जन्मकृतं पापं for षड्जन्मकृतपापं; it reads प्रयुञ्जानोऽनेकजन्मकृतं पापं for प्रयुञ्जानोऽनेकजन्मकृतपापं.
+
+**Do not use in groups:** names "a Brahmin who studies this", says that one is purified "of talking with the fallen", and wipes away "killing a Brahmin, drinking liquor, stealing gold": it tells some that speaking with them defiles, and those who were wronged that a recitation undoes it. "Carries across death" and not returning again are no word for someone gravely ill or thinking of ending their life. None of this is promised by us. Readable, never guidance.

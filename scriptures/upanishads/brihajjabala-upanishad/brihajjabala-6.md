@@ -32,6 +32,8 @@ EN (ours): Now, the Brahmin Dhananjaya, born in the line of Vasistha, had a hund
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 115, page image read twice independently on 2026-12-24 (leaf n132; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 181 and 182, page image read twice independently on 2026-12-24: differs in words, reading ज्येष्ठभार्यापुत्रः for ज्येष्ठभार्यायाः पुत्रः.
 
+**Do not use in groups:** tells how kinsmen killed a man turned into a fly "in oil" and how his widow is told "enough of grief" and promised that ash "will bring him to life": to someone bereaved, or to the family of someone gravely ill, it is cruel. It is a story in praise of ash. This is not true of anyone: the dead do not come back. Readable, never guidance.
+
 ## 6.3
 
 उदतिष्ठत्तदा जन्तुर्भस्मनोऽस्य प्रभावतः ।  
@@ -41,6 +43,8 @@ EN (ours): Then the creature rose up, by the power of this ash. After that, when
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 115, page image read twice independently on 2026-12-24 (leaf n132; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** tells of the dead brought back to life by ash: to someone bereaved, dying or gravely ill it raises a hope that nobody can keep. It is a story in praise of ash and is not true as a promise. Readable, never guidance.
 
 ## 6.4
 
@@ -52,6 +56,8 @@ EN (ours): (Arundhati said:) Ash itself brought (him) to life. In Kashi five cam
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 115, page image read twice independently on 2026-12-24 (leaf n132; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: differs in words, reading तदाभवन् for तथाऽभवन्.
 
+**Do not use in groups:** tells of the dead brought back to life by ash: to someone bereaved, dying or gravely ill it raises a hope that nobody can keep. It is a story in praise of ash and is not true as a promise. Readable, never guidance.
+
 ## 6.5
 
 तस्मात्तु भस्मना जन्तुं जीवयामि तदाऽनघे ।  
@@ -62,6 +68,8 @@ EN (ours): Therefore, sinless lady, I then bring the creature to life with ash. 
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed pp. 115 and 116, page image read twice independently on 2026-12-24 (leaves n132 and n133; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** tells of the dead brought back to life by ash: to someone bereaved, dying or gravely ill it raises a hope that nobody can keep. It is a story in praise of ash and is not true as a promise. Readable, never guidance.
 
 ## 6.6
 
@@ -75,6 +83,8 @@ EN (ours): Now he sets out the capacity of this ash to devour all evil, so he sa
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 116, page image read twice independently on 2026-12-24 (leaf n133; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: differs in words: it lacks तेनैव between दत्तं and ब्रह्महत्याऽऽदि.
+
+**Do not use in groups:** tells that all the gods, seeing a bride, "were sick with desire", and that ash quieted this and "the killing of a Brahmin": to someone who was harassed or assaulted, or who lost a person to a killing, it makes the wrong a stain to wipe off, and nobody asks the woman. Readable, never guidance.
 
 ## 6.7
 
@@ -107,6 +117,8 @@ EN (ours): Hear another power of this ash. This very (ash) gives knowledge to Ha
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 117, page image read twice independently on 2026-12-24 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that ash "destroys the killing of a Brahmin and other sins": to a family that lost someone to a killing it wounds, and to someone who did harm it can sound like leave. Ash undoes no killing. Readable, never guidance.
+
 ## 6.10
 
 शिववक्षसि  
@@ -119,6 +131,8 @@ EN (ours): One should take with a fingernail the (ash) that rests on Shiva's bre
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 117, page image read twice independently on 2026-12-24 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: differs in words, reading हरिर्मस्तकगात्रेषु for हरिमस्तकगात्रेषु; तथा हृदि for तदा हृदि; हरिमुक्त्वा हरः for हरिमुक्त्वाऽथ हरिः.
 
+**Do not use in groups:** has Vishnu take ash from Shiva and go to him for refuge or devotion: to a worshiper of Vishnu it puts their god down. It is one side's story. Readable, never guidance.
+
 ## 6.11
 
 ततो भस्म भक्षयेति हरिमाह हरस्ततः ।  
@@ -128,6 +142,8 @@ EN (ours): After that, Hara then said to Hari: Eat the ash. (Hari said:) I will 
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 117, page image read twice independently on 2026-12-24 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** tells how Vishnu ate ash at Shiva's word: it is part of a story about gods, and to someone ill, or who eats what is not food, it is dangerous as advice, since eating ash can do harm. To a worshiper of Vishnu it puts their god down. Readable, never guidance.
 
 ## 6.12
 
@@ -139,6 +155,8 @@ EN (ours): Having asked the Lord, who is reached through devotion, Achyuta ate t
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 117, page image read twice independently on 2026-12-24 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** tells how Vishnu ate ash at Shiva's word: it is part of a story about gods, and to someone ill, or who eats what is not food, it is dangerous as advice, since eating ash can do harm. To a worshiper of Vishnu it puts their god down. Readable, never guidance.
+
 ## 6.13
 
 वासुदेवः शुद्धमुक्ताफलवर्णोऽभवत् क्षणात् ।  
@@ -148,6 +166,8 @@ EN (ours): Vasudeva in a moment became the color of a pure pearl. From then on V
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 117, page image read twice independently on 2026-12-24 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that Vishnu "in a moment became the color of a pure pearl" and "had a white glow" from then on: to someone shamed for dark skin it can sound as if white were better, and Krishna, whose name Vasudeva is, is loved as dark. Readable, never guidance.
 
 ## 6.14
 
@@ -159,6 +179,8 @@ EN (ours): (Vasudeva said:) The power of the knowledge of your ash cannot be (kn
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 117, page image read twice independently on 2026-12-24 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: differs in words, reading ज्ञानं प्रभावं for ज्ञानप्रभावं.
 
+**Do not use in groups:** has Vishnu take ash from Shiva and go to him for refuge or devotion: to a worshiper of Vishnu it puts their god down. It is one side's story. Readable, never guidance.
+
 ## 6.15
 
 त्वत्पादयुगले शंभो भक्तिरस्तु सदा मम ।  
@@ -168,6 +190,8 @@ EN (ours): At your two feet, Shambhu, may I always have devotion. (Shambhu said:
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 117, page image read twice independently on 2026-12-24 (leaf n134; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** has Vishnu take ash from Shiva and go to him for refuge or devotion: to a worshiper of Vishnu it puts their god down. It is one side's story. Readable, never guidance.
 
 ## 6.16
 
@@ -204,3 +228,5 @@ EN (ours): This Brihajjabala, which fulfills every desire, is the door to libera
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 119, page image read twice independently on 2026-12-24 (leaf n136; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: differs in words: it reads य एतद्बृहज्जाबालं सार्वकामिकं for यदेतद्बृहज्जाबालं सार्वकामिकं; it reads य एतद्बृहज्जाबालं बालो for यदेतद्बृहज्जाबालं बालो; it lacks वा युवा between बालो and वा.
+
+**Do not use in groups:** says that the text "fulfills every desire" and "carries across death": to someone gravely ill or in need it raises a false hope. That no fee is enough for the teacher, and that "whatever cow one gives with faith" is due, can be used to press a student for money. Readable, never guidance.

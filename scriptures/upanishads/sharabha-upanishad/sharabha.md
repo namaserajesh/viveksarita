@@ -32,6 +32,8 @@ EN (ours): Only by one who has done many deeds of merit can he be reached, that 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 167, page image read twice independently on 2026-12-24 (leaf n182; see README.md), the two reads agreeing on every letter. The print has कृताति, a slip of type; कृतानि is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that the highest Lord can be reached "only by one who has done many deeds of merit" and that the gods do not know him "out of delusion": to someone who feels far from God, or who worships another god, it calls that a lack of merit or a blindness. Readable, never guidance.
+
 ## 4
 
 प्रभुं वरेण्यं पितरं महेशं यो ब्रह्माणं विदधाति तस्मै ।  
@@ -52,6 +54,8 @@ EN (ours): the begetter even of me and of Vishnu, the god worthy of praise, who 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 167, page image read twice independently on 2026-12-24 (leaf n182; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: differs in words: it adds सर्वशास्ता स एव before वरिष्ठश्च.
 
+**Do not use in groups:** makes Shiva "the begetter even of me and of Vishnu" and "the best and the most excellent": to a worshiper of Vishnu it puts their god down. It is one side's claim of rank. Readable, never guidance.
+
 ## 6
 
 यो घोरं वेषमास्थाय शरभाख्यं महेश्वरः ।  
@@ -61,6 +65,8 @@ EN (ours): Maheshvara, great in strength, who took on the terrible guise named S
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 167, page image read twice independently on 2026-12-24 (leaf n182; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** tells that Shiva as Sharabha "killed Nrisimha, the slayer of the world": to a worshiper of Vishnu it says that the god they pray to was an evil that had to be killed. It is one side's story. Readable, never guidance.
 
 ## 7
 
@@ -72,6 +78,8 @@ EN (ours): As he carried off Hari by the feet, the lords of the gods followed af
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 167, page image read twice independently on 2026-12-24 (leaf n182; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** shows Vishnu carried off by the feet while the gods beg "Do not kill Vishnu": it humbles the god of other worshipers, and to someone who has seen such violence it can bring it back. Readable, never guidance.
+
 ## 8
 
 कृपया भगवान् विष्णुं विददार नखैः खरैः ।  
@@ -82,6 +90,8 @@ EN (ours): Out of compassion the blessed one tore Vishnu with sharp claws. The g
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 167, page image read twice independently on 2026-12-24 (leaf n182; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that "out of compassion the blessed one tore Vishnu with sharp claws": to someone hurt by a parent, a partner or a teacher who called it love it wounds, and it can sound like an excuse. Harm is not compassion. Readable, never guidance.
+
 ## 9
 
 स एको रुद्रो ध्येयः सर्वेषां सर्वसिद्धये ।  
@@ -91,6 +101,8 @@ EN (ours): He alone, Rudra, is to be meditated on by all, for every attainment. 
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed pp. 167 and 168, page image read twice independently on 2026-12-24 (leaves n182 and n183; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: differs in words, reading पञ्चवक्रहन्ता for पञ्चमवक्त्रहन्ता.
+
+**Do not use in groups:** says that Rudra alone "is to be meditated on by all, for every attainment" and praises him as "the slayer of the fifth face of Brahma": it leaves no room for anyone else's prayer, praises a killing, and promises what no meditation gives. Readable, never guidance.
 
 ## 10
 
@@ -103,6 +115,8 @@ EN (ours): He who with a spark born of his forehead turns the whole world to ash
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 168, page image read twice independently on 2026-12-24 (leaf n183; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** praises the one who "turns the whole world to ash": to someone who has lost a home or a person to fire or war it wounds. It is a picture of a god, never of a power to wish for. Readable, never guidance.
+
 ## 11
 
 यो वामपादेन जघान कालं घोरं पपेऽथ हालाहलं दहन्तम् ।  
@@ -112,6 +126,8 @@ EN (ours): He who with the left foot killed Kala, then drank the terrible burnin
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 168, page image read twice independently on 2026-12-24 (leaf n183; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: differs in words: it reads पपेऽथो हालहलं for पपेऽथ हालाहलं; it lacks दक्षाङ्घ्रिनापस्मृतिमुग्रवीर्यं.
+
+**Do not use in groups:** tells of the killing of Kala, who is Death, and of Apasmriti, whose name is also a word for epilepsy, and of a drink of burning poison: to someone with epilepsy it makes the illness a demon, to someone dying it promises what does not come, and to someone in crisis the poison is a danger to name. Readable, never guidance.
 
 ## 12
 
@@ -123,6 +139,8 @@ EN (ours): He whose left foot was worshiped with Vishnu's eye, (and who), greatl
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 168, page image read twice independently on 2026-12-24 (leaf n183; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** praises worship "with Vishnu's eye", an eye given as an offering, which left the god "greatly pleased": to someone who harms themselves, or who thinks that God asks for their body, it is dangerous. No worship asks for an injury. Readable, never guidance.
+
 ## 13
 
 यो दक्षयज्ञे सुरसङ्घान् विजित्य विष्णुं बबन्धोरगपाशेन वीरः ।  
@@ -132,6 +150,8 @@ EN (ours): The hero who at Daksha's sacrifice conquered the companies of the god
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 168, page image read twice independently on 2026-12-24 (leaf n183; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** praises the one who "bound Vishnu with a bond of serpents": to a worshiper of Vishnu it humbles their god, and to someone who was bound or held by force it can bring that back. Readable, never guidance.
 
 ## 14
 
@@ -144,6 +164,8 @@ EN (ours): He whose eyes are moon, sun and fire, who by mere play burned the thr
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 168, page image read twice independently on 2026-12-24 (leaf n183; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that Shiva "by mere play burned the three cities" and that all the gods "came to be bound creatures": the burning of cities is no play to someone who has lived through war or fire, and the second part puts every other god below. Readable, never guidance.
+
 ## 15
 
 यो मत्स्यकूर्मादिवराहसिंहान् विष्णुं क्रमन्तं वामनमादिविष्णुम् ।  
@@ -154,6 +176,8 @@ EN (ours): He who turned to ash the fish, the tortoise and the rest, the boar an
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 168, page image read twice independently on 2026-12-24 (leaf n183; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: differs in words, reading भस्मीचकार for भस्मीकृत्य.
+
+**Do not use in groups:** says that Shiva "turned to ash the fish, the tortoise and the rest", forms in which others worship Vishnu, "distressed and tormented": it is an insult to their faith, told as praise. Readable, never guidance.
 
 ## 16
 
@@ -173,6 +197,8 @@ EN (ours): The highest Lord took away sufferings of many kinds, (which come) thr
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 169, page image read twice independently on 2026-12-24 (leaf n184; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that the highest Lord "took away sufferings of many kinds", those of birth, death and old age among them: to someone in pain, old or bereaved it can sound as if their suffering should be gone, or were a lack of faith. That is not promised by us. Readable, never guidance.
 
 ## 18
 
@@ -194,6 +220,8 @@ EN (ours): He whose two lotus feet are even now sought by Vishnu: when he, Mahes
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 169, page image read twice independently on 2026-12-24 (leaf n184; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 305 and 306, page image read twice independently on 2026-12-24: differs in words, reading विष्णुना सह for विष्णुनाऽधुना.
+
+**Do not use in groups:** places Vishnu below Shiva, as one who seeks his feet, is deluded by his maya or came from a part of Brahma: to a worshiper of Vishnu it puts their god down. It is one side's claim of rank. Readable, never guidance.
 
 ## 20
 
@@ -245,6 +273,8 @@ EN (ours): (His) maya causes great delusion, for me and for Vishnu (too), you of
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 170, page image read twice independently on 2026-12-24 (leaf n185; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** places Vishnu below Shiva, as one who seeks his feet, is deluded by his maya or came from a part of Brahma: to a worshiper of Vishnu it puts their god down. It is one side's claim of rank. Readable, never guidance.
+
 ## 25
 
 विष्णुर्विश्वजगद्योनिः स्वांशभूतैः स्वकैः सह ।  
@@ -254,6 +284,8 @@ EN (ours): Vishnu, the womb of the whole world, together with his own, who are p
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 171, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** places Vishnu below Shiva, as one who seeks his feet, is deluded by his maya or came from a part of Brahma: to a worshiper of Vishnu it puts their god down. It is one side's claim of rank. Readable, never guidance.
 
 ## 26
 
@@ -265,6 +297,8 @@ EN (ours): In time (the world) goes to destruction; everything other than that i
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 171, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: differs in words: it adds ॐ before तस्मै महाग्रासाय.
+
+**Do not use in groups:** says that in time the world "goes to destruction" and "everything other than that is false": to someone in despair, or for whom the world feels unreal, it can make that worse, and to someone bereaved it calls false what they have lost. Readable, never guidance.
 
 ## 27
 
@@ -316,6 +350,8 @@ EN (ours): By the power of maya alone the gods are deluded, through the sense of
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 172, page image read twice independently on 2026-12-24 (leaf n187; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that "the gods are deluded, through the sense of mine": to someone who prays to one of them it calls their god blind. Readable, never guidance.
+
 ## 32
 
 परात्परतरं ब्रह्म यत् परात्परतो हरिः ।  
@@ -325,6 +361,8 @@ EN (ours): What is higher than the high is Brahman; higher than the high is Hari
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 172, page image read twice independently on 2026-12-24 (leaf n187; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: differs in words: it lacks तत् between हरिः and परात्परतरो.
+
+**Do not use in groups:** says that none is equal to Shiva and that all other gods are to be given up, since he alone is to be meditated on: to someone of another faith or another form of worship it says that their prayer is worth nothing. Never use it to move someone away from the god they pray to. Readable, never guidance.
 
 ## 33
 
@@ -336,6 +374,8 @@ EN (ours): Shiva, one alone, is eternal; everything other than that is false. Th
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed pp. 172 and 173, page image read twice independently on 2026-12-24 (leaves n187 and n188; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that none is equal to Shiva and that all other gods are to be given up, since he alone is to be meditated on: to someone of another faith or another form of worship it says that their prayer is worth nothing. Never use it to move someone away from the god they pray to. Readable, never guidance.
+
 ## 34
 
 शिव एव सदा ध्येयः सर्वसंसारमोचकः ।  
@@ -346,6 +386,8 @@ EN (ours): Shiva alone is always to be meditated on, who frees from the whole ro
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 173, page image read twice independently on 2026-12-24 (leaf n188; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that none is equal to Shiva and that all other gods are to be given up, since he alone is to be meditated on: to someone of another faith or another form of worship it says that their prayer is worth nothing. Never use it to move someone away from the god they pray to. Readable, never guidance.
+
 ## 35
 
 पैप्पलादं महाशास्त्रं न देयं यस्य कस्य चित् ।  
@@ -355,6 +397,8 @@ EN (ours): The great scripture of Paippalada may not be given to just anyone: to
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 173, page image read twice independently on 2026-12-24 (leaf n188; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** names "one who denies" beside "one who is ungrateful" and "one evil in nature": to someone who doubts or does not believe it is an insult. A lack of belief is not a bad character. Readable, never guidance.
 
 ## 36
 
@@ -386,6 +430,8 @@ EN (ours): It is to be given only to one devoted to oneself, to one who is not u
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 173, page image read twice independently on 2026-12-24 (leaf n188; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: differs in words, reading यत्नेनैव for यतो नैव.
 
+**Do not use in groups:** says that the teaching goes "only to one devoted to oneself" and "is always to be guarded": to someone under a teacher who asks for personal devotion and for silence it can help to keep them there. Secrets that protect a teacher are a warning sign. Readable, never guidance.
+
 ## 39
 
 एतत् पैप्पलादं महाशास्त्रं योऽधीते श्रावयेद्द्विजः स  
@@ -401,3 +447,5 @@ EN (ours): A twice-born person who studies this great scripture of Paippalada, (
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed pp. 173 and 174, page image read twice independently on 2026-12-24 (leaves n188 and n189; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 306 and 307, page image read twice independently on 2026-12-24: differs in words: it reads भवति यो जानीते सोऽमृतत्वं च गच्छति गर्भवासाद्विमुक्तो for भवति गर्भवासाद्विमुक्तो; it adds ब्रह्मैव भवति before इत्याह.
+
+**Do not use in groups:** promises "a twice-born person" who studies this freedom from drinking, theft, "killing a Brahmin" and "going to the teacher's bed": it leaves out everyone else by birth, and to someone wronged by such acts it says that a reading wiped them out. "Fully freed from dwelling in the womb" and not returning again are no word for someone pregnant, dying, or thinking of ending their life. Readable, never guidance.

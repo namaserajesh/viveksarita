@@ -22,6 +22,8 @@ EN (ours): He said: I alone was at first, I am, and I will be. There is no one e
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 20, page image read twice independently on 2026-12-24 (leaf n37; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 154, page image read twice independently on 2026-12-24: differs in words: it adds च between वर्तामि and भविष्यामि.
 
+**Do not use in groups:** says in Rudra's own voice "I alone was at first, I am, and I will be. There is no one else apart from me": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 3
 
 सोऽन्तरादन्तरं प्राविशत् दिशश्चान्तरं संप्राविशत् ॥ ३ ॥  
@@ -47,6 +49,8 @@ EN (ours): I am that one. I am the lasting and the passing. I am Brahman, I am w
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 21, page image read twice independently on 2026-12-24 (leaf n38; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 154, page image read twice independently on 2026-12-24: differs in words: it reads व्यक्ताव्यक्तो ब्रह्माब्रह्माहं for ब्रह्माहमब्रह्माहं; it reads चाहं दिशश्च प्रतिदिशश्चाहं for च दिशश्च विदिशश्चाहं; it reads गायत्र्यहं सावित्र्यहं for सावित्र्यहं गायत्र्यहं सरस्वत्यहं; it reads गार्हपत्यो for गार्हपत्योऽहं; it adds ऋगहं यजुरहं सामाहमथर्वाङ्गिरसोऽहं after गौर्यहं; it reads गुह्योऽहमरण्योऽहमक्षरमहं क्षरमहं पुष्करमहं for ऋग्यजुस्सामाथर्वाङ्गिरसोऽहमक्षरमहं क्षरमहं गोप्योऽहं गुह्योऽहमरण्योऽहं पुष्करमहं; it reads पवित्रमहमुग्रं for पवित्रमहं अग्रं; it reads पुरस्ताज्जोतिरित्यहमेव सर्वेभ्यो मामेव for पुरस्ताद्दशसु दिक्ष्ववस्थितमनवस्थितं च ज्योतिरित्यहमेकः सर्वे च मामेव.
 
+**Do not use in groups:** says in Rudra's own voice "I am Brahman" and "this I alone am": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. "I am male and not male, and I am women" is never a ruling on anyone's sex or gender, and never a word to mock a person with. Readable, never guidance.
+
 ## 5
 
 मां यो वेद सर्वान् देवान् वेद गां गोभिर्ब्राह्मणान् ब्राह्मण्येन  
@@ -57,6 +61,8 @@ EN (ours): Whoever knows me knows all the gods. I satisfy the cow with cows, Bra
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 22, page image read twice independently on 2026-12-24 (leaf n39; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 154, page image read twice independently on 2026-12-24: differs in words: it reads स सर्वः समां यो मां वेद स सर्वान्देवान्वेद for मां यो वेद सर्वान् देवान् वेद; it adds सर्वांश्च वेदान्साङ्गानपि ब्रह्म ब्राह्मणैश्च before गां; it reads ब्राह्मणेन for ब्राह्मण्येन; it reads हविर्हविषा for हवींषि हविषा; it reads सत्येन सत्यं धर्मेण धर्मं तर्पयामि for सत्यं सत्येन धर्मं धर्मेण तर्पयामि तर्पयामि.
+
+**Do not use in groups:** says in Rudra's own voice "Whoever knows me knows all the gods", which can feed the delusion of someone who believes they are God, and it satisfies "Brahmins with Brahminhood", as if worth came with a class: to someone hurt by caste it wounds. Readable, never guidance.
 
 ## 6
 
@@ -308,6 +314,8 @@ EN (ours): (He who is indeed Rudra is the Blessed one,) and he who is Yama: (to 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 23, page image read twice independently on 2026-12-24 (leaf n40; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 155, page image read twice independently on 2026-12-24: agrees in words, printing the whole salutation: यो वै रुद्रः स भगवान् before these words and तस्मै वै नमोनमः after them.
 
+**Do not use in groups:** bows to Rudra as "Yama", the lord of the dead: to someone dying, gravely ill or grieving it can sound as if they were asked to bow to the death that has come to them. Readable, never guidance.
+
 ## 33
 
 . . . यश्च  
@@ -317,6 +325,8 @@ EN (ours): (He who is indeed Rudra is the Blessed one,) and he who is death: (to
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 23, page image read twice independently on 2026-12-24 (leaf n40; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 155, page image read twice independently on 2026-12-24: agrees in words, printing the whole salutation: यो वै रुद्रः स भगवान् before these words and तस्मै वै नमोनमः after them.
+
+**Do not use in groups:** bows to Rudra as "he who is death": to someone dying, gravely ill or grieving it can sound as if they were asked to bow to the death that has come to them, and to someone suicidal as praise of death. Readable, never guidance.
 
 ## 34
 
@@ -394,6 +404,8 @@ EN (ours): We drank soma, we became deathless, we came to the light, we found th
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 24, page image read twice independently on 2026-12-24 (leaf n41; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 155, page image read twice independently on 2026-12-24: differs in words, reading धूर्तिरमृतं मार्त्यस्य for धूर्तिरमृत मर्त्यस्य.
 
+**Do not use in groups:** private counsel only, and only the question on ill will: "We drank soma, we became deathless" is said of a drink in a rite, and to someone who drinks or takes drugs it can sound like praise of them, to someone dying like a promise. "What can ill will do to us now?" is no protection, and to someone in real danger it makes light of the danger. Readable, never guidance.
+
 ## 42
 
 सर्वजगद्धितं वा एतदक्षरं प्राजापत्यं सूक्ष्मं सौम्यं पुरुष-  
@@ -404,6 +416,8 @@ EN (ours): This syllable, indeed, is for the good of the whole world. It belongs
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 24, page image read twice independently on 2026-12-24 (leaf n41; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 155, page image read twice independently on 2026-12-24: differs in words, reading सोमसूर्यपुरस्तात् सूक्ष्मः पुरुषः । सर्वं जगद्धितं for सर्वजगद्धितं; पुरुषं ग्राह्यमग्राह्येण भावं भावेन सौम्यं सौम्येन सूक्ष्मं सूक्ष्मेण वायव्यं वायव्येन for पुरुषमग्राह्यमग्राह्येण वायुं वायव्येन सोमं सौम्येन; तस्मादुपसंहर्त्रे for तस्मा उपसंहर्त्रे.
+
+**Do not use in groups:** says that the syllable "swallows the person" and bows "to the great swallower": to someone living through a disaster or a sudden loss it can sound as if a god had devoured the one they lost. Readable, never guidance.
 
 ## 43
 
@@ -449,6 +463,8 @@ EN (ours): Now why is it called the pranava? Because, even as it is being uttere
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 27, page image read twice independently on 2026-12-24 (leaf n44; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 155 and 156, page image read twice independently on 2026-12-24: differs in words: it reads ऋग्यजुःसामाथर्वाङ्गिरसं ब्रह्म for ऋग्यजुस्सामाथर्वाङ्गिरसश्च यज्ञे ब्रह्म च; it adds नामयति च after प्रणामयति.
 
+**Do not use in groups:** says that the syllable makes the Vedas and Brahman "bow at the sacrifice to the Brahmins": it sets one class in the place of honor by birth, and to someone hurt by caste it wounds. Readable, never guidance.
+
 ## 47
 
 अथ कस्मादुच्यते सर्वव्यापी यस्मादुच्चार्यमाण एव सर्वान्  
@@ -480,6 +496,8 @@ EN (ours): Now why is it called the syllable that carries across? Because, even 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 28, page image read twice independently on 2026-12-24 (leaf n45; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 155 and 156, page image read twice independently on 2026-12-24: differs in words, reading गर्भजन्मव्याधिजरामरणसंसारमहाभयात्तारयति त्रायते च for गर्भजन्मजरामरणसंसारमहाभयात् संतारयति.
 
+**Do not use in groups:** says that the syllable Om carries one across "the great fear of the womb, birth, old age, death": to someone pregnant or with a newborn it makes birth a horror, and to someone old, dying or bereaved it reads as a promise of escape that nobody can make. Readable, never guidance.
+
 ## 50
 
 अथ कस्मादुच्यते सूक्ष्मं यस्मादुच्चार्यमाण एव सूक्ष्मो  
@@ -489,6 +507,8 @@ EN (ours): Now why is it called subtle? Because, even as it is being uttered, it
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 28, page image read twice independently on 2026-12-24 (leaf n45; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 155 and 156, page image read twice independently on 2026-12-24: differs in words, reading शरीराण्यधितिष्ठति सर्वाणि चाङ्गान्यभिमृशति for परशरीराण्येवाधितिष्ठति.
+
+**Do not use in groups:** says that the syllable "presides over the very bodies of others": to someone who fears possession, or whose body was controlled or abused by another, it wounds, and to someone fixed on another person it can feed harm. No sound gives power over anyone's body. Readable, never guidance.
 
 ## 51
 
@@ -544,6 +564,8 @@ EN (ours): Now why is he called the one Rudra? Rudra is one alone; they allow no
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed pp. 29 and 30, page image read twice independently on 2026-12-24 (leaves n46 and n47; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 155 to 157, page image read twice independently on 2026-12-24: differs in words, reading रुद्रः यस्मादृषिभिर्नान्यैर्भक्तैर्द्रुतमस्य रूपमुपलभ्यते for एको रुद्रः with the verse; the verse, set further on, as एको रुद्रो न द्वितीयाय तस्मै य इमाँल्लोकानीशत ईशनीभिः । प्रत्यङ्जनास्तिष्ठति for एक एव रुद्रो न द्वितीयाय तस्थुः इमान् लोकानीशत ईशनीयुर्जननीयुः । प्रत्यञ्जनास्तिष्ठति.
 
+**Do not use in groups:** says "Rudra is one alone; they allow no second": pointed at someone who prays to another god, or to none, it puts their faith down. Readable, never guidance.
+
 ## 56
 
 अथ कस्मादुच्यते ईशानो यः सर्वान् लोकानीशत ईशनीभिः  
@@ -584,6 +606,8 @@ EN (ours): Now why is he called Maheshvara? (It is) he who, the devourer, devour
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 31, page image read twice independently on 2026-12-24 (leaf n48; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 155 and 156, page image read twice independently on 2026-12-24: differs in words: it has one sentence for 58 to 60, quoted on the Check line of 58.
+
+**Do not use in groups:** says that "the devourer, devours all the worlds": to someone living through a disaster or a sudden loss it can sound as if a god had done it, or as a threat. Readable, never guidance.
 
 ## 60
 
@@ -644,6 +668,8 @@ EN (ours): Of the measure of a hair's tip, in the middle of the heart, the all, 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 33, page image read twice independently on 2026-12-24 (leaf n50; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 156 and 157, page image read twice independently on 2026-12-24: differs in words, reading जातरूपं for जातवेदं; शान्तिर्भवति for शान्तिः शाश्वती.
 
+**Do not use in groups:** lasting peace for the wise who see him within themselves, "and no one else": never pointed at someone on another path or without belief, or at someone without peace as if the fault were theirs. Readable, never guidance.
+
 ## 65
 
 यो योनिं योनिमधितिष्ठत्येको  
@@ -655,6 +681,8 @@ EN (ours): He who alone rules over every source, by whom all this, fivefold, is 
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 33, page image read twice independently on 2026-12-24 (leaf n50; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 156 and 157, page image read twice independently on 2026-12-24: differs in words, reading योनिमधितिष्ठतित्येको येनेदं सर्वं विचरति सर्वम् for योनिमधितिष्ठत्येको येनेदं पूर्णं पञ्चविधं च सर्वम्; निचाय्येमां शान्तिमत्यन्तमेति for निदिध्यात्तारं शान्तिमत्यन्तमेति.
+
+**Do not use in groups:** promises that one who meditates deeply on the Lord "reaches peace forever": to someone ill in mind, grieving or in crisis it can sound as if they had only to meditate, and to someone dying as a promise about what follows death. That is not promised by us, and meditation takes the place of no treatment. Readable, never guidance.
 
 ## 66
 
@@ -681,6 +709,8 @@ EN (ours): By discipline hold fast to Rudra, the lasting indeed, the ancient, (w
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 35, page image read twice independently on 2026-12-24 (leaf n52; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 156 and 157, page image read twice independently on 2026-12-24: differs in words, reading रुद्रो हि शाश्वतेन वै पुराणेनेषमूर्जेण तपसा नियन्ता for the passage up to पाशुपतम्; एतानि चक्षूंषि यस्माद्व्रतमिदं पाशुपतं यद्भस्म नाङ्गानि संस्पृशेत्तस्माद्ब्रह्म तदेतत्पाशुपतं पशुपाशविमोक्षणाय for इत्येतानि चक्षूंषि and all that follows it.
 
+**Do not use in groups:** says that "all this, indeed, is ash; the mind (and) these eyes are ash": to someone newly bereaved, after a cremation above all, it wounds, and to someone in despair it can sound as if nothing were worth anything. The ash is a sign in a vow of one tradition; it heals nothing. Readable, never guidance.
+
 ## 68
 
 पशुपाशविमोक्षाय योऽथर्वशिरसं ब्राह्मणोऽधीते सोऽग्निपूतो  
@@ -698,6 +728,8 @@ EN (ours): For the release of the bound creature from the bond, whatever Brahmin
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 36, page image read twice independently on 2026-12-24 (leaf n53; see README.md), the two reads differing in one word (पङ्क्तिं and पङ्किं), settled on the enlarged page image as पङ्किं. The print has पङ्किं, a slip of type; पङ्क्तिं is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed pp. 157 and 158, page image read twice independently on 2026-12-24: differs in words: it has the passage at the end of its text, in another form: य इदमथर्वशिरो ब्राह्मणोऽधीते अश्रोत्रियः श्रोत्रियो भवति अनुपनीत उपनीतो भवति सोऽग्निपूतो भवति स वायुपूतो भवति स सूर्यपूतो भवति स सोमपूतो भवति स सत्यपूतो भवति स सर्वैर्देवैर्ज्ञातो भवति स सर्वैर्वेदैरनुध्यातो भवति स सर्वेषु तीर्थेषु स्नातो भवति तेन सर्वैः क्रतुभिरिष्टं भवति गायत्र्याः षष्टिसहस्राणि जप्तानि भवन्ति इतिहासपुराणानां रुद्राणां शतसहस्राणि जप्तानि भवन्ति । प्रणवानामयुतं जप्तं भवति । स चक्षुषः पङ्क्तिं पुनाति । आ सप्तमात्पुरुषयुगान्पुनातीत्याह भगवानथर्वशिरः सकृज्जप्त्वैव शुचिः स पूतः कर्मण्यो भवति । द्वितीयं जप्त्वा गणाधिपत्यमवाप्नोति । तृतीयं जप्त्वैवमेवानुप्रविशत्यों सत्यमों सत्यमों सत्यम्.
+
+**Do not use in groups:** promises "whatever Brahmin studies the Atharvashiras" that such a person is purified by all and "purifies ten before and ten after": it names one class only, which wounds someone shut out by birth. To someone who did or suffered a wrong it can sound as if a recitation wiped the deed out, and to someone mourning as if their dead depended on it. None of this is promised by us. Readable, never guidance.
 
 ## 69
 
@@ -722,3 +754,5 @@ EN (ours): Atharvan, the one who purifies, who has declared the crown of the hea
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 37, page image read twice independently on 2026-12-24 (leaf n54; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 157, page image read twice independently on 2026-12-24: differs in words, reading मूर्धानमस्य संसेव्याप्यथर्वा हृदयं च यत् । मस्तिष्कादूर्ध्वं प्रेरयत्यवमानोऽधिशीर्षतः । तद्वा अथर्वणः शिरो देवकोशः समुज्झितः । तत्प्राणोऽभिरक्षति शिरोऽन्तमथो मनः for the whole passage, without its closing words.
+
+**Do not use in groups:** speaks of "sending the heart upward from my brain, then from the head" and of "the casket of the gods, let loose": to someone with an injury or illness of the head or the heart, or to someone dying, it frightens, and it is never a practice to try. The prayer for "fortune, food and also the mind" is no promise of any of them. Readable, never guidance.

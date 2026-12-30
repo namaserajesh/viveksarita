@@ -26,6 +26,8 @@ EN (ours): About this, this (verse) has been spoken: In the beginning desire aro
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 87, page image read twice independently on 2026-12-24 (leaf n104; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 176, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that "whatever one desires, that comes to the one who knows this": to someone longing for a cure, a child, a partner or money it raises a false hope, and it can sound as if they lacked the right knowledge. This is not promised by us. Readable, never guidance.
+
 ## 1.3
 
 स तपोऽतप्यत । स तपस्तप्त्वा । स एतं भुसुण्डः कालाग्नि-  
@@ -151,3 +153,5 @@ EN (ours): Vibhuti, bhasita, bhasma, kshara, raksha: these are the five names of
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 90, page image read twice independently on 2026-12-24 (leaf n107; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 176, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that ash "guards against the fears of spirits", of demons and "of epilepsy": to someone with epilepsy, or to those who care for them, it can delay real help and sets the illness beside demons. This is not true: ash treats no illness. Readable, never guidance.

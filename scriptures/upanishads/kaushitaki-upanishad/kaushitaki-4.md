@@ -26,6 +26,8 @@ EN (ours): Balaki said: The very person who is in the sun, that very one I medit
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 173, page image read twice independently on 2026-12-24 (leaf n185; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 156, page image read twice independently on 2026-12-24: differs in words, reading होवाचाजातशत्रुर्मामैवं तस्मिन् समवादयिष्ठा for होवाचाजातशत्रुर्मामैतस्मिन्समवादयिष्ठा; बृहन् पाण्डरवासाधिष्ठाः for बृहत्पाण्डरवासा अतिष्ठाः; अहमेतद्वा उपास for अहमेतमुपास; हैतमेवमुपास्तेऽधिष्ठाः for हैतमेवमुपास्तेऽतिष्ठाः.
 
+**Do not use in groups:** Never quote to support anyone who claims a place above others: it promises that one who meditates so stands above all beings. No meditation gives that place; that promise is not true. Readable, never guidance.
+
 ## 4.3
 
 स एवैष बाला-  
@@ -101,7 +103,7 @@ EN (ours): Balaki said: The very person who is in the fire, that very one I medi
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 159, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone in a quarrel, or to support anyone who claims power over others: it promises that one who meditates so overpowers. Readable, never guidance.
+**Do not use in groups:** Never quote to someone in a quarrel, or to support anyone who claims power over others: it promises that one who meditates so overpowers. No meditation gives power over others; that promise is not true. Readable, never guidance.
 
 ## 4.9
 

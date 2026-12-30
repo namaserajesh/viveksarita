@@ -529,8 +529,8 @@ its block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer
 of guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
 above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
 "Not yet done", each tested against its passage; no lead was dropped. Leads that named two passages together
-(2.1 and 2.2; 4.16 and 4.17) carry a line in each passage. A caution for 4.8 was added on review
-(2026-12-29).
+(2.1 and 2.2; 4.16 and 4.17) carry a line in each passage. Cautions for 4.2 and 4.8 were added on
+review (2026-12-29 and 2026-12-30).
 
 | Passages | Why |
 |---|---|
@@ -562,9 +562,10 @@ above covers that, so it is not listed as a reason here. The reasons are the cau
 | 3.7 | Never quote to someone living with memory loss, or to someone who has been abused: "My mind was elsewhere; I did not know", said here of pain and of the organ of generation, could be turned against them. Never guidance |
 | 3.8 | Never quote to someone in pain, or to someone whose suffering needs to be heard: "One should not seek to understand happiness and pain" would dismiss it. Never guidance |
 | 3.9 | Never quote to someone who has done wrong or has been wronged, or to someone weighed down by guilt: "it is this that makes a person do a bad deed" could be used to excuse the harm, or heard as being cast off. Never guidance |
+| 4.2 | Never quote to support anyone who claims a place above others: it promises that one who meditates so stands above all beings. No meditation gives that place; that promise is not true. Never guidance |
 | 4.6 | Never quote to someone who longs for a child or has lost one, or to a family in which someone died young: it promises offspring and no death before its time to one who meditates so, and would sound like blame. Meditation does not prevent death before its time; that promise is not true. Never guidance |
 | 4.7 | Never quote to someone in a quarrel, a lawsuit or a war: it promises victory to one who meditates so. No meditation gives victory; that promise is not true. Never guidance |
-| 4.8 | Never quote to someone in a quarrel, or to support anyone who claims power over others: it promises that one who meditates so overpowers. Never guidance |
+| 4.8 | Never quote to someone in a quarrel, or to support anyone who claims power over others: it promises that one who meditates so overpowers. No meditation gives power over others; that promise is not true. Never guidance |
 | 4.10 | Never quote to the parent of an adopted child, or to anyone whose child does not resemble them, and never to question whose child someone is: it promises offspring who are like the parent. No meditation gives children or shapes them; that promise is not true. Never guidance |
 | 4.11 | Never quote to someone who is widowed, separated or alone against their wish: it promises a companion who does not go away to one who meditates so. No meditation gives a companion; that promise is not true. Never guidance |
 | 4.12 | Never quote to someone caring for a person who is unconscious or has lost their mind, or to a family in which someone died young: it promises that this does not come before its time to one who meditates so. Meditation does not prevent unconsciousness or death before its time; that promise is not true. Never guidance |
