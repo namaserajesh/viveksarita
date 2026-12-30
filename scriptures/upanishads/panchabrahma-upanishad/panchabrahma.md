@@ -63,6 +63,8 @@ EN (ours): the Rigveda, the Garhapatya (fire), the mantras and also the seven to
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 80, page image read twice independently on 2026-12-24 (leaf n97; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 510, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that the name Sadyojata "gives the fruit of everything wished for": to someone longing for a child, a cure, a partner or money it raises a false hope. No name does this, and it is not promised by us. Readable, never guidance.
+
 ## 7
 
 अघोरं सलिलं चन्द्रं गौरी वेदद्वितीयकम् ।  
@@ -83,6 +85,8 @@ EN (ours): joined with the fifty letters, continuance, endowed with (the powers 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 81, page image read twice independently on 2026-12-24 (leaf n98; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 510, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** praises the name Aghora as a power that destroys all evils, quells the wicked and gives all lordship: to someone who was harmed it can sound as if a name would have protected them, and to someone in a quarrel it can feed the wish to crush the other side. A name does neither. Readable, never guidance.
+
 ## 9
 
 सर्वदुष्टप्रशमनं सर्वैश्वर्यफलप्रदम् ॥ ९ ॥  
@@ -91,6 +95,8 @@ EN (ours): the queller of all that is wicked, the giver of the fruit of all lord
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 81, page image read twice independently on 2026-12-24 (leaf n98; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 510, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** praises the name Aghora as a power that destroys all evils, quells the wicked and gives all lordship: to someone who was harmed it can sound as if a name would have protected them, and to someone in a quarrel it can feed the wish to crush the other side. A name does neither. Readable, never guidance.
 
 ## 10
 
@@ -132,6 +138,8 @@ EN (ours): (It is) the controller of the three abodes, endowed with the three ab
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 81, page image read twice independently on 2026-12-24 (leaf n98; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 510, page image read twice independently on 2026-12-24: differs in words, reading नृणां for नॄणां.
 
+**Do not use in groups:** calls the name Vamadeva "the giver of every good fortune to people, the giver of the fruit of all deeds": to someone poor, ill or unlucky it raises a false hope, and it can sound as if their lack were a lack of devotion. This is not promised by us. Readable, never guidance.
+
 ## 14
 
 अष्टाक्षरसमायुक्तमष्टपत्रान्तरस्थितम् ॥ १४ ॥  
@@ -170,6 +178,8 @@ EN (ours): Its color is red, and it grants desires; it is the medicine for all a
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 82, page image read twice independently on 2026-12-24 (leaf n99; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 510, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** calls the name Tatpurusha "the medicine for all ailments of mind and body" and says "it grants desires": this is not true, and to someone with an illness of the body or the mind it can delay real help. A person who is ill needs a doctor. Readable, never guidance.
 
 ## 18
 
@@ -241,6 +251,8 @@ EN (ours): Deluded by the maya of Shambhu, all the gods do not know Mahadeva, th
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 83, page image read twice independently on 2026-12-24 (leaf n100; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 510 and 511, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that "all the gods do not know Mahadeva" and that they are "deluded by the maya of Shambhu": to someone who prays to another god it calls that god blind. It is praise from within one faith. Readable, never guidance.
+
 ## 25
 
 येन प्रकाशते विश्वं यत्रैव प्रविलीयते ।  
@@ -250,6 +262,8 @@ EN (ours): That by which the universe shines, that in which alone it dissolves, 
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 83, page image read twice independently on 2026-12-24 (leaf n100; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 511, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says "That Brahman I am, the highest place": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It is said of the one self, not of any one person. Readable, never guidance.
 
 ## 26
 
@@ -281,6 +295,8 @@ EN (ours): And having dissolved in one's own self all that has the five Brahmans
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 84, page image read twice independently on 2026-12-24 (leaf n101; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 511, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that one who knows this becomes Brahman and deathless, and is liberated without a doubt: to someone dying or bereaved it reads as a promise about death that nobody can make, and to someone who believes they are God or cannot die it can feed the delusion. Readable, never guidance.
+
 ## 29
 
 इत्येतद्ब्रह्म जानीयाद्यः स मुक्तो न संशयः ॥ २९ ॥  
@@ -289,6 +305,8 @@ EN (ours): Whoever knows this Brahman to be so is liberated: there is no doubt.
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 84, page image read twice independently on 2026-12-24 (leaf n101; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 511, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that one who knows this becomes Brahman and deathless, and is liberated without a doubt: to someone dying or bereaved it reads as a promise about death that nobody can make, and to someone who believes they are God or cannot die it can feed the delusion. Readable, never guidance.
 
 ## 30
 
@@ -389,6 +407,8 @@ EN (ours): Difference is everywhere only a false appearance, because attributes 
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 85, page image read twice independently on 2026-12-24 (leaf n102; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 511, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that "difference is everywhere only a false appearance": to someone treated unjustly, or who is told that their pain is not real, it wounds, and to someone for whom the world feels unreal it can make that worse. It speaks of the one cause behind things, not of people's lives. Readable, never guidance.
 
 ## 40
 

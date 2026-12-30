@@ -23,6 +23,8 @@ EN (ours): He said: By the knowledge of the truth of Shiva, the highest secret.
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 70, page image read twice independently on 2026-12-24 (leaf n87; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 303, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** gives "the knowledge of the truth of Shiva" as the reason why a man lives long: to someone gravely ill, or to those who mourn an early death, it can sound as if the dead had lacked the right knowledge. That is not true: no knowledge of this kind lengthens a life. Readable, never guidance.
+
 ## 3
 
 किं तत् परमरहस्यशिवतत्त्वज्ञानम् । तत्र को देवः । के  
@@ -228,6 +230,8 @@ EN (ours): To abide in (the thought) I am that, for as long as (life) lasts: tha
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 75, page image read twice independently on 2026-12-24 (leaf n92; see README.md), the two reads agreeing on every letter. The print numbers this passage २०; it is numbered 21 by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 304, page image read twice independently on 2026-12-24: differs in words: it adds मौनमुद्रा before सोऽहमिति; it reads सनिष्ठा for सा निष्ठा.
 
+**Do not use in groups:** teaches one to abide in the thought "I am that" for as long as life lasts: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It is said of the one self, not of any one person. Readable, never guidance.
+
 ## 22
 
 तदभेदेन मन्वाम्रेडनं ज्ञानसाधनम् ॥ २२ ॥  
@@ -236,6 +240,8 @@ EN (ours): Repeating the mantra, without any difference from that one, is the me
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 75, page image read twice independently on 2026-12-24 (leaf n92; see README.md), the two reads agreeing on every letter. The print numbers this passage २१; it is numbered 22 by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 304, page image read twice independently on 2026-12-24: differs in words, reading मन्त्राम्रेडनं for मन्वाम्रेडनं.
+
+**Do not use in groups:** teaches one to repeat the mantra "without any difference from that one", the god: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
 
 ## 23
 
@@ -314,6 +320,8 @@ EN (ours): one should make known the hidden meaning, for the stilling of the den
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 76, page image read twice independently on 2026-12-24 (leaf n93; see README.md), the two reads agreeing on every letter. The print numbers this passage २९; it is numbered 30 by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 304, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** pictures the son of Mrikandu, a boy in the old story, "overtaken by the son of the sun", who is death: to someone who has lost a child, or whose child is dying, it wounds, though discernment and delusion are what is meant. Readable, never guidance.
+
 ## 31
 
 तत्त्वाविचारपाशेन बद्धद्वैतभयातुरम् ।  
@@ -323,6 +331,8 @@ EN (ours): stricken with fear of the duality bound on by the noose of not inquir
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 77, page image read twice independently on 2026-12-24 (leaf n94; see README.md), the two reads agreeing on every letter. The print numbers this passage ३०; it is numbered 31 by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 304, page image read twice independently on 2026-12-24: differs in words, reading बद्धं द्वैतभयातुरम् for बद्धद्वैतभयातुरम्.
+
+**Do not use in groups:** ends the story of the boy caught by death, "bringing him to life": to someone who has lost a child, or whose child is dying, it wounds, and it can sound as if a god had saved that boy and not theirs. The "noose" is a picture of not inquiring, but it can harm someone who is suicidal. Readable, never guidance.
 
 ## 32
 
@@ -353,3 +363,5 @@ EN (ours): Whoever studies this knowledge of the truth of Shiva, the highest sec
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 78, page image read twice independently on 2026-12-24 (leaf n95; see README.md), the two reads agreeing on every letter. The print numbers this passage ३३; it is numbered 34 by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 304, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that whoever studies this "becomes freed from all sins": to someone who did or suffered a wrong it can sound as if study wiped the deed out. That is not promised by us, and a wrong still has to be made good. The word "aloneness" means release here, and to someone lonely the bare word wounds. Readable, never guidance.

@@ -26,6 +26,8 @@ EN (ours): Balaki said: The very person who is in the sun, that very one I medit
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 173, page image read twice independently on 2026-12-24 (leaf n185; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 156, page image read twice independently on 2026-12-24: differs in words, reading होवाचाजातशत्रुर्मामैवं तस्मिन् समवादयिष्ठा for होवाचाजातशत्रुर्मामैतस्मिन्समवादयिष्ठा; बृहन् पाण्डरवासाधिष्ठाः for बृहत्पाण्डरवासा अतिष्ठाः; अहमेतद्वा उपास for अहमेतमुपास; हैतमेवमुपास्तेऽधिष्ठाः for हैतमेवमुपास्तेऽतिष्ठाः.
 
+**Do not use in groups:** Never quote to support anyone who claims a place above others: it promises that one who meditates so stands above all beings. No meditation gives that place; that promise is not true. Readable, never guidance.
+
 ## 4.3
 
 स एवैष बाला-  
@@ -74,6 +76,8 @@ EN (ours): Balaki said: The very person who is in space, that very one I meditat
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 158, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone who longs for a child or has lost one, or to a family in which someone died young: it promises offspring and no death before its time to one who meditates so, and would sound like blame. Meditation does not prevent death before its time; that promise is not true. Readable, never guidance.
+
 ## 4.7
 
 स होवाच बालाकिर्य एवैष वायौ पुरुषस्तमेवाहमुपास  
@@ -86,6 +90,8 @@ EN (ours): Balaki said: The very person who is in the air, that very one I medit
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 158, page image read twice independently on 2026-12-24: differs in words, reading पराजिष्णुरन्यतस्त्यजाया भवति for पराजिष्णुरन्यतरस्य ज्ज्यायान्भवति.
 
+**Do not use in groups:** Never quote to someone in a quarrel, a lawsuit or a war: it promises victory to one who meditates so. No meditation gives victory; that promise is not true. Readable, never guidance.
+
 ## 4.8
 
 स होवाच बालाकिर्य एवैषोऽग्नौ पुरुषस्तमेवा-  
@@ -96,6 +102,8 @@ EN (ours): Balaki said: The very person who is in the fire, that very one I medi
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 159, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone in a quarrel, or to support anyone who claims power over others: it promises that one who meditates so overpowers. No meditation gives power over others; that promise is not true. Readable, never guidance.
 
 ## 4.9
 
@@ -121,6 +129,8 @@ EN (ours): Balaki said: The very person who is in the mirror, that very one I me
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. The print has पुरुषस्तभेवाहमुपास, a slip of type; पुरुषस्तमेवाहमुपास is stored, with the witness. The print has होवाचाजातुशत्रुर्मामैतस्मिन्, a slip of type; होवाचाजातशत्रुर्मामैतस्मिन् is stored, with the witness. Witness: the 1921 Adyar print, printed p. 159, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to the parent of an adopted child, or to anyone whose child does not resemble them, and never to question whose child someone is: it promises offspring who are like the parent. No meditation gives children or shapes them; that promise is not true. Readable, never guidance.
+
 ## 4.11
 
 स होवाच  
@@ -132,6 +142,8 @@ EN (ours): Balaki said: The very person who is in the echo, that very one I medi
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. The print has बालकिर्य, a slip of type; बालाकिर्य is stored, with the witness. The print has प्रतिश्रुत्काया, a slip of type; प्रतिश्रुत्कायां is stored, the locative of the passages around it; the witness has प्रातिश्रुत्कायां. Witness: the 1921 Adyar print, printed p. 160, page image read twice independently on 2026-12-24: differs in words, reading प्रातिश्रुत्कायां for प्रतिश्रुत्कायां; द्वितीयं द्वितीयवान् भवति for द्वितीयाद्द्वितीयवान्भवति.
+
+**Do not use in groups:** Never quote to someone who is widowed, separated or alone against their wish: it promises a companion who does not go away to one who meditates so. No meditation gives a companion; that promise is not true. Readable, never guidance.
 
 ## 4.12
 
@@ -145,6 +157,8 @@ EN (ours): Balaki said: The very sound that follows a person, that very one I me
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 160, page image read twice independently on 2026-12-24: differs in words, reading आयुरिति for असुरिति.
 
+**Do not use in groups:** Never quote to someone caring for a person who is unconscious or has lost their mind, or to a family in which someone died young: it promises that this does not come before its time to one who meditates so. Meditation does not prevent unconsciousness or death before its time; that promise is not true. Readable, never guidance.
+
 ## 4.13
 
 स होवाच बाला-  
@@ -156,6 +170,8 @@ EN (ours): Balaki said: The very person who is in the shadow, that very one I me
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed pp. 160 and 161, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone who is seriously ill or afraid of dying, or to anyone who has lost a child or a young person: it promises no death before its time to one who meditates so, and would sound like blame. Meditation does not prevent death before its time; that promise is not true. Readable, never guidance.
 
 ## 4.14
 
@@ -169,6 +185,8 @@ EN (ours): Balaki said: The very person who is in the body, that very one I medi
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 161, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone who longs for a child or has lost one: it promises offspring to one who meditates so. No meditation gives children or shapes them; that promise is not true. Readable, never guidance.
+
 ## 4.15
 
 स होवाच बालाकिर्य एवैष प्राज्ञ आत्मा  
@@ -180,6 +198,8 @@ EN (ours): Balaki said: The very knowing self by which a person who is asleep go
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 161, page image read twice independently on 2026-12-24: differs in words, reading स्वप्न्यया चरति for स्वप्नमाचरति; यम्यते for गम्यते.
+
+**Do not use in groups:** Never quote to someone who is afraid of dying in their sleep, or whose loved one died so: it calls the self that moves in dream King Yama, who is Death. Readable, never guidance.
 
 ## 4.16
 
@@ -193,6 +213,8 @@ EN (ours): Balaki said: The very person who is in the right eye, that very one I
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed pp. 174 and 175, page image read twice independently on 2026-12-24 (leaves n186 and n187; see README.md), the two reads agreeing on every letter. The print has आत्माग्निरात्मा, a slip of type; आत्माग्नेरात्मा is stored, with the witness; the words एतेषां सर्वेषामात्मा require the genitive. The print has ज्योतिष्ट, a slip of type; ज्योतिष is stored, with the witness. Witness: the 1921 Adyar print, printed p. 162, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to support a teacher who claims to stand above other people, or to someone in mania or with delusions of greatness: meditating so, one becomes the self of name, fire and light. Readable, never guidance.
+
 ## 4.17
 
 स होवाच बालाकिर्य एवैष  
@@ -204,6 +226,8 @@ EN (ours): Balaki said: The very person who is in the left eye, that very one I 
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 175, page image read twice independently on 2026-12-24 (leaf n187; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 162, page image read twice independently on 2026-12-24: differs in words, reading भवति for भवतीति.
+
+**Do not use in groups:** Never quote to support a teacher who claims to stand above other people, or to someone in mania or with delusions of greatness: meditating so, one becomes the self of truth, lightning and brilliance. Readable, never guidance.
 
 ## 4.18
 
@@ -223,6 +247,8 @@ EN (ours): Then Balaki was silent. Ajatashatru said to him: Is that all, Balaki?
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 175, page image read twice independently on 2026-12-24 (leaf n187; see README.md), the two reads agreeing on every letter. The print has एतद्वा लोके, a slip of type; एतद्बालाके is stored, with the witness. Witness: the 1921 Adyar print, printed pp. 162 and 163, page image read twice independently on 2026-12-24: differs in words: it reads बालाका इति for बालाकीति; it adds स between ब्रवाणीति and होवाच; it reads संघैर्वेदितव्य for स वेदितव्य; it reads ब्राह्मणमुपनयेदेहि for ब्राह्मणमुपनयीतैहि; it reads बृहन् पाण्डरवासः for बृहत्पाण्डरवासः; it reads च चिक्षेप for विचिक्षेप; it reads यत्रैतदभूद्यत for क्वैतदभूत्कुत; it reads एतदगादिति for एतदागादिति; it reads तदुभयं for तदु ह; it reads विजिज्ञौ for विजज्ञौ.
 
+**Do not use in groups:** Never quote to or about anyone by caste: "against the grain" is said of a Kshatriya teaching a Brahmin. Never quote to someone who has been beaten, least of all by a teacher: the sleeping man is struck with a stick as part of the lesson. Readable, never guidance.
+
 ## 4.19
 
 तं होवाचाजातशत्रुर्यत्रैष एतद्बालाके पुरुषोऽशयिष्ट यत्रैतदभूद्यत एतदागा-  
@@ -241,6 +267,8 @@ EN (ours): Ajatashatru said to him: (This is) where this person lay just now, Ba
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 175, page image read twice independently on 2026-12-24 (leaf n187; see README.md), the two reads agreeing on every letter. The print has क्षुरध्याने, a slip of type; क्षुरधाने is stored, a razor case; the witness has क्षुरधावे, another word for it. Witness: the 1921 Adyar print, printed pp. 164 and 165, page image read twice independently on 2026-12-24: differs in words, reading होवाचाजातशत्रुर्यमेवैष for होवाचाजातशत्रुर्यत्रैष; एतदगात् हिता for एतदागाद्धिता; विपतितस्तावदण्व्यः for विपाटितस्तावदण्व्यः; यथाऽग्नेर्विस्फुलिङ्गा for यथाग्नेर्ज्वलतो विस्फुलिङ्गा; क्षुरधावे for क्षुरधाने; ह्येतस्यास्स विश्वंभरो for हितः स्याद्विश्वंभरो.
 
+**Do not use in groups:** Never quote to anyone who harms themselves or is at risk of it: its picture of the self in the body is a razor in its case. Readable, never guidance.
+
 ## 4.20
 
 तमेतमात्मानमेतमात्मनोऽन्ववस्यति  
@@ -255,3 +283,5 @@ EN (ours): On this same self the selves depend, as his own people (depend) on a 
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 175, page image read twice independently on 2026-12-24 (leaf n187; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 166, page image read twice independently on 2026-12-24: differs in words, reading तमेतमात्मानमेतमात्मनोऽन्वपश्यन्ति for तमेतमात्मानमेतमात्मनोऽन्ववस्यति; यथा वा श्रेष्ठिनं for यथा श्रेष्ठिनं; श्रेष्ठैस्तैर्भुङ्क्ते for श्रेष्ठैः स्वैर्भुङ्क्ते; तद्यथा वा for यथा वा; एवं श्रेष्ठिनं for एवमेवैष प्राज्ञ आत्मैतैरात्मभिर्भुङ्क्ते यथा श्रेष्ठी स्वैरेवं वैतमात्मानमेत आत्मनोऽन्ववस्यन्ति यथा श्रेष्ठिनं; स्वास्त एवावर्धयाः for स्वाः स यावद्ध वा; विजिज्ञावथ for विजज्ञावथ.
+
+**Do not use in groups:** Never quote to justify violence, or to someone who has suffered under the rule of others: it speaks of killing the demons and of lordship over all beings. Readable, never guidance.

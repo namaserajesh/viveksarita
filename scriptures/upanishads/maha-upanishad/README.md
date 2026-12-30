@@ -1653,6 +1653,7 @@ that verse does not say.
 | 6.46 | Never quote to someone as a claim about caste: the best of Brahmins here is whoever is liberated. Never guidance |
 | 6.49 | Never quote to someone living with depression, numbness or dissociation: it praises moving about "as if in deep sleep". Never guidance |
 | 6.55 | Never quote to someone mourning a parent: it counts the thought of being one's parents' child as bondage. Never guidance |
+| 6.56 | Never quote to someone in mania or psychosis, or who believes they are God: "I am beyond all things" is a certainty taught to a student. Never guidance |
 | 6.57 | Never quote to someone in mania or psychosis, or who believes they are God: "I am indeed everything" is a certainty taught to a student. Never guidance |
 | 6.58 | Never quote to someone who feels that they or the world are not real: it says that they are the void. Never guidance |
 | 6.60 | Never quote to someone who is depressed, as if the right view would have kept them from despair. Never quote to someone in mania or psychosis, or who believes they are God: "I alone am everything" is a certainty taught to a student. Never guidance |
@@ -1678,6 +1679,10 @@ allow, for practice fitted to a life; 6.72, the earth itself is family, for nobl
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
 
 ## Corrections log
+
+- **2026-12-30, second reading for cautions.** The 343 passages without a caution line were read once more.
+  One more carries a line now: 6.56, where "I am beyond all things" is said, as 6.57 beside it already had.
+  207 passages carry a caution line. No Sanskrit, English line or status was changed.
 
 - **2026-12-30, first review of stage 4.** Six caution lines added (1.12, 1.13, 3.19, 4.82, 6.5 and 6.8),
   206 passages in all; labels corrected for 3.35, 3.41, 3.51, 3.52, 4.22, 5.83, 5.105, 6.31 and 6.83; the

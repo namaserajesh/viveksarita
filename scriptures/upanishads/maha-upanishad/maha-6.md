@@ -612,6 +612,8 @@ EN (ours): I am beyond all things, finer even than the tip of a hair: this secon
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 337, page image read twice independently on 2026-12-24 (leaf n370; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 390, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to someone in mania or psychosis, or who believes they are God: "I am beyond all things" is a certainty taught to a student. Readable, never guidance.
+
 ## 6.57
 
 जगज्जालपदार्थात्मा सर्व एवाहमक्षयः ।  

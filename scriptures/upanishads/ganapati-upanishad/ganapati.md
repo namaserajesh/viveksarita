@@ -22,6 +22,8 @@ EN (ours): You alone are the real, seen face to face. You alone are the sole mak
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 58, page image read twice independently on 2026-12-24 (leaf n75; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 495 and 496, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** calls Ganapati "the sole one who takes away": to someone newly bereaved it can sound as if a god had taken the person from them. "You are directly the self" is said to the god and not to a person, and to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 3
 
 नित्यमृतं वच्मि । सत्यं वच्मि ॥ ३ ॥  
@@ -173,6 +175,8 @@ EN (ours): Whoever studies this Atharvashiras becomes fit to be one with Brahman
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 63, page image read twice independently on 2026-12-24 (leaf n80; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 496 and 497, page image read twice independently on 2026-12-24: differs in words: it sets स सर्वतः सुखमेधते after स सर्वविघ्नैर्न बाध्यते, not before it.
 
+**Do not use in groups:** says that one who studies this "thrives in happiness on every side", "is not held back by any obstacle" and "is freed from the five great sins": to someone in trouble it raises a false hope, and to someone who did or suffered a grave wrong it can sound as if a recitation wiped the deed out. None of this is promised by us, and a wrong still has to be made good. Readable, never guidance.
+
 ## 17
 
 इदमथर्वशीर्षमशिष्याय न देयम् । यो यदि मोहाद्दास्यति  
@@ -182,6 +186,8 @@ EN (ours): This Atharvashirsha is not to be given to one who is not a student. I
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 63, page image read twice independently on 2026-12-24 (leaf n80; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 496 and 497, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that anyone who gives this text to "one who is not a student" "becomes more sinful": to someone who has shared it, sung it or heard it without a teacher it reads as a judgment. It is a rule of its time about teaching, and no one does wrong by reading or sharing the text. Readable, never guidance.
 
 ## 18
 
@@ -200,6 +206,8 @@ EN (ours): By a thousand repetitions, whatever desire one studies it for, each o
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed pp. 63 and 64, page image read twice independently on 2026-12-24 (leaves n80 and n81; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 496 and 497, page image read twice independently on 2026-12-24: differs in words, reading सूर्यग्रहे for सूर्यग्रहणे; सिद्धमन्त्रो for स सिद्धमन्त्रो; महाविघ्नात्प्रमुच्यते महापापात्प्रमुच्यते for महाविघ्नात् प्रमुच्यते.
 
+**Do not use in groups:** promises that repetitions, a fast and offerings bring "whatever desire one studies it for", wealth, fame and learning: to someone poor, ill, childless, in debt or before an examination it raises a false hope, and it is not true. Fasting can harm someone ill, weak or with an eating disorder, and an eclipse or a "great river" is a danger to eyes and life. It also has "eight Brahmins" learn the text, which wounds someone shut out of learning by birth. Readable, never guidance.
+
 ## 19
 
 स सर्वविद्भवति स सर्वविद्भवति य एवं वेदेत्युपनिषत् ॥ १९ ॥  
@@ -208,3 +216,5 @@ EN (ours): That person becomes a knower of all, that person becomes a knower of 
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 64, page image read twice independently on 2026-12-24 (leaf n81; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 496 and 497, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that whoever knows this "becomes a knower of all": to someone in mania it can feed the belief that they know everything, and to a student it is a false promise. No text gives all knowledge. Readable, never guidance.

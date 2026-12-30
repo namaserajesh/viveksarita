@@ -39,6 +39,8 @@ EN (ours): The blessed Kalagnirudra said to him: The substance is ash that comes
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 41, page image read twice independently on 2026-12-24 (leaf n58; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 200, page image read twice independently on 2026-12-24: differs in words: it lacks खमिति भस्म between भस्म and जलमिति; it reads स्थलमिति भस्म व्योमेति for स्थलमिति; it reads मानस्तोक for मानस्तोके तनय; it reads त्रियायुषमिति for त्रियायुषं जमदग्नेरिति; it reads देवेषु for वेदेषु; it reads तस्मात्तत्समाचरेन्मुमुक्षुर्न for तस्मात् समाचरेन्मुमुक्षुर्न.
 
+**Do not use in groups:** tells one who longs for liberation to wear the ash "so as not to be born again": to someone ill, dying or bereaved it reads as a promise about what follows death, and no mark on the skin can give that. It also names a mantra that begins "Do not (harm) us in our child": to someone who has lost a child it can sound as if the right rite would have kept the child safe, which is not true. Readable, never guidance.
+
 ## 4
 
 अथ सनत्कुमारः प्रमाणमस्य पप्रच्छ त्रिपुण्ड्रधारणस्य ॥ ४ ॥  
@@ -101,6 +103,8 @@ EN (ours): Whoever, knowing (this), carries out the rule of the tripundra with a
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed pp. 43 and 44, page image read twice independently on 2026-12-24 (leaves n60 and n61; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 200 and 201, page image read twice independently on 2026-12-24: differs in words: it adds एवं before त्रिपुण्ड्रविधिं.
 
+**Do not use in groups:** says that one who wears the three lines of ash "becomes purified of great sins and lesser sins", "enjoys all enjoyments" and after death "goes to union with Shiva": to someone who did or suffered a grave wrong it can sound as if ash wiped the deed out, and to someone in need, dying or bereaved it raises a false hope. None of this is promised by us, and a wrong still has to be made good. Readable, never guidance.
+
 ## 10
 
 यस्त्वेतद्वाऽधीते सोऽप्येवमेव भवतीत्यों सत्यमित्युपनिषत् ॥ १० ॥  
@@ -109,3 +113,5 @@ EN (ours): But whoever even studies this, that person too becomes just so. Om. (
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 44, page image read twice independently on 2026-12-24 (leaf n61; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 201, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** says that whoever only studies this text "becomes just so", with all that passage 9 promises, freedom from great sins and union with Shiva after death: to someone who did or suffered a wrong, or who is dying or bereaved, it is a false comfort. It is not promised by us. Readable, never guidance.

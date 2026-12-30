@@ -5,8 +5,7 @@ The *Muktika Upanishad*: 137 passages in two adhyayas, 129 of verse and eight of
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-24, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-24 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
-not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text मुक्तिकोपनिषत्, so the registry's Devanagari title is मुक्तिकोपनिषत्. The 1925
@@ -19,20 +18,24 @@ White Yajurveda (1.2.2).
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (draft, waiting for approval)
 
-> Maruti, who is Hanuman, asks Rama for the knowledge that frees (1.1.1 to 1.1.6). Rama points him to the Vedanta,
-> which rests in the Veda as oil in sesame seeds, each branch of the Vedas with its Upanishad (1.1.7 to 1.1.14). He
-> explains four kinds of liberation that come through worship of him and meditation on him, and the liberation of
-> aloneness, which comes through knowledge (1.1.15 to 1.1.29). He names one hundred and eight Upanishads in order
-> (1.1.30 to 1.1.39), says how they are received and to whom they may be given (1.1.40 to 1.1.52), and gives the peace
-> chant for each Veda's group (1.2.1 to 1.2.5). The first part ends by saying that the liberation of aloneness comes
-> by knowledge alone (1.2.6 and 1.2.7). The second part asks what liberation while living and liberation without the
-> body are, and how they are reached (2.1.1). The answer is human effort in three practices followed together: wearing
-> away latent impressions, understanding, and the perishing of the mind (2.2.1 to 2.2.31). Then come two forms of that
-> perishing (2.2.32 to 2.2.37), ways of conquering the mind, with a warning against mere force (2.2.38 to 2.2.50),
-> breath and samadhi (2.2.51 to 2.2.56), and pure and impure impressions (2.2.57 to 2.2.71). The text closes with
-> Rama's formless nature, words to dwell on as one's own self, and liberation without the body (2.2.72 to 2.2.77).
+> The Muktika Upanishad is a dialogue in which Rama teaches Hanuman the kinds of liberation and names one hundred and eight Upanishads (1.1.4 to 1.1.6, 1.1.30 to 1.1.39). Maruti asks Rama to tell him that by which he may be freed from the bondage of worldly existence (1.1.4 to
+> 1.1.6). Rama points him to the Vedanta (the teaching at the end of the Veda), which stands in the Veda as oil in sesame seeds (1.1.7 to 1.1.9), and
+> says that each branch of the four Vedas has its Upanishad (1.1.11 to 1.1.14). Liberation is then said to be of
+> four kinds, sharing Rama's world, sharing his form, nearness to him and union with him, coming about through
+> meditating on him (1.1.17 to 1.1.25); the liberation of aloneness, by contrast, is reached by reading the
+> Mandukya, or the ten, or the thirty-two, until knowledge is firm (1.1.26 to 1.1.28); the hundred and eight are for one who wishes for liberation without the body (1.1.29). Rama names the hundred and eight in order (1.1.30 to 1.1.39), says how they are received and to whom
+> they may and may not be given (1.1.40 to 1.1.52), and gives the peace chant for each Veda's group (1.2.1 to
+> 1.2.5). The first adhyaya (chapter) ends by saying that the liberation of aloneness comes by knowledge alone (1.2.7).
+>
+> The second adhyaya asks what liberation while living and liberation without the body are, and how they are
+> reached (2.1.1). The answer is a person's own effort in three practices followed together for long: wearing
+> away latent impressions (the traces past experience leaves in the mind), understanding, and the perishing of the mind (2.2.10 to 2.2.15). Then come the two
+> forms of the perishing of thought, with form and without form (2.2.32 and 2.2.35), ways of conquering the
+> mind, with a warning against mere force (2.2.38 to 2.2.50), breath and samadhi (deep stillness of thought) (2.2.51 to 2.2.56), and latent
+> impression itself, pure and impure (2.2.57 to 2.2.71). The text closes with Rama's formless nature, words to
+> dwell on as one's own self, and liberation without the body (2.2.72 to 2.2.77). It promises liberation to one who dies in Kashi (the city of Varanasi) (1.1.19 to 1.1.21), and we do not promise that; gives its teaching to the twice-born (men of the three upper classes, by the old rule) and withholds it from others it names (1.1.42, 1.1.47, 1.1.48), and calls the body utterly impure (2.2.67); no body is utterly impure, and that claim is not true. It says that hearing the hundred and eight once cuts away the whole flood of evil (1.1.44); hearing a text does not undo a wrong, and that promise is not true.
 
 ## Numbering
 
@@ -436,8 +439,146 @@ Places marked as uncertain:
 - 2.2.63: स्थितिः has no stated owner; taken as the pure latent impression of 2.2.61.
 - 2.2.75: न कारणं कार्यमतीत्य is divided after कारणम्.
 
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Muktika is Rama's teaching
+   to Maruti on liberation, and it rests on the Upanishads' own belief about rebirth and worlds after death; in a
+   mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open `muktika.md`, copy the
+   Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
+   gives, unless the row says otherwise.
+2. Format: `Muktika 2.2.17: "वासनाविलये चेतः शममायाति दीपवत्" (when latent impression is dissolved, thought comes to stillness, like a lamp).`
+3. Hard lines apply: a line supports the point and never labels a person. Much of this text is in the
+   do-not-use list below, among it the promises about dying in Kashi (1.1.19 to 1.1.21), the old rules about who
+   may be taught (1.1.47 to 1.1.52), and the passages on the perishing of the mind (2.2.32 to 2.2.39). The list
+   of the hundred and eight (1.1.30 to 1.1.39) is a list, not a rank: never quote it to set one text or one
+   tradition above another.
+4. Never hand a passage on death, rebirth or liberation without the body to someone who is grieving, ill or in
+   crisis as if their pain did not matter, and never use "the liberation of aloneness comes by knowledge alone"
+   (1.2.7) to belittle another person's work, worship or practice.
+
+## Index A: for groups (each passage witness-checked or better; meanings are ours)
+
+| Situation in a thread | Passage | Line to quote | Our meaning |
+|---|---|---|---|
+| The four Vedas and their many branches, each with its Upanishad | **1.1.11** | ऋग्वेदादिविभागेन वेदाश्चत्वार ईरिताः । तेषां शाखा ह्यनेकाः स्युस्तासूपनिषदस्तथा | (Rama said:) By the division into the Rigveda and the rest, the Vedas are declared to be four. Their branches are many indeed, and so are the Upanishads in them. Quote the whole verse; it is Rama's answer to Maruti's question in 1.1.10, and the counts of the branches follow in 1.1.12 and 1.1.13. |
+| Three practices that bear fruit only together, again and again | **2.2.11** | त्रयमेते समं यावन्नाभ्यस्ताश्च पुनः पुनः । तावन्न पदसंप्राप्तिर्भवत्यपि समाशतैः | As long as these three are not practiced together, again and again, the place is not reached, even in hundreds of years. Quote the whole verse; "these three" are the wearing away of latent impressions, understanding and the perishing of the mind, named in 2.2.10. Never quote it to someone ill or worn out as a reproach for resting. |
+| Effort that discerns, and leaving the wish for enjoyment far behind | **2.2.15** | तस्मात् सोम्य प्रयत्नेन पौरुषेण विवेकिना । भोगेच्छां दूरतस्त्यक्त्वा त्रयमेव समाश्रय | Therefore, my dear, with human effort that discerns, leave the wish for enjoyment far behind and take refuge in these three alone. Quote the whole verse; the second line tells Maruti to take refuge in the three practices of 2.2.10, and "my dear" is Rama's word to him. |
+| When latent impression dissolves, thought comes to stillness, like a lamp | **2.2.17** | वासनाविलये चेतः शममायाति दीपवत् | Through full and true seeing, latent impression dissolves. When latent impression is dissolved, thought comes to stillness, like a lamp. Quote the second line only; the first says that latent impression dissolves through full and true seeing. |
+| A cycle that feeds itself: latent impression and the stirring of breath | **2.2.26** | वासनाऽऽवेशतः प्राणस्पन्दस्तेन च वासना | From the entering in of latent impression comes the stirring of breath, and by that, latent impression is made. By this (goes on) the course of seed and sprout, for the seed of thought. Quote the first line only; the second calls it the course of seed and sprout for the seed of thought. Never quote it as a breathing instruction. |
+| Meditation on what is left over: consciousness alone, consciousness and bliss | **2.2.50** | परिशिष्टं च चिन्मात्रं चिदानन्दं विचिन्तय | the means to it, meditation, is now taught as it should be. Having dissolved every change, in the reverse order of its arising, think on what is left over: consciousness alone, consciousness and bliss. Quote the last line only; the verse first teaches meditation as the means, after every change has been dissolved in the reverse order of its arising. |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Passage | Line | Our meaning |
+|---|---|---|---|
+| When my understanding is not yet firm, and more study is the answer | **1.1.28** | तथाऽपि दृढता नो चेद्विज्ञानस्याञ्जनासुत । द्वात्रिंशाख्योपनिषदं समभ्यस्य निवर्तय | If even so (your) understanding is not firm, son of Anjana, study thoroughly the Upanishads called the thirty-two, and put an end (to that). Quote the whole verse, for oneself; the second line tells Maruti, son of Anjana, to study the thirty-two Upanishads thoroughly. |
+| Doing one practice at a time and wondering why nothing changes | **2.2.12** | एकैकशो निषेव्यन्ते यद्येते चिरमप्यलम् । तन्न सिद्धिं प्रयच्छन्ति मन्त्राः संकीर्णता इव | If these are followed one by one, even fully and for long, they do not give success, like mantras that are mixed up. Quote the whole verse, for oneself; "these" are the three practices of 2.2.10, and the verse compares them to mantras that are mixed up. |
+| Nothing to gain from works, and nothing to gain from being without them | **2.2.20** | नैष्कर्म्येण न तस्यार्थस्तस्यार्थोऽस्ति न कर्मभिः | One whose mind is without latent impressions has nothing to gain from being without works, and nothing to gain from works, nor from concentration and murmured prayer. Quote the first line only, for oneself; it is said of one whose mind is without latent impressions, and it is never a reason to drop a duty to others. |
+| Taking a thing to be simply real, and being deluded by it | **2.2.59** | संपश्यति यदैवैतत् सद्वस्त्विति विमुह्यति | For a person of such a form, made helpless by latent impression, is deluded as soon as they look on this, (thinking): It is a real thing. Quote the second line only, for oneself; the first speaks of a person made helpless by latent impression. |
+| Giving up even the seeking of liberation | **2.2.68** | वासनास्त्वं परित्यज्य मोक्षार्थित्वमपि त्यज | One bound by latent impressions is bound indeed; liberation is the wearing away of latent impressions. Give up latent impressions, and give up even the seeking of liberation. Quote the second line only, for oneself; the first says that one bound by latent impressions is bound, and liberation is their wearing away. |
+
+## Do not use in groups
+
+These passages stay readable in the Reading Room. Each one below carries its "Do not use in groups" line in its
+block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer also keeps every passage out of
+guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
+above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
+"Not yet done", each tested against its passage. No lead was dropped. Two leads were reworded to what their
+passage says: 2.2.31 and 2.2.70 no longer speak of acting with friendliness, which neither verse says
+(friendliness stands in 2.2.34 and 2.2.69); and the lead for 1.1.22 and 1.1.23 is narrowed in the block of
+1.1.23, which does not itself name the twice-born.
+
+| Passages | Why |
+|---|---|
+| 1.1.14 and 1.1.15 | Never quote to someone who is dying, bereaved or gravely ill as a promise that reading one verse is enough. Never guidance |
+| 1.1.18 | Never quote as leave to do harm, or to someone who has been hurt by another person's bad conduct: it speaks of the reach of worship and excuses no act. Never guidance |
+| 1.1.19 | Never quote to someone who is dying, seriously ill, bereaved or thinking of ending their life, or to a family deciding where a sick person should be taken: it is a promise about dying in one place. Never guidance |
+| 1.1.20 | Never quote to someone who is dying, seriously ill, bereaved or thinking of ending their life: it promises liberation to those who die in Kashi. Never guidance |
+| 1.1.21 | Never quote to someone who is dying or bereaved, and never of someone who died elsewhere: it is a promise about death in Kashi. Dying in one place does not undo a wrong; we do not promise that. Never guidance |
+| 1.1.22 | Never quote to tell someone that their birth or caste shuts them out of liberation: it names the twice-born in the terms of its time. Never guidance |
+| 1.1.23 | Never quote to tell someone that their birth or caste shuts them out of liberation: it continues 1.1.22, which names the twice-born in the terms of its time. Never guidance |
+| 1.1.24 | Never quote to tell someone that their birth or caste shuts them out of union with God: it names the twice-born in the terms of its time. Never guidance |
+| 1.1.27 | Never quote to someone who is dying, bereaved or thinking of ending their life: going "very soon" to Rama's abode is said of one who has gained knowledge, never of death. Never guidance |
+| 1.1.29 | Never quote to someone who is dying or thinking of ending their life: the wish for liberation without the body is a wish for knowledge, never for death. Never guidance |
+| 1.1.42 | Never quote to tell someone that their birth or caste shuts them out of the Upanishads: it names the twice-born in the terms of its time. Never guidance |
+| 1.1.43 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the body as liberation, only for one already liberated while living, and only in its own time. Never guidance |
+| 1.1.44 | Never quote as leave to do wrong, or to tell someone who was harmed that the wrong is wiped away. Hearing a text once does not cut away evil done; that promise is not true. Never guidance |
+| 1.1.46 | Never quote to press anyone to give money or property. Never guidance |
+| 1.1.47 | Never quote to shame a doubter or someone of another faith, or to keep a person from study: it is an old rule about who may be taught. Never guidance |
+| 1.1.48 | Never quote against another faith or school, or to press someone into obeying a teacher who harms them. Never guidance |
+| 1.1.49 | Never quote about anyone's birth, family or ability to learn: it is an old rule about who may be taught. Never guidance |
+| 1.1.50 | Never quote to someone who is dying, bereaved or gravely ill as a promise that reading or hearing a text is enough; we do not promise that. Never guidance |
+| 1.1.51 | Never quote to say that learning belongs to Brahmins, or to keep anyone from it: it is an old verse about guarding a teaching. Never guidance |
+| 1.1.52 | Never quote to shame anyone about marriage or their sexual life, or to keep a person from study: it is an old rule about who may be taught. Never guidance |
+| 1.2.6 | Never quote to someone who is dying, bereaved or thinking of ending their life: the breaking up of the three bodies is the end of begun karma for one who knows, never a death to be sought. Never quote it to say that a teacher must come of a certain birth or family: it names the teacher in the terms of its time. Never guidance |
+| 1.2.7 | Never quote to belittle another person's work, worship or practice. Never guidance |
+| 2.1.1 | Never quote to someone who longs for a child, has lost one, or is being pressed to have a son: the rite is named only as a comparison and promises nothing. Never quote to someone who is ill or poor as if effort alone decided it. No rite gives a son; that claim is not true. Never guidance |
+| 2.2.1 | Never quote against someone of another faith or of none, or to say that a misfortune came from ignoring scripture. Never guidance |
+| 2.2.3 to 2.2.9 | Never quote to someone with intrusive thoughts, obsessive fears or mental illness: a bad latent impression is never a verdict on a person. Never guidance |
+| 2.2.10 | Never quote to someone thinking of ending their life, or living with dementia, brain injury or mental illness, or to their family: the perishing of the mind is a stillness reached by practice, never the loss of the mind. Never guidance |
+| 2.2.14 | Never quote as an explanation of someone's suffering, illness or birth. Never guidance |
+| 2.2.18 | Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
+| 2.2.19 | Never quote to excuse someone from a duty to others or from making good a harm done. Never guidance |
+| 2.2.21 | Never quote to silence someone who speaks of a harm done to them: the silence is that of latent impressions. Never guidance |
+| 2.2.25 | Never quote to someone who is ill, old, dying or bereaved as a reason for their state: it speaks of how thought keeps the round of births going. Never guidance |
+| 2.2.27 | Never quote as a reason to hold the breath or force it: it is a teaching about thought and no breathing instruction. Never guidance |
+| 2.2.28 | Never quote to someone dying, bereaved or thinking of ending their life: seeing that the body perishes is a reflection for the living, never a comfort or a reason. Never guidance |
+| 2.2.29 | Never quote to someone thinking of ending their life, or living with dementia, brain injury or mental illness, or to their family: the state of no mind is reached in meditation and is never the loss of the mind. Never guidance |
+| 2.2.30 | Never quote to press someone into obeying a teacher, least of all one who harms them. Never guidance |
+| 2.2.31 | Never quote as leave to give up kindness or good conduct: it is said only to one who has surely come to know the reality, and what is given up is the flood of latent impressions. Never guidance |
+| 2.2.32 | Never quote to someone who is dying, bereaved or thinking of ending their life, or to the family of someone with dementia: it speaks of a stillness of thought in one who knows, never of death as release. Never guidance |
+| 2.2.33 and 2.2.34 | Never quote to someone who is dying, bereaved or thinking of ending their life, or to the family of someone with dementia: it speaks of a mind gone to peace in one who knows, never of death as release. Never guidance |
+| 2.2.35 | Never quote to someone who is dying, bereaved or thinking of ending their life, or to the family of someone with dementia: it speaks of a stillness of mind in one who knows, never of death as release. Never guidance |
+| 2.2.36 and 2.2.37 | Never quote to someone thinking of ending their life, or living with mental illness, or to their family: it is never to say that their own mind is to blame. Never guidance |
+| 2.2.38 | Never quote to someone thinking of ending their life, or living with depression or mental illness: the perishing of the mind is a stillness reached by practice, never an ending of oneself. Never guidance |
+| 2.2.39 | Never quote to someone thinking of ending their life, or living with dementia or mental illness, or to their family: it speaks of a mind come to rest in one who knows. Never guidance |
+| 2.2.40 | Never quote to someone frightened of spirits, or living with hallucinations or intrusive thoughts: the vetalas are only a comparison. Never guidance |
+| 2.2.42 | Never quote to someone who hurts themselves, has an eating disorder or is tormented by their own thoughts: it is a picture of effort, never an instruction to strain or punish the body. Never guidance |
+| 2.2.45 | Never quote as an instruction to hold or stop the breath, and never to someone with a heart, lung or anxiety condition, or who is pregnant: breath practice is learned from a teacher in person. Never guidance |
+| 2.2.51 and 2.2.52 | Never quote as an instruction to hold the breath, and never to someone with a heart, lung or anxiety condition, or who is pregnant: breath practice is learned from a teacher in person. Never guidance |
+| 2.2.53 and 2.2.54 | Never quote as a test of how far someone has come, or to support a teacher's claim to have attained samadhi. Never guidance |
+| 2.2.55 | Never quote to someone who feels empty, numb or cut off from themselves, or to the family of someone in a coma: the emptiness is a state of meditation in which consciousness remains. Never guidance |
+| 2.2.58 | Never quote to someone with intrusive thoughts, obsessive fears or an illness: it is never to say that a person has become, or has brought on, what they fear. Never guidance |
+| 2.2.60 | Never quote about someone who is blind or has poor sight, or to someone struggling with drink: faulty sight and intoxication are comparisons for a mistaken view. Never guidance |
+| 2.2.61 | Never quote to someone who is pregnant, newly a parent or grieving a child: birth here means being born again and again, and no child's birth is called impure. Never guidance |
+| 2.2.62 | Never quote as an explanation of anyone's birth, family or disability. Never guidance |
+| 2.2.63 | Never quote to a student as a reason to give up study. Never guidance |
+| 2.2.64 | Never quote to someone in mania or with delusions of greatness, or to support a teacher who claims to stand above other people: it is said of the self in everyone. Never guidance |
+| 2.2.65 | Never quote to a student or teacher to belittle their learning. Never guidance |
+| 2.2.66 | Never quote to someone with an eating disorder, shame about their body, an illness, incontinence or a disability, or to those who care for them: it calls the body unclean to loosen attachment and is never a judgment of a person. Never guidance |
+| 2.2.67 | Never quote to someone with shame about their body, an eating disorder, an illness or a compulsion to wash, and never against anyone called unclean by birth, bleeding or work: it says that the self in every body is stainless. No body is utterly impure; that claim is not true. Never guidance |
+| 2.2.70 | Never quote as leave to give up kindness or good conduct: it is said to one who still carries on everyday dealings, and what is given up is the latent impressions of friendliness and the rest. Never guidance |
+| 2.2.71 | Never quote to someone living with dementia, brain injury or mental illness, or to their family: giving up mind and intellect is a step in meditation, never the loss of them. Never guidance |
+| 2.2.73 and 2.2.74 | Never quote to someone in mania or with delusions of greatness, or to support a teacher who claims to stand above other people: it is said of the self in everyone. Never guidance |
+| 2.2.75 | Never quote to someone in mania or with delusions of being unable to die, or to someone taking risks with their life: it is said of the self and never of the body. Never guidance |
+| 2.2.76 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the body as entry into liberation, and only for one already liberated while living. Never guidance |
+
+The rest of the text (63 passages) carries no caution line. That is not a finding that every one of them is
+fit for a group: Index A above is the group list, and a passage in no index stays out of groups until it is
+chosen for one.
+
+**MAP candidates.** No MAP row is added at stage 4. Candidates for a later row, each from Index A above:
+2.2.11, the three practices followed together, for work that bears fruit only as a whole; 2.2.17, thought
+comes to stillness like a lamp, for a mind settling; 2.2.50, consciousness alone, consciousness and bliss,
+for what is left when every change is dissolved.
+
+**Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
+
 ## Corrections log
 
+- **2026-12-30, stage 4 review.** Introduction and index lines corrected as the review directed; caution lines
+  added for 1.1.50 and 2.2.18, completed for 1.1.21 and 2.1.1, and labels corrected for 1.1.49, 1.2.6 and
+  2.2.1, in the verse file, the do-not-use list and `docs/caution-labels.tsv`; a blank line now stands after
+  every caution line. 74 passages carry a caution line. No Sanskrit, English line or status was changed; the
+  Sanskrit lines in Index A and B are copied from the verse file.
+
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (6 passages), Index B (5), the do-not-use list,
+  MAP candidates in this README with no MAP row added, and a caution line in the block of 72 passages, with
+  their rows in `docs/caution-labels.tsv`. No caution lead was dropped; the leads for 2.2.31 and 2.2.70 were reworded to their verses, and
+  1.1.23's line was narrowed (see the do-not-use list). Cautions added at the stage 4 review (1.1.50 and 2.2.18) are in the list below. The draft introduction was
+  reviewed sentence by sentence against the passages it names and rewritten where a sentence was unsupported,
+  overstated or unclear; it still waits for approval. No Sanskrit, English line or status was changed.
 - **2026-12-24, ingest.** Two readers transcribed the 137 passages from the page images of the 1921 Adyar print, each
   without seeing the other's work. The script comparison found two differences of a single letter, in 1.1.28 and
   2.2.59, each looked at again on the enlarged page image (see Edition and conventions).
@@ -467,122 +608,8 @@ Places marked as uncertain:
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
-  - **1.1.14 and 1.1.15:** Never quote to someone who is dying, bereaved or gravely ill as a promise that reading one
-    verse is enough.
-  - **1.1.18:** Never quote as leave to do harm, or to someone who has been hurt by another person's bad conduct: it
-    speaks of the reach of worship and excuses no act.
-  - **1.1.19:** Never quote to someone who is dying, seriously ill, bereaved or thinking of ending their life, or to a
-    family deciding where a sick person should be taken: it is a promise about dying in one place.
-  - **1.1.20:** Never quote to someone who is dying, seriously ill, bereaved or thinking of ending their life: it
-    promises liberation to those who die in Kashi.
-  - **1.1.21:** Never quote to someone who is dying or bereaved, and never of someone who died elsewhere: it is a
-    promise about death in Kashi.
-  - **1.1.22 and 1.1.23:** Never quote to tell someone that their birth or caste shuts them out of liberation: it
-    names the twice-born in the terms of its time.
-  - **1.1.24:** Never quote to tell someone that their birth or caste shuts them out of union with God: it names the
-    twice-born in the terms of its time.
-  - **1.1.27:** Never quote to someone who is dying, bereaved or thinking of ending their life: going "very soon" to
-    Rama's abode is said of one who has gained knowledge, never of death.
-  - **1.1.29:** Never quote to someone who is dying or thinking of ending their life: the wish for liberation without
-    the body is a wish for knowledge, never for death.
-  - **1.1.42:** Never quote to tell someone that their birth or caste shuts them out of the Upanishads: it names the
-    twice-born in the terms of its time.
-  - **1.1.43:** Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving
-    the body as liberation, only for one already liberated while living, and only in its own time.
-  - **1.1.44:** Never quote as leave to do wrong, or to tell someone who was harmed that the wrong is wiped away.
-  - **1.1.46:** Never quote to press anyone to give money or property.
-  - **1.1.47:** Never quote to shame a doubter or someone of another faith, or to keep a person from study: it is an
-    old rule about who may be taught.
-  - **1.1.48:** Never quote against another faith or school, or to press someone into obeying a teacher who harms
-    them.
-  - **1.1.49:** Never quote about anyone's birth, family or ability to learn: it is an old rule about who may be
-    taught.
-  - **1.1.51:** Never quote to say that learning belongs to Brahmins, or to keep anyone from it: it is an old verse
-    about guarding a teaching.
-  - **1.1.52:** Never quote to shame anyone about marriage or their sexual life, or to keep a person from study: it is
-    an old rule about who may be taught.
-  - **1.2.6:** Never quote to someone who is dying, bereaved or thinking of ending their life: the breaking up of the
-    three bodies is the end of begun karma for one who knows, never a death to be sought. Never quote it to say that a
-    teacher must come of a certain birth or family: it names the teacher in the terms of its time.
-  - **1.2.7:** Never quote to belittle another person's work, worship or practice.
-  - **2.1.1:** Never quote to someone who longs for a child, has lost one, or is being pressed to have a son: the rite
-    is named only as a comparison and promises nothing. Never quote to someone who is ill or poor as if effort alone
-    decided it.
-  - **2.2.1:** Never quote against someone of another faith or of none, or to say that a misfortune came from ignoring
-    scripture.
-  - **2.2.3 to 2.2.9:** Never quote to someone with intrusive thoughts, obsessive fears or mental illness: a bad
-    latent impression is never a verdict on a person.
-  - **2.2.10:** Never quote to someone thinking of ending their life, or living with dementia, brain injury or mental
-    illness, or to their family: the perishing of the mind is a stillness reached by practice, never the loss of the
-    mind.
-  - **2.2.14:** Never quote as an explanation of someone's suffering, illness or birth.
-  - **2.2.19:** Never quote to excuse someone from a duty to others or from making good a harm done.
-  - **2.2.21:** Never quote to silence someone who speaks of a harm done to them: the silence is that of latent
-    impressions.
-  - **2.2.25:** Never quote to someone who is ill, old, dying or bereaved as a reason for their state: it speaks of
-    how thought keeps the round of births going.
-  - **2.2.27:** Never quote as a reason to hold the breath or force it: it is a teaching about thought and no
-    breathing instruction.
-  - **2.2.28:** Never quote to someone dying, bereaved or thinking of ending their life: seeing that the body perishes
-    is a reflection for the living, never a comfort or a reason.
-  - **2.2.29:** Never quote to someone thinking of ending their life, or living with dementia, brain injury or mental
-    illness, or to their family: the state of no mind is reached in meditation and is never the loss of the mind.
-  - **2.2.30:** Never quote to press someone into obeying a teacher, least of all one who harms them.
-  - **2.2.31:** Never quote as leave to give up kindness or good conduct: it is said only to one who already knows the
-    reality and still acts with friendliness.
-  - **2.2.32:** Never quote to someone who is dying, bereaved or thinking of ending their life, or to the family of
-    someone with dementia: it speaks of a stillness of thought in one who knows, never of death as release.
-  - **2.2.33 and 2.2.34:** Never quote to someone who is dying, bereaved or thinking of ending their life, or to the
-    family of someone with dementia: it speaks of a mind gone to peace in one who knows, never of death as release.
-  - **2.2.35:** Never quote to someone who is dying, bereaved or thinking of ending their life, or to the family of
-    someone with dementia: it speaks of a stillness of mind in one who knows, never of death as release.
-  - **2.2.36 and 2.2.37:** Never quote to someone thinking of ending their life, or living with mental illness, or to
-    their family: it is never to say that their own mind is to blame.
-  - **2.2.38:** Never quote to someone thinking of ending their life, or living with depression or mental illness: the
-    perishing of the mind is a stillness reached by practice, never an ending of oneself.
-  - **2.2.39:** Never quote to someone thinking of ending their life, or living with dementia or mental illness, or to
-    their family: it speaks of a mind come to rest in one who knows.
-  - **2.2.40:** Never quote to someone frightened of spirits, or living with hallucinations or intrusive thoughts: the
-    vetalas are only a comparison.
-  - **2.2.42:** Never quote to someone who hurts themselves, has an eating disorder or is tormented by their own
-    thoughts: it is a picture of effort, never an instruction to strain or punish the body.
-  - **2.2.45:** Never quote as an instruction to hold or stop the breath, and never to someone with a heart, lung or
-    anxiety condition, or who is pregnant: breath practice is learned from a teacher in person.
-  - **2.2.51 and 2.2.52:** Never quote as an instruction to hold the breath, and never to someone with a heart, lung
-    or anxiety condition, or who is pregnant: breath practice is learned from a teacher in person.
-  - **2.2.53 and 2.2.54:** Never quote as a test of how far someone has come, or to support a teacher's claim to have
-    attained samadhi.
-  - **2.2.55:** Never quote to someone who feels empty, numb or cut off from themselves, or to the family of someone
-    in a coma: the emptiness is a state of meditation in which consciousness remains.
-  - **2.2.58:** Never quote to someone with intrusive thoughts, obsessive fears or an illness: it is never to say that
-    a person has become, or has brought on, what they fear.
-  - **2.2.60:** Never quote about someone who is blind or has poor sight, or to someone struggling with drink: faulty
-    sight and intoxication are comparisons for a mistaken view.
-  - **2.2.61:** Never quote to someone who is pregnant, newly a parent or grieving a child: birth here means being
-    born again and again, and no child's birth is called impure.
-  - **2.2.62:** Never quote as an explanation of anyone's birth, family or disability.
-  - **2.2.63:** Never quote to a student as a reason to give up study.
-  - **2.2.64:** Never quote to someone in mania or with delusions of greatness, or to support a teacher who claims to
-    stand above other people: it is said of the self in everyone.
-  - **2.2.65:** Never quote to a student or teacher to belittle their learning.
-  - **2.2.66:** Never quote to someone with an eating disorder, shame about their body, an illness, incontinence or a
-    disability, or to those who care for them: it calls the body unclean to loosen attachment and is never a judgment
-    of a person.
-  - **2.2.67:** Never quote to someone with shame about their body, an eating disorder, an illness or a compulsion to
-    wash, and never against anyone called unclean by birth, bleeding or work: it says that the self in every body is
-    stainless.
-  - **2.2.70:** Never quote as leave to give up kindness or good conduct: it is said only to one who already knows the
-    reality and still acts with friendliness.
-  - **2.2.71:** Never quote to someone living with dementia, brain injury or mental illness, or to their family:
-    giving up mind and intellect is a step in meditation, never the loss of them.
-  - **2.2.73 and 2.2.74:** Never quote to someone in mania or with delusions of greatness, or to support a teacher who
-    claims to stand above other people: it is said of the self in everyone.
-  - **2.2.75:** Never quote to someone in mania or with delusions of being unable to die, or to someone taking risks
-    with their life: it is said of the self and never of the body.
-  - **2.2.76:** Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving
-    the body as entry into liberation, and only for one already liberated while living.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
+- **Introduction:** the draft above waits for approval after a cross review.
+- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

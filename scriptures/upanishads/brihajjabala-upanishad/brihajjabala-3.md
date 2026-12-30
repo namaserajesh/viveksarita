@@ -27,6 +27,8 @@ EN (ours): Leave aside a cow with misshapen limbs, a mad one, a very vicious one
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 97, page image read twice independently on 2026-12-24 (leaf n114; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 177, page image read twice independently on 2026-12-24: differs in words: it reads महाखलां मलिनामशिवादिचिह्नान्वितां for महाखलामशिवादिचिह्नान्वितां; it reads खस्थं for खसंस्थं; it reads कपिलागोर्भस्मोक्तं for कपिलागोभस्मोक्तम्; it reads लब्धं गोभस्म नो for लब्धगोभस्मना; it adds च between स्थितं and यत्तन्न; it reads संस्कारसहितं for संस्काररहितं.
 
+**Do not use in groups:** lists cows unfit for the rite, "with misshapen limbs, a mad one", "one without a calf", "one that is sick": turned on a person who is disabled, ill or without children it wounds. The dung is for a rite; on a wound, on broken skin or on a newborn it can carry infection. Readable, never guidance.
+
 ## 3.3
 
 तत्रैते श्लोका भवन्ति—  
@@ -67,6 +69,8 @@ EN (ours): With (the mantra) The cows are Bhaga, the cows, one should have (her)
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 98, page image read twice independently on 2026-12-24 (leaf n115; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 177, page image read twice independently on 2026-12-24: differs in words, reading प्राशयेत्तर्पणं for प्राशयेत्तत्तृणं.
+
+**Do not use in groups:** has the keeper of a vow fast on the fourteenth day of the moon: to someone ill, pregnant, diabetic or with an eating disorder a fast can do harm. It is a step of an old rite and no advice. Readable, never guidance.
 
 ## 3.7
 
@@ -117,6 +121,8 @@ EN (ours): With the mantra My misfortune (be gone) the cow dung (is made) free o
 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 99, page image read twice independently on 2026-12-24 (leaf n116; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 178, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** tells how ash or what comes from the cow is put on the body or made ready for it: to someone with a wound, broken skin, a burn or a newborn child it is a danger if taken as advice, since it can carry infection. It is a rite and heals nothing. Readable, never guidance.
 
 ## 3.12
 
@@ -298,6 +304,8 @@ EN (ours): (and) having mixed it with fragrant waters, or with the urine of a ta
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 101, page image read twice independently on 2026-12-24 (leaf n118; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 178, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** tells how ash or what comes from the cow is put on the body or made ready for it: to someone with a wound, broken skin, a burn or a newborn child it is a danger if taken as advice, since it can carry infection. It is a rite and heals nothing. Readable, never guidance.
+
 ## 3.30
 
 अगरुत्रितयं चैव चूर्णयित्वा तु सूक्ष्मतः ।  
@@ -390,3 +398,5 @@ EN (ours): Ash of this fourfold kind would cut away all sin; it gives liberation
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 103, page image read twice independently on 2026-12-24 (leaf n120; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 178 and 179, page image read twice independently on 2026-12-24: differs in words, reading पापं for सर्वपापं.
+
+**Do not use in groups:** says that ash "would cut away all sin" and "gives liberation": to someone burdened by guilt it takes the place of help and of making amends, and to someone who was wronged it can sound as if the wrong were gone. This is not promised by us. Readable, never guidance.
