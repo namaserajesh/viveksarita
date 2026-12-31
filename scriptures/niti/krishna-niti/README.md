@@ -590,3 +590,15 @@ when the critical edition's apparatus is its only witness; a print read twice is
   (rows 30f and 46f, and the first three quarters of row 27f) can be filled from the Kumbakonam print (Udyoga, leaf n50
   of `in.gov.ignca.9005` for row 27), which was read only for row 27.
 - Vana Parva 3.13 to 3.15 can be added once a vulgate e-text with a clear license is found.
+
+## Outside review (2026-12-30)
+
+An outside reader (Muse, GitHub issue #229, batch 17) read all 570 blocks, Sanskrit first, and reported 10 places.
+Each was judged against the Sanskrit.
+
+- **English changed in 11 blocks:** 2.13.51cd+52ab, 2.14.12ab, 2.16.4, 5.122.7, 5.122.12cd, 5.122.18, 5.126.35, 8.49.30
+  and 12.46.15 from the report, and 5.138.11 and 5.141.44, which had the same "my son" for तात as 12.46.15. No Sanskrit
+  letter and no status changed.
+- **Not changed:** 5.29.4abcd. The report reads मत्तः and युधिष्ठिरात् as "from me, from Yudhishthira"; with the question
+  that follows (why then do you blame the Pandava), "better than I do, or than Yudhishthira" is the sense, and the epic
+  uses the ablative so without a word for "more".

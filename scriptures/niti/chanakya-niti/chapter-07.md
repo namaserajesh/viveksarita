@@ -71,7 +71,7 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 हस्ती अङ्कुशमात्रेण वाजी हस्तेन ताड्यते ।  
 शृङ्गी लकुटहस्तेन खड्गहस्तेन दुर्जनः ॥7.8॥  
 
-EN (ours): An elephant is controlled by the goad alone, a horse by a slap of the hand, a horned beast by a hand holding a stick, and a wicked person by a hand holding a sword.
+EN (ours): An elephant is struck with the goad alone, a horse with the hand, a horned beast with a stick in the hand, and a wicked person with a sword in the hand.
 
 Status: witness-checked  
 Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 38, leaf n41; two independent reads agree): it reads हस्ती ह्यंकुशमात्रेण (हि filling the hiatus), variant recorded; अङ्कुश without हि kept with the second copy. Corrected 2026-11-22: लगुडहस्तेन → लकुटहस्तेन (the same word, a club; the 1905 print and the second copy spell it लकुट).

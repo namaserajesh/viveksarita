@@ -66,7 +66,7 @@ Known differences:
 | Situation | Verse | Line | Our meaning |
 |---|---|---|---|
 | A friend who is sweet to your face and works against you behind your back | **2.5** | वर्जयेत्तादृशं मित्रं विषकुम्भं पयोमुखम्। | Drop such a friend: a pot of poison with milk on top |
-| How far to trust | **2.6** | कदाचित्कुपितं मित्रं सर्वं गुह्यं प्रकाशयेत्। | Even a friend, once angry, may expose every secret; so do not trust even a friend too far |
+| How far to trust | **2.6** | कदाचित्कुपितं मित्रं सर्वं गुह्यं प्रकाशयेत्। | Even a friend, once angry, may expose every secret; so do not trust even a friend |
 | Keep your plans to yourself | **2.7** | मनसा चिन्तितं कार्यं वाचा नैव प्रकाशयेत्। | What you plan in your mind, do not announce |
 | Do not broadcast a humiliation | **7.1** | नीचवाक्यं चापमानं मतिमान्न प्रकाशयेत्। | The wise do not make public a mean remark or an insult suffered (the first line adds: a loss of money, inner anguish, what goes on with one's wife at home) |
 | Testing a friend | **1.11** | मित्रं चापत्तिकालेषु | A friend is known in times of trouble |
@@ -101,6 +101,7 @@ The chapter files mark every such verse with a "Do not use in groups" line and t
 | 2.5, 2.19, 3.4, 11.6, 10.10, 17.8 and other दुर्जन verses | Fine as private counsel; aimed at a named person they become a personal attack |
 | Verses flagged "caste" or "religion-specific" (brahmin feeding, deity praise) | Start a new fight in a mixed group |
 | 3.18 | Beating a child up to age sixteen |
+| 4.7 (वरं न मूर्खः) | Better a son dead at birth than a fool: it wounds a bereaved parent, or the parent of a child who is slow to learn |
 | 3.10 (त्यजेदेकं कुलस्यार्थे) | In a dispute it reads as "sacrifice that family", and its last line gives up the whole earth for oneself |
 
 ## Sources and verification
@@ -125,8 +126,8 @@ block was left alone.
 - 8 meanings carried "[reading uncertain]" where the Sanskrit looked corrupt (5.10, 8.7, 11.18, 12.2, 12.16,
   12.19, 14.11, 15.19). After the print check of 2026-11-22 (below) three still did: 5.10, 12.16 and 15.19; the second print check of
   2026-11-29 settled those three and marked 9.7 instead, whose वृद्धं no print has.
-- 109 verses carry a "Do not use in groups" line (107 before the print check, which added 12.19 and 14.11 once their
-  meanings were settled).
+- 115 verses carry a "Do not use in groups" line (107 before the print check, which added 12.19 and 14.11 once their
+  meanings were settled; six more after the outside review of 2026-12-30, below).
 - Every verse in Index A and Index B was read against the 1905 print, and a fresh-context review on 2026-11-15
   checked every index line against the stored verse and 25 sampled meanings against the Sanskrit. Variants found there are stated in
   the index rows (16.20, 10.16) or corrected below.
@@ -268,3 +269,19 @@ sense. This work was printed in many versions, so a different word there is a va
 
 **Status:** 38 verses of chapters 16 and 17 rise from `single-source` to `witness-checked`, because a print has now been read for them.
 16.11 and 17.22 stay `single-source`. No verse became `print-checked`, which takes two independent readings.
+
+## Outside review (2026-12-30)
+
+An outside reader (Muse, GitHub issue #229, batch 16) read all 343 verses, Sanskrit first, and reported 18 places.
+Each was judged against the Sanskrit, and where a word was in doubt against the Hindi commentary of the old print
+(read in the Mathura 1914 print, which carries the same commentary as the 1905 print).
+
+- **English changed in 14 verses:** 1.14, 2.6, 4.19, 5.20, 7.8, 8.2, 9.5, 10.18, 11.18, 12.22, 14.4, 15.11, 16.12 and
+  17.12. No Sanskrit letter and no status changed.
+- **Not changed:** 16.1 (the plural वयम् is the poet's "we" for "I"; Panini 1.2.59 allows it), 6.19 (गूढमैथुनचारित्वम् is
+  one word and one thing; the Check line now says that our reading names four of the five), 17.5 (the commentary reads
+  it as ours does: बिना दिया नहीं मिलता) and 17.10 (तद्वत् ... यथा is itself a comparison).
+- **Six verses now carry a "Do not use in groups" line:** 1.4, 6.13, 6.14, 8.18 and 14.3 (contempt for a wife or for
+  women, as in the verses beside them) and 4.7 (better a son dead at birth than a fool).
+- **Still open:** 7.10 has no such line, though this README says not to quote it until its reading is settled, and a
+  topic introduction cites it.

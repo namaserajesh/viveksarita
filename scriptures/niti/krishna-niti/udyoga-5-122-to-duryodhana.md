@@ -36,7 +36,7 @@ Check: small differences from the critical edition (spelling, one word or an end
 महाप्रज्ञकुले जातः साध्वेतत्कर्तुमर्हसि ।  
 श्रुतवृत्तोपसंपन्नः सर्वैः समुदितो गुणैः ॥5.122.7॥  
 
-EN (ours): Very wise and born in a great family, rich in learning and conduct and blessed with every virtue, you ought to do what is right.
+EN (ours): Born in a family of great wisdom, rich in learning and conduct and blessed with every virtue, you ought to do what is right.
 
 Status: witness-checked  
 Check: small differences from the critical edition (spelling, one word or an ending).
@@ -85,7 +85,7 @@ Check: small differences from the critical edition (spelling, one word or an end
 ## 5.122.12cd (vulgate 5.124.15)
 अधर्म्यादयशस्याच्च कर्मणस्त्वं प्रमोक्ष्यसे ॥5.122.12cd॥  
 
-EN (ours): you will free from an unrighteous and disgraceful deed.
+EN (ours): you will be freed from an unrighteous and disgraceful deed.
 
 Status: witness-checked  
 Check: agrees with the critical edition.
@@ -132,7 +132,7 @@ Check: small differences from the critical edition (spelling, one word or an end
 एतच्छ्रेयो हि मन्यन्ते पिता यच्छास्ति भारत ।  
 उक्तमापद्गतः पूर्वं पितुः स्मरसि शासनम् ॥5.122.18॥  
 
-EN (ours): Good sons regard as best what their father teaches, Bharata; when danger comes, you will remember your father's earlier instruction.
+EN (ours): People regard as best what a father teaches, Bharata; once fallen into danger, you remember your father's earlier instruction.
 
 Status: witness-checked  
 Check: the base wording differs from the critical edition in at least one line; base reading kept; the critical edition reads that everyone in grave danger remembers his father's teaching.

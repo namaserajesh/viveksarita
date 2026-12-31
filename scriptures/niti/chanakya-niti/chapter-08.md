@@ -15,7 +15,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026
 इक्षुरापः पयो मूलं ताम्बूलं फलमौषधम् ।  
 भक्षयित्वापि कर्तव्याः स्नानदानादिकाः क्रियाः ॥8.2॥  
 
-EN (ours): Even after taking sugarcane, water, milk, roots, betel, fruit or medicine, one may still perform rites such as bathing and giving.
+EN (ours): Even after one has taken sugarcane, water, milk, roots, betel, fruit or medicine, rites such as bathing and giving should still be performed.
 
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n45, one reading): it reads इक्षूनपः for our इक्षुरापः; ours kept.
@@ -177,6 +177,8 @@ EN (ours): Discontented brahmins are ruined and contented kings are ruined; a mo
 
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n50, one reading): agrees apart from spelling.
+
+**Do not use in groups:** misogyny.
 
 ## 8.19
 किं कुलेन विशालेन विद्याहीनेन देहिनाम् ।  

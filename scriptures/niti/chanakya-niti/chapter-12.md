@@ -235,7 +235,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026
 जलबिन्दुनिपातेन क्रमशः पूर्यते घटः ।  
 स हेतुः सर्वविद्यानां धर्मस्य च धनस्य च ॥12.22॥  
 
-EN (ours): A pot fills drop by drop as water falls into it; that is the secret of all learning, of dharma, and of wealth.
+EN (ours): A pot fills drop by drop as water falls into it; that is the means of all learning, of dharma, and of wealth.
 
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.

@@ -65,6 +65,8 @@ EN (ours): Better a son who dies at birth than a fool who lives long; the dead c
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n23, one reading): it reads मृतस्तु for our मृतः स; ours kept.
 
+**Do not use in groups:** wounds a bereaved parent, or the parent of a child who is slow to learn.
+
 ## 4.8
 कुग्रामवासः कुलहीनसेवा  
 कुभोजनं क्रोधमुखी च भार्या ।  
@@ -182,7 +184,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. 
 अग्निर्देवो द्विजातीनां मुनीनां हृदि दैवतम् ।  
 प्रतिमास्वल्पबुद्धीनां सर्वत्र समदर्शिनः ॥4.19॥  
 
-EN (ours): For the twice-born, God is in fire; for sages, God is in the heart; for the dull-witted, God is in images; and for those who see all things alike, God is everywhere.
+EN (ours): For the twice-born, fire is the god; for sages, God is in the heart; for the dull-witted, God is in images; and for those who see all things alike, God is everywhere.
 
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n27, one reading): it reads समदर्शिनाम् for our समदर्शिनः; ours kept.

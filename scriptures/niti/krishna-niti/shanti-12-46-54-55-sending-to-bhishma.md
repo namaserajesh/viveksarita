@@ -76,7 +76,7 @@ Check: agrees with the critical edition.
 यं गङ्गा गर्भविधिना धारयामास भारतम् ।  
 वसिष्ठशिष्यं तं तात गतोऽस्मि मनसा नृप ॥12.46.15॥  
 
-EN (ours): The Bharata whom Ganga carried in her womb in the way of a natural birth, the pupil of Vasishtha: to him my mind has gone, my son, O king.
+EN (ours): The Bharata whom Ganga carried in her womb in the way of a natural birth, the pupil of Vasishtha: to him my mind has gone, dear one, O king.
 
 Status: witness-checked  
 Check: the base wording differs from the critical edition in at least one line; base reading kept.

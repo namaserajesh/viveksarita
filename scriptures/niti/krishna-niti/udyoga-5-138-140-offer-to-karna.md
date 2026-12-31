@@ -70,7 +70,7 @@ Check: small differences from the critical edition (spelling, one word or an end
 मया सार्धमितो यातमद्य त्वां तात पाण्डवाः ।  
 अभिजानन्तु कौन्तेयं पूर्वजातं युधिष्ठिरात् ॥5.138.11॥  
 
-EN (ours): Come away from here with me today, my son; let the Pandavas know you as Kunti's son, born before Yudhishthira.
+EN (ours): Come away from here with me today, dear one; let the Pandavas know you as Kunti's son, born before Yudhishthira.
 
 Status: witness-checked  
 Check: agrees with the critical edition.
@@ -449,7 +449,7 @@ Check: small differences from the critical edition (spelling, one word or an end
 सर्वेषां तात भूतानां विनाशे प्रत्युपस्थिते ।  
 अनयो नयसङ्काशो हृदयान्नापसर्पति ॥5.141.44॥  
 
-EN (ours): When the destruction of all beings is at hand, my son, bad policy that looks like good policy will not leave the heart.
+EN (ours): When the destruction of all beings is at hand, dear one, bad policy that looks like good policy will not leave the heart.
 
 Status: witness-checked  
 Check: small differences from the critical edition (spelling, one word or an ending).

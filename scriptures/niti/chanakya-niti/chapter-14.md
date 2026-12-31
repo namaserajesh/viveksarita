@@ -29,11 +29,13 @@ EN (ours): Wealth can be gained again, a friend again, a wife again, land again;
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n83, one reading): agrees apart from spelling.
 
+**Do not use in groups:** misogyny.
+
 ## 14.4
 बहूनां चैव सत्त्वानां समवायो रिपुञ्जयः ।  
 वर्षाधाराधरो मेघस्तृणैरपि निवार्यते ॥14.4॥  
 
-EN (ours): A union of many, even of weak beings, conquers an enemy; a cloud pouring streams of rain is kept off by mere blades of grass bound together.
+EN (ours): A union of many beings conquers an enemy; a cloud pouring streams of rain is kept off even by blades of grass.
 
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n83, one reading): agrees apart from spelling.
