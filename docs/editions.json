@@ -57,8 +57,44 @@
     "GRETIL bhp_11u.htm (reference only; compared, never stored)",
     "Sanskrit Wikisource padaccheda pages of the Uddhava Gita, revisions 46963, 46966, 46969, 46973, 46976 (a reading aid, never stored)"
    ],
-   "changes": "Twelve chapters printed with unjoined word endings were rejoined where GRETIL supports the joined form; 67 corrections in 64 verses (misprints, slips shared with GRETIL corrected from the padaccheda pages, meter labels and section headings removed from the verse lines); numbers moved into the verse marks. Each correction is also noted in the Check line of the verse it touches.",
+   "changes": "Since 2026-12-31 the base of twelve of the 24 chapters (11.8, 9, 13, 14, 17, 18, 20, 24, 26, 27, 28 and 29); the other twelve rest on a 1916 print, compared with this typed text letter by letter, so its contributors stay credited. Twelve chapters printed with unjoined word endings were rejoined where GRETIL supports the joined form; 67 corrections in 64 verses (misprints, slips shared with GRETIL corrected from the padaccheda pages, meter labels and section headings removed from the verse lines); numbers moved into the verse marks. Each correction is also noted in the Check line of the verse it touches.",
    "log": "scriptures/gita/uddhava-gita/README.md#sources-and-verification"
+  },
+  {
+   "id": "krishnacharya-bhagavata-1916-2",
+   "title": "Srimad-Bhagavatam, a new edition, the text of Shridhara, with Vishishtadwaita and Dwaita readings, volume 2 (skandhas 8 to 12), ed. T. R. Krishnacharya, Madras, printed at the Nirnaya Sagar Press, Bombay, 1916",
+   "host": "a scan on the Internet Archive (item srimadbhagavatam01sriduoft, both volumes), read from the page images",
+   "url": "https://archive.org/details/srimadbhagavatam01sriduoft",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-31",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Srimad-Bhagavatam, volume 2, ed. T. R. Krishnacharya (1916); public domain, credited by choice.",
+   "witnesses": [
+    "Shrimad-Bhagavata-Purana with Shridhara's Bhavartha-dipika, Gujarati Press, Bombay, about 1902 (archive.org grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika), read once",
+    "Venkateshwara Press print, no printed year (archive.org mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press), read once for the pages the other scan lacks"
+   ],
+   "changes": "Since 2026-12-31 the base of twelve chapters of the Uddhava Gita (Bhagavata 11.6, 7, 10, 11, 12, 15, 16, 19, 21, 22, 23 and 25). The page images were read twice independently; misprints are corrected from the second print, and spelling, avagraha and word division follow this library's usage. Our verse numbers stay, so links do not change; each Check line gives the print's own number.",
+   "log": "scriptures/gita/uddhava-gita/README.md#twelve-chapters-on-a-1916-print-2026-12-31"
+  },
+  {
+   "id": "vaidika-yantralaya-atharvaveda-1900",
+   "title": "Atharvavedasamhita, corrected by the pandits of the Vaidika Yantralaya, printed at the Vaidika Yantralaya, Ajmer, Samvat 1957 (about 1900)",
+   "host": "a scan on the Internet Archive (item india.history.resource.77377), read from the page images",
+   "url": "https://archive.org/details/india.history.resource.77377",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-31",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Atharvavedasamhita, Vaidika Yantralaya, Ajmer, Samvat 1957; public domain, credited by choice.",
+   "witnesses": [
+    "Sanskrit Wikisource and the GRETIL file (one shared input), compared",
+    "W. D. Whitney, Atharva-Veda Samhita (1905; public domain), for the meanings"
+   ],
+   "changes": "Since 2026-12-31 the base of five Atharvaveda verses (3.30.1, 3.30.3, 3.30.5, 12.1.12 and 12.1.45), read twice from the page images. The accents are left out, and one misprint is corrected (12.1.12). The archive's catalog dates the book 1879; its title page says Samvat 1957.",
+   "log": "scriptures/vedic/README.md#corrections-log"
   },
   {
    "id": "sa-wikisource-ramayana",
@@ -120,7 +156,7 @@
    "witnesses": [
     "GRETIL e-texts of the Rigveda (Aufrecht), Isha, Katha, Taittiriya, Brihadaranyaka and Chandogya Upanishads (CC BY-NC-SA 4.0; compared, never stored)",
     "GRETIL Vedanga Jyotisha, Atharvaveda and Shatapatha Brahmana files (reference only; compared, never stored)",
-    "Public-domain prints on archive.org: Atharvaveda (Ajmer, 1879), Aitareya Brahmana (Aufrecht, 1879), the Upanishads ed. B. D. Basu (1911), and others named in the text's notes"
+    "Public-domain prints on archive.org: Atharvaveda (Ajmer, about 1900), Aitareya Brahmana (Aufrecht, 1879), the Upanishads ed. B. D. Basu (1911), and others named in the text's notes"
    ],
    "changes": "Copied by script; corrections are listed with their reasons in the corrections log. Each correction is also noted in the Check line of the verse it touches.",
    "log": "scriptures/vedic/README.md#corrections-log",
@@ -147,6 +183,41 @@
    "log": "scriptures/niti/chanakya-niti/README.md#sources-and-verification"
   },
   {
+   "id": "krishnacharya-kumbakonam-1907-udyoga",
+   "title": "Sriman Mahabharatam, a new edition mainly based on the South Indian texts, Udyogaparva, ed. T. R. Krishnacharya and T. R. Vyasacharya, printed at the Nirnaya Sagar Press, Bombay, 1907 (the Kumbakonam edition)",
+   "host": "a scan on the Internet Archive (item in.gov.ignca.9005), read from the page images",
+   "url": "https://archive.org/details/in.gov.ignca.9005",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-31",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Sriman Mahabharatam, Udyogaparva, ed. T. R. Krishnacharya and T. R. Vyasacharya (the Kumbakonam edition, 1907); public domain, credited by choice.",
+   "witnesses": [
+    "Mahabharata with the commentary Bhavadipa of Nilakantha, ed. Vasudev Shastri Ainapure, parts 5 and 6, Bombay, 1901 (archive.org in.gov.ignca.8997), read once",
+    "K. M. Ganguli, The Mahabharata (1883 to 1896; public domain), for the meanings written in 2026-11"
+   ],
+   "changes": "Since 2026-12-31 the base of Vidura Niti (Mahabharata 5.33 to 5.40). The page images were read twice independently. Seven misprints are corrected from the 1901 print, eight verses rest on the 1901 print, and spelling, avagraha and word division follow this library's usage. Our verse numbers stay those of the critical edition, so links do not change; each Check line gives the print's own number.",
+   "log": "scriptures/niti/vidura-niti/README.md#the-move-to-the-1907-print-2026-12-31"
+  },
+  {
+   "id": "ainapure-bombay-1901-udyoga",
+   "title": "Mahabharata with the commentary Bhavadipa of Nilakantha, ed. Vasudev Shastri Ainapure, parts 5 and 6 (Udyoga and Bhishma), Bombay, 1901",
+   "host": "a scan on the Internet Archive (item in.gov.ignca.8997), read from the page images",
+   "url": "https://archive.org/details/in.gov.ignca.8997",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-31",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Mahabharata with Nilakantha's commentary, ed. Vasudev Shastri Ainapure (Bombay, 1901); public domain, credited by choice.",
+   "witnesses": [
+    "The Kumbakonam edition of 1907 (archive.org in.gov.ignca.9005), read twice"
+   ],
+   "changes": "The base of eight Vidura Niti verses (5.33.37, 5.33.39, 5.34.4, 5.34.51, 5.35.23, 5.35.24, 5.35.40 and 5.36.30), where the 1907 print lacks the verse, splits it, or has a reading that turns its sense round.",
+   "log": "scriptures/niti/vidura-niti/README.md#the-move-to-the-1907-print-2026-12-31"
+  },
+  {
    "id": "sa-wikisource-vidura",
    "title": "Vidura Niti (Mahabharata 5.33 to 5.40, vulgate)",
    "host": "Sanskrit Wikisource",
@@ -164,7 +235,7 @@
     "Sanskrit Wikisource Mahabharata chapter pages 5.33 to 5.40, eight revisions (vulgate)",
     "K. M. Ganguli, The Mahabharata (1883 to 1896; public domain), for the meanings"
    ],
-   "changes": "90 corrections in 81 verses and 3 word or line division fixes; verses renumbered to the critical edition. Each correction is also noted in the Check line of the verse it touches.",
+   "changes": "The base from 2026-11-15 to 2026-12-31. Since then every verse rests on a printed edition (1907, eight verses on 1901); the typed text of this page was the working copy the prints were compared with, so its contributors stay credited.",
    "log": "scriptures/niti/vidura-niti/README.md#sources-and-verification"
   },
   {

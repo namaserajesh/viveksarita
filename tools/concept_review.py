@@ -68,10 +68,11 @@ CHUNKS = [  # (name, text, first ref, last ref) by file order; None means the wh
     ('astrology', None, None, None),   # append pass, 2026-11-16: verses on astrology, prediction, fate and effort
     ('moksha', None, None, None),      # idea pass, 2026-11-21: six new ideas for the Moksha area on existing verses
     ('newtexts', None, None, None),    # append pass, 2026-11-29: the untagged texts plus three re-tagged Chanakya pairs
+    ('vidura-print', None, None, None),  # append pass, 2026-12-31: pairs withdrawn when Vidura Niti moved to the 1907 print
 ]
-APPEND_PASSES = ('astrology', 'moksha', 'newtexts')  # passes judged with adjudicate --append; their verses are listed in in/<pass>.tsv
+APPEND_PASSES = ('astrology', 'moksha', 'newtexts', 'vidura-print')  # passes judged with adjudicate --append; their verses are listed in in/<pass>.tsv
 IDEA_PASSES = {'moksha': ('atmajnana', 'dhyana', 'tyaga', 'guru', 'sthitaprajna', 'moksha')}  # new ideas on tagged verses
-HARD_DECOYS = ('supplement', 'astrology', 'moksha', 'newtexts')  # chunks whose decoys reuse a proposer's real evidence word (the 2026-11-15 main run used a random word)
+HARD_DECOYS = ('supplement', 'astrology', 'moksha', 'newtexts', 'vidura-print')  # chunks whose decoys reuse a proposer's real evidence word (the 2026-11-15 main run used a random word)
 SUPPLEMENT_IDEAS = ('bhaya', 'shoka', 'manas', 'svadharma')  # added 2026-11-15 for life guidance
 SUPPLEMENT_HINT = re.compile(r'fear|afraid|dread|terr|grie|sorrow|mourn|lament|weep|tears|mind|thought|restless|own duty|own path|own nature|one.s own', re.I)
 

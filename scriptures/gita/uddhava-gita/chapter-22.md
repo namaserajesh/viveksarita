@@ -2,7 +2,7 @@
 
 *Counting the principles; nature and person; bearing abuse*
 
-61 verses. Sanskrit: Sanskrit Wikisource, श्रीमद्भागवतपुराणम्/स्कन्धः ११/अध्यायः २२, revision 333875, corrected and checked as described in `README.md`. This base page and GRETIL go back to the same digital text, so their agreement here is a weaker check; the padaccheda page served as a second witness for the corrections. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English.
+61 verses. Sanskrit: the Krishnacharya print of 1916, with a print of about 1902 beside it, as described in `README.md` ("Twelve chapters on a 1916 print"). English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English.
 
 
 ## 11.22.1
@@ -12,8 +12,9 @@
 
 EN (ours): Uddhava said: Lord of the universe, how many principles have the sages counted? Here we heard you speak of nine, eleven, five and three.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n716, its 11.22.1, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1125, read once on 2026-12-31: agrees in words.
 
 ## 11.22.2
 केचित्षड्विंशतिं प्राहुरपरे पञ्चविंशतिं ।  
@@ -23,7 +24,8 @@ Check: GRETIL: agrees.
 EN (ours): Some speak of twenty-six, others of twenty-five, some of seven, nine or six, others of four or eleven, and some of seventeen, sixteen or thirteen.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n716, its 11.22.2 and 3, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1125, read once on 2026-12-31: agrees in words, apart from a misprint of its own (चत्वार्यैकादश for चत्वार्येकादश).
 
 ## 11.22.3
 एतावत्त्वं हि सङ्ख्यानामृषयो यद्विवक्षया ।  
@@ -32,7 +34,8 @@ Check: GRETIL: agrees.
 EN (ours): With what intent do the sages give these different counts? Please explain this to us, long-lived one.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n716, its 11.22.3, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1125, read once on 2026-12-31: differs in words, reading सङ्ख्यानम् for सङ्ख्यानाम्; the base is kept.
 
 ## 11.22.4
 *श्रीभगवानुवाच*  
@@ -41,8 +44,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The Lord said: All these counts are fitting, since the principles are present everywhere, and the brahmins speak accordingly; for those who speak by taking up my maya, what is impossible?
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n716, its 11.22.4, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1125, read once on 2026-12-31: agrees in words.
 
 ## 11.22.5
 नैतदेवं यथात्थ त्वं यदहं वच्मि तत्तथा ।  
@@ -50,8 +54,9 @@ Check: GRETIL: agrees.
 
 EN (ours): "You have it wrong; it is as I say": for people who argue like this, the cause is my powers, which are hard to overcome.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n716, its 11.22.5, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1125, read once on 2026-12-31: agrees in words.
 
 **Groups: quote line 1 only, best with self-irony.** Line 2 ascribes argument to Krishna's powers.
 
@@ -61,8 +66,9 @@ Check: GRETIL: agrees.
 
 EN (ours): From the mixing of these powers arose difference, the ground on which debaters stand; when calm and self-control are reached, it goes away, and with it the debate dies down.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n716, its 11.22.6, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1126, read once on 2026-12-31: agrees in words.
 
 ## 11.22.7
 परस्परानुप्रवेशात्तत्त्वानां पुरुषर्षभ ।  
@@ -70,8 +76,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Because the principles enter into one another, best of men, the counting of earlier and later ones depends on what the speaker means to say.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n716, its 11.22.7, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1126, read once on 2026-12-31: agrees in words.
 
 ## 11.22.8
 एकस्मिन्नपि दृश्यन्ते प्रविष्टानीतराणि च ।  
@@ -79,8 +86,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Within a single principle the others are seen to have entered, and all the principles are found in an earlier or a later one.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n716, its 11.22.8, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1126, read once on 2026-12-31: agrees in words.
 
 ## 11.22.9
 पौर्वापर्यमतोऽमीषां प्रसङ्ख्यानमभीप्सताम् ।  
@@ -88,8 +96,9 @@ Check: GRETIL: agrees.
 
 EN (ours): So whatever count, earlier or later, any of those who wish to enumerate them may give, we accept it, since reasoning supports it.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n716, its 11.22.9, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1126, read once on 2026-12-31: agrees in words.
 
 ## 11.22.10
 अनाद्यविद्यायुक्तस्य पुरुषस्यात्मवेदनम् ।  
@@ -97,8 +106,9 @@ Check: GRETIL: agrees.
 
 EN (ours): For a person bound by beginningless ignorance, knowledge of the self cannot arise on its own, so someone else who knows the truth must give him that knowledge.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n716, its 11.22.10, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1126, read once on 2026-12-31: agrees in words.
 
 ## 11.22.11
 पुरुषेश्वरयोरत्र न वैलक्षण्यमण्वपि ।  
@@ -106,8 +116,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Here there is not the slightest difference between the individual person and the lord; imagining something beyond is pointless, and knowledge is a quality of nature.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n716, its 11.22.11, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1126, read once on 2026-12-31: agrees in words.
 
 ## 11.22.12
 प्रकृतिर्गुणसाम्यं वै प्रकृतेर्नात्मनो गुणाः ।  
@@ -115,8 +126,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Nature is the balance of the gunas; the gunas belong to nature, not to the self; sattva, rajas and tamas are the causes of preservation, creation and dissolution.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.12, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1126, read once on 2026-12-31: agrees in words.
 
 ## 11.22.13
 सत्त्वं ज्ञानं रजः कर्म तमोऽज्ञानमिहोच्यते ।  
@@ -124,8 +136,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Sattva is called knowledge here, rajas action and tamas ignorance; time is the stirring of the gunas, and inborn nature is the cosmic thread.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.13, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1126, read once on 2026-12-31: agrees in words.
 
 ## 11.22.14
 पुरुषः प्रकृतिर्व्यक्तमहङ्कारो नभोऽनिलः ।  
@@ -134,7 +147,8 @@ Check: GRETIL: agrees.
 EN (ours): The person, nature, the great principle, ego, space, air, fire, water and earth: these are the nine principles I mentioned.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.14, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1126, read once on 2026-12-31: agrees in words. Misprint corrected: the base prints पुरुषप्रकृतिर्व्यक्तम्; पुरुषः प्रकृतिर्व्यक्तम् is the second print's.
 
 ## 11.22.15
 श्रोत्रं त्वग्दर्शनं घ्राणो जिह्वेति ज्ञानशक्तयः ।  
@@ -142,8 +156,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Ear, skin, eye, nose and tongue are the powers of knowing; speech, hands, sex organ, anus and feet the organs of action; and the mind, dear one, belongs to both.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.15, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1126, read once on 2026-12-31: agrees in words.
 
 ## 11.22.16
 शब्दः स्पर्शो रसो गन्धो रूपं चेत्यर्थजातयः ।  
@@ -151,8 +166,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Sound, touch, taste, smell and form are the kinds of objects; moving, speaking, excreting and making things are what the organs of action achieve.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.16, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1127, read once on 2026-12-31: agrees in words.
 
 ## 11.22.17
 सर्गादौ प्रकृतिर्ह्यस्य कार्यकारणरूपिणी ।  
@@ -161,7 +177,8 @@ Check: GRETIL: agrees.
 EN (ours): At the start of creation, nature, as both cause and effect, takes shape through sattva and the other gunas, while the person, unmanifest, only watches.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.17, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1127, read once on 2026-12-31: agrees in words, apart from a misprint of its own (त्द्यस्य for ह्यस्य).
 
 ## 11.22.18
 व्यक्तादयो विकुर्वाणा धातवः पुरुषेक्षया ।  
@@ -169,8 +186,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The principles beginning with the great one, changing under the person's gaze and gaining strength, combine and create the cosmic egg by the power of nature.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL has a slip here; base reading kept.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.18, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1127, read once on 2026-12-31: agrees in words.
 
 ## 11.22.19
 सप्तैव धातव इति तत्रार्थाः पञ्च खादयः ।  
@@ -178,17 +196,19 @@ Check: GRETIL: GRETIL has a slip here; base reading kept.
 
 EN (ours): Those who count seven principles take the five elements from space onward, the knower, and the self that supports both; from these come body, senses and breath.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.19, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1127, read once on 2026-12-31: agrees in words.
 
 ## 11.22.20
 षडित्यत्रापि भूतानि पञ्च षष्ठः परः पुमान् ।  
-तैर्युक्त आत्मसम्भूतैः सृष्ट्वेदं समपाविशत् ॥11.22.20॥  
+तैर्युक्त आत्मसम्भूतैः सृष्ट्वेदं समुपाविशत् ॥11.22.20॥  
 
 EN (ours): Those who count six take the five elements and, as sixth, the supreme person, who, joined to these that came from himself, created this world and entered it.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL has a slip here; base reading kept.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.20, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1127, read once on 2026-12-31: agrees in words.
 
 ## 11.22.21
 चत्वार्येवेति तत्रापि तेज आपोऽन्नमात्मनः ।  
@@ -196,8 +216,9 @@ Check: GRETIL: GRETIL has a slip here; base reading kept.
 
 EN (ours): Those who count four take fire, water and earth, born from the self; from them this world was born, the birth of every whole.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.21, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1127, read once on 2026-12-31: agrees in words.
 
 ## 11.22.22
 सङ्ख्याने सप्तदशके भूतमात्रेन्द्रियाणि च ।  
@@ -205,8 +226,9 @@ Check: GRETIL: agrees.
 
 EN (ours): In the count of seventeen there are the five elements, the five subtle elements and the five senses, with the mind as one, and the self is the seventeenth.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.22, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1127, read once on 2026-12-31: agrees in words.
 
 ## 11.22.23
 तद्वत्षोडशसङ्ख्याने आत्मैव मन उच्यते ।  
@@ -214,8 +236,9 @@ Check: GRETIL: agrees.
 
 EN (ours): In the count of sixteen the self itself is called the mind; in thirteen there are the five elements, the five senses, the mind, the soul and the supreme self.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.23, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1127, read once on 2026-12-31: agrees in words.
 
 ## 11.22.24
 एकादशत्व आत्मासौ महाभूतेन्द्रियाणि च ।  
@@ -223,8 +246,9 @@ Check: GRETIL: agrees.
 
 EN (ours): In the count of eleven there are the self, the five great elements and the five senses; and eight natures with the person make nine.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.24, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1127, read once on 2026-12-31: agrees in words.
 
 ## 11.22.25
 इति नानाप्रसङ्ख्यानं तत्त्वानामृषिभिः कृतम् ।  
@@ -232,8 +256,9 @@ Check: GRETIL: agrees.
 
 EN (ours): So the sages have counted the principles in many ways; all of it is fair because all of it is reasoned; what is unbecoming for the learned?
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.25, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1127, read once on 2026-12-31: agrees in words.
 
 ## 11.22.26
 *श्रीउद्धव उवाच*  
@@ -243,8 +268,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Uddhava said: Though nature and the person differ in their very being, Krishna, they depend on each other so closely that no difference is seen between them; the self is seen in nature and nature in the self.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.26, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1006, read once on 2026-12-31: agrees in words.
 
 ## 11.22.27
 एवं मे पुण्डरीकाक्ष महान्तं संशयं हृदि ।  
@@ -252,8 +278,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Lotus-eyed and all-knowing one, please cut this great doubt in my heart with words skilled in reasoning.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.27, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaves n1006 and n1127, read once on 2026-12-31: agrees in words.
 
 ## 11.22.28
 त्वत्तो ज्ञानं हि जीवानां प्रमोषस्तेऽत्र शक्तितः ।  
@@ -261,8 +288,9 @@ Check: GRETIL: agrees.
 
 EN (ours): From you comes the knowledge of living beings, and by your power its loss; only you know the workings of your own maya, and no one else.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.28, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1006, read once on 2026-12-31: agrees in words.
 
 ## 11.22.29
 *श्रीभगवानुवाच*  
@@ -271,8 +299,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The Lord said: Nature and the person are distinct, best of men; this creation is a transformation made of the stirring of the gunas.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.29, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1006, read once on 2026-12-31: agrees in words.
 
 ## 11.22.30
 ममाङ्ग माया गुणमय्यनेकधा विकल्पबुद्धीश्च गुणैर्विधत्ते ।  
@@ -281,7 +310,8 @@ Check: GRETIL: agrees.
 EN (ours): My maya, dear one, made of the gunas, creates many things and, through the gunas, minds that see difference; the transformation is threefold: one part within the body, one in the presiding deities and one in the elements.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.30, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1006, read once on 2026-12-31: differs in words, reading विकल्पबुद्धिः for विकल्पबुद्धीः; the base is kept; it also has a misprint of its own (अनकेधा for अनेकधा).
 
 ## 11.22.31
 दृग्रूपमार्कं वपुरत्र रन्ध्रे परस्परं सिध्यति यः स्वतः खे ।  
@@ -290,7 +320,8 @@ Check: GRETIL: agrees.
 EN (ours): Sight, the visible form and the sun's part in the opening of the eye establish one another; but the self, self-established in space, is beyond them, the first cause, which by its own experience establishes all that is established.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.31, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1006, read once on 2026-12-31: agrees in words, apart from a misprint of its own (परस्पंर for परस्परं).
 
 ## 11.22.32
 एवं त्वगादि श्रवणादि चक्षुर्  
@@ -298,8 +329,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The same holds for skin and the rest, hearing and the rest, the eye, the tongue and the nose, along with the mind.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.31, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1007, read once on 2026-12-31: agrees in words.
 
 ## 11.22.33
 योऽसौ गुणक्षोभकृतो विकारः प्रधानमूलान्महतः प्रसूतः ।  
@@ -307,8 +339,9 @@ Check: GRETIL: agrees.
 
 EN (ours): That transformation produced by the stirring of the gunas, born from the great principle that is rooted in primal nature, is ego, threefold, the cause of delusion and of diversity: sattvic, tamasic and sensory.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.32, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1007, read once on 2026-12-31: agrees in words.
 
 ## 11.22.34
 आत्मापरिज्ञानमयो विवादो ह्यस्तीति नास्तीति भिदार्थनिष्ठः ।  
@@ -316,8 +349,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Argument made of ignorance of the self, fixed on difference, "it exists" or "it does not", though it is pointless, never stops for people whose minds are turned away from me, their own true home.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.33, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1007, read once on 2026-12-31: agrees in words.
 
 ## 11.22.35
 *श्रीउद्धव उवाच*  
@@ -327,7 +361,8 @@ Check: GRETIL: agrees.
 EN (ours): Uddhava said: Lord, how do those whose minds are turned away from you take up and cast off higher and lower bodies through their own deeds?
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n717, its 11.22.34, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1007, read once on 2026-12-31: agrees in words, apart from a misprint of its own (परावृतधियः for परावृत्तधियः).
 
 ## 11.22.36
 तन्ममाख्याहि गोविन्द दुर्विभाव्यमनात्मभिः ।  
@@ -335,8 +370,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Explain this to me, Govinda, for it is hard to grasp for those who do not know the self; in this world hardly anyone knows it, and people are deceived.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.35, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1007, read once on 2026-12-31: agrees in words.
 
 ## 11.22.37
 *श्रीभगवानुवाच*  
@@ -345,8 +381,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The Lord said: People's mind, shaped by their deeds and joined to the five senses, goes from world to world, and the self, distinct from it, follows.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL has a slip here; base reading kept.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.36, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1007, read once on 2026-12-31: agrees in words.
 
 ## 11.22.38
 ध्यायन्मनोऽनु विषयान्दृष्टान्वानुश्रुतानथ ।  
@@ -354,8 +391,9 @@ Check: GRETIL: GRETIL has a slip here; base reading kept.
 
 EN (ours): The mind keeps dwelling on objects seen or heard of, rising and sinking as karma drives it, and memory follows and then fades.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.37, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1007, read once on 2026-12-31: agrees in words.
 
 ## 11.22.39
 विषयाभिनिवेशेन नात्मानं यत्स्मरेत्पुनः ।  
@@ -363,8 +401,9 @@ Check: GRETIL: agrees.
 
 EN (ours): When a creature, absorbed in sense objects for whatever reason, no longer remembers himself at all, that total forgetting is death.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.38, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1007, read once on 2026-12-31: agrees in words.
 
 ## 11.22.40
 जन्म त्वात्मतया पुंसः सर्वभावेन भूरिद ।  
@@ -372,8 +411,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Generous one, birth is said to be taking up a new body wholly as oneself, like a dream or a daydream.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.39, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1007, read once on 2026-12-31: agrees in words.
 
 ## 11.22.41
 स्वप्नं मनोरथं चेत्थं प्राक्तनं न स्मरत्यसौ ।  
@@ -381,8 +421,9 @@ Check: GRETIL: agrees.
 
 EN (ours): As one in a dream or daydream does not remember earlier ones, so a person in a new body sees himself as new, though he existed before.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.40, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1007, read once on 2026-12-31: agrees in words.
 
 ## 11.22.42
 इन्द्रियायनसृष्ट्येदं त्रैविध्यं भाति वस्तुनि ।  
@@ -390,8 +431,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Because the senses create their fields, this threefold division appears in the one reality as the split between outer and inner, as a man who fathers a bad son is divided by him [reading of simile uncertain].
 
-Status: witness-checked  
-Check: GRETIL: agrees; Our reading: जनोऽसज्जनकृद्यथा may instead mean "as a person who creates unreal people (in a dream)"; the simile is marked uncertain.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.41, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1007, read once on 2026-12-31: agrees in words. Our reading: जनोऽसज्जनकृद्यथा may instead mean "as a person who creates unreal people (in a dream)"; the simile is marked uncertain.
 
 ## 11.22.43
 नित्यदा ह्यङ्ग भूतानि भवन्ति न भवन्ति च ।  
@@ -399,8 +441,9 @@ Check: GRETIL: agrees; Our reading: जनोऽसज्जनकृद्य�
 
 EN (ours): Beings are always coming into being and ceasing, dear one, through time, whose speed cannot be seen; because it is so subtle, this is not noticed.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.42, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1007, read once on 2026-12-31: agrees in words.
 
 ## 11.22.44
 यथार्चिषां स्रोतसां च फलानां वा वनस्पतेः ।  
@@ -409,7 +452,8 @@ Check: GRETIL: agrees.
 EN (ours): As with the flames of a lamp, the flow of streams or the fruits of a tree, so the ages and stages of all beings come about.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.43, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1007, read once on 2026-12-31: agrees in words. Misprint corrected: the base prints यथाऽर्चिजां; यथार्चिषां is the second print's.
 
 ## 11.22.45
 सोऽयं दीपोऽर्चिषां यद्वत्स्रोतसां तदिदं जलम् ।  
@@ -418,7 +462,8 @@ Check: GRETIL: agrees.
 EN (ours): "This is the same lamp", "this is the same water of the stream", "this is the same man": for people whose lives pass away, such words and notions are false.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.44, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1007, read once on 2026-12-31: agrees in words. Misprint corrected: the base prints नृणां गीर्धीर्मृषाऽऽयुषाम्; नृणां मृषा गीर्धीर्मृषायुषाम् is the second print's.
 
 ## 11.22.46
 मा स्वस्य कर्मबीजेन जायते सोऽप्ययं पुमान् ।  
@@ -426,8 +471,9 @@ Check: GRETIL: agrees.
 
 EN (ours): This man is neither born from the seed of his own karma nor does he die; he is immortal, and birth and death are a delusion, like fire that seems to be born with the wood.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.45, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1007, read once on 2026-12-31: agrees in words.
 
 ## 11.22.47
 निषेकगर्भजन्मानि बाल्यकौमारयौवनम् ।  
@@ -435,17 +481,19 @@ Check: GRETIL: agrees.
 
 EN (ours): Conception, gestation, birth, childhood, boyhood, youth, middle age, old age and death: these are the nine stages of the body.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.46, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaves n1007 and n1008, read once on 2026-12-31: agrees in words.
 
 ## 11.22.48
-एता मनोरथमयीर्हान्यस्योच्चावचास्तनूः ।  
+एता मनोरथमयीर्ह्यन्यस्योच्चावचास्तनूः ।  
 गुणसङ्गादुपादत्ते क्वचित्कश्चिज्जहाति च ॥11.22.48॥  
 
 EN (ours): These higher and lower bodies, made by fancy, belong to something other than the self; through attachment to the gunas one takes them on, and someone, at some point, gives them up.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.47, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1008, read once on 2026-12-31: agrees in words.
 
 ## 11.22.49
 आत्मनः पितृपुत्राभ्यामनुमेयौ भवाप्ययौ ।  
@@ -453,8 +501,9 @@ Check: GRETIL: agrees.
 
 EN (ours): One's own birth and death can be inferred from one's father and son; but whoever knows things that are born and die is not himself of that double nature.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.48, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1008, read once on 2026-12-31: agrees in words.
 
 ## 11.22.50
 तरोर्बीजविपाकाभ्यां यो विद्वाञ्जन्मसंयमौ ।  
@@ -463,7 +512,8 @@ Check: GRETIL: agrees.
 EN (ours): One who knows a tree's birth and end from its seed and its ripening is a witness distinct from the tree; in the same way the witness is separate from the body.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.49, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1008, read once on 2026-12-31: agrees in words, apart from a misprint of its own (विद्वाज्जन्म for विद्वान्जन्म).
 
 ## 11.22.51
 प्रकृतेरेवमात्मानमविविच्याबुधः पुमान् ।  
@@ -472,7 +522,8 @@ Check: GRETIL: agrees.
 EN (ours): The ignorant person, failing to tell himself apart from nature and confused by contact with the senses, enters the round of rebirth.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.50, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1008, read once on 2026-12-31: agrees in words. Misprint corrected: the base prints अविविच्याबुद्धः; अविविच्याबुधः is the second print's.
 
 ## 11.22.52
 सत्त्वसङ्गादृषीन्देवान्रजसासुरमानुषान् ।  
@@ -480,8 +531,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Driven by his deeds, through attachment to sattva he goes to sages and gods, through rajas to demons and humans, and through tamas to ghost and animal births.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.51, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1008, read once on 2026-12-31: agrees in words.
 
 ## 11.22.53
 नृत्यतो गायतः पश्यन्यथैवानुकरोति तान् ।  
@@ -489,8 +541,9 @@ Check: GRETIL: agrees.
 
 EN (ours): As someone watching dancers and singers imitates them, so the self, though it does nothing, watching the qualities of the intellect is made to imitate them.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.52, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1008, read once on 2026-12-31: agrees in words.
 
 ## 11.22.54
 यथाम्भसा प्रचलता तरवोऽपि चला इव ।  
@@ -498,8 +551,9 @@ Check: GRETIL: agrees.
 
 EN (ours): As trees seem to move in moving water, and as the earth seems to spin to a spinning eye,
 
-Status: witness-checked  
-Check: GRETIL: GRETIL has a slip here; base reading kept.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.53, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1008, read once on 2026-12-31: agrees in words.
 
 ## 11.22.55
 यथा मनोरथधियो विषयानुभवो मृषा ।  
@@ -507,8 +561,9 @@ Check: GRETIL: GRETIL has a slip here; base reading kept.
 
 EN (ours): as the experience of objects in a daydream is false, and what is seen in a dream, so, Dasharha, is the self's round of rebirth.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL has a slip here; base reading kept.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.54, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1008, read once on 2026-12-31: agrees in words.
 
 ## 11.22.56
 अर्थे ह्यविद्यमानेऽपि संसृतिर्न निवर्तते ।  
@@ -516,8 +571,9 @@ Check: GRETIL: GRETIL has a slip here; base reading kept.
 
 EN (ours): Even though its objects are not real, the round of rebirth does not stop for one who dwells on sense objects, just as troubles come in a dream.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.55, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1008, read once on 2026-12-31: agrees in words.
 
 ## 11.22.57
 तस्मादुद्धव मा भुङ्क्ष्व विषयानसदिन्द्रियैः ।  
@@ -526,25 +582,28 @@ Check: GRETIL: agrees.
 EN (ours): So, Uddhava, do not enjoy sense objects with unruly senses; see that the illusion of difference appears because the self is not grasped.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.56, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1008, read once on 2026-12-31: agrees in words, apart from a misprint of its own (वैकल्पितं for वैकल्पिकं).
 
 ## 11.22.58
 क्षिप्तोऽवमानितोऽसद्भिः प्रलब्धोऽसूयितोऽथ वा ।  
-ताडितः सन्निरुद्धो वा वृत्त्या वा परिहापितः ॥11.22.58॥  
+ताडितः सन्निबद्धो वा वृत्त्या वा परिहापितः ॥11.22.58॥  
 
-EN (ours): Abused or insulted by the wicked, cheated, envied, beaten, confined, or deprived of his livelihood,
+EN (ours): Abused or insulted by the wicked, cheated, envied, beaten, tied up, or deprived of his livelihood,
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.57, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1008, read once on 2026-12-31: agrees in words.
 
 ## 11.22.59
-निष्ठ्युतो मूत्रितो वाज्ञैर्बहुधैवं प्रकम्पितः ।  
+निष्ठितो मूत्रितो वाज्ञैर्बहुधैवं प्रकम्पितः ।  
 श्रेयस्कामः कृच्छ्रगत आत्मनात्मानमुद्धरेत् ॥11.22.59॥  
 
 EN (ours): spat upon or urinated on by fools, and shaken like this in many ways, one who seeks his own good, though in distress, should lift himself up by himself.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.58, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1008, read once on 2026-12-31: agrees in words.
 
 ## 11.22.60
 *श्रीउद्धव उवाच*  
@@ -552,8 +611,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Uddhava said: Best of speakers, tell us how I may come to understand this.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.59, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1008, read once on 2026-12-31: agrees in words.
 
 ## 11.22.61
 सुदुःसहमिमं मन्य आत्मन्यसदतिक्रमम् ।  
@@ -562,7 +622,8 @@ Check: GRETIL: agrees.
 
 EN (ours): I think such an offense by the wicked against oneself is very hard to bear, even for the wise, lord of the universe, since nature is stronger, except for those devoted to your dharma, calm, who take refuge at your feet.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL has a slip here; base reading kept (suduḥṣaham); correction below; corrected निरतान्शान्तास्ते → निरताञ्शान्तांस्ते (accusative plural needs the anusvara (śāntāṃs te); GRETIL supports it).
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n718, its 11.22.59 and 60, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1008, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.

@@ -69,7 +69,8 @@
    "layer": "guide",
    "released": true,
    "editions": [
-    "sa-wikisource-bhagavata-11"
+    "sa-wikisource-bhagavata-11",
+    "krishnacharya-bhagavata-1916-2"
    ],
    "cover": {
     "master": "uddhava",
@@ -159,7 +160,8 @@
     "anandashram-taittiriya-1889",
     "anandashram-chandogya-1910",
     "anandashram-brihadaranyaka-1891",
-    "panini-office-brihadaranyaka-1916"
+    "panini-office-brihadaranyaka-1916",
+    "vaidika-yantralaya-atharvaveda-1900"
    ],
    "cover": {
     "master": "vedic",
@@ -2415,6 +2417,8 @@
    "layer": "guide",
    "released": true,
    "editions": [
+    "krishnacharya-kumbakonam-1907-udyoga",
+    "ainapure-bombay-1901-udyoga",
     "sa-wikisource-vidura"
    ],
    "cover": {

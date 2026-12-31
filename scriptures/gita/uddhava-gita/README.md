@@ -31,8 +31,8 @@ therefore stored from verse 40 only. Anyone who prefers 11.7.1 as the start can 
 
 ## Numbering
 
-**Cite as book.chapter.verse** (`भागवत 11.23.42`). Verse numbers follow our base text, the Sanskrit
-Wikisource chapter pages. They match the GRETIL file verse for verse except where listed below
+**Cite as book.chapter.verse** (`भागवत 11.23.42`). Verse numbers follow the Sanskrit Wikisource chapter pages, also in the twelve
+chapters whose words now follow a 1916 print; its own numbers differ by one in places, and each Check line gives them. Our numbers match the GRETIL file verse for verse except where listed below
 (GRETIL's numbering appears to follow the Bhaktivedanta Book Trust edition that vedabase.io uses;
 that is inferred from its hyphenated romanization, not checked against the print). Editions group a
 few passages differently, so **always paste the Sanskrit line with the number**.
@@ -101,7 +101,7 @@ The Wikisource padaccheda pages (उद्धवगीता २ to ६) run one
 
 | Situation | Verse | Line | Our meaning |
 |---|---|---|---|
-| Stung by a harsh remark | **11.23.3** | न तथा तप्यते विद्धः पुमान्बाणैस्तु मर्मगैः। यथा तुदन्ति मर्मस्था ह्यसतां परुषेषवः | A man pierced in the vitals by arrows does not suffer as much as when the arrow-like harsh words of the wicked lodge in his heart |
+| Stung by a harsh remark | **11.23.3** | न तथा तप्यते विद्धः पुमान्बाणैः सुमर्मगैः। यथा तुदन्ति मर्मस्था ह्यसतां परुषेषवः | A man pierced by arrows that go deep into the vitals does not suffer as much as when the arrow-like harsh words of the wicked lodge in his heart |
 | Insulted, cheated, envied, harassed (11.22.58 lists them) | **11.22.59** | श्रेयस्कामः कृच्छ्रगत आत्मनात्मानमुद्धरेत् | One who seeks his own good, though in distress, should lift himself up by himself |
 | Before picking a fight | **11.23.48** | कुर्वन्त्यसद्विग्रहमत्र मर्त्यैर्मित्राण्युदासीनरिपून्विमूढाः | Deluded people pick pointless fights with other mortals here, sorting them into friends, neutrals and enemies (the first half: without first conquering the mind) |
 | Nobody else gives you sorrow | **11.23.59** | सुखदुःखप्रदो नान्यः पुरुषस्यात्मविभ्रमः | No one else gives a person happiness or sorrow; it is the self's own confusion |
@@ -116,7 +116,7 @@ The Wikisource padaccheda pages (उद्धवगीता २ to ६) run one
 | Letting go | **11.21.18** | यतो यतो निवर्तेत विमुच्येत ततस्ततः | From whatever one turns away, from that one is set free |
 | What bondage is | **11.18.22** | बन्ध इन्द्रियविक्षेपो मोक्ष एषां च संयमः | Bondage is the scattering of the senses, and freedom is their restraint |
 | Harmed or honored | **11.11.15** | यस्यात्मा हिंस्यते हिंस्रैर्येन किञ्चिद्यदृच्छया। अर्च्यते वा क्वचित्तत्र न व्यतिक्रियते बुधः | Whether his body is hurt by violent people or, by chance, honored by someone, the wise man is not changed by it |
-| A self-check for anyone who leads | **11.11.31** | अमानी मानदः कल्यो मैत्रः कारुणिकः कविः | Seeking no honor yet giving honor to others, capable, friendly, compassionate and wise |
+| A self-check for anyone who leads | **11.11.31** | अमानी मानदः कल्पो मैत्रः कारुणिकः कविः | Seeking no honor yet giving honor to others, capable, friendly, compassionate and wise |
 | Family life without being owned by it | **11.17.54** | इत्थं परिमृशन्मुक्तो गृहेष्वतिथिवद्वसन् | Reflecting in this way, free, living at home like a guest |
 | Talk less | **11.9.14** | अलक्ष्यमाण आचारैर्मुनिरेकोऽल्पभाषणः | Not drawing notice by his conduct, the sage goes alone and is sparing of speech |
 | Focus on the task | **11.9.13** | यथेषुकारो नृपतिं व्रजन्तं इषौ गतात्मा न ददर्श पार्श्वे | As the arrow-maker, absorbed in his arrow, did not see the king passing beside him |
@@ -178,7 +178,9 @@ and the other is not (11.8.44, 11.11.40, 11.14.27, 11.18.30, 11.22.5). Short ref
 
 | Part | Source | Check |
 |---|---|---|
-| Base text | Sanskrit Wikisource (CC BY-SA), श्रीमद्भागवतपुराणम्/स्कन्धः ११/अध्यायः ६ to २९, fetched 2026-11-15 through the MediaWiki API (action=parse). Revisions: 6: 334434, 7: 334433, 8: 334484, 9: 108428, 10: 108555, 11: 333763, 12: 333764, 13: 109128, 14: 109129, 15: 333765, 16: 333447, 17: 304437, 18: 111085, 19: 333766, 20: 111214, 21: 336134, 22: 333875, 23: 333874, 24: 96553, 25: 333873, 26: 111397, 27: 113579, 28: 96557, 29: 96558 | Every verse compared with GRETIL after Devanagari-to-IAST conversion; corrections below |
+| **Base of twelve chapters since 2026-12-31** (6, 7, 10, 11, 12, 15, 16, 19, 21, 22, 23 and 25: 520 verses) | *Srimad-Bhagavatam, a new edition, the text of Shridhara, with Vishishtadwaita and Dwaita readings*, volume 2 (skandhas 8 to 12), ed. T. R. Krishnacharya, Madhva Vilas Book Depot, Madras, printed at the Nirnaya Sagar Press, Bombay, 1916; archive.org `srimadbhagavatam01sriduoft` (both volumes in one scan), leaves n688 to n724, public domain | Every page image read twice independently; the two reads agree in every word |
+| Second print beside it | *Shrimad-Bhagavata-Purana* with Shridhara's Bhavartha-dipika, Gujarati Press, Bombay, about 1902 (its closing note gives Shaka 1824), archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika`; where that scan lacks the pages, the Venkateshwara Press print, archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` (no printed year; an owner's note of 1904) | Read once; every difference in a word looked at again. Shridhara's notes were used for the meaning of hard words, nothing copied |
+| Base of the other twelve chapters | Sanskrit Wikisource (CC BY-SA), श्रीमद्भागवतपुराणम्/स्कन्धः ११/अध्यायः ६ to २९, fetched 2026-11-15 through the MediaWiki API (action=parse). Revisions: 6: 334434, 7: 334433, 8: 334484, 9: 108428, 10: 108555, 11: 333763, 12: 333764, 13: 109128, 14: 109129, 15: 333765, 16: 333447, 17: 304437, 18: 111085, 19: 333766, 20: 111214, 21: 336134, 22: 333875, 23: 333874, 24: 96553, 25: 333873, 26: 111397, 27: 113579, 28: 96557, 29: 96558 | Every verse compared with GRETIL after Devanagari-to-IAST conversion; corrections below |
 | Witness 1 | GRETIL, `bhp_11u.htm` (Bhagavata Purana 11, "Input by ..."), downloaded 2026-11-15. Its header reads "THIS GRETIL TEXT FILE IS FOR REFERENCE PURPOSES ONLY! COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE" | Used only to check readings and numbering; none of its text is stored, apart from a few romanized words cited as variants in Check lines |
 | Witness 2 | Sanskrit Wikisource, उद्धवगीता २ to ६ (revisions 46963, 46966, 46969, 46973, 46976), a padaccheda edition with the sandhi undone | A reading aid, never stored as the verse text; used to settle places where the base page and GRETIL share a slip |
 | English | Our own one-line meanings, written 2026-11-15 | No public-domain English witness for book 11 was found: Manmatha Nath Dutt's 1895 volume on archive.org (`india.history.resource.40625`, labeled "Book VII to XII") ends its OCR text in book 10, and J. M. Sanyal's translation (1929 to 1941) was not used because the translator's death date could not be verified. Nothing was taken from Swami Madhavananda, A. C. Bhaktivedanta Swami, G. V. Tagare or any other modern translation |
@@ -242,6 +244,81 @@ was already flagged, and 7.69 misogyny and religion-specific) and one reason cha
 match the files, line-only notes added to five Index A verses, and Index A and B rows clarified (11.15.33,
 11.16.42, 11.17.21, 11.17.45, 11.22.6, 11.27.55).
 
-**Not checked against a print.** No public-domain print of book 11 with a clean scan was found in this
-pass (the 1916 Kumbakonam edition on archive.org has only volume 1). Before quoting a verse whose Check
-line names a variant, compare it with a Gita Press copy.
+**Not checked against a print:** chapters 8, 9, 13, 14, 17, 18, 20, 24, 26, 27, 28 and 29. Before quoting a verse there
+whose Check line names a variant, compare it with a Gita Press copy. (The first pass believed that the 1916 scan held
+volume 1 only; it holds both volumes.)
+
+## Twelve chapters on a 1916 print (2026-12-31)
+
+Twelve chapters of the typed web page (6, 7, 10, 11, 12, 15, 16, 19, 21, 22, 23 and 25) had been revised there from an unnamed source and
+shared slips with a second typed copy, so nothing showed which printed book their words came from. Rajesh Namase decided
+on 2026-12-31 to re-read them from a print older than 1930. What was done:
+
+- **The words are the 1916 print's.** Our habits stay in spelling only (sandhi written out, avagraha, class nasals).
+  Where the print has the same words, the stored line is unchanged. Numbers and page addresses are unchanged, and no
+  verse was added or removed.
+- **Result:** 56 of the 520 verses changed in at least one word or in word order, 464 did not. Status now: 459
+  `print-checked` (both reads match and the second print has the same words) and 61 `witness-checked` (a recorded
+  difference or misprint in one of the two prints).
+- **Misprints of the 1916 print corrected from the second print:** 11.6.49, 11.7.52, 11.7.56, 11.7.73, 11.15.32, 11.16.37, 11.16.38, 11.19.32, 11.19.40, 11.19.42, 11.21.8, 11.21.13, 11.21.14, 11.21.38, 11.22.14, 11.22.44, 11.22.45, 11.22.51, 11.23.58. Each Check line gives the
+  printed form.
+- The corrections listed further up for these twelve chapters belong to the typed copy; the print has settled them.
+
+**Every changed verse** (stored until 2026-12-31 → the print):
+
+- 11.6.44: आसाद्य → आस्वाद्य; त्यजन्ति → त्यजति; जनाः → जनः
+- 11.6.46: उच्छिष्टभोजिनः → उच्छिष्टभाजिनः
+- 11.7.3: सप्तमे हि → सप्तमेऽह्नि; एनाम् → एताम्
+- 11.7.13: तत्त्वं जिज्ञासुः → तत्त्वजिज्ञासुः
+- 11.7.14: योगविन्यास → योगविन्न्यास
+- 11.7.23: मृगयन्ति → मार्गयन्ति
+- 11.7.32: उपश्रिताः → उपाश्रिताः
+- 11.7.45: सर्वभक्ष्यः → सर्वभक्षः
+- 11.7.47: तत्तत्स्वरूपः → तत्तत्सरूपः
+- 11.7.67: कपोतः स्वात्मजान् → कपोतश्चात्मजान्
+- 11.10.17: तत्र → अत्र
+- 11.10.22: अविहितः → अविहतः
+- 11.10.26: स मोदते → प्रमोदते
+- 11.10.37: नित्यबद्धो नित्यमुक्तः → नित्यमुक्तो नित्यबद्धः (word order)
+- 11.11.23: मत्कथाः → मे कथाः
+- 11.11.31: कल्यः → कल्पः
+- 11.11.32: तु → (omitted)
+- 11.11.42: ब्राह्मणाः → ब्राह्मणः
+- 11.11.44: तोयपुरःसरैः → तोयपुरस्कृतैः
+- 11.11.46: इत्येषु → एष्विति (word order)
+- 11.11.48: सम्यक् → सध्र्यङ्
+- 11.12.4: युगे युगे → युगेऽनघ
+- 11.12.7: मत्सङ्गात् → सत्सङ्गात्
+- 11.12.14: प्रवृत्तिं → प्रवृत्तं; निवृत्तिं → निवृत्तं
+- 11.12.18: उष्मा → ऊष्मा; समेधते → समिध्यते
+- 11.15.2: वा → स्वित्
+- 11.15.4: प्राकाम्यं → प्राकाश्यं
+- 11.15.11: महत्तत्त्वात्मनि → महति आत्मन्; परे added
+- 11.15.14: प्राकाम्यं → प्राकाश्यं
+- 11.15.15: क्षेत्रज्ञक्षेत्र → क्षेत्रक्षेत्रज्ञ (word order)
+- 11.15.20: दूरतः → सूक्ष्मदृक्
+- 11.15.29: शान्त → श्रान्त
+- 11.16.3: भूतेषु → भावेषु
+- 11.16.26: सुनृतं → सूनृतं
+- 11.16.29: किम्पुरुषानां → किम्पुरुषाणां
+- 11.16.44: वचो मनः → मनो वचः (word order)
+- 11.19.18: आविरिञ्च्यात् → आविरिञ्चात्
+- 11.19.28: अरिकर्षण → अरिकर्शन
+- 11.19.32: क added before आढ्यः
+- 11.19.38: अन्यत् → ऋतं; सुनृता → सूनृता
+- 11.21.5: संयुताः → संयताः
+- 11.21.13: गन्धलेपं → गन्धं लेपं
+- 11.21.32: यथैव → तथैव
+- 11.21.34: अतिलुब्धानां → अतिस्तब्धानां
+- 11.22.20: समपाविशत् → समुपाविशत्
+- 11.22.48: ह → हि
+- 11.22.58: सन्निरुद्धः → सन्निबद्धः
+- 11.22.59: निष्ठ्युतः → निष्ठितः
+- 11.23.2: नास्त्यत्र → वै नात्र
+- 11.23.3: बाणैस्तु मर्मगैः → बाणैः सुमर्मगैः
+- 11.23.11: ज्ञात्यः → ज्ञातयः
+- 11.23.50: हि → ह
+- 11.23.58: नष्टद्रविणे → नष्टद्रविणः
+- 11.25.1: असम्मिश्राणां → असमिश्राणां
+- 11.25.14: चलम् → बलम्
+- 11.25.17: अनिवृत्तिः → अनिर्वृत्तिः

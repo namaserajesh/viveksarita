@@ -2,7 +2,7 @@
 
 *The yogic powers*
 
-36 verses. Sanskrit: Sanskrit Wikisource, श्रीमद्भागवतपुराणम्/स्कन्धः ११/अध्यायः १५, revision 333765, corrected and checked as described in `README.md`. This base page and GRETIL go back to the same digital text, so their agreement here is a weaker check; the padaccheda page served as a second witness for the corrections. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English.
+36 verses. Sanskrit: the Krishnacharya print of 1916, with a print of about 1902 beside it, as described in `README.md` ("Twelve chapters on a 1916 print"). English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English.
 
 
 ## 11.15.1
@@ -12,20 +12,22 @@
 
 EN (ours): The Lord said: Powers wait upon the yogi who has mastered his senses and breath, who is disciplined and who fixes his mind on me.
 
-Status: witness-checked  
-Check: GRETIL: agrees; the base page's section heading dropped (अष्टादशसिद्धिवर्णनम्).
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.1, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1098, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
 ## 11.15.2
 *श्रीउद्धव उवाच*  
-कया धारणया का स्वित्कथं वा सिद्धिरच्युत ।  
+कया धारणया का स्वित्कथं स्वित्सिद्धिरच्युत ।  
 कति वा सिद्धयो ब्रूहि योगिनां सिद्धिदो भवान् ॥11.15.2॥  
 
 EN (ours): Uddhava said: By what concentration does each power come, what is it, and how? And how many powers are there? Tell me, Achyuta, for you are the giver of powers to yogis.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15., page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1099, read once on 2026-12-31: agrees in words.
 
 ## 11.15.3
 *श्रीभगवानुवाच*  
@@ -34,19 +36,21 @@ Check: GRETIL: agrees.
 
 EN (ours): The Lord said: Masters of yoga speak of eighteen powers and concentrations; eight of them have me as their chief and ten come from the gunas.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.3, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1099, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
 ## 11.15.4
 अणिमा महिमा मूर्तेर्लघिमा प्राप्तिरिन्द्रियैः ।  
-प्राकाम्यं श्रुतदृष्टेषु शक्तिप्रेरणमीशिता ॥11.15.4॥  
+प्राकाश्यं श्रुतदृष्टेषु शक्तिप्रेरणमीशिता ॥11.15.4॥  
 
-EN (ours): Becoming as small as an atom, as great as one wishes, or as light as one wishes, reaching anything through the senses, enjoying whatever is heard of or seen, and directing the powers of others;
+EN (ours): Becoming as small as an atom, as great as one wishes, or as light as one wishes, reaching anything through the senses, bringing to clear view whatever is heard of or seen, and directing the powers of others;
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.4, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1099, read once on 2026-12-31: agrees in words.
 
 ## 11.15.5
 गुणेष्वसङ्गो वशिता यत्कामस्तदवस्यति ।  
@@ -54,8 +58,9 @@ Check: GRETIL: agrees.
 
 EN (ours): being unattached to the gunas and so in control, and gaining whatever one desires: these eight powers of mine, gentle one, are held to be inherent.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.5, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1099, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -65,8 +70,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Freedom from the six waves in this body, hearing and seeing from afar, moving as fast as the mind, taking any form at will, entering another's body,
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.6, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1099, read once on 2026-12-31: agrees in words.
 
 ## 11.15.7
 स्वच्छन्दमृत्युर्देवानां सहक्रीडानुदर्शनम् ।  
@@ -74,8 +80,9 @@ Check: GRETIL: agrees.
 
 EN (ours): dying when one chooses, watching the gods at their sport, achieving whatever one resolves, and commands and movement that nothing obstructs;
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.7, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1099, read once on 2026-12-31: agrees in words.
 
 ## 11.15.8
 त्रिकालज्ञत्वमद्वन्द्वं परचित्ताद्यभिज्ञता ।  
@@ -83,8 +90,9 @@ Check: GRETIL: agrees.
 
 EN (ours): knowing past, present and future, freedom from the pairs of opposites, knowing others' minds and the like, stopping the force of fire, sun, water, poison and so on, and never being defeated:
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.8, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1099, read once on 2026-12-31: agrees in words.
 
 ## 11.15.9
 एताश्चोद्देशतः प्रोक्ता योगधारणसिद्धयः ।  
@@ -92,8 +100,9 @@ Check: GRETIL: agrees.
 
 EN (ours): these powers that come from yogic concentration have been named in outline; now hear from me which concentration gives which power, and how.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.9, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1099, read once on 2026-12-31: agrees in words.
 
 ## 11.15.10
 भूतसूक्ष्मात्मनि मयि तन्मात्रं धारयेन्मनः ।  
@@ -101,19 +110,21 @@ Check: GRETIL: agrees.
 
 EN (ours): One who fixes his mind on me as the subtle essence within the elements, worshiping my subtle essence, gains the power of becoming atom-small.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.10, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1099, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
 ## 11.15.11
-महत्तत्त्वात्मनि मयि यथासंस्थं मनो दधत् ।  
+महत्यात्मन्मयि परे यथासंस्थं मनो दधत् ।  
 महिमानमवाप्नोति भूतानां च पृथक्पृथक् ॥11.15.11॥  
 
-EN (ours): One who fixes his mind on me as the great principle, mahat, as it stands, gains the power of greatness, and of each element in turn.
+EN (ours): One who fixes his mind on me, the supreme, as the great self, mahat, letting the mind take that same form, gains the power of greatness, and likewise the greatness of each element in turn.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.11, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1099, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -123,8 +134,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The yogi who absorbs his mind in me as the atoms of the elements gains lightness, the subtlety of time.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.12, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1099, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -134,30 +146,33 @@ Check: GRETIL: agrees.
 
 EN (ours): One whose mind is on me, fixing it wholly on me as the principle of ego in its sattvic form, gains the power of reaching, the selfhood of all the senses.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.13, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1099, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
 ## 11.15.14
 महत्यात्मनि यः सूत्रे धारयेन्मयि मानसम् ।  
-प्राकाम्यं पारमेष्ठ्यं मे विन्दतेऽव्यक्तजन्मनः ॥11.15.14॥  
+प्राकाश्यं पारमेष्ठ्यं मे विन्दतेऽव्यक्तजन्मनः ॥11.15.14॥  
 
-EN (ours): One who fixes his mind on me as the great self, the cosmic thread, gains the power of fulfilled desire, the supremacy of me whose birth is unmanifest.
+EN (ours): One who fixes his mind on me as the great self, the cosmic thread, gains the power of bringing things to clear view, my supreme power as the one born from the unmanifest.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.14, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1100, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
 ## 11.15.15
 विष्णौ त्र्यधीश्वरे चित्तं धारयेत्कालविग्रहे ।  
-स ईशित्वमवाप्नोति क्षेत्रज्ञक्षेत्रचोदनाम् ॥11.15.15॥  
+स ईशित्वमवाप्नोति क्षेत्रक्षेत्रज्ञचोदनाम् ॥11.15.15॥  
 
 EN (ours): One should fix the mind on Vishnu, lord of the three gunas, whose form is time; he gains the power of mastery, of directing the field and its knower.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.15, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1100, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -167,8 +182,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The yogi who fixes his mind on me as Narayana, called the fourth and named by the word Bhagavan, takes on my nature and gains control over all.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.16, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1100, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -178,8 +194,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Fixing a pure mind on me as Brahman without qualities, one gains the supreme bliss in which desire comes to an end.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.17, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1100, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -189,8 +206,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Fixing his mind on me as the lord of Shvetadvipa, pure and made of dharma, a man attains that purity and is free of the six waves.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n704, its 11.15.18, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1100, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -200,19 +218,21 @@ Check: GRETIL: agrees.
 
 EN (ours): Carrying sound in the mind to me as the breath within space, he who has become like the swan hears there the speech of all beings.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaves n704 and n705, its 11.15.19, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1100, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
 ## 11.15.20
 चक्षुस्त्वष्टरि संयोज्य त्वष्टारमपि चक्षुषि ।  
-मां तत्र मनसा ध्यायन्विश्वं पश्यति दूरतः ॥11.15.20॥  
+मां तत्र मनसा ध्यायन्विश्वं पश्यति सूक्ष्मदृक् ॥11.15.20॥  
 
-EN (ours): Joining the eye to the sun and the sun to the eye, and meditating there on me with the mind, one sees the whole world from afar.
+EN (ours): Joining the eye to the sun and the sun to the eye, and meditating there on me with the mind, one sees the whole world with subtle sight.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.20, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1100, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -222,8 +242,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Fixing the mind firmly on me, and the body after it through the breath, by the power of concentration on me the self goes wherever the mind goes.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.21, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1100, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -233,8 +254,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Whenever, taking up the mind, one wishes to assume some form, that form appears, by the power of my yoga, which is its support.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.22, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1100, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -244,8 +266,9 @@ Check: GRETIL: agrees.
 
 EN (ours): A perfected yogi entering another's body should imagine himself to be there; leaving his own body, his life breath, turned to wind, enters the other, as a bee moves from flower to flower.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.23, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1100, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -255,8 +278,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Pressing the anus with the heel, raising the breath through heart, chest, throat and head, and taking it through the opening at the crown to Brahman, one may leave the body.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.24, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1100, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -266,8 +290,9 @@ Check: GRETIL: agrees.
 
 EN (ours): One who wishes to sport in the gods' pleasure gardens should meditate on the sattva that abides in me; the celestial women, forms of sattva, come to him in their aerial cars.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.25, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1100, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -277,8 +302,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Whatever a man devoted to me resolves with his intellect, and whenever, fixing his mind on me, the true, he obtains it exactly so.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.26, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1100, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -288,8 +314,9 @@ Check: GRETIL: agrees.
 
 EN (ours): A man who has attained my nature, the nature of the ruler and controller, is obstructed by nothing anywhere, and his command holds like mine.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.27, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1101, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -299,19 +326,21 @@ Check: GRETIL: agrees.
 
 EN (ours): For a yogi whose sattva is purified by devotion to me and who knows concentration, knowledge of past, present and future arises, birth and death included.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.28, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1101, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
 ## 11.15.29
 अग्न्यादिभिर्न हन्येत मुनेर्योगमयं वपुः ।  
-मद्योगशान्तचित्तस्य यादसामुदकं यथा ॥11.15.29॥  
+मद्योगश्रान्तचित्तस्य यादसामुदकं यथा ॥11.15.29॥  
 
-EN (ours): The yoga-made body of a sage whose mind is calmed by my yoga cannot be harmed by fire and the like, as water does not harm creatures that live in it.
+EN (ours): The yoga-made body of a sage whose mind has come to rest through my yoga cannot be harmed by fire and the like, as water does not harm creatures that live in it.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.29, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1101, read once on 2026-12-31: agrees in words, apart from a misprint of its own (अग्न्यादिंभिर्न for अग्न्यादिभिर्न).
 
 **Do not use in groups:** religion-specific.
 
@@ -321,8 +350,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Meditating on my glories, adorned with the Shrivatsa and weapons, with banners, umbrellas and fans, he becomes invincible.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.30, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1101, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -332,8 +362,9 @@ Check: GRETIL: agrees.
 
 EN (ours): For the sage who worships me in this way through yogic concentration, all the powers described above arrive in full.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.31, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1101, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -344,7 +375,8 @@ Check: GRETIL: agrees.
 EN (ours): For a sage who has mastered his senses, who is self-controlled and has mastered his breath and mind, and who concentrates on me, what power is hard to gain?
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.32, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1101, read once on 2026-12-31: agrees in words. Misprint corrected: the base prints दान्तस्त; दान्तस्य is the second print's.
 
 **Do not use in groups:** religion-specific.
 
@@ -354,8 +386,9 @@ Check: GRETIL: agrees.
 
 EN (ours): They say these powers are obstacles for one practicing the highest yoga and attaining me, because they make him waste his time.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.33, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1101, read once on 2026-12-31: agrees in words.
 
 ## 11.15.34
 जन्मौषधितपोमन्त्रैर्यावतीरिह सिद्धयः ।  
@@ -363,8 +396,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Whatever powers come in this world by birth, herbs, austerity or mantras, one gains all of them by yoga; but by those other means one does not reach the goal of yoga.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.34, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1101, read once on 2026-12-31: agrees in words.
 
 ## 11.15.35
 सर्वासामपि सिद्धीनां हेतुः पतिरहं प्रभुः ।  
@@ -373,7 +407,8 @@ Check: GRETIL: agrees.
 EN (ours): I am the cause, the master and the lord of all the powers, and the lord of yoga, of Sankhya, of dharma and of those who speak of Brahman.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.35, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1101, read once on 2026-12-31: agrees in words, apart from a misprint of its own (ब्रह्मवादिनम् for ब्रह्मवादिनाम्).
 
 **Do not use in groups:** religion-specific.
 
@@ -383,7 +418,8 @@ Check: GRETIL: agrees.
 
 EN (ours): I am the self within and without all embodied beings, unveiled; as the elements are within and without all beings, so am I.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.15.36, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1101, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.

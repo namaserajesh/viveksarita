@@ -2,7 +2,7 @@
 
 *The song of the Avanti mendicant*
 
-61 verses. Sanskrit: Sanskrit Wikisource, श्रीमद्भागवतपुराणम्/स्कन्धः ११/अध्यायः २३, revision 333874, corrected and checked as described in `README.md`. This base page and GRETIL go back to the same digital text, so their agreement here is a weaker check; the padaccheda page served as a second witness for the corrections. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English.
+61 verses. Sanskrit: the Krishnacharya print of 1916, with a print of about 1902 beside it, as described in `README.md` ("Twelve chapters on a 1916 print"). English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English.
 
 
 ## 11.23.1
@@ -13,26 +13,29 @@
 EN (ours): Shuka said: Asked this by Uddhava, foremost of devotees, Mukunda, chief of the Dasharhas, whose deeds are worth hearing, praised his servant's words and answered him.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.1, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaves n1008 and n1009, read once on 2026-12-31: differs in words, reading बादरायणिः for श्रीबादरायणिः; the base is kept.
 
 ## 11.23.2
 *श्रीभगवानुवाच*  
-बार्हस्पत्य स नास्त्यत्र साधुर्वै दुर्जनेरितैः ।  
+बार्हस्पत्य स वै नात्र साधुर्वै दुर्जनेरितैः ।  
 दुरुक्तैर्भिन्नमात्मानं यः समाधातुमीश्वरः ॥11.23.2॥  
 
-EN (ours): The Lord said: Disciple of Brihaspati, there is hardly a good person in this world able to steady his mind once it has been pierced by the harsh words of the wicked.
+EN (ours): The Lord said: Disciple of Brihaspati, there is truly no good person in this world able to steady his mind once it has been pierced by the harsh words of the wicked.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL shares the slip corrected below; word-boundary sandhi joined from the base page's split print; corrected दुरक्तैर् → दुरुक्तैर् (typo (GRETIL shares it); padaccheda page दुरुक्तैः).
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.2, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1009, read once on 2026-12-31: agrees in words.
 
 ## 11.23.3
-न तथा तप्यते विद्धः पुमान्बाणैस्तु मर्मगैः ।  
+न तथा तप्यते विद्धः पुमान्बाणैः सुमर्मगैः ।  
 यथा तुदन्ति मर्मस्था ह्यसतां परुषेषवः ॥11.23.3॥  
 
-EN (ours): A man pierced in the vitals by arrows does not suffer as much as when the arrow-like harsh words of the wicked lodge in his heart and torment him.
+EN (ours): A man pierced by arrows that go deep into the vitals does not suffer as much as when the arrow-like harsh words of the wicked lodge in his heart and torment him.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.3, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1009, read once on 2026-12-31: agrees in words.
 
 ## 11.23.4
 कथयन्ति महत्पुण्यमितिहासमिहोद्धव ।  
@@ -40,8 +43,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Uddhava, people tell a very holy story about this; I will recount it, so listen with full attention.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.4, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1009, read once on 2026-12-31: agrees in words.
 
 ## 11.23.5
 केनचिद्भिक्षुणा गीतं परिभूतेन दुर्जनैः ।  
@@ -49,8 +53,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The story is the song sung by a certain mendicant who, insulted by the wicked, kept his composure by remembering that he was reaping the fruit of his own past deeds.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.5, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1009, read once on 2026-12-31: agrees in words.
 
 ## 11.23.6
 अवन्तिषु द्विजः कश्चिदासीदाढ्यतमः श्रिया ।  
@@ -58,8 +63,9 @@ Check: GRETIL: agrees.
 
 EN (ours): In Avanti there was a certain brahmin, very rich, who lived by trade, but he was miserly, lustful, greedy and quick to anger.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.6, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1009, read once on 2026-12-31: agrees in words.
 
 ## 11.23.7
 ज्ञातयोऽतिथयस्तस्य वाङ्मात्रेणापि नार्चिताः ।  
@@ -67,8 +73,9 @@ Check: GRETIL: agrees.
 
 EN (ours): He did not honor his relatives and guests even with a kind word; his house was empty of dharma, and he did not even allow himself pleasures at the proper time.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.7, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1009, read once on 2026-12-31: agrees in words.
 
 ## 11.23.8
 दुःशीलस्य कदर्यस्य द्रुह्यन्ते पुत्रबान्धवाः ।  
@@ -76,8 +83,9 @@ Check: GRETIL: agrees.
 
 EN (ours): His sons and relatives turned against this ill-natured miser, and his wife, daughters and servants, disheartened, did nothing to please him.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL has a slip here; base reading kept.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.8, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1009, read once on 2026-12-31: agrees in words.
 
 ## 11.23.9
 तस्यैवं यक्षवित्तस्य च्युतस्योभयलोकतः ।  
@@ -85,8 +93,9 @@ Check: GRETIL: GRETIL has a slip here; base reading kept.
 
 EN (ours): The five who had a rightful share grew angry with him, hoarding wealth like a yaksha, fallen from both this world and the next, without dharma and without pleasure.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.9, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1009, read once on 2026-12-31: agrees in words.
 
 ## 11.23.10
 तदवध्यानविस्रस्त पुण्यस्कन्धस्य भूरिद ।  
@@ -94,17 +103,19 @@ Check: GRETIL: agrees.
 
 EN (ours): Through their displeasure his store of merit crumbled, generous one, and the wealth he had gained with so much toil and effort was lost.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.10, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1009, read once on 2026-12-31: agrees in words.
 
 ## 11.23.11
-ज्ञात्यो जगृहुः किञ्चित्किञ्चिद्दस्यव उद्धव ।  
+ज्ञातयो जगृहुः किञ्चित्किञ्चिद्दस्यव उद्धव ।  
 दैवतः कालतः किञ्चिद्ब्रह्मबन्धोर्नृपार्थिवात् ॥11.23.11॥  
 
 EN (ours): Relatives took some, robbers took some, Uddhava; some went by fate, some by time, and some to other men and to the king, from that unworthy brahmin.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.11, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1009, read once on 2026-12-31: agrees in words.
 
 ## 11.23.12
 स एवं द्रविणे नष्टे धर्मकामविवर्जितः ।  
@@ -112,8 +123,9 @@ Check: GRETIL: agrees.
 
 EN (ours): With his wealth gone and with neither dharma nor pleasure, neglected by his own people, he fell into unbearable worry.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.12, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1009, read once on 2026-12-31: agrees in words.
 
 ## 11.23.13
 तस्यैवं ध्यायतो दीर्घं नष्टरायस्तपस्विनः ।  
@@ -121,8 +133,9 @@ Check: GRETIL: agrees.
 
 EN (ours): As he brooded long over his lost fortune, wretched, grieving and choked with tears, a great disgust with the world arose in him.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.13, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1009, read once on 2026-12-31: agrees in words.
 
 ## 11.23.14
 स चाहेदमहो कष्टं वृथात्मा मेऽनुतापितः ।  
@@ -130,8 +143,9 @@ Check: GRETIL: agrees.
 
 EN (ours): He said: Alas, what misery; I have tormented myself for nothing, toiling like this for wealth that served neither dharma nor pleasure.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.14, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1009, read once on 2026-12-31: agrees in words.
 
 ## 11.23.15
 प्रायेणार्थाः कदर्याणां न सुखाय कदाचन ।  
@@ -139,8 +153,9 @@ Check: GRETIL: agrees.
 
 EN (ours): As a rule the wealth of misers never brings happiness: in this life it torments them and after death it sends them to hell.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL shares the slip corrected below; word-boundary sandhi joined from the base page's split print; corrected प्रायेणाथाः → प्रायेणार्थाः (typo (GRETIL shares it); padaccheda page प्रायेण अर्थाः).
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.15, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1009, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -150,8 +165,9 @@ Check: GRETIL: GRETIL shares the slip corrected below; word-boundary sandhi join
 
 EN (ours): Even a little greed destroys the clean fame of the famous and the praiseworthy virtues of the virtuous, as a white skin disease spoils a lovely form.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.17, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1009, read once on 2026-12-31: agrees in words.
 
 ## 11.23.17
 अर्थस्य साधने सिद्धे उत्कर्षे रक्षणे व्यये ।  
@@ -159,8 +175,9 @@ Check: GRETIL: agrees.
 
 EN (ours): In earning wealth, in having it, in increasing it, guarding it and spending it, in losing it and enjoying it, people meet toil, fear, worry and confusion.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.17, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaves n1009 and n1010, read once on 2026-12-31: agrees in words.
 
 ## 11.23.18
 स्तेयं हिंसानृतं दम्भः कामः क्रोधः स्मयो मदः ।  
@@ -169,7 +186,8 @@ Check: GRETIL: agrees.
 EN (ours): Theft, violence, lying, hypocrisy, lust, anger, arrogance and pride, discord, enmity, distrust, rivalry, and the vices (by the traditional count, the three of womanizing, drink and gambling, which bring the list to fifteen; the Sanskrit says only व्यसनानि च):
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.18, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1010, read once on 2026-12-31: agrees in words, apart from a misprint of its own (कामक्रोधः for कामः क्रोधः).
 
 ## 11.23.19
 एते पञ्चदशानर्था ह्यर्थमूला मता नृणाम् ।  
@@ -177,8 +195,9 @@ Check: GRETIL: agrees.
 
 EN (ours): these fifteen evils are held to have their root in wealth; so one who seeks the good should keep far away from the evil that goes by the name of wealth.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.19, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1010, read once on 2026-12-31: agrees in words.
 
 ## 11.23.20
 भिद्यन्ते भ्रातरो दाराः पितरः सुहृदस्तथा ।  
@@ -187,7 +206,8 @@ Check: GRETIL: agrees.
 EN (ours): Brothers, wives, parents and friends, once united in affection, are split apart and at once turned into enemies over a single coin.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.20, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1010, read once on 2026-12-31: agrees in words, apart from a misprint of its own (स्निग्धा for स्निग्धाः).
 
 ## 11.23.21
 अर्थेनाल्पीयसा ह्येते संरब्धा दीप्तमन्यवः ।  
@@ -195,8 +215,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Over even a little money they flare up in anger, quickly part ways, become rivals and even kill, suddenly throwing friendship away.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.20, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1010, read once on 2026-12-31: agrees in words.
 
 ## 11.23.22
 लब्ध्वा जन्मामरप्रार्थ्यं मानुष्यं तद्द्विजाग्र्यताम् ।  
@@ -204,8 +225,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Having gained a human birth, which even the gods long for, and the highest brahmin status, those who disregard it and destroy their own good go to an evil end.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.22, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1010, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** caste.
 
@@ -215,8 +237,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Having reached this world, the door to heaven and to liberation, what mortal would cling to wealth, the home of evil?
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.23, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1010, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -227,7 +250,8 @@ Check: GRETIL: agrees.
 EN (ours): One who hoards wealth like a yaksha and does not share it with gods, sages, ancestors and beings, with kin and relatives who have a rightful share, or even with himself, falls low.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n719, its 11.23.24, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1010, read once on 2026-12-31: agrees in words, apart from a misprint of its own (बंधुंश्च for बन्धूंश्च).
 
 ## 11.23.25
 व्यर्थयार्थेहया वित्तं प्रमत्तस्य वयो बलम् ।  
@@ -235,8 +259,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Through pointless striving for wealth the careless man has spent the wealth, years and strength by which the wise reach their goal; now that I am old, what can I achieve?
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.25, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1010, read once on 2026-12-31: agrees in words.
 
 ## 11.23.26
 कस्मात्सङ्क्लिश्यते विद्वान्व्यर्थयार्थेहयासकृत् ।  
@@ -244,8 +269,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Why does even a learned man torment himself again and again with pointless striving for wealth? Surely this world is utterly bewildered by someone's maya.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.26, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1010, read once on 2026-12-31: agrees in words.
 
 ## 11.23.27
 किं धनैर्धनदैर्वा किं कामैर्वा कामदैरुत ।  
@@ -254,7 +280,8 @@ Check: GRETIL: agrees.
 EN (ours): What use are wealth or those who give it, desires or those who fulfill them, or the deeds that bring rebirth, to one who is being swallowed by death?
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.27, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1010, read once on 2026-12-31: agrees in words, apart from a misprint of its own (तन्मदैः for जन्मदैः).
 
 ## 11.23.28
 नूनं मे भगवांस्तुष्टः सर्वदेवमयो हरिः ।  
@@ -262,8 +289,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Surely the Lord Hari, who contains all the gods, is pleased with me, since he has brought me to this state and given me this disillusion, which is the raft for my self.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.28, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1010, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -273,8 +301,9 @@ Check: GRETIL: agrees.
 
 EN (ours): With the time I have left I will dry up my body by austerity, alert to my whole true good, if anything still remains to be won in the self.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.29, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1010, read once on 2026-12-31: agrees in words.
 
 ## 11.23.30
 तत्र मामनुमोदेरन्देवास्त्रिभुवनेश्वराः ।  
@@ -282,8 +311,9 @@ Check: GRETIL: agrees.
 
 EN (ours): May the gods, lords of the three worlds, approve of me in this; Khatvanga reached the world of Brahma in a single moment.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.30, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1010, read once on 2026-12-31: agrees in words.
 
 ## 11.23.31
 *श्रीभगवानुवाच*  
@@ -292,8 +322,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The Lord said: Having resolved this in his mind, that best of brahmins from Avanti loosened the knots in his heart and became a calm, wandering monk.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.31, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1010, read once on 2026-12-31: agrees in words.
 
 ## 11.23.32
 स चचार महीमेतां संयतात्मेन्द्रियानिलः ।  
@@ -301,8 +332,9 @@ Check: GRETIL: agrees.
 
 EN (ours): He roamed this earth with self, senses and breath under control, entering towns and villages only to beg, unattached and unnoticed.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.32, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1010, read once on 2026-12-31: agrees in words.
 
 ## 11.23.33
 तं वै प्रवयसं भिक्षुमवधूतमसज्जनाः ।  
@@ -310,8 +342,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Seeing that aged monk, an avadhuta, the wicked heaped insults of many kinds on him, good man.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.33, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaves n1010 and n1011, read once on 2026-12-31: agrees in words.
 
 ## 11.23.34
 केचित्त्रिवेणुं जगृहुरेके पात्रं कमण्डलुम् ।  
@@ -320,8 +353,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Some took his triple staff, others his bowl and water pot, some his seat and rosary, some his patched cloak and rags; they would show them to the sage, give them back, and then take them away again.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.34 and 35, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1011, read once on 2026-12-31: agrees in words.
 
 ## 11.23.35
 अन्नं च भैक्ष्यसम्पन्नं भुञ्जानस्य सरित्तटे ।  
@@ -329,8 +363,9 @@ Check: GRETIL: agrees.
 
 EN (ours): As he sat on a river bank eating the food he had begged, the worst of them urinated and spat on his head.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.35 and 36, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1011, read once on 2026-12-31: agrees in words.
 
 ## 11.23.36
 यतवाचं वाचयन्ति ताडयन्ति न वक्ति चेत् ।  
@@ -339,8 +374,9 @@ Check: GRETIL: agrees.
 
 EN (ours): When he kept a vow of silence they tried to make him talk and beat him when he did not speak; others threatened him with words, calling him a thief, and some tied him with rope, shouting "Tie him up, tie him up!"
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.36 and 37, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1011, read once on 2026-12-31: agrees in words.
 
 ## 11.23.37
 क्षिपन्त्येकेऽवजानन्त एष धर्मध्वजः शठः ।  
@@ -348,8 +384,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Some mocked him with contempt: "This is a hypocrite who wears dharma like a flag; he lost his wealth, his family threw him out, and so he took up this way of life."
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.38, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1011, read once on 2026-12-31: agrees in words.
 
 ## 11.23.38
 अहो एष महासारो धृतिमान्गिरिराडिव ।  
@@ -357,8 +394,9 @@ Check: GRETIL: agrees.
 
 EN (ours): "Ah, how very mighty he is, steady as the king of mountains; he works toward his goal through silence, as single-minded as a heron."
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.39, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1011, read once on 2026-12-31: agrees in words.
 
 ## 11.23.39
 इत्येके विहसन्त्येनमेके दुर्वातयन्ति च ।  
@@ -366,8 +404,9 @@ Check: GRETIL: agrees.
 
 EN (ours): So some laughed at him and others broke wind at him; they tied up and confined the brahmin as if he were a toy.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.40, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1011, read once on 2026-12-31: agrees in words.
 
 ## 11.23.40
 एवं स भौतिकं दुःखं दैविकं दैहिकं च यत् ।  
@@ -375,8 +414,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Whatever suffering came to him, from other beings, from the gods or from his own body, he understood as the fate he had to undergo.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.41, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1011, read once on 2026-12-31: agrees in words.
 
 ## 11.23.41
 परिभूत इमां गाथामगायत नराधमैः ।  
@@ -384,8 +424,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Insulted by these vilest of men who tried to make him fall, he stood firm in his own duty, held on to sattvic fortitude and sang this song.
 
-Status: witness-checked  
-Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split print; corrected स्व धर्मस्थो → स्वधर्मस्थो (stray space inside a compound; GRETIL supports it).
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.42, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1011, read once on 2026-12-31: agrees in words.
 
 ## 11.23.42
 *द्विज उवाच*  
@@ -394,8 +435,9 @@ Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split pr
 
 EN (ours): The brahmin said: These people are not the cause of my happiness and sorrow, nor are the gods, my body, the planets, karma or time; the wise call the mind the ultimate cause, for the mind turns the wheel of worldly life.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.43, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1011, read once on 2026-12-31: agrees in words.
 
 ## 11.23.43
 मनो गुणान्वै सृजते बलीयस्ततश्च कर्माणि विलक्षणानि ।  
@@ -403,8 +445,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The powerful mind gives rise to the gunas, and from them come different kinds of action, white, black and red, and from these come conditions of the same color.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.44, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1011, read once on 2026-12-31: agrees in words.
 
 ## 11.23.44
 अनीह आत्मा मनसा समीहता हिरण्मयो मत्सख उद्विचष्टे ।  
@@ -412,8 +455,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The self, which makes no effort, my golden companion, simply watches while the mind strives; the mind, taking up its own subtle body and enjoying desires, is bound through attachment to the gunas.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.45, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1011, read once on 2026-12-31: agrees in words.
 
 ## 11.23.45
 दानं स्वधर्मो नियमो यमश्च श्रुतं च कर्माणि च सद्व्रतानि ।  
@@ -422,7 +466,8 @@ Check: GRETIL: agrees.
 EN (ours): Charity, one's own duty, observances and restraints, learning, rites and good vows all end in mastering the mind; the highest yoga is the mind's stillness.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.46, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1011, read once on 2026-12-31: differs in words, reading श्रुतानि for श्रुतं च; the base is kept.
 
 ## 11.23.46
 समाहितं यस्य मनः प्रशान्तं दानादिभिः किं वद तस्य कृत्यम् ।  
@@ -430,8 +475,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Tell me, if a person's mind is collected and calm, what is left for charity and the rest to do? And if his mind is unruly and going to ruin, what good are charity and the rest?
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.47, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1011, read once on 2026-12-31: agrees in words.
 
 ## 11.23.47
 मनोवशेऽन्ये ह्यभवन्स्म देवा मनश्च नान्यस्य वशं समेति ।  
@@ -440,7 +486,8 @@ Check: GRETIL: agrees.
 EN (ours): The other gods, the senses, came under the mind's control, but the mind comes under no one else's control; it is a fearsome god, stronger than the strong, and whoever brings it under control is the god of gods.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n720, its 11.23.48, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1012, read once on 2026-12-31: agrees in words, apart from a misprint of its own (नान्यश्च for नान्यस्य).
 
 ## 11.23.48
 तं दुर्जयं शत्रुमसह्यवेगमरुन्तुदं तन्न विजित्य केचित् ।  
@@ -448,8 +495,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Without conquering that enemy, so hard to conquer, of unbearable force, which wounds the very heart, some deluded people pick pointless fights with other mortals here, sorting them into friends, neutrals and enemies.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n721, its 11.23.49, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1012, read once on 2026-12-31: agrees in words.
 
 ## 11.23.49
 देहं मनोमात्रमिमं गृहीत्वा ममाहमित्यन्धधियो मनुष्याः ।  
@@ -457,17 +505,19 @@ Check: GRETIL: agrees.
 
 EN (ours): Taking this body, a mere product of the mind, as "I" and "mine", people with blinded minds wander in endless darkness through the delusion "this is I, and that is someone else".
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n721, its 11.23.50, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1012, read once on 2026-12-31: agrees in words.
 
 ## 11.23.50
-जनस्तु हेतुः सुखदुःखयोश्चेत्किमात्मनश्चात्र हि भौमयोस्तत् ।  
+जनस्तु हेतुः सुखदुःखयोश्चेत्किमात्मनश्चात्र ह भौमयोस्तत् ।  
 जिह्वां क्वचित्सन्दशति स्वदद्भिस्तद्वेदनायां कतमाय कुप्येत् ॥11.23.50॥  
 
-EN (ours): If other people are the cause of happiness and sorrow, what has the self to do with it, since that is a matter between bodies? If someone sometimes bites his tongue with his own teeth, whom should he be angry with for the pain?
+EN (ours): If other people are the cause of happiness and sorrow, what has the self to do with it? That is a matter between bodies. If someone sometimes bites his tongue with his own teeth, whom should he be angry with for the pain?
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n721, its 11.23.51, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1012, read once on 2026-12-31: differs in words, reading हि for ह; the base is kept.
 
 ## 11.23.51
 दुःखस्य हेतुर्यदि देवतास्तु किमात्मनस्तत्र विकारयोस्तत् ।  
@@ -475,8 +525,9 @@ Check: GRETIL: agrees.
 
 EN (ours): If the gods are the cause of sorrow, what has the self to do with it, since that is a matter between two changing things? If one limb of the body strikes another, whom should a person be angry with in his own body?
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n721, its 11.23.52, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1012, read once on 2026-12-31: agrees in words.
 
 ## 11.23.52
 आत्मा यदि स्यात्सुखदुःखहेतुः किमन्यतस्तत्र निजस्वभावः ।  
@@ -484,8 +535,9 @@ Check: GRETIL: agrees.
 
 EN (ours): If the self itself is the cause of happiness and sorrow, nothing comes from anyone else, for it is one's own nature; and since nothing besides the self exists, the cause would be unreal; so whom should one be angry with? Then neither happiness nor sorrow exists.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n721, its 11.23.53, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1012, read once on 2026-12-31: agrees in words.
 
 ## 11.23.53
 ग्रहा निमित्तं सुखदुःखयोश्चेत्किमात्मनोऽजस्य जनस्य ते वै ।  
@@ -493,8 +545,9 @@ Check: GRETIL: agrees.
 
 EN (ours): If the planets are the cause of happiness and sorrow, what has the unborn self to do with that? They affect only what is born; and it is said that planets afflict only other planets; so whom should a person, being distinct from them, be angry with?
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n721, its 11.23.54, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1012, read once on 2026-12-31: agrees in words.
 
 ## 11.23.54
 कर्मास्तु हेतुः सुखदुःखयोश्चेत्किमात्मनस्तद्धि जडाजडत्वे ।  
@@ -502,8 +555,9 @@ Check: GRETIL: agrees.
 
 EN (ours): If karma is the cause of happiness and sorrow, what has the self to do with it, since karma needs something both inert and conscious? The body is inert and this person is a bird of pure consciousness; whom should he be angry with? Karma is not the root.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n721, its 11.23.55, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1012, read once on 2026-12-31: agrees in words.
 
 ## 11.23.55
 कालस्तु हेतुः सुखदुःखयोश्चेत्किमात्मनस्तत्र तदात्मकोऽसौ ।  
@@ -511,8 +565,9 @@ Check: GRETIL: agrees.
 
 EN (ours): If time is the cause of happiness and sorrow, what has the self to do with it, since the self is itself of the nature of time? Fire is not burned by its own heat nor snow by its own cold; whom should one be angry with? The supreme self is beyond the pairs of opposites.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n721, its 11.23.56, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1012, read once on 2026-12-31: agrees in words.
 
 ## 11.23.56
 न केनचित्क्वापि कथञ्चनास्य द्वन्द्वोपरागः परतः परस्य ।  
@@ -520,8 +575,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The supreme self is never touched by the pairs of opposites, from anything, anywhere or in any way, as the ego that takes the form of worldly life is; one who has woken up to this fears no one.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n721, its 11.23.57, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1012, read once on 2026-12-31: agrees in words.
 
 ## 11.23.57
 एतां स आस्थाय परात्मनिष्ठामध्यासितां पूर्वतमैर्महर्षिभिः ।  
@@ -530,19 +586,21 @@ Check: GRETIL: agrees.
 EN (ours): Taking refuge in this devotion to the supreme self, which the most ancient sages followed, I will cross the darkness that has no end, simply by serving the feet of Mukunda.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n721, its 11.23.58, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1012, read once on 2026-12-31: differs in words, reading समास्थाय for स आस्थाय; the base is kept.
 
 **Do not use in groups:** religion-specific.
 
 ## 11.23.58
 *श्रीभगवानुवाच*  
-निर्विद्य नष्टद्रविणे गतक्लमः प्रव्रज्य गां पर्यटमान इत्थम् ।  
+निर्विद्य नष्टद्रविणो गतक्लमः प्रव्रज्य गां पर्यटमान इत्थम् ।  
 निराकृतोऽसद्भिरपि स्वधर्मादकम्पितोऽमूं मुनिराह गाथाम् ॥11.23.58॥  
 
-EN (ours): The Lord said: Disillusioned after his wealth was lost, his sorrow gone, having renounced the world and wandering the earth in this way, though rejected by the wicked and unshaken from his duty, the sage sang this song.
+EN (ours): The Lord said: Disillusioned after his wealth was lost, his sorrow gone, having renounced the world and wandering the earth in this way, unshaken from his duty even though the wicked rejected him, the sage sang this song.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n721, its 11.23.59, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaves n1012 and n1013, read once on 2026-12-31: agrees in words. Misprint corrected: the base prints अमुं; अमूं is the second print's.
 
 ## 11.23.59
 सुखदुःखप्रदो नान्यः पुरुषस्यात्मविभ्रमः ।  
@@ -550,8 +608,9 @@ Check: GRETIL: agrees.
 
 EN (ours): No one else gives a person happiness or sorrow; it is the self's own confusion; friends, neutrals, enemies and the whole round of worldly life are made by ignorance.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n721, its 11.23.60, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1013, read once on 2026-12-31: agrees in words.
 
 ## 11.23.60
 तस्मात्सर्वात्मना तात निगृहाण मनो धिया ।  
@@ -559,8 +618,9 @@ Check: GRETIL: agrees.
 
 EN (ours): So, dear one, restrain the mind with your whole being by the intellect, fixed on me; that is the whole of yoga in brief.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n721, its 11.23.61, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1013, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -570,5 +630,6 @@ Check: GRETIL: agrees.
 
 EN (ours): Whoever with a collected mind holds to this song sung by the mendicant, grounded in Brahman, and recites it or hears it, is never overcome by the pairs of opposites.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n721, its 11.23.62, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Venkateshwara print (no printed year, an owner's note of 1904), archive.org `mapn_srimad-bhagavatam-bombay-1900-sri-venkateswara-press` leaf n1013, read once on 2026-12-31: agrees in words.

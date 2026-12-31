@@ -185,6 +185,29 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   all 215 verses stay witness-checked.
 
 ### Changed
+- Twelve chapters of the Uddhava Gita (11.6, 7, 10, 11, 12, 15, 16, 19, 21, 22, 23 and 25; 520 verses) rest on a printed
+  edition from before 1930: T. R. Krishnacharya's print of 1916, every page read twice independently, with a print of about
+  1902 beside it (Rajesh Namase, 2026-12-31). 56 verses changed in a word or in word order. 459 verses are now
+  `print-checked` and 61 `witness-checked`. Verse numbers and page addresses stay the same. Four concept tags were mended and
+  four withdrawn. The English lines follow in the next change.
+- English meanings of 30 Uddhava Gita verses in those twelve chapters: most follow the print's words, a few were unclear or
+  wrong before and were found by the second reader who checked them against the Sanskrit. The guidance texts that rest on
+  these verses were read again and still hold.
+- The five Atharvaveda verses rest on the Ajmer print, read a second time from the page images. No word changed. The print is
+  now dated about 1900 from its title page (Samvat 1957); the library had called it an 1879 book after the archive's catalog.
+- Vidura Niti rests on a printed edition from before 1930: the Kumbakonam print of 1907, every page read twice
+  independently, with the Bombay print of 1901 beside it (Rajesh Namase, 2026-12-31). 272 of the 558 verses changed in a
+  word or in word order, eight verses rest on the 1901 print, and seven misprints are corrected. Verse numbers and page
+  addresses stay the same. 464 verses are now `print-checked`, 92 `witness-checked`, 1 `single-source` and 1 `doubtful`.
+  Every quote of a changed verse in the map and the indexes follows; 26 concept tags were mended and 52 withdrawn because
+  the print has other words, and a new tagging pass, audited like the earlier ones, put back 42 that the print carries. The list of changed verses is in the text's README. The English lines follow in the next
+  change.
+- English meanings of 173 Vidura Niti verses follow the 1907 print, each checked against the Sanskrit by a second reader.
+  One more verse carries a "Do not use in groups" line (131 in all) and four have a changed reason. Every sentence that leaned on an old wording follows: the map, the
+  indexes, openings and topic introductions, and 50 guidance texts (advice, longer answers, next steps and scenes). Three
+  situations have a new line because the old one no longer fits: "Nothing set aside for a bad day" now rests on Chanakya
+  1.7, "A quarrel over a trifle" on Vidura 5.33.91, and "The dishonest seem to prosper" adds Vidura 5.35.60 in place of
+  5.34.66 (proposed by Claude, 2026-12-31, for Rajesh Namase to confirm).
 - English meanings of 14 Chanakya Niti verses and 11 Krishna Niti blocks, after an outside reader's Sanskrit-first reading
   of both books (GitHub issue #229, batches 16 and 17). Each reported place was judged against the Sanskrit; five were
   not taken, and each README says why. Six more Chanakya Niti verses carry a "Do not use in groups" line (115 in all). No

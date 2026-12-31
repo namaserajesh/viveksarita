@@ -152,3 +152,20 @@ never repeats an existing tag. The base is every other row, so the append rule a
 Accepted by text: Vairagya Shataka 83, Niti Shataka 72, Dasbodh 68, Isha 9, Kena 3, Chanakya 2 (1.7 `anitya` and 15.5
 `artha`; 5.16 stays untagged). The audit carries every earlier audit forward and confirms by SHA-256 that the 3,008
 rows it appended to are the file they passed, byte for byte.
+
+## The 2026-12-31 append pass: Vidura Niti on the 1907 print
+
+When Vidura Niti moved to the 1907 Kumbakonam print, 26 tags whose evidence word changed only in form were mended and 52
+were withdrawn. This pass put ideas back where the printed verse carries them, as pair rows of the kind described above:
+only (verse, idea) pairs absent from `tags.tsv`, on 44 verses.
+
+| Measure | Result |
+|---|---|
+| Tags proposed | 49 on 44 verses |
+| Hard decoys planted / accepted by the attacker | 6 / 0 |
+| Tags accepted | 42 (7 refused: one item in a list, an epithet, or a word that does not state the idea) |
+| Audit | a random sample of 25 of the 42: 25 correct; hard decoys caught 4 of 4 |
+| Tags in the graph | 36 (the other 6 sit on verses flagged for what they say) |
+
+After the attacker's verdict one accepted row had its evidence lengthened by the word before it (5.33.50 `durjana`, which
+began in the middle of a joined word); the idea and the verse are those the attacker judged.
