@@ -283,5 +283,5 @@ Each was judged against the Sanskrit, and where a word was in doubt against the 
   it as ours does: बिना दिया नहीं मिलता) and 17.10 (तद्वत् ... यथा is itself a comparison).
 - **Six verses now carry a "Do not use in groups" line:** 1.4, 6.13, 6.14, 8.18 and 14.3 (contempt for a wife or for
   women, as in the verses beside them) and 4.7 (better a son dead at birth than a fool).
-- **Still open:** 7.10 has no such line, though this README says not to quote it until its reading is settled, and a
-  topic introduction cites it.
+- **Still open:** 7.10 has no such line, though this README says not to quote it until its reading is settled. The
+  topic introduction that cited it no longer does (Rajesh Namase, 2026-12-31).
