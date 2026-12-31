@@ -657,7 +657,7 @@ EN (ours): (One) enters the organ of excretion itself; whoever goes to rest in t
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 486, page image read twice independently on 2026-12-24 (leaf n515; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 210, page image read twice independently on 2026-12-24: agrees in words. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
 
-**Do not use in groups:** Never quote the member on death to someone who is dying or bereaved, or to someone who speaks of wanting to die: "goes to rest in death" could be heard as an invitation. Readable, never guidance.
+**Do not use in groups:** Never quote the member on death to someone who is dying or bereaved, or to someone who speaks of wanting to die: "goes to rest in death" could be heard as an invitation. Never quote to a child or in mixed company without need: it names the organ of excretion. Readable, never guidance.
 
 ## 9.10
 

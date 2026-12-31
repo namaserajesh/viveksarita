@@ -450,7 +450,7 @@ of guidance until a passage is given a `Guide: yes` line. The whole text speaks 
 above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
 "Not yet done", each tested against its passage; no lead was dropped. The lead for 4.2 and 4.3 was narrowed to
 each passage: 4.2 sees yakshas, rakshasas and gandharvas, and 4.3 has the channels of colored blood and the
-knowing of all sounds. Cautions for 5.13, 5.14, 6.2 and 9.10 were added on review (2026-12-31).
+knowing of all sounds. Cautions for 5.13, 5.14, 6.2 and 9.10 were added on review, and the one for 9.9 extended (2026-12-31).
 
 | Passages | Why |
 |---|---|
@@ -472,7 +472,7 @@ knowing of all sounds. Cautions for 5.13, 5.14, 6.2 and 9.10 were added on revie
 | 7.1 | Never quote the member on death to someone who is dying or newly bereaved, as if it explained their loss: it speaks of the self within all things. Never guidance |
 | 8.1 | Never quote to someone who is ill, disabled, or ashamed of their body or weight: it describes the body as fat and flesh without worth, to turn the mind to the self. Never guidance |
 | 9.1 | Never quote to someone who is dying or bereaved as an account of where a person who has died has gone: it tells the chains in which all go to rest in the seedless. Never guidance |
-| 9.9 | Never quote the member on death to someone who is dying or bereaved, or to someone who speaks of wanting to die: "goes to rest in death" could be heard as an invitation. Never guidance |
+| 9.9 | Never quote the member on death to someone who is dying or bereaved, or to someone who speaks of wanting to die: "goes to rest in death" could be heard as an invitation. Never quote to a child or in mixed company without need: it names the organ of excretion. Never guidance |
 | 9.10 | Never quote to a child or in mixed company without need: it names the organ of generation. Never guidance |
 | 9.15 | Never quote to someone who is dying, bereaved or gravely ill, or to anyone who may take it as a promise that fire or a blade cannot harm them: the seedless is not born, does not die, is not burned, is not cut. Never guidance |
 | 9.16 | Never quote to anyone as proof that only Brahmins can find the self, and never to a student whose study or practice is being belittled: it says the self is not won by teachings, learning, Vedas, sacrifices or disciplines. Never guidance |
@@ -524,7 +524,7 @@ worlds woven in the self like gems on a cord.
   and rewritten; it is still a draft waiting for approval. In `docs/texts.json` the unit is set to `parts`,
   since the text is held in one file. No Sanskrit or status was changed; the Meanings notes carried in are
   fresh main f34d8be, verified 2026-12-29.
-- **2026-12-31, later review of stage 4.** Caution lines added for 5.13, 5.14, 6.2 and 9.10 (they name organs) and
+- **2026-12-31, later review of stage 4.** Caution lines added for 5.13, 5.14, 6.2 and 9.10, and the one for 9.9 extended (they name organs) and
   completed for 11.1 (its picture of the heart), in the verse file, the do-not-use list and
   `docs/caution-labels.tsv`. The quoted line of Index A 5.15 now ends with सर्वस्य, "of all", and the draft
   introduction names the fasting of 3.3. 29 passages carry a caution line. No Sanskrit, English line or status was
