@@ -5,6 +5,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- A trial of a reading shelf for whole books that are not yet checked (GitHub issue #234; Rajesh Namase, 2026-12-31): the
+  Garuda Purana, 318 chapters in Sanskrit only, copied from Sanskrit Wikisource. It is hidden: preview builds show it, with
+  "Not yet checked" at the top of every page, and the public site does not. It stands apart from the checked library, and a
+  new check on every build proves that no line of it reaches an answer, a topic, the graph, the search or the map.
 - Indexes and 207 caution lines for the unreleased Maha Upanishad, 549 passages, and an introduction rewritten so that
   every sentence stands on a passage (GitHub issue #235, batch D11). A second reader checked the introduction and read
   every passage for a missing caution; the introduction stays a draft until it is approved. No Sanskrit, English line or

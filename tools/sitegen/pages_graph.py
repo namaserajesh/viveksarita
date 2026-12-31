@@ -224,7 +224,7 @@ def data(site):
         'presets': [[a, b] for a, b in PRESETS],
         'first': index['v:Gita 2.47'],
         'extent': layout(lib)['meta']['extent'],
-        'built': sorted(site.paths),
+        'built': site.linkable(),
         **ties.table(),
     }
     return json.dumps(out, ensure_ascii=False, separators=(',', ':'), sort_keys=True)

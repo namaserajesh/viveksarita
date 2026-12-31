@@ -132,7 +132,7 @@ def ask(site):
     data = {'lex': lib.meta['ask_lexicon'], 's': situations, 'k': topics, 'th': themes, 'v': verses, 'none': none,
             'y': says,
             'gl': [[lib.glossary[i]['word'], lib.glossary[i]['gloss']] for i in sorted(gl, key=gl.get)],
-            'built': sorted(site.paths), 'status': C.STATUS, 'pig': {t['id']: t['pig'] for t in texts.TEXTS}, 'about': {'checked': 'about/how-lines-are-checked/', 'share': 'life/quoting-a-line/'}}
+            'built': site.linkable(), 'status': C.STATUS, 'pig': {t['id']: t['pig'] for t in texts.TEXTS}, 'about': {'checked': 'about/how-lines-are-checked/', 'share': 'life/quoting-a-line/'}}
     calm = crisis_lines(lib.root)
     if calm:   # written only once the owner has approved lines, so the data is unchanged until then
         data['cl'] = calm
@@ -516,7 +516,7 @@ def search(site):
     # Names a reader may type before a verse number, longest first so "bhagavad gita" wins over "gita".
     names = {t['id']: texts.ALIASES[t['id']] for t in texts.TEXTS}   # from the registry (docs/texts.json)
     alias = sorted(((name, text) for text, group in names.items() for name in group), key=lambda x: (-len(x[0]), x[0]))
-    data = {'v': verses, 's': situations, 'k': topics, 'th': themes, 'y': sayings, 'alias': alias, 'built': sorted(site.paths),
+    data = {'v': verses, 's': situations, 'k': topics, 'th': themes, 'y': sayings, 'alias': alias, 'built': site.linkable(),
             'pig': {t['id']: t['pig'] for t in texts.TEXTS},
             'label': {t['id']: texts.IN_SENTENCE[t['id']] for t in texts.TEXTS},   # how a sentence names each text
             'home': {t['id']: urls.TEXT_HOME[t['id']] + '/' for t in texts.TEXTS if t['id'] in urls.TEXT_HOME},   # a text's own page, for "open the text"

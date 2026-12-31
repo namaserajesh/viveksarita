@@ -92,6 +92,11 @@ class Site:
     def built(self, path):
         return path.split('#')[0] in self.paths
 
+    def linkable(self):
+        """The addresses the scripts may link to. The reading shelf (shelf/, books not yet checked) is not among them: no
+        answer, search result or map card leads there."""
+        return sorted(p for p in self.paths if not p.startswith('shelf/'))
+
     def attrs(self, depth, path):
         """The href of an internal link, as an attribute string. A link to a page this build does not
         write yet is marked, so the browser can say so instead of landing on a missing page."""

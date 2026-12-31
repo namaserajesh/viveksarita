@@ -1,0 +1,21 @@
+{
+ "note": "The reading shelf: books copied whole from an e-text and NOT YET CHECKED against a printed book (issue #234; decided by Rajesh Namase, 2026-12-29 and 2026-12-31). These books stand outside docs/texts.json and scriptures/ on purpose: every tool that makes answers, the graph, the search or the map reads those two places, so nothing here can reach them. tools/check_shelf.py proves it on every build. released: false builds a book in preview builds only.",
+ "books": [
+  {
+   "id": "garuda-purana",
+   "name": "Garuda Purana",
+   "sa": "गरुडपुराणम्",
+   "blurb": "The Garuda Purana in its three parts, in Sanskrit only.",
+   "released": false,
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "home": "https://sa.wikisource.org/wiki/गरुडपुराणम्",
+   "measured": ["Three chapters, 66 verses, have been compared with a printed book of 1906. 48 verses agree with it, apart from spelling in 25 of them; 18, about one in four, have at least one different letter; none is missing. The other 315 chapters have not been compared with anything."],
+   "parts": [
+    {"id": "achara", "name": "Achara kanda", "sa": "आचारकाण्डः", "chapters": 240, "source": "गरुडपुराणम्/आचारकाण्डः/अध्यायः "},
+    {"id": "preta", "name": "Preta kanda", "sa": "प्रेतकाण्डः", "chapters": 49, "source": "गरुडपुराणम्/प्रेतकाण्डः (धर्मकाण्डः)/अध्यायः "},
+    {"id": "brahma", "name": "Brahma kanda", "sa": "ब्रह्मकाण्डः", "chapters": 29, "source": "गरुडपुराणम्/ब्रह्मकाण्डः (मोक्षकाण्डः)/अध्यायः "}
+   ]
+  }
+ ]
+}

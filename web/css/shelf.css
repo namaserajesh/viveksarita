@@ -248,3 +248,11 @@
 @media (pointer: coarse) { .facts-bars { gap: var(--space-2); } .facts-bar { min-height: var(--target); } }
 .facts-bar-name { min-width: 0; overflow-wrap: anywhere; }
 @media (forced-colors: active) { .facts-bar::before { background: Highlight; opacity: 0.35; } }
+
+/* A long book's chapters by number alone (a book on the reading shelf, tools/sitegen/shelf.py): each number a finger wide. */
+.chapter-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--target), 1fr)); gap: var(--space-2); margin-top: var(--space-5); }
+.chapter-grid a { display: grid; place-items: center; min-height: var(--target); font: 500 var(--text-md)/1 var(--font-ui); font-variant-numeric: tabular-nums;
+  text-decoration: none; background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-control); }
+@media (hover: hover) { .chapter-grid a:hover { border-color: var(--s-text); } }
+.part-links { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); margin-top: var(--space-3); }
+.part-links a { display: inline-flex; align-items: center; min-height: var(--target); font-weight: 600; }

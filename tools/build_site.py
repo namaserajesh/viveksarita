@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import audit, caution, covers, release, chapters, design, guides, indexes, lastmod, layout, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, paths, plans, stories, texts, urls  # noqa: E402 -- imported after the sys.path insert above, which -I needs
+from sitegen import audit, caution, covers, release, chapters, design, guides, indexes, lastmod, layout, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, paths, plans, shelf, stories, texts, urls  # noqa: E402 -- imported after the sys.path insert above, which -I needs
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -171,6 +171,7 @@ def main():
         pages.update(guides.pages(lib))
         pages.update(stories.pages(lib))
         pages.update(plans.pages(lib))
+        pages.update(shelf.pages(ROOT, args.preview))   # books not yet checked (shelf/): apart from the library, so none reaches an answer
         pages['niti/'] = pages_niti.home
         pages['niti/topics/'] = pages_niti.topics
         pages['niti/shared-lines/'] = pages_niti.shared

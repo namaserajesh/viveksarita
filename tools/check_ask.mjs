@@ -40,6 +40,13 @@ if (fs.existsSync(built)) {
   }
   console.log(`${asked} everyday questions asked, ${off} led from the wrong place`);
   bad += off;
+  // The reading shelf (shelf/) is not checked, so no answer may cite it: questions the Garuda Purana answers at length.
+  const about = ['What happens after death?', 'What happens to the soul in the thirteen days after death?', 'What are the hells and who goes there?',
+    'What does the Garuda Purana say about death?', 'मृत्यु के बाद क्या होता है?'];
+  const cited = about.filter((q) => /shelf\/|Garuda Purana/.test(JSON.stringify(answerFor(B, q))));
+  cited.forEach((q) => console.log(`the reading shelf reached an answer: ${q}`));
+  console.log(`${about.length} questions on what follows death asked, ${cited.length} answered from the reading shelf`);
+  bad += cited.length;
 } else {
   console.log('everyday questions skipped: build the site first (tools/build_site.py)');
 }

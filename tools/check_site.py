@@ -36,6 +36,7 @@ from urllib.parse import urljoin
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import check_shelf  # noqa: E402 -- tools/ goes on sys.path above
 from sitegen import audit  # noqa: E402
 from sitegen import caution  # noqa: E402
 from sitegen import components as C  # noqa: E402
@@ -1795,6 +1796,11 @@ def main():
         guides_gate(lib, named, preview, held_guides)
         stories_gate(lib, named, preview)
         claims_gate(lib, named, preview)
+        # Books not yet checked (shelf/) stay out of everything an answer is made from, in the public and the preview build.
+        found, said = check_shelf.problems(ROOT, SITE, preview, service=[os.path.join(tmp, 'held-service-p', f) for f in ('pack.txt', 'library.mjs')])
+        for p in found:
+            bad(p)
+        print(said if not found else 'reading shelf: see the problems below', file=sys.stderr)
         print('headlines: {} draft, {} approved; drafts only in the preview build'.format(*headline_gates(lib, SITE, preview)), file=sys.stderr)
         intro_gates(named, preview)
         theme_opening_gates(named, preview)
