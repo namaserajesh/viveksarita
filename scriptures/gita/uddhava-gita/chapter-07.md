@@ -146,7 +146,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 योगेश योगविन्न्यास योगात्मन्योगसम्भव ।  
 निःश्रेयसाय मे प्रोक्तस्त्यागः सन्न्यासलक्षणः ॥11.7.14॥  
 
-EN (ours): Uddhava said: Lord of yoga, giver of yoga, self of yoga, source of yoga, for my highest good you have taught renunciation in the form of sannyasa.
+EN (ours): Uddhava said: Lord of yoga, treasure entrusted to the knowers of yoga, self of yoga, source of yoga, for my highest good you have taught renunciation in the form of sannyasa.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -490,7 +490,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 स्वमायया सृष्टमिदं सदसल्लक्षणं विभुः ।  
 प्रविष्ट ईयते तत्तत्सरूपोऽग्निरिवैधसि ॥11.7.47॥  
 
-EN (ours): The all-pervading lord, having entered this world of cause and effect that his own maya made, appears as each thing, as fire appears in the shape of its fuel.
+EN (ours): The all-pervading lord, having entered this world of cause and effect that his own maya made, appears in the same form as each thing, as fire does in its fuel.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -582,7 +582,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 यं यं वाञ्छति सा राजन्तर्पयन्त्यनुकम्पिता ।  
 तं तं समनयत्कामं कृच्छ्रेणाप्यजितेन्द्रियः ॥11.7.56॥  
 
-EN (ours): Whatever she wanted, O king, he brought her even at great cost, pleasing her and indulged by her, having no control over his senses.
+EN (ours): Pleasing him and cherished by him, she had whatever she wanted, O king: he brought it to her even at great cost, having no control over his senses.
 
 Status: witness-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -696,7 +696,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 कपोतश्चात्मजान्बद्धानात्मनोऽप्यधिकान्प्रियान् ।  
 भार्यां चात्मसमां दीनो विललापातिदुःखितः ॥11.7.67॥  
 
-EN (ours): Seeing his children, dearer than himself, and his wife, his equal, caught, the pigeon lamented in deep misery.
+EN (ours): And the pigeon, wretched and deeply grieved, lamented for his captive children, dearer to him than himself, and for his wife, his equal.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  

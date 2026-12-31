@@ -198,7 +198,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 कर्मणां परिणामित्वादाविरिञ्चादमङ्गलम् ।  
 विपश्चिन्नश्वरं पश्येददृष्टमपि दृष्टवत् ॥11.19.18॥  
 
-EN (ours): Since the fruits of action keep changing, everything up to the world of Brahma is inauspicious; the wise should see the unseen world as just as perishable as the seen.
+EN (ours): Since the fruits of action keep changing, everything up to Brahma is inauspicious; the wise should see the unseen world as just as perishable as the seen.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -416,7 +416,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 ऋतं च सूनृता वाणी कविभिः परिकीर्तिता ।  
 कर्मस्वसङ्गमः शौचं त्यागः सन्न्यास उच्यते ॥11.19.38॥  
 
-EN (ours): The poets also call kind and true speech truth; purity is non-attachment to actions, and renunciation is called sannyasa.
+EN (ours): What is right is kind and true speech, as the poets declare; purity is non-attachment to actions, and renunciation is called sannyasa.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  

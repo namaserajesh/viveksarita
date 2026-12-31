@@ -146,7 +146,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 यदा जयेत्तमः सत्त्वं रजः सङ्गं भिदा बलम् ।  
 तदा दुःखेन युज्येत कर्मणा यशसा श्रिया ॥11.25.14॥  
 
-EN (ours): When rajas, which brings attachment, division and restlessness, overcomes tamas and sattva, a person is joined to sorrow, work, fame and fortune.
+EN (ours): When rajas, which brings attachment, division and force, overcomes tamas and sattva, a person is joined to sorrow, work, fame and fortune.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -178,7 +178,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 विकुर्वन्क्रियया चाधीरनिर्वृत्तिश्च चेतसाम् ।  
 गात्रास्वास्थ्यं मनो भ्रान्तं रज एतैर्निशामय ॥11.25.17॥  
 
-EN (ours): Know rajas by these signs: the mind distorted by activity, a restless intellect, a mind that never stops, an unwell body and a confused mind.
+EN (ours): Know rajas by these signs: a person is distorted by activity, his intellect is scattered, his senses of knowledge find no rest, his body is unwell and his mind is confused.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  

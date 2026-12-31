@@ -589,7 +589,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 क्षिप्तोऽवमानितोऽसद्भिः प्रलब्धोऽसूयितोऽथ वा ।  
 ताडितः सन्निबद्धो वा वृत्त्या वा परिहापितः ॥11.22.58॥  
 
-EN (ours): Abused or insulted by the wicked, cheated, envied, beaten, confined, or deprived of his livelihood,
+EN (ours): Abused or insulted by the wicked, cheated, envied, beaten, tied up, or deprived of his livelihood,
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  

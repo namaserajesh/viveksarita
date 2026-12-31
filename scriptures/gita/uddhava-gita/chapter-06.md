@@ -79,7 +79,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 त्वयोपभुक्तस्रग्गन्ध वासोऽलङ्कारचर्चिताः ।  
 उच्छिष्टभाजिनो दासास्तव मायां जयेम हि ॥11.6.46॥  
 
-EN (ours): Adorned with the garlands, scents, clothes and ornaments you have worn and eating what you leave, we your servants will surely overcome your maya.
+EN (ours): Adorned with the garlands, scents, clothes and ornaments you have worn and having what you leave as our share, we your servants will surely overcome your maya.
 
 Status: witness-checked  
 Edition: krishnacharya-bhagavata-1916-2  

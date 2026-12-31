@@ -34,7 +34,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 येषु येषु च भावेषु भक्त्या त्वां परमर्षयः ।  
 उपासीनाः प्रपद्यन्ते संसिद्धिं तद्वदस्व मे ॥11.16.3॥  
 
-EN (ours): Tell me in which beings the great sages worship you with devotion and so attain perfection.
+EN (ours): Tell me in which forms of being the great sages worship you with devotion and so attain perfection.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -518,7 +518,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 तस्मान्मनो वचः प्राणान्नियच्छेन्मत्परायणः ।  
 मद्भक्तियुक्तया बुद्ध्या ततः परिसमाप्यते ॥11.16.44॥  
 
-EN (ours): So one devoted to me should restrain speech, mind and breath; with an intellect joined to devotion to me, one's task is then complete.
+EN (ours): So one devoted to me should restrain mind, speech and breath; with an intellect joined to devotion to me, one's task is then complete.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  

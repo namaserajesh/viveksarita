@@ -379,7 +379,7 @@ flowchart LR
   S0 --> V0["Vidura 5.36.5: When abused, do not abuse back: the very anger of one…"]
   class V0 safe
   F --> S1["Stung by a harsh remark"]
-  S1 --> V1["Uddhava 11.23.3: A man pierced in the vitals by arrows does not…"]
+  S1 --> V1["Uddhava 11.23.3: A man pierced by arrows that go deep into the…"]
   class V1 private
   F --> S2["Told that someone speaks ill of you (say it of yourself)"]
   S2 --> V2["Uddhava 11.23.42: The brahmin said: These people are not the cause…"]
