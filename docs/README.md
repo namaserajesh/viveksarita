@@ -81,7 +81,7 @@ flowchart LR
   S1 --> V1["Krishna Niti 5.91.6: A person who strives with all his strength at a…"]
   class V1 safe
   F --> S2["Losing heart after setbacks"]
-  S2 --> V2["Vidura 5.39.44: Not losing heart is the root of fortune, of…"]
+  S2 --> V2["Vidura 5.39.44: Not losing heart is the root of fortune, of gain and…"]
   class V2 safe
   classDef safe fill:#e3f4e1,stroke:#2f7d32,color:#1f1d1a
   classDef private fill:#eeeeee,stroke:#5c5c5c,color:#1f1d1a
@@ -147,7 +147,7 @@ flowchart LR
 flowchart LR
   F["Burnt out"]
   F --> S0["Too much or too little"]
-  S0 --> V0["Vidura 5.39.38: Total denial of the senses is no different from…"]
+  S0 --> V0["Vidura 5.39.38: Total denial of the senses is harder even than…"]
   class V0 private
   F --> S1["Burnt out"]
   S1 --> V1["Gita 6.17: For one who is moderate in eating and recreation,…"]
@@ -267,7 +267,7 @@ flowchart LR
   S1 --> V1["Ramayana 2.100.55: Is your income large and your spending smaller? I…"]
   class V1 safe
   F --> S2["Worried about money"]
-  S2 --> V2["Vidura 5.37.37: One who has judgment, influence, energy, courage,…"]
+  S2 --> V2["Vidura 5.37.37: One who has growth, influence, energy, courage,…"]
   class V2 private
   classDef safe fill:#e3f4e1,stroke:#2f7d32,color:#1f1d1a
   classDef private fill:#eeeeee,stroke:#5c5c5c,color:#1f1d1a
@@ -285,7 +285,7 @@ flowchart LR
   S1 --> V1["Uddhava 11.23.42: The brahmin said: These people are not the cause…"]
   class V1 safe
   F --> S2["Lonely"]
-  S2 --> V2["Vidura 5.36.36: Even someone not related, if he behaves as a friend,…"]
+  S2 --> V2["Vidura 5.36.36: Whoever behaves as a friend, even if not related, is…"]
   class V2 private
   classDef safe fill:#e3f4e1,stroke:#2f7d32,color:#1f1d1a
   classDef private fill:#eeeeee,stroke:#5c5c5c,color:#1f1d1a
@@ -376,7 +376,7 @@ flowchart LR
 flowchart LR
   F["Insulted, or told someone speaks ill of me"]
   F --> S0["Someone abuses you: do not abuse back"]
-  S0 --> V0["Vidura 5.36.5: When abused, do not abuse back: anger that is borne…"]
+  S0 --> V0["Vidura 5.36.5: When abused, do not abuse back: the very anger of one…"]
   class V0 safe
   F --> S1["Stung by a harsh remark"]
   S1 --> V1["Uddhava 11.23.3: A man pierced in the vitals by arrows does not…"]
@@ -463,7 +463,7 @@ flowchart LR
   S0 --> V0["Gita 3.25: Bharata, as the unwise act out of attachment to action,…"]
   class V0 safe
   F --> S1["Volunteers losing heart; leadership tested in hard times"]
-  S1 --> V1["Vidura 5.39.44: Not losing heart is the root of fortune, of…"]
+  S1 --> V1["Vidura 5.39.44: Not losing heart is the root of fortune, of gain and…"]
   class V1 safe
   F --> S2["Volunteers who give time and take abuse"]
   S2 --> V2["Krishna Niti 12.82.5: Though I carry the title of lord, I serve my…"]
@@ -565,7 +565,7 @@ flowchart LR
 flowchart LR
   F["Worried about money or the fund"]
   F --> S0["Budget before spending (the annual plan)"]
-  S0 --> V0["Vidura 5.37.22: First reckon up all the work to be done, the income…"]
+  S0 --> V0["Vidura 5.37.22: First reckon up all the work to be done and the pay…"]
   class V0 safe
   F --> S1["Handling common money"]
   S1 --> V1["Uddhava 11.23.16: Even a little greed destroys the clean fame of the…"]

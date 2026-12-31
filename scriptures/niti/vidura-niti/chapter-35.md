@@ -98,7 +98,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 अन्वालभे हिरण्मयं प्राह्लादे ते वरासनम् ।  
 एकत्वमुपसम्पन्नो न त्वासेऽहं त्वया सह ॥5.35.10॥  
 
-EN (ours): I touch your golden seat, son of Prahlada, but I will not sit on it with you as your equal.
+EN (ours): Sudhanvan said: I touch your fine golden seat, son of Prahlada, but I do not sit on it with you as your equal.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n70, its 35.15, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n33, read once on 2026-12-31: differs in words, reading प्राह्रादे for प्राह्लादे; the base is kept. The speaker line is the 1901 print's; the base prints none here, and its own note names Sudhanvan as the speaker.
@@ -108,7 +108,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 तवार्हते तु फलकं कूर्चं वाप्यथ वा बृसी ।  
 सुधन्वन्न त्वमर्होऽसि मया सह समासनम् ॥5.35.11॥  
 
-EN (ours): Virochana said: Let them bring him a plank, a bundle of grass or a straw mat; Sudhanvan, you are not fit to share a seat with me.
+EN (ours): Virochana said: A plank, a bundle of grass or a straw mat is what suits you; Sudhanvan, you are not fit to share a seat with me.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n70, its 35.16, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n33, read once on 2026-12-31: agrees in words.
@@ -118,7 +118,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 पिता हि ते समासीनमुपासीतैव मामधः ।  
 बालः सुखैधितो गेहे न त्वं किं चन बुध्यसे ॥5.35.12॥  
 
-EN (ours): Sudhanvan said: Even your father, when seated, would wait on me from below; you are a child raised in comfort at home and you understand nothing.
+EN (ours): Sudhanvan said: For your father would wait on me from below when I am seated; you are a child raised in comfort at home and you understand nothing.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n70, its 35.18, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n33, read once on 2026-12-31: agrees in words.
@@ -148,7 +148,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 आवां कुत्र गमिष्यावः प्राणयोर्विपणे कृते ।  
 न तु देवेष्वहं स्थाता न मनुष्येषु कर्हि चित् ॥5.35.15॥  
 
-EN (ours): Virochana said: Once we have staked our lives, where shall we go? I will never stand before the gods, nor ever before men.
+EN (ours): Virochana said: Once we have staked our lives, where shall we go? But I will never stand before the gods, nor ever before men.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n70, its 35.21, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n33, read once on 2026-12-31: agrees in words.
@@ -177,7 +177,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 किं वै सहैवं चरथो न पुरा चरथः सह ।  
 विरोचनैतत्पृच्छामि किं ते सख्यं सुधन्वना ॥5.35.18॥  
 
-EN (ours): Do you now go about together, who never did before? I ask you this, Virochana: are you friends with Sudhanvan?
+EN (ours): Do you two now go about together like this, who never did before? I ask you this, Virochana: are you friends with Sudhanvan?
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n71, its 35.25, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n33, read once on 2026-12-31: agrees in words.
@@ -187,7 +187,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 न मे सुधन्वना सख्यं प्राणयोर्विपणावहे ।  
 प्रह्लाद तत्त्वं पृच्छामि मा प्रश्नमनृतं वदेः ॥5.35.19॥  
 
-EN (ours): Virochana said: I am no friend of Sudhanvan; we have staked our lives; Prahlada, I put the question to you, so do not answer falsely.
+EN (ours): Virochana said: I am no friend of Sudhanvan; we have staked our lives; Prahlada, I ask you for the truth, so do not answer falsely.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n71, its 35.26, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n34, read once on 2026-12-31: differs in words, reading प्रह्राद for प्रह्लाद; the base is kept.
@@ -209,7 +209,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 उदकं मधुपर्कं च प्रश्नवाचार्पितं मम ।  
 प्रह्लाद त्वं तु मे तथ्यं प्रश्नं प्रब्रूहि पृच्छतः ॥5.35.21॥  
 
-EN (ours): Sudhanvan said: Water and the honey offering were given me on the way; Prahlada, just give us a true answer to our question.
+EN (ours): Sudhanvan said: Your answer to my question is itself the water and honey offering given to me; so, Prahlada, give me, who ask you, a true answer.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n71, its 35.27, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n34, read once on 2026-12-31: differs in words, reading पथिष्वेवार्पितं for प्रश्नवाचार्पितं, प्रह्राद for प्रह्लाद; the base is kept. The base goes on with a third half verse, which is not stored.
@@ -219,7 +219,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 पुत्र एको मम ब्रह्मंस्त्वं च साक्षादिहास्थितः ।  
 तयोर्विवदतोः प्रश्नं कथमस्मद्विधो वदेत् ॥5.35.22॥  
 
-EN (ours): Prahlada said: Brahmin, on one side is my son, on the other you, and I am called as witness; how can someone like me answer a question the two of you dispute?
+EN (ours): Prahlada said: I have one son, brahmin, and you yourself stand here in person; how can someone like me answer a question the two of you dispute?
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n71, its 35.30, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n34, read once on 2026-12-31: agrees in words.
@@ -317,7 +317,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 तस्माद्राजेन्द्र भूम्यर्थे नानृतं वक्तुमर्हसि ।  
 मा गमः ससुतामात्यो नाशं पुत्रार्थमब्रुवन् ॥5.35.32॥  
 
-EN (ours): Vidura said: So, king of kings, you must not lie for the sake of land; do not go to ruin with your sons and ministers by following your sons.
+EN (ours): Vidura said: So, king of kings, you must not lie for the sake of land; do not go to ruin with your sons and ministers by keeping silent for your son's sake.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n72, its 35.50, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n34, read once on 2026-12-31: agrees in words.
@@ -359,7 +359,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 राजद्विष्टं स्त्रीपुंसयोर्विवादं  
 वर्ज्यान्याहुर्यश्च पन्थाः प्रदुष्टः ॥5.35.36॥  
 
-EN (ours): Drinking bouts, quarrels, feuds with associations, coming between husband and wife, splitting kin, what the ruler hates, disputes between a man and a woman, and every corrupt path: these, they say, are to be avoided.
+EN (ours): Drinking liquor, quarrels, feuds with associations, coming between husband and wife, splitting kin, what the ruler hates, disputes between a man and a woman, and every corrupt path: these, they say, are to be avoided.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n72, its 35.54, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n34, read once on 2026-12-31: agrees in words.
@@ -417,12 +417,12 @@ Check: base: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n34,
 स्रुवप्रग्रहणो व्रात्यः कीनाशश्चात्मवानपि ।  
 रक्षेत्युक्तश्च यो हिंस्यात्सर्वे ब्रह्महभिः समाः ॥5.35.41॥  
 
-EN (ours): the priest who takes up the ladle for anyone, the uninitiated, the rich miser, and the man who harms one who begs for protection: all are equal to killers of brahmins.
+EN (ours): the priest who takes up the ladle for anyone, the uninitiated, the plowman, and the man who, though able, harms one who begs for protection: all are equal to killers of brahmins.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n72, its 35.59, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n34, read once on 2026-12-31: agrees in words.
 
-**Do not use in groups:** caste; religion-specific.
+**Do not use in groups:** caste; religion-specific; insult to a group.
 
 ## 5.35.42
 तृणोल्कया ज्ञायते जातरूपं  
@@ -430,7 +430,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 शूरो भयेष्वर्थकृच्छ्रेषु धीरः  
 कृच्छ्रेष्वापत्सु सुहृदश्चारयश् च ॥5.35.42॥  
 
-EN (ours): Gold is known by a torch of straw, a good ox by the yoke, an honest man by his dealings, a brave man in danger, a steady man in money troubles, and friends and enemies in hardship and calamity.
+EN (ours): Gold is known by a torch of straw, a good man by his conduct, an honest man by his dealings, a brave man in danger, a steady man in money troubles, and friends and enemies in hardship and calamity.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n72, its 35.60, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n34, read once on 2026-12-31: agrees in words.
@@ -485,7 +485,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 चत्वार्येषामन्ववेतानि सद्भिश्  
 चत्वारि चैषामनुयान्ति सन्तः ॥5.35.47॥  
 
-EN (ours): These eight, king, are the signs of heaven in the world of men: four of them the good keep company with, and four the truly good follow.
+EN (ours): These eight, king, are the signs of heaven in the world of men: four of them are always found with the good, and four the good strive to follow.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n73, its 35.66, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n34, read once on 2026-12-31: agrees in words.
@@ -496,7 +496,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 दमः सत्यमार्जवमानृशंस्यं  
 चत्वार्येतान्यनुयान्ति सन्तः ॥5.35.48॥  
 
-EN (ours): Sacrifice, giving, study and austerity: these four the good keep company with; self-control, truth, straightness and kindness: these four the truly good follow.
+EN (ours): Sacrifice, giving, study and austerity: these four are always found with the good; self-control, truth, straightness and kindness: these four the good strive to follow.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n73, its 35.67, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n34, read once on 2026-12-31: agrees in words.
@@ -516,7 +516,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 सत्यं रूपं श्रुतं विद्या कौल्यं शीलं बलं धनम् ।  
 शौर्यं च चित्रभाष्यं च दशेमे स्वर्गयोनयः ॥5.35.50॥  
 
-EN (ours): Truth, beauty, learning, knowledge, good family, character, strength, wealth, valor and varied speech: these ten are what draw people together.
+EN (ours): Truth, beauty, learning, knowledge, good family, character, strength, wealth, valor and varied speech: these ten are sources of heaven.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n73, its 35.71, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n35, read once on 2026-12-31: agrees in words.
@@ -525,7 +525,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 पापं कुर्वन्पापकीर्तिः पापमेवाश्नुते फलम् ।  
 पुण्यं कुर्वन्पुण्यकीर्तिः पुण्यमत्यन्तमश्नुते ॥5.35.51॥  
 
-EN (ours): Doing evil, a person earns an evil name and reaps only evil fruit; doing good, he earns a good name and reaps only good fruit.
+EN (ours): Doing evil, a person earns an evil name and reaps only evil fruit; doing good, he earns a good name and gains good without end.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n73, its 35.72, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n35, read once on 2026-12-31: agrees in words.
@@ -552,7 +552,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 असूयको दन्दशूको निष्ठुरो वैरकृच्छठः ।  
 स कृच्छ्रं महदाप्नोति नचिरात्पापमाचरन् ॥5.35.54॥  
 
-EN (ours): The envious, stinging, harsh man who makes enemies soon meets great hardship as he goes on doing evil.
+EN (ours): The envious, stinging, harsh, deceitful man who makes enemies soon meets great hardship as he goes on doing evil.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n73, its 35.76, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n35, read once on 2026-12-31: agrees in words.
@@ -563,7 +563,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 अनसूयुः कृतप्रज्ञः शोभनान्याचरन्सदा ।  
 नकृच्छ्रं महदाप्नोति सर्वत्र च विरोचते ॥5.35.55॥  
 
-EN (ours): The man free of envy and settled in understanding, who always does what is fine, gains happiness without hardship and shines everywhere.
+EN (ours): The man free of envy and settled in understanding, who always does what is fine, gains great ease and shines everywhere.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n73, its 35.77, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n35, read once on 2026-12-31: agrees in words.
@@ -599,7 +599,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 जीर्णमन्नं प्रशंसन्ति भार्यां च गतयौवनाम् ।  
 शूरं विजितसङ्ग्रामं गतपारं तपस्विनम् ॥5.35.59॥  
 
-EN (ours): People praise food once it is digested, a wife once her youth is gone, a hero once the battle is over, and an ascetic once he has crossed over.
+EN (ours): People praise food once it is digested, a wife once her youth is gone, a hero once the battle is won, and an ascetic once he has crossed over.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n73, its 35.81, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n35, read once on 2026-12-31: agrees in words.
@@ -619,7 +619,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 गुरुरात्मवतां शास्ता शास्ता राजा दुरात्मनाम् ।  
 अन्तः प्रच्छन्नपापानां शास्ता वैवस्वतो यमः ॥5.35.61॥  
 
-EN (ours): The teacher governs the self-controlled, the king governs the wicked, and Yama, son of Vivasvat, governs those who sin in secret.
+EN (ours): The teacher governs the self-controlled, the king governs the wicked, and Yama, son of Vivasvat, governs those whose sins are hidden within.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n73, its 35.83, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n35, read once on 2026-12-31: differs in words, reading अथ for अन्तः; the base is kept.
@@ -639,7 +639,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 द्विजातिपूजाभिरतो दाता ज्ञातिषु चार्जवी ।  
 क्षत्रियः शीलभाग्राजंश्चिरं पालयते महीम् ॥5.35.63॥  
 
-EN (ours): A kshatriya who delights in honoring the twice-born, gives freely and is straight with his kin wins heaven, king, and rules the earth long.
+EN (ours): A kshatriya who delights in honoring the twice-born, gives freely, is straight with his kin and has good character rules the earth long, king.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n74, its 35.85, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n35, read once on 2026-12-31: agrees in words.

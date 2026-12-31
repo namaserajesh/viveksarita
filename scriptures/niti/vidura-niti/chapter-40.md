@@ -9,7 +9,7 @@
 क्षिप्रं यशस्तं समुपैति सन्तम्  
 अलं प्रसन्ना हि सुखाय सन्तः ॥5.40.1॥  
 
-EN (ours): Vidura said: The good man who, asked by good people, does their task readily and to the full of his strength soon wins fame, for good people, once pleased, can bring happiness.
+EN (ours): Vidura said: The good man who, honored by good people, does the task without attachment and to the full of his strength soon wins fame, for good people, once pleased, can bring happiness.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n86, its 40.1, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n42, read once on 2026-12-31: agrees in words.
@@ -20,7 +20,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 सुखं सुदुःखान्यवमुच्य शेते  
 जीर्णां त्वचं सर्प इवावमुच्य ॥5.40.2॥  
 
-EN (ours): One who gives up even a great gain that is tainted by wrong, before anyone reproaches him, sleeps in peace, rid of sorrows, like a snake that has shed its old skin.
+EN (ours): One who gives up even a great gain that is tainted by wrong, without being dragged away from it, sleeps in peace, rid of great sorrows, like a snake that has shed its old skin.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n86, its 40.2, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n42, read once on 2026-12-31: agrees in words.
@@ -29,7 +29,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 अनृते च समुत्कर्षो राजगामि च पैशुनम् ।  
 गुरोश्चालीकनिर्बन्धः समानि ब्रह्महत्यया ॥5.40.3॥  
 
-EN (ours): Lying to get ahead, slander that reaches the king, and persisting in a falsehood before one's teacher are equal to killing a brahmin.
+EN (ours): Getting ahead by lying, slander that reaches the king, and persisting in a falsehood before one's teacher are equal to killing a brahmin.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaves n86 and n87, its 40.3, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n42, read once on 2026-12-31: agrees in words.
@@ -84,7 +84,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 वृद्धो ज्ञातिरवसन्नः कुलीन  
 एतानि ते सन्तु गृहे सदैव ॥5.40.8॥  
 
-EN (ours): Goats, bronze, a chariot, a honey extract, a bird, a brahmin learned in the Veda, an aged kinsman and a friend fallen on hard times: may these always be in your house [reading uncertain].
+EN (ours): Goats, bronze, silver, honey, something that draws out poison, a bird, a brahmin learned in the Veda, an aged kinsman and a well-born man fallen on hard times: may these always be in your house.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n87, its 40.9, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n42, read once on 2026-12-31: agrees in words. Both prints explain आकर्षः in their notes as a thing that draws out poison and the like; मध्वाकर्षः is taken as honey and such a drawing agent.
@@ -95,7 +95,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 अजोक्षा चन्दनं वीणा आदर्शो मधुसर्पिषी ।  
 विषमौदुम्बरं शङ्खः स्वर्णनाभोऽथ रोचना ॥5.40.9॥  
 
-EN (ours): A goat, a bull, sandalwood, a vina, a mirror, honey and ghee, poison, copper, a conch, gold, musk and gorochana [reading uncertain]:
+EN (ours): A goat, a bull, sandalwood, a vina, a mirror, honey and ghee, poison, copper, a conch, a gold-naveled shalagrama stone and gorochana:
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n87, its 40.10, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n42, read once on 2026-12-31: agrees in words. The notes of both prints explain स्वर्णनाभः as a shalagrama stone and औदुम्बरं as copper; they also give विषम् as a metal.
@@ -130,7 +130,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 त्यक्त्वानित्यं प्रतितिष्ठस्व नित्ये  
 सन्तुष्य सन्तोषपरा हि सन्तः ॥5.40.12॥  
 
-EN (ours): Dharma is eternal, while pleasure and pain are not; the soul is eternal, though its body is not; leave the passing and stand firm in the eternal; be content, for contentment is the highest gain.
+EN (ours): Dharma is eternal, while pleasure and pain are not; the soul is eternal, though its body is not; leave the passing and stand firm in the eternal; be content, for good people are devoted to contentment.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n87, its 40.13, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n42, read once on 2026-12-31: differs in words, reading हेतुः for धातुः, त्वं तोषपरो हि लाभः for सन्तोषपरा हि सन्तः; the base is kept.
@@ -205,7 +205,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 तस्यां स्नातः पूयते पुण्यकर्मा  
 पुण्यो ह्यात्मा नित्यमलोभ एव ॥5.40.19॥  
 
-EN (ours): The self is a river, Bharata, with merit for its holy ford, truth for its water, steadiness for its banks and restraint for its waves; bathing in it the doer of good is purified, for the self is always holy, while water is only water.
+EN (ours): The self is a river, Bharata, with merit for its holy ford, truth for its source, steadiness for its banks and compassion for its waves; bathing in it the doer of good is purified, for the self is holy and always free of greed.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n87, its 40.21, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n43, read once on 2026-12-31: differs in words, reading धृतिकुला for धृतिकूला; the base is kept.
@@ -258,7 +258,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 गोब्राह्मणार्थं शस्त्रपूतान्तरात्मा  
 हतः सङ्ग्रामे क्षत्रियः स्वर्गमेति ॥5.40.24॥  
 
-EN (ours): Having studied the Vedas, spread the sacred fires, sacrificed, protected his people and purified himself by arms for the sake of cows and brahmins, the kshatriya killed in battle goes to heaven.
+EN (ours): Having studied the Vedas, strewn sacred grass around the fires, sacrificed, protected his people and purified himself by arms for the sake of cows and brahmins, the kshatriya killed in battle goes to heaven.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n88, its 40.26, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n43, read once on 2026-12-31: agrees in words.
@@ -327,7 +327,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 न दिष्टमभ्यतिक्रान्तुं शक्यं भूतेन केन चित् ।  
 दिष्टमेव ध्रुवं मन्ये पौरुषं तु निरर्थकम् ॥5.40.30॥  
 
-EN (ours): No mortal can get past what fate has decreed; I think fate alone does everything, and human effort is futile.
+EN (ours): No being can get past what fate has decreed; I think fate alone is certain, and human effort is futile.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n88, its 40.32, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n43, read once on 2026-12-31: agrees in words.

@@ -58,7 +58,7 @@ One failure is hard. A run of them is harder, because each new try starts from a
 
 [[Vidura 5.39.44]]
 
-The Vidura Niti treats keeping heart as the root that the other goods it names grow from: fortune, happiness and an end to sorrow. Because the line makes keeping heart the root, losing heart is the loss to guard against most. A result can often be made up later. The will to try again is the thing to tend this week; it grows back with small steps.
+The Vidura Niti treats keeping heart as the root that the other goods it names grow from: fortune, gain and good. Because the line makes keeping heart the root, losing heart is the loss to guard against most. A result can often be made up later. The will to try again is the thing to tend this week; it grows back with small steps.
 
 [[Aitareya Brahmana 7.15, verse 5]]
 

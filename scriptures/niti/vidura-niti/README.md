@@ -65,15 +65,15 @@ off by up to 26 in chapter 33; the Sanskrit lets a reader find the verse either 
 | Elders and committee members staying silent in a meeting (state it as a standard, never at named members) | **5.35.49** | न सा सभा यत्र न सन्ति वृद्धा / न ते वृद्धा ये न वदन्ति धर्मम् | That is no assembly where there are no elders; they are no elders who do not speak out for what is right |
 | Why we share full documents, not selected extracts (say it of our own approach, never of a person's post) | **5.35.49** | नासौ धर्मो यत्र न सत्यमस्ति / न तत्सत्यं यच्छलेनानुविद्धम् | That is no dharma where there is no truth, and that is no truth which is shot through with deceit |
 | Harsh words in a thread | **5.34.75** | रोहते सायकैर्विद्धं वनं परशुना हतम् / वाचा दुरुक्तं बीभत्सं न संरोहति वाक्क्षतम् | A forest pierced by arrows or cut down by the axe grows back; an ugly word badly spoken leaves a wound that does not heal |
-| Someone abuses you: do not abuse back | **5.36.5** | आक्रुश्यमानो नाक्रोशेन्मन्युरेव तितिक्षतः / आक्रोष्टारं निर्दहति सुकृतं चास्य विन्दति | When abused, do not abuse back: anger that is borne burns up the one who abused, and the one who bore it gains his merit |
+| Someone abuses you: do not abuse back | **5.36.5** | आक्रुश्यमानो नाक्रोशेन्मन्युरेव तितिक्षतः / आक्रोष्टारं निर्दहति सुकृतं चास्य विन्दति | When abused, do not abuse back: the very anger of one who bears it burns up the abuser, and the one who bore it gains the abuser's merit |
 | Whether to post at all | **5.36.12** | अव्याहृतं व्याहृताच्छ्रेय आहुः / सत्यं वदेद्व्याहृतं तद्द्वितीयम् | Silence, they say, is better than speech; speaking the truth is the second best |
 | Thanking the one who raised an unwelcome issue | **5.37.14** | अप्रियस्य तु पथ्यस्य वक्ता श्रोता च दुर्लभः | Rare are the speaker and the listener of what is unpleasant yet good for one |
 | Judge the proposal, not the proposer; a good idea dismissed because of who suggested it | **5.39.4** | प्रिये शुभानि कार्याणि द्वेष्ये पापानि चैव ह | In the one we like we see good deeds, and in the one we dislike, bad ones |
 | Borrowing a good practice from anywhere (another group, a vendor, a city rule) | **5.34.30** | सर्वतः सारमादद्यादश्मभ्य इव काञ्चनम् | Take what is of value from everywhere, as gold is taken from stones. Caution: the unquoted first line names a raving madman and a babbling child as such sources, so never use it about someone's idea (for that, use 5.39.4) |
-| Budget before spending (the annual plan) | **5.37.22** | कृत्यानि पूर्वं परिसङ्ख्याय सर्वाण्य् / आयव्यये चानुरूपां च वृत्तिम् | First reckon up all the work to be done, the income and expenses, and the way of living (or pay) that fits |
+| Budget before spending (the annual plan) | **5.37.22** | कृत्यानि पूर्वं परिसङ्ख्याय सर्वाण्य् / आयव्यये चानुरूपां च वृत्तिम् | First reckon up all the work to be done and the pay that fits the income and expenses |
 | Collecting dues or penalties without hurting members | **5.34.17** | यथा मधु समादत्ते रक्षन्पुष्पाणि षट्पदः / तद्वदर्थान्मनुष्येभ्य आदद्यादविहिंसया | As the bee gathers honey while sparing the flowers, so take money from people without harming them |
 | Pre-monsoon work (waterproofing, drains) | **5.35.57** | अष्ट मासेन तत्कुर्याद्येन वर्षाः सुखं वसेत् | Do in the eight dry months what lets you live happily through the rains |
-| A quarrel over a trifle | **5.33.90** | न मित्रार्थे रोचयते विवादं | (The sensible man) does not relish a quarrel over a trifle |
+| A quarrel over a trifle | **5.33.91** | नात्याह किं चित्क्षमते विवादं | (One who) says nothing excessive and lets a dispute pass (wins praise everywhere) |
 | Members pulling together | **5.36.58** | धूमायन्ते व्यपेतानि ज्वलन्ति सहितानि च | Apart they smoke, together they blaze (said of burning brands) |
 | Standing together against an outside threat | **5.36.61** | अथ ये सहिता वृक्षाः सङ्घशः सुप्रतिष्ठिताः / ते हि शीघ्रतमान्वातान्सहन्तेऽन्योन्यसंश्रयात् | Trees that stand together in a cluster, well rooted, withstand the fiercest winds by leaning on one another |
 | One rule for all: would you accept it yourself? | **5.39.57** | न तत्परस्य सन्दध्यात्प्रतिकूलं यदात्मनः | Do not do to another what is disagreeable to yourself |
@@ -85,7 +85,7 @@ off by up to 26 in chapter 33; the Sanskrit lets a reader find the verse either 
 | Raising it at the right time and place | **5.39.2** | अप्राप्तकालं वचनं बृहस्पतिरपि ब्रुवन् / लभते बुद्ध्यवज्ञानमवमानं च भारत | Even Brihaspati, speaking out of season, earns contempt for his judgment and disrespect |
 | Fighting outsiders while our own upkeep slips | **5.34.28** | य एव यत्नः क्रियते परराष्ट्रविमर्दने / स एव यत्नः कर्तव्यः स्वराष्ट्र परिपालने | The effort spent on crushing another's kingdom should be spent on protecting one's own |
 | Firmness with a soft touch | **5.36.69** | न तद्बलं यन्मृदुना विरुध्यते | That is no strength which opposes gentleness |
-| Volunteers losing heart | **5.39.44** | अनिर्वेदः श्रियो मूलं लाभस्य च शुभस्य च | Not losing heart is the root of fortune, of happiness and of the end of sorrow |
+| Volunteers losing heart | **5.39.44** | अनिर्वेदः श्रियो मूलं लाभस्य च शुभस्य च | Not losing heart is the root of fortune, of gain and of good |
 | Character over status | **5.34.45** | सर्वं शीलवता जितम् | The man of good character wins everything |
 
 ## Index B: personal conduct (for one's own decisions; not for quoting at a person)
@@ -107,7 +107,7 @@ Vidura's famous lists are here. Each points to the start of its passage in the c
 | **What makes a family great**, 5.36.22 to 24, 28 to 29 | **5.36.28** | कुलसङ्ख्यां न गच्छन्ति यानि हीनानि वृत्ततः | Families lacking in conduct do not count as families |
 | **What destroys a family**, 5.36.25 to 5.36.27 (the rest of the list is caste and ritual) | **5.36.27** | कुलान्यकुलतां यान्ति न्यासापहरणेन च | Families sink into no families through stealing what was left in their trust |
 | **The eight qualities that make a person shine** | **5.35.45** | प्रज्ञा च कौल्यं च दमः श्रुतं च / पराक्रमश्चाबहु भाषिता च / दानं यथाशक्ति कृतज्ञता च | Understanding, good family, self-control, learning, valor, speaking little, giving as far as one can, and gratitude |
-| **The six swords that shorten life** | **5.37.9** | अतिमानोऽतिवादश्च तथात्यागो नराधिप / क्रोधश्चात्मविधित्सा च मित्रद्रोहश्च तानि षट् | Excessive talk, excessive pride, failure to give, anger, excessive craving to acquire and betrayal of friends |
+| **The six swords that shorten life** | **5.37.9** | अतिमानोऽतिवादश्च तथात्यागो नराधिप / क्रोधश्चात्मविधित्सा च मित्रद्रोहश्च तानि षट् | Excessive pride, excessive talk, failure to give, anger, the wish to provide only for oneself and betrayal of friends |
 | **How to treat an enemy** | **5.33.87** | न विग्रहं रोचयते बलस्थैः / काले च यो विक्रमते स धीरः | One who does not seek war with the strong and shows his valor at the right time is steadfast. The verse opens: despise no enemy, however weak |
 | **Returning deceit** (read with the note below) | **5.37.7** | मायाचारो मायया वर्तितव्यः / साध्वाचारः साधुना प्रत्युपेयः | A deceiver should be met with deceit, and an honest man answered with honesty |
 | **Who is a friend** | **5.36.35** | यस्मिन्मित्रे पितरीवाश्वसीत / तद्वै मित्रं सङ्गतानीतराणि | He in whom one can trust as in a father is a friend; the rest are mere acquaintances |
@@ -115,10 +115,10 @@ Vidura's famous lists are here. Each points to the start of its passage in the c
 | **How far to trust** | **5.38.9** | न विश्वसेदविश्वस्ते विश्वस्ते नातिविश्वसेत् | Do not trust the untrustworthy, and do not trust the trustworthy too far |
 | **Stepping out of a pointless quarrel** | **5.38.28** | निरर्थं कलहं प्राज्ञो वर्जयेन्मूढ सेवितम् | The wise man avoids a pointless quarrel, the kind fools pursue. Private only: in a thread it calls the other side fools |
 | **Envy** | **5.34.40** | य ईर्षुः परवित्तेषु रूपे वीर्ये कुलान्वये / सुखसौभाग्यसत्कारे तस्य व्याधिरनन्तकः | One who envies others' wealth, beauty, valor, lineage, happiness, good fortune and honor has a disease without end |
-| **Walking away from a tainted gain** | **5.40.2** | महान्तमप्यर्थमधर्मयुक्तं / यः सन्त्यजत्यनपाकृष्ट एव | One who gives up even a great gain tainted by wrong, before anyone reproaches him (sleeps in peace) |
+| **Walking away from a tainted gain** | **5.40.2** | महान्तमप्यर्थमधर्मयुक्तं / यः सन्त्यजत्यनपाकृष्ट एव | One who gives up even a great gain tainted by wrong, without being dragged away from it (sleeps in peace) |
 | **A property or boundary dispute** | **5.35.27** | सर्वं भूम्यनृते हन्ति मा स्म भूम्यनृतं वदेः | A lie about land destroys everything; never lie about land. In a thread it implies someone lied |
-| **Master yourself before managing others** | **5.34.55** | आत्मानमेव प्रथमं द्वेष्यरूपेण यो जयेत् | One who first conquers himself, as if he were the territory to be won |
-| **Staff and their pay** | **5.37.21** | न भृत्यानां वृत्ति संरोधनेन / राज्यं धनं सञ्जिघृक्षेदपूर्वम् | Do not cut your servants' pay to win over outsiders you never had |
+| **Master yourself before managing others** | **5.34.55** | आत्मानमेव प्रथमं द्वेष्यरूपेण यो जयेत् | One who first conquers himself, as if he were an enemy |
+| **Staff and their pay** | **5.37.21** | न भृत्यानां वृत्ति संरोधनेन / राज्यं धनं सञ्जिघृक्षेदपूर्वम् | Do not try to gather a kingdom and wealth you never had by cutting off your servants' pay |
 
 **Note on 5.37.7.** This is Vidura's tit for tat, and he means both halves: honesty for the honest and deceit for
 the deceiver. What follows is our reading, not the verse's words:
@@ -132,18 +132,19 @@ Never quote 5.37.7 in a group: it reads as a threat.
 
 ## Do not use in groups
 
-Every such verse carries a "Do not use in groups" line with the reason in its chapter file (130 verses). The main
+Every such verse carries a "Do not use in groups" line with the reason in its chapter file (131 verses). The main
 groups:
 
 | Verses | Why |
 |---|---|
 | 5.37.7 (deceit for deceit), 5.38.8 (the wise man's long arms strike back), 5.38.26 (do not release a beaten enemy), 5.37.52, 5.37.55, 5.33.54+1 (drown the miser and the proud poor man), 5.39.67, 5.40.24 | Retaliation, killing or drowning: they read as threats |
 | 5.33.51, 5.33.57, 5.33.68, 5.33.72, 5.33.74, 5.34.36, 5.34.38, 5.34.72, 5.35.59, 5.35.62, 5.36.56, 5.37.3, 5.37.5, 5.37.17, 5.37.28, 5.37.29, 5.37.53, 5.38.10, 5.38.29, 5.38.39, 5.38.40, 5.38.42, 5.39.51, 5.39.59, 5.39.63, 5.39.64, 5.39.66, 5.39.69, 5.40.6, and the star passages 5.33.72+1 to +3 | Contempt for or control of women; women counted among goods |
-| 5.33.49, 5.33.75 to 5.33.77, 5.33.98, 5.34.32, 5.34.70, 5.35.6 to 5.35.7, 5.35.20, 5.35.28, 5.35.40 to 5.35.41, 5.35.63, 5.35.65, 5.36.26 to 5.36.27, 5.36.31, 5.36.34, 5.36.59, 5.36.64, 5.37.11 to 5.37.12, 5.37.32, 5.37.58, 5.38.3 to 5.38.5, 5.38.12 to 5.38.14, 5.38.27, 5.39.56, 5.40.3, 5.40.7, 5.40.10, 5.40.23 to 5.40.27 | Caste: brahmin privilege, ranking by birth, sin measured against killing a brahmin, the duties of the four varnas, manual labor ranked lowest |
+| 5.33.49, 5.33.75 to 5.33.77, 5.33.98, 5.34.32, 5.34.70, 5.35.6 to 5.35.7, 5.35.20, 5.35.28, 5.35.40 to 5.35.41, 5.35.63, 5.35.65, 5.36.26 to 5.36.27, 5.36.31, 5.36.34, 5.36.59, 5.36.64, 5.37.11 to 5.37.12, 5.37.58, 5.38.3 to 5.38.5, 5.38.12 to 5.38.14, 5.38.27, 5.38.39, 5.39.56, 5.40.3, 5.40.7, 5.40.10, 5.40.23 to 5.40.27 | Caste: brahmin privilege, ranking by birth, sin measured against killing a brahmin, the duties of the four varnas, manual labor ranked lowest |
 | 5.33.97, 5.35.35, 5.35.38, 5.36.23, 5.36.25, 5.36.51, 5.38.7, 5.39.52, 5.40.8 to 5.40.10 and the others flagged "religion-specific" | Ritual and Vedic practice; they start a new fight in a mixed group |
 | 5.35.37, 5.35.39, 5.38.4 | Name trades (physicians, merchants, actors, soldiers) as unfit witnesses or guests |
-| 5.39.62 | Calls a childless couple pitiable |
-| 5.34.78 (the gods first take away his judgment) | Aimed at a person it reads as a curse |
+| 5.36.65 (the poor and the sick), 5.37.32 (forest dwellers) | Contempt for a group |
+| 5.39.62 | Calls a union without children pitiable |
+| 5.34.78 (the gods take away his judgment) | Aimed at a person it reads as a curse |
 | 5.36.8, 5.36.18, 5.36.19, 5.36.39, 5.36.40, 5.38.32, 5.38.36, 5.39.9 to 5.39.14, 5.39.35, 5.39.36 and the other verses on the wicked, the base and the ingrate | Fine as private counsel; aimed at a named person they become a personal attack |
 | 5.33.15+4, 5.35.66, 5.37.19 | Name Duryodhana, Shakuni, Karna and Duhshasana, or call people crows and jackals |
 | 5.37.16 (give up a family for the village) | In a dispute it reads as "sacrifice that family", and its last line puts oneself above the whole earth |
@@ -176,7 +177,7 @@ The three sections below, down to the print check of 2026-11-22, describe the te
   5.40.9. After the print check of 2026-11-22 (below) five still did: 5.33.15+5, 5.33.35, 5.39.32, 5.40.8 and 5.40.9.
   On 2026-11-29 Monier-Williams settled the meaning of 5.39.32 (अवृत्ति "want of livelihood", अलक्षण "an inauspicious
   sign", the latter cited from Manu 4.156, which ends आचारो हन्त्यलक्षणम्), so it became `witness-checked`; four remain.
-- 130 verses carry a "Do not use in groups" line.
+- 130 verses carried a "Do not use in groups" line.
 - Every line in Index A and Index B was checked by script against the stored verse (each quoted piece must occur
   in the verse exactly), and every Index A verse is a critical-edition verse with no do-not-use flag.
 

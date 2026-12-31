@@ -25,7 +25,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 एवमुक्तस्तु विदुरः प्राप्य राजनिवेशनम् ।  
 अब्रवीद्धृतराष्ट्राय द्वाःस्थं मां प्रतिवेदय ॥5.33.3॥  
 
-EN (ours): So told, Vidura came to the king's palace and said, "Doorkeeper, announce me to Dhritarashtra."
+EN (ours): So told, Vidura came to the king's palace and said to the doorkeeper, "Announce me to Dhritarashtra."
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n60, its 33.3, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n28, read once on 2026-12-31: agrees in words.
@@ -45,7 +45,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 प्रवेशय महाप्रज्ञं विदुरं दीर्घदर्शिनम् ।  
 अहं हि विदुरस्यास्य नाकल्पो जातु दर्शने ॥5.33.5॥  
 
-EN (ours): Dhritarashtra said: "Let wise, far-sighted Vidura in; I am never unready to see him."
+EN (ours): Dhritarashtra said: "Let wise, far-sighted Vidura in; I am never unable to see him."
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n60, its 33.5, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n28, read once on 2026-12-31: agrees in words.
@@ -55,7 +55,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 प्रविशान्तःपुरं क्षत्तर्महाराजस्य धीमतः ।  
 न हि ते दर्शनेऽकल्पो जातु राजाऽब्रवीद्धि माम् ॥5.33.6॥  
 
-EN (ours): The doorkeeper said: "Enter the inner palace of the wise great king, steward; the king tells me you are never unwelcome."
+EN (ours): The doorkeeper said: "Enter the inner palace of the wise great king, steward, for the king told me he is never unable to see you."
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n60, its 33.6, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n28, read once on 2026-12-31: agrees in words.
@@ -113,7 +113,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 सर्वेन्द्रियाण्यप्रकृतिं गतानि  
 किं वक्ष्यतीत्येव मेऽद्य प्रचिन्ता ॥5.33.12॥  
 
-EN (ours): "Since Sanjaya returned from the Pandavas my mind has had no peace; all my senses are unsettled, and my one worry now is what he will say."
+EN (ours): "Since Sanjaya returned from the Pandavas my mind has had no peace; all my senses are unsettled, and my one great worry now is what he will say."
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n61, its 33.12, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n28, read once on 2026-12-31: agrees in words.
@@ -266,7 +266,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 यथाशक्ति चिकीर्षन्ति यथाशक्ति च कुर्वते ।  
 न किञ्चिदवमन्यन्ते नराः पण्डितबुद्धयः ॥5.33.21॥  
 
-EN (ours): The wise aim to act as far as their strength allows, do act as far as it allows, and despise nothing.
+EN (ours): People of wise understanding aim to act as far as their strength allows, do act as far as it allows, and despise nothing.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaves n61 and n62, its 33.28, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n28, read once on 2026-12-31: agrees in words.
@@ -385,7 +385,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 अकामान्कामयति यः कामयानान्परित्यजेत् ।  
 बलवन्तं च यो द्वेष्टि तमाहुर्मूढचेतसम् ॥5.33.32॥  
 
-EN (ours): One who desires those who do not want him, hates those who do, and hates a man stronger than himself, is called a fool.
+EN (ours): One who desires those who do not want him, abandons those who do, and hates a man stronger than himself, is called a fool.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n62, its 33.40, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n29, read once on 2026-12-31: agrees in words.
@@ -423,7 +423,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 अनाहूतः प्रविशति अपृष्टो बहु भाषते ।  
 अविश्वस्ते विश्वसिति मूढचेता नराधमः ॥5.33.35॥  
 
-EN (ours): One who enters uninvited, talks a lot without being asked, and lets his guard down among people who stay alert, is a foolish, low man [reading uncertain].
+EN (ours): One who enters uninvited, talks a lot without being asked, and trusts a person who is not to be trusted, is a foolish, low man.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n62, its 33.44, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n29, read once on 2026-12-31: agrees in words. The wording earlier printed here, and marked uncertain, was another recension's.
@@ -451,7 +451,7 @@ Check: base: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n29,
 अशिष्यं शास्ति यो राजन्यश्च शिष्यं न शास्ति च ।  
 कदर्यं भजते यश्च तमाहुर्मूढचेतसम् ॥5.33.38॥  
 
-EN (ours): One who lectures someone who is not his pupil, waits on emptiness, and courts a miser, is called a fool, king.
+EN (ours): One who teaches someone who is not his pupil, does not teach the one who is, and courts a miser, is called a fool, king.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n62, its 33.47, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n29, read once on 2026-12-31: differs in words, reading शून्यमुपासते for शिष्यं न शास्ति च; the base is kept.
@@ -506,7 +506,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 एकं विषरसो हन्ति शस्त्रेणैकश्च वध्यते ।  
 सराष्ट्रं सप्रजं हन्ति राजानं मन्त्रविप्लवः ॥5.33.44॥  
 
-EN (ours): Poison kills one person and a weapon kills one, but a leaked counsel destroys the king with his kingdom and his people.
+EN (ours): Poison kills one person and a weapon kills one, but counsel gone wrong destroys the king with his kingdom and his people.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaves n62 and n63, its 33.52, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n29, read once on 2026-12-31: agrees in words.
@@ -569,7 +569,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 एको धर्मः परं श्रेयः क्षमैका शान्तिरुत्तमा ।  
 विद्यैका परमा तृप्तिरहिंसैका सुखावहा ॥5.33.48॥  
 
-EN (ours): Dharma alone is the highest good, forgiveness alone the best peace, knowledge alone the highest vision, and non-violence alone brings happiness.
+EN (ours): Dharma alone is the highest good, forgiveness alone the best peace, knowledge alone the highest contentment, and non-violence alone brings happiness.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n63, its 33.59, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n29, read once on 2026-12-31: agrees in words.
@@ -589,7 +589,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 द्वे कर्मणी नरः कुर्वन्नस्मिँल्लोके विरोचते ।  
 अब्रुवन्परुषं किञ्चिदसतोऽनर्चयंस्तथा ॥5.33.50॥  
 
-EN (ours): A man who does two things shines in this world: he never speaks harshly, and he asks nothing of the wicked.
+EN (ours): A man who does two things shines in this world: he never speaks harshly, and he does not honor the wicked.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n63, its 33.61, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n29, read once on 2026-12-31: agrees in words.
@@ -598,7 +598,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 द्वाविमौ पुरुषव्याघ्र परप्रत्ययकारिणौ ।  
 स्त्रियः कामितकामिन्यो मूर्खाः पूजितपूजकाः ॥5.33.51॥  
 
-EN (ours): These two, tiger among men, follow other people's judgment: women who desire whom others desire, and people who honor whoever is honored.
+EN (ours): These two, tiger among men, follow other people's judgment: women who desire whom others desire, and fools who honor whoever is honored.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n63, its 33.62, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n29, read once on 2026-12-31: differs in words, reading लोकः for मूर्खाः, पूजितपूजकः for पूजितपूजकाः; the base is kept.
@@ -810,7 +810,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 पञ्चेन्द्रियस्य मर्त्यस्य छिद्रं चेदेकमिन्द्रियम् ।  
 ततोऽस्य स्रवति प्रज्ञा दृतेः पात्रादिवोदकम् ॥5.33.65॥  
 
-EN (ours): If one of a mortal's five senses springs a leak, his understanding drains out through it like water through the foot of a leather bag.
+EN (ours): If one of a mortal's five senses springs a leak, his understanding drains out through it like water from a leather vessel.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n64, its 33.84, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n30, read once on 2026-12-31: agrees in words.
@@ -954,7 +954,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 सप्त दोषाः सदा राज्ञा हातव्या व्यसनोदयाः ।  
 प्रायशो यैर्विनश्यन्ति कृतमूला अपीश्वराः ॥5.33.73॥  
 
-EN (ours): A king must always give up the seven vices that bring calamity, by which even firmly rooted rulers are mostly destroyed:
+EN (ours): A king must always give up the seven vices that bring calamity, by which even firmly rooted rulers are usually destroyed:
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n64, its 33.98, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n30, read once on 2026-12-31: agrees in words.
@@ -996,7 +996,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 नैनान्स्मरति कृत्येषु याचितश्चाभ्यसूयति ।  
 एतान्दोषान्नरः प्राज्ञो बुद्ध्या बुद्ध्वा विसर्जयेत् ॥5.33.77॥  
 
-EN (ours): forgets them at ceremonies and resents it when they ask; a wise man should recognize these faults with his reason and avoid them.
+EN (ours): forgets them at ceremonies and resents it when they ask; a wise man should recognize these faults with his reason and give them up.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n64, its 33.102, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n30, read once on 2026-12-31: differs in words, reading बुध्येत् for बुद्ध्या; the base is kept.
@@ -1007,7 +1007,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 अष्टाविमानि हर्षस्य नव नीतानि भारत ।  
 वर्तमानानि दृश्यन्ते तान्येव स्वसुखान्यपि ॥5.33.78॥  
 
-EN (ours): These eight, Bharata, are the fresh butter of joy; they are found here in the present, and they are the greatest pleasures:
+EN (ours): These eight, Bharata, are the fresh butter of joy; they are found here in the present, and they are also one's own pleasures:
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n64, its 33.103, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n30, read once on 2026-12-31: agrees in words.
@@ -1027,7 +1027,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leave
 समये च प्रियालापः स्वयूथ्येषु समुन्नतिः ।  
 अभिप्रेतस्य लाभश्च पूजा च जनसंसदि ॥5.33.80॥  
 
-EN (ours): pleasant talk at the right time, standing among one's own people, getting what one wanted, and honor in public.
+EN (ours): pleasant talk at the right time, rising high among one's own people, getting what one wanted, and honor in public.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n65, its 33.105, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n30, read once on 2026-12-31: agrees in words.
@@ -1067,7 +1067,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 त्वरमाणश्च लुब्धश्च भीतः कामी च ते दश ।  
 तस्मादेतेषु भावेषु न प्रसज्जेत पण्डितः ॥5.33.83॥  
 
-EN (ours): the hasty, the coward, the greedy and the lustful: these are the ten, so a wise person should not get caught up in these states.
+EN (ours): the hasty, the greedy, the frightened and the lustful: these are the ten, so a wise person should not get caught up in these states.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n65, its 33.109, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n30, read once on 2026-12-31: differs in words, reading सर्वेषु for भावेषु; the base is kept.
@@ -1120,7 +1120,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 दुःखं च काले सहते महात्मा  
 धुरन्धरस्तस्य जिताः सपत्नाः ॥5.33.88॥  
 
-EN (ours): One who never despairs when misfortune comes, keeps working without slackening, and bears pain in its season with self-control: that bearer of burdens has already beaten his rivals.
+EN (ours): One who never despairs when misfortune comes, keeps working without slackening, and with a great soul bears pain in its season: that bearer of burdens has already beaten his rivals.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n65, its 33.114, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n30, read once on 2026-12-31: agrees in words.
@@ -1142,7 +1142,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 न मित्रार्थे रोचयते विवादं  
 नापूजितः कुप्यति चाप्यमूढः ॥5.33.90॥  
 
-EN (ours): One who does not chase wealth, duty and pleasure in a frenzy, says only what is true when asked, does not relish a quarrel over a trifle, and does not grow angry when not honored, is no fool.
+EN (ours): One who does not chase wealth, duty and pleasure in a frenzy, says only what is true when asked, does not relish a quarrel for a friend's sake, and does not grow angry when not honored, is no fool.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n65, its 33.116, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n30, read once on 2026-12-31: agrees in words.
@@ -1175,7 +1175,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 न दुर्गतोऽस्मीति करोत्यकार्यं  
 तमार्यशीलं परमाहुरार्याः ॥5.33.93॥  
 
-EN (ours): One who does not rekindle a feud that has died down, neither climbs into pride nor sinks low, and does not turn bitter thinking "I am in trouble": the noble call such conduct the highest.
+EN (ours): One who does not rekindle a feud that has died down, does not climb into pride, comes to peace, and does nothing wrong on the thought "I am in trouble": the noble call him the highest in noble conduct.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n65, its 33.119, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: differs in words, reading नास्तमेति for शान्तिमेति; the base is kept.
@@ -1186,7 +1186,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 दत्त्वा न पश्चात्कुरुतेऽनुतापं  
 स कथ्यते सत्पुरुषार्यशीलः ॥5.33.94॥  
 
-EN (ours): One who does not exult in his own happiness, does not rejoice in another's misery, does not regret a gift once given, and does not boast, is a good man of noble conduct.
+EN (ours): One who does not exult in his own happiness, does not rejoice in another's misery, and does not regret a gift once given is called a good man of noble conduct.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n65, its 33.120, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: differs in words, reading न तापं for अनुतापं, सत्पुषार्यशीलः for सत्पुरुषार्यशीलः; the base is kept.
@@ -1197,7 +1197,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 स यत्र तत्राभिगतः सदैव  
 महाजनस्याधिपत्यं करोति ॥5.33.95॥  
 
-EN (ours): One who seeks to know the practices of regions, conventions and the customs of castes (jāti), and knows high and low, gains standing wherever he goes and leads the great mass of people.
+EN (ours): One who seeks to master the practices of regions, conventions and the customs of castes (jāti) is a knower of high and low, and wherever he goes he always holds lordship over the great mass of people.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n65, its 33.121, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: agrees in words.
@@ -1219,7 +1219,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 एतानि यः कुरुते नैत्यकानि  
 तस्योत्थानं देवता राधयन्ति ॥5.33.97॥  
 
-EN (ours): The gods favor the efforts of one who daily practices self-control, purity, worship of the deity, auspicious rites, atonement and the many customary observances.
+EN (ours): The gods favor the efforts of one who daily practices self-control, purity, rites for the gods, auspicious rites, atonements and the many customary observances.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n66, its 33.123, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: differs in words, reading दानं for दमं, मोहं for शौचं, दैवतं for दैविकं; the base is kept.
@@ -1256,7 +1256,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 मन्त्रे गुप्ते सम्यगनुष्ठिते च  
 नाल्पोऽप्यस्य च्यवते कश्चिदर्थः ॥5.33.100॥  
 
-EN (ours): One whose plans and doings others know nothing of, whose counsel is kept secret and carried out well, never fails in even his smallest aim.
+EN (ours): One whose intended deeds and hostile acts others know nothing of, whose counsel is kept secret and carried out well, never fails in even his smallest aim.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n66, its 33.126, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: agrees in words.
@@ -1267,7 +1267,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 अतीव स ज्ञायते ज्ञातिमध्ये  
 महामणिर्जात्य इव प्रसन्नः ॥5.33.101॥  
 
-EN (ours): One devoted to the peace of all beings, truthful, gentle, generous and pure in heart, is highly regarded among his kin, like a flawless great gem of fine origin.
+EN (ours): One devoted to the peace of all beings, truthful, gentle, respectful to others and pure in heart, is very well known among his kin, like a flawless great gem of fine origin.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n66, its 33.127, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: agrees in words.
@@ -1278,7 +1278,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 अनन्ततेजाः सुमनाः समाहितः  
 स तेजसा सूर्य इवावभासते ॥5.33.102॥  
 
-EN (ours): The man who feels deep shame before himself becomes the teacher of all the world; boundless in energy, good-hearted and composed, he shines by his own radiance like the sun.
+EN (ours): The man who feels deep shame before himself becomes the teacher of all the world; boundless in energy, good-hearted and composed, he shines with radiance like the sun.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n66, its 33.128, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: agrees in words.
@@ -1300,7 +1300,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 न देवानां नापि च मानुषाणां  
 भविष्यसि त्वं गर्हणीयो नरेन्द्र ॥5.33.104॥  
 
-EN (ours): Give them their rightful share of the kingdom, my dear, and live happily and joyfully with your sons; then neither gods nor men will reproach you, lord of men.
+EN (ours): Give them the kingdom that is rightfully theirs, my dear, and live happily and joyfully with your sons; then neither gods nor men will reproach you, lord of men.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n66, its 33.130, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: differs in words, reading तर्कणीयो for गर्हणीयो; the base is kept.

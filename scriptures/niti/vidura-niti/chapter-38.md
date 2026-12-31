@@ -68,7 +68,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 निन्दाप्रशंसोपरतः प्रियाप्रिये  
 त्यजन्नुदासीनवदेष भिक्षुकः ॥5.38.6॥  
 
-EN (ours): Free of anger, seeing a clod and gold alike, past grief, done with alliance and war, beyond blame and praise, moving among the pleasant and unpleasant as if indifferent: such is the true mendicant.
+EN (ours): Free of anger, seeing a clod, a stone and gold alike, past grief, done with alliance and war, beyond blame and praise, giving up the pleasant and the unpleasant like one who is indifferent: such is the true mendicant.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaves n81 and n82, its 38.6, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: differs in words, reading समलोष्टाश्मकाञ्चनः for समलोष्ठाश्मकाञ्चनः (K alone has ष्ठ, a variant spelling of the same word; the stored ष्ट is kept); the base is kept.
@@ -79,7 +79,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leave
 वने वसन्नतिथिष्वप्रमत्तो  
 धुरन्धरः पुण्यकृदेष तापसः ॥5.38.7॥  
 
-EN (ours): Living on wild rice, roots, ingudi nuts and greens, self-restrained, needing no prompting in the fire rites, dwelling in the forest and attentive to guests: such is the foremost ascetic, a doer of merit.
+EN (ours): Living on wild rice, roots, ingudi nuts and greens, self-restrained, ready at the call of the fire rites, dwelling in the forest and attentive to guests: such is the foremost ascetic, a doer of merit.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.7, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
@@ -131,7 +131,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 गोषु चात्मसमं दद्यात्स्वयमेव कृषिं व्रजेत् ।  
 भृत्यैर्वाणिज्यचारं च पुत्रैः सेवेत च द्विजान् ॥5.38.12॥  
 
-EN (ours): Give the inner apartments to your father's care and the kitchen to your mother's; put someone like yourself over the cattle and go to the farm yourself; carry on trade through servants, and serve brahmins through your sons.
+EN (ours): Give the inner apartments to your father's care and the kitchen to your mother's; put someone like yourself over the cattle and go to the farm yourself; carry on trade through servants, and serve the twice-born through your sons.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.12, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
@@ -182,7 +182,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 गिरिपृष्ठमुपारुह्य प्रासादं वा रहोगतः ।  
 अरण्ये निःशलाके वा तत्र मन्त्रोऽभिधीयते ॥5.38.17॥  
 
-EN (ours): Climb a hilltop or a palace terrace, go apart, or stand in an open place in the forest: there counsel should be taken.
+EN (ours): Climb a hilltop or a palace terrace in private, or go to a secluded spot in the forest: there counsel is spoken.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.17, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
@@ -210,7 +210,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 अप्रशस्तानि कार्याणि यो मोहादनुतिष्ठति ।  
 स तेषां विपरिभ्रंशाद्भ्रश्यते जीवितादपि ॥5.38.20॥  
 
-EN (ours): One who out of delusion undertakes blameworthy deeds loses even his life when those deeds collapse.
+EN (ours): One who out of delusion undertakes blameworthy deeds loses even his life through their collapse.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.21, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
@@ -219,7 +219,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 कर्मणां तु प्रशस्तानामनुष्ठानं सुखावहम् ।  
 तेषामेवाननुष्ठानं पश्चात्तापकरं मतम् ॥5.38.21॥  
 
-EN (ours): Doing praiseworthy deeds brings happiness; failing to do them brings great regret later.
+EN (ours): Doing praiseworthy deeds brings happiness; failing to do them is held to bring regret later.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.22, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
@@ -237,7 +237,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 अमोघक्रोधहर्षस्य स्वयं कृत्वान्ववेक्षिणः ।  
 आत्मप्रत्ययकोशस्य वसुदैव वसुन्धरा ॥5.38.23॥  
 
-EN (ours): This rich earth belongs to one whose anger and joy are never without effect, who oversees the work himself, and who keeps the treasury in his own charge.
+EN (ours): The earth is indeed a giver of wealth to one whose anger and joy are never without effect, who acts himself and then inspects the work, and who keeps the treasury in his own charge.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.25, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
@@ -264,7 +264,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 न शत्रुर्वशमापन्नो मोक्तव्यो वध्यतां गतः ।  
 अहताद्धि भयं तस्माज्जायते नचिरादिव ॥5.38.26॥  
 
-EN (ours): An enemy who has fallen into your hands and deserves death should not be released; danger soon arises from one left alive.
+EN (ours): An enemy who has come under your power and deserves death should not be released; danger soon arises from one left alive.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.28 and 38.29, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words. Both prints have a further half verse between the two lines, which is not stored.
@@ -315,7 +315,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 विद्याशीलवयोवृद्धान्बुद्धिवृद्धांश्च भारत ।  
 धनाभिजातवृद्धांश्च नित्यं मूढोऽवमन्यते ॥5.38.31॥  
 
-EN (ours): The fool always despises those senior in learning, character and age, in understanding, and in wealth and lineage.
+EN (ours): The fool always despises those senior in learning, character and age, in understanding, and in wealth and noble birth.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.34, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
@@ -362,7 +362,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 असंविभागी दुष्टात्मा कृतघ्नो निरपत्रपः ।  
 तादृङ्नराधिपो लोके वर्जनीयो नराधिप ॥5.38.36॥  
 
-EN (ours): One who does not share, is wicked, ungrateful and shameless: such a lowest of men should be avoided in the world, king.
+EN (ours): One who does not share, is wicked, ungrateful and shameless: such a ruler should be avoided in the world, king.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n83, its 38.39, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
@@ -393,18 +393,18 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 येऽर्थाः स्त्रीषु समायुक्ताः प्रमत्तपतितेषु च ।  
 ये चानार्ये समासक्ताः सर्वे ते संशयं गताः ॥5.38.39॥  
 
-EN (ours): Affairs that depend on women, on upstarts or on the ignoble are all in doubt.
+EN (ours): Affairs that depend on women, on the careless and the fallen, or on the ignoble are all in doubt.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n83, its 38.42, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
-**Do not use in groups:** misogyny.
+**Do not use in groups:** caste, misogyny.
 
 ## 5.38.40
 यत्र स्त्री यत्र कितवो बालो यत्रानुशासिता ।  
 मज्जन्ति तेऽवशा राजन्नद्यामश्मप्लवा इव ॥5.38.40॥  
 
-EN (ours): Where a woman, a gambler or a child gives the orders, those lands sink helplessly like rafts of stone in a river.
+EN (ours): Where a woman, a gambler or a child gives the orders, those people sink helplessly, king, like rafts of stone in a river.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n83, its 38.43, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.

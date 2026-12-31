@@ -18,7 +18,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 यन्मन्यसे पथ्यमदीनसत्त्व  
 श्रेयः करं ब्रूहि तद्वै कुरूणाम् ॥5.34.2॥  
 
-EN (ours): Instruct me properly and wisely, Vidura, on all that Ajatashatru intends; tell me what you think wholesome and good for the Kurus, you of undaunted spirit.
+EN (ours): So instruct me properly and with wisdom, Vidura, and tell me all that you think wholesome for Ajatashatru and beneficial for the Kurus, you of undaunted spirit.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n66, its 34.2, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: differs in words, reading त्वं मां for तस्मात्; the base is kept.
@@ -29,7 +29,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 कवे तन्मे ब्रूहि तत्त्वं यथावन्  
 मनीषितं सर्वमजातशत्रोः ॥5.34.3॥  
 
-EN (ours): Fearing evil and seeing only evil, I ask you with a troubled mind; tell me exactly, wise one, all that Ajatashatru has in mind.
+EN (ours): Fearing evil and seeing only evil, I ask you with a troubled mind: tell me the truth exactly as it is, wise one, all that Ajatashatru has in mind.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n66, its 34.3, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: differs in words, reading सर्वं for तत्त्वं; the base is kept.
@@ -49,7 +49,7 @@ Check: base: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31,
 तस्माद्वक्ष्यामि ते राजन्हितं यत्स्यात्कुरून्प्रति ।  
 वचः श्रेयः करं धर्म्यं ब्रुवतस्तन्निबोध मे ॥5.34.5॥  
 
-EN (ours): So I shall tell you, king, wishing the Kurus well, words that are beneficial and right; listen as I speak.
+EN (ours): So I shall tell you, king, what would be good for the Kurus: listen as I speak words that are beneficial and right.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n66, its 34.5, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: agrees in words.
@@ -67,7 +67,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 तथैव योगविहितं यत्तु कर्म न सिध्यति ।  
 उपाययुक्तं मेधावी न तत्र ग्लपयेन्मनः ॥5.34.7॥  
 
-EN (ours): Likewise, king, a wise person should not lose heart over a deed that fails though it was well planned and done by right means.
+EN (ours): Likewise, a wise person should not lose heart over a deed that fails though it was well planned and done by right means.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n67, its 34.7, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: agrees in words.
@@ -85,7 +85,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 अनुबन्धं च सम्प्रेक्ष्य विपाकं चैव कर्मणाम् ।  
 उत्थानमात्मनश्चैव धीरः कुर्वीत वा न वा ॥5.34.9॥  
 
-EN (ours): Weighing the consequences and outcomes of a deed and his own capacity for effort, the steady man acts or holds back.
+EN (ours): Weighing the consequence and outcome of deeds and his own capacity for effort, the steady man acts or holds back.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n67, its 34.9, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: agrees in words.
@@ -121,7 +121,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 भक्ष्योत्तम प्रतिच्छन्नं मत्स्यो बडिशमायसम् ।  
 अन्नाभिलाषी ग्रसते नानुबन्धमवेक्षते ॥5.34.13॥  
 
-EN (ours): The fish, drawn by the look of tempting bait, swallows the iron hook hidden in it and does not see what follows.
+EN (ours): The fish, craving food, swallows the iron hook hidden in the finest bait and does not see what follows.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n67, its 34.13, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: differs in words, reading लोभाभिपाती for अन्नाभिलाषी; the base is kept.
@@ -184,7 +184,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 अनारभ्या भवन्त्यर्थाः के चिन्नित्यं तथाऽगताः ।  
 कृतः पुरुषकारो हि भवेद्येषु निरर्थकः ॥5.34.20॥  
 
-EN (ours): Some ventures should never be begun, for they always turn out the same way, and any effort spent on them is wasted.
+EN (ours): Some aims should never be taken up and remain forever unattained, for any effort spent on them would be wasted.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n67, its 34.20, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: agrees in words. Misprint corrected: the base prints पुरुषकारोऽहि; पुरुषकारो हि is the 1901 print's.
@@ -193,7 +193,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 कांश्चिदर्थान्नरः प्राज्ञो लघु मूलान्महाफलान् ।  
 क्षिप्रमारभते कर्तुं न दीर्घयति तादृशान् ॥5.34.21॥  
 
-EN (ours): A wise man quickly starts on tasks of small cost and great fruit, and puts no obstacle in their way.
+EN (ours): A wise man quickly starts on tasks of small cost and great fruit, and does not drag them out.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n67, its 34.23, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: differs in words, reading विघ्नयति for दीर्घयति; the base is kept.
@@ -229,7 +229,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 पितृपैतामहं राज्यं प्राप्यापि स्वेन कर्मणा ।  
 वायुरभ्रमिवासाद्य भ्रंशयत्यनये स्थितः ॥5.34.25॥  
 
-EN (ours): A man who won his ancestral kingdom by his own energy, yet follows bad policy, brings it down as the wind scatters a cloud.
+EN (ours): Even after gaining his ancestral kingdom by his own deeds, a man who follows bad policy brings it down as the wind scatters a cloud.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n67, its 34.28, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: differs in words, reading प्राप्तवान् for प्राप्यापि; the base is kept.
@@ -283,7 +283,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 सुव्याहृतानि महतां सुकृतानि ततस्ततः ।  
 सञ्चिन्वन्धीर आसीत शिला हारी शिलं यथा ॥5.34.31॥  
 
-EN (ours): Gathering the good words and good deeds of the wise from here and there, the steady man should sit like a gleaner gathering grain.
+EN (ours): The steady man should keep gathering the good words and good deeds of the great from here and there, like a gleaner gathering grain.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n67, its 34.34, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n32, read once on 2026-12-31: differs in words, reading सूक्तानि for महतां; the base is kept.
@@ -303,7 +303,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 भूयांसं लभते क्लेशं या गौर्भवति दुर्दुहा ।  
 अथ या सुदुघा राजन्नैव तां वितुदन्त्यपि ॥5.34.33॥  
 
-EN (ours): The cow that is hard to milk suffers more, king; the one that milks easily they do not even tie up.
+EN (ours): The cow that is hard to milk suffers more, king; the one that milks easily they do not even goad.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n68, its 34.36, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n32, read once on 2026-12-31: differs in words, reading सुदुहा for सुदुघा; the base is kept.
@@ -312,7 +312,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 यदतप्तं प्रणमति न तत्सन्तापमर्हति ।  
 यच्च स्वयं नतं दारु न तत्संनामयेद्बुधः ॥5.34.34॥  
 
-EN (ours): What bends without heating they do not heat, and wood that bends by itself they do not bend.
+EN (ours): What bends without heating does not deserve to be heated, and a wise person should not bend wood that is already bent by itself.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n68, its 34.37, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n32, read once on 2026-12-31: differs in words, reading सन्तापयन्त्यपि for सन्तापमर्हति, सन्तापयन्त्यपि for संनामयेद्बुधः; the base is kept.
@@ -332,7 +332,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 पर्जन्यनाथाः पशवो राजानो मन्त्रिबान्धवाः ।  
 पतयो बान्धवाः स्त्रीणां ब्राह्मणा वेद बान्धवाः ॥5.34.36॥  
 
-EN (ours): Animals have the rain cloud as protector, kings have their allies, women their husbands, and brahmins the Vedas as their kin.
+EN (ours): Animals have the rain cloud as protector, kings have their ministers, women their husbands, and brahmins the Vedas as their kin.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n68, its 34.39, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n32, read once on 2026-12-31: agrees in words.
@@ -352,7 +352,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 मानेन रक्ष्यते धान्यमश्वान्रक्षेदनुक्रमात् ।  
 अभीक्ष्णदर्शनाद्गावः स्त्रियो रक्ष्याः कुचेलतः ॥5.34.38॥  
 
-EN (ours): Grain is protected by measuring, horses by regular exercise, cows by frequent watching, and women by plain clothes.
+EN (ours): Grain is protected by measuring, horses should be protected by regular exercise, cows by frequent watching, and women by poor clothes.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n68, its 34.41, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n32, read once on 2026-12-31: differs in words, reading रक्षयति for रक्षेत्, अनुक्रमः for अनुक्रमात्, दर्शनं गाश्च for दर्शनाद्गावः; the base is kept.
@@ -399,7 +399,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 असन्तोऽभ्यर्थिताः सद्भिः क्वचित्कार्ये कदा चन ।  
 मन्यन्ते सन्तमात्मानमसन्तमपि विश्रुतम् ॥5.34.43॥  
 
-EN (ours): Bad men, once asked by good men for some service, think themselves good, though they are known to be bad.
+EN (ours): Bad men, once asked by good men for help in some matter, think themselves good, though they are known to be bad.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n68, its 34.46, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n32, read once on 2026-12-31: differs in words, reading तावन्नतस्यसुकृतंकिंचित्कार्यंकदाचन for (no such half verse in K) (B has this extra half verse between the two halves); the base is kept. The 1901 print has a further half verse between the two lines, which the base does not have.
@@ -437,7 +437,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 आढ्यानां मांसपरमं मध्यानां गोरसोत्तरम् ।  
 तैलोत्तरं दरिद्राणां भोजनं भरतर्षभ ॥5.34.47॥  
 
-EN (ours): The rich man's meal is mostly meat, the middling man's is mostly milk products, and the poor man's is mostly salt, best of Bharatas.
+EN (ours): The rich man's meal is mostly meat, the middling man's is mostly milk products, and the poor man's is mostly oil, best of Bharatas.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n68, its 34.50, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n32, read once on 2026-12-31: agrees in words.
@@ -455,7 +455,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 प्रायेण श्रीमतां लोके भोक्तुं शक्तिर्न विद्यते ।  
 जीर्यन्त्यपि हि काष्ठानि दरिद्राणां महीपते ॥5.34.49॥  
 
-EN (ours): In this world the rich mostly lack the power to eat, king of kings, while the poor can digest even wood.
+EN (ours): In this world the rich mostly lack the power to eat, lord of the earth, while the poor digest even sticks of wood.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n68, its 34.52, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n32, read once on 2026-12-31: agrees in words.
@@ -492,7 +492,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 यो जितः पञ्चवर्गेण सहजेनात्मकर्षिणा ।  
 आपदस्तस्य वर्धन्ते शुक्लपक्ष इवोडुराट् ॥5.34.53॥  
 
-EN (ours): One who is beaten by the five senses, born with him and wearing him down, sees his troubles grow like the moon in the bright fortnight.
+EN (ours): One who is beaten by the five senses, born with him and dragging him along, sees his troubles grow like the moon in the bright fortnight.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n68, its 34.56, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n32, read once on 2026-12-31: agrees in words.
@@ -510,7 +510,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 आत्मानमेव प्रथमं द्वेष्यरूपेण यो जयेत् ।  
 ततोऽमात्यानमित्रांश्च न मोघं विजिगीषते ॥5.34.55॥  
 
-EN (ours): One who first conquers himself, as if he were the territory to be won, and then seeks to master ministers and enemies, does not try in vain.
+EN (ours): One who first conquers himself, as if he were an enemy, and then seeks to master ministers and enemies, does not try in vain.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n68, its 34.58, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n32, read once on 2026-12-31: agrees in words.
@@ -530,7 +530,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 तैरप्रमत्तः कुशली सदश्वैर्  
 दान्तैः सुखं याति रथीव धीरः ॥5.34.57॥  
 
-EN (ours): The body is a person's chariot, king, the self the driver and the senses the horses; with those good horses well trained, the skilled, careful, steady man drives on in comfort like a charioteer.
+EN (ours): The body is a person's chariot, king, the self the driver and the senses the horses; with those good horses well trained, the careful, steady man, safe and well, drives on in comfort like a charioteer.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n68, its 34.60, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n32, read once on 2026-12-31: agrees in words.
@@ -539,7 +539,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 एतान्यनिगृहीतानि व्यापादयितुमप्यलम् ।  
 अविधेया इवादान्ताः सरथं सारथिं हयम् ॥5.34.58॥  
 
-EN (ours): Left unchecked, the senses can even kill, as untrained, unruly horses kill a bad driver on the road.
+EN (ours): Left unchecked, the senses can even kill, as untrained, unruly horses kill the driver along with the chariot and the horse.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n68, its 34.61, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n32, read once on 2026-12-31: differs in words, reading हयाः पथि कुसारथिम् for सरथं सारथिं हयम्; the base is kept.
@@ -548,7 +548,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 अनर्थमर्थतः पश्यन्नर्थं चैवाप्यनर्थतः ।  
 इन्द्रियैरजितैर्बालः सुदुःखं मन्यते सुखम् ॥5.34.59॥  
 
-EN (ours): Seeing gain in harm and harm in gain, the fool carried off by his senses takes great sorrow for happiness.
+EN (ours): Seeing gain in harm and harm in gain, the fool whose senses are unconquered takes great sorrow for happiness.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n68, its 34.62, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n32, read once on 2026-12-31: agrees in words.
@@ -602,7 +602,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 यः पञ्चाभ्यन्तराञ्शत्रूनविजित्य मनोमयान् ।  
 जिगीषति रिपूनन्यान्रिपवोऽभिभवन्ति तम् ॥5.34.65॥  
 
-EN (ours): One who sets out to conquer other enemies without first conquering the five inner enemies that destroy judgment is overcome by those enemies.
+EN (ours): One who sets out to conquer other enemies without first conquering the five inner enemies, which are made of mind, is overcome by those other enemies.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n69, its 34.69, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n33, read once on 2026-12-31: agrees in words.
@@ -611,7 +611,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 दृश्यन्ते हि महात्मानो बध्यमानाः स्वकर्मभिः ।  
 इन्द्रियाणामनीशत्वाद्राजानो राज्यविभ्रमैः ॥5.34.66॥  
 
-EN (ours): Wicked kings are seen destroyed by their own deeds, through lack of mastery over their senses and the confusions of power.
+EN (ours): Great-souled kings are seen bound by their own deeds, through lack of mastery over their senses and the confusions of power.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n69, its 34.70, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n33, read once on 2026-12-31: agrees in words.
@@ -693,7 +693,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 अभ्यावहति कल्याणं विविधं वाक्सुभाषिता ।  
 सैव दुर्भाषिता राजन्ननर्थायोपपद्यते ॥5.34.74॥  
 
-EN (ours): Speech well spoken in its many forms brings good; the same speech badly spoken, king, leads to harm.
+EN (ours): Speech well spoken brings good of many kinds; the same speech badly spoken, king, leads to harm.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n69, its 34.78, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n33, read once on 2026-12-31: agrees in words.
@@ -711,7 +711,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 कर्णिनालीकनाराचान्निर्हरन्ति शरीरतः ।  
 वाक्शल्यस्तु न निर्हर्तुं शक्यो हृदि शयो हि सः ॥5.34.76॥  
 
-EN (ours): Barbed and reed and iron arrows can be drawn out of the body, but the dart of speech cannot be drawn out, for it lodges in the heart.
+EN (ours): People draw barbed, reed and iron arrows out of the body, but the dart of speech cannot be drawn out, for it lodges in the heart.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n69, its 34.80, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n33, read once on 2026-12-31: agrees in words. Misprint corrected: the base prints वाक्छशल्यस्तु; वाक्शल्यस्तु is the 1901 print's.
@@ -731,7 +731,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 यस्मै देवाः प्रयच्छन्ति पुरुषाय पराभवम् ।  
 बुद्धिं तस्यापकर्षन्ति सोऽवाचीनानि पश्यति ॥5.34.78॥  
 
-EN (ours): When the gods intend a man's downfall, they first take away his judgment, and he sees things wrongly.
+EN (ours): When the gods intend a man's downfall, they take away his judgment, and he looks to what is low.
 
 Status: witness-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n69, its 34.82, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n33, read once on 2026-12-31: differs in words, reading षुरुषाय for पुरुषाय (evident misprint in B); the base is kept.
@@ -751,7 +751,7 @@ Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf 
 सेयं बुद्धिः परीता ते पुत्राणां भरतर्षभ ।  
 पाण्डवानां विरोधेन न चैनानवबुध्यसे ॥5.34.80॥  
 
-EN (ours): That is how your sons' judgment has been seized, Bharata, through their hostility to the Pandavas, and you do not see it.
+EN (ours): That is how your sons' judgment has been seized, best of Bharatas, through their hostility to the Pandavas, and you do not see them as they are.
 
 Status: print-checked  
 Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n69, its 34.84, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n33, read once on 2026-12-31: agrees in words.
