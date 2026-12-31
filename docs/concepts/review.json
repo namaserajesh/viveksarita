@@ -298,6 +298,1110 @@
     "tags_sha256": "41fcea0c51d46d16fd6508512f91c58286874bc87b12916b6a2980eab634abe5",
     "threshold": 0.9
    }
+  },
+  "vidura-print": {
+   "base_rows": 3209,
+   "base_tags_sha256": "ba6f08d8dcedeae9795e77e0c5fad3a4b29628bc5b1015ba4a3e9372e7bc3d45",
+   "new_rows": 49,
+   "prior_audit": {
+    "append_checks": {
+     "appended_to_audited_file": true,
+     "existing_rows_unchanged": true,
+     "prior_audit_passed": true
+    },
+    "carried_forward": [
+     "audit",
+     "audit-astrology",
+     "audit-moksha",
+     "audit-supplement-2"
+    ],
+    "passed": true,
+    "repairs": [
+     {
+      "concept": "dama",
+      "from_sha256": "ecf12e802c28d4b15e5f0e54414c02133520d4b49685c017d6975982d7896690",
+      "line": 17,
+      "new_evidence": "दाम्यत",
+      "old_evidence": "दम्यत",
+      "reason": "Brihadaranyaka 5.2.3 re-based on the 1916 print (f8e2e46), which reads दाम्यत; the tag's verdict stands, only its evidence word follows the stored text (Rajesh Namase, 2026-11-21: yes to the repair pass)",
+      "to_sha256": "3e98371f6503006cef3df7619e471a982b65a994e5236304f0d8e26766154b66",
+      "verse": "v:Brihadaranyaka Upanishad 5.2.3"
+     },
+     {
+      "concept": "anitya",
+      "evidence": "कदाचिच्चलते लक्ष्मीः",
+      "from_sha256": "3e98371f6503006cef3df7619e471a982b65a994e5236304f0d8e26766154b66",
+      "kind": "withdraw",
+      "line": 32,
+      "reason": "Chanakya print check 2026-11-22 (PR #61) changed the verse to the 1905 Khemraj print; the audited evidence left it",
+      "row": "v:Chanakya 1.7\tanitya\tकदाचिच्चलते लक्ष्मीः\taccepted\tFortune is fickle.\tFortune is fickle.\n",
+      "to_sha256": "1d07128a17572cfc40c06e13b84297621ddcf0ecd2f6d69c9fa3c99cb9ed4bd0",
+      "verse": "v:Chanakya 1.7"
+     },
+     {
+      "concept": "artha",
+      "evidence": "अर्थो हि लोके मनुषस्य बन्धुः",
+      "from_sha256": "1d07128a17572cfc40c06e13b84297621ddcf0ecd2f6d69c9fa3c99cb9ed4bd0",
+      "kind": "withdraw",
+      "line": 154,
+      "reason": "Chanakya print check 2026-11-22 (PR #61) changed the verse to the 1905 Khemraj print; the audited evidence left it",
+      "row": "v:Chanakya 15.5\tartha\tअर्थो हि लोके मनुषस्य बन्धुः\taccepted\tWealth is a man's real kin.\tWealth alone is a man's kin.\n",
+      "to_sha256": "2be1c56679aa4f9200efb23dec804de2398a397909eddfe11a9d9bea2cb1e4de",
+      "verse": "v:Chanakya 15.5"
+     },
+     {
+      "concept": "mitra",
+      "evidence": "दारिद्र्यभावाद्विमुखं च मित्रं",
+      "from_sha256": "2be1c56679aa4f9200efb23dec804de2398a397909eddfe11a9d9bea2cb1e4de",
+      "kind": "withdraw",
+      "line": 202,
+      "reason": "Chanakya print check 2026-11-22 (PR #61) changed the verse to the 1905 Khemraj print; the audited evidence left it",
+      "row": "v:Chanakya 2.14\tmitra\tदारिद्र्यभावाद्विमुखं च मित्रं\taccepted\tA friend who turns away in poverty burns.\tFriend who turns away in poverty.\n",
+      "to_sha256": "bdc5ccfb541ed419bc28de7a851c2b7253a9359ae32f02cade7ca6260b7e7ec2",
+      "verse": "v:Chanakya 2.14"
+     },
+     {
+      "concept": "vak",
+      "evidence": "वाक्शल्यं मनसो जरा",
+      "from_sha256": "bdc5ccfb541ed419bc28de7a851c2b7253a9359ae32f02cade7ca6260b7e7ec2",
+      "kind": "withdraw",
+      "line": 243,
+      "reason": "Chanakya print check 2026-11-22 (PR #61) changed the verse to the 1905 Khemraj print; the audited evidence left it",
+      "row": "v:Chanakya 4.17\tvak\tवाक्शल्यं मनसो जरा\taccepted\tHarsh words wear down the mind.\tHarsh words age the mind.\n",
+      "to_sha256": "86f83ef713742ff2fbe4d31c9cfa94340703644605690c8f5ed41146eb367b9b",
+      "verse": "v:Chanakya 4.17"
+     },
+     {
+      "concept": "dana",
+      "evidence": "वृथा दानं समर्थस्य",
+      "from_sha256": "86f83ef713742ff2fbe4d31c9cfa94340703644605690c8f5ed41146eb367b9b",
+      "kind": "withdraw",
+      "line": 261,
+      "reason": "Chanakya print check 2026-11-22 (PR #61) changed the verse to the 1905 Khemraj print; the audited evidence left it",
+      "row": "v:Chanakya 5.16\tdana\tवृथा दानं समर्थस्य\taccepted\tA gift to the well-off is wasted.\tGift to the well-off is wasted.\n",
+      "to_sha256": "41fcea0c51d46d16fd6508512f91c58286874bc87b12916b6a2980eab634abe5",
+      "verse": "v:Chanakya 5.16"
+     },
+     {
+      "concept": "anitya",
+      "evidence": "प्रातर्दश दिशो यान्ति का तत्र परिदेवना",
+      "from_sha256": "b275e2351d9fefccf72cd5f300b3a57751df8720ce1b6bcc5759b727c453b554",
+      "kind": "withdraw",
+      "line": 38,
+      "reason": "Chanakya print check 2026-11-29 changed the verse to the Lahore 1888 reading; the audited evidence left it",
+      "row": "v:Chanakya 10.15\tanitya\tप्रातर्दश दिशो यान्ति का तत्र परिदेवना\taccepted\tPartings are natural; do not grieve.\tBirds disperse at dawn; why grieve.\n",
+      "to_sha256": "bbc7fffc53948b042b33561ddd51cec96d86361d0af4c86a00e2ab3ef878f375",
+      "verse": "v:Chanakya 10.15"
+     },
+     {
+      "concept": "moksha",
+      "evidence": "दुःखान्मोक्ष्ये",
+      "from_sha256": "bbc7fffc53948b042b33561ddd51cec96d86361d0af4c86a00e2ab3ef878f375",
+      "kind": "withdraw",
+      "line": 2640,
+      "reason": "Line 4 now follows Kosambi 1948 (verse 345): it asks release from the sorrow of serving a rich man, not liberation; the old evidence word left the verse",
+      "row": "v:Vairagya Shataka 93\tmoksha\tदुःखान्मोक्ष्ये\taccepted\tHe asks when he will be freed from sorrow.\tThe verse longs to be freed from sorrow, the aim of liberation.\n",
+      "to_sha256": "f9db18ac8951a63fa9922d813dd1d82bfe715c9d0d9912e2c58ef9c145df0405",
+      "verse": "v:Vairagya Shataka 93"
+     },
+     {
+      "concept": "bhakti",
+      "evidence": "अहं कृष्णचरणोत्सवः",
+      "from_sha256": "f9db18ac8951a63fa9922d813dd1d82bfe715c9d0d9912e2c58ef9c145df0405",
+      "kind": "withdraw",
+      "line": 70,
+      "reason": "verse corrected 2026-12-29 from the 1905 and Lahore 1888 prints (Rajesh Namase, 2026-12-29): the line says battle is Krishna's festival, not delight in his feet",
+      "row": "v:Chanakya 12.13\tbhakti\tअहं कृष्णचरणोत्सवः\taccepted\tDelight in Krishna's feet.\tI delight in Krishna's feet.\n",
+      "to_sha256": "0f211462adaf7264d635d24551adbcb934d262c8f044bea9457a1d6c4cddcd21",
+      "verse": "v:Chanakya 12.13"
+     },
+     {
+      "concept": "vak",
+      "from_sha256": "0f211462adaf7264d635d24551adbcb934d262c8f044bea9457a1d6c4cddcd21",
+      "line": 41,
+      "new_evidence": "शास्त्रपूतंवदेद्वाक्यं",
+      "old_evidence": "शास्त्रपूतं वदेद्वाक्यः",
+      "reason": "verse corrected 2026-12-29 from the 1905 and Lahore 1888 prints (Rajesh Namase, 2026-12-29)",
+      "to_sha256": "c22b7f052e640b3167f3c95b0eccabec99f8b05ac3e8bdd886c53a254e6577d1",
+      "verse": "v:Chanakya 10.2"
+     },
+     {
+      "concept": "murkha",
+      "from_sha256": "c22b7f052e640b3167f3c95b0eccabec99f8b05ac3e8bdd886c53a254e6577d1",
+      "line": 47,
+      "new_evidence": "मूर्खाणांबोधकोरिपुः",
+      "old_evidence": "मूर्खानां बोधको रिपुः",
+      "reason": "verse corrected 2026-12-29 from the 1905 print (Rajesh Namase, 2026-12-29)",
+      "to_sha256": "256d02c629e2f56375c48489c0e7417fb95ee07db9c54a5393f5c9a1b9f9e457",
+      "verse": "v:Chanakya 10.6"
+     },
+     {
+      "concept": "lobha",
+      "from_sha256": "256d02c629e2f56375c48489c0e7417fb95ee07db9c54a5393f5c9a1b9f9e457",
+      "line": 70,
+      "new_evidence": "परद्रव्याणिलोष्टवत्",
+      "old_evidence": "परद्रव्याणि लोष्ठवत्",
+      "reason": "verse corrected 2026-12-29 from the 1905 and Lahore 1888 prints (Rajesh Namase, 2026-12-29)",
+      "to_sha256": "9f574a06b35de485b39551e51404a3028b2f46517c5a4b3ed271a8e1b750fbd8",
+      "verse": "v:Chanakya 12.14"
+     },
+     {
+      "concept": "dama",
+      "from_sha256": "9f574a06b35de485b39551e51404a3028b2f46517c5a4b3ed271a8e1b750fbd8",
+      "line": 122,
+      "new_evidence": "गांचरन्तींनिवारय",
+      "old_evidence": "गां चरन्ती निवारय",
+      "reason": "verse corrected 2026-12-29 from the 1905 and Lahore 1888 prints (Rajesh Namase, 2026-12-29)",
+      "to_sha256": "66fbcd5158aed633c96306a51c85ab5622ed6c4ea4ff7884387b42be1baa6af9",
+      "verse": "v:Chanakya 14.14"
+     },
+     {
+      "concept": "dana",
+      "from_sha256": "66fbcd5158aed633c96306a51c85ab5622ed6c4ea4ff7884387b42be1baa6af9",
+      "line": 193,
+      "new_evidence": "नादत्तमुपतिष्ठते",
+      "old_evidence": "न दत्तमुपतिष्ठते",
+      "reason": "verse corrected 2026-12-29 from the 1905 and Lahore 1888 prints (Rajesh Namase, 2026-12-29)",
+      "to_sha256": "8080fd3dfbd002619782380d977ccc56f813ee21c257f940fd50b4186a97a23b",
+      "verse": "v:Chanakya 17.5"
+     },
+     {
+      "concept": "sadhu",
+      "evidence": "गुणैरुत्तमतां याति",
+      "from_sha256": "8080fd3dfbd002619782380d977ccc56f813ee21c257f940fd50b4186a97a23b",
+      "kind": "withdraw",
+      "line": 176,
+      "reason": "verse corrected 2026-12-29 from the 1905 and Lahore 1888 prints (Rajesh Namase, 2026-12-29): याति is now यान्ति, two signs, too large for a repair",
+      "row": "v:Chanakya 16.6\tsadhu\tगुणैरुत्तमतां याति\taccepted\tGreatness comes from virtue, not position.\tGreatness through virtues, not seat.\n",
+      "to_sha256": "91408c5ab8b8789cbd0a31a323861cbb021a5d7e2f44c9814b26decce543258a",
+      "verse": "v:Chanakya 16.6"
+     },
+     {
+      "concept": "satya",
+      "from_sha256": "91408c5ab8b8789cbd0a31a323861cbb021a5d7e2f44c9814b26decce543258a",
+      "line": 2644,
+      "new_evidence": "सत्योमृदुर्मानकृच्छुद्ध",
+      "old_evidence": "सत्यो मृदुर्दानकृच्छुद्ध",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "ad692d53466aa0202ba03b2a5a145700ed49af5f4209848427a02519d40160e0",
+      "verse": "v:Vidura 5.33.101"
+     },
+     {
+      "concept": "pandita",
+      "from_sha256": "ad692d53466aa0202ba03b2a5a145700ed49af5f4209848427a02519d40160e0",
+      "line": 2663,
+      "new_evidence": "पण्डित",
+      "old_evidence": "पण्डिता",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "1893ae8cc02b1ecbec7cae43ca18915b97acc343b2510839cfe10a0f221d271d",
+      "verse": "v:Vidura 5.33.21"
+     },
+     {
+      "concept": "krodha",
+      "from_sha256": "1893ae8cc02b1ecbec7cae43ca18915b97acc343b2510839cfe10a0f221d271d",
+      "line": 2696,
+      "new_evidence": "क्रुध्यत्यनीश",
+      "old_evidence": "क्रुध्यत्यनीशः",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "8884ac0f635f6f528411484eab15ffbfe87d137cdffe2301bbef86d16cd7d818",
+      "verse": "v:Vidura 5.33.36"
+     },
+     {
+      "concept": "kalaha",
+      "from_sha256": "8884ac0f635f6f528411484eab15ffbfe87d137cdffe2301bbef86d16cd7d818",
+      "line": 2781,
+      "new_evidence": "नमित्रार्थेरोचयतेविवादं",
+      "old_evidence": "न मात्रार्थे रोचयते विवादं",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "6f150b4e40293f9c2202d453f1f983338801ad180880f5b37ad0cb5142caa96c",
+      "verse": "v:Vidura 5.33.90"
+     },
+     {
+      "concept": "satya",
+      "from_sha256": "6f150b4e40293f9c2202d453f1f983338801ad180880f5b37ad0cb5142caa96c",
+      "line": 2891,
+      "new_evidence": "प्रह्लादोनानृतंवदेत्",
+      "old_evidence": "प्रह्रादो नानृतं वदेत्",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "1fb149a07dcc8eb7cd171eae8107b4a711a3b30f07525b9965e1c37af1940536",
+      "verse": "v:Vidura 5.35.16"
+     },
+     {
+      "concept": "satya",
+      "from_sha256": "1fb149a07dcc8eb7cd171eae8107b4a711a3b30f07525b9965e1c37af1940536",
+      "line": 2897,
+      "new_evidence": "मास्मभूम्यनृतंवदेः",
+      "old_evidence": "मा स्म भूम्यनृतं वदीः",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "0f5b273494ad1090941a4e3dc7e0c9e0b31957c0567e60a0f4d5b89d91dd99fd",
+      "verse": "v:Vidura 5.35.27"
+     },
+     {
+      "concept": "vishvasa",
+      "from_sha256": "0f5b273494ad1090941a4e3dc7e0c9e0b31957c0567e60a0f4d5b89d91dd99fd",
+      "line": 2907,
+      "new_evidence": "नैतान्साक्ष्येत्वधिकुर्वीत",
+      "old_evidence": "नैतान्साक्ष्येष्वधिकुर्वीत",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "f971ff3f39ff6275cabcde74450303acefe8106aba053e993c77bdd36438af6b",
+      "verse": "v:Vidura 5.35.37"
+     },
+     {
+      "concept": "matsara",
+      "from_sha256": "f971ff3f39ff6275cabcde74450303acefe8106aba053e993c77bdd36438af6b",
+      "line": 2935,
+      "new_evidence": "अनसूय",
+      "old_evidence": "अनसूयः",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "b25b0b79874c4334cf851728ac4a358f9f09f5edbf2163d6ec751c9d557aad04",
+      "verse": "v:Vidura 5.35.55"
+     },
+     {
+      "concept": "kala",
+      "from_sha256": "b25b0b79874c4334cf851728ac4a358f9f09f5edbf2163d6ec751c9d557aad04",
+      "line": 2939,
+      "new_evidence": "पूर्वेवयसितत्कुर्याद्येनवृद्धःसुखंवसेत्",
+      "old_evidence": "पूर्वे वयसि तत्कुर्याद्येन वृद्धसुखं वसेत्",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "8e6ab1bd691604068d3af8ec4b9dc40a7ba1a17f2752480610cd0d049e379c93",
+      "verse": "v:Vidura 5.35.58"
+     },
+     {
+      "concept": "krodha",
+      "from_sha256": "8e6ab1bd691604068d3af8ec4b9dc40a7ba1a17f2752480610cd0d049e379c93",
+      "line": 3011,
+      "new_evidence": "मन्युरेवतितिक्षतः",
+      "old_evidence": "मन्युरेव तितिक्षितः",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "7ff5b32414660edd4ee771192425667d48eb7a2e5756d5003acac6fdc4ca9969",
+      "verse": "v:Vidura 5.36.5"
+     },
+     {
+      "concept": "mada",
+      "from_sha256": "7ff5b32414660edd4ee771192425667d48eb7a2e5756d5003acac6fdc4ca9969",
+      "line": 3024,
+      "new_evidence": "नचाभिमानी",
+      "old_evidence": "न चातिमानी",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "f4b77cddb33e64ff451b777b5513fdaf6106d12ca19f5ff605405b8d915c2340",
+      "verse": "v:Vidura 5.36.6"
+     },
+     {
+      "concept": "ahimsa",
+      "from_sha256": "f4b77cddb33e64ff451b777b5513fdaf6106d12ca19f5ff605405b8d915c2340",
+      "line": 3031,
+      "new_evidence": "अवध्याब्राह्मणागाव",
+      "old_evidence": "अवध्या ब्राह्मणा गावः",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "afac3d507bc1adda07f47d9eae03a408902d5d309db987240fbeba27be5878ad",
+      "verse": "v:Vidura 5.36.64"
+     },
+     {
+      "concept": "ahimsa",
+      "from_sha256": "afac3d507bc1adda07f47d9eae03a408902d5d309db987240fbeba27be5878ad",
+      "line": 3042,
+      "new_evidence": "भोक्ताह्यविहिंसकश्",
+      "old_evidence": "भोक्ताप्यविहिंसकश्",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "6024c383b1ebf91cb51bef8bb13a464a37c7992a6ceccc7d84d62358225a6885",
+      "verse": "v:Vidura 5.37.13"
+     },
+     {
+      "concept": "dana",
+      "from_sha256": "6024c383b1ebf91cb51bef8bb13a464a37c7992a6ceccc7d84d62358225a6885",
+      "line": 3043,
+      "new_evidence": "वदान्य",
+      "old_evidence": "वदान्यो",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "e0fb2c8da2f3c8bad3ad7cecd484bf634ea33511fecc16d02dd9dbe94c5e0acc",
+      "verse": "v:Vidura 5.37.13"
+     },
+     {
+      "concept": "apad",
+      "from_sha256": "e0fb2c8da2f3c8bad3ad7cecd484bf634ea33511fecc16d02dd9dbe94c5e0acc",
+      "line": 3048,
+      "new_evidence": "आपदर्थ",
+      "old_evidence": "आपदर्थं",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "5a9dd409a436c1e98b71a8743f5e3a76d14a09749db5a71d46a5a01446cfca97",
+      "verse": "v:Vidura 5.37.17"
+     },
+     {
+      "concept": "artha",
+      "from_sha256": "5a9dd409a436c1e98b71a8743f5e3a76d14a09749db5a71d46a5a01446cfca97",
+      "line": 3049,
+      "new_evidence": "आपदर्थेधनंरक्षेद्",
+      "old_evidence": "आपदर्थं धनं रक्षेद्",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "32f4ad4e76248a0a367d6ac14732de49d9973ba225481d75873c23e12ab24bfd",
+      "verse": "v:Vidura 5.37.17"
+     },
+     {
+      "concept": "vishvasa",
+      "from_sha256": "32f4ad4e76248a0a367d6ac14732de49d9973ba225481d75873c23e12ab24bfd",
+      "line": 3058,
+      "new_evidence": "नविश्वासाज्जातुपरस्यगेह",
+      "old_evidence": "न विश्वासाज्जातु परस्य गेहं",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "09b7bb5defcb29c1d08680427a2fc53519e523a77ac554f1ca3f937b078ca213",
+      "verse": "v:Vidura 5.37.26"
+     },
+     {
+      "concept": "vishvasa",
+      "from_sha256": "09b7bb5defcb29c1d08680427a2fc53519e523a77ac554f1ca3f937b078ca213",
+      "line": 3059,
+      "new_evidence": "नाश्वसिमित्वयीति",
+      "old_evidence": "नाश्वसामि त्वयीति",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "a0411a219d79563f08373b7c769a405e1ba1f161fdccdf9e9e0c74e99a7eeb6e",
+      "verse": "v:Vidura 5.37.27"
+     },
+     {
+      "concept": "sanga",
+      "from_sha256": "a0411a219d79563f08373b7c769a405e1ba1f161fdccdf9e9e0c74e99a7eeb6e",
+      "line": 3062,
+      "new_evidence": "एतान्गृहेनप्रतिवासयेत",
+      "old_evidence": "एतान्गृहे न प्रतिवासयीत",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "f442ab9d73dca4eb49650059919b800dad66e9de9b27858826e020c45794b18b",
+      "verse": "v:Vidura 5.37.31"
+     },
+     {
+      "concept": "mantra",
+      "from_sha256": "f442ab9d73dca4eb49650059919b800dad66e9de9b27858826e020c45794b18b",
+      "line": 3097,
+      "new_evidence": "तत्रमन्त्रोभिधीयते",
+      "old_evidence": "तत्र मन्त्रो विधीयते",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "44ce4af0bafccfae46637233e109452c3b3ace7c597505b327d656ef705d57b9",
+      "verse": "v:Vidura 5.38.17"
+     },
+     {
+      "concept": "netritva",
+      "from_sha256": "44ce4af0bafccfae46637233e109452c3b3ace7c597505b327d656ef705d57b9",
+      "line": 3105,
+      "new_evidence": "स्वयंकृत्वान्ववेक्षिणः",
+      "old_evidence": "स्वयं कृत्यान्ववेक्षिणः",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "4003b4e45d16cf999513dcbe80f63701f72956526ca2e751983fafcea13018d1",
+      "verse": "v:Vidura 5.38.23"
+     },
+     {
+      "concept": "kalaha",
+      "from_sha256": "4003b4e45d16cf999513dcbe80f63701f72956526ca2e751983fafcea13018d1",
+      "line": 3157,
+      "new_evidence": "ज्ञातिभिर्विग्रहस्तातनकर्तव्य",
+      "old_evidence": "ज्ञातिभिर्विग्रहस्तात न कर्तव्यो",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "cdc64fb770a97625c875643b90d034361bac96bdb8be65843f1d0c5ac2311a2d",
+      "verse": "v:Vidura 5.39.21"
+     },
+     {
+      "concept": "mitra",
+      "from_sha256": "cdc64fb770a97625c875643b90d034361bac96bdb8be65843f1d0c5ac2311a2d",
+      "line": 3163,
+      "new_evidence": "तयोर्मैत्रीनजीर्यत",
+      "old_evidence": "तयोर्मैत्री न जीर्यते",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "1f5f80f40b42d910d049a2b6b577842ce60052ac8ab95633a5ee4cb03e12ac1b",
+      "verse": "v:Vidura 5.39.34"
+     },
+     {
+      "concept": "dharma",
+      "from_sha256": "1f5f80f40b42d910d049a2b6b577842ce60052ac8ab95633a5ee4cb03e12ac1b",
+      "line": 3195,
+      "new_evidence": "सङ्ग्रहेणैवधर्मः",
+      "old_evidence": "सङ्ग्रहेणैष धर्मः",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "d340b555044658e4403326e1e10a339c53dd62ddb759f948d896168d141769fd",
+      "verse": "v:Vidura 5.39.57"
+     },
+     {
+      "concept": "ahimsa",
+      "from_sha256": "d340b555044658e4403326e1e10a339c53dd62ddb759f948d896168d141769fd",
+      "line": 3212,
+      "new_evidence": "सुसूक्ष्ममपिभूतानामुपमर्द",
+      "old_evidence": "सुसूक्ष्ममपि भूतानामुपमर्दं",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "b8d6b45eaae029e51d7507dae989e92807d92ea45b7413c45e6a2b0bbe84cc66",
+      "verse": "v:Vidura 5.39.8"
+     },
+     {
+      "concept": "satya",
+      "from_sha256": "b8d6b45eaae029e51d7507dae989e92807d92ea45b7413c45e6a2b0bbe84cc66",
+      "line": 3232,
+      "new_evidence": "सत्योदया",
+      "old_evidence": "सत्योदका",
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+      "to_sha256": "be2d86a8f7ae26e864f3c671be20e344ed0a8dd2bee2df9a7334beacdaec12dc",
+      "verse": "v:Vidura 5.40.19"
+     },
+     {
+      "concept": "mantra",
+      "evidence": "मन्त्रविस्रवः",
+      "from_sha256": "be2d86a8f7ae26e864f3c671be20e344ed0a8dd2bee2df9a7334beacdaec12dc",
+      "kind": "withdraw",
+      "line": 2706,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.33.44\tmantra\tमन्त्रविस्रवः\taccepted\tA leaked counsel destroys king and kingdom.\tLeaked counsel destroys the king.\n",
+      "to_sha256": "e980d0b743bea355e7a26154a787eef962fd3112608877a8ffedd16af69da34b",
+      "verse": "v:Vidura 5.33.44"
+     },
+     {
+      "concept": "ahimsa",
+      "evidence": "दृष्टिरहिंसैका सुखावहा",
+      "from_sha256": "e980d0b743bea355e7a26154a787eef962fd3112608877a8ffedd16af69da34b",
+      "kind": "withdraw",
+      "line": 2713,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.33.48\tahimsa\tदृष्टिरहिंसैका सुखावहा\taccepted\tNon-violence alone brings happiness.\tNon-violence alone brings happiness.\n",
+      "to_sha256": "452af6452a93bc99bb7c413d877c57f22badfdc547ea787f0b3562857613af24",
+      "verse": "v:Vidura 5.33.48"
+     },
+     {
+      "concept": "durjana",
+      "evidence": "चिदसतो नार्थयंस्तथा",
+      "from_sha256": "452af6452a93bc99bb7c413d877c57f22badfdc547ea787f0b3562857613af24",
+      "kind": "withdraw",
+      "line": 2716,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.33.50\tdurjana\tचिदसतो नार्थयंस्तथा\taccepted\tAsk nothing of the wicked.\tAsk nothing of the wicked.\n",
+      "to_sha256": "d2f85d2cf6f35cae2a5631cded3739f66977b0ee90691eb5f9847fbdc145673f",
+      "verse": "v:Vidura 5.33.50"
+     },
+     {
+      "concept": "satya",
+      "evidence": "शंसति तथ्यमेव",
+      "from_sha256": "d2f85d2cf6f35cae2a5631cded3739f66977b0ee90691eb5f9847fbdc145673f",
+      "kind": "withdraw",
+      "line": 2780,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.33.90\tsatya\tशंसति तथ्यमेव\taccepted\tSays only what is true when asked.\tSays only what is true when asked.\n",
+      "to_sha256": "fd21da5d1b46e48c6a9b8db8b0a71fb5d0787d597c3263c7bbef9f8172beeabc",
+      "verse": "v:Vidura 5.33.90"
+     },
+     {
+      "concept": "sanga",
+      "evidence": "समैः सख्यं व्यवहारं कथाश्च",
+      "from_sha256": "fd21da5d1b46e48c6a9b8db8b0a71fb5d0787d597c3263c7bbef9f8172beeabc",
+      "kind": "withdraw",
+      "line": 2794,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.33.98\tsanga\tसमैः सख्यं व्यवहारं कथाश्च\taccepted\tKeep friendship and dealings with equals.\tFriendship and dealings with equals.\n",
+      "to_sha256": "bcdffab38bba3c25bf2334b2b386c162840299ca77ef00b28a63c37bedaf6cbb",
+      "verse": "v:Vidura 5.33.98"
+     },
+     {
+      "concept": "kama",
+      "evidence": "रूपाभिपाती",
+      "from_sha256": "bcdffab38bba3c25bf2334b2b386c162840299ca77ef00b28a63c37bedaf6cbb",
+      "kind": "withdraw",
+      "line": 2799,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.34.13\tkama\tरूपाभिपाती\taccepted\tLured by attractive bait into ruin.\tFish lured by bait illustrates craving.\n",
+      "to_sha256": "5137941f85c38278b15c73200f22b381f056549624e400ce6440a77278d1086c",
+      "verse": "v:Vidura 5.34.13"
+     },
+     {
+      "concept": "vidya",
+      "evidence": "सुव्याहृतानि सुधियां",
+      "from_sha256": "5137941f85c38278b15c73200f22b381f056549624e400ce6440a77278d1086c",
+      "kind": "withdraw",
+      "line": 2819,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.34.31\tvidya\tसुव्याहृतानि सुधियां\taccepted\tGather the good words of the wise.\tGather good words of the wise.\n",
+      "to_sha256": "429ea145a1d0d01133de87254b30883213d5e34dca6d7cb59f1b0dfc37651099",
+      "verse": "v:Vidura 5.34.31"
+     },
+     {
+      "concept": "matsara",
+      "evidence": "ईर्ष्युः परवित्तेषु",
+      "from_sha256": "429ea145a1d0d01133de87254b30883213d5e34dca6d7cb59f1b0dfc37651099",
+      "kind": "withdraw",
+      "line": 2824,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.34.40\tmatsara\tईर्ष्युः परवित्तेषु\taccepted\tEnvy of others' fortune is an endless disease.\tEnvy of others' fortune is endless disease.\n",
+      "to_sha256": "e3d019d059e474f2d99d73601cb04eb47ac3d9233298e8902791a17f40494e44",
+      "verse": "v:Vidura 5.34.40"
+     },
+     {
+      "concept": "dama",
+      "evidence": "आत्मानमेव प्रथमं देशरूपेण यो जयेत्",
+      "from_sha256": "e3d019d059e474f2d99d73601cb04eb47ac3d9233298e8902791a17f40494e44",
+      "kind": "withdraw",
+      "line": 2837,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.34.55\tdama\tआत्मानमेव प्रथमं देशरूपेण यो जयेत्\taccepted\tConquer yourself first, then others.\tConquer oneself first.\n",
+      "to_sha256": "ce6fcd8644bc8c5994503c9a672be8ea3166dc3f0af51ef17d55d6ed73740a7a",
+      "verse": "v:Vidura 5.34.55"
+     },
+     {
+      "concept": "murkha",
+      "evidence": "इन्द्रियैः प्रसृतो बालः",
+      "from_sha256": "ce6fcd8644bc8c5994503c9a672be8ea3166dc3f0af51ef17d55d6ed73740a7a",
+      "kind": "withdraw",
+      "line": 2843,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.34.59\tmurkha\tइन्द्रियैः प्रसृतो बालः\taccepted\tThe fool carried off by his senses.\tThe fool carried off by senses.\n",
+      "to_sha256": "487982dc57f2f540bf4aaf50df14f604e40557fa8c2c7da5b54e119e3342d9cb",
+      "verse": "v:Vidura 5.34.59"
+     },
+     {
+      "concept": "atmoddhara",
+      "evidence": "आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः",
+      "from_sha256": "487982dc57f2f540bf4aaf50df14f604e40557fa8c2c7da5b54e119e3342d9cb",
+      "kind": "withdraw",
+      "line": 2847,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.34.62\tatmoddhara\tआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः\taccepted\tThe self is its own friend and enemy.\tSelf is its own friend and enemy.\n",
+      "to_sha256": "abee64d0f182894b3cd150b9c4b0d97b4b086650af275f8176e6281f268a0bcf",
+      "verse": "v:Vidura 5.34.62"
+     },
+     {
+      "concept": "satya",
+      "evidence": "दुर्विवक्ता स्म तां वसेत्",
+      "from_sha256": "abee64d0f182894b3cd150b9c4b0d97b4b086650af275f8176e6281f268a0bcf",
+      "kind": "withdraw",
+      "line": 2884,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.35.25\tsatya\tदुर्विवक्ता स्म तां वसेत्\taccepted\tThe false answerer suffers like one shut out.\tFate of the false answerer.\n",
+      "to_sha256": "be870f6012febc3d6e182a89341f96259ec30e3da71adee858103df62972681c",
+      "verse": "v:Vidura 5.35.25"
+     },
+     {
+      "concept": "viveka",
+      "evidence": "बुद्ध्या संविभजन्ति",
+      "from_sha256": "be870f6012febc3d6e182a89341f96259ec30e3da71adee858103df62972681c",
+      "kind": "withdraw",
+      "line": 2891,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.35.33\tviveka\tबुद्ध्या संविभजन्ति\taccepted\tGood judgment is the gods' protection.\tGods protect by granting judgment.\n",
+      "to_sha256": "190d01a5f6d33517529ddfb313c3c8c5423635e39eb5b44dda152b000c45e0da",
+      "verse": "v:Vidura 5.35.33"
+     },
+     {
+      "concept": "durjana",
+      "evidence": "सर्वे ब्रह्महणैः समाः",
+      "from_sha256": "190d01a5f6d33517529ddfb313c3c8c5423635e39eb5b44dda152b000c45e0da",
+      "kind": "withdraw",
+      "line": 2899,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.35.41\tdurjana\tसर्वे ब्रह्महणैः समाः\taccepted\tThese wrongdoers equal killers of brahmins.\tGrave sinners equal to brahmin killers.\n",
+      "to_sha256": "cfb978b518d1a0653c44167688343a346b5b0c47b6f38b2d64b4a446169b6971",
+      "verse": "v:Vidura 5.35.41"
+     },
+     {
+      "concept": "sanga",
+      "evidence": "दश संसर्गयोनयः",
+      "from_sha256": "cfb978b518d1a0653c44167688343a346b5b0c47b6f38b2d64b4a446169b6971",
+      "kind": "withdraw",
+      "line": 2915,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.35.50\tsanga\tदश संसर्गयोनयः\taccepted\tTen qualities that draw people together.\tWhat draws people into association.\n",
+      "to_sha256": "609917bbaff7918b8e77c74c57f4c8aacf79af99f624793c10453c7e44548ee2",
+      "verse": "v:Vidura 5.35.50"
+     },
+     {
+      "concept": "durjana",
+      "evidence": "वैरकृन्नरः",
+      "from_sha256": "609917bbaff7918b8e77c74c57f4c8aacf79af99f624793c10453c7e44548ee2",
+      "kind": "withdraw",
+      "line": 2918,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.35.54\tdurjana\tवैरकृन्नरः\taccepted\tThe harsh enemy-maker comes to grief.\tEnvious, harsh man meets ruin.\n",
+      "to_sha256": "c2bc073f19e3c94b6675f1fc068a08abd247d9f2e02b4d3dabac0be7cf51079b",
+      "verse": "v:Vidura 5.35.54"
+     },
+     {
+      "concept": "kalaha",
+      "evidence": "वादं तु यो न प्रवदेन्न वादयेद्",
+      "from_sha256": "c2bc073f19e3c94b6675f1fc068a08abd247d9f2e02b4d3dabac0be7cf51079b",
+      "kind": "withdraw",
+      "line": 2931,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.36.11\tkalaha\tवादं तु यो न प्रवदेन्न वादयेद्\taccepted\tNeither start nor provoke a quarrel.\tDoes not start or provoke a quarrel.\n",
+      "to_sha256": "aad5f1b57cd52c4c84a5388d5098e2a9e59db650ab4283b608a412178d297381",
+      "verse": "v:Vidura 5.36.11"
+     },
+     {
+      "concept": "kshama",
+      "evidence": "यो हन्तुकामस्य न पापमिच्छेत्",
+      "from_sha256": "aad5f1b57cd52c4c84a5388d5098e2a9e59db650ab4283b608a412178d297381",
+      "kind": "withdraw",
+      "line": 2931,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.36.11\tkshama\tयो हन्तुकामस्य न पापमिच्छेत्\taccepted\tWish no harm even to a would-be killer.\tWishes no harm even to an attacker.\n",
+      "to_sha256": "cc0350f47c6df56d737a42bedc0e3d4c977892442bbdb960259e581f879bd863",
+      "verse": "v:Vidura 5.36.11"
+     },
+     {
+      "concept": "dana",
+      "evidence": "सततान्न दानम्",
+      "from_sha256": "cc0350f47c6df56d737a42bedc0e3d4c977892442bbdb960259e581f879bd863",
+      "kind": "withdraw",
+      "line": 2951,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.36.23\tdana\tसततान्न दानम्\taccepted\tConstant giving of food marks a great family.\tConstant gifts of food.\n",
+      "to_sha256": "5ba2f7c4a4aad68b5b6dec67f855342b85608288a4be31fef74b2ec38e508117",
+      "verse": "v:Vidura 5.36.23"
+     },
+     {
+      "concept": "dama",
+      "evidence": "प्रियाप्रिये चात्मवशं नयीत",
+      "from_sha256": "5ba2f7c4a4aad68b5b6dec67f855342b85608288a4be31fef74b2ec38e508117",
+      "kind": "withdraw",
+      "line": 2973,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.36.4\tdama\tप्रियाप्रिये चात्मवशं नयीत\taccepted\tBring pleasant and unpleasant under self-control.\tBring pleasant and unpleasant under control.\n",
+      "to_sha256": "80c028073fd3b873905c25f38eb312b9acc6e5b6823fd3b2c84e5f5e2bf704ff",
+      "verse": "v:Vidura 5.36.4"
+     },
+     {
+      "concept": "anitya",
+      "evidence": "पर्यायशः सर्वमिह स्पृशन्ति",
+      "from_sha256": "80c028073fd3b873905c25f38eb312b9acc6e5b6823fd3b2c84e5f5e2bf704ff",
+      "kind": "withdraw",
+      "line": 2982,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.36.45\tanitya\tपर्यायशः सर्वमिह स्पृशन्ति\taccepted\tJoy, sorrow, gain, loss come to all in turn.\tEverything comes and goes in turn.\n",
+      "to_sha256": "4b1edf02f7cfe8a10ea02a5ee55b0f716f4ea3b2e45a060dd714691b5f725412",
+      "verse": "v:Vidura 5.36.45"
+     },
+     {
+      "concept": "samatva",
+      "evidence": "नैव हृष्येन्न शोचेत्",
+      "from_sha256": "4b1edf02f7cfe8a10ea02a5ee55b0f716f4ea3b2e45a060dd714691b5f725412",
+      "kind": "withdraw",
+      "line": 2982,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.36.45\tsamatva\tनैव हृष्येन्न शोचेत्\taccepted\tNeither exult nor grieve.\tNeither exult nor grieve in change.\n",
+      "to_sha256": "89999ba1b5720712a274ea343dedd5c47f4d75011ae044cd22e9cff157da2b04",
+      "verse": "v:Vidura 5.36.45"
+     },
+     {
+      "concept": "vairagya",
+      "evidence": "शान्तिं त्यागेन विन्दति",
+      "from_sha256": "89999ba1b5720712a274ea343dedd5c47f4d75011ae044cd22e9cff157da2b04",
+      "kind": "withdraw",
+      "line": 2992,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.36.50\tvairagya\tशान्तिं त्यागेन विन्दति\taccepted\tLetting go brings peace.\tLetting go brings peace.\n",
+      "to_sha256": "ac23efa7e3f4c7ddb3cc79be1a586522e05e9d03c7214822998d1847d040a63b",
+      "verse": "v:Vidura 5.36.50"
+     },
+     {
+      "concept": "aikya",
+      "evidence": "तन्तवो बहुलाः समाः",
+      "from_sha256": "ac23efa7e3f4c7ddb3cc79be1a586522e05e9d03c7214822998d1847d040a63b",
+      "kind": "withdraw",
+      "line": 2999,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.36.57\taikya\tतन्तवो बहुलाः समाः\taccepted\tMany threads together bear strain.\tMany threads together bear strain.\n",
+      "to_sha256": "380ee89252ef73d23598e33aabc53e142d489b4af8e3c62650296311227b2b7c",
+      "verse": "v:Vidura 5.36.57"
+     },
+     {
+      "concept": "vak",
+      "evidence": "घोरा वाचो",
+      "from_sha256": "380ee89252ef73d23598e33aabc53e142d489b4af8e3c62650296311227b2b7c",
+      "kind": "withdraw",
+      "line": 3010,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.36.7\tvak\tघोरा वाचो\taccepted\tCruel words burn a person's vitals.\tAvoid cruel, hurtful speech.\n",
+      "to_sha256": "d370ba591b1fd3cef0279eee8d66ede50b1a3ed6c470f1aed2203becce4beb49",
+      "verse": "v:Vidura 5.36.7"
+     },
+     {
+      "concept": "aikya",
+      "evidence": "एकारिमित्राः कुरवो ह्येकमन्त्रा",
+      "from_sha256": "d370ba591b1fd3cef0279eee8d66ede50b1a3ed6c470f1aed2203becce4beb49",
+      "kind": "withdraw",
+      "line": 3010,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.36.70\taikya\tएकारिमित्राः कुरवो ह्येकमन्त्रा\taccepted\tLet the Kurus stand as one.\tOne counsel, same friends and enemies.\n",
+      "to_sha256": "a72a8d503bd845eb13e67b51fca8d8f843143340daa3edd1e5e5061247cd4286",
+      "verse": "v:Vidura 5.36.70"
+     },
+     {
+      "concept": "sandhi",
+      "evidence": "सन्धत्स्व त्वं कौरवान्पाण्डुपुत्रैर्",
+      "from_sha256": "a72a8d503bd845eb13e67b51fca8d8f843143340daa3edd1e5e5061247cd4286",
+      "kind": "withdraw",
+      "line": 3011,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.36.72\tsandhi\tसन्धत्स्व त्वं कौरवान्पाण्डुपुत्रैर्\taccepted\tMake peace between the two branches.\tUrges peace between Kauravas and Pandavas.\n",
+      "to_sha256": "aa05e786588727b0930c89ce0d3de9c97f685dea7cc81a0b4be4cc9765a72bcc",
+      "verse": "v:Vidura 5.36.72"
+     },
+     {
+      "concept": "artha",
+      "evidence": "आयव्ययावनुरूपां",
+      "from_sha256": "aa05e786588727b0930c89ce0d3de9c97f685dea7cc81a0b4be4cc9765a72bcc",
+      "kind": "withdraw",
+      "line": 3026,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.37.22\tartha\tआयव्ययावनुरूपां\taccepted\tReckon income and expenses.\tReckon income and expenses.\n",
+      "to_sha256": "94da2da45fb47c57576afa55f04a645e646582f34369aea6b62675053c18dcd4",
+      "verse": "v:Vidura 5.37.22"
+     },
+     {
+      "concept": "artha",
+      "evidence": "व्यवहारे वै वर्जनीयाः",
+      "from_sha256": "94da2da45fb47c57576afa55f04a645e646582f34369aea6b62675053c18dcd4",
+      "kind": "withdraw",
+      "line": 3032,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.37.28\tartha\tव्यवहारे वै वर्जनीयाः\taccepted\tPeople to avoid in money dealings.\tWhom to avoid in money dealings.\n",
+      "to_sha256": "8c417da3d192bbde96ca51ae4dae54ab5a924a8d0545fd562ceca92fa9487dd6",
+      "verse": "v:Vidura 5.37.28"
+     },
+     {
+      "concept": "tyaga",
+      "evidence": "अरण्यसंस्थो मुनिवद्",
+      "from_sha256": "8c417da3d192bbde96ca51ae4dae54ab5a924a8d0545fd562ceca92fa9487dd6",
+      "kind": "withdraw",
+      "line": 3035,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.37.35\ttyaga\tअरण्यसंस्थो मुनिवद्\taccepted\tThe verse teaches that once family duties are discharged a man should leave home and live in the forest like a sage.\tAfter discharging duties a man should go to live in the forest like a sage, leaving the world.\n",
+      "to_sha256": "736cf8134a7a7c1726aedd966f1376fffe888724b6d51af2c9ce5f4df40a9dea",
+      "verse": "v:Vidura 5.37.35"
+     },
+     {
+      "concept": "vairagya",
+      "evidence": "अरण्यसंस्थो मुनिवद्बुभूषेत्",
+      "from_sha256": "736cf8134a7a7c1726aedd966f1376fffe888724b6d51af2c9ce5f4df40a9dea",
+      "kind": "withdraw",
+      "line": 3035,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.37.35\tvairagya\tअरण्यसंस्थो मुनिवद्बुभूषेत्\taccepted\tAfter duties are done, withdraw like a sage.\tRetire to the forest like a sage after duties.\n",
+      "to_sha256": "c837ecf9a9030cfc656db65edb5fb74e1bc89ff7257cfd3b64bf510804ae8ceb",
+      "verse": "v:Vidura 5.37.35"
+     },
+     {
+      "concept": "kritajnata",
+      "evidence": "लब्ध्वा न स्मरामीत्युवाच",
+      "from_sha256": "c837ecf9a9030cfc656db65edb5fb74e1bc89ff7257cfd3b64bf510804ae8ceb",
+      "kind": "withdraw",
+      "line": 3053,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.37.6\tkritajnata\tलब्ध्वा न स्मरामीत्युवाच\taccepted\tDenying a favor received leads to doom.\tForgetting help received condemned.\n",
+      "to_sha256": "6df9a3d605b38010cec187af1aae3380799f231aeaeb7ca2228010e1157c49a1",
+      "verse": "v:Vidura 5.37.6"
+     },
+     {
+      "concept": "krodha",
+      "evidence": "क्रोधश्चातिविवित्सा",
+      "from_sha256": "6df9a3d605b38010cec187af1aae3380799f231aeaeb7ca2228010e1157c49a1",
+      "kind": "withdraw",
+      "line": 3055,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.37.9\tkrodha\tक्रोधश्चातिविवित्सा\taccepted\tAnger shortens life.\tAnger listed among the six faults.\n",
+      "to_sha256": "19631a8ac4202417a3522002c1bdabc88a27a6606979c829ccb46491ee1a7132",
+      "verse": "v:Vidura 5.37.9"
+     },
+     {
+      "concept": "mada",
+      "evidence": "अतिवादोऽतिमानश्च",
+      "from_sha256": "19631a8ac4202417a3522002c1bdabc88a27a6606979c829ccb46491ee1a7132",
+      "kind": "withdraw",
+      "line": 3055,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.37.9\tmada\tअतिवादोऽतिमानश्च\taccepted\tExcessive pride shortens life.\tExcessive pride among the six faults.\n",
+      "to_sha256": "1cb888cf99f24c7111e44f412be887bf231a9160b14ff016d7e08b2424a255c2",
+      "verse": "v:Vidura 5.37.9"
+     },
+     {
+      "concept": "shatru",
+      "evidence": "न शत्रुरङ्कमापन्नो मोक्तव्यो",
+      "from_sha256": "1cb888cf99f24c7111e44f412be887bf231a9160b14ff016d7e08b2424a255c2",
+      "kind": "withdraw",
+      "line": 3074,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.38.26\tshatru\tन शत्रुरङ्कमापन्नो मोक्तव्यो\taccepted\tDo not release a dangerous captured enemy.\tDo not release a deadly enemy.\n",
+      "to_sha256": "c635b12d5980ee565ecadc9b6fdc55405bfa321603fc2e1dbc668b8cd3c65193",
+      "verse": "v:Vidura 5.38.26"
+     },
+     {
+      "concept": "lobha",
+      "evidence": "लोभाद्भयादर्थकार्पण्यतो",
+      "from_sha256": "c635b12d5980ee565ecadc9b6fdc55405bfa321603fc2e1dbc668b8cd3c65193",
+      "kind": "withdraw",
+      "line": 3078,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.38.3\tlobha\tलोभाद्भयादर्थकार्पण्यतो\taccepted\tStinginess and greed in hosting make life vain.\tHost's greed makes life vain.\n",
+      "to_sha256": "d19793b5eb399d6236a8a1fcde692781cad4cf5cbd240b5c0ff5532c183aa0df",
+      "verse": "v:Vidura 5.38.3"
+     },
+     {
+      "concept": "samatva",
+      "evidence": "समलोष्ट काञ्चनः",
+      "from_sha256": "d19793b5eb399d6236a8a1fcde692781cad4cf5cbd240b5c0ff5532c183aa0df",
+      "kind": "withdraw",
+      "line": 3099,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.38.6\tsamatva\tसमलोष्ट काञ्चनः\taccepted\tSees a clod and gold alike.\tClod and gold alike.\n",
+      "to_sha256": "aaa84214f135aa2505c1f1945d0053ab9205202e6e57485fd28934bccbb5019d",
+      "verse": "v:Vidura 5.38.6"
+     },
+     {
+      "concept": "vairagya",
+      "evidence": "चरन्नुदासीनवदेष",
+      "from_sha256": "aaa84214f135aa2505c1f1945d0053ab9205202e6e57485fd28934bccbb5019d",
+      "kind": "withdraw",
+      "line": 3102,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.38.6\tvairagya\tचरन्नुदासीनवदेष\taccepted\tMoves among things as if indifferent.\tMoves among things as if indifferent.\n",
+      "to_sha256": "96c83b4fb97043197851a187d75b331a7730e051672fdcff9cf7fbd682796358",
+      "verse": "v:Vidura 5.38.6"
+     },
+     {
+      "concept": "dama",
+      "evidence": "सुसंयतात्माग्निकार्येष्वचोद्यः",
+      "from_sha256": "96c83b4fb97043197851a187d75b331a7730e051672fdcff9cf7fbd682796358",
+      "kind": "withdraw",
+      "line": 3102,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.38.7\tdama\tसुसंयतात्माग्निकार्येष्वचोद्यः\taccepted\tThe ascetic is self-restrained.\tSelf-restrained ascetic praised.\n",
+      "to_sha256": "b4985b1cde5ebef61363b39dbc24ae0a3dc12cb0dc55e0d73e0b3487bdfbd461",
+      "verse": "v:Vidura 5.38.7"
+     },
+     {
+      "concept": "viveka",
+      "evidence": "फलतः प्रविचिन्त्य",
+      "from_sha256": "b4985b1cde5ebef61363b39dbc24ae0a3dc12cb0dc55e0d73e0b3487bdfbd461",
+      "kind": "withdraw",
+      "line": 3122,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.39.31\tviveka\tफलतः प्रविचिन्त्य\taccepted\tWeigh advice by its results before acting.\tWeigh advice by results before acting.\n",
+      "to_sha256": "ba94e22ea82ce3261c33947c9bf6bfcac728513c9defcd087ba295c2971ea74a",
+      "verse": "v:Vidura 5.39.31"
+     },
+     {
+      "concept": "mitra",
+      "evidence": "मित्रमत्यागि चेष्यते",
+      "from_sha256": "ba94e22ea82ce3261c33947c9bf6bfcac728513c9defcd087ba295c2971ea74a",
+      "kind": "withdraw",
+      "line": 3127,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.39.37\tmitra\tमित्रमत्यागि चेष्यते\taccepted\tQualities of a friend worth seeking.\tThe friend worth seeking.\n",
+      "to_sha256": "873ec41a22e12fce352eb477d40893d6ee7b883256562bea88da00063f79c8c7",
+      "verse": "v:Vidura 5.39.37"
+     },
+     {
+      "concept": "bhaya",
+      "evidence": "नास्ति शेषवतां भयम्",
+      "from_sha256": "873ec41a22e12fce352eb477d40893d6ee7b883256562bea88da00063f79c8c7",
+      "kind": "withdraw",
+      "line": 3147,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.39.53\tbhaya\tनास्ति शेषवतां भयम्\taccepted\tThose who keep something in reserve feel no fear in danger.\tKeeping reserves removes fear in danger.\n",
+      "to_sha256": "db84eb48570f10122dab94ad67b3afa089b79ab06112a63da1f5f95ab845f410",
+      "verse": "v:Vidura 5.39.53"
+     },
+     {
+      "concept": "sanga",
+      "evidence": "धनवृद्धान्गुणैर्हीनान्धृतराष्ट्र विवर्जयेत्",
+      "from_sha256": "db84eb48570f10122dab94ad67b3afa089b79ab06112a63da1f5f95ab845f410",
+      "kind": "withdraw",
+      "line": 3158,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.39.6\tsanga\tधनवृद्धान्गुणैर्हीनान्धृतराष्ट्र विवर्जयेत्\taccepted\tAvoid those rich in wealth but poor in virtue.\tAvoid the rich without virtue.\n",
+      "to_sha256": "ff6f52a324cc16fb3787b6a16021f2246a986ce8ebc96393135d5f382ec1886c",
+      "verse": "v:Vidura 5.39.6"
+     },
+     {
+      "concept": "kama",
+      "evidence": "न कामेन स्त्रियं जयेत्",
+      "from_sha256": "ff6f52a324cc16fb3787b6a16021f2246a986ce8ebc96393135d5f382ec1886c",
+      "kind": "withdraw",
+      "line": 3164,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.39.66\tkama\tन कामेन स्त्रियं जयेत्\taccepted\tIndulgence never conquers desire.\tLust cannot be conquered by indulging.\n",
+      "to_sha256": "0fc834c78dba363c44145ce089c77ea0494c41fb0cedec4c57be00688c376183",
+      "verse": "v:Vidura 5.39.66"
+     },
+     {
+      "concept": "mitra",
+      "evidence": "दानजितं मित्रममित्रा",
+      "from_sha256": "0fc834c78dba363c44145ce089c77ea0494c41fb0cedec4c57be00688c376183",
+      "kind": "withdraw",
+      "line": 3164,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.39.67\tmitra\tदानजितं मित्रममित्रा\taccepted\tWin friends by gifts.\tFriends won by gifts.\n",
+      "to_sha256": "7c15177fd9ae41d100241dd4bf575211f30e5e0ddc4de8fb3989db08e3c52312",
+      "verse": "v:Vidura 5.39.67"
+     },
+     {
+      "concept": "dharma",
+      "evidence": "धर्मं त्यजेज्जीवितस्यापि हेतोः",
+      "from_sha256": "7c15177fd9ae41d100241dd4bf575211f30e5e0ddc4de8fb3989db08e3c52312",
+      "kind": "withdraw",
+      "line": 3172,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.40.11\tdharma\tधर्मं त्यजेज्जीवितस्यापि हेतोः\taccepted\tNever give up dharma, even to save your life.\tNever abandon dharma.\n",
+      "to_sha256": "eb003a70cb6312e557870e6380cdb825421c7aaa144748446046227ee58c313a",
+      "verse": "v:Vidura 5.40.11"
+     },
+     {
+      "concept": "santosha",
+      "evidence": "सन्तुष्य त्वं तोष परो हि लाभः",
+      "from_sha256": "eb003a70cb6312e557870e6380cdb825421c7aaa144748446046227ee58c313a",
+      "kind": "withdraw",
+      "line": 3176,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.40.12\tsantosha\tसन्तुष्य त्वं तोष परो हि लाभः\taccepted\tContentment is the highest gain.\tContentment the highest gain.\n",
+      "to_sha256": "50e354b913fb6f8fec392ff0eee4559ee58167515f2e06b6b12c05473f9ed4df",
+      "verse": "v:Vidura 5.40.12"
+     },
+     {
+      "concept": "dama",
+      "evidence": "दमोर्मिः",
+      "from_sha256": "50e354b913fb6f8fec392ff0eee4559ee58167515f2e06b6b12c05473f9ed4df",
+      "kind": "withdraw",
+      "line": 3183,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.40.19\tdama\tदमोर्मिः\taccepted\tRestraint is its waves.\tRestraint as waves of the inner river.\n",
+      "to_sha256": "5c184e6602833dff1241e547cd38a6b13dda24b49eb8b5a1e43846c1926c12ee",
+      "verse": "v:Vidura 5.40.19"
+     },
+     {
+      "concept": "dhairya",
+      "evidence": "धृतिमयीं नावं",
+      "from_sha256": "5c184e6602833dff1241e547cd38a6b13dda24b49eb8b5a1e43846c1926c12ee",
+      "kind": "withdraw",
+      "line": 3186,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.40.20\tdhairya\tधृतिमयीं नावं\taccepted\tMake steadiness the boat across.\tSteadiness as the boat.\n",
+      "to_sha256": "a2b0293c87b109aa42be69fce5f24248f78ab37affd01d4f470d30640a9f5f77",
+      "verse": "v:Vidura 5.40.20"
+     },
+     {
+      "concept": "satya",
+      "evidence": "ऋतं ब्रुवन्",
+      "from_sha256": "a2b0293c87b109aa42be69fce5f24248f78ab37affd01d4f470d30640a9f5f77",
+      "kind": "withdraw",
+      "line": 3191,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.40.23\tsatya\tऋतं ब्रुवन्\taccepted\tSpeaking truth keeps one from falling.\tSpeaking truth among duties.\n",
+      "to_sha256": "c03116aaaa4aec1f1ab6a12a8ec912e5a6063ae7242a4887cc4c6da63186ab7a",
+      "verse": "v:Vidura 5.40.23"
+     },
+     {
+      "concept": "satya",
+      "evidence": "अनृतं च समुत्कर्षे",
+      "from_sha256": "c03116aaaa4aec1f1ab6a12a8ec912e5a6063ae7242a4887cc4c6da63186ab7a",
+      "kind": "withdraw",
+      "line": 3195,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.40.3\tsatya\tअनृतं च समुत्कर्षे\taccepted\tLying to get ahead is a grave sin.\tLying to get ahead is grave sin.\n",
+      "to_sha256": "44890313ab6f34cc9153488a35e8c70dd2748dfbd13b8c0aaa68353edd985281",
+      "verse": "v:Vidura 5.40.3"
+     },
+     {
+      "concept": "daiva",
+      "evidence": "दिष्टमेव कृतं मन्ये पौरुषं तु निरर्थकम्",
+      "from_sha256": "44890313ab6f34cc9153488a35e8c70dd2748dfbd13b8c0aaa68353edd985281",
+      "kind": "withdraw",
+      "line": 3196,
+      "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+      "row": "v:Vidura 5.40.30\tdaiva\tदिष्टमेव कृतं मन्ये पौरुषं तु निरर्थकम्\taccepted\tHolds fate does everything, effort is futile.\tFate versus effort plainly the subject.\n",
+      "to_sha256": "ba6f08d8dcedeae9795e77e0c5fad3a4b29628bc5b1015ba4a3e9372e7bc3d45",
+      "verse": "v:Vidura 5.40.30"
+     }
+    ],
+    "samples": {
+     "audit": {
+      "ci95": [
+       0.926,
+       0.984
+      ],
+      "hard_decoys": 25,
+      "hard_decoys_caught": 25,
+      "passed": true,
+      "precision": 0.955,
+      "sample_correct": 191,
+      "sample_size": 200,
+      "stale": 0,
+      "unjudged": 0
+     },
+     "audit-astrology": {
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "hard_decoys": 6,
+      "hard_decoys_caught": 6,
+      "passed": true,
+      "precision": 1.0,
+      "sample_correct": 17,
+      "sample_size": 17,
+      "stale": 0,
+      "unjudged": 0
+     },
+     "audit-moksha": {
+      "ci95": [
+       0.958,
+       0.999
+      ],
+      "hard_decoys": 16,
+      "hard_decoys_caught": 16,
+      "passed": true,
+      "precision": 0.979,
+      "sample_correct": 183,
+      "sample_size": 187,
+      "stale": 0,
+      "unjudged": 0
+     },
+     "audit-newtexts": {
+      "ci95": [
+       0.973,
+       1.002
+      ],
+      "hard_decoys": 16,
+      "hard_decoys_caught": 16,
+      "passed": true,
+      "precision": 0.988,
+      "sample_correct": 237,
+      "sample_size": 240,
+      "stale": 0,
+      "unjudged": 0,
+      "withdrawn": 1
+     },
+     "audit-supplement-2": {
+      "ci95": [
+       0.882,
+       1.018
+      ],
+      "hard_decoys": 8,
+      "hard_decoys_caught": 8,
+      "passed": true,
+      "precision": 0.95,
+      "sample_correct": 38,
+      "sample_size": 40,
+      "stale": 0,
+      "unjudged": 0
+     }
+    },
+    "superseded": {
+     "audit-supplement": {
+      "action": "below the threshold (fear tags were often an aside); the supplement was re-attacked under a stricter brief, the rows judged wrong were refused, and a fresh sample was audited",
+      "ci95": [
+       0.818,
+       0.957
+      ],
+      "hard_decoys": 10,
+      "hard_decoys_caught": 10,
+      "passed": false,
+      "precision": 0.887,
+      "sample_correct": 71,
+      "sample_size": 80,
+      "stale": 24,
+      "unjudged": 0
+     }
+    },
+    "tags_sha256": "ba6f08d8dcedeae9795e77e0c5fad3a4b29628bc5b1015ba4a3e9372e7bc3d45",
+    "threshold": 0.9
+   }
   }
  },
  "audit": {
@@ -310,6 +1414,7 @@
    "audit",
    "audit-astrology",
    "audit-moksha",
+   "audit-newtexts",
    "audit-supplement-2"
   ],
   "passed": true,
@@ -472,6 +1577,838 @@
     "row": "v:Chanakya 16.6\tsadhu\tगुणैरुत्तमतां याति\taccepted\tGreatness comes from virtue, not position.\tGreatness through virtues, not seat.\n",
     "to_sha256": "91408c5ab8b8789cbd0a31a323861cbb021a5d7e2f44c9814b26decce543258a",
     "verse": "v:Chanakya 16.6"
+   },
+   {
+    "concept": "satya",
+    "from_sha256": "91408c5ab8b8789cbd0a31a323861cbb021a5d7e2f44c9814b26decce543258a",
+    "line": 2644,
+    "new_evidence": "सत्योमृदुर्मानकृच्छुद्ध",
+    "old_evidence": "सत्यो मृदुर्दानकृच्छुद्ध",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "ad692d53466aa0202ba03b2a5a145700ed49af5f4209848427a02519d40160e0",
+    "verse": "v:Vidura 5.33.101"
+   },
+   {
+    "concept": "pandita",
+    "from_sha256": "ad692d53466aa0202ba03b2a5a145700ed49af5f4209848427a02519d40160e0",
+    "line": 2663,
+    "new_evidence": "पण्डित",
+    "old_evidence": "पण्डिता",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "1893ae8cc02b1ecbec7cae43ca18915b97acc343b2510839cfe10a0f221d271d",
+    "verse": "v:Vidura 5.33.21"
+   },
+   {
+    "concept": "krodha",
+    "from_sha256": "1893ae8cc02b1ecbec7cae43ca18915b97acc343b2510839cfe10a0f221d271d",
+    "line": 2696,
+    "new_evidence": "क्रुध्यत्यनीश",
+    "old_evidence": "क्रुध्यत्यनीशः",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "8884ac0f635f6f528411484eab15ffbfe87d137cdffe2301bbef86d16cd7d818",
+    "verse": "v:Vidura 5.33.36"
+   },
+   {
+    "concept": "kalaha",
+    "from_sha256": "8884ac0f635f6f528411484eab15ffbfe87d137cdffe2301bbef86d16cd7d818",
+    "line": 2781,
+    "new_evidence": "नमित्रार्थेरोचयतेविवादं",
+    "old_evidence": "न मात्रार्थे रोचयते विवादं",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "6f150b4e40293f9c2202d453f1f983338801ad180880f5b37ad0cb5142caa96c",
+    "verse": "v:Vidura 5.33.90"
+   },
+   {
+    "concept": "satya",
+    "from_sha256": "6f150b4e40293f9c2202d453f1f983338801ad180880f5b37ad0cb5142caa96c",
+    "line": 2891,
+    "new_evidence": "प्रह्लादोनानृतंवदेत्",
+    "old_evidence": "प्रह्रादो नानृतं वदेत्",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "1fb149a07dcc8eb7cd171eae8107b4a711a3b30f07525b9965e1c37af1940536",
+    "verse": "v:Vidura 5.35.16"
+   },
+   {
+    "concept": "satya",
+    "from_sha256": "1fb149a07dcc8eb7cd171eae8107b4a711a3b30f07525b9965e1c37af1940536",
+    "line": 2897,
+    "new_evidence": "मास्मभूम्यनृतंवदेः",
+    "old_evidence": "मा स्म भूम्यनृतं वदीः",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "0f5b273494ad1090941a4e3dc7e0c9e0b31957c0567e60a0f4d5b89d91dd99fd",
+    "verse": "v:Vidura 5.35.27"
+   },
+   {
+    "concept": "vishvasa",
+    "from_sha256": "0f5b273494ad1090941a4e3dc7e0c9e0b31957c0567e60a0f4d5b89d91dd99fd",
+    "line": 2907,
+    "new_evidence": "नैतान्साक्ष्येत्वधिकुर्वीत",
+    "old_evidence": "नैतान्साक्ष्येष्वधिकुर्वीत",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "f971ff3f39ff6275cabcde74450303acefe8106aba053e993c77bdd36438af6b",
+    "verse": "v:Vidura 5.35.37"
+   },
+   {
+    "concept": "matsara",
+    "from_sha256": "f971ff3f39ff6275cabcde74450303acefe8106aba053e993c77bdd36438af6b",
+    "line": 2935,
+    "new_evidence": "अनसूय",
+    "old_evidence": "अनसूयः",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "b25b0b79874c4334cf851728ac4a358f9f09f5edbf2163d6ec751c9d557aad04",
+    "verse": "v:Vidura 5.35.55"
+   },
+   {
+    "concept": "kala",
+    "from_sha256": "b25b0b79874c4334cf851728ac4a358f9f09f5edbf2163d6ec751c9d557aad04",
+    "line": 2939,
+    "new_evidence": "पूर्वेवयसितत्कुर्याद्येनवृद्धःसुखंवसेत्",
+    "old_evidence": "पूर्वे वयसि तत्कुर्याद्येन वृद्धसुखं वसेत्",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "8e6ab1bd691604068d3af8ec4b9dc40a7ba1a17f2752480610cd0d049e379c93",
+    "verse": "v:Vidura 5.35.58"
+   },
+   {
+    "concept": "krodha",
+    "from_sha256": "8e6ab1bd691604068d3af8ec4b9dc40a7ba1a17f2752480610cd0d049e379c93",
+    "line": 3011,
+    "new_evidence": "मन्युरेवतितिक्षतः",
+    "old_evidence": "मन्युरेव तितिक्षितः",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "7ff5b32414660edd4ee771192425667d48eb7a2e5756d5003acac6fdc4ca9969",
+    "verse": "v:Vidura 5.36.5"
+   },
+   {
+    "concept": "mada",
+    "from_sha256": "7ff5b32414660edd4ee771192425667d48eb7a2e5756d5003acac6fdc4ca9969",
+    "line": 3024,
+    "new_evidence": "नचाभिमानी",
+    "old_evidence": "न चातिमानी",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "f4b77cddb33e64ff451b777b5513fdaf6106d12ca19f5ff605405b8d915c2340",
+    "verse": "v:Vidura 5.36.6"
+   },
+   {
+    "concept": "ahimsa",
+    "from_sha256": "f4b77cddb33e64ff451b777b5513fdaf6106d12ca19f5ff605405b8d915c2340",
+    "line": 3031,
+    "new_evidence": "अवध्याब्राह्मणागाव",
+    "old_evidence": "अवध्या ब्राह्मणा गावः",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "afac3d507bc1adda07f47d9eae03a408902d5d309db987240fbeba27be5878ad",
+    "verse": "v:Vidura 5.36.64"
+   },
+   {
+    "concept": "ahimsa",
+    "from_sha256": "afac3d507bc1adda07f47d9eae03a408902d5d309db987240fbeba27be5878ad",
+    "line": 3042,
+    "new_evidence": "भोक्ताह्यविहिंसकश्",
+    "old_evidence": "भोक्ताप्यविहिंसकश्",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "6024c383b1ebf91cb51bef8bb13a464a37c7992a6ceccc7d84d62358225a6885",
+    "verse": "v:Vidura 5.37.13"
+   },
+   {
+    "concept": "dana",
+    "from_sha256": "6024c383b1ebf91cb51bef8bb13a464a37c7992a6ceccc7d84d62358225a6885",
+    "line": 3043,
+    "new_evidence": "वदान्य",
+    "old_evidence": "वदान्यो",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "e0fb2c8da2f3c8bad3ad7cecd484bf634ea33511fecc16d02dd9dbe94c5e0acc",
+    "verse": "v:Vidura 5.37.13"
+   },
+   {
+    "concept": "apad",
+    "from_sha256": "e0fb2c8da2f3c8bad3ad7cecd484bf634ea33511fecc16d02dd9dbe94c5e0acc",
+    "line": 3048,
+    "new_evidence": "आपदर्थ",
+    "old_evidence": "आपदर्थं",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "5a9dd409a436c1e98b71a8743f5e3a76d14a09749db5a71d46a5a01446cfca97",
+    "verse": "v:Vidura 5.37.17"
+   },
+   {
+    "concept": "artha",
+    "from_sha256": "5a9dd409a436c1e98b71a8743f5e3a76d14a09749db5a71d46a5a01446cfca97",
+    "line": 3049,
+    "new_evidence": "आपदर्थेधनंरक्षेद्",
+    "old_evidence": "आपदर्थं धनं रक्षेद्",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "32f4ad4e76248a0a367d6ac14732de49d9973ba225481d75873c23e12ab24bfd",
+    "verse": "v:Vidura 5.37.17"
+   },
+   {
+    "concept": "vishvasa",
+    "from_sha256": "32f4ad4e76248a0a367d6ac14732de49d9973ba225481d75873c23e12ab24bfd",
+    "line": 3058,
+    "new_evidence": "नविश्वासाज्जातुपरस्यगेह",
+    "old_evidence": "न विश्वासाज्जातु परस्य गेहं",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "09b7bb5defcb29c1d08680427a2fc53519e523a77ac554f1ca3f937b078ca213",
+    "verse": "v:Vidura 5.37.26"
+   },
+   {
+    "concept": "vishvasa",
+    "from_sha256": "09b7bb5defcb29c1d08680427a2fc53519e523a77ac554f1ca3f937b078ca213",
+    "line": 3059,
+    "new_evidence": "नाश्वसिमित्वयीति",
+    "old_evidence": "नाश्वसामि त्वयीति",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "a0411a219d79563f08373b7c769a405e1ba1f161fdccdf9e9e0c74e99a7eeb6e",
+    "verse": "v:Vidura 5.37.27"
+   },
+   {
+    "concept": "sanga",
+    "from_sha256": "a0411a219d79563f08373b7c769a405e1ba1f161fdccdf9e9e0c74e99a7eeb6e",
+    "line": 3062,
+    "new_evidence": "एतान्गृहेनप्रतिवासयेत",
+    "old_evidence": "एतान्गृहे न प्रतिवासयीत",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "f442ab9d73dca4eb49650059919b800dad66e9de9b27858826e020c45794b18b",
+    "verse": "v:Vidura 5.37.31"
+   },
+   {
+    "concept": "mantra",
+    "from_sha256": "f442ab9d73dca4eb49650059919b800dad66e9de9b27858826e020c45794b18b",
+    "line": 3097,
+    "new_evidence": "तत्रमन्त्रोभिधीयते",
+    "old_evidence": "तत्र मन्त्रो विधीयते",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "44ce4af0bafccfae46637233e109452c3b3ace7c597505b327d656ef705d57b9",
+    "verse": "v:Vidura 5.38.17"
+   },
+   {
+    "concept": "netritva",
+    "from_sha256": "44ce4af0bafccfae46637233e109452c3b3ace7c597505b327d656ef705d57b9",
+    "line": 3105,
+    "new_evidence": "स्वयंकृत्वान्ववेक्षिणः",
+    "old_evidence": "स्वयं कृत्यान्ववेक्षिणः",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "4003b4e45d16cf999513dcbe80f63701f72956526ca2e751983fafcea13018d1",
+    "verse": "v:Vidura 5.38.23"
+   },
+   {
+    "concept": "kalaha",
+    "from_sha256": "4003b4e45d16cf999513dcbe80f63701f72956526ca2e751983fafcea13018d1",
+    "line": 3157,
+    "new_evidence": "ज्ञातिभिर्विग्रहस्तातनकर्तव्य",
+    "old_evidence": "ज्ञातिभिर्विग्रहस्तात न कर्तव्यो",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "cdc64fb770a97625c875643b90d034361bac96bdb8be65843f1d0c5ac2311a2d",
+    "verse": "v:Vidura 5.39.21"
+   },
+   {
+    "concept": "mitra",
+    "from_sha256": "cdc64fb770a97625c875643b90d034361bac96bdb8be65843f1d0c5ac2311a2d",
+    "line": 3163,
+    "new_evidence": "तयोर्मैत्रीनजीर्यत",
+    "old_evidence": "तयोर्मैत्री न जीर्यते",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "1f5f80f40b42d910d049a2b6b577842ce60052ac8ab95633a5ee4cb03e12ac1b",
+    "verse": "v:Vidura 5.39.34"
+   },
+   {
+    "concept": "dharma",
+    "from_sha256": "1f5f80f40b42d910d049a2b6b577842ce60052ac8ab95633a5ee4cb03e12ac1b",
+    "line": 3195,
+    "new_evidence": "सङ्ग्रहेणैवधर्मः",
+    "old_evidence": "सङ्ग्रहेणैष धर्मः",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "d340b555044658e4403326e1e10a339c53dd62ddb759f948d896168d141769fd",
+    "verse": "v:Vidura 5.39.57"
+   },
+   {
+    "concept": "ahimsa",
+    "from_sha256": "d340b555044658e4403326e1e10a339c53dd62ddb759f948d896168d141769fd",
+    "line": 3212,
+    "new_evidence": "सुसूक्ष्ममपिभूतानामुपमर्द",
+    "old_evidence": "सुसूक्ष्ममपि भूतानामुपमर्दं",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "b8d6b45eaae029e51d7507dae989e92807d92ea45b7413c45e6a2b0bbe84cc66",
+    "verse": "v:Vidura 5.39.8"
+   },
+   {
+    "concept": "satya",
+    "from_sha256": "b8d6b45eaae029e51d7507dae989e92807d92ea45b7413c45e6a2b0bbe84cc66",
+    "line": 3232,
+    "new_evidence": "सत्योदया",
+    "old_evidence": "सत्योदका",
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "be2d86a8f7ae26e864f3c671be20e344ed0a8dd2bee2df9a7334beacdaec12dc",
+    "verse": "v:Vidura 5.40.19"
+   },
+   {
+    "concept": "mantra",
+    "evidence": "मन्त्रविस्रवः",
+    "from_sha256": "be2d86a8f7ae26e864f3c671be20e344ed0a8dd2bee2df9a7334beacdaec12dc",
+    "kind": "withdraw",
+    "line": 2706,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.33.44\tmantra\tमन्त्रविस्रवः\taccepted\tA leaked counsel destroys king and kingdom.\tLeaked counsel destroys the king.\n",
+    "to_sha256": "e980d0b743bea355e7a26154a787eef962fd3112608877a8ffedd16af69da34b",
+    "verse": "v:Vidura 5.33.44"
+   },
+   {
+    "concept": "ahimsa",
+    "evidence": "दृष्टिरहिंसैका सुखावहा",
+    "from_sha256": "e980d0b743bea355e7a26154a787eef962fd3112608877a8ffedd16af69da34b",
+    "kind": "withdraw",
+    "line": 2713,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.33.48\tahimsa\tदृष्टिरहिंसैका सुखावहा\taccepted\tNon-violence alone brings happiness.\tNon-violence alone brings happiness.\n",
+    "to_sha256": "452af6452a93bc99bb7c413d877c57f22badfdc547ea787f0b3562857613af24",
+    "verse": "v:Vidura 5.33.48"
+   },
+   {
+    "concept": "durjana",
+    "evidence": "चिदसतो नार्थयंस्तथा",
+    "from_sha256": "452af6452a93bc99bb7c413d877c57f22badfdc547ea787f0b3562857613af24",
+    "kind": "withdraw",
+    "line": 2716,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.33.50\tdurjana\tचिदसतो नार्थयंस्तथा\taccepted\tAsk nothing of the wicked.\tAsk nothing of the wicked.\n",
+    "to_sha256": "d2f85d2cf6f35cae2a5631cded3739f66977b0ee90691eb5f9847fbdc145673f",
+    "verse": "v:Vidura 5.33.50"
+   },
+   {
+    "concept": "satya",
+    "evidence": "शंसति तथ्यमेव",
+    "from_sha256": "d2f85d2cf6f35cae2a5631cded3739f66977b0ee90691eb5f9847fbdc145673f",
+    "kind": "withdraw",
+    "line": 2780,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.33.90\tsatya\tशंसति तथ्यमेव\taccepted\tSays only what is true when asked.\tSays only what is true when asked.\n",
+    "to_sha256": "fd21da5d1b46e48c6a9b8db8b0a71fb5d0787d597c3263c7bbef9f8172beeabc",
+    "verse": "v:Vidura 5.33.90"
+   },
+   {
+    "concept": "sanga",
+    "evidence": "समैः सख्यं व्यवहारं कथाश्च",
+    "from_sha256": "fd21da5d1b46e48c6a9b8db8b0a71fb5d0787d597c3263c7bbef9f8172beeabc",
+    "kind": "withdraw",
+    "line": 2794,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.33.98\tsanga\tसमैः सख्यं व्यवहारं कथाश्च\taccepted\tKeep friendship and dealings with equals.\tFriendship and dealings with equals.\n",
+    "to_sha256": "bcdffab38bba3c25bf2334b2b386c162840299ca77ef00b28a63c37bedaf6cbb",
+    "verse": "v:Vidura 5.33.98"
+   },
+   {
+    "concept": "kama",
+    "evidence": "रूपाभिपाती",
+    "from_sha256": "bcdffab38bba3c25bf2334b2b386c162840299ca77ef00b28a63c37bedaf6cbb",
+    "kind": "withdraw",
+    "line": 2799,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.34.13\tkama\tरूपाभिपाती\taccepted\tLured by attractive bait into ruin.\tFish lured by bait illustrates craving.\n",
+    "to_sha256": "5137941f85c38278b15c73200f22b381f056549624e400ce6440a77278d1086c",
+    "verse": "v:Vidura 5.34.13"
+   },
+   {
+    "concept": "vidya",
+    "evidence": "सुव्याहृतानि सुधियां",
+    "from_sha256": "5137941f85c38278b15c73200f22b381f056549624e400ce6440a77278d1086c",
+    "kind": "withdraw",
+    "line": 2819,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.34.31\tvidya\tसुव्याहृतानि सुधियां\taccepted\tGather the good words of the wise.\tGather good words of the wise.\n",
+    "to_sha256": "429ea145a1d0d01133de87254b30883213d5e34dca6d7cb59f1b0dfc37651099",
+    "verse": "v:Vidura 5.34.31"
+   },
+   {
+    "concept": "matsara",
+    "evidence": "ईर्ष्युः परवित्तेषु",
+    "from_sha256": "429ea145a1d0d01133de87254b30883213d5e34dca6d7cb59f1b0dfc37651099",
+    "kind": "withdraw",
+    "line": 2824,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.34.40\tmatsara\tईर्ष्युः परवित्तेषु\taccepted\tEnvy of others' fortune is an endless disease.\tEnvy of others' fortune is endless disease.\n",
+    "to_sha256": "e3d019d059e474f2d99d73601cb04eb47ac3d9233298e8902791a17f40494e44",
+    "verse": "v:Vidura 5.34.40"
+   },
+   {
+    "concept": "dama",
+    "evidence": "आत्मानमेव प्रथमं देशरूपेण यो जयेत्",
+    "from_sha256": "e3d019d059e474f2d99d73601cb04eb47ac3d9233298e8902791a17f40494e44",
+    "kind": "withdraw",
+    "line": 2837,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.34.55\tdama\tआत्मानमेव प्रथमं देशरूपेण यो जयेत्\taccepted\tConquer yourself first, then others.\tConquer oneself first.\n",
+    "to_sha256": "ce6fcd8644bc8c5994503c9a672be8ea3166dc3f0af51ef17d55d6ed73740a7a",
+    "verse": "v:Vidura 5.34.55"
+   },
+   {
+    "concept": "murkha",
+    "evidence": "इन्द्रियैः प्रसृतो बालः",
+    "from_sha256": "ce6fcd8644bc8c5994503c9a672be8ea3166dc3f0af51ef17d55d6ed73740a7a",
+    "kind": "withdraw",
+    "line": 2843,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.34.59\tmurkha\tइन्द्रियैः प्रसृतो बालः\taccepted\tThe fool carried off by his senses.\tThe fool carried off by senses.\n",
+    "to_sha256": "487982dc57f2f540bf4aaf50df14f604e40557fa8c2c7da5b54e119e3342d9cb",
+    "verse": "v:Vidura 5.34.59"
+   },
+   {
+    "concept": "atmoddhara",
+    "evidence": "आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः",
+    "from_sha256": "487982dc57f2f540bf4aaf50df14f604e40557fa8c2c7da5b54e119e3342d9cb",
+    "kind": "withdraw",
+    "line": 2847,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.34.62\tatmoddhara\tआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः\taccepted\tThe self is its own friend and enemy.\tSelf is its own friend and enemy.\n",
+    "to_sha256": "abee64d0f182894b3cd150b9c4b0d97b4b086650af275f8176e6281f268a0bcf",
+    "verse": "v:Vidura 5.34.62"
+   },
+   {
+    "concept": "satya",
+    "evidence": "दुर्विवक्ता स्म तां वसेत्",
+    "from_sha256": "abee64d0f182894b3cd150b9c4b0d97b4b086650af275f8176e6281f268a0bcf",
+    "kind": "withdraw",
+    "line": 2884,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.35.25\tsatya\tदुर्विवक्ता स्म तां वसेत्\taccepted\tThe false answerer suffers like one shut out.\tFate of the false answerer.\n",
+    "to_sha256": "be870f6012febc3d6e182a89341f96259ec30e3da71adee858103df62972681c",
+    "verse": "v:Vidura 5.35.25"
+   },
+   {
+    "concept": "viveka",
+    "evidence": "बुद्ध्या संविभजन्ति",
+    "from_sha256": "be870f6012febc3d6e182a89341f96259ec30e3da71adee858103df62972681c",
+    "kind": "withdraw",
+    "line": 2891,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.35.33\tviveka\tबुद्ध्या संविभजन्ति\taccepted\tGood judgment is the gods' protection.\tGods protect by granting judgment.\n",
+    "to_sha256": "190d01a5f6d33517529ddfb313c3c8c5423635e39eb5b44dda152b000c45e0da",
+    "verse": "v:Vidura 5.35.33"
+   },
+   {
+    "concept": "durjana",
+    "evidence": "सर्वे ब्रह्महणैः समाः",
+    "from_sha256": "190d01a5f6d33517529ddfb313c3c8c5423635e39eb5b44dda152b000c45e0da",
+    "kind": "withdraw",
+    "line": 2899,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.35.41\tdurjana\tसर्वे ब्रह्महणैः समाः\taccepted\tThese wrongdoers equal killers of brahmins.\tGrave sinners equal to brahmin killers.\n",
+    "to_sha256": "cfb978b518d1a0653c44167688343a346b5b0c47b6f38b2d64b4a446169b6971",
+    "verse": "v:Vidura 5.35.41"
+   },
+   {
+    "concept": "sanga",
+    "evidence": "दश संसर्गयोनयः",
+    "from_sha256": "cfb978b518d1a0653c44167688343a346b5b0c47b6f38b2d64b4a446169b6971",
+    "kind": "withdraw",
+    "line": 2915,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.35.50\tsanga\tदश संसर्गयोनयः\taccepted\tTen qualities that draw people together.\tWhat draws people into association.\n",
+    "to_sha256": "609917bbaff7918b8e77c74c57f4c8aacf79af99f624793c10453c7e44548ee2",
+    "verse": "v:Vidura 5.35.50"
+   },
+   {
+    "concept": "durjana",
+    "evidence": "वैरकृन्नरः",
+    "from_sha256": "609917bbaff7918b8e77c74c57f4c8aacf79af99f624793c10453c7e44548ee2",
+    "kind": "withdraw",
+    "line": 2918,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.35.54\tdurjana\tवैरकृन्नरः\taccepted\tThe harsh enemy-maker comes to grief.\tEnvious, harsh man meets ruin.\n",
+    "to_sha256": "c2bc073f19e3c94b6675f1fc068a08abd247d9f2e02b4d3dabac0be7cf51079b",
+    "verse": "v:Vidura 5.35.54"
+   },
+   {
+    "concept": "kalaha",
+    "evidence": "वादं तु यो न प्रवदेन्न वादयेद्",
+    "from_sha256": "c2bc073f19e3c94b6675f1fc068a08abd247d9f2e02b4d3dabac0be7cf51079b",
+    "kind": "withdraw",
+    "line": 2931,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.36.11\tkalaha\tवादं तु यो न प्रवदेन्न वादयेद्\taccepted\tNeither start nor provoke a quarrel.\tDoes not start or provoke a quarrel.\n",
+    "to_sha256": "aad5f1b57cd52c4c84a5388d5098e2a9e59db650ab4283b608a412178d297381",
+    "verse": "v:Vidura 5.36.11"
+   },
+   {
+    "concept": "kshama",
+    "evidence": "यो हन्तुकामस्य न पापमिच्छेत्",
+    "from_sha256": "aad5f1b57cd52c4c84a5388d5098e2a9e59db650ab4283b608a412178d297381",
+    "kind": "withdraw",
+    "line": 2931,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.36.11\tkshama\tयो हन्तुकामस्य न पापमिच्छेत्\taccepted\tWish no harm even to a would-be killer.\tWishes no harm even to an attacker.\n",
+    "to_sha256": "cc0350f47c6df56d737a42bedc0e3d4c977892442bbdb960259e581f879bd863",
+    "verse": "v:Vidura 5.36.11"
+   },
+   {
+    "concept": "dana",
+    "evidence": "सततान्न दानम्",
+    "from_sha256": "cc0350f47c6df56d737a42bedc0e3d4c977892442bbdb960259e581f879bd863",
+    "kind": "withdraw",
+    "line": 2951,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.36.23\tdana\tसततान्न दानम्\taccepted\tConstant giving of food marks a great family.\tConstant gifts of food.\n",
+    "to_sha256": "5ba2f7c4a4aad68b5b6dec67f855342b85608288a4be31fef74b2ec38e508117",
+    "verse": "v:Vidura 5.36.23"
+   },
+   {
+    "concept": "dama",
+    "evidence": "प्रियाप्रिये चात्मवशं नयीत",
+    "from_sha256": "5ba2f7c4a4aad68b5b6dec67f855342b85608288a4be31fef74b2ec38e508117",
+    "kind": "withdraw",
+    "line": 2973,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.36.4\tdama\tप्रियाप्रिये चात्मवशं नयीत\taccepted\tBring pleasant and unpleasant under self-control.\tBring pleasant and unpleasant under control.\n",
+    "to_sha256": "80c028073fd3b873905c25f38eb312b9acc6e5b6823fd3b2c84e5f5e2bf704ff",
+    "verse": "v:Vidura 5.36.4"
+   },
+   {
+    "concept": "anitya",
+    "evidence": "पर्यायशः सर्वमिह स्पृशन्ति",
+    "from_sha256": "80c028073fd3b873905c25f38eb312b9acc6e5b6823fd3b2c84e5f5e2bf704ff",
+    "kind": "withdraw",
+    "line": 2982,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.36.45\tanitya\tपर्यायशः सर्वमिह स्पृशन्ति\taccepted\tJoy, sorrow, gain, loss come to all in turn.\tEverything comes and goes in turn.\n",
+    "to_sha256": "4b1edf02f7cfe8a10ea02a5ee55b0f716f4ea3b2e45a060dd714691b5f725412",
+    "verse": "v:Vidura 5.36.45"
+   },
+   {
+    "concept": "samatva",
+    "evidence": "नैव हृष्येन्न शोचेत्",
+    "from_sha256": "4b1edf02f7cfe8a10ea02a5ee55b0f716f4ea3b2e45a060dd714691b5f725412",
+    "kind": "withdraw",
+    "line": 2982,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.36.45\tsamatva\tनैव हृष्येन्न शोचेत्\taccepted\tNeither exult nor grieve.\tNeither exult nor grieve in change.\n",
+    "to_sha256": "89999ba1b5720712a274ea343dedd5c47f4d75011ae044cd22e9cff157da2b04",
+    "verse": "v:Vidura 5.36.45"
+   },
+   {
+    "concept": "vairagya",
+    "evidence": "शान्तिं त्यागेन विन्दति",
+    "from_sha256": "89999ba1b5720712a274ea343dedd5c47f4d75011ae044cd22e9cff157da2b04",
+    "kind": "withdraw",
+    "line": 2992,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.36.50\tvairagya\tशान्तिं त्यागेन विन्दति\taccepted\tLetting go brings peace.\tLetting go brings peace.\n",
+    "to_sha256": "ac23efa7e3f4c7ddb3cc79be1a586522e05e9d03c7214822998d1847d040a63b",
+    "verse": "v:Vidura 5.36.50"
+   },
+   {
+    "concept": "aikya",
+    "evidence": "तन्तवो बहुलाः समाः",
+    "from_sha256": "ac23efa7e3f4c7ddb3cc79be1a586522e05e9d03c7214822998d1847d040a63b",
+    "kind": "withdraw",
+    "line": 2999,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.36.57\taikya\tतन्तवो बहुलाः समाः\taccepted\tMany threads together bear strain.\tMany threads together bear strain.\n",
+    "to_sha256": "380ee89252ef73d23598e33aabc53e142d489b4af8e3c62650296311227b2b7c",
+    "verse": "v:Vidura 5.36.57"
+   },
+   {
+    "concept": "vak",
+    "evidence": "घोरा वाचो",
+    "from_sha256": "380ee89252ef73d23598e33aabc53e142d489b4af8e3c62650296311227b2b7c",
+    "kind": "withdraw",
+    "line": 3010,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.36.7\tvak\tघोरा वाचो\taccepted\tCruel words burn a person's vitals.\tAvoid cruel, hurtful speech.\n",
+    "to_sha256": "d370ba591b1fd3cef0279eee8d66ede50b1a3ed6c470f1aed2203becce4beb49",
+    "verse": "v:Vidura 5.36.7"
+   },
+   {
+    "concept": "aikya",
+    "evidence": "एकारिमित्राः कुरवो ह्येकमन्त्रा",
+    "from_sha256": "d370ba591b1fd3cef0279eee8d66ede50b1a3ed6c470f1aed2203becce4beb49",
+    "kind": "withdraw",
+    "line": 3010,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.36.70\taikya\tएकारिमित्राः कुरवो ह्येकमन्त्रा\taccepted\tLet the Kurus stand as one.\tOne counsel, same friends and enemies.\n",
+    "to_sha256": "a72a8d503bd845eb13e67b51fca8d8f843143340daa3edd1e5e5061247cd4286",
+    "verse": "v:Vidura 5.36.70"
+   },
+   {
+    "concept": "sandhi",
+    "evidence": "सन्धत्स्व त्वं कौरवान्पाण्डुपुत्रैर्",
+    "from_sha256": "a72a8d503bd845eb13e67b51fca8d8f843143340daa3edd1e5e5061247cd4286",
+    "kind": "withdraw",
+    "line": 3011,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.36.72\tsandhi\tसन्धत्स्व त्वं कौरवान्पाण्डुपुत्रैर्\taccepted\tMake peace between the two branches.\tUrges peace between Kauravas and Pandavas.\n",
+    "to_sha256": "aa05e786588727b0930c89ce0d3de9c97f685dea7cc81a0b4be4cc9765a72bcc",
+    "verse": "v:Vidura 5.36.72"
+   },
+   {
+    "concept": "artha",
+    "evidence": "आयव्ययावनुरूपां",
+    "from_sha256": "aa05e786588727b0930c89ce0d3de9c97f685dea7cc81a0b4be4cc9765a72bcc",
+    "kind": "withdraw",
+    "line": 3026,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.37.22\tartha\tआयव्ययावनुरूपां\taccepted\tReckon income and expenses.\tReckon income and expenses.\n",
+    "to_sha256": "94da2da45fb47c57576afa55f04a645e646582f34369aea6b62675053c18dcd4",
+    "verse": "v:Vidura 5.37.22"
+   },
+   {
+    "concept": "artha",
+    "evidence": "व्यवहारे वै वर्जनीयाः",
+    "from_sha256": "94da2da45fb47c57576afa55f04a645e646582f34369aea6b62675053c18dcd4",
+    "kind": "withdraw",
+    "line": 3032,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.37.28\tartha\tव्यवहारे वै वर्जनीयाः\taccepted\tPeople to avoid in money dealings.\tWhom to avoid in money dealings.\n",
+    "to_sha256": "8c417da3d192bbde96ca51ae4dae54ab5a924a8d0545fd562ceca92fa9487dd6",
+    "verse": "v:Vidura 5.37.28"
+   },
+   {
+    "concept": "tyaga",
+    "evidence": "अरण्यसंस्थो मुनिवद्",
+    "from_sha256": "8c417da3d192bbde96ca51ae4dae54ab5a924a8d0545fd562ceca92fa9487dd6",
+    "kind": "withdraw",
+    "line": 3035,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.37.35\ttyaga\tअरण्यसंस्थो मुनिवद्\taccepted\tThe verse teaches that once family duties are discharged a man should leave home and live in the forest like a sage.\tAfter discharging duties a man should go to live in the forest like a sage, leaving the world.\n",
+    "to_sha256": "736cf8134a7a7c1726aedd966f1376fffe888724b6d51af2c9ce5f4df40a9dea",
+    "verse": "v:Vidura 5.37.35"
+   },
+   {
+    "concept": "vairagya",
+    "evidence": "अरण्यसंस्थो मुनिवद्बुभूषेत्",
+    "from_sha256": "736cf8134a7a7c1726aedd966f1376fffe888724b6d51af2c9ce5f4df40a9dea",
+    "kind": "withdraw",
+    "line": 3035,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.37.35\tvairagya\tअरण्यसंस्थो मुनिवद्बुभूषेत्\taccepted\tAfter duties are done, withdraw like a sage.\tRetire to the forest like a sage after duties.\n",
+    "to_sha256": "c837ecf9a9030cfc656db65edb5fb74e1bc89ff7257cfd3b64bf510804ae8ceb",
+    "verse": "v:Vidura 5.37.35"
+   },
+   {
+    "concept": "kritajnata",
+    "evidence": "लब्ध्वा न स्मरामीत्युवाच",
+    "from_sha256": "c837ecf9a9030cfc656db65edb5fb74e1bc89ff7257cfd3b64bf510804ae8ceb",
+    "kind": "withdraw",
+    "line": 3053,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.37.6\tkritajnata\tलब्ध्वा न स्मरामीत्युवाच\taccepted\tDenying a favor received leads to doom.\tForgetting help received condemned.\n",
+    "to_sha256": "6df9a3d605b38010cec187af1aae3380799f231aeaeb7ca2228010e1157c49a1",
+    "verse": "v:Vidura 5.37.6"
+   },
+   {
+    "concept": "krodha",
+    "evidence": "क्रोधश्चातिविवित्सा",
+    "from_sha256": "6df9a3d605b38010cec187af1aae3380799f231aeaeb7ca2228010e1157c49a1",
+    "kind": "withdraw",
+    "line": 3055,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.37.9\tkrodha\tक्रोधश्चातिविवित्सा\taccepted\tAnger shortens life.\tAnger listed among the six faults.\n",
+    "to_sha256": "19631a8ac4202417a3522002c1bdabc88a27a6606979c829ccb46491ee1a7132",
+    "verse": "v:Vidura 5.37.9"
+   },
+   {
+    "concept": "mada",
+    "evidence": "अतिवादोऽतिमानश्च",
+    "from_sha256": "19631a8ac4202417a3522002c1bdabc88a27a6606979c829ccb46491ee1a7132",
+    "kind": "withdraw",
+    "line": 3055,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.37.9\tmada\tअतिवादोऽतिमानश्च\taccepted\tExcessive pride shortens life.\tExcessive pride among the six faults.\n",
+    "to_sha256": "1cb888cf99f24c7111e44f412be887bf231a9160b14ff016d7e08b2424a255c2",
+    "verse": "v:Vidura 5.37.9"
+   },
+   {
+    "concept": "shatru",
+    "evidence": "न शत्रुरङ्कमापन्नो मोक्तव्यो",
+    "from_sha256": "1cb888cf99f24c7111e44f412be887bf231a9160b14ff016d7e08b2424a255c2",
+    "kind": "withdraw",
+    "line": 3074,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.38.26\tshatru\tन शत्रुरङ्कमापन्नो मोक्तव्यो\taccepted\tDo not release a dangerous captured enemy.\tDo not release a deadly enemy.\n",
+    "to_sha256": "c635b12d5980ee565ecadc9b6fdc55405bfa321603fc2e1dbc668b8cd3c65193",
+    "verse": "v:Vidura 5.38.26"
+   },
+   {
+    "concept": "lobha",
+    "evidence": "लोभाद्भयादर्थकार्पण्यतो",
+    "from_sha256": "c635b12d5980ee565ecadc9b6fdc55405bfa321603fc2e1dbc668b8cd3c65193",
+    "kind": "withdraw",
+    "line": 3078,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.38.3\tlobha\tलोभाद्भयादर्थकार्पण्यतो\taccepted\tStinginess and greed in hosting make life vain.\tHost's greed makes life vain.\n",
+    "to_sha256": "d19793b5eb399d6236a8a1fcde692781cad4cf5cbd240b5c0ff5532c183aa0df",
+    "verse": "v:Vidura 5.38.3"
+   },
+   {
+    "concept": "samatva",
+    "evidence": "समलोष्ट काञ्चनः",
+    "from_sha256": "d19793b5eb399d6236a8a1fcde692781cad4cf5cbd240b5c0ff5532c183aa0df",
+    "kind": "withdraw",
+    "line": 3099,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.38.6\tsamatva\tसमलोष्ट काञ्चनः\taccepted\tSees a clod and gold alike.\tClod and gold alike.\n",
+    "to_sha256": "aaa84214f135aa2505c1f1945d0053ab9205202e6e57485fd28934bccbb5019d",
+    "verse": "v:Vidura 5.38.6"
+   },
+   {
+    "concept": "vairagya",
+    "evidence": "चरन्नुदासीनवदेष",
+    "from_sha256": "aaa84214f135aa2505c1f1945d0053ab9205202e6e57485fd28934bccbb5019d",
+    "kind": "withdraw",
+    "line": 3102,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.38.6\tvairagya\tचरन्नुदासीनवदेष\taccepted\tMoves among things as if indifferent.\tMoves among things as if indifferent.\n",
+    "to_sha256": "96c83b4fb97043197851a187d75b331a7730e051672fdcff9cf7fbd682796358",
+    "verse": "v:Vidura 5.38.6"
+   },
+   {
+    "concept": "dama",
+    "evidence": "सुसंयतात्माग्निकार्येष्वचोद्यः",
+    "from_sha256": "96c83b4fb97043197851a187d75b331a7730e051672fdcff9cf7fbd682796358",
+    "kind": "withdraw",
+    "line": 3102,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.38.7\tdama\tसुसंयतात्माग्निकार्येष्वचोद्यः\taccepted\tThe ascetic is self-restrained.\tSelf-restrained ascetic praised.\n",
+    "to_sha256": "b4985b1cde5ebef61363b39dbc24ae0a3dc12cb0dc55e0d73e0b3487bdfbd461",
+    "verse": "v:Vidura 5.38.7"
+   },
+   {
+    "concept": "viveka",
+    "evidence": "फलतः प्रविचिन्त्य",
+    "from_sha256": "b4985b1cde5ebef61363b39dbc24ae0a3dc12cb0dc55e0d73e0b3487bdfbd461",
+    "kind": "withdraw",
+    "line": 3122,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.39.31\tviveka\tफलतः प्रविचिन्त्य\taccepted\tWeigh advice by its results before acting.\tWeigh advice by results before acting.\n",
+    "to_sha256": "ba94e22ea82ce3261c33947c9bf6bfcac728513c9defcd087ba295c2971ea74a",
+    "verse": "v:Vidura 5.39.31"
+   },
+   {
+    "concept": "mitra",
+    "evidence": "मित्रमत्यागि चेष्यते",
+    "from_sha256": "ba94e22ea82ce3261c33947c9bf6bfcac728513c9defcd087ba295c2971ea74a",
+    "kind": "withdraw",
+    "line": 3127,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.39.37\tmitra\tमित्रमत्यागि चेष्यते\taccepted\tQualities of a friend worth seeking.\tThe friend worth seeking.\n",
+    "to_sha256": "873ec41a22e12fce352eb477d40893d6ee7b883256562bea88da00063f79c8c7",
+    "verse": "v:Vidura 5.39.37"
+   },
+   {
+    "concept": "bhaya",
+    "evidence": "नास्ति शेषवतां भयम्",
+    "from_sha256": "873ec41a22e12fce352eb477d40893d6ee7b883256562bea88da00063f79c8c7",
+    "kind": "withdraw",
+    "line": 3147,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.39.53\tbhaya\tनास्ति शेषवतां भयम्\taccepted\tThose who keep something in reserve feel no fear in danger.\tKeeping reserves removes fear in danger.\n",
+    "to_sha256": "db84eb48570f10122dab94ad67b3afa089b79ab06112a63da1f5f95ab845f410",
+    "verse": "v:Vidura 5.39.53"
+   },
+   {
+    "concept": "sanga",
+    "evidence": "धनवृद्धान्गुणैर्हीनान्धृतराष्ट्र विवर्जयेत्",
+    "from_sha256": "db84eb48570f10122dab94ad67b3afa089b79ab06112a63da1f5f95ab845f410",
+    "kind": "withdraw",
+    "line": 3158,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.39.6\tsanga\tधनवृद्धान्गुणैर्हीनान्धृतराष्ट्र विवर्जयेत्\taccepted\tAvoid those rich in wealth but poor in virtue.\tAvoid the rich without virtue.\n",
+    "to_sha256": "ff6f52a324cc16fb3787b6a16021f2246a986ce8ebc96393135d5f382ec1886c",
+    "verse": "v:Vidura 5.39.6"
+   },
+   {
+    "concept": "kama",
+    "evidence": "न कामेन स्त्रियं जयेत्",
+    "from_sha256": "ff6f52a324cc16fb3787b6a16021f2246a986ce8ebc96393135d5f382ec1886c",
+    "kind": "withdraw",
+    "line": 3164,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.39.66\tkama\tन कामेन स्त्रियं जयेत्\taccepted\tIndulgence never conquers desire.\tLust cannot be conquered by indulging.\n",
+    "to_sha256": "0fc834c78dba363c44145ce089c77ea0494c41fb0cedec4c57be00688c376183",
+    "verse": "v:Vidura 5.39.66"
+   },
+   {
+    "concept": "mitra",
+    "evidence": "दानजितं मित्रममित्रा",
+    "from_sha256": "0fc834c78dba363c44145ce089c77ea0494c41fb0cedec4c57be00688c376183",
+    "kind": "withdraw",
+    "line": 3164,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.39.67\tmitra\tदानजितं मित्रममित्रा\taccepted\tWin friends by gifts.\tFriends won by gifts.\n",
+    "to_sha256": "7c15177fd9ae41d100241dd4bf575211f30e5e0ddc4de8fb3989db08e3c52312",
+    "verse": "v:Vidura 5.39.67"
+   },
+   {
+    "concept": "dharma",
+    "evidence": "धर्मं त्यजेज्जीवितस्यापि हेतोः",
+    "from_sha256": "7c15177fd9ae41d100241dd4bf575211f30e5e0ddc4de8fb3989db08e3c52312",
+    "kind": "withdraw",
+    "line": 3172,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.40.11\tdharma\tधर्मं त्यजेज्जीवितस्यापि हेतोः\taccepted\tNever give up dharma, even to save your life.\tNever abandon dharma.\n",
+    "to_sha256": "eb003a70cb6312e557870e6380cdb825421c7aaa144748446046227ee58c313a",
+    "verse": "v:Vidura 5.40.11"
+   },
+   {
+    "concept": "santosha",
+    "evidence": "सन्तुष्य त्वं तोष परो हि लाभः",
+    "from_sha256": "eb003a70cb6312e557870e6380cdb825421c7aaa144748446046227ee58c313a",
+    "kind": "withdraw",
+    "line": 3176,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.40.12\tsantosha\tसन्तुष्य त्वं तोष परो हि लाभः\taccepted\tContentment is the highest gain.\tContentment the highest gain.\n",
+    "to_sha256": "50e354b913fb6f8fec392ff0eee4559ee58167515f2e06b6b12c05473f9ed4df",
+    "verse": "v:Vidura 5.40.12"
+   },
+   {
+    "concept": "dama",
+    "evidence": "दमोर्मिः",
+    "from_sha256": "50e354b913fb6f8fec392ff0eee4559ee58167515f2e06b6b12c05473f9ed4df",
+    "kind": "withdraw",
+    "line": 3183,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.40.19\tdama\tदमोर्मिः\taccepted\tRestraint is its waves.\tRestraint as waves of the inner river.\n",
+    "to_sha256": "5c184e6602833dff1241e547cd38a6b13dda24b49eb8b5a1e43846c1926c12ee",
+    "verse": "v:Vidura 5.40.19"
+   },
+   {
+    "concept": "dhairya",
+    "evidence": "धृतिमयीं नावं",
+    "from_sha256": "5c184e6602833dff1241e547cd38a6b13dda24b49eb8b5a1e43846c1926c12ee",
+    "kind": "withdraw",
+    "line": 3186,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.40.20\tdhairya\tधृतिमयीं नावं\taccepted\tMake steadiness the boat across.\tSteadiness as the boat.\n",
+    "to_sha256": "a2b0293c87b109aa42be69fce5f24248f78ab37affd01d4f470d30640a9f5f77",
+    "verse": "v:Vidura 5.40.20"
+   },
+   {
+    "concept": "satya",
+    "evidence": "ऋतं ब्रुवन्",
+    "from_sha256": "a2b0293c87b109aa42be69fce5f24248f78ab37affd01d4f470d30640a9f5f77",
+    "kind": "withdraw",
+    "line": 3191,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.40.23\tsatya\tऋतं ब्रुवन्\taccepted\tSpeaking truth keeps one from falling.\tSpeaking truth among duties.\n",
+    "to_sha256": "c03116aaaa4aec1f1ab6a12a8ec912e5a6063ae7242a4887cc4c6da63186ab7a",
+    "verse": "v:Vidura 5.40.23"
+   },
+   {
+    "concept": "satya",
+    "evidence": "अनृतं च समुत्कर्षे",
+    "from_sha256": "c03116aaaa4aec1f1ab6a12a8ec912e5a6063ae7242a4887cc4c6da63186ab7a",
+    "kind": "withdraw",
+    "line": 3195,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.40.3\tsatya\tअनृतं च समुत्कर्षे\taccepted\tLying to get ahead is a grave sin.\tLying to get ahead is grave sin.\n",
+    "to_sha256": "44890313ab6f34cc9153488a35e8c70dd2748dfbd13b8c0aaa68353edd985281",
+    "verse": "v:Vidura 5.40.3"
+   },
+   {
+    "concept": "daiva",
+    "evidence": "दिष्टमेव कृतं मन्ये पौरुषं तु निरर्थकम्",
+    "from_sha256": "44890313ab6f34cc9153488a35e8c70dd2748dfbd13b8c0aaa68353edd985281",
+    "kind": "withdraw",
+    "line": 3196,
+    "reason": "Vidura Niti moved to the 1907 Kumbakonam print, 2026-12-31: the print has other words here",
+    "row": "v:Vidura 5.40.30\tdaiva\tदिष्टमेव कृतं मन्ये पौरुषं तु निरर्थकम्\taccepted\tHolds fate does everything, effort is futile.\tFate versus effort plainly the subject.\n",
+    "to_sha256": "ba6f08d8dcedeae9795e77e0c5fad3a4b29628bc5b1015ba4a3e9372e7bc3d45",
+    "verse": "v:Vidura 5.40.30"
    }
   ],
   "samples": {
@@ -545,6 +2482,21 @@
     "sample_size": 40,
     "stale": 0,
     "unjudged": 0
+   },
+   "audit-vidura-print": {
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "hard_decoys": 4,
+    "hard_decoys_caught": 4,
+    "passed": true,
+    "precision": 1.0,
+    "sample_correct": 25,
+    "sample_size": 25,
+    "stale": 0,
+    "unjudged": 0,
+    "withdrawn": 0
    }
   },
   "superseded": {
@@ -564,14 +2516,14 @@
     "unjudged": 0
    }
   },
-  "tags_sha256": "91408c5ab8b8789cbd0a31a323861cbb021a5d7e2f44c9814b26decce543258a",
+  "tags_sha256": "250b2a840858e5541e5a3672648136231840f8091cc8482cc6e7bf424bf51a14",
   "threshold": 0.9
  },
  "baseline": {
-  "accepted_also_in_baseline": 1415,
-  "accepted_not_in_baseline": 1646,
-  "accepted_tags": 3061,
-  "baseline_tags": 6751
+  "accepted_also_in_baseline": 1409,
+  "accepted_not_in_baseline": 1638,
+  "accepted_tags": 3047,
+  "baseline_tags": 14352
  },
  "chunks": {
   "astrology": {
@@ -768,6 +2720,24 @@
    "passed": true,
    "proposals": 576,
    "refused": 9,
+   "rounds": {
+    "first": {
+     "decoys_accepted": 0,
+     "missing_verdicts": 0,
+     "passed": true
+    }
+   },
+   "withheld": 0
+  },
+  "vidura-print": {
+   "accepted": 42,
+   "decoy_rate": 0.0,
+   "decoys": 6,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 49,
+   "refused": 7,
    "rounds": {
     "first": {
      "decoys_accepted": 0,
