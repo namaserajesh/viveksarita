@@ -94,6 +94,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026
 EN (ours): Win over a stronger person by going along with him, a wicked person by going against him, and an enemy of equal strength by courtesy or by force.
 
 Status: witness-checked  
+Guide: no  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked (reads प्रतिलोमेन दुर्बलम्; unresolved variant, do not quote).
 
 ## 7.11

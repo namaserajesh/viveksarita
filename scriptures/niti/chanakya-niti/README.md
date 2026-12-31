@@ -149,7 +149,8 @@ block was left alone.
   वर्जयेत्, "avoid excess everywhere"), 8.3 (भक्ष्यते), 12.13 (निमन्त्रणोत्सवा), 14.14 (पञ्चदशास्येभ्यो).
 
 **Variant kept as in the base page:** 7.10 reads प्रतिलोमेन दुर्जनम् (handle the wicked by opposing them); the
-1905 print reads दुर्बलम् (the weak). Do not quote 7.10 until a clean copy settles it.
+1905 print reads दुर्बलम् (the weak). Do not quote 7.10 until a clean copy settles it; `Guide: no` keeps it out of
+answers and off the topic pages until then (Rajesh Namase, 2026-12-31).
 
 ## Print check (2026-11-22)
 
@@ -283,5 +284,5 @@ Each was judged against the Sanskrit, and where a word was in doubt against the 
   it as ours does: बिना दिया नहीं मिलता) and 17.10 (तद्वत् ... यथा is itself a comparison).
 - **Six verses now carry a "Do not use in groups" line:** 1.4, 6.13, 6.14, 8.18 and 14.3 (contempt for a wife or for
   women, as in the verses beside them) and 4.7 (better a son dead at birth than a fool).
-- **Still open:** 7.10 has no such line, though this README says not to quote it until its reading is settled. The
-  topic introduction that cited it no longer does (Rajesh Namase, 2026-12-31).
+- **7.10:** it had no line keeping it from being quoted, though this README says not to quote it, and a topic introduction
+  cited it. The introduction no longer does, and the verse carries `Guide: no` (Rajesh Namase, 2026-12-31).

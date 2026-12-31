@@ -13,7 +13,7 @@ Every edge says how we know it:
 | `text` | the files' own structure | 9,001 |
 | `derived` | a fixed rule anyone can rerun | 1,486 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,234 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,445 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,443 |
 
 | Node type | Count |
 |---|---|
@@ -1135,7 +1135,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Discipline | तपस् | 30 |
 | Discipline and punishment | दण्ड | 9 |
 | Effort | उद्यम | 56 |
-| Enemies and false friends | शत्रु | 12 |
+| Enemies and false friends | शत्रु | 11 |
 | Envy | मत्सर | 21 |
 | Equanimity | समत्व | 61 |
 | Faith | श्रद्धा | 33 |
@@ -1173,7 +1173,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | The restless mind | मनस् | 53 |
 | The right time | काल | 26 |
 | The teacher | गुरु | 16 |
-| The wicked | दुर्जन | 25 |
+| The wicked | दुर्जन | 24 |
 | The wise person | पण्डित | 38 |
 | Trust | विश्वास | 14 |
 | Truth | सत्य | 56 |
