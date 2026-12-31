@@ -262,8 +262,8 @@ Places marked as uncertain:
 1. Pick a line from Index A for a group, or from Index B for your own decisions; open
    [`shukarahasya.md`](shukarahasya.md), copy the Sanskrit exactly, and give the reference and our meaning in
    the same message. Quote only the line the row gives, unless the row says otherwise.
-2. Format: `Shukarahasya 35: "एकमेवाद्वितीयं सन्नामरूपविवर्जितम्" (before creation there was being, one only,
-   without a second, free of name and form).`
+2. Format: `Shukarahasya 35: "एकमेवाद्वितीयं सन्नामरूपविवर्जितम् । सृष्टेः पुराऽधुनाऽप्यस्य तादृक्त्वं तदितीर्यते" (before creation there was being, one only,
+   without a second, free of name and form; that it is such even now is called That).`
 3. Hard lines apply: a line supports the point and never labels a person. "I am Brahman" (22, 34) and Knowing
    as Brahman "in me too" (32) are never handed to someone in mania or who has lost hold of who they are. The
    promises of liberation by merely understanding (15) and of a great reward for one repetition (19) are never
@@ -277,7 +277,7 @@ Places marked as uncertain:
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
 | Meditating on the shining splendor, truth, knowledge, bliss | **24** | सत्यं ज्ञानं सच्चिदानन्दरूपं ध्यायेदेवं तन्महो भ्राजमानम् | Meditation verse: Knowledge, what is to be known, beyond what knowledge can reach, pure, awakened, free as well, and without decay, truth, knowledge, whose form is being, consciousness and bliss: in this way one should meditate on that shining splendor. Quote the second line only; the first line calls it knowledge, what is to be known, beyond what knowledge can reach, pure, awakened, free and without decay. The passage is a meditation verse of the rite. |
-| Before creation, being one only, without a second | **35** | एकमेवाद्वितीयं सन्नामरूपविवर्जितम् | Before creation (there was) being, one only, without a second, free of name and form. That it is such even now is called That. Quote the first line only; the second line says that it is such even now is called That. |
+| Before creation, being one only, without a second | **35** | एकमेवाद्वितीयं सन्नामरूपविवर्जितम् । सृष्टेः पुराऽधुनाऽप्यस्य तादृक्त्वं तदितीर्यते | Before creation (there was) being, one only, without a second, free of name and form. That it is such even now is called That. Quote the whole verse. |
 | You and That are two with an adjunct, otherwise one | **41** | त्वमिति तदिति कार्ये कारणे सत्युपाधौ द्वितयमितरथैकं सच्चिदानन्दरूपम् | You and That are two when there is a limiting adjunct, effect and cause; otherwise they are one, whose form is being, consciousness and bliss, just as in the world, when place and time, the grounds of the two words, are set aside, (the man in) This is that Devadatta is one. Quote the first two lines only; the passage goes on with the example of This is that Devadatta, one when place and time are set aside. |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
@@ -354,6 +354,9 @@ one when the adjunct is set aside.
   draft introduction was reviewed sentence by sentence and rewritten; it is still a draft waiting for
   approval. In `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit,
   English line or status was changed.
+- **2026-12-31, later review of stage 4.** Index A 35 and the example under "How to use a line" now quote
+  the whole verse, since "before creation" stands in its second line. 18 passages carry a caution line, as before.
+  No Sanskrit, English line or status was changed.
 
 ## Not yet done
 

@@ -26,7 +26,7 @@ Guide with a `Guide: yes` line.
 > and sinks back, darkness becoming one in the highest god (2.4).
 >
 > The self is then described by what it is not, and the wise who know it so do not grieve (3.1, 3.2), with the
-> means of winning it: truth, giving, discipline, chastity, turning away and abstaining (3.3). Next come the
+> means of winning it: truth, giving, discipline with fasting, chastity, turning away and abstaining (3.3). Next come the
 > heart with its ten openings, its channels, dream and deep sleep (4.1 to 4.4), and the one self that moves in
 > sight, hearing, nose, tongue, skin, mind, intellect, ego, thinking mind, speech, hands, feet and the organs
 > of excretion and generation (5.1 to 5.14), the knower and lord of all, the inner ruler (5.15). That one is
@@ -431,7 +431,7 @@ Places marked as uncertain:
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| The knower of all, the lord of all, the inner ruler | **5.15** | एष सर्वज्ञ एष सर्वेश्वर एष सर्वाधिपतिरेषोऽन्तर्याम्येष योनिः | This is the knower of all, this is the lord of all, this is the overlord of all, this is the inner ruler, this is the womb of all. All happiness waits upon it, and it does not wait upon any happiness; the Vedas and the scriptures wait upon it, and it does not wait upon the Vedas and the scriptures. All this is its food, and it does not become food. Beyond this, it is the ruler who guides all. Made of food, it is the self of the elements; made of breath, the self of the senses; made of mind, the self of intention; made of understanding, the self of time; made of bliss, the self of sinking. There is no oneness; from where, then, duality? There is nothing mortal; from where, then, the deathless? It is not knowing turned inward, not knowing turned outward, not knowing turned both ways, not a mass of knowing, not knowing, and not unknowing either, nor is it known; there is nothing to be known. This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda. Quote the opening words only; the long passage goes on to say all happiness and the Vedas wait upon it, and ends: there is nothing to be known. |
+| The knower of all, the lord of all, the inner ruler | **5.15** | एष सर्वज्ञ एष सर्वेश्वर एष सर्वाधिपतिरेषोऽन्तर्याम्येष योनिः सर्वस्य | This is the knower of all, this is the lord of all, this is the overlord of all, this is the inner ruler, this is the womb of all. All happiness waits upon it, and it does not wait upon any happiness; the Vedas and the scriptures wait upon it, and it does not wait upon the Vedas and the scriptures. All this is its food, and it does not become food. Beyond this, it is the ruler who guides all. Made of food, it is the self of the elements; made of breath, the self of the senses; made of mind, the self of intention; made of understanding, the self of time; made of bliss, the self of sinking. There is no oneness; from where, then, duality? There is nothing mortal; from where, then, the deathless? It is not knowing turned inward, not knowing turned outward, not knowing turned both ways, not a mass of knowing, not knowing, and not unknowing either, nor is it known; there is nothing to be known. This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda. Quote the opening words only; the long passage goes on to say all happiness and the Vedas wait upon it, and ends: there is nothing to be known. |
 | Mother, father, brother, abode, refuge, friend, goal | **6.4** | माता पिता भ्राता निवासः शरणं सुहृद्गतिर्नारायणः | Mother, father, brother, abode, refuge, friend, goal: Narayana. Quote the whole line; it is the whole passage. Never to someone who feels abandoned or without family as if the words denied their loss. |
 | All the worlds woven in the self, like gems on a cord | **10.1** | सर्वलोका आत्मनि ब्रह्मणि मणय इवौताश्च प्रोताश्चेति | Then Raikva asked him: Blessed one, in what are all settled? In the worlds of Rasatala, he said. In what are the worlds of Rasatala woven, warp and weft? In the worlds of bhuh, he said. In what are the worlds of bhuh woven, warp and weft? In the worlds of bhuvah, he said. In what are the worlds of bhuvah woven, warp and weft? In the worlds of suvah, he said. In what are the worlds of suvah woven, warp and weft? In the worlds of mahah, he said. In what are the worlds of mahah woven, warp and weft? In the worlds of janah, he said. In what are the worlds of janah woven, warp and weft? In the worlds of tapah, he said. In what are the worlds of tapah woven, warp and weft? In the worlds of truth, he said. In what are the worlds of truth woven, warp and weft? In the worlds of Prajapati, he said. In what are the worlds of Prajapati woven, warp and weft? In the worlds of Brahman, he said. In what are the worlds of Brahman woven, warp and weft? All the worlds are woven, warp and weft, in the self, in Brahman, like gems (on a cord), he said. Quote these words only; the long passage climbs from the worlds of Rasatala through bhuh, bhuvah, suvah, mahah, janah, tapah, truth, Prajapati and Brahman before this answer. |
 
@@ -450,7 +450,7 @@ of guidance until a passage is given a `Guide: yes` line. The whole text speaks 
 above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
 "Not yet done", each tested against its passage; no lead was dropped. The lead for 4.2 and 4.3 was narrowed to
 each passage: 4.2 sees yakshas, rakshasas and gandharvas, and 4.3 has the channels of colored blood and the
-knowing of all sounds.
+knowing of all sounds. Cautions for 5.13, 5.14, 6.2 and 9.10 were added on review (2026-12-31).
 
 | Passages | Why |
 |---|---|
@@ -465,14 +465,18 @@ knowing of all sounds.
 | 4.2 | Never quote to someone who hears or sees things others do not, or who is frightened of spirits: the self is said to see yakshas, rakshasas and gandharvas. Never guidance |
 | 4.3 | Never quote to someone who hears or sees things others do not, or who is frightened of spirits: the self is said to know all sounds. Never quote it as an account of the real heart or blood vessels: the channels of green, blue and yellow blood are an old picture of the body. That picture is not true of real blood vessels. Never guidance |
 | 4.4 | Never quote "no mother, no father" to someone who has lost a parent or a child: it speaks of deep sleep, in which no one is known. Never quote "no thief, no killer of a Brahmin" to excuse a wrong: it speaks of deep sleep, in which nobody is anything. Never guidance |
+| 5.13 | Never quote to a child or in mixed company without need: it names the organ of excretion. Never guidance |
+| 5.14 | Never quote to a child or in mixed company without need: it names the organ of generation. Never guidance |
 | 6.1 | Never quote to someone who feels abandoned or without family: "without root" and "without support" describe how the world begins, and no one's life. Never guidance |
+| 6.2 | Never quote to a child or in mixed company without need: it names the organs of excretion and generation. Never guidance |
 | 7.1 | Never quote the member on death to someone who is dying or newly bereaved, as if it explained their loss: it speaks of the self within all things. Never guidance |
 | 8.1 | Never quote to someone who is ill, disabled, or ashamed of their body or weight: it describes the body as fat and flesh without worth, to turn the mind to the self. Never guidance |
 | 9.1 | Never quote to someone who is dying or bereaved as an account of where a person who has died has gone: it tells the chains in which all go to rest in the seedless. Never guidance |
 | 9.9 | Never quote the member on death to someone who is dying or bereaved, or to someone who speaks of wanting to die: "goes to rest in death" could be heard as an invitation. Never guidance |
+| 9.10 | Never quote to a child or in mixed company without need: it names the organ of generation. Never guidance |
 | 9.15 | Never quote to someone who is dying, bereaved or gravely ill, or to anyone who may take it as a promise that fire or a blade cannot harm them: the seedless is not born, does not die, is not burned, is not cut. Never guidance |
 | 9.16 | Never quote to anyone as proof that only Brahmins can find the self, and never to a student whose study or practice is being belittled: it says the self is not won by teachings, learning, Vedas, sacrifices or disciplines. Never guidance |
-| 11.1 | Never quote to someone who is dying, bereaved or thinking of ending their life, and never as a verdict on a person who has died: it speaks of good and bad worlds and of the breaking of the skull. Never guidance |
+| 11.1 | Never quote to someone who is dying, bereaved or thinking of ending their life, and never as a verdict on a person who has died: it speaks of good and bad worlds and of the breaking of the skull. Its red lump of flesh, lotus and ocean are an old picture, and that picture is not true of the real heart. Never guidance |
 | 12.1 | Never quote to someone who is hungry, poor or in need of help, as if asking for food were wrong, nor to someone who struggles with eating; and never as advice that food kept overnight is safe. Food kept overnight is not made pure or safe by this rule; that claim is not true. Never guidance |
 | 13.1 | Never quote "even when cut, one should not be angered" to anyone who is being abused, hurt or bullied, and never quote the life under a tree to someone who is homeless or poor. It is no advice about wild animals. Never guidance |
 | 13.2 | Never quote "death is the heart of all living things" to someone who is dying, bereaved or low in spirits. Never guidance |
@@ -520,6 +524,11 @@ worlds woven in the self like gems on a cord.
   and rewritten; it is still a draft waiting for approval. In `docs/texts.json` the unit is set to `parts`,
   since the text is held in one file. No Sanskrit or status was changed; the Meanings notes carried in are
   fresh main f34d8be, verified 2026-12-29.
+- **2026-12-31, later review of stage 4.** Caution lines added for 5.13, 5.14, 6.2 and 9.10 (they name organs) and
+  completed for 11.1 (its picture of the heart), in the verse file, the do-not-use list and
+  `docs/caution-labels.tsv`. The quoted line of Index A 5.15 now ends with सर्वस्य, "of all", and the draft
+  introduction names the fasting of 3.3. 29 passages carry a caution line. No Sanskrit, English line or status was
+  changed.
 
 ## Not yet done
 

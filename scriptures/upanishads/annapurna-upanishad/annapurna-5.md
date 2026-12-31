@@ -144,7 +144,7 @@ EN (ours): I am the self that is consciousness, I am without parts, free of high
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 71, page image read twice independently on 2026-12-24 (leaf n104; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 436 and 437, page image read twice independently on 2026-12-24: differs in words, reading स्मरन्निजं for स्मर निजं.
 
-**Do not use in groups:** Never quote to someone who is losing their memory, to their family, or to someone living with painful memories. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who is losing their memory, to their family, or to someone living with painful memories. Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Readable, never guidance.
 
 ## 5.14
 
@@ -222,7 +222,7 @@ EN (ours): Brahman is consciousness, Brahman is the world, Brahman is the succes
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 72, page image read twice independently on 2026-12-24 (leaf n105; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 437, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone who has been harmed by another person, as a reason to excuse the harm or to stay near them: it speaks of what all things are, and it excuses no act. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who has been harmed by another person, as a reason to excuse the harm or to stay near them: it speaks of what all things are, and it excuses no act. Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Readable, never guidance.
 
 ## 5.21
 
@@ -379,6 +379,8 @@ EN (ours): It is a mere appearance, Brahmin, stained by the mirror that is thoug
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 75, page image read twice independently on 2026-12-24 (leaf n108; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 437, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to someone who feels that nothing around them is real, because it can deepen the fear. Readable, never guidance.
 
 ## 5.35
 
@@ -632,7 +634,7 @@ EN (ours): Being certain, I am that itself, Nidagha, and having done what was to
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 79, page image read twice independently on 2026-12-24 (leaf n112; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 438, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone in grief as a reproach for remembering, or to someone who has harmed another as leave to forget it: the teacher speaks of himself. Readable, never guidance.
+**Do not use in groups:** Never quote to someone in grief as a reproach for remembering, or to someone who has harmed another as leave to forget it: the teacher speaks of himself. Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Readable, never guidance.
 
 ## 5.58
 
@@ -1002,7 +1004,7 @@ EN (ours): I do not die and I do not live. I am not real, nor am I made of the u
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 84, page image read twice independently on 2026-12-24 (leaf n117; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 440, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone who is grieving, dying or thinking of ending their life: it could be heard as saying that death is nothing, or that a wise person would not grieve. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who is grieving, dying or thinking of ending their life: it could be heard as saying that death is nothing, or that a wise person would not grieve. Never quote to someone in mania or with delusions of being unable to die, or to someone taking risks with their life: it is said of the self and never of the body. Readable, never guidance.
 
 ## 5.92
 
@@ -1026,7 +1028,7 @@ EN (ours): Without the notion of I, pure, awake, unaging, undying, at peace, shi
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 84, page image read twice independently on 2026-12-24 (leaf n117; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 440, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone who is grieving or dying, as if a person who knows would not grieve or could not die. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who is grieving or dying, as if a person who knows would not grieve or could not die. Never quote to someone in mania or with delusions of being unable to die, or to someone taking risks with their life: it is said of the self and never of the body. Readable, never guidance.
 
 ## 5.94
 
@@ -1038,7 +1040,7 @@ EN (ours): I am that itself which stands in the tips of grass, in the sky, in th
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 84, page image read twice independently on 2026-12-24 (leaf n117; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 440, page image read twice independently on 2026-12-24: differs in words, reading यत्तिष्ठति for यस्तिष्ठति.
 
-**Do not use in groups:** Never quote to someone who is grieving, as if a person who knows would not grieve. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who is grieving, as if a person who knows would not grieve. Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Readable, never guidance.
 
 ## 5.95
 
