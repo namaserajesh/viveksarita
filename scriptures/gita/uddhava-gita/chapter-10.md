@@ -2,7 +2,7 @@
 
 *Bondage, ritual and the limits of heaven*
 
-37 verses. Sanskrit: Sanskrit Wikisource, श्रीमद्भागवतपुराणम्/स्कन्धः ११/अध्यायः १०, revision 108555, corrected and checked as described in `README.md`. This base page and GRETIL go back to the same digital text, so their agreement here is a weaker check; the padaccheda page served as a second witness for the corrections. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English.
+37 verses. Sanskrit: the Krishnacharya print of 1916, with a print of about 1902 beside it, as described in `README.md` ("Twelve chapters on a 1916 print"). English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English.
 
 
 ## 11.10.1
@@ -11,8 +11,9 @@
 
 EN (ours): Attentive to his own duties as I taught them and taking refuge in me, one should follow the conduct of his class, stage of life and family, without selfish desire.
 
-Status: witness-checked  
-Check: GRETIL: agrees; the base page's section heading dropped (जगतोमिथ्यात्व निरूपणं च).
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n695, its 11.10.1, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1077, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** caste.
 
@@ -22,8 +23,9 @@ Check: GRETIL: agrees; the base page's section heading dropped (जगतोम�
 
 EN (ours): With a purified mind, one should see, by reflecting on the truth of the gunas, how every venture of embodied beings bent on sense objects turns out the opposite of what they intended.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n695, its 11.10.2, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1077, read once on 2026-12-31: agrees in words.
 
 ## 11.10.3
 सुप्तस्य विषयालोको ध्यायतो वा मनोरथः ।  
@@ -31,8 +33,9 @@ Check: GRETIL: agrees.
 
 EN (ours): As what a sleeper sees in a dream, or the fancies of a daydreamer, come to nothing because they are many-sided, so does the sense of difference that the gunas produce.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n695, its 11.10.3, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1077, read once on 2026-12-31: agrees in words.
 
 ## 11.10.4
 निवृत्तं कर्म सेवेत प्रवृत्तं मत्परस्त्यजेत् ।  
@@ -40,8 +43,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Devoted to me, one should take up the actions that turn inward and give up those that turn outward; once fully engaged in inquiry, one need not heed the call to ritual action.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n695, its 11.10.4, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1080, read once on 2026-12-31: agrees in words.
 
 ## 11.10.5
 यमानभीक्ष्णं सेवेत नियमान्मत्परः क्वचित् ।  
@@ -49,8 +53,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Devoted to me, one should keep the restraints (yama) always and the observances (niyama) as one can, and serve a calm teacher who knows me and is one with me.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n695, its 11.10.5, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1080, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -60,8 +65,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Free of pride and envy, capable, without possessiveness, firm in friendship, unhurried, eager to understand, free of spite, never speaking idle words.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n695, its 11.10.6, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1080, read once on 2026-12-31: agrees in words.
 
 ## 11.10.7
 जायापत्यगृहक्षेत्र स्वजनद्रविणादिषु ।  
@@ -69,8 +75,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Detached from wife, children, home, land, relatives, wealth and the like, seeing the same self in all, as his own concern.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n695, its 11.10.7, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1080, read once on 2026-12-31: agrees in words.
 
 ## 11.10.8
 विलक्षणः स्थूलसूक्ष्माद्देहादात्मेक्षिता स्वदृक् ।  
@@ -79,7 +86,8 @@ Check: GRETIL: agrees.
 EN (ours): The self, the self-luminous witness, is distinct from the gross and subtle bodies, as fire, which burns and gives light, is distinct from the wood it burns.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n695, its 11.10.8, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1080, read once on 2026-12-31: agrees in words, apart from a misprint of its own (दात्द्यात् for दाह्यात्).
 
 ## 11.10.9
 निरोधोत्पत्त्यणुबृहन्नानात्वं तत्कृतान्गुणान् ।  
@@ -87,8 +95,9 @@ Check: GRETIL: agrees.
 
 EN (ours): As fire, once inside the wood, takes on the wood's being lit and put out, small and large and varied, so the supreme self takes on the qualities of the body.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n695, its 11.10.9, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1080, read once on 2026-12-31: agrees in words.
 
 ## 11.10.10
 योऽसौ गुणैर्विरचितो देहोऽयं पुरुषस्य हि ।  
@@ -96,8 +105,9 @@ Check: GRETIL: agrees.
 
 EN (ours): This body, made by the gunas, belongs to the person; worldly existence is bondage to it, and knowledge of the self cuts that bondage.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n695, its 11.10.10, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1080, read once on 2026-12-31: agrees in words.
 
 ## 11.10.11
 तस्माज्जिज्ञासयात्मानमात्मस्थं केवलं परम् ।  
@@ -105,8 +115,9 @@ Check: GRETIL: agrees.
 
 EN (ours): So, realizing through inquiry the self within, pure and supreme, one should give up step by step the belief that this world is ultimately real.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n695, its 11.10.11, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1080, read once on 2026-12-31: agrees in words.
 
 ## 11.10.12
 आचार्योऽरणिराद्यः स्यादन्तेवास्युत्तरारणिः ।  
@@ -114,8 +125,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The teacher is the lower fire-stick and the student the upper; the teaching is the churning between them, and knowledge, the fire born of their joining, brings happiness.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n695, its 11.10.12, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1080, read once on 2026-12-31: agrees in words.
 
 ## 11.10.13
 वैशारदी सातिविशुद्धबुद्धिर्धुनोति मायां गुणसम्प्रसूताम् ।  
@@ -124,7 +136,8 @@ Check: GRETIL: agrees.
 EN (ours): That clear and pure understanding shakes off the maya born of the gunas, burns up the gunas that make up this world, and then itself goes out, like a fire without fuel.
 
 Status: witness-checked  
-Check: GRETIL: GRETIL has a slip here; base reading kept; word-boundary sandhi joined from the base page's split print.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaves n695 and n696, its 11.10.13, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1080, read once on 2026-12-31: agrees in words, apart from a misprint of its own (सन्दत्द्य for सन्दह्य).
 
 ## 11.10.14
 अथैषां कर्मकर्तॄणां भोक्तॄणां सुखदुःखयोः ।  
@@ -132,8 +145,9 @@ Check: GRETIL: GRETIL has a slip here; base reading kept; word-boundary sandhi j
 
 EN (ours): Now suppose you hold that the doers of actions and the enjoyers of pleasure and pain are many, and that worlds, time, scripture and selves are eternal,
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.14, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1081, read once on 2026-12-31: agrees in words.
 
 ## 11.10.15
 मन्यसे सर्वभावानां संस्था ह्यौत्पत्तिकी यथा ।  
@@ -141,8 +155,9 @@ Check: GRETIL: agrees.
 
 EN (ours): that all things exist in a continuous flow, and that knowledge arises and changes with the different forms of things;
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.15, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1081, read once on 2026-12-31: agrees in words.
 
 ## 11.10.16
 एवमप्यङ्ग सर्वेषां देहिनां देहयोगतः ।  
@@ -150,17 +165,19 @@ Check: GRETIL: agrees.
 
 EN (ours): even so, dear one, for all embodied beings, through contact with a body and through the divisions of time, states such as birth come again and again.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.16, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1081, read once on 2026-12-31: agrees in words.
 
 ## 11.10.17
-तत्रापि कर्मणां कर्तुरस्वातन्त्र्यं च लक्ष्यते ।  
+अत्रापि कर्मणां कर्तुरस्वातन्त्र्यं च लक्ष्यते ।  
 भोक्तुश्च दुःखसुखयोः को न्वर्थो विवशं भजेत् ॥11.10.17॥  
 
 EN (ours): In that case too the doer of actions and the enjoyer of pleasure and pain is plainly dependent; what good can come to one who is helpless?
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.17, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1081, read once on 2026-12-31: agrees in words.
 
 ## 11.10.18
 न देहिनां सुखं किञ्चिद्विद्यते विदुषामपि ।  
@@ -168,8 +185,9 @@ Check: GRETIL: agrees.
 
 EN (ours): No embodied being, not even the learned, has any real happiness, nor do fools have only sorrow; the sense of being the doer is utterly vain.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.18, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1081, read once on 2026-12-31: agrees in words.
 
 ## 11.10.19
 यदि प्राप्तिं विघातं च जानन्ति सुखदुःखयोः ।  
@@ -177,8 +195,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Even if people know how to gain pleasure and avoid pain, they do not know the way by which death would lose its power over them.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.19, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1081, read once on 2026-12-31: agrees in words.
 
 ## 11.10.20
 कोऽन्वर्थः सुखयत्येनं कामो वा मृत्युरन्तिके ।  
@@ -186,8 +205,9 @@ Check: GRETIL: agrees.
 
 EN (ours): What object or pleasure can please someone when death is near, any more than it pleases a condemned man being led to execution?
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.20, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1081, read once on 2026-12-31: agrees in words.
 
 ## 11.10.21
 श्रुतं च दृष्टवद्दुष्टं स्पर्धासूयात्ययव्ययैः ।  
@@ -195,19 +215,21 @@ Check: GRETIL: agrees.
 
 EN (ours): The heaven heard of in scripture is as flawed as what we see here, with rivalry, envy, decline and loss; and since desire meets many obstacles, it can come to nothing, like farming.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.21, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1081, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
 ## 11.10.22
-अन्तरायैरविहितो यदि धर्मः स्वनुष्ठितः ।  
+अन्तरायैरविहतो यदि धर्मः स्वनुष्ठितः ।  
 तेनापि निर्जितं स्थानं यथा गच्छति तच्छृणु ॥11.10.22॥  
 
 EN (ours): If dharma is done well and without obstacles, hear how one goes to the realm it wins.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.22, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1082, read once on 2026-12-31: agrees in words.
 
 ## 11.10.23
 इष्ट्वेह देवता यज्ञैः स्वर्लोकं याति याज्ञिकः ।  
@@ -215,8 +237,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The sacrificer, having worshiped the gods with sacrifices here, goes to heaven and there, like a god, enjoys the divine pleasures he earned.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.23, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1082, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -226,8 +249,9 @@ Check: GRETIL: agrees.
 
 EN (ours): In a shining celestial car built up by his merit, praised in song by gandharvas, he sports among goddesses, wearing charming clothes.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.24, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1082, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -237,17 +261,19 @@ Check: GRETIL: agrees.
 
 EN (ours): Sporting with women in a car that goes where he pleases, hung with tinkling bells, happy in the pleasure gardens of the gods, he does not foresee his fall.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL has a slip here; base reading kept.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.25, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1082, read once on 2026-12-31: agrees in words.
 
 ## 11.10.26
-तावत्स मोदते स्वर्गे यावत्पुण्यं समाप्यते ।  
+तावत्प्रमोदते स्वर्गे यावत्पुण्यं समाप्यते ।  
 क्षीणपुण्यः पतत्यर्वागनिच्छन्कालचालितः ॥11.10.26॥  
 
 EN (ours): He enjoys heaven only until his merit is used up; when it runs out he falls, unwilling, pushed down by time.
 
-Status: witness-checked  
-Check: GRETIL: agrees apart from a slip in GRETIL (punyaḥ for puṇyaḥ); base reading kept.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.26, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1082, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -257,8 +283,9 @@ Check: GRETIL: agrees apart from a slip in GRETIL (punyaḥ for puṇyaḥ); bas
 
 EN (ours): If, through bad company, he delights in wrongdoing, with his senses unchecked, driven by lust, mean, greedy, a womanizer and violent to living beings,
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.27, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1082, read once on 2026-12-31: agrees in words.
 
 ## 11.10.28
 पशूनविधिनालभ्य प्रेतभूतगणान्यजन् ।  
@@ -266,8 +293,9 @@ Check: GRETIL: agrees.
 
 EN (ours): killing animals against the rules and worshiping ghosts and spirits, that creature goes helplessly to the hells and then to the deepest darkness.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.28, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1082, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -278,7 +306,8 @@ Check: GRETIL: agrees.
 EN (ours): Doing deeds that end in misery, he takes on, through those deeds, another body; what happiness is there for one subject to death?
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.29, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1082, read once on 2026-12-31: differs in words, reading मृत्युधर्मिणः for मर्त्यधर्मिणः; the base is kept.
 
 ## 11.10.30
 लोकानां लोकपालानां मद्भयं कल्पजीविनाम् ।  
@@ -286,8 +315,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The worlds and their guardians, who live for a cosmic age, fear me; even Brahma, whose life spans two parardhas, fears me.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.30, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1082, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -297,8 +327,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The gunas produce actions, and gunas give rise to gunas; the soul, joined to the gunas, tastes the fruits of actions.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.31, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1082, read once on 2026-12-31: agrees in words.
 
 ## 11.10.32
 यावत्स्याद्गुणवैषम्यं तावन्नानात्वमात्मनः ।  
@@ -306,8 +337,9 @@ Check: GRETIL: agrees.
 
 EN (ours): As long as the gunas are out of balance, the self appears manifold; and as long as the self appears manifold, so long is there dependence.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.32, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1082, read once on 2026-12-31: agrees in words.
 
 ## 11.10.33
 यावदस्यास्वतन्त्रत्वं तावदीश्वरतो भयम् ।  
@@ -316,7 +348,8 @@ Check: GRETIL: agrees.
 EN (ours): As long as one is dependent, there is fear of the lord; those who settle for this are bewildered and given over to grief.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.33, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1082, read once on 2026-12-31: agrees in words, apart from a misprint of its own (मुत्द्यन्ति for मुह्यन्ति).
 
 **Do not use in groups:** religion-specific.
 
@@ -326,8 +359,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Time, self, scripture, world, inborn nature and dharma: so they describe me in many ways when the gunas are stirred.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.34, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1083, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -338,8 +372,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Uddhava said: Lord, how is an embodied being, though living among the gunas that arise from the body, not bound by them, being unveiled by them? Or how is he bound?
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.35, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1083, read once on 2026-12-31: agrees in words.
 
 ## 11.10.36
 कथं वर्तेत विहरेत्कैर्वा ज्ञायेत लक्षणैः ।  
@@ -347,14 +382,16 @@ Check: GRETIL: agrees.
 
 EN (ours): How should he live and move about, by what signs is he known, what does he eat and what does he discard, how does he lie down, sit or walk?
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.37, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1083, read once on 2026-12-31: agrees in words.
 
 ## 11.10.37
 एतदच्युत मे ब्रूहि प्रश्नं प्रश्नविदां वर ।  
-नित्यबद्धो नित्यमुक्त एक एवेति मे भ्रमः ॥11.10.37॥  
+नित्यमुक्तो नित्यबद्ध एक एवेति मे भ्रमः ॥11.10.37॥  
 
 EN (ours): Explain this to me, Achyuta, best of those who understand questions: one and the same soul is called ever bound and ever free, and that puzzles me.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n696, its 11.10.37, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1083, read once on 2026-12-31: agrees in words.

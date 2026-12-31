@@ -2409,6 +2409,90 @@
     "row": "v:Vidura 5.40.30\tdaiva\tदिष्टमेव कृतं मन्ये पौरुषं तु निरर्थकम्\taccepted\tHolds fate does everything, effort is futile.\tFate versus effort plainly the subject.\n",
     "to_sha256": "ba6f08d8dcedeae9795e77e0c5fad3a4b29628bc5b1015ba4a3e9372e7bc3d45",
     "verse": "v:Vidura 5.40.30"
+   },
+   {
+    "concept": "sanga",
+    "from_sha256": "250b2a840858e5541e5a3672648136231840f8091cc8482cc6e7bf424bf51a14",
+    "line": 1842,
+    "new_evidence": "सत्सङ्गान्मामुपागताः",
+    "old_evidence": "मत्सङ्गान्मामुपागताः",
+    "reason": "Twelve Uddhava Gita chapters moved to the 1916 Krishnacharya print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "1a7a47db5800370d735acae10c331769ead439c6c2abaef36d61e7a5dbfae8b0",
+    "verse": "v:Uddhava 11.12.7"
+   },
+   {
+    "concept": "mauna",
+    "from_sha256": "1a7a47db5800370d735acae10c331769ead439c6c2abaef36d61e7a5dbfae8b0",
+    "line": 1924,
+    "new_evidence": "सूनृतंमौनं",
+    "old_evidence": "सुनृतं मौनं",
+    "reason": "Twelve Uddhava Gita chapters moved to the 1916 Krishnacharya print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "1acc50105de064156e827e09fb87a49984736697842758ca9380a79b089c5b99",
+    "verse": "v:Uddhava 11.16.26"
+   },
+   {
+    "concept": "vak",
+    "from_sha256": "1acc50105de064156e827e09fb87a49984736697842758ca9380a79b089c5b99",
+    "line": 2083,
+    "new_evidence": "सूनृतावाणी",
+    "old_evidence": "सुनृता वाणी",
+    "reason": "Twelve Uddhava Gita chapters moved to the 1916 Krishnacharya print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "a50acf6a0a185fa5863cc517e8d7573f0517a0fe9e6b7e85953491c38e619203",
+    "verse": "v:Uddhava 11.19.38"
+   },
+   {
+    "concept": "bhakti",
+    "from_sha256": "a50acf6a0a185fa5863cc517e8d7573f0517a0fe9e6b7e85953491c38e619203",
+    "line": 2405,
+    "new_evidence": "उच्छिष्टभाजिनोदासास्तव",
+    "old_evidence": "उच्छिष्टभोजिनो दासास्तव",
+    "reason": "Twelve Uddhava Gita chapters moved to the 1916 Krishnacharya print, 2026-12-31: one sign of the evidence differs in the print",
+    "to_sha256": "40ac1122a89e8e87a6d707e349bc7955fa6762ba3446fc775279a223a0a09f18",
+    "verse": "v:Uddhava 11.6.46"
+   },
+   {
+    "concept": "bhakti",
+    "evidence": "श्रद्धालुर्मत्कथाः शृण्वन्",
+    "from_sha256": "40ac1122a89e8e87a6d707e349bc7955fa6762ba3446fc775279a223a0a09f18",
+    "kind": "withdraw",
+    "line": 1788,
+    "reason": "Twelve Uddhava Gita chapters moved to the 1916 Krishnacharya print, 2026-12-31: the print has other words here",
+    "row": "v:Uddhava 11.11.23\tbhakti\tश्रद्धालुर्मत्कथाः शृण्वन्\taccepted\tHear, sing and remember the Lord's stories with faith.\tVerse teaches this idea; evidence carries it.\n",
+    "to_sha256": "208b6bdd0940c4066b03d6bd56643f6873d0c1fff43aa2af987bb78c31e41ca0",
+    "verse": "v:Uddhava 11.11.23"
+   },
+   {
+    "concept": "bhakti",
+    "evidence": "मां भजेत स तु सत्तमः",
+    "from_sha256": "208b6bdd0940c4066b03d6bd56643f6873d0c1fff43aa2af987bb78c31e41ca0",
+    "kind": "withdraw",
+    "line": 1802,
+    "reason": "Twelve Uddhava Gita chapters moved to the 1916 Krishnacharya print, 2026-12-31: the print has other words here",
+    "row": "v:Uddhava 11.11.32\tbhakti\tमां भजेत स तु सत्तमः\taccepted\tWho worships the Lord above all duties is best.\tVerse teaches this idea; evidence carries it.\n",
+    "to_sha256": "eb85dc9b6964aaa28d21b5bc4673e72b526f64b1f824227869eb916ccab56f12",
+    "verse": "v:Uddhava 11.11.32"
+   },
+   {
+    "concept": "lobha",
+    "evidence": "चातिलुब्धानां",
+    "from_sha256": "eb85dc9b6964aaa28d21b5bc4673e72b526f64b1f824227869eb916ccab56f12",
+    "kind": "withdraw",
+    "line": 2173,
+    "reason": "Twelve Uddhava Gita chapters moved to the 1916 Krishnacharya print, 2026-12-31: the print has other words here",
+    "row": "v:Uddhava 11.21.34\tlobha\tचातिलुब्धानां\taccepted\tThe very greedy are distracted by flowery talk.\tVerse teaches or plainly concerns this idea via the evidence\n",
+    "to_sha256": "5c52abe1cff76534ee933462ff673ded65f68e35587ce264b47e48d5cd216c50",
+    "verse": "v:Uddhava 11.21.34"
+   },
+   {
+    "concept": "bhakti",
+    "evidence": "कर्णपीयूषमासाद्य",
+    "from_sha256": "5c52abe1cff76534ee933462ff673ded65f68e35587ce264b47e48d5cd216c50",
+    "kind": "withdraw",
+    "line": 2400,
+    "reason": "Twelve Uddhava Gita chapters moved to the 1916 Krishnacharya print, 2026-12-31: the print has other words here",
+    "row": "v:Uddhava 11.6.44\tbhakti\tकर्णपीयूषमासाद्य\taccepted\tHearing the Lord's deeds makes devotees drop other wishes.\tVerse teaches this idea; evidence carries it.\n",
+    "to_sha256": "87da427f5b2165646be741628e5514c703a1036837076df8813a53a217dd732c",
+    "verse": "v:Uddhava 11.6.44"
    }
   ],
   "samples": {
@@ -2516,7 +2600,7 @@
     "unjudged": 0
    }
   },
-  "tags_sha256": "250b2a840858e5541e5a3672648136231840f8091cc8482cc6e7bf424bf51a14",
+  "tags_sha256": "87da427f5b2165646be741628e5514c703a1036837076df8813a53a217dd732c",
   "threshold": 0.9
  },
  "baseline": {

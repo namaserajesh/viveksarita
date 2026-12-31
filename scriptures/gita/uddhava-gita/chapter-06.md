@@ -2,7 +2,7 @@
 
 *Uddhava's plea (11.6.40 to 11.6.50)*
 
-11 verses (the Uddhava Gita begins at 11.6.40). Sanskrit: Sanskrit Wikisource, श्रीमद्भागवतपुराणम्/स्कन्धः ११/अध्यायः ६, revision 334434, corrected and checked as described in `README.md`. This base page and GRETIL go back to the same digital text, so their agreement here is a weaker check; the padaccheda page served as a second witness for the corrections. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English.
+11 verses (the Uddhava Gita begins at 11.6.40). Sanskrit: the Krishnacharya print of 1916, with a print of about 1902 beside it, as described in `README.md` ("Twelve chapters on a 1916 print"). English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English.
 
 
 ## 11.6.40
@@ -11,8 +11,9 @@
 
 EN (ours): Seeing this, O king, having heard what the Lord had said and seeing terrible omens, Uddhava, always devoted to Krishna,
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n688, its 11.6.40, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1067, read once on 2026-12-31: agrees in words.
 
 ## 11.6.41
 विविक्त उपसङ्गम्य जगतामीश्वरेश्वरम् ।  
@@ -20,8 +21,9 @@ Check: GRETIL: agrees.
 
 EN (ours): approached the lord of lords in private, bowed his head at his feet and, with joined palms, spoke to him.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL has a slip here; base reading kept.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n688, its 11.6.41, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1067, read once on 2026-12-31: agrees in words.
 
 ## 11.6.42
 *श्रीउद्धव उवाच*  
@@ -31,8 +33,9 @@ Check: GRETIL: GRETIL has a slip here; base reading kept.
 
 EN (ours): Uddhava said: God of gods, lord of yoga, whose name and fame are holy to hear and sing, surely you will withdraw this clan and leave the world, since though able you did not undo the brahmins' curse.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n688, its 11.6.42, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1067, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -42,19 +45,21 @@ Check: GRETIL: agrees.
 
 EN (ours): Keshava, I cannot bear to leave your lotus feet even for half a moment; my lord, take me to your own abode too.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n688, its 11.6.43, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1067, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
 ## 11.6.44
 तव विक्रीडितं कृष्ण नृणां परममङ्गलम् ।  
-कर्णपीयूषमासाद्य त्यजन्त्यन्यस्पृहां जनाः ॥11.6.44॥  
+कर्णपीयूषमास्वाद्य त्यजत्यन्यस्पृहां जनः ॥11.6.44॥  
 
 EN (ours): Krishna, your play is supremely auspicious for people; once they taste this nectar for the ears, they give up the wish for anything else.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL has a slip here; base reading kept.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n688, its 11.6.44, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1067, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -64,19 +69,21 @@ Check: GRETIL: GRETIL has a slip here; base reading kept.
 
 EN (ours): Lying, sitting, walking, standing, bathing, playing and eating with you, how can we devotees give you up, our dear self?
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n688, its 11.6.45, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1067, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
 ## 11.6.46
 त्वयोपभुक्तस्रग्गन्ध वासोऽलङ्कारचर्चिताः ।  
-उच्छिष्टभोजिनो दासास्तव मायां जयेम हि ॥11.6.46॥  
+उच्छिष्टभाजिनो दासास्तव मायां जयेम हि ॥11.6.46॥  
 
 EN (ours): Adorned with the garlands, scents, clothes and ornaments you have worn and eating what you leave, we your servants will surely overcome your maya.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n688, its 11.6.46, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1067, read once on 2026-12-31: differs in words, reading भोजिनः for भाजिनः; the base is kept.
 
 **Do not use in groups:** religion-specific.
 
@@ -86,8 +93,9 @@ Check: GRETIL: agrees.
 
 EN (ours): The sages who go girdled only by the wind, the ascetics who keep their seed drawn upward, calm and spotless renunciants, reach the abode called Brahman.
 
-Status: witness-checked  
-Check: GRETIL: variant: GRETIL reads vāta-vasanā (clad in the wind) where the base has वातरशना (girdled by the wind); base reading kept; GRETIL also has two small slips.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n688, its 11.6.48, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1067, read once on 2026-12-31: agrees in words. GRETIL reads vāta-vasanā (clad in the wind) for वातरशना (girdled by the wind).
 
 ## 11.6.48
 वयं त्विह महायोगिन्भ्रमन्तः कर्मवर्त्मसु ।  
@@ -95,8 +103,9 @@ Check: GRETIL: variant: GRETIL reads vāta-vasanā (clad in the wind) where the 
 
 EN (ours): But we, great yogi, wandering here on the paths of action, will cross the darkness that is hard to cross by talking of you with your devotees.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n688, its 11.6.48, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1067, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -107,7 +116,8 @@ Check: GRETIL: agrees.
 EN (ours): remembering and singing of your deeds and words, your walk, your smile, your glance and your jests, all done in the likeness of the human world.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n688, its 11.6.49, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1067, read once on 2026-12-31: agrees in words. Misprint corrected: the base prints विडम्बन्नम्; विडम्बनम् is the second print's.
 
 **Do not use in groups:** religion-specific.
 
@@ -118,5 +128,6 @@ Check: GRETIL: agrees.
 
 EN (ours): Shuka said: Petitioned in this way, O king, the Lord, son of Devaki, spoke to Uddhava, his dear servant devoted to him alone.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n689, its 11.6.50, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1067, read once on 2026-12-31: agrees in words.

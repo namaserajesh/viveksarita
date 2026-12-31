@@ -2,7 +2,7 @@
 
 *Krishna's glories*
 
-44 verses. Sanskrit: Sanskrit Wikisource, श्रीमद्भागवतपुराणम्/स्कन्धः ११/अध्यायः १६, revision 333447, corrected and checked as described in `README.md`. This base page and GRETIL go back to the same digital text, so their agreement here is a weaker check; the padaccheda page served as a second witness for the corrections. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English.
+44 verses. Sanskrit: the Krishnacharya print of 1916, with a print of about 1902 beside it, as described in `README.md` ("Twelve chapters on a 1916 print"). English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English.
 
 
 ## 11.16.1
@@ -12,8 +12,9 @@
 
 EN (ours): Uddhava said: You are Brahman, supreme, directly present, without beginning or end and unveiled; you are the protection, support, dissolution and origin of all things.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.16.1, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1101, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -23,19 +24,21 @@ Check: GRETIL: agrees.
 
 EN (ours): In beings high and low you are hard to know for those whose minds are untrained; the brahmins worship you as you truly are, Lord.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.16.2, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1102, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
 ## 11.16.3
-येषु येषु च भूतेषु भक्त्या त्वां परमर्षयः ।  
+येषु येषु च भावेषु भक्त्या त्वां परमर्षयः ।  
 उपासीनाः प्रपद्यन्ते संसिद्धिं तद्वदस्व मे ॥11.16.3॥  
 
 EN (ours): Tell me in which beings the great sages worship you with devotion and so attain perfection.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.16.3, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1102, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -45,8 +48,9 @@ Check: GRETIL: agrees.
 
 EN (ours): You move about hidden as the self of beings, maker of beings; you see them, but beings, bewildered by you, do not see you.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n705, its 11.16.4, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1102, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -57,7 +61,8 @@ Check: GRETIL: agrees.
 EN (ours): Whatever glories of yours there are on earth, in heaven, in the underworld and in every direction, great one, describe them to me; I bow to your lotus feet, which make every place holy.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaves n705 and n706, its 11.16.5, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1102, read once on 2026-12-31: agrees in words, apart from a misprint of its own (अनुभाविस्तास्ते for अनुभावितास्ते).
 
 **Do not use in groups:** religion-specific.
 
@@ -69,7 +74,8 @@ Check: GRETIL: agrees.
 EN (ours): The Lord said: Best of questioners, Arjuna asked me this same question on the battlefield, when he was about to fight his rivals.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.6, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1102, read once on 2026-12-31: agrees in words, apart from a misprint of its own (युषुत्सुना for युयुत्सुना).
 
 ## 11.16.7
 ज्ञात्वा ज्ञातिवधं गर्ह्यमधर्मं राज्यहेतुकम् ।  
@@ -77,8 +83,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Seeing that killing his kin for the sake of a kingdom was shameful and wrong, he drew back, thinking in worldly terms: "I am the killer, and these are the killed."
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.7, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1102, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** violence.
 
@@ -89,7 +96,8 @@ Check: GRETIL: agrees.
 EN (ours): Then that tiger among men, brought to understanding by my reasoning, spoke to me at the front of the battle just as you speak now.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.8, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1102, read once on 2026-12-31: agrees in words, apart from a misprint of its own (प्रतिवोधितः for प्रतिबोधितः).
 
 ## 11.16.9
 अहमात्मोद्धवामीषां भूतानां सुहृदीश्वरः ।  
@@ -97,8 +105,9 @@ Check: GRETIL: agrees.
 
 EN (ours): I am the self, Uddhava, of these beings, their friend and their ruler; I am all beings, and their support, origin and dissolution.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.9, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1102, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -108,8 +117,9 @@ Check: GRETIL: agrees.
 
 EN (ours): I am the goal of all that moves, time among those who measure, the balance of the gunas, and the inborn quality of whatever has qualities.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL has a slip here; base reading kept.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.10, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1102, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -119,8 +129,9 @@ Check: GRETIL: GRETIL has a slip here; base reading kept.
 
 EN (ours): Among things with qualities I am the cosmic thread, among the great the great principle, among the subtle the soul, and among things hard to conquer the mind.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.11, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1102, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -130,8 +141,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Among the Vedas I am Hiranyagarbha, among mantras the threefold Om, among letters the letter a, and among meters the three-footed Gayatri.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL shares the slip corrected below; word-boundary sandhi joined from the base page's split print; corrected च्छन्दुसामहम् → च्छन्दसामहम् (typo (GRETIL shares it); padaccheda page छन्दसाम्).
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.12, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1102, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -141,8 +153,9 @@ Check: GRETIL: GRETIL shares the slip corrected below; word-boundary sandhi join
 
 EN (ours): Among all the gods I am Indra, among the Vasus Agni, the carrier of oblations, among the Adityas Vishnu, and among the Rudras Nilalohita.
 
-Status: witness-checked  
-Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split print; corrected इन्द्रो ऽहं → इन्द्रोऽहं (stray space; GRETIL supports it).
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.13, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1102, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -152,8 +165,9 @@ Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split pr
 
 EN (ours): Among the brahmin sages I am Bhrigu, among the royal sages Manu, among the divine sages Narada, and among cows Kamadhenu.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.14, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -163,8 +177,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Among masters of the perfected I am Kapila, among birds Garuda, among the progenitors Daksha, and among the ancestors Aryaman.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.15, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -174,8 +189,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Know me, Uddhava, as Prahlada, lord of the asuras, among the Daityas, as the moon among stars and herbs, and as Kubera, lord of wealth, among yakshas and rakshasas.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.16, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -185,8 +201,9 @@ Check: GRETIL: agrees.
 
 EN (ours): I am Airavata among lordly elephants, Varuna lord of the waters among creatures of the sea, the sun among things that heat and shine, and the king among men.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.17, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -196,8 +213,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Among horses I am Uchchaihshravas, among metals gold, among those who restrain Yama, and among snakes Vasuki.
 
-Status: witness-checked  
-Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split print; corrected चाहम्सर्पाणा → चाहं सर्पाणा (word division (padaccheda page च अहं सर्पाणाम्)).
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.18, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -207,8 +225,9 @@ Check: GRETIL: agrees; word-boundary sandhi joined from the base page's split pr
 
 EN (ours): Among nagas I am Ananta, among horned and fanged beasts the lion, among the stages of life the fourth, and among the classes the first, sinless one.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.19, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** caste.
 
@@ -218,8 +237,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Among holy places I am the Ganga, among bodies of water the ocean, among weapons the bow, and among archers Shiva, destroyer of Tripura.
 
-Status: witness-checked  
-Check: GRETIL: agrees; an editor's "!" mark on the base page dropped.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.20, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -229,8 +249,9 @@ Check: GRETIL: agrees; an editor's "!" mark on the base page dropped.
 
 EN (ours): Among high places I am Meru, among impassable places the Himalaya, among trees the ashvattha, and among plants barley.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.21, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -240,8 +261,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Among priests I am Vasishtha, among knowers of Brahman Brihaspati, among generals Skanda, and among leaders Brahma, the unborn.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.22, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -251,8 +273,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Among sacrifices I am the study of the Veda, among vows non-violence, and among purifiers I am wind, fire, sun, water, speech and the self.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.23, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -262,8 +285,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Among yogas I am the stilling of the self, among those who seek victory I am sound counsel, among skills I am critical reasoning, and among theorists I am difference of opinion.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.25, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -273,19 +297,21 @@ Check: GRETIL: agrees.
 
 EN (ours): Among women I am Shatarupa, among men Svayambhuva Manu, among sages Narayana, and among celibates Sanatkumara.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.25, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
 ## 11.16.26
 धर्माणामस्मि सन्न्यासः क्षेमाणामबहिर्मतिः ।  
-गुह्यानां सुनृतं मौनं मिथुनानामजस्त्वहम् ॥11.16.26॥  
+गुह्यानां सूनृतं मौनं मिथुनानामजस्त्वहम् ॥11.16.26॥  
 
 EN (ours): Among duties I am renunciation, among ways to safety inner awareness, among secrets kind speech and silence, and among pairs Brahma.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.26, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -295,8 +321,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Among the watchful I am the year, among seasons spring, among months Margashirsha, and among stars Abhijit.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.27, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -306,19 +333,21 @@ Check: GRETIL: agrees.
 
 EN (ours): Among ages I am the age of truth, among the steadfast Devala and Asita, among the arrangers of the Veda Dvaipayana, and among poets Shukra, master of himself.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.29, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
 ## 11.16.29
 वासुदेवो भगवतां त्वं तु भागवतेष्वहम् ।  
-किम्पुरुषानां हनुमान्विद्याध्राणां सुदर्शनः ॥11.16.29॥  
+किम्पुरुषाणां हनुमान्विद्याध्राणां सुदर्शनः ॥11.16.29॥  
 
 EN (ours): Among Bhagavans I am Vasudeva, and among devotees you, Uddhava; among kimpurushas I am Hanuman, and among vidyadharas Sudarshana.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.29, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1103, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -328,8 +357,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Among gems I am the ruby, among beautiful things the lotus bud, among grasses kusha, and among oblations ghee made from cow's milk.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.30, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1104, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -339,8 +369,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Among the enterprising I am prosperity, among cheats the game of dice, among the forbearing forbearance, and among the virtuous virtue.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.31, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1104, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -350,8 +381,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Among the strong I am vigor and endurance; know me as the deeds of the Satvatas, and among their nine forms of worship I am the first and highest.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.32, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1104, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -362,7 +394,8 @@ Check: GRETIL: agrees.
 EN (ours): Among gandharvas I am Vishvavasu, among apsaras Purvachitti, among mountains steadiness, and in the earth its fragrance.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.33, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1104, read once on 2026-12-31: agrees in words, apart from a misprint of its own (पूर्वचित्तिगन्धर्वाप्सरसाम् for पूर्वचित्तिर्गन्धर्वाप्सरसाम्).
 
 **Do not use in groups:** religion-specific.
 
@@ -372,8 +405,9 @@ Check: GRETIL: agrees.
 
 EN (ours): I am the excellent taste of water, fire among the brilliant, the light of sun, moon and stars, and sound, the property of space.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.34, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1104, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -384,7 +418,8 @@ Check: GRETIL: agrees.
 EN (ours): Among those devoted to brahmins I am Bali, among heroes Arjuna, and among beings their existence, origin and dissolution.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.35, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1104, read once on 2026-12-31: agrees in words, apart from a misprint of its own (वलिरहं for बलिरहं).
 
 **Do not use in groups:** religion-specific.
 
@@ -394,8 +429,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Moving, speaking, excreting, grasping, pleasure, touch, sight, taste, hearing and smell: I am the power of all the senses.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL has a slip here; base reading kept.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n706, its 11.16.36, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1104, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -407,7 +443,8 @@ Check: GRETIL: GRETIL has a slip here; base reading kept.
 EN (ours): Earth, air, space, water and fire, ego and the great principle, the transformations, the person, the unmanifest, rajas, sattva, tamas and the supreme: I am all this, and also its enumeration, the knowledge of it and the ascertaining of truth.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaves n706 and n707, its 11.16.37, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1104, read once on 2026-12-31: agrees in words. Misprint corrected: the base prints वायुकाराश; वायुराकाश is the second print's.
 
 **Do not use in groups:** religion-specific.
 
@@ -418,7 +455,8 @@ Check: GRETIL: agrees.
 EN (ours): Without me, the lord, the soul, the gunas and what has gunas, the self of all and the all, nothing exists anywhere.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n707, its 11.16.38, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1104, read once on 2026-12-31: agrees in words. Misprint corrected: the base prints सवर्णे; सर्वेण is the second print's.
 
 **Do not use in groups:** religion-specific.
 
@@ -428,8 +466,9 @@ Check: GRETIL: agrees.
 
 EN (ours): In time I might count the atoms, but not my glories, for I create universes by the million.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n707, its 11.16.39, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1104, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -439,8 +478,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Wherever there is power, fortune, fame, lordship, modesty, renunciation, charm, good fortune, vigor, forbearance and knowledge, that is a part of me.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n707, its 11.16.40, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1104, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
@@ -451,7 +491,8 @@ Check: GRETIL: agrees.
 EN (ours): I have told you all these glories in brief; they are only modifications of the mind, things described in words.
 
 Status: witness-checked  
-Check: GRETIL: agrees.
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n707, its 11.16.41, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1104, read once on 2026-12-31: agrees in words, apart from a misprint of its own (सर्वा for सर्वाः, सङ्क्षेपण for सङ्क्षेपेण).
 
 ## 11.16.42
 वाचं यच्छ मनो यच्छ प्राणान्यच्छेन्द्रियाणि च ।  
@@ -459,8 +500,9 @@ Check: GRETIL: agrees.
 
 EN (ours): Rein in your speech, rein in your mind, rein in your breath and your senses; rein in the self by the self, and you will not set out on the road of rebirth again.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL has a slip here; base reading kept.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n707, its 11.16.42, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1105, read once on 2026-12-31: agrees in words.
 
 ## 11.16.43
 यो वै वाङ्मनसी सम्यगसंयच्छन्धिया यतिः ।  
@@ -468,16 +510,18 @@ Check: GRETIL: GRETIL has a slip here; base reading kept.
 
 EN (ours): For the renunciant who does not fully restrain speech and mind with his intellect, vows, austerity and charity leak away like water from an unbaked pot.
 
-Status: witness-checked  
-Check: GRETIL: GRETIL shares the slip corrected below; word-boundary sandhi joined from the base page's split print; corrected संयगसंयच्छन् → सम्यगसंयच्छन् (spelling (GRETIL shares the slip); padaccheda page सम्यक्).
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n707, its 11.16.43, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1105, read once on 2026-12-31: agrees in words.
 
 ## 11.16.44
-तस्माद्वचो मनः प्राणान्नियच्छेन्मत्परायणः ।  
+तस्मान्मनो वचः प्राणान्नियच्छेन्मत्परायणः ।  
 मद्भक्तियुक्तया बुद्ध्या ततः परिसमाप्यते ॥11.16.44॥  
 
 EN (ours): So one devoted to me should restrain speech, mind and breath; with an intellect joined to devotion to me, one's task is then complete.
 
-Status: witness-checked  
-Check: GRETIL: agrees.
+Status: print-checked  
+Edition: krishnacharya-bhagavata-1916-2  
+Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sriduoft` leaf n707, its 11.16.44, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Gujarati Press print of about 1902, archive.org `grws-shrimad-bhagavata-purana-by-vyasa-bhavartha-dipika` leaf n1105, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
