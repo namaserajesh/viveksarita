@@ -21,7 +21,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 बार्हस्पत्य स वै नात्र साधुर्वै दुर्जनेरितैः ।  
 दुरुक्तैर्भिन्नमात्मानं यः समाधातुमीश्वरः ॥11.23.2॥  
 
-EN (ours): The Lord said: Disciple of Brihaspati, there is hardly a good person in this world able to steady his mind once it has been pierced by the harsh words of the wicked.
+EN (ours): The Lord said: Disciple of Brihaspati, there is truly no good person in this world able to steady his mind once it has been pierced by the harsh words of the wicked.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -31,7 +31,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 न तथा तप्यते विद्धः पुमान्बाणैः सुमर्मगैः ।  
 यथा तुदन्ति मर्मस्था ह्यसतां परुषेषवः ॥11.23.3॥  
 
-EN (ours): A man pierced in the vitals by arrows does not suffer as much as when the arrow-like harsh words of the wicked lodge in his heart and torment him.
+EN (ours): A man pierced by arrows that go deep into the vitals does not suffer as much as when the arrow-like harsh words of the wicked lodge in his heart and torment him.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -513,7 +513,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 जनस्तु हेतुः सुखदुःखयोश्चेत्किमात्मनश्चात्र ह भौमयोस्तत् ।  
 जिह्वां क्वचित्सन्दशति स्वदद्भिस्तद्वेदनायां कतमाय कुप्येत् ॥11.23.50॥  
 
-EN (ours): If other people are the cause of happiness and sorrow, what has the self to do with it, since that is a matter between bodies? If someone sometimes bites his tongue with his own teeth, whom should he be angry with for the pain?
+EN (ours): If other people are the cause of happiness and sorrow, what has the self to do with it? That is a matter between bodies. If someone sometimes bites his tongue with his own teeth, whom should he be angry with for the pain?
 
 Status: witness-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -596,7 +596,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 निर्विद्य नष्टद्रविणो गतक्लमः प्रव्रज्य गां पर्यटमान इत्थम् ।  
 निराकृतोऽसद्भिरपि स्वधर्मादकम्पितोऽमूं मुनिराह गाथाम् ॥11.23.58॥  
 
-EN (ours): The Lord said: Disillusioned after his wealth was lost, his sorrow gone, having renounced the world and wandering the earth in this way, though rejected by the wicked and unshaken from his duty, the sage sang this song.
+EN (ours): The Lord said: Disillusioned after his wealth was lost, his sorrow gone, having renounced the world and wandering the earth in this way, unshaken from his duty even though the wicked rejected him, the sage sang this song.
 
 Status: witness-checked  
 Edition: krishnacharya-bhagavata-1916-2  

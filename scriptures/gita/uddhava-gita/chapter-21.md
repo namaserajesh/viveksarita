@@ -52,7 +52,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 भूम्यम्ब्वग्न्यनिलाकाशा भूतानां पञ्चधातवः ।  
 आब्रह्मस्थावरादीनां शारीरा आत्मसंयताः ॥11.21.5॥  
 
-EN (ours): Earth, water, fire, air and space are the five elements of all bodies, from Brahma down to plants, joined with the self.
+EN (ours): Earth, water, fire, air and space are the five elements of all bodies, from Brahma down to plants, and are bound to the self.
 
 Status: witness-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -82,7 +82,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 अकृष्णसारो देशानामब्रह्मण्योऽशुचिर्भवेत् ।  
 कृष्णसारोऽप्यसौवीर कीकटासंस्कृतेरिणम् ॥11.21.8॥  
 
-EN (ours): Among places, one without the black antelope, or where brahmins are not honored, is impure; even with the black antelope, Sauvira and Kikata are impure, as are unconsecrated and barren lands.
+EN (ours): Among places, one without the black antelope, or where brahmins are not honored, is impure; even with the black antelope, Kikata without good people is impure, as are unconsecrated and barren lands.
 
 Status: witness-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -368,7 +368,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 एवं पुष्पितया वाचा व्याक्षिप्तमनसां नृणाम् ।  
 मानिनां चातिस्तब्धानां मद्वार्तापि न रोचते ॥11.21.34॥  
 
-EN (ours): For people whose minds are distracted by such flowery talk, proud and very greedy, even talk of me holds no appeal.
+EN (ours): For people whose minds are distracted by such flowery talk, proud and utterly unbending, even talk of me holds no appeal.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  

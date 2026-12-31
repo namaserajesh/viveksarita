@@ -190,6 +190,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   1902 beside it (Rajesh Namase, 2026-12-31). 56 verses changed in a word or in word order. 459 verses are now
   `print-checked` and 61 `witness-checked`. Verse numbers and page addresses stay the same. Four concept tags were mended and
   four withdrawn. The English lines follow in the next change.
+- English meanings of 30 Uddhava Gita verses in those twelve chapters: most follow the print's words, a few were unclear or
+  wrong before and were found by the second reader who checked them against the Sanskrit. The guidance texts that rest on
+  these verses were read again and still hold.
 - The five Atharvaveda verses rest on the Ajmer print, read a second time from the page images. No word changed. The print is
   now dated about 1900 from its title page (Samvat 1957); the library had called it an 1879 book after the archive's catalog.
 - Vidura Niti rests on a printed edition from before 1930: the Kumbakonam print of 1907, every page read twice

@@ -173,7 +173,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 अत्रापि कर्मणां कर्तुरस्वातन्त्र्यं च लक्ष्यते ।  
 भोक्तुश्च दुःखसुखयोः को न्वर्थो विवशं भजेत् ॥11.10.17॥  
 
-EN (ours): In that case too the doer of actions and the enjoyer of pleasure and pain is plainly dependent; what good can come to one who is helpless?
+EN (ours): Here too the doer of actions and the enjoyer of pleasure and pain is plainly dependent; what good can come to one who is helpless?
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -390,7 +390,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 एतदच्युत मे ब्रूहि प्रश्नं प्रश्नविदां वर ।  
 नित्यमुक्तो नित्यबद्ध एक एवेति मे भ्रमः ॥11.10.37॥  
 
-EN (ours): Explain this to me, Achyuta, best of those who understand questions: one and the same soul is called ever bound and ever free, and that puzzles me.
+EN (ours): Explain this to me, Achyuta, best of those who understand questions: one and the same soul is called ever free and ever bound, and that puzzles me.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  

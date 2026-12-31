@@ -101,7 +101,7 @@ The Wikisource padaccheda pages (उद्धवगीता २ to ६) run one
 
 | Situation | Verse | Line | Our meaning |
 |---|---|---|---|
-| Stung by a harsh remark | **11.23.3** | न तथा तप्यते विद्धः पुमान्बाणैः सुमर्मगैः। यथा तुदन्ति मर्मस्था ह्यसतां परुषेषवः | A man pierced in the vitals by arrows does not suffer as much as when the arrow-like harsh words of the wicked lodge in his heart |
+| Stung by a harsh remark | **11.23.3** | न तथा तप्यते विद्धः पुमान्बाणैः सुमर्मगैः। यथा तुदन्ति मर्मस्था ह्यसतां परुषेषवः | A man pierced by arrows that go deep into the vitals does not suffer as much as when the arrow-like harsh words of the wicked lodge in his heart |
 | Insulted, cheated, envied, harassed (11.22.58 lists them) | **11.22.59** | श्रेयस्कामः कृच्छ्रगत आत्मनात्मानमुद्धरेत् | One who seeks his own good, though in distress, should lift himself up by himself |
 | Before picking a fight | **11.23.48** | कुर्वन्त्यसद्विग्रहमत्र मर्त्यैर्मित्राण्युदासीनरिपून्विमूढाः | Deluded people pick pointless fights with other mortals here, sorting them into friends, neutrals and enemies (the first half: without first conquering the mind) |
 | Nobody else gives you sorrow | **11.23.59** | सुखदुःखप्रदो नान्यः पुरुषस्यात्मविभ्रमः | No one else gives a person happiness or sorrow; it is the self's own confusion |

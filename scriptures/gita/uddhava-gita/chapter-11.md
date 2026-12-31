@@ -450,7 +450,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 सूर्योऽग्निर्ब्राह्मणो गावो वैष्णवः खं मरुज्जलम् ।  
 भूरात्मा सर्वभूतानि भद्र पूजापदानि मे ॥11.11.42॥  
 
-EN (ours): The sun, fire, brahmins, cows, the Vaishnava, the sky, wind, water, earth, one's own self and all beings: these, good man, are the places where I am worshiped.
+EN (ours): The sun, fire, the brahmin, cows, the Vaishnava, the sky, wind, water, earth, one's own self and all beings: these, good man, are the places where I am worshiped.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  

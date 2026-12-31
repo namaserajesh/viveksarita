@@ -46,7 +46,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 अणिमा महिमा मूर्तेर्लघिमा प्राप्तिरिन्द्रियैः ।  
 प्राकाश्यं श्रुतदृष्टेषु शक्तिप्रेरणमीशिता ॥11.15.4॥  
 
-EN (ours): Becoming as small as an atom, as great as one wishes, or as light as one wishes, reaching anything through the senses, enjoying whatever is heard of or seen, and directing the powers of others;
+EN (ours): Becoming as small as an atom, as great as one wishes, or as light as one wishes, reaching anything through the senses, bringing to clear view whatever is heard of or seen, and directing the powers of others;
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -120,7 +120,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 महत्यात्मन्मयि परे यथासंस्थं मनो दधत् ।  
 महिमानमवाप्नोति भूतानां च पृथक्पृथक् ॥11.15.11॥  
 
-EN (ours): One who fixes his mind on me as the great principle, mahat, as it stands, gains the power of greatness, and of each element in turn.
+EN (ours): One who fixes his mind on me, the supreme, as the great self, mahat, letting the mind take that same form, gains the power of greatness, and likewise the greatness of each element in turn.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -156,7 +156,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 महत्यात्मनि यः सूत्रे धारयेन्मयि मानसम् ।  
 प्राकाश्यं पारमेष्ठ्यं मे विन्दतेऽव्यक्तजन्मनः ॥11.15.14॥  
 
-EN (ours): One who fixes his mind on me as the great self, the cosmic thread, gains the power of fulfilled desire, the supremacy of me whose birth is unmanifest.
+EN (ours): One who fixes his mind on me as the great self, the cosmic thread, gains the power of bringing things to clear view, my supreme power as the one born from the unmanifest.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -228,7 +228,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 चक्षुस्त्वष्टरि संयोज्य त्वष्टारमपि चक्षुषि ।  
 मां तत्र मनसा ध्यायन्विश्वं पश्यति सूक्ष्मदृक् ॥11.15.20॥  
 
-EN (ours): Joining the eye to the sun and the sun to the eye, and meditating there on me with the mind, one sees the whole world from afar.
+EN (ours): Joining the eye to the sun and the sun to the eye, and meditating there on me with the mind, one sees the whole world with subtle sight.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -336,7 +336,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 अग्न्यादिभिर्न हन्येत मुनेर्योगमयं वपुः ।  
 मद्योगश्रान्तचित्तस्य यादसामुदकं यथा ॥11.15.29॥  
 
-EN (ours): The yoga-made body of a sage whose mind is calmed by my yoga cannot be harmed by fire and the like, as water does not harm creatures that live in it.
+EN (ours): The yoga-made body of a sage whose mind has come to rest through my yoga cannot be harmed by fire and the like, as water does not harm creatures that live in it.
 
 Status: witness-checked  
 Edition: krishnacharya-bhagavata-1916-2  

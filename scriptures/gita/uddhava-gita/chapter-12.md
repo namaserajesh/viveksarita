@@ -40,7 +40,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 विद्याधरा मनुष्येषु वैश्याः शूद्राः स्त्रियोऽन्त्यजाः ।  
 रजस्तमःप्रकृतयस्तस्मिंस्तस्मिन्युगेऽनघ ॥11.12.4॥  
 
-EN (ours): vidyadharas and, among humans, traders, laborers, women and outcastes, people whose nature was rajas and tamas, in age after age,
+EN (ours): vidyadharas and, among humans, traders, laborers, women and outcastes, people whose nature was rajas and tamas, in age after age, sinless one,
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -76,7 +76,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 ते नाधीतश्रुतिगणा नोपासितमहत्तमाः ।  
 अव्रतातप्ततपसः सत्सङ्गान्मामुपागताः ॥11.12.7॥  
 
-EN (ours): They had not studied the Vedas or served great teachers, nor kept vows or practiced austerities; they came to me through their closeness to me.
+EN (ours): They had not studied the Vedas or served great teachers, nor kept vows or practiced austerities; they came to me through the company of the good.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  
@@ -202,7 +202,7 @@ Check: base: the Krishnacharya print of 1916, archive.org `srimadbhagavatam01sri
 यथानलः खेऽनिलबन्धुरूष्मा बलेन दारुण्यधिमथ्यमानः ।  
 अणुः प्रजातो हविषा समिध्यते तथैव मे व्यक्तिरियं हि वाणी ॥11.12.18॥  
 
-EN (ours): As fire, latent as heat in space and friend of the wind, is born tiny when wood is churned hard and grows with oblations, so this speech is my manifestation.
+EN (ours): As fire, latent as heat in space and friend of the wind, is born tiny when wood is churned hard and is kindled by the oblation, so this speech is my manifestation.
 
 Status: print-checked  
 Edition: krishnacharya-bhagavata-1916-2  
