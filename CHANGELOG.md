@@ -91,6 +91,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ### Fixed
 - The introduction to the topic of enemies no longer rests on Chanakya 7.10, whose reading is not settled: its README says
   not to quote it (Rajesh Namase, 2026-12-31).
+- Chanakya 7.10 carries `Guide: no`, so no answer and no topic page offers it as a line to quote until its reading is
+  settled. The verse stays in its chapter (Rajesh Namase, 2026-12-31).
 - Mandukya Karika (unreleased): all 215 verses were copied twice more from the page images, blind, by separate readers,
   and compared by script (GitHub issue #235, F3). 209 verses agree in every letter; the page was looked at again for the
   other six. Six spellings that waited for two reads now follow the print (3.10, 3.45, 4.1, 4.24, 4.86, 4.96), and four

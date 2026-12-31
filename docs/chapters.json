@@ -7320,19 +7320,23 @@
   "text": "Chanakya",
   "title": "Chanakya Niti, chapter 7: सप्तमोऽध्यायः",
   "verses": {
-   "108": {
+   "100": {
+    "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 39, leaf n42; two independent reads agree with this text, which prints the first word वाहु). Corrected 2026-11-22: राज्ञां → राज्ञो, ब्रह्मणो ब्राह्मविद्बली → ब्राह्मणो ब्रह्मविद्बली (1905 print; the second copy also reads राज्ञो and ब्रह्मवित्).",
+    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n42/mode/1up"
+   },
+   "109": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n42, one reading): agrees apart from spelling.",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n42/mode/1up"
    },
-   "117": {
+   "118": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n42, one reading): it reads पुनराश्रयन्तः for our पुनराश्रयन्ते; ours kept.",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n42/mode/1up"
    },
-   "128": {
+   "129": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n43, one reading): it reads परिस्रव for our परीवाह; ours kept.",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n43/mode/1up"
    },
-   "137": {
+   "138": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n43, one reading): agrees apart from spelling.",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n43/mode/1up"
    },
@@ -7340,27 +7344,27 @@
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n40, one reading): agrees apart from spelling.",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n40/mode/1up"
    },
-   "148": {
+   "149": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n43, one reading): agrees apart from spelling. Corrected: ब्राहणतर्पणं → ब्राह्मणतर्पणं (typo; second Wikisource copy reads ब्राह्मण).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n43/mode/1up"
    },
-   "161": {
+   "162": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n44, one reading): agrees apart from spelling.",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n44/mode/1up"
    },
-   "174": {
+   "175": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n44, one reading): it reads करिकपोल for our करिकपाल; लभ्यते for our प्राप्यते; ours kept.",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n44/mode/1up"
    },
-   "185": {
+   "186": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n44, one reading): agrees apart from spelling.",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n44/mode/1up"
    },
-   "194": {
+   "195": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n45, one reading): agrees apart from spelling (printed सौचमिन्द्रियनिग्रहः).",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n45/mode/1up"
    },
-   "203": {
+   "204": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n45, one reading): agrees apart from spelling.",
     "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n45/mode/1up"
    },
@@ -7397,10 +7401,6 @@
    },
    "90": {
     "check": "second Wikisource copy: agrees apart from spelling; 1905 print: checked (reads प्रतिलोमेन दुर्बलम्; unresolved variant, do not quote)."
-   },
-   "99": {
-    "check": "second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 39, leaf n42; two independent reads agree with this text, which prints the first word वाहु). Corrected 2026-11-22: राज्ञां → राज्ञो, ब्रह्मणो ब्राह्मविद्बली → ब्राह्मणो ब्रह्मविद्बली (1905 print; the second copy also reads राज्ञो and ब्रह्मवित्).",
-    "print_url": "https://archive.org/details/ChanakyaNeetiDarpan1905KhemrajPublishers/page/n42/mode/1up"
    }
   }
  },
