@@ -54,7 +54,7 @@ EN (ours): But one who is deluded, or of small intellect, and desires webs of at
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 54, page image read twice independently on 2026-12-24 (leaf n87; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 432, page image read twice independently on 2026-12-24: differs in words, reading सिद्धिसाधनैर्योगैस्तानि for स सिद्धिसाधनैर्योगैस्तानि.
 
-**Do not use in groups:** Never quote to mock someone's intelligence or practice, or to someone who is being sold special powers: it says that such powers can be gained, and calls the one who wants them deluded. Readable, never guidance.
+**Do not use in groups:** Never quote to mock someone's intelligence or practice, or to someone who is being sold special powers: it says that such powers can be gained, and calls the one who wants them deluded. No yoga gives special powers; that claim is not true. Readable, never guidance.
 
 ## 4.6
 
@@ -66,7 +66,7 @@ EN (ours): The methods of substance, mantra, rite and time give good attainments
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 54, page image read twice independently on 2026-12-24 (leaf n87; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 432, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone who is being sold mantras, rites or substances for special powers: the first sentence taken alone would recommend them. Never quote it to mock someone's rites. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who is being sold mantras, rites or substances for special powers: the first sentence taken alone would recommend them. Never quote it to mock someone's rites. Substances, mantras and rites do not give special powers; that claim is not true. Readable, never guidance.
 
 ## 4.7
 
@@ -77,6 +77,8 @@ EN (ours): One in whom any wish is found achieves an attainment, ah! For one wit
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 54, page image read twice independently on 2026-12-24 (leaf n87; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 432 and 433, page image read twice independently on 2026-12-24: differs in words, reading काचित्सा for काचित्स.
+
+**Do not use in groups:** Never quote to someone who is being sold special powers, or as a promise that wanting a thing brings it: it says that one in whom any wish is found achieves an attainment. No wish gives special powers; that claim is not true. Readable, never guidance.
 
 ## 4.8
 
@@ -397,7 +399,7 @@ EN (ours): Being certain, I am the ground of the whole world, a solid mass of tr
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 59, page image read twice independently on 2026-12-24 (leaf n92; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 434, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone bereaved: "becomes free of grief" is said of a sage who knows the self and would sound like a demand. Readable, never guidance.
+**Do not use in groups:** Never quote to someone bereaved: "becomes free of grief" is said of a sage who knows the self and would sound like a demand. Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Readable, never guidance.
 
 ## 4.36
 

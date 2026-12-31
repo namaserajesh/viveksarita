@@ -20,7 +20,7 @@ EN (ours): Pratardana, the son of Divodasa, came to the dear abode of Indra by b
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed pp. 170 and 171, page image read twice independently on 2026-12-24 (leaves n182 and n183; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed pp. 140 and 141, page image read twice independently on 2026-12-24: differs in words: it reads सत्या देवतेयाय for सत्यादेव नेयाय; it reads त्वाष्ट्रमहनमरुङ्मुखान् यतीन् सालावृकेभ्यः for त्वाष्ट्रमहनमवाङ्मुखान्यतीन्सालावृकेभ्यः; it reads कालकाश्यांतस्य for कालकाश्यांस्तस्य; it reads मीयते स for नामीयते स; it lacks न between मातृवधेन and पितृवधेन; it reads मुखं नीलं for मुखान्नीलं.
 
-**Do not use in groups:** Never quote to anyone who has done, suffered or is weighing violence, or to anyone grieving a pregnancy that ended: it says that no deed, not even the killing of a parent or of an unborn child, harms the world of one who understands Indra, and it could be used to excuse a crime or would wound. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone who has done, suffered or is weighing violence, or to anyone grieving a pregnancy that ended: it says that no deed, not even the killing of a parent or of an unborn child, harms the world of one who understands Indra, and it could be used to excuse a crime or would wound. Understanding excuses no killing and no theft; that claim is not true. Readable, never guidance.
 
 ## 3.2
 

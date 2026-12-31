@@ -369,7 +369,7 @@ Places marked as uncertain:
 
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
-| Happiness that cannot be described in speech | **4.3.9** | न शक्यते वर्णयितुं गिरा तदा स्वयं तदन्तःकरणेन गृह्यते | The happiness that comes to thought whose stains samadhi has washed away, and which is settled in the self, cannot then be described in speech. It is grasped by oneself, by the inner instrument. Quote the second line only, for oneself; the first line speaks of the happiness of thought whose stains samadhi has washed away and which is settled in the self. |
+| Happiness that cannot be described in speech | **4.3.9** | समाधिनिर्धूतमलस्य चेतसो निवेशितस्यात्मनि यत् सुखं लभेत् । न शक्यते वर्णयितुं गिरा तदा स्वयं तदन्तःकरणेन गृह्यते | The happiness that comes to thought whose stains samadhi has washed away, and which is settled in the self, cannot then be described in speech. It is grasped by oneself, by the inner instrument. Quote the whole verse, for oneself. |
 | Lord of all, self of all, doer of all works | **4.4.3** | विश्वेश्वर नमस्तुभ्यं विश्वात्मा विश्वकर्मकृत् | Lord of all, homage to you. You are the self of all, the doer of all works, the enjoyer of all, the one of all maya, whose delight is in the play of all, the master. Quote the first line only, for oneself; the second line calls him the enjoyer of all, the one of all maya, whose delight is in the play of all. |
 
 ## Do not use in groups
@@ -453,6 +453,9 @@ praised as all the gods; 4.4.4, homage to the self at peace.
   draft introduction was reviewed sentence by sentence and rewritten; it is still a draft waiting for
   approval. In `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit,
   English line or status was changed.
+- **2026-12-31, later review of stage 4.** Index B 4.3.9 now quotes the whole verse, since the word for
+  happiness stands in its first line. 34 passages carry a caution line, as before. No Sanskrit, English line or
+  status was changed.
 
 ## Not yet done
 

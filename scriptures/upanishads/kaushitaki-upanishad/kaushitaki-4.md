@@ -40,6 +40,8 @@ EN (ours): This very Balaki (said): The very person who is in the moon, that ver
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 173, page image read twice independently on 2026-12-24 (leaf n185; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 157, page image read twice independently on 2026-12-24: differs in words, reading होवाच बालाकिर्य for एवैष बालाकिर्य; राजन्नस्यात्मेति for राजान्नस्यात्मेति.
 
+**Do not use in groups:** Never quote to support a teacher who claims to stand above other people, or to someone in mania or with delusions of greatness: meditating so, one becomes the self of food. Readable, never guidance.
+
 ## 4.4
 
 सहोवाच बालाकिर्य एवैष विद्युति  
@@ -52,6 +54,8 @@ EN (ours): Balaki said: The very person who is in the lightning, this very one I
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 173, page image read twice independently on 2026-12-24 (leaf n185; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 157, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** Never quote to support a teacher who claims to stand above other people, or to someone in mania or with delusions of greatness: meditating so, one becomes a self in brilliance. Readable, never guidance.
+
 ## 4.5
 
 स होवाच बालाकिर्य एवैष स्तनयित्नौ पुरुष एतमेवाहं ब्रह्मो-  
@@ -62,6 +66,8 @@ EN (ours): Balaki said: The very person who is in the thunder, this very one I m
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed pp. 173 and 174, page image read twice independently on 2026-12-24 (leaves n185 and n186; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed pp. 157 and 158, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to support a teacher who claims to stand above other people, or to someone in mania or with delusions of greatness: meditating so, one becomes the self of sound. Readable, never guidance.
 
 ## 4.6
 
@@ -76,7 +82,7 @@ EN (ours): Balaki said: The very person who is in space, that very one I meditat
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 158, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to someone who longs for a child or has lost one, or to a family in which someone died young: it promises offspring and no death before its time to one who meditates so, and would sound like blame. Meditation does not prevent death before its time; that promise is not true. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who longs for a child or has lost one, or to a family in which someone died young: it promises offspring and no death before its time to one who meditates so, and would sound like blame. No meditation gives children or prevents death before its time; those promises are not true. Readable, never guidance.
 
 ## 4.7
 
@@ -116,6 +122,8 @@ EN (ours): Balaki said: The very person who is in the waters, that very one I me
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 174, page image read twice independently on 2026-12-24 (leaf n186; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 159, page image read twice independently on 2026-12-24: differs in words, reading नाम्नोऽस्यात्मेति for नाम्न्यस्यात्मेति; नाम्नोऽस्यात्मा for नाम्न्यस्यात्मा.
+
+**Do not use in groups:** Never quote to support a teacher who claims to stand above other people, or to someone in mania or with delusions of greatness: meditating so, one becomes the self in its name. Readable, never guidance.
 
 ## 4.10
 

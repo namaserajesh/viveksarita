@@ -228,7 +228,7 @@ EN (ours): This Brahman indeed shines when one speaks with speech. Then it dies 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed pp. 169 and 170, page image read twice independently on 2026-12-24 (leaves n181 and n182; see README.md), the two reads agreeing on every letter. The print has यन्न वलति, a slip of type; यन्न वदति is stored, with the witness. The print has यच्छोत्रेण, a slip of type; यच्छ्रोत्रेण is stored, the word as it stands in 2.14; the witness lacks the sentence. The print has तुस्तूर्षमाणो, a slip of type; तुस्तूर्षमाणौ is stored, the dual that the two mountains need, an ending the witness has too. Witness: the 1921 Adyar print, printed pp. 134 and 135, page image read twice independently on 2026-12-24: differs in words, reading प्राणः for प्राण एतद्वै ब्रह्म दीप्यते यच्छ्रोत्रेण शृणोत्यथैतन्म्रियते यन्न शृणोति तस्य मन एव तेजो गच्छति प्राणं प्राण; कॢप्ता for सृप्ता; पर्वतावभिप्रवर्तयातां for पर्वतावभिप्रवर्तेयातां; तस्त्वर्षमाणौ for तुस्तूर्षमाणौ; त्रीणि वीयाताम् अथ for स्तृण्वीयातामथ; एनं सर्वे for एवं सर्वे.
 
-**Do not use in groups:** Never quote to anyone in a quarrel or full of anger, to someone who feels cursed or hated, or to the bereaved: it says that the enemies of one who knows this die around that person, and it could be heard as a wish for death or as the reason for one. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone in a quarrel or full of anger, to someone who feels cursed or hated, or to the bereaved: it says that the enemies of one who knows this die around that person, and it could be heard as a wish for death or as the reason for one. No one's knowing kills an enemy; that claim is not true. Readable, never guidance.
 
 ## 2.14
 

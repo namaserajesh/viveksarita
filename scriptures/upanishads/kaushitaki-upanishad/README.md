@@ -31,7 +31,7 @@ Guide with a `Guide: yes` line.
 
 > The Kaushitaki Upanishad is a teaching in four chapters on where the dead go, breath as Brahman (the highest reality), and the self that knows (1.2, 2.1, 3.2). Chitra Gargyayani, about to offer a sacrifice, questions Shvetaketu, who does not know and goes to his
 > father Aruni; father and son come together, fuel in hand, as pupils (1.1). Those who depart from this world
-> all go to the moon, and are born here again as worm, moth, bird, tiger, lion, fish or person, according to
+> all go to the moon; it lets go the one who answers it, and people are born here again as worm, moth, bird, tiger, lion, fish or person, according to
 > deeds and knowledge (1.2). The way of the gods leads the one who knows through the worlds of Agni, Vayu,
 > Varuna, Aditya, Indra and Prajapati to the world of Brahman (1.3), where five hundred Apsarases (heavenly women) adorn that
 > person, good and bad deeds are shaken off, and Brahma questions that person: Who are you, and by what are
@@ -48,7 +48,7 @@ Guide with a `Guide: yes` line.
 > Indra, who has killed the three-headed son of Tvashtri and given the ascetics to the wild dogs, tells
 > Pratardana to understand him alone as breath, the self of knowing, life and the deathless (3.1, 3.2). Indra also says that no deed harms the world of one who understands him, not the killing of a mother, a father or an unborn child (3.1); understanding excuses no killing and no theft, and that claim is not true. Breath
 > and knowing are one, as dreamless sleep and dying show (3.3, 3.4), and speech, nose, sight, hearing, tongue,
-> hands, body, organ of generation, feet and mind are limbs of knowing, each with its measure of beings (3.5
+> hands, body, organ of generation, feet and knowing itself are limbs of knowing, each with its measure of beings (3.5
 > to 3.7), so one should know the speaker, not speech, and the knower (3.8, 3.9).
 >
 > Gargya Balaki, learned and well known, comes to Ajatashatru of Kashi to tell him of Brahman (4.1). Balaki
@@ -57,7 +57,7 @@ Guide with a `Guide: yes` line.
 > each aside with his own meditation and its fruit (4.2 to 4.17). Balaki is silent and comes as a student, and
 > beside a sleeper Ajatashatru teaches the self that becomes one in breath in dreamless sleep and spreads out
 > again on waking, as sparks from a blazing fire, entered into the body to the tips of the nails (4.18, 4.19),
-> on which the selves depend as a chief's people on a chief (4.20). Its rites and meditations promise a treasure, another person's love, children who do not die first, a son's hundred years, victory and no death before its time (2.3, 2.4, 2.8, 2.10, 2.11, 4.6, 4.7, 4.13, 4.14); no rite or meditation gives those things, and those promises are not true. Its blessings name sons and no daughters (2.10, 2.11). A moon rite wishes that an enemy's life, children and animals waste away, and calls the Brahmin the mouth that eats kings and the king the mouth that eats the people (2.9); another passage says that the enemies of one who knows die around that person (2.13).
+> on which the selves depend as a chief's people on a chief (4.20). Its rites and meditations promise a treasure, another person's love, the removal of evil, children who do not die first, a son's hundred years, a full span of life, a place above all beings, offspring, victory, power over others, a child like oneself, a companion, and no unconsciousness or death before its time (2.3, 2.4, 2.7, 2.8, 2.10, 2.11, 3.2, 4.2, 4.6 to 4.8, 4.10 to 4.14); no rite or meditation gives those things, and those promises are not true. Its blessings name sons and no daughters (2.10, 2.11). A moon rite wishes that an enemy's life, children and animals waste away, and calls the Brahmin the mouth that eats kings and the king the mouth that eats the people (2.9); another passage says that the enemies of one who knows die around that person (2.13).
 
 ## Numbering
 
@@ -530,7 +530,7 @@ of guidance until a passage is given a `Guide: yes` line. The whole text speaks 
 above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
 "Not yet done", each tested against its passage; no lead was dropped. Leads that named two passages together
 (2.1 and 2.2; 4.16 and 4.17) carry a line in each passage. Cautions for 4.2 and 4.8 were added on
-review (2026-12-29 and 2026-12-30).
+review (2026-12-29 and 2026-12-30), and for 4.3, 4.4, 4.5 and 4.9 on 2026-12-31.
 
 | Passages | Why |
 |---|---|
@@ -550,10 +550,10 @@ review (2026-12-29 and 2026-12-30).
 | 2.9 | Never quote to anyone in a quarrel: it wishes that an enemy's life, children and animals waste away. Never quote it as if it approved of rulers or the privileged living off the people, or to someone who feels used in that way. Never quote to or about anyone by caste: it calls the Brahmin the mouth that eats kings, and the king the mouth that eats the people. Never guidance |
 | 2.10 | Never quote to a parent who has lost a child or fears for one, or to a couple without children: it promises that offspring do not die before one who performs a rite. Never quote to a wife or a couple in difficulty: it speaks of a husband touching his wife as they lie down. No rite keeps offspring from dying before a parent; that promise is not true. Never guidance |
 | 2.11 | Never quote to a parent who has lost a child, to someone without children, or to a family as a reason to prefer sons: it blesses a living son with a hundred years and names no daughter. A blessing does not give a son a hundred years; that promise is not true. Never guidance |
-| 2.13 | Never quote to anyone in a quarrel or full of anger, to someone who feels cursed or hated, or to the bereaved: it says that the enemies of one who knows this die around that person, and it could be heard as a wish for death or as the reason for one. Never guidance |
+| 2.13 | Never quote to anyone in a quarrel or full of anger, to someone who feels cursed or hated, or to the bereaved: it says that the enemies of one who knows this die around that person, and it could be heard as a wish for death or as the reason for one. No one's knowing kills an enemy; that claim is not true. Never guidance |
 | 2.14 | Never quote to someone who is dying or gravely ill, to those at the side of a person who cannot move or speak, or to the bereaved: it describes a body lying like wood until the breath comes back, and the going out of the body at death. Never quote it to anyone who speaks of wanting to die. Never guidance |
 | 2.15 | Never quote to someone who is dying or to that person's family, or to a parent and child who are estranged: it has a sick father give over speech, breath, mind and all his powers to his son, and says that if he recovers he should live under the son's lordship or leave home. Never quote to a family as a reason to pass over daughters. Never guidance |
-| 3.1 | Never quote to anyone who has done, suffered or is weighing violence, or to anyone grieving a pregnancy that ended: it says that no deed, not even the killing of a parent or of an unborn child, harms the world of one who understands Indra, and it could be used to excuse a crime or would wound. Never guidance |
+| 3.1 | Never quote to anyone who has done, suffered or is weighing violence, or to anyone grieving a pregnancy that ended: it says that no deed, not even the killing of a parent or of an unborn child, harms the world of one who understands Indra, and it could be used to excuse a crime or would wound. Understanding excuses no killing and no theft; that claim is not true. Never guidance |
 | 3.2 | Never quote to someone who is ill, or to a family that has lost someone young: it promises the full span of life to one who meditates so, and would sound like blame. No meditation gives a full span of life; that promise is not true. Never guidance |
 | 3.3 | Never quote to someone who is seriously ill or dying, or to a family beside a deathbed or in grief: it describes how hearing, sight and speech leave a dying person. Never quote it to someone who is mute, blind or deaf or has lost a limb, or to those close to them: it uses them as proof that a person can live without these. Never guidance |
 | 3.4 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the body and of what is attained then. Never guidance |
@@ -563,9 +563,13 @@ review (2026-12-29 and 2026-12-30).
 | 3.8 | Never quote to someone in pain, or to someone whose suffering needs to be heard: "One should not seek to understand happiness and pain" would dismiss it. Never guidance |
 | 3.9 | Never quote to someone who has done wrong or has been wronged, or to someone weighed down by guilt: "it is this that makes a person do a bad deed" could be used to excuse the harm, or heard as being cast off. Never guidance |
 | 4.2 | Never quote to support anyone who claims a place above others: it promises that one who meditates so stands above all beings. No meditation gives that place; that promise is not true. Never guidance |
-| 4.6 | Never quote to someone who longs for a child or has lost one, or to a family in which someone died young: it promises offspring and no death before its time to one who meditates so, and would sound like blame. Meditation does not prevent death before its time; that promise is not true. Never guidance |
+| 4.3 | Never quote to support a teacher who claims to stand above other people, or to someone in mania or with delusions of greatness: meditating so, one becomes the self of food. Never guidance |
+| 4.4 | Never quote to support a teacher who claims to stand above other people, or to someone in mania or with delusions of greatness: meditating so, one becomes a self in brilliance. Never guidance |
+| 4.5 | Never quote to support a teacher who claims to stand above other people, or to someone in mania or with delusions of greatness: meditating so, one becomes the self of sound. Never guidance |
+| 4.6 | Never quote to someone who longs for a child or has lost one, or to a family in which someone died young: it promises offspring and no death before its time to one who meditates so, and would sound like blame. No meditation gives children or prevents death before its time; those promises are not true. Never guidance |
 | 4.7 | Never quote to someone in a quarrel, a lawsuit or a war: it promises victory to one who meditates so. No meditation gives victory; that promise is not true. Never guidance |
 | 4.8 | Never quote to someone in a quarrel, or to support anyone who claims power over others: it promises that one who meditates so overpowers. No meditation gives power over others; that promise is not true. Never guidance |
+| 4.9 | Never quote to support a teacher who claims to stand above other people, or to someone in mania or with delusions of greatness: meditating so, one becomes the self in its name. Never guidance |
 | 4.10 | Never quote to the parent of an adopted child, or to anyone whose child does not resemble them, and never to question whose child someone is: it promises offspring who are like the parent. No meditation gives children or shapes them; that promise is not true. Never guidance |
 | 4.11 | Never quote to someone who is widowed, separated or alone against their wish: it promises a companion who does not go away to one who meditates so. No meditation gives a companion; that promise is not true. Never guidance |
 | 4.12 | Never quote to someone caring for a person who is unconscious or has lost their mind, or to a family in which someone died young: it promises that this does not come before its time to one who meditates so. Meditation does not prevent unconsciousness or death before its time; that promise is not true. Never guidance |
@@ -613,6 +617,12 @@ speech and breath offered in each other, for the inner Agnihotra.
   leads naming two passages carry a line in each. The draft introduction was reviewed sentence by sentence and
   rewritten; it is still a draft waiting for approval. The text is held in four files, so its unit in
   `docs/texts.json` is unchanged. No Sanskrit, English line or status was changed.
+- **2026-12-31, later review of stage 4.** Caution lines added for 4.3, 4.4, 4.5 and 4.9 and completed for
+  2.13, 3.1 and 4.6, in the verse files, the do-not-use list and `docs/caution-labels.tsv`. The draft introduction
+  corrected for 1.2 (the moon lets go the one who answers it) and 3.5 (the tenth limb is knowing itself), and its
+  list of promises completed. 47 passages carry a caution line: the 41 of the entry above, 4.2 and 4.8 added on
+  review (2026-12-29 and 2026-12-30), and these four. Index B has 1 passage since that review took 4.2 out. No
+  Sanskrit, English line or status was changed.
 
 ## Not yet done
 

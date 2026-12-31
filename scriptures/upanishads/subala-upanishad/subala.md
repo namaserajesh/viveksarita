@@ -373,6 +373,8 @@ EN (ours): With regard to the self: the organ of excretion. With regard to being
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 474, page image read twice independently on 2026-12-24 (leaf n503; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 207, page image read twice independently on 2026-12-24: agrees in words. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
 
+**Do not use in groups:** Never quote to a child or in mixed company without need: it names the organ of excretion. Readable, never guidance.
+
 ## 5.14
 
 उपस्थोऽध्यात्ममानन्दयितव्यमधिभूतं प्रजापतिस्तत्राधिदैवतं  
@@ -385,6 +387,8 @@ EN (ours): With regard to the self: the organ of generation. With regard to bein
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 475, page image read twice independently on 2026-12-24 (leaf n504; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 207, page image read twice independently on 2026-12-24: agrees in words.
+
+**Do not use in groups:** Never quote to a child or in mixed company without need: it names the organ of generation. Readable, never guidance.
 
 ## 5.15
 
@@ -430,6 +434,8 @@ EN (ours): Sight and what is seen are Narayana; hearing and what is heard are Na
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 478, page image read twice independently on 2026-12-24 (leaf n507; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 208, page image read twice independently on 2026-12-24: differs in words: it adds दिव्यो देव एको नारायणः before चक्षुश्च; it reads मतश्च for मनश्च.
+
+**Do not use in groups:** Never quote to a child or in mixed company without need: it names the organs of excretion and generation. Readable, never guidance.
 
 ## 6.3
 
@@ -651,7 +657,7 @@ EN (ours): (One) enters the organ of excretion itself; whoever goes to rest in t
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 486, page image read twice independently on 2026-12-24 (leaf n515; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 210, page image read twice independently on 2026-12-24: agrees in words. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
 
-**Do not use in groups:** Never quote the member on death to someone who is dying or bereaved, or to someone who speaks of wanting to die: "goes to rest in death" could be heard as an invitation. Readable, never guidance.
+**Do not use in groups:** Never quote the member on death to someone who is dying or bereaved, or to someone who speaks of wanting to die: "goes to rest in death" could be heard as an invitation. Never quote to a child or in mixed company without need: it names the organ of excretion. Readable, never guidance.
 
 ## 9.10
 
@@ -664,6 +670,8 @@ EN (ours): (One) enters the organ of generation itself; whoever goes to rest in 
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 487, page image read twice independently on 2026-12-24 (leaf n516; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 210, page image read twice independently on 2026-12-24: differs in words, reading कुमारमेवाप्येति for कूर्मिरमेवाप्येति; कुमारमेवास्तमेति for कूर्मिरमेवास्तमेति. Both prints shorten the refrain here, each with a mark of its own; that is not counted.
+
+**Do not use in groups:** Never quote to a child or in mixed company without need: it names the organ of generation. Readable, never guidance.
 
 ## 9.11
 
@@ -798,7 +806,7 @@ EN (ours): Then Raikva asked him: Blessed one, this solid mass of understanding,
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 493, page image read twice independently on 2026-12-24 (leaf n522; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints अपुनर्भवा[व]या. Witness: the 1925 Nirnaya Sagar print, printed p. 211, page image read twice independently on 2026-12-24: differs in words: it reads भगवन्वोऽयं for भगवन् योऽयं; it reads कोशस्तस्मिन्नाड्यश्चतस्रो for काशस्तस्मिन्नाड्यश्चतस्रो; it lacks तत्र between भवन्ति and रमाऽरमेच्छाऽपुनर्भवेति; it reads अपुनर्भवया for अपुनर्भवाया; it reads भिनत्त्यापो for भिनत्त्यपो.
 
-**Do not use in groups:** Never quote to someone who is dying, bereaved or thinking of ending their life, and never as a verdict on a person who has died: it speaks of good and bad worlds and of the breaking of the skull. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who is dying, bereaved or thinking of ending their life, and never as a verdict on a person who has died: it speaks of good and bad worlds and of the breaking of the skull. Its red lump of flesh, lotus and ocean are an old picture, and that picture is not true of the real heart. Readable, never guidance.
 
 ## 12.1
 

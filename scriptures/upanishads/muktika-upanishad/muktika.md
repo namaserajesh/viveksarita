@@ -492,7 +492,7 @@ EN (ours): frees from bondage those who read it, whether with knowledge or witho
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 351, page image read twice independently on 2026-12-24 (leaf n384; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 558, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** Never quote to press anyone to give money or property. Readable, never guidance.
+**Do not use in groups:** Never quote to press anyone to give money or property. Never quote to someone who is dying, bereaved or gravely ill as a promise that reading a text is enough; we do not promise that. Readable, never guidance.
 
 ## 1.1.47
 

@@ -194,6 +194,8 @@ EN (ours): Then, from three shares, taken together, of the rajas part of the gre
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 198 and 199, page image read twice independently on 2026-12-23 (leaves n231 and n232; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 364, page image read twice independently on 2026-12-23: differs in words, reading हृदासननाभिकण्ठसर्वाङ्गानि स्थानानि आकाशादिरजोगुणतुरीयभागेन for हृदासननाभिकण्ठसर्वाङ्गं स्थानम् आकाशादिरजोगुणतुर्यभागेन; कारणाधिपाः for करणाधिपाः.
 
+**Do not use in groups:** Never quote to a child or in mixed company without need: it names the anus and the genitals. Readable, never guidance.
+
 ## 2.4
 
 अथान्नमयप्राणमयमनोमयविज्ञानमयानन्दमयाः पञ्च कोशाः ।  
@@ -801,7 +803,7 @@ EN (ours): I am Brahman: this, held steadily, is the cause of liberation for the
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 214, page image read twice independently on 2026-12-23 (leaf n247; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 367, page image read twice independently on 2026-12-23: differs in words, reading न ममेति for निर्ममेति.
 
-**Do not use in groups:** Never quote to someone grieving a person, or who has lost a home or property: it makes "Mine" the word of bondage and would sound as if their attachment were the fault. Readable, never guidance.
+**Do not use in groups:** Never quote to someone grieving a person, or who has lost a home or property: it makes "Mine" the word of bondage and would sound as if their attachment were the fault. Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Readable, never guidance.
 
 ## 4.26
 
@@ -836,7 +838,7 @@ EN (ours): There, in every such place, is the supreme Brahman, abiding everywher
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 214, page image read twice independently on 2026-12-23 (leaf n247; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 367 and 368, page image read twice independently on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to someone who is hungry or poor, or to tell a person of another path that they cannot be liberated: it speaks of striking space with fists and pounding husks, tormented by hunger. Readable, never guidance.
+**Do not use in groups:** Never quote to someone who is hungry or poor, or to tell a person of another path that they cannot be liberated: it speaks of striking space with fists and pounding husks, tormented by hunger. Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Readable, never guidance.
 
 ## 4.29
 

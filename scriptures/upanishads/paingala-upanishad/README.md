@@ -43,7 +43,7 @@ Guide with a `Guide: yes` line.
 > the yogi satisfied with knowledge (4.13), and the oneness of the living self and the highest self, as water
 > poured into water (4.15), follow. Meditation is set above thousands of years of discipline (4.21); the end of the scriptures is not reached even in a thousand years, so the truth is to be meditated on (4.22, 4.23); rites and journeys go on until one finds the real (4.24); the thought
 > "Mine" binds and the thought "Not mine" frees (4.25, 4.26). The close gives the fruits of daily study (4.29)
-> and two verses on Vishnu's highest place (4.30, 4.31). It says the knower goes to aloneness whether the body is given up at a sacred ford or in the house of a dog-cooker, an insulting caste name (4.7), and promises that daily study purifies a person by fire, air and sun (4.29); studying a text does not purify a person in that way, and that promise is not true. It says that a knower of Brahman carries a hundred and one generations of the family across (4.2); we do not promise that.
+> and two verses on Vishnu's highest place (4.30, 4.31). It says the knower goes to aloneness whether the body is given up at a sacred ford or in the house of a dog-cooker, an insulting caste name (4.7), and promises that daily study purifies a person by fire, air and sun, and of killing a Brahmin, drinking liquor, stealing gold and going to the teacher's bed (4.29); studying a text does not purify a person in that way or wipe away harm done, and that promise is not true. It says that a knower of Brahman carries a hundred and one generations of the family across (4.2); we do not promise that.
 
 ## Numbering
 
@@ -386,13 +386,14 @@ its block, with its row in `docs/caution-labels.tsv`; the text's `reading` layer
 of guidance until a passage is given a `Guide: yes` line. The whole text speaks from within one faith; rule 0
 above covers that, so it is not listed as a reason here. The reasons are the caution leads that stood under
 "Not yet done", each tested against its passage; no lead was dropped. Cautions for 3.2, 4.12 and 4.14
-were added on review (2026-12-29).
+were added on review (2026-12-29), and for 2.3 on 2026-12-31.
 
 | Passages | Why |
 |---|---|
 | 1.1 | Never quote to someone mistreated or exploited by a teacher: "after twelve years of serving him" would be used to demand service. Never guidance |
 | 1.12 | Never quote to someone in distress over a birth, an illness or a death: "as if born and dead" belongs to a teaching on the self and would sound like a denial of their loss. Never guidance |
 | 2.2 | Never quote to someone ashamed of their body or ill in body: it calls the body "the home of many faults" as part of an analysis, not as a judgment on anyone. Never guidance |
+| 2.3 | Never quote to a child or in mixed company without need: it names the anus and the genitals. Never guidance |
 | 2.10 | Never quote to someone in distress over a birth, an illness or a death: "as if born and dead" belongs to a teaching on the self and would sound like a denial of their loss. Never guidance |
 | 2.11 | Never quote to someone bereaved, ill or suffering: "it alone enjoys the fruit earned by karma" would sound as if they, or the person they lost, were to blame. Never guidance |
 | 2.14 | Never quote to someone who faints or has seizures, or to those caring for them: fainting "like death" would frighten and is not medical knowledge. Never guidance |
@@ -415,9 +416,9 @@ were added on review (2026-12-29).
 | 4.19 | Never quote to someone who is dying, bereaved or thinking of ending their life: "by whatever death" is said of the knower only and must never sound like leave to die. Never guidance |
 | 4.23 | Never quote to someone facing a serious illness or a recent death: "life, too, is unsteady" is a spur to a seeker and would hurt them. Never quote it to belittle someone's study: "leaving the nets of the scriptures" is said to a seeker who is to meditate on the truth. Never guidance |
 | 4.24 | Never quote to mock someone's rites or pilgrimage: endless rites, purity, murmured prayer, sacrifice and journeys to the sacred fords go on as long as one does not find the real. Never guidance |
-| 4.25 | Never quote to someone grieving a person, or who has lost a home or property: it makes "Mine" the word of bondage and would sound as if their attachment were the fault. Never guidance |
+| 4.25 | Never quote to someone grieving a person, or who has lost a home or property: it makes "Mine" the word of bondage and would sound as if their attachment were the fault. Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 4.26 | Never quote to someone grieving a person, or who has lost a home or property: "With (the thought) Mine a creature is bound" would sound as if their attachment were the fault. Never guidance |
-| 4.28 | Never quote to someone who is hungry or poor, or to tell a person of another path that they cannot be liberated: it speaks of striking space with fists and pounding husks, tormented by hunger. Never guidance |
+| 4.28 | Never quote to someone who is hungry or poor, or to tell a person of another path that they cannot be liberated: it speaks of striking space with fists and pounding husks, tormented by hunger. Never quote to someone in mania or psychosis, or who believes they are God: it is said of the self in everyone. Never guidance |
 | 4.29 | Never quote to someone guilty of or harmed by violence, theft, drink or sexual wrong: it would sound as if reciting a text wipes the harm away. Never quote it to the anxious or grieving as a promise of reward. Studying a text does not purify a person by fire, air or sun and does not wipe away harm done; that promise is not true. Never guidance |
 
 No caution lead was dropped: each lead under "Not yet done" was tested against its passage and held. The rest
@@ -461,6 +462,10 @@ self as rider and the body as chariot; 4.15, water into water, for the oneness o
   approval. In `docs/texts.json` the unit is set to `parts`, since the text is held in one file. No Sanskrit
   or status was changed; the one English punctuation change in 3.4 is fresh main f34d8be, verified 2026-12-29
   and carried in.
+- **2026-12-31, later review of stage 4.** Caution line added for 2.3 (it names organs) and completed for 4.25
+  and 4.28 ("I am Brahman"), in the verse file, the do-not-use list and `docs/caution-labels.tsv`. The draft
+  introduction now names the wrongs that 4.29 says study purifies. 30 passages carry a caution line: the 26 of the
+  entry above, 3.2, 4.12 and 4.14 added on its review, and 2.3. No Sanskrit, English line or status was changed.
 
 ## Not yet done
 

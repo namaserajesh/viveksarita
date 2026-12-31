@@ -504,7 +504,7 @@ passage says: 2.2.31 and 2.2.70 no longer speak of acting with friendliness, whi
 | 1.1.42 | Never quote to tell someone that their birth or caste shuts them out of the Upanishads: it names the twice-born in the terms of its time. Never guidance |
 | 1.1.43 | Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the body as liberation, only for one already liberated while living, and only in its own time. Never guidance |
 | 1.1.44 | Never quote as leave to do wrong, or to tell someone who was harmed that the wrong is wiped away. Hearing a text once does not cut away evil done; that promise is not true. Never guidance |
-| 1.1.46 | Never quote to press anyone to give money or property. Never guidance |
+| 1.1.46 | Never quote to press anyone to give money or property. Never quote to someone who is dying, bereaved or gravely ill as a promise that reading a text is enough; we do not promise that. Never guidance |
 | 1.1.47 | Never quote to shame a doubter or someone of another faith, or to keep a person from study: it is an old rule about who may be taught. Never guidance |
 | 1.1.48 | Never quote against another faith or school, or to press someone into obeying a teacher who harms them. Never guidance |
 | 1.1.49 | Never quote about anyone's birth, family or ability to learn: it is an old rule about who may be taught. Never guidance |
@@ -566,6 +566,10 @@ for what is left when every change is dissolved.
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
 
 ## Corrections log
+
+- **2026-12-31, later review of stage 4.** The caution line of 1.1.46 completed: it now also covers the promise
+  that reading frees from bondage, in the verse file, the do-not-use list and `docs/caution-labels.tsv`. 74
+  passages carry a caution line, as before. No Sanskrit, English line or status was changed.
 
 - **2026-12-30, stage 4 review.** Introduction and index lines corrected as the review directed; caution lines
   added for 1.1.50 and 2.2.18, completed for 1.1.21 and 2.1.1, and labels corrected for 1.1.49, 1.2.6 and
