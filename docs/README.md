@@ -13,7 +13,7 @@ Every edge says how we know it:
 | `text` | the files' own structure | 9,001 |
 | `derived` | a fixed rule anyone can rerun | 1,487 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,234 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,436 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,432 |
 
 | Node type | Count |
 |---|---|
@@ -932,8 +932,8 @@ flowchart TD
 | [Subala 6.7](../scriptures/upanishads/subala-upanishad/subala.md#L474) | [Tarasara 3.11](../scriptures/upanishads/tarasara-upanishad/tarasara.md#L268) | near, 0.857 |
 | [Taittiriya 1.11](../scriptures/upanishads/taittiriya-upanishad/taittiriya-1.md#L197) | [Taittiriya Upanishad 1.11.2](../scriptures/vedic/upanishads.md#L134) | near, 0.645 |
 | [Taittiriya 3.10](../scriptures/upanishads/taittiriya-upanishad/taittiriya-3.md#L148) | [Taittiriya Upanishad 3.10.1](../scriptures/vedic/upanishads.md#L153) | near, 0.781 |
-| [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1075) | near, 0.622 |
-| [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.36.1](../scriptures/niti/vidura-niti/chapter-36.md#L5) | near, 0.622 |
+| [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L254) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1075) | near, 0.622 |
+| [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L254) | [Vidura 5.36.1](../scriptures/niti/vidura-niti/chapter-36.md#L5) | near, 0.622 |
 | [Adhyatma 2.3](../scriptures/upanishads/adhyatma-upanishad/adhyatma.md#L49) | [Akshi 2.41](../scriptures/upanishads/akshi-upanishad/akshi.md#L455) | identical |
 | [Adhyatma 2.3](../scriptures/upanishads/adhyatma-upanishad/adhyatma.md#L49) | [Akshi 2.42](../scriptures/upanishads/akshi-upanishad/akshi.md#L467) | identical |
 | [Akshamalika 16](../scriptures/upanishads/akshamalika-upanishad/akshamalika.md#L219) | [Narayana 5](../scriptures/upanishads/narayana-upanishad/narayana.md#L67) | identical |
@@ -1046,7 +1046,7 @@ flowchart TD
 | [Katha 1.3.14](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-3.md#L158) | [Katha Upanishad 1.3.14](../scriptures/vedic/upanishads.md#L83) | identical |
 | [Katha 2.1.11](../scriptures/upanishads/katha-upanishad/adhyaya-2-valli-1.md#L128) | [Niralamba 9](../scriptures/upanishads/niralamba-upanishad/niralamba.md#L101) | identical |
 | [Katha 2.2.15](../scriptures/upanishads/katha-upanishad/adhyaya-2-valli-2.md#L168) | [Mundaka 2.2.10](../scriptures/upanishads/mundaka-upanishad/mundaka-2-khanda-2.md#L111) | identical |
-| [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | identical |
+| [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L254) | identical |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.35.5](../scriptures/niti/vidura-niti/chapter-35.md#L43) | identical |
 | [Krishna Niti 12.82.3](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L36) | [Vidura 5.38.18](../scriptures/niti/vidura-niti/chapter-38.md#L190) | identical |
 | [Krishna Niti 5.126.48](../scriptures/niti/krishna-niti/udyoga-5-126-reply-and-counsel-to-elders.md#L393) | [Vidura 5.37.16](../scriptures/niti/vidura-niti/chapter-37.md#L165) | identical |
@@ -1109,7 +1109,7 @@ flowchart TD
 | [Skanda 15](../scriptures/upanishads/skanda-upanishad/skanda.md#L166) | [Subala 6.7](../scriptures/upanishads/subala-upanishad/subala.md#L474) | identical |
 | [Skanda 15](../scriptures/upanishads/skanda-upanishad/skanda.md#L166) | [Tarasara 3.12](../scriptures/upanishads/tarasara-upanishad/tarasara.md#L278) | identical |
 | [Subala 6.7](../scriptures/upanishads/subala-upanishad/subala.md#L474) | [Tarasara 3.12](../scriptures/upanishads/tarasara-upanishad/tarasara.md#L278) | identical |
-| [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.35.5](../scriptures/niti/vidura-niti/chapter-35.md#L43) | identical |
+| [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L254) | [Vidura 5.35.5](../scriptures/niti/vidura-niti/chapter-35.md#L43) | identical |
 
 ## Ideas
 
@@ -1130,7 +1130,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Delusion | मोह | 56 |
 | Desire and craving | काम | 58 |
 | Detachment | वैराग्य | 107 |
-| Devotion | भक्ति | 126 |
+| Devotion | भक्ति | 123 |
 | Discernment | विवेक | 72 |
 | Discipline | तपस् | 30 |
 | Discipline and punishment | दण्ड | 9 |
@@ -1146,7 +1146,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Friendship | मित्र | 34 |
 | Giving | दान | 49 |
 | Gratitude | कृतज्ञता | 12 |
-| Greed | लोभ | 31 |
+| Greed | लोभ | 30 |
 | Grief | शोक | 12 |
 | Impermanence | अनित्य | 57 |
 | Leadership | नेतृत्व | 43 |
