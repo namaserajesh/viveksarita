@@ -1,6 +1,6 @@
 # Vidura Niti, chapter 6 (Mahabharata 5.38): षष्ठोऽध्यायः
 
-44 verses, 44 of them in the critical edition. Sanskrit: Sanskrit Wikisource page विदुरनीतिः (revision 37534), corrected and numbered as described in `README.md`. English: our own meanings. Ganguli's translation covers this chapter as Udyoga Parva section XXXVIII. Quote the Sanskrit with the reference; give our meaning in plain English.
+44 verses, 44 of them in the critical edition. Sanskrit: the Kumbakonam print of 1907, with the Bombay print of 1901 beside it, numbered by the critical edition as described in `README.md`. English: our own meanings. Ganguli's translation covers this chapter as Udyoga Parva section XXXVIII. Quote the Sanskrit with the reference; give our meaning in plain English.
 
 ## 5.38.1
 *विदुर उवाच*  
@@ -9,30 +9,30 @@
 
 EN (ours): Vidura said: A young man's life breath rises up when an elder approaches; by rising to meet him and greeting him, he gets it back.
 
-Status: witness-checked  
-Check: critical edition: corrected, see below; vulgate page: 5-38-1. Corrected: पतिपद्यते → प्रतिपद्यते (critical text and vulgate page agree).
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n81, its 38.1, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 ## 5.38.2
 पीठं दत्त्वा साधवेऽभ्यागताय  
 आनीयापः परिनिर्णिज्य पादौ ।  
-सुखं पृष्ट्वा प्रतिवेद्यात्म संस्थं  
+सुखं पृष्ट्वा प्रतिवेद्यात्मसंस्थां  
 ततो दद्यादन्नमवेक्ष्य धीरः ॥5.38.2॥  
 
 EN (ours): Having offered a seat to a good man who has come, brought water and washed his feet, asked after his comfort and told him of one's own state, the steady host should then thoughtfully give him food.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-2.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n81, its 38.2, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 ## 5.38.3
 यस्योदकं मधुपर्कं च गां च  
 न मन्त्रवित्प्रतिगृह्णाति गेहे ।  
-लोभाद्भयादर्थकार्पण्यतो वा  
+लोभाद्भयादथ कार्पण्यतो वा  
 तस्यानर्थं जीवितमाहुरार्याः ॥5.38.3॥  
 
 EN (ours): The noble say life is in vain for the man in whose house a brahmin versed in mantras will not accept water, the honey offering and a cow, because of the host's greed, fear or stinginess.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-3.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n81, its 38.3, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** caste; religion-specific.
 
@@ -44,56 +44,56 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): A physician, a surgeon, one who has broken his vow of chastity, a thief, a cruel man, a drinker, the killer of an embryo, a hired soldier and a seller of the Veda: however dear, such a guest does not deserve even water.
 
-Status: witness-checked  
-Check: critical edition: corrected, see below; vulgate page: 5-38-4. Corrected: शक्य कर्तावकीर्णी → शल्य कर्तावकीर्णी (critical text and vulgate page agree).
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n81, its 38.4, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** insult to a group (trades named as unworthy guests); caste.
 
 ## 5.38.5
 अविक्रेयं लवणं पक्वमन्नं  
 दधि क्षीरं मधु तैलं घृतं च ।  
-तिला मांसं मूलफलानि शाकं  
-रक्तं वासः सर्वगन्धा गुडश् च ॥5.38.5॥  
+तिला मांसं फलमूलानि शाकं  
+रक्तं वासः सर्वगन्धा गुडाश्च ॥5.38.5॥  
 
 EN (ours): Salt, cooked food, curd, milk, honey, oil, ghee, sesame, meat, roots and fruits, vegetables, dyed cloth, all perfumes and jaggery are not to be sold.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-5. Line division fixed: दधि moved from the end of line 1 to the start of line 2, so each line is one 11-syllable pada, as in the critical text (fresh-context review, 2026-11-15).
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n81, its 38.5, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** caste (a rule for brahmins).
 
 ## 5.38.6
-अरोषणो यः समलोष्ट काञ्चनः  
-प्रहीण शोको गतसन्धि विग्रहः ।  
-निन्दा प्रशंसोपरतः प्रियाप्रिये  
-चरन्नुदासीनवदेष भिक्षुकः ॥5.38.6॥  
+अरोषणो यः समलोष्टाश्मकाञ्चनः  
+प्रहीणशोको गतसन्धिविग्रहः ।  
+निन्दाप्रशंसोपरतः प्रियाप्रिये  
+त्यजन्नुदासीनवदेष भिक्षुकः ॥5.38.6॥  
 
 EN (ours): Free of anger, seeing a clod and gold alike, past grief, done with alliance and war, beyond blame and praise, moving among the pleasant and unpleasant as if indifferent: such is the true mendicant.
 
 Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-6.
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaves n81 and n82, its 38.6, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: differs in words, reading समलोष्टाश्मकाञ्चनः for समलोष्ठाश्मकाञ्चनः (K alone has ष्ठ, a variant spelling of the same word; the stored ष्ट is kept); the base is kept.
 
 ## 5.38.7
-नीवार मूलेङ्गुद शाकवृत्तिः  
-सुसंयतात्माग्निकार्येष्वचोद्यः ।  
+नीवारमूलेङ्गुदशाकवृत्तिः  
+सुसंयतात्माग्निकार्येषु चोद्यः ।  
 वने वसन्नतिथिष्वप्रमत्तो  
 धुरन्धरः पुण्यकृदेष तापसः ॥5.38.7॥  
 
 EN (ours): Living on wild rice, roots, ingudi nuts and greens, self-restrained, needing no prompting in the fire rites, dwelling in the forest and attentive to guests: such is the foremost ascetic, a doer of merit.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-7.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.7, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** religion-specific.
 
 ## 5.38.8
-अपकृत्वा बुद्धिमतो दूरस्थोऽस्मीति नाश्वसेत् ।  
+अपकृत्य बुद्धिमतो दूरस्थोऽस्मीति नाश्वसेत् ।  
 दीर्घौ बुद्धिमतो बाहू याभ्यां हिंसति हिंसितः ॥5.38.8॥  
 
 EN (ours): Having wronged a wise man, do not rest easy thinking "I am far away"; long are the wise man's arms, and with them he strikes back when struck.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-8.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.8, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** violence or threat.
 
@@ -103,17 +103,17 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): Do not trust the untrustworthy, and do not trust the trustworthy too far; danger born of trust cuts away even the roots.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-9.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.9, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 ## 5.38.10
-अनीर्ष्युर्गुप्तदारः स्यात्संविभागी प्रियंवदः ।  
+अनीर्षुर्गुप्तदारश्च संविभागी प्रियंवदः ।  
 श्लक्ष्णो मधुरवाक्स्त्रीणां न चासां वशगो भवेत् ॥5.38.10॥  
 
 EN (ours): Be free of jealousy, guard your wives, share what you have and speak kindly; be gentle and sweet-spoken with women, but never come under their control.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-10.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.10, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** misogyny.
 
@@ -123,18 +123,18 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): Women deserve honor; they are blessed, pure and the light of the home; they are called the fortune of the house and so must be specially protected.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-11.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.11, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 ## 5.38.12
 पितुरन्तःपुरं दद्यान्मातुर्दद्यान्महानसम् ।  
 गोषु चात्मसमं दद्यात्स्वयमेव कृषिं व्रजेत् ।  
-भृत्यैर्वणिज्याचारं च पुत्रैः सेवेत ब्राह्मणान् ॥5.38.12॥  
+भृत्यैर्वाणिज्यचारं च पुत्रैः सेवेत च द्विजान् ॥5.38.12॥  
 
 EN (ours): Give the inner apartments to your father's care and the kitchen to your mother's; put someone like yourself over the cattle and go to the farm yourself; carry on trade through servants, and serve brahmins through your sons.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-12.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.12, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** caste.
 
@@ -144,8 +144,8 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): Fire arose from water, the kshatriya from the brahmin, and iron from stone; their all-reaching force is quenched in their own source.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-13.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.13, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** caste.
 
@@ -155,8 +155,8 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): Good men born in noble families, with energy like fire, are always forgiving and show no outward sign, lying quiet like fire in wood.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-14.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.14, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** caste (birth as the source of worth).
 
@@ -166,26 +166,26 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): The king whose counsel neither outsiders nor insiders know, and who has eyes everywhere, enjoys power for a long time.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-15.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.15, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 ## 5.38.16
-करिष्यन्न प्रभाषेत कृतान्येव च दर्शयेत् ।  
-धर्मकामार्थ कार्याणि तथा मन्त्रो न भिद्यते ॥5.38.16॥  
+करिष्यन्न प्रभाषेत कृतान्येव तु दर्शयेत् ।  
+धर्मकामार्थकार्याणि तथा मन्त्रो न भिद्यते ॥5.38.16॥  
 
 EN (ours): Do not announce what you are about to do; show only what is done, in matters of duty, pleasure and gain; that way counsel is not leaked.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-16.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.16, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 ## 5.38.17
 गिरिपृष्ठमुपारुह्य प्रासादं वा रहोगतः ।  
-अरण्ये निःशलाके वा तत्र मन्त्रो विधीयते ॥5.38.17॥  
+अरण्ये निःशलाके वा तत्र मन्त्रोऽभिधीयते ॥5.38.17॥  
 
 EN (ours): Climb a hilltop or a palace terrace, go apart, or stand in an open place in the forest: there counsel should be taken.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-17.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.17, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words.
 
 ## 5.38.18
 नासुहृत्परमं मन्त्रं भारतार्हति वेदितुम् ।  
@@ -194,35 +194,35 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): No one who is not a friend deserves to know the highest counsel, Bharata, nor a friend who is not wise, nor a wise man without self-control; for in a minister lie both the handling of wealth and the keeping of counsel.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-18.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.18 and 38.19, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n39, read once on 2026-12-31: agrees in words. Both prints have a further half verse before the last line, which is not stored.
 
 ## 5.38.19
-कृतानि सर्वकार्याणि यस्य वा पार्षदा विदुः ।  
+कृतानि सर्वकार्याणि यस्य पारिषदा विदुः ।  
 गूढमन्त्रस्य नृपतेस्तस्य सिद्धिरसंशयम् ॥5.38.19॥  
 
 EN (ours): The king whose courtiers learn of all his deeds only once they are done, and whose counsel stays hidden, succeeds without doubt.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: no close match.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.20, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaves n39 and n40, read once on 2026-12-31: agrees in words. Both prints have a further half verse between the two lines, which is not stored.
 
 ## 5.38.20
-अप्रशस्तानि कर्माणि यो मोहादनुतिष्ठति ।  
-स तेषां विपरिभ्रंशे भ्रश्यते जीवितादपि ॥5.38.20॥  
+अप्रशस्तानि कार्याणि यो मोहादनुतिष्ठति ।  
+स तेषां विपरिभ्रंशाद्भ्रश्यते जीवितादपि ॥5.38.20॥  
 
 EN (ours): One who out of delusion undertakes blameworthy deeds loses even his life when those deeds collapse.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: no close match.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.21, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 ## 5.38.21
 कर्मणां तु प्रशस्तानामनुष्ठानं सुखावहम् ।  
-तेषामेवाननुष्ठानं पश्चात्तापकरं महत् ॥5.38.21॥  
+तेषामेवाननुष्ठानं पश्चात्तापकरं मतम् ॥5.38.21॥  
 
 EN (ours): Doing praiseworthy deeds brings happiness; failing to do them brings great regret later.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: no close match.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.22, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 ## 5.38.22
 स्थानवृद्धि क्षयज्ञस्य षाड्गुण्य विदितात्मनः ।  
@@ -230,17 +230,17 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): The earth is at the command, king, of one who knows holding steady, growth and decline, knows the six measures of policy and himself, and whose character no one scorns.
 
-Status: witness-checked  
-Check: critical edition: corrected, see below; vulgate page: no close match. Corrected: स्थानवृद्ध क्षयज्ञस्य → स्थानवृद्धि क्षयज्ञस्य (critical text and vulgate page agree).
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.24, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 ## 5.38.23
-अमोघक्रोधहर्षस्य स्वयं कृत्यान्ववेक्षिणः ।  
-आत्मप्रत्यय कोशस्य वसुधेयं वसुन्धरा ॥5.38.23॥  
+अमोघक्रोधहर्षस्य स्वयं कृत्वान्ववेक्षिणः ।  
+आत्मप्रत्ययकोशस्य वसुदैव वसुन्धरा ॥5.38.23॥  
 
 EN (ours): This rich earth belongs to one whose anger and joy are never without effect, who oversees the work himself, and who keeps the treasury in his own charge.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: no close match.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.25, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 ## 5.38.24
 नाममात्रेण तुष्येत छत्रेण च महीपतिः ।  
@@ -248,37 +248,37 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): A ruler should be content with the bare title and the royal umbrella; he should share the wealth with those who serve him, and not be the one who takes everything.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: no close match.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.26, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 ## 5.38.25
-ब्राह्मणो ब्राह्मणं वेद भर्ता वेद स्त्रियं तथा ।  
+ब्राह्मणं ब्राह्मणो वेद भर्ता वेद स्त्रियं तथा ।  
 अमात्यं नृपतिर्वेद राजा राजानमेव च ॥5.38.25॥  
 
 EN (ours): A brahmin knows a brahmin, a husband knows his wife, a king knows his minister, and a king knows a king.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: no close match.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.27, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 ## 5.38.26
-न शत्रुरङ्कमापन्नो मोक्तव्यो वध्यतां गतः ।  
+न शत्रुर्वशमापन्नो मोक्तव्यो वध्यतां गतः ।  
 अहताद्धि भयं तस्माज्जायते नचिरादिव ॥5.38.26॥  
 
 EN (ours): An enemy who has fallen into your hands and deserves death should not be released; danger soon arises from one left alive.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: no close match.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.28 and 38.29, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words. Both prints have a further half verse between the two lines, which is not stored.
 
 **Do not use in groups:** violence or threat.
 
 ## 5.38.27
-दैवतेषु च यत्नेन राजसु ब्राह्मणेषु च ।  
+दैवतेषु प्रयत्नेन राजसु ब्राह्मणेषु च ।  
 नियन्तव्यः सदा क्रोधो वृद्धबालातुरेषु च ॥5.38.27॥  
 
 EN (ours): One must always strive to hold back anger toward gods, kings and brahmins, and toward the old, the young and the sick.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-30.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.30, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** caste.
 
@@ -288,8 +288,8 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): The wise man avoids a pointless quarrel, the kind fools pursue; he wins fame in the world and stays clear of harm.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-31.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.31, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 ## 5.38.29
 प्रसादो निष्फलो यस्य क्रोधश्चापि निरर्थकः ।  
@@ -297,8 +297,8 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): A master whose favor bears no fruit and whose anger achieves nothing is wanted by no one, as women do not want a eunuch for a husband.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-32.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.32, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n31, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** misogyny; insult to a group.
 
@@ -308,17 +308,17 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): Intelligence does not bring wealth, nor dullness poverty; only the wise man knows how the world turns, and no other.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-33.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.33, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 ## 5.38.31
-विद्या शीलवयोवृद्धान्बुद्धिवृद्धांश्च भारत ।  
-धनाभिजन वृद्धांश्च नित्यं मूढोऽवमन्यते ॥5.38.31॥  
+विद्याशीलवयोवृद्धान्बुद्धिवृद्धांश्च भारत ।  
+धनाभिजातवृद्धांश्च नित्यं मूढोऽवमन्यते ॥5.38.31॥  
 
 EN (ours): The fool always despises those senior in learning, character and age, in understanding, and in wealth and lineage.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-34.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.34, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 ## 5.38.32
 अनार्य वृत्तमप्राज्ञमसूयकमधार्मिकम् ।  
@@ -327,7 +327,7 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 EN (ours): Misfortunes quickly come to the ignoble in conduct, the unwise, the envious, the unrighteous, the foul-mouthed and the angry.
 
 Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-35.
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n82, its 38.35, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: differs in words, reading आनार्यवृत्तम् for अनार्यवृत्तम्; the base is kept.
 
 **Do not use in groups:** private counsel only.
 
@@ -337,8 +337,8 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): Not breaking one's word, giving, keeping to what was agreed, and well-directed speech win over all beings.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-36.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaves n82 and n83, its 38.36, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 ## 5.38.34
 अविसंवादको दक्षः कृतज्ञो मतिमानृजुः ।  
@@ -346,8 +346,8 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): One who keeps his word, is able, grateful, intelligent and straight wins a following even when his treasury is drained.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-37.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n83, its 38.37, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 ## 5.38.35
 धृतिः शमो दमः शौचं कारुण्यं वागनिष्ठुरा ।  
@@ -355,28 +355,28 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): Steadiness, calm, self-control, purity, compassion, speech that is not harsh, and never betraying friends: these seven are the kindling of fortune.
 
-Status: witness-checked  
-Check: critical edition: corrected, see below; vulgate page: 5-38-38. Corrected: सतैताः → सप्तैताः (critical text and vulgate page agree).
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n83, its 38.38, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 ## 5.38.36
 असंविभागी दुष्टात्मा कृतघ्नो निरपत्रपः ।  
-तादृङ्नराधमो लोके वर्जनीयो नराधिप ॥5.38.36॥  
+तादृङ्नराधिपो लोके वर्जनीयो नराधिप ॥5.38.36॥  
 
 EN (ours): One who does not share, is wicked, ungrateful and shameless: such a lowest of men should be avoided in the world, king.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-39.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n83, its 38.39, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** private counsel only.
 
 ## 5.38.37
-न स रात्रौ सुखं शेते स सर्प इव वेश्मनि ।  
-यः कोपयति निर्दोषं स दोषोऽभ्यन्तरं जनम् ॥5.38.37॥  
+न च रात्रौ सुखं शेते ससर्प इव वेश्मनि ।  
+यः कोपयति निर्दोषं सदोषोऽभ्यन्तरं जनम् ॥5.38.37॥  
 
 EN (ours): The man who, himself at fault, angers an innocent person of his own circle does not sleep easy at night, like one with a snake in his house.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-40.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n83, its 38.40, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 ## 5.38.38
 येषु दुष्टेषु दोषः स्याद्योगक्षेमस्य भारत ।  
@@ -384,30 +384,30 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): Those who, when offended, could harm one's welfare, Bharata, should always be kept pleased, as one keeps the gods pleased.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-41.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n83, its 38.41, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** money-worship or cynicism; private counsel only.
 
 ## 5.38.39
-येऽर्थाः स्त्रीषु समासक्ताः प्रथमोत्पतितेषु च ।  
-ये चानार्य समासक्ताः सर्वे ते संशयं गताः ॥5.38.39॥  
+येऽर्थाः स्त्रीषु समायुक्ताः प्रमत्तपतितेषु च ।  
+ये चानार्ये समासक्ताः सर्वे ते संशयं गताः ॥5.38.39॥  
 
 EN (ours): Affairs that depend on women, on upstarts or on the ignoble are all in doubt.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-42.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n83, its 38.42, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** misogyny.
 
 ## 5.38.40
-यत्र स्त्री यत्र कितवो यत्र बालोऽनुशास्ति च ।  
-मज्जन्ति तेऽवशा देशा नद्यामश्मप्लवा इव ॥5.38.40॥  
+यत्र स्त्री यत्र कितवो बालो यत्रानुशासिता ।  
+मज्जन्ति तेऽवशा राजन्नद्यामश्मप्लवा इव ॥5.38.40॥  
 
 EN (ours): Where a woman, a gambler or a child gives the orders, those lands sink helplessly like rafts of stone in a river.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-43.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n83, its 38.43, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** misogyny.
 
@@ -418,7 +418,7 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 EN (ours): I count as wise, Bharata, those who are bent on the purpose and not on special advantages, for advantages breed friction.
 
 Status: print-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-44. Print check 2026-11-22: agrees with the Kumbakonam print (38.44) and the Bombay 1901 print (38.44), each page read twice independently. Meaning revised from Nilakantha's commentary in the Bombay print (both reads agree on these words): it glosses विशेषाः as आधिक्यानि (extra favors; when they are shown, one's own people quarrel and the main purpose is lost) and प्रसङ्गिनः as causing friction (संघर्ष). The earlier "the details only drag one along" is withdrawn.
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n83, its 38.44, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words. Meaning revised from Nilakantha's commentary in the Bombay print (both reads agree on these words): it glosses विशेषाः as आधिक्यानि (extra favors; when they are shown, one's own people quarrel and the main purpose is lost) and प्रसङ्गिनः as causing friction (संघर्ष).
 
 ## 5.38.42
 यं प्रशंसन्ति कितवा यं प्रशंसन्ति चारणाः ।  
@@ -426,8 +426,8 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): The man praised by gamblers, by wandering bards and by loose women does not truly live.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-45.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n83, its 38.45, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 **Do not use in groups:** misogyny; insult to a group.
 
@@ -437,14 +437,14 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 
 EN (ours): Passing over the Pandavas, great archers of boundless energy, you have placed the great sovereignty of the Bharatas in Duryodhana.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-46.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n83, its 38.46, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.
 
 ## 5.38.44
-तं द्रक्ष्यसि परिभ्रष्टं तस्मात्त्वं नचिरादिव ।  
+तं द्रक्ष्यसि परिभ्रष्टं तस्मात्त्वमचिरादिव ।  
 ऐश्वर्यमदसंमूढं बलिं लोकत्रयादिव ॥5.38.44॥  
 
 EN (ours): So you will soon see him fall from it, deluded by the intoxication of power, as Bali fell from the three worlds.
 
-Status: witness-checked  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-47.
+Status: print-checked  
+Check: base: the Kumbakonam print of 1907, archive.org `in.gov.ignca.9005` leaf n83, its 38.47, page image read twice independently on 2026-12-31, the two reads agreeing. Witness: the Bombay print of 1901, archive.org `in.gov.ignca.8997` leaf n40, read once on 2026-12-31: agrees in words.

@@ -13,12 +13,13 @@ deceit for deceit and finishing off a beaten enemy. The index and the do-not-use
 ## Numbering: the critical edition (BORI)
 
 Every verse is cited by the Pune critical edition (Bhandarkar Oriental Research Institute), as **5.33.1** =
-book 5, chapter 33, verse 1. The critical edition has 530 verses in these chapters: 104, 83, 67, 72, 60, 44, 70
-and 30. Our base page is a vulgate text and carries 28 more, all in chapter 33. Those are stored where the base
-has them, under a reference of the form **5.33.15+2** (the second extra verse after 5.33.15), marked "not in the
+book 5, chapter 33, verse 1. Only the numbers are the critical edition's: **the words are those of a 1907 print** (see
+"The move to the 1907 print" below). The critical edition has 530 verses in these chapters: 104, 83, 67, 72, 60, 44, 70
+and 30. This text carries 28 more, all in chapter 33, which the vulgate has. They are stored where the vulgate has them,
+under a reference of the form **5.33.15+2** (the second extra verse after 5.33.15), marked "Not in the main text of the
 critical edition" on their Check line, and never used in Index A. Three of the 28 are only repeats or variants
 of critical-edition verses (5.33.29+1 = 5.33.39, 5.33.31+1 = 5.33.32, 5.33.80+1 = 5.35.45); the other 25 are
-BORI star passages 167 to 184, inserted by later manuscripts and printed by BORI in its apparatus, not its text.
+passages the critical edition prints in its apparatus (its star passages 167 to 184), not in its text.
 
 Chapters 33 to 40 of the Udyoga Parva are Vidura Niti chapters 1 to 8; each file's heading gives both.
 
@@ -27,34 +28,11 @@ Several well-known Vidura lines are among the 25 star passages and so are not in
 (5.33.72+1), and त्रिविधं नरकस्येदं (5.33.57+2, which is also Gita 16.21). Quote them, if at all, as "vulgate,
 not in the critical edition".
 
-**How the base page numbers differ from ours:**
-
-| Where | Base page | Ours |
-|---|---|---|
-| Chapter 33, after verse 12 | Numbers a verse that is not in the critical edition (तन्मे ब्रूहि विदुर) as 13, so its 14 to 16 are critical 13 to 15 | 5.33.12+1, then 5.33.13 to 5.33.15 |
-| Chapter 33, after verse 15 | Four verses numbered 17, 1, 17, 1, then two unnumbered | 5.33.15+1 to 5.33.15+6 (star passages 168 and 169) |
-| Chapter 33, from verse 16 on | Its numbers match the critical edition, with 22 unnumbered extra verses in between | The extras are 5.33.N+k |
-| Chapter 34, verses 19 and 20 | Separate and correctly numbered (34.19 begins इति कर्माणि; a first-pass parser had dropped that line as a colophon, which made 19 look merged into 20) | 5.34.19, 5.34.20 |
-| Chapters 34 to 40 | Numbers match the critical edition verse for verse | Same |
-| End of every chapter | A colophon line (इति श्रीमहाभारते ...) | Not a verse; left out |
-
-**The vulgate chapter pages** (second witness) number differently. Each verse's Check line gives its vulgate
-number (5-33-29 style) where the texts match closely. In ranges, vulgate number = critical number + offset
-("?" = no close match, usually because the vulgate page words the verse differently):
-
-| Chapter | Offsets by critical-edition verse |
-|---|---|
-| 33 | 1-12: 0; 13-15: +1; 16-29: +7; 30-34: +8; 35-38: +9; 39: matched the earlier copy at vulgate 37; 40-47: +8; 48-52: +11; 53-54: +12; 55-57: +14; 58-61: +18; 62-69: +19; 70-72: +20; 73-80: +25; 81-104: +26 |
-| 34 | 1-20: 0; 21-22: +2; 23-48: +3; 49: ?; 50-62: +3; 63-83: +4 |
-| 35 | Same as ours throughout (the page follows the critical text) |
-| 36 | 1-13: 0; 14-15: ?; 16-17: 0; 18-19: ?; 20-22: 0; 23: ?; 24-29: 0; 30-56: +2; 57: +12; 58-63: +2; 64: ?; 65-72: +2 |
-| 37 | 1-7: 0; 8-17: +1; 18-28: +2; 29-60: +4 |
-| 38 | 1-18: 0; 19-26: ?; 27-44: +3 |
-| 39 | 1: ?; 2-4: 0; 5-10: +2; 11-13: ?; 14-15: +2; 16-21: ?; 22-31: +2; 32-33: +11; 34-50: +14; 51-63: +15; 64: ?; 65-70: +16 |
-| 40 | 1-4: 0; 5-15: +1; 16: ?; 17-30: +2 |
+**The print's own numbers.** The 1907 print has more verses and counts them differently. Each verse's Check line names the
+leaf of the scan and the print's own number, such as "its 33.46" for our 5.33.37.
 
 **Ganguli's English** (sections XXXIII to XL of his Udyoga Parva = our chapters 33 to 40) has no verse numbers
-and follows the vulgate order, so it runs in our base's order and includes vulgate verses our base lacks (for
+and follows the vulgate order, so it includes vulgate verses this text does not store (for
 example the seven faults of students near 5.40.5, Vidura's advice at Duryodhana's birth near 5.39.5, and "the
 scum of the Earth, the Vahlikas" near 5.39.64). **Section XXXIV has no rendering of 5.34.12 to 5.34.51** (it goes
 from the measure of a kingdom straight to the senses), so for those verses our meanings were checked against the
@@ -86,28 +64,28 @@ off by up to 26 in chapter 33; the Sanskrit lets a reader find the verse either 
 |---|---|---|---|
 | Elders and committee members staying silent in a meeting (state it as a standard, never at named members) | **5.35.49** | न सा सभा यत्र न सन्ति वृद्धा / न ते वृद्धा ये न वदन्ति धर्मम् | That is no assembly where there are no elders; they are no elders who do not speak out for what is right |
 | Why we share full documents, not selected extracts (say it of our own approach, never of a person's post) | **5.35.49** | नासौ धर्मो यत्र न सत्यमस्ति / न तत्सत्यं यच्छलेनानुविद्धम् | That is no dharma where there is no truth, and that is no truth which is shot through with deceit |
-| Harsh words in a thread | **5.34.75** | संरोहति शरैर्विद्धं वनं परशुना हतम् / वाचा दुरुक्तं बीभत्सं न संरोहति वाक्क्षतम् | A forest pierced by arrows or cut down by the axe grows back; an ugly word badly spoken leaves a wound that does not heal |
-| Someone abuses you: do not abuse back | **5.36.5** | आक्रुश्यमानो नाक्रोशेन्मन्युरेव तितिक्षितः / आक्रोष्टारं निर्दहति सुकृतं चास्य विन्दति | When abused, do not abuse back: anger that is borne burns up the one who abused, and the one who bore it gains his merit |
+| Harsh words in a thread | **5.34.75** | रोहते सायकैर्विद्धं वनं परशुना हतम् / वाचा दुरुक्तं बीभत्सं न संरोहति वाक्क्षतम् | A forest pierced by arrows or cut down by the axe grows back; an ugly word badly spoken leaves a wound that does not heal |
+| Someone abuses you: do not abuse back | **5.36.5** | आक्रुश्यमानो नाक्रोशेन्मन्युरेव तितिक्षतः / आक्रोष्टारं निर्दहति सुकृतं चास्य विन्दति | When abused, do not abuse back: anger that is borne burns up the one who abused, and the one who bore it gains his merit |
 | Whether to post at all | **5.36.12** | अव्याहृतं व्याहृताच्छ्रेय आहुः / सत्यं वदेद्व्याहृतं तद्द्वितीयम् | Silence, they say, is better than speech; speaking the truth is the second best |
 | Thanking the one who raised an unwelcome issue | **5.37.14** | अप्रियस्य तु पथ्यस्य वक्ता श्रोता च दुर्लभः | Rare are the speaker and the listener of what is unpleasant yet good for one |
-| Judge the proposal, not the proposer; a good idea dismissed because of who suggested it | **5.39.4** | प्रिये शुभानि कर्माणि द्वेष्ये पापानि भारत | In the one we like we see good deeds, and in the one we dislike, bad ones |
+| Judge the proposal, not the proposer; a good idea dismissed because of who suggested it | **5.39.4** | प्रिये शुभानि कार्याणि द्वेष्ये पापानि चैव ह | In the one we like we see good deeds, and in the one we dislike, bad ones |
 | Borrowing a good practice from anywhere (another group, a vendor, a city rule) | **5.34.30** | सर्वतः सारमादद्यादश्मभ्य इव काञ्चनम् | Take what is of value from everywhere, as gold is taken from stones. Caution: the unquoted first line names a raving madman and a babbling child as such sources, so never use it about someone's idea (for that, use 5.39.4) |
-| Budget before spending (the annual plan) | **5.37.22** | कृत्यानि पूर्वं परिसङ्ख्याय सर्वाण्य् / आयव्ययावनुरूपां च वृत्तिम् | First reckon up all the work to be done, the income and expenses, and the way of living (or pay) that fits |
+| Budget before spending (the annual plan) | **5.37.22** | कृत्यानि पूर्वं परिसङ्ख्याय सर्वाण्य् / आयव्यये चानुरूपां च वृत्तिम् | First reckon up all the work to be done, the income and expenses, and the way of living (or pay) that fits |
 | Collecting dues or penalties without hurting members | **5.34.17** | यथा मधु समादत्ते रक्षन्पुष्पाणि षट्पदः / तद्वदर्थान्मनुष्येभ्य आदद्यादविहिंसया | As the bee gathers honey while sparing the flowers, so take money from people without harming them |
 | Pre-monsoon work (waterproofing, drains) | **5.35.57** | अष्ट मासेन तत्कुर्याद्येन वर्षाः सुखं वसेत् | Do in the eight dry months what lets you live happily through the rains |
-| A quarrel over a trifle | **5.33.90** | न मात्रार्थे रोचयते विवादं | (The sensible man) does not relish a quarrel over a trifle |
+| A quarrel over a trifle | **5.33.90** | न मित्रार्थे रोचयते विवादं | (The sensible man) does not relish a quarrel over a trifle |
 | Members pulling together | **5.36.58** | धूमायन्ते व्यपेतानि ज्वलन्ति सहितानि च | Apart they smoke, together they blaze (said of burning brands) |
 | Standing together against an outside threat | **5.36.61** | अथ ये सहिता वृक्षाः सङ्घशः सुप्रतिष्ठिताः / ते हि शीघ्रतमान्वातान्सहन्तेऽन्योन्यसंश्रयात् | Trees that stand together in a cluster, well rooted, withstand the fiercest winds by leaning on one another |
 | One rule for all: would you accept it yourself? | **5.39.57** | न तत्परस्य सन्दध्यात्प्रतिकूलं यदात्मनः | Do not do to another what is disagreeable to yourself |
 | Answering heat with calm (say it of your own approach) | **5.39.58** | अक्रोधेन जयेत्क्रोधमसाधुं साधुना जयेत् | Conquer anger with calm, and the bad with goodness. Never point the second half at a person |
 | Brains over muscle | **5.37.51** | यद्बलानां बलं श्रेष्ठं तत्प्रज्ञा बलमुच्यते | The best of all strengths is called the strength of wisdom |
-| Pressure to bend a rule | **5.40.11** | न जातु कामान्न भयान्न लोभाद् / धर्मं त्यजेज्जीवितस्यापि हेतोः | Never give up what is right out of desire, fear or greed, not even to save your life |
+| Pressure to bend a rule | **5.40.11** | न जातु कामान्न भयान्न लोभाद् / धर्मं जह्याज्जीवितस्यापि हेतोः | Never give up what is right out of desire, fear or greed, not even to save your life |
 | Weighing a proposal before voting | **5.34.19** | किं नु मे स्यादिदं कृत्वा किं नु मे स्यादकुर्वतः | What will come of it if I do this, and what if I do not? |
 | Sticking to what the meeting agreed | **5.38.33** | अविसंवादनं दानं समयस्याव्यतिक्रमः / आवर्तयन्ति भूतानि सम्यक्प्रणिहिता च वाक् | Not breaking one's word, giving, keeping to what was agreed, and well-directed speech win over all beings |
 | Raising it at the right time and place | **5.39.2** | अप्राप्तकालं वचनं बृहस्पतिरपि ब्रुवन् / लभते बुद्ध्यवज्ञानमवमानं च भारत | Even Brihaspati, speaking out of season, earns contempt for his judgment and disrespect |
-| Fighting outsiders while our own upkeep slips | **5.34.28** | य एव यत्नः क्रियते परराष्ट्रावमर्दने / स एव यत्नः कर्तव्यः स्वराष्ट्र परिपालने | The effort spent on crushing another's kingdom should be spent on protecting one's own |
+| Fighting outsiders while our own upkeep slips | **5.34.28** | य एव यत्नः क्रियते परराष्ट्रविमर्दने / स एव यत्नः कर्तव्यः स्वराष्ट्र परिपालने | The effort spent on crushing another's kingdom should be spent on protecting one's own |
 | Firmness with a soft touch | **5.36.69** | न तद्बलं यन्मृदुना विरुध्यते | That is no strength which opposes gentleness |
-| Volunteers losing heart | **5.39.44** | अनिर्वेदः श्रियो मूलं दुःखनाशे सुखस्य च | Not losing heart is the root of fortune, of happiness and of the end of sorrow |
+| Volunteers losing heart | **5.39.44** | अनिर्वेदः श्रियो मूलं लाभस्य च शुभस्य च | Not losing heart is the root of fortune, of happiness and of the end of sorrow |
 | Character over status | **5.34.45** | सर्वं शीलवता जितम् | The man of good character wins everything |
 
 ## Index B: personal conduct (for one's own decisions; not for quoting at a person)
@@ -117,30 +95,30 @@ Vidura's famous lists are here. Each points to the start of its passage in the c
 | Situation | Verse | Line | Our meaning |
 |---|---|---|---|
 | **Marks of the wise (पण्डित)**, 5.33.16 to 5.33.29, 5.33.39 | **5.33.17** | क्रोधो हर्षश्च दर्पश्च ह्रीस्तम्भो मान्यमानिता / यमर्थान्नापकर्षन्ति स वै पण्डित उच्यते | One whom anger, elation, pride, shame, stubbornness and self-conceit do not pull away from his goals is called wise |
-| **Marks of the fool (मूढ)**, 5.33.30 to 5.33.38 | **5.33.36** | परं क्षिपति दोषेण वर्तमानः स्वयं तथा / यश्च क्रुध्यत्यनीशः सन्स च मूढतमो नरः | One who blames another for a fault he commits himself, and who rages though he has no power, is the greatest fool |
+| **Marks of the fool (मूढ)**, 5.33.30 to 5.33.38 | **5.33.36** | परं क्षिपति दोषेण वर्तमानः स्वयं तथा / यश्च क्रुध्यत्यनीशानः स च मूढतमो नरः | One who blames another for a fault he commits himself, and who rages though he has no power, is the greatest fool |
 | **The six faults to give up** | **5.33.66** | षड्दोषाः पुरुषेणेह हातव्या भूतिमिच्छता / निद्रा तन्द्री भयं क्रोध आलस्यं दीर्घसूत्रता | Whoever seeks prosperity should give up six faults: sleep, drowsiness, fear, anger, laziness and procrastination |
 | **The six virtues never to give up** | **5.33.69** | सत्यं दानमनालस्यमनसूया क्षमा धृतिः | Truth, giving, diligence, freedom from envy, forgiveness and steadiness |
-| **Forgiveness**: when it makes you look weak | **5.33.47** | एकः क्षमावतां दोषो द्वितीयो नोपलभ्यते / यदेनं क्षमया युक्तमशक्तं मन्यते जनः | Forgiving people have one fault and no second: people take a forgiving person to be weak |
+| **Forgiveness**: when it makes you look weak | **5.33.47** | एकः क्षमावतां दोषो द्वितीयो नोपपद्यते / यदेनं क्षमया युक्तमशक्तं मन्यते जनः | Forgiving people have one fault and no second: people take a forgiving person to be weak |
 | **Forgiveness**: for the weak and the strong | **5.39.46** | क्षमेदशक्तः सर्वस्य शक्तिमान्धर्मकारणात् | The weak should forgive everyone, the powerful should forgive for the sake of dharma |
 | **Anger** | **5.36.66** | मन्युं महाराज पिब प्रशाम्य | Drink down your anger, great king, and be at peace |
 | **Speech**: arrows of the mouth | **5.34.77** | वाक्सायका वदनान्निष्पतन्ति / यैराहतः शोचति रात्र्यहानि | Arrows of speech fly from the mouth, and one struck by them grieves day and night |
 | **Speech**: the hardest restraint | **5.34.73** | वाक्संयमो हि नृपते सुदुष्करतमो मतः | Restraint of speech is thought the hardest thing of all |
-| **Keeping plans private** | **5.38.16** | करिष्यन्न प्रभाषेत कृतान्येव च दर्शयेत् | Do not announce what you are about to do; show only what is done |
+| **Keeping plans private** | **5.38.16** | करिष्यन्न प्रभाषेत कृतान्येव तु दर्शयेत् | Do not announce what you are about to do; show only what is done |
 | **What makes a family great**, 5.36.22 to 24, 28 to 29 | **5.36.28** | कुलसङ्ख्यां न गच्छन्ति यानि हीनानि वृत्ततः | Families lacking in conduct do not count as families |
 | **What destroys a family**, 5.36.25 to 5.36.27 (the rest of the list is caste and ritual) | **5.36.27** | कुलान्यकुलतां यान्ति न्यासापहरणेन च | Families sink into no families through stealing what was left in their trust |
 | **The eight qualities that make a person shine** | **5.35.45** | प्रज्ञा च कौल्यं च दमः श्रुतं च / पराक्रमश्चाबहु भाषिता च / दानं यथाशक्ति कृतज्ञता च | Understanding, good family, self-control, learning, valor, speaking little, giving as far as one can, and gratitude |
-| **The six swords that shorten life** | **5.37.9** | अतिवादोऽतिमानश्च तथात्यागो नराधिप / क्रोधश्चातिविवित्सा च मित्रद्रोहश्च तानि षट् | Excessive talk, excessive pride, failure to give, anger, excessive craving to acquire and betrayal of friends |
+| **The six swords that shorten life** | **5.37.9** | अतिमानोऽतिवादश्च तथात्यागो नराधिप / क्रोधश्चात्मविधित्सा च मित्रद्रोहश्च तानि षट् | Excessive talk, excessive pride, failure to give, anger, excessive craving to acquire and betrayal of friends |
 | **How to treat an enemy** | **5.33.87** | न विग्रहं रोचयते बलस्थैः / काले च यो विक्रमते स धीरः | One who does not seek war with the strong and shows his valor at the right time is steadfast. The verse opens: despise no enemy, however weak |
-| **Returning deceit** (read with the note below) | **5.37.7** | मायाचारो मायया वर्तितव्यः / साध्वाचारः साधुना प्रत्युदेयः | A deceiver should be met with deceit, and an honest man answered with honesty |
+| **Returning deceit** (read with the note below) | **5.37.7** | मायाचारो मायया वर्तितव्यः / साध्वाचारः साधुना प्रत्युपेयः | A deceiver should be met with deceit, and an honest man answered with honesty |
 | **Who is a friend** | **5.36.35** | यस्मिन्मित्रे पितरीवाश्वसीत / तद्वै मित्रं सङ्गतानीतराणि | He in whom one can trust as in a father is a friend; the rest are mere acquaintances |
-| **Testing a friend** | **5.36.41** | नानर्थयन्विजानाति मित्राणां सारफल्गुताम् | Without asking for help, one cannot know whether a friend is solid or hollow |
+| **Testing a friend** | **5.36.41** | नानर्थयन्प्रजानाति मित्राणां सारफल्गुताम् | Without asking for help, one cannot know whether a friend is solid or hollow |
 | **How far to trust** | **5.38.9** | न विश्वसेदविश्वस्ते विश्वस्ते नातिविश्वसेत् | Do not trust the untrustworthy, and do not trust the trustworthy too far |
 | **Stepping out of a pointless quarrel** | **5.38.28** | निरर्थं कलहं प्राज्ञो वर्जयेन्मूढ सेवितम् | The wise man avoids a pointless quarrel, the kind fools pursue. Private only: in a thread it calls the other side fools |
-| **Envy** | **5.34.40** | य ईर्ष्युः परवित्तेषु रूपे वीर्ये कुलान्वये / सुखे सौभाग्यसत्कारे तस्य व्याधिरनन्तकः | One who envies others' wealth, beauty, valor, lineage, happiness, good fortune and honor has a disease without end |
-| **Walking away from a tainted gain** | **5.40.2** | महान्तमप्यर्थमधर्मयुक्तं / यः सन्त्यजत्यनुपाक्रुष्ट एव | One who gives up even a great gain tainted by wrong, before anyone reproaches him (sleeps in peace) |
-| **A property or boundary dispute** | **5.35.27** | सर्वं भूम्यनृते हन्ति मा स्म भूम्यनृतं वदीः | A lie about land destroys everything; never lie about land. In a thread it implies someone lied |
-| **Master yourself before managing others** | **5.34.55** | आत्मानमेव प्रथमं देशरूपेण यो जयेत् | One who first conquers himself, as if he were the territory to be won |
-| **Staff and their pay** | **5.37.21** | न भृत्यानां वृत्ति संरोधनेन / बाह्यं जनं सञ्जिघृक्षेदपूर्वम् | Do not cut your servants' pay to win over outsiders you never had |
+| **Envy** | **5.34.40** | य ईर्षुः परवित्तेषु रूपे वीर्ये कुलान्वये / सुखसौभाग्यसत्कारे तस्य व्याधिरनन्तकः | One who envies others' wealth, beauty, valor, lineage, happiness, good fortune and honor has a disease without end |
+| **Walking away from a tainted gain** | **5.40.2** | महान्तमप्यर्थमधर्मयुक्तं / यः सन्त्यजत्यनपाकृष्ट एव | One who gives up even a great gain tainted by wrong, before anyone reproaches him (sleeps in peace) |
+| **A property or boundary dispute** | **5.35.27** | सर्वं भूम्यनृते हन्ति मा स्म भूम्यनृतं वदेः | A lie about land destroys everything; never lie about land. In a thread it implies someone lied |
+| **Master yourself before managing others** | **5.34.55** | आत्मानमेव प्रथमं द्वेष्यरूपेण यो जयेत् | One who first conquers himself, as if he were the territory to be won |
+| **Staff and their pay** | **5.37.21** | न भृत्यानां वृत्ति संरोधनेन / राज्यं धनं सञ्जिघृक्षेदपूर्वम् | Do not cut your servants' pay to win over outsiders you never had |
 
 **Note on 5.37.7.** This is Vidura's tit for tat, and he means both halves: honesty for the honest and deceit for
 the deceiver. What follows is our reading, not the verse's words:
@@ -176,15 +154,17 @@ groups:
 
 | Part | Source | Check |
 |---|---|---|
-| Base text | Sanskrit Wikisource, page विदुरनीतिः, revision 37534 (CC BY-SA), fetched 2026-11-15: 558 verses in 8 chapters | Every verse aligned to the critical text by transliterating it and comparing letter by letter; every difference read by eye |
+| **Base text since 2026-12-31** | *Sriman Mahabharatam, a new edition mainly based on the South Indian texts*, ed. T. R. Krishnacharya and T. R. Vyasacharya, Udyogaparva, Nirnayasagar Press, Bombay, 1907 (the Kumbakonam edition), archive.org `in.gov.ignca.9005`, leaves n60 to n88, public domain | Every leaf read twice independently from the page images; the two reads differ at four places in about 49,700 letters, none of them a difference of word |
+| Second print, and the base of eight verses | *Mahabharata with the commentary Bhavadipa of Nilakantha*, ed. Vasudev Shastri Ainapure, parts 5 and 6 (Udyoga, Bhishma), Bombay, 1901, archive.org `in.gov.ignca.8997`, leaves n28 to n43, public domain | Read once, every place where it differs in a word looked at again on the image; the notes of both prints used for the meaning of hard words, nothing copied from them |
+| Earlier base and typed copy | Sanskrit Wikisource, page विदुरनीतिः, revision 37534 (CC BY-SA), fetched 2026-11-15: 558 verses in 8 chapters | The working copy the print was compared with, letter by letter; where the words are the same, its spelling and word division stay |
 | Critical text (reference only) | GRETIL's electronic text of the BORI critical edition, Udyoga Parva, with BORI's star passages ("(C) Bhandarkar Oriental Research Institute 1999 ... FOR REFERENCE PURPOSES ONLY") | Used only to fix numbering, find the star passages and confirm readings; none of its text is copied here |
 | Second witness | Sanskrit Wikisource chapter pages महाभारतम्-05-उद्योगपर्व-033 to -040 (vulgate, CC BY-SA), revisions 415478, 20807, 118204, 20808, 20081, 20082, 312584, 415479 | Used to confirm corrections and for the vulgate numbers. The 035 page follows the critical text's numbering and readings, so it is not an independent witness for chapter 35 |
 | English witness | Kisari Mohan Ganguli, *The Mahabharata*, Udyoga Parva, sections XXXIII to XL (1883 to 1896, public domain), from Project Gutenberg eBook #15475 (*The Mahabharata of Krishna-Dwaipayana Vyasa, Volume 2*, the sacred-texts.com text by J. B. Hare) | Read in full to check our meanings; not quoted. sacred-texts.com answered with a Cloudflare block page (HTTP 403), which was left alone |
 | English meanings | Our own, written 2026-11-15 | One line each, from the Sanskrit; checked against Ganguli where he renders the verse |
-| Print (public domain): Kumbakonam | *Sriman Mahabharatam, a new edition mainly based on the South Indian texts*, ed. T. R. Krishnacharya and T. R. Vyasacharya, Udyogaparva, Nirnayasagar Press, Bombay, 1907, archive.org `in.gov.ignca.9005` (vulgate numbers; it prints the star passages of chapter 33 as 33.17 to 33.22) | The print check of 2026-11-22 (below): page images read twice independently for the eight doubtful verses |
-| Print (public domain): Bombay 1901 | *Mahabharata with the commentary Bhavadipa of Nilakantha*, ed. Vasudev Shastri Ainapure, parts 5 and 6 (Udyoga, Bhishma), Bombay, 1901, archive.org `in.gov.ignca.8997` | Second print for the same check, with Nilakantha's commentary for the meaning of 5.33.15+2, 5.38.41, 5.40.8 and 5.40.9; nothing copied from it |
 
-**Result (2026-11-15):**
+The three sections below, down to the print check of 2026-11-22, describe the text as it stood before 2026-12-31.
+
+**Result (2026-11-15), before the move:**
 - 558 verses: 530 in the critical edition (all 530 critical verses are present, in order, none missing or
   duplicated) and 28 that are not (25 star passages, 3 repeats or variants).
 - 90 corrections in 81 verses, listed below and on each verse's Check line, plus 3 word or line division fixes (5.38.5, 5.39.45, 5.40.1) listed after them.
@@ -301,7 +281,309 @@ groups:
 
 **Fresh-context review 2026-11-15:** index rows checked verbatim against stored verses and BORI; fixes applied: 5.39.44 meaning (सुखस्य is happiness), 5.35.49 rows reframed (our own practice; a standard, never at named members), 5.34.30 caution and its situation moved to 5.39.4, 5.36.5 quote widened to both lines and meaning fixed (तितिक्षितः, borne), 5.36.9 and 5.33.95 meanings, 5.37.22 "way of living (or pay)", 5.33.37 corrected to अज्ञाय, 5.39.45 word division, 5.38.5 and 5.40.1 line division, the family-greatness range in Index B.
 
-## Print check (2026-11-22)
+## The move to the 1907 print (2026-12-31)
+
+Until 2026-12-31 this text followed a typed web page. Rajesh Namase decided on 2026-12-31 to rest the whole text on a
+printed edition from before 1930, after a trial with ten verses. What was done:
+
+- **The words are the 1907 print's.** Our own habits stay in spelling only: class nasals inside words, avagraha, words
+  written apart. Where the print has the same words, the stored line is unchanged.
+- **Numbers and page addresses are unchanged.** No verse was added or removed.
+- **Result:** 272 of the 558 verses changed in a word or in word order, 286 did not. Status now: 464 `print-checked` (both reads
+  match and the 1901 print has the same words), 92 `witness-checked` (a recorded difference between the two prints, or a
+  corrected misprint), 1 `single-source` (5.33.12+1, which the 1901 print lacks) and 1 `doubtful` (5.33.15+5, one
+  unexplained word).
+- **Seven misprints** of the 1907 print are corrected from the 1901 print: 5.34.20, 5.34.61, 5.34.76, 5.36.38, 5.37.31, 5.40.11, 5.39.19. Each Check
+  line gives the printed form.
+- **Eight verses rest on the 1901 print** (they carry an `Edition:` line), because the 1907 print lacks the verse there,
+  splits it, or has a reading that turns its sense round: 5.33.37, 5.33.39, 5.34.4, 5.34.51, 5.35.23, 5.35.24, 5.35.40, 5.36.30. Each Check line gives the 1907
+  print's words.
+
+**Printed, and not stored here.** The prints have verses and half verses that this text has never had. By the 1907
+print's own numbers: 34.21, 34.22, 34.25, 34.66; 35.6 to 35.8, 35.10 (second half), 35.12, 35.13, 35.15 (first line),
+35.17, 35.23, 35.27 (third half), 35.29 to 35.40 (in part: the swan's answer, mostly in the 1907 print only), 35.43,
+35.62, 35.68, 35.69, 35.73 (second half), 35.75; 36.30, 36.31, 36.66 (third half); 37.8, 37.13 (one half), 37.19,
+37.31, 37.32, 37.46 (one half); 38.19 and 38.20 (one half each), 38.23, 38.28 (one half); 39.5, 39.6, 39.13 (one half),
+39.34 to 39.42, 39.45 to 39.47, 39.65, 39.79 (one half); 40.5, 40.7, 40.17 and 40.18 (one half each).
+
+**Every changed verse** (stored until 2026-12-31 → the print):
+
+- 5.33.3: द्वाःस्थ → द्वाःस्थं
+- 5.33.5: महाप्राज्ञं → महाप्रज्ञं; नाकाल्यो → नाकल्पो
+- 5.33.6: दर्शनेऽकाल्यो → दर्शनेऽकल्पो; ब्रवीति → अब्रवीद्धि
+- 5.33.11: यदिह पश्यसि → यदनुपश्यसि
+- 5.33.12: हि (dropped); चिन्ता → प्रचिन्ता
+- 5.33.14: कच्चिन्न → कच्चिच्च; गृध्यन्विपरितप्यसे → गृध्यन्न परितप्यसे
+- 5.33.21: पण्डिता भरतर्षभ → नराः पण्डितबुद्धयः
+- 5.33.28: स वै → यः स
+- 5.33.32: परिद्विषन् → परित्यजेत्
+- 5.33.35: विश्वसत्यप्रमत्तेषु → अविश्वस्ते विश्वसिति
+- 5.33.36: अनीशः सन् → अनीशानः
+- 5.33.38: शून्यमुपासते → शिष्यं न शास्ति च
+- 5.33.44: मन्त्रविस्रवः → मन्त्रविप्लवः
+- 5.33.47: नोपलभ्यते → नोपपद्यते
+- 5.33.48: दृष्टिः → तृप्तिः
+- 5.33.50: नार्थयन् → अनर्चयन्
+- 5.33.51: लोकः पूजितपूजकः → मूर्खाः पूजितपूजकाः
+- 5.33.52: शरीरपरिशोषणौ → शरीरपरिशोषिणौ
+- 5.33.57: यस्य ते → यस्यैते
+- 5.33.60: सद्यस्कानि → साद्यस्कानि
+- 5.33.65: पादात् → पात्रात्
+- 5.33.73: कृतमूलाश्च → कृतमूला अपि; पार्थिवाः → ईश्वराः
+- 5.33.77: नैतान् → नैनान्; विवर्जयेत् → विसर्जयेत्
+- 5.33.78: सुसुखानि → स्वसुखानि
+- 5.33.80: स्वयूथेषु → स्वयूथ्येषु; च → (absent); संनतिः → समुन्नतिः
+- 5.33.83: भीरुश्च लुब्धः → लुब्धश्च भीतः
+- 5.33.88: जितात्मा → महात्मा
+- 5.33.90: अर्थवर्गम् → त्रिवर्गम्; तथ्यम् → तत्त्वम्; मात्रार्थे → मित्रार्थे
+- 5.33.92: अपि → हि
+- 5.33.93: नास्तमेति → शान्तिमेति; करोति मन्युं → करोत्यकार्यं; अग्र्यम् → आर्याः
+- 5.33.94: प्रतीतः → प्रहृष्टः; न कत्थते → स कथ्यते
+- 5.33.95: यस्तु → यः स; तत्र तत्र → यत्र तत्र; अधिगतः → अभिगतः
+- 5.33.97: दैवतं → दैविकं; प्रायश्चित्तं → प्रायश्चित्तान्
+- 5.33.98: कथाश्च → कथां च
+- 5.33.100: स्वल्पो न → नाल्पोऽपि; व्यथते → च्यवते
+- 5.33.101: दानकृत् → मानकृत्; सञ्ज्ञायते → स ज्ञायते
+- 5.33.102: स्वतेजसा → स तेजसा
+- 5.33.104: तर्कणीयो → गर्हणीयो
+- 5.34.2: त्वं मां → तस्मात्
+- 5.34.3: सर्वं → तत्त्वं
+- 5.34.5: भवमिच्छन् → हितं यत्स्यात्
+- 5.34.7: न सिध्येत्कर्म यन्नृप → यत्तु कर्म न सिध्यति
+- 5.34.8: न वेगेन → सहसा न
+- 5.34.9: विपाकान् → विपाकं
+- 5.34.13: रूपाभिपाती → अन्नाभिलाषी
+- 5.34.14: अद्यं → आद्यं
+- 5.34.20: पुरुषकारोऽपि → पुरुषकारो हि
+- 5.34.21: विघ्नयति → दीर्घयति
+- 5.34.23: लोकं यः → यो लोकं (order only)
+- 5.34.25: प्राप्तवान् → प्राप्यापि; तेजसा → कर्मणा
+- 5.34.28: अवमर्दने → विमर्दने
+- 5.34.30: परिसर्पतः → परिजल्पतः
+- 5.34.31: सुधियां → महतां
+- 5.34.33: सुदुहा → सुदुघा; विनयन्ति → वितुदन्ति
+- 5.34.34: सन्तापयन्त्यपि → सन्तापमर्हति; संनामयन्त्यपि → संनामयेद्बुधः
+- 5.34.36: मित्र → मन्त्रि
+- 5.34.38: रक्षत्यनुक्रमः → रक्षेदनुक्रमात्
+- 5.34.39: अन्त्येषु → अन्तेषु
+- 5.34.40: ईर्ष्युः → ईर्षुः; सुखे सौभाग्यसत्कारे → सुखसौभाग्यसत्कारे
+- 5.34.42: एते मदा(ः) अवलिप्तानाम् → मदा एतेऽवलिप्तानाम् (same words, order changed)
+- 5.34.43: किं चित्कार्यं → क्वचित्कार्ये
+- 5.34.45: समाशा → मिष्टाशा
+- 5.34.47: लवणोत्तरं → तैलोत्तरं
+- 5.34.49: दरिद्राणां तु राजेन्द्र अपि काष्ठं हि जीर्यते → जीर्यन्त्यपि हि काष्ठानि दरिद्राणां महीपते
+- 5.34.53: आत्म कर्शिना → आत्मकर्षिणा; उडुराड् → उडुराट्
+- 5.34.55: देशरूपेण → द्वेष्यरूपेण
+- 5.34.57: कुशलः → कुशली
+- 5.34.58: हयाः पथि कुसारथिम् → सरथं सारथिं हयम्
+- 5.34.59: इन्द्रियैः प्रसृतो → इन्द्रियैरजितैः
+- 5.34.60: श्रीप्राणधनदारेभ्य → श्रीप्राणधनदारेभ्यः (visarga missing in the stored text)
+- 5.34.62: आत्मैव ह्यात्मनो → आत्मा ह्येवात्मनो
+- 5.34.63: उभौ → उरू
+- 5.34.65: मतिक्षयान् → मनोमयान्
+- 5.34.66: दुरात्मानो → महात्मानो; वध्यमानाः → बध्यमानाः
+- 5.34.74: विविधा → विविधं
+- 5.34.75: संरोहति → रोहते; शरैः → सायकैः
+- 5.34.76: कर्णिनालीकनाराचा(ः) → कर्णिनालीकनाराचान्
+- 5.34.77: परेषु → परेभ्यः
+- 5.34.78: अपाचीनानि → अवाचीनानि
+- 5.34.80: तव भारत → भरतर्षभ; एनाम् → एनान्
+- 5.34.83: आनृशंस्यादनुक्रोशात् → अनुक्रोशादानृशंस्यात् (same words, order changed)
+- 5.35.2: उभे एते → उभे त्वेते
+- 5.35.4: लोकेषु गीयते → लोके प्रगीयते
+- 5.35.7: हि → तु
+- 5.35.8: इहैवास्स्व → इहैवावां
+- 5.35.10: प्राह्रादेऽहं तवासनम् → प्राह्लादे ते वरासनम्; आसेयं → आसेऽहं
+- 5.35.11: अन्वाहरन्तु → तवार्हते तु; बृसीम् → बृसी
+- 5.35.12: पितापि → पिता हि
+- 5.35.15: हि → तु
+- 5.35.16: प्रह्रादो → प्रह्लादो (form of the name)
+- 5.35.17: एकमार्गम् → एकमार्गौ
+- 5.35.18: सहैव → सहैवं; चरतो → चरथो; चरतः → चरथः
+- 5.35.19: प्रह्राद → प्रह्लाद; तत्त्वां → तत्त्वं; वदीः → वदेः
+- 5.35.21: पथ एव → प्रश्नवाचा; प्रह्राद → प्रह्लाद; नौ → मे; प्रश्नं तथ्यं → तथ्यं प्रश्नं; पृच्छतोः → पृच्छतः
+- 5.35.22: पुत्रो वान्यो भवान्ब्रह्मन्साक्ष्ये चैव भवेत्स्थितः → पुत्र एको मम ब्रह्मंस्त्वं च साक्षादिहास्थितः
+- 5.35.25: स्म → तु
+- 5.35.27: हिरण्यार्थः → हिरण्यार्थे; वदीः → वदेः
+- 5.35.30: तस्मात्पुत्रं → पुत्रं तस्मात् (order); प्रह्राद → प्रह्लाद
+- 5.35.31: प्रह्राद → प्रह्लाद (form of the name)
+- 5.35.32: अत्ययं → नाशं; पुत्राननुभ्रमन् → पुत्रार्थमब्रुवन्
+- 5.35.33: संविभजन्ति → संयोजयन्ति
+- 5.35.35: न → नैनं
+- 5.35.36: मत्तापानं → मद्यपानं; स्त्रीपुमांसोः → स्त्रीपुंसयोः
+- 5.35.37: साक्ष्येषु → साक्ष्ये तु
+- 5.35.41: अर्थवान् → आत्मवान्; ब्रह्महणैः → ब्रह्महभिः
+- 5.35.42: युगे → वृत्तेन; कृच्छ्रासु → कृच्छ्रेषु
+- 5.35.47: चत्वार्येषामन्ववयन्ति → चत्वारि चैषामनुयान्ति
+- 5.35.48: अन्ववयन्ति → अनुयान्ति
+- 5.35.50: दश संसर्गयोनयः → दशेमे स्वर्गयोनयः
+- 5.35.51: पुण्यमेवाश्नुते फलम् → पुण्यमत्यन्तमश्नुते
+- 5.35.54: नरः → शठः
+- 5.35.55: अनसूयः → अनसूयुः; अकृच्छ्रात्सुखम् → नकृच्छ्रं महत्; विराजते → विरोचते
+- 5.35.58: वृद्धसुखं → वृद्धः सुखं; यावज्जीवेन → यावज्जीवं तु
+- 5.35.59: विगत → विजित
+- 5.35.61: अथ → अन्तः
+- 5.35.63: स्वर्गभाक् → शीलभाक्
+- 5.35.66: च → अथ
+- 5.35.67: च → तु
+- 5.36.3: वयमस्मो → वयमेते
+- 5.36.4: चात्मवशं → चात्मसमं
+- 5.36.5: तितिक्षितः → तितिक्षतः
+- 5.36.6: चातिमानी → चाभिमानी
+- 5.36.7: घोरा → रूक्षा; रुशतीं → उशतीं
+- 5.36.8: (added) वै
+- 5.36.9: अधिविध्येत → अभिविध्येत
+- 5.36.10: सेवते → सेवति
+- 5.36.11: वादं तु यो न → अतिवादं न; यो हन्तुकामस्य न पापमिच्छेत् → हन्तुं च यो नेच्छति पापकं वै
+- 5.36.13: संविवदते → सन्निविशते
+- 5.36.15: नोत जिगीषते → चानुजिगीषते
+- 5.36.16: मतिम् → मनः
+- 5.36.17: राद्धापराद्धे → रन्ध्रं परस्य
+- 5.36.18: -उपहन्ता न शास्ता → -उपहतोऽभिशस्तो
+- 5.36.20: प्राप्ते काले → प्राप्तकाले; इच्छेच्छ्रेय आत्मनः → इच्छेद्भूतिमात्मनः
+- 5.36.22: महाकुलानां → महाकुलेभ्यः; धर्मार्थवृद्धाश्च → धर्मार्थनित्याश्च
+- 5.36.23: वितानाः → तितिक्षा; पुण्या → इज्या; सततान्न दानम् → सान्त्वनं चान्नदानम्; येष्वेवैते सप्तगुणा भवन्ति → अष्टावेते नित्यमेवं भवन्ति; सम्यग्वृत्तास्तानि → सतां गुणास्तानि
+- 5.36.24: वृत्तप्रसादेन → चित्तप्रसादेन
+- 5.36.25: अनिज्ययाविवाहैश्च → अनिज्यया कुविवाहैर्
+- 5.36.28: पुरुषतोऽश्वतः → पुरुषतोऽर्थतः
+- 5.36.29: तु → च
+- 5.36.31: ब्राह्मणं → ब्राह्मणान्
+- 5.36.33: पुण्यकर्मणाम् → पुण्यकर्मिणाम्
+- 5.36.36: यदि चेदप्यसम्बन्धो → यः कश्चिदप्यसम्बद्धो
+- 5.36.38: समतिवर्तन्ते → समभिवर्तन्ते
+- 5.36.41: विजानाति → प्रजानाति
+- 5.36.44: वर्धते पुनः → वर्धते च; शोच्यते पुनः → शोच्यते च
+- 5.36.45: सर्वमिह → सर्वमेते; नैव → न च
+- 5.36.46: यद्यद्वर्तते → यद्यद्वर्धते
+- 5.36.47: तनुरुच्छः → तनुरुद्धः
+- 5.36.49: विद्या तपसोर् → विद्यातपसो
+- 5.36.50: त्यागेन → योगेन
+- 5.36.54: मानयन्ति → प्राप्नुवन्ति
+- 5.36.55: नोत → नैव
+- 5.36.56: सम्भाव्यं गोषु सम्पन्नं → सम्पन्नं गोषु सम्भाव्यं; स्त्रीषु चापल्यं → चापलं स्त्रीषु
+- 5.36.57: तन्तवो (second) → तनवो
+- 5.36.60: शाखा स्कन्धं विमर्दितुम् → सस्कन्धो मर्दितुं क्षणात्
+- 5.36.64: गावः स्त्रियो बालाश्च ज्ञातयः → गावो ज्ञातयः शिशवः स्त्रियः
+- 5.36.65: कश्चिदन्यो धनवताम् अपि → कश्चिद्राजन्सधनतामृते
+- 5.36.66: शीर्ष रोगं → शीर्षरोगि; तीक्ष्णमुग्रम् → तीक्ष्णमुष्णम्
+- 5.36.68: ह्युक्तो → ह्युक्तं
+- 5.36.69: मिश्रो → सूक्ष्मो
+- 5.36.70: ह्येकमन्त्रा → ह्येककार्या
+- 5.36.72: कौरवान् → कौरव
+- 5.37.2: हि → च; अनाम्यान्नमतः → अग्राह्यान्गृह्णतः
+- 5.37.3: शासति → शास्ति वै; कुप्यते → तुष्येत्; योऽरक्षति → यो रक्षति; भद्रमस्तु ते → भद्रमश्नुते; याचति → याचते; यश् च कत्थते → कत्थते वा
+- 5.37.5: हासं → अवहासं; यश् च मन्यते → मन्यते यो; वसन्नुत यो → अवसन्नभयो
+- 5.37.6: चैव → चापि; स्मरामीत्युवाच → स्मरामीति वादी; सान्त्वमुपासतीह → सान्त्वमुपानयीत; एतेऽनुयान्त्यनिलं → एतान्नयन्ति निरयं
+- 5.37.7: प्रत्युदेयः → प्रत्युपेयः
+- 5.37.9: अतिवादोऽतिमानश्च → अतिमानोऽतिवादश्च (order); अतिविवित्सा → आत्मविधित्सा
+- 5.37.12: ब्रह्महणैः → ब्रह्महणः
+- 5.37.13: गृही वदान्योऽनपविद्ध वाक्यः → गृहीतवाक्यो नयविद्वदान्यः; अपि → हि; नानर्थकृत्त्यक्तकलिः → नानर्थकृत्याकुलितः
+- 5.37.15: व्यपाश्रित्य → समाश्रित्य
+- 5.37.17: आपदर्थं → आपदर्थे
+- 5.37.18: नैवं → नेदं; प्रातिपीय → प्रातिपेय
+- 5.37.19: पराजैष्ठाः → पराजयेथाः
+- 5.37.21: बाह्यं जनं → राज्यं धनं; उचितावरुद्धाः → वञ्चिता वै विरुद्धाः
+- 5.37.22: आयव्ययावनुरूपां → आयव्यये चानुरूपां
+- 5.37.23: अतन्द्रीः → अतन्द्री
+- 5.37.26: गेहं → गेहे; राजन्यां → राजकाम्यां
+- 5.37.27: सत्र गतस्य → मन्त्रगतस्य; आश्वसामि → आश्वसिमि; स कारणं → सकारणं (word division)
+- 5.37.28: उद्धृत भक्त एव → उद्धृतभूतिरेव; व्यवहारे वै → व्यवहारेषु
+- 5.37.30: सुखं बलं → बलं सुखं (order); भवेत् → भवति
+- 5.37.31: प्रतिवासयीत → प्रतिवासयेत
+- 5.37.32: वराक सम्भूतम् → वनौकसं धूर्तम्
+- 5.37.33: अतिप्रवादं → अतिप्रमादं; विकृष्टरागं → विसृष्टरागं; बहुमानिनं → पटुमानिनं
+- 5.37.35: अरण्यसंस्थो मुनिवद् → अरण्यसंस्थोऽथ मुनिर्
+- 5.37.36: धर्मार्थसिद्धये → सर्वार्थसिद्धये
+- 5.37.37: बुद्धिः → वृद्धिः
+- 5.37.38: व्यथेरन् → व्यथेयुः; द्विषतां → द्विषतः
+- 5.37.39: च → चैव
+- 5.37.41: व्याघ्रान्नीनशो → व्याघ्रा नीनशन्
+- 5.37.43: अकल्याणाः → कल्याणान्
+- 5.37.48: कनिष्ठं → प्रथमं
+- 5.37.49: धनलाभस्तृतीयं → तृतीयं धनलाभं; जिगीषवः → मनीषिणः
+- 5.37.53: स्वाध्याये शत्रुसेविषु → स्वाध्यायप्रभुशत्रुषु; भोगे चायुषि → भोगेष्वायुषि
+- 5.37.55: ते ह्यतितेजसः → ह्येतेऽतितेजसः
+- 5.37.56: नो दीप्यते → नोद्दीप्यते
+- 5.37.57: तदा तच्च → तद्दारु च
+- 5.37.59: शालाः → सालाः
+- 5.37.60: त्वं सपुत्रः → तव पुत्रः
+- 5.38.2: आत्मसंस्थं → आत्मसंस्थां
+- 5.38.3: अर्थकार्पण्यतो → अथ कार्पण्यतो
+- 5.38.5: मूलफलानि → फलमूलानि; गुडः → गुडाः
+- 5.38.6: समलोष्टकाञ्चनः → समलोष्टाश्मकाञ्चनः; चरन् → त्यजन्
+- 5.38.7: अचोद्यः → चोद्यः
+- 5.38.8: अपकृत्वा → अपकृत्य
+- 5.38.10: अनीर्ष्युः → अनीर्षुः; गुप्तदारः स्यात् → गुप्तदारश्च
+- 5.38.12: वणिज्याचारं → वाणिज्यचारं; सेवेत ब्राह्मणान् → सेवेत च द्विजान्
+- 5.38.16: च → तु
+- 5.38.17: विधीयते → अभिधीयते
+- 5.38.19: यस्य वा पार्षदा → यस्य पारिषदा
+- 5.38.20: कर्माणि → कार्याणि; विपरिभ्रंशे → विपरिभ्रंशात्
+- 5.38.21: महत् → मतम्
+- 5.38.23: कृत्यान्ववेक्षिणः → कृत्वान्ववेक्षिणः; वसुधेयं → वसुदैव
+- 5.38.25: ब्राह्मणो ब्राह्मणं → ब्राह्मणं ब्राह्मणो (order)
+- 5.38.26: अङ्कम् → वशम्
+- 5.38.27: च यत्नेन → प्रयत्नेन
+- 5.38.31: धनाभिजनवृद्धान् → धनाभिजातवृद्धान्
+- 5.38.36: नराधमो → नराधिपो
+- 5.38.37: न स → न च
+- 5.38.39: समासक्ताः → समायुक्ताः (first line); प्रथमोत्पतितेषु → प्रमत्तपतितेषु; चानार्यसमासक्ताः → चानार्ये समासक्ताः
+- 5.38.40: यत्र बालोऽनुशास्ति च → बालो यत्रानुशासिता; देशाः → राजन्
+- 5.38.44: त्वं नचिरादिव → त्वमचिरादिव
+- 5.40.1: अभ्यर्थितः → अभ्यर्चितः
+- 5.40.2: अनुपाक्रुष्टः → अनपाकृष्टः; स दुःखानि → सुदुःखानि
+- 5.40.3: अनृतं → अनृते; समुत्कर्षे → समुत्कर्षो
+- 5.40.5: सुखं त्यजेत् → त्यजेत्सुखम् (order)
+- 5.40.8: अजः → अजाः; रथश्च → रजतं च; वयस्यः → कुलीनः
+- 5.40.9: स्वर्णं नाभिश्च → स्वर्णनाभोऽथ
+- 5.40.11: त्यजेत् → जह्यात्
+- 5.40.12: नित्यो जीवो → जीवो नित्यो (order); त्वं तोषपरो हि लाभः → सन्तोषपरा हि सन्तः
+- 5.40.14: रुदन्तः → रुदन्ति
+- 5.40.18: एवम् → एव
+- 5.40.19: सत्योदका → सत्योदया; दमोर्मिः → दयोर्मिः; अम्भोऽम्भ एव → अलोभ एव
+- 5.40.20: कृत्वा धृतिमयीं नावं → नावं धृतिमयीं कृत्वा (order)
+- 5.40.23: ऋतं → सत्यं
+- 5.40.24: गोब्राह्मणार्थे → गोब्राह्मणार्थं
+- 5.40.25: देवसुखानि → दिव्यसुखानि
+- 5.40.27: चात्र ब्रुवतो → चानुब्रुवतो
+- 5.40.28: मां त्वम् → त्वं माम् (order)
+- 5.40.30: मर्त्येन → भूतेन; कृतं → ध्रुवं
+- 5.39.1: किलायं → कृतोऽयं
+- 5.39.3: मन्त्रं मूलबलेन → मन्त्रमूलबलेन
+- 5.39.4: कर्माणि → कार्याणि; भारत → चैव ह
+- 5.39.6: विवर्जयेत् → विवर्जय
+- 5.39.8: स्वभाव → अतीव; प्रयोक्ष्यते → उपेक्षते
+- 5.39.13: उपगच्छति → अधिगच्छति
+- 5.39.15: सपुत्रपशुभिः → स पुत्रपशुभिः; यशः → श्रेयः; अव्ययम् → आनन्त्यम्
+- 5.39.17: योक्ष्यसे → योक्ष्यते
+- 5.39.18: दीनानां → वीराणां
+- 5.39.19: यशःप्राप्तो → यशः प्राप्तं; भविष्यसि → भविष्यति
+- 5.39.20: रक्षणम् → शासनम्
+- 5.39.21: भवार्थिना → शुभार्थिना
+- 5.39.22: कथं चन → कदाचन
+- 5.39.31: प्रविचिन्त्य → परिचिन्त्य
+- 5.39.32: अवृत्तिं → अकीर्तिं
+- 5.39.34: नैभृतं नैभृतेन → निभृतं निभृतेन; जीर्यते → जीर्यति
+- 5.39.37: अत्यागि चेष्यते → इत्यभिवाञ्छति
+- 5.39.38: मृत्युना न → मृत्युनापि; दैवतान्यपि → दैवतानपि
+- 5.39.44: दुःखनाशे सुखस्य च → लाभस्य च शुभस्य च; अत्यन्तम् → आनन्त्यम्
+- 5.39.45: तथा → मतम्
+- 5.39.49: अशक्तिमन्तं → अशक्तं; मन्यन्तो → मन्यमानास्तु
+- 5.39.51: दारा → नारी
+- 5.39.53: कान्तार → कान्तारे; शेषवतां → सत्त्ववतां
+- 5.39.54: तत् → तु
+- 5.39.57: एष → एव
+- 5.39.59: चौरे → चोरे
+- 5.39.61: च → वा
+- 5.39.62: मिथुनम् → मैथुनम्
+- 5.39.66: स्त्रियं जयेत् → जयेत्स्त्रियः
+- 5.39.67: अमित्राः → शत्रवः
+- 5.39.68: धृतराष्ट्रं → धृतराष्ट्र
+- 5.39.70: च → वा
+
+## Print check (2026-11-22), before the move
+
+Kept as a record. Since 2026-12-31 the prints' words are the text, so the four recension variants listed here are settled.
 
 The eight `doubtful` verses were checked against page images of two public-domain prints (sources table above): the
 Kumbakonam print and the Bombay 1901 print with Nilakantha's commentary. Read 1 was made in the main session from crops of

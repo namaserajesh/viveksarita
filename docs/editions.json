@@ -147,6 +147,41 @@
    "log": "scriptures/niti/chanakya-niti/README.md#sources-and-verification"
   },
   {
+   "id": "krishnacharya-kumbakonam-1907-udyoga",
+   "title": "Sriman Mahabharatam, a new edition mainly based on the South Indian texts, Udyogaparva, ed. T. R. Krishnacharya and T. R. Vyasacharya, printed at the Nirnaya Sagar Press, Bombay, 1907 (the Kumbakonam edition)",
+   "host": "a scan on the Internet Archive (item in.gov.ignca.9005), read from the page images",
+   "url": "https://archive.org/details/in.gov.ignca.9005",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-31",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Sriman Mahabharatam, Udyogaparva, ed. T. R. Krishnacharya and T. R. Vyasacharya (the Kumbakonam edition, 1907); public domain, credited by choice.",
+   "witnesses": [
+    "Mahabharata with the commentary Bhavadipa of Nilakantha, ed. Vasudev Shastri Ainapure, parts 5 and 6, Bombay, 1901 (archive.org in.gov.ignca.8997), read once",
+    "K. M. Ganguli, The Mahabharata (1883 to 1896; public domain), for the meanings written in 2026-11"
+   ],
+   "changes": "Since 2026-12-31 the base of Vidura Niti (Mahabharata 5.33 to 5.40). The page images were read twice independently. Seven misprints are corrected from the 1901 print, eight verses rest on the 1901 print, and spelling, avagraha and word division follow this library's usage. Our verse numbers stay those of the critical edition, so links do not change; each Check line gives the print's own number.",
+   "log": "scriptures/niti/vidura-niti/README.md#the-move-to-the-1907-print-2026-12-31"
+  },
+  {
+   "id": "ainapure-bombay-1901-udyoga",
+   "title": "Mahabharata with the commentary Bhavadipa of Nilakantha, ed. Vasudev Shastri Ainapure, parts 5 and 6 (Udyoga and Bhishma), Bombay, 1901",
+   "host": "a scan on the Internet Archive (item in.gov.ignca.8997), read from the page images",
+   "url": "https://archive.org/details/in.gov.ignca.8997",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-31",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Mahabharata with Nilakantha's commentary, ed. Vasudev Shastri Ainapure (Bombay, 1901); public domain, credited by choice.",
+   "witnesses": [
+    "The Kumbakonam edition of 1907 (archive.org in.gov.ignca.9005), read twice"
+   ],
+   "changes": "The base of eight Vidura Niti verses (5.33.37, 5.33.39, 5.34.4, 5.34.51, 5.35.23, 5.35.24, 5.35.40 and 5.36.30), where the 1907 print lacks the verse, splits it, or has a reading that turns its sense round.",
+   "log": "scriptures/niti/vidura-niti/README.md#the-move-to-the-1907-print-2026-12-31"
+  },
+  {
    "id": "sa-wikisource-vidura",
    "title": "Vidura Niti (Mahabharata 5.33 to 5.40, vulgate)",
    "host": "Sanskrit Wikisource",
@@ -164,7 +199,7 @@
     "Sanskrit Wikisource Mahabharata chapter pages 5.33 to 5.40, eight revisions (vulgate)",
     "K. M. Ganguli, The Mahabharata (1883 to 1896; public domain), for the meanings"
    ],
-   "changes": "90 corrections in 81 verses and 3 word or line division fixes; verses renumbered to the critical edition. Each correction is also noted in the Check line of the verse it touches.",
+   "changes": "The base from 2026-11-15 to 2026-12-31. Since then every verse rests on a printed edition (1907, eight verses on 1901); the typed text of this page was the working copy the prints were compared with, so its contributors stay credited.",
    "log": "scriptures/niti/vidura-niti/README.md#sources-and-verification"
   },
   {

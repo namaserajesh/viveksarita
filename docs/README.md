@@ -11,9 +11,9 @@ Every edge says how we know it:
 | Basis | Meaning | Edges |
 |---|---|---|
 | `text` | the files' own structure | 9,001 |
-| `derived` | a fixed rule anyone can rerun | 1,486 |
+| `derived` | a fixed rule anyone can rerun | 1,487 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,234 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,443 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,400 |
 
 | Node type | Count |
 |---|---|
@@ -27,9 +27,9 @@ Every edge says how we know it:
 | theme | 41 |
 | verse | 9,001 |
 
-**Repeated lines (derived):** 510 verse pairs share an identical half-line and 976 share a
+**Repeated lines (derived):** 509 verse pairs share an identical half-line and 978 share a
 near-identical one (4-gram overlap of at least 0.6). Negative controls: 0 of
-200,000 fixed pseudo-random line pairs and 256 of 945 near pairs re-scored against the
+200,000 fixed pseudo-random line pairs and 256 of 947 near pairs re-scored against the
 next verse reached the threshold.
 
 Green nodes are lines fit for a group that shares the tradition (Index A, not flagged, witness-checked or better);
@@ -851,7 +851,8 @@ flowchart TD
 | [Brihajjabala 7.2](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-7.md#L15) | [Kalagnirudra 3](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L26) | near, 0.77 |
 | [Brihajjabala 8.2](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L14) | [Maha 6.83](../scriptures/upanishads/maha-upanishad/maha-6.md#L901) | near, 0.613 |
 | [Brihajjabala 8.9](../scriptures/upanishads/brihajjabala-upanishad/brihajjabala-8.md#L113) | [Tarasara 3.11](../scriptures/upanishads/tarasara-upanishad/tarasara.md#L268) | near, 0.857 |
-| [Chanakya 5.9](../scriptures/niti/chanakya-niti/chapter-05.md#L85) | [Vidura 5.34.37](../scriptures/niti/vidura-niti/chapter-34.md#L341) | near, 0.727 |
+| [Chanakya 10.3](../scriptures/niti/chanakya-niti/chapter-10.md#L23) | [Vidura 5.40.5](../scriptures/niti/vidura-niti/chapter-40.md#L48) | near, 0.7 |
+| [Chanakya 5.9](../scriptures/niti/chanakya-niti/chapter-05.md#L85) | [Vidura 5.34.37](../scriptures/niti/vidura-niti/chapter-34.md#L342) | near, 0.727 |
 | [Chandogya 4.15.1](../scriptures/upanishads/chandogya-upanishad/chandogya-4.md#L812) | [Maitrayani 2.2](../scriptures/upanishads/maitrayani-upanishad/maitrayani.md#L115) | near, 0.938 |
 | [Chandogya 7.1.4](../scriptures/upanishads/chandogya-upanishad/chandogya-7.md#L50) | [Mundaka 1.1.5](../scriptures/upanishads/mundaka-upanishad/mundaka-1-khanda-1.md#L47) | near, 0.633 |
 | [Chandogya 8.10.1](../scriptures/upanishads/chandogya-upanishad/chandogya-8.md#L725) | [Maitrayani 2.2](../scriptures/upanishads/maitrayani-upanishad/maitrayani.md#L115) | near, 0.879 |
@@ -879,7 +880,7 @@ flowchart TD
 | [Kaivalya 8](../scriptures/upanishads/kaivalya-upanishad/kaivalya.md#L83) | [Maha 1.14](../scriptures/upanishads/maha-upanishad/maha-1.md#L146) | near, 0.698 |
 | [Kalagnirudra 2](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L15) | [Rudrakshajabala 46](../scriptures/upanishads/rudrakshajabala-upanishad/rudrakshajabala.md#L501) | near, 0.776 |
 | [Katha 1.2.20](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L234) | [Sharabha 21](../scriptures/upanishads/sharabha-upanishad/sharabha.md#L236) | near, 0.6 |
-| [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1073) | near, 0.622 |
+| [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1075) | near, 0.622 |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.36.1](../scriptures/niti/vidura-niti/chapter-36.md#L5) | near, 0.622 |
 | [Maha 1.1](../scriptures/upanishads/maha-upanishad/maha-1.md#L5) | [Shukarahasya 1](../scriptures/upanishads/shukarahasya-upanishad/shukarahasya.md#L5) | near, 0.606 |
 | [Maha 2.41](../scriptures/upanishads/maha-upanishad/maha-2.md#L417) | [Yoga Vasistha 2.2.5](../scriptures/vedanta/yoga-vasistha/mumukshu-2.md#L20) | near, 0.667 |
@@ -931,7 +932,7 @@ flowchart TD
 | [Subala 6.7](../scriptures/upanishads/subala-upanishad/subala.md#L474) | [Tarasara 3.11](../scriptures/upanishads/tarasara-upanishad/tarasara.md#L268) | near, 0.857 |
 | [Taittiriya 1.11](../scriptures/upanishads/taittiriya-upanishad/taittiriya-1.md#L197) | [Taittiriya Upanishad 1.11.2](../scriptures/vedic/upanishads.md#L134) | near, 0.645 |
 | [Taittiriya 3.10](../scriptures/upanishads/taittiriya-upanishad/taittiriya-3.md#L148) | [Taittiriya Upanishad 3.10.1](../scriptures/vedic/upanishads.md#L153) | near, 0.781 |
-| [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1073) | near, 0.622 |
+| [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1075) | near, 0.622 |
 | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.36.1](../scriptures/niti/vidura-niti/chapter-36.md#L5) | near, 0.622 |
 | [Adhyatma 2.3](../scriptures/upanishads/adhyatma-upanishad/adhyatma.md#L49) | [Akshi 2.41](../scriptures/upanishads/akshi-upanishad/akshi.md#L455) | identical |
 | [Adhyatma 2.3](../scriptures/upanishads/adhyatma-upanishad/adhyatma.md#L49) | [Akshi 2.42](../scriptures/upanishads/akshi-upanishad/akshi.md#L467) | identical |
@@ -1019,12 +1020,11 @@ flowchart TD
 | [Garuda 4](../scriptures/upanishads/garuda-upanishad/garuda.md#L44) | [Shukarahasya 27](../scriptures/upanishads/shukarahasya-upanishad/shukarahasya.md#L308) | identical |
 | [Gita 13.13](../scriptures/gita/bhagavad-gita/chapter-13.md#L111) | [Shvetashvatara 3.16](../scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-3.md#L165) | identical |
 | [Gita 13.14](../scriptures/gita/bhagavad-gita/chapter-13.md#L119) | [Shvetashvatara 3.17](../scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-3.md#L175) | identical |
-| [Gita 16.21](../scriptures/gita/bhagavad-gita/chapter-16.md#L202) | [Vidura 5.33.57+2](../scriptures/niti/vidura-niti/chapter-33.md#L700) | identical |
+| [Gita 16.21](../scriptures/gita/bhagavad-gita/chapter-16.md#L202) | [Vidura 5.33.57+2](../scriptures/niti/vidura-niti/chapter-33.md#L702) | identical |
 | [Gita 2.20](../scriptures/gita/bhagavad-gita/chapter-02.md#L172) | [Katha 1.2.18](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L208) | identical |
 | [Gita 2.47](../scriptures/gita/bhagavad-gita/chapter-02.md#L418) | [Yoga Vasistha 6.1.54.26](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L150) | identical |
 | [Gita 4.24](../scriptures/gita/bhagavad-gita/chapter-04.md#L198) | [Sharabha 29](../scriptures/upanishads/sharabha-upanishad/sharabha.md#L323) | identical |
 | [Gita 6.29](../scriptures/gita/bhagavad-gita/chapter-06.md#L230) | [Kaivalya 10](../scriptures/upanishads/kaivalya-upanishad/kaivalya.md#L105) | identical |
-| [Gita 6.5](../scriptures/gita/bhagavad-gita/chapter-06.md#L38) | [Vidura 5.34.62](../scriptures/niti/vidura-niti/chapter-34.md#L572) | identical |
 | [Gita 8.11](../scriptures/gita/bhagavad-gita/chapter-08.md#L92) | [Katha 1.2.15](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L169) | identical |
 | [Gopala Tapini 1.27](../scriptures/upanishads/gopala-tapini-upanishad/gopala-tapini-1.md#L299) | [Paingala 4.30](../scriptures/upanishads/paingala-upanishad/paingala.md#L860) | identical |
 | [Gopala Tapini 1.27](../scriptures/upanishads/gopala-tapini-upanishad/gopala-tapini-1.md#L299) | [Skanda 14](../scriptures/upanishads/skanda-upanishad/skanda.md#L156) | identical |
@@ -1050,7 +1050,7 @@ flowchart TD
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.35.5](../scriptures/niti/vidura-niti/chapter-35.md#L43) | identical |
 | [Krishna Niti 12.82.3](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L36) | [Vidura 5.38.18](../scriptures/niti/vidura-niti/chapter-38.md#L190) | identical |
 | [Krishna Niti 5.126.48](../scriptures/niti/krishna-niti/udyoga-5-126-reply-and-counsel-to-elders.md#L393) | [Vidura 5.37.16](../scriptures/niti/vidura-niti/chapter-37.md#L165) | identical |
-| [Krishna Niti 5.141.44](../scriptures/niti/krishna-niti/udyoga-5-138-140-offer-to-karna.md#L448) | [Vidura 5.34.79](../scriptures/niti/vidura-niti/chapter-34.md#L739) | identical |
+| [Krishna Niti 5.141.44](../scriptures/niti/krishna-niti/udyoga-5-138-140-offer-to-karna.md#L448) | [Vidura 5.34.79](../scriptures/niti/vidura-niti/chapter-34.md#L741) | identical |
 | [Krishna Niti 5.29.49](../scriptures/niti/krishna-niti/udyoga-5-29-reply-to-sanjaya.md#L693) | [Vidura 5.37.59](../scriptures/niti/vidura-niti/chapter-37.md#L618) | identical |
 | [Maha 1.13](../scriptures/upanishads/maha-upanishad/maha-1.md#L134) | [Vasudeva 13](../scriptures/upanishads/vasudeva-upanishad/vasudeva.md#L133) | identical |
 | [Maha 2.44](../scriptures/upanishads/maha-upanishad/maha-2.md#L451) | [Yoga Vasistha 5.16.21](../scriptures/vedanta/yoga-vasistha/upasama-5.md#L133) | identical |
@@ -1120,62 +1120,62 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | A sense of shame | ह्री | 6 |
 | Action without clinging to results | कर्म | 62 |
 | Adversity | आपद् | 17 |
-| Anger | क्रोध | 53 |
+| Anger | क्रोध | 52 |
 | Assemblies | सभा | 4 |
 | Astrology and prediction | ज्योतिष | 3 |
 | Calm | शान्ति | 41 |
 | Compassion | दया | 28 |
-| Contentment | सन्तोष | 35 |
-| Counsel and secrecy | मन्त्र | 43 |
+| Contentment | सन्तोष | 34 |
+| Counsel and secrecy | मन्त्र | 42 |
 | Delusion | मोह | 56 |
-| Desire and craving | काम | 58 |
-| Detachment | वैराग्य | 109 |
+| Desire and craving | काम | 57 |
+| Detachment | वैराग्य | 106 |
 | Devotion | भक्ति | 126 |
-| Discernment | विवेक | 72 |
+| Discernment | विवेक | 70 |
 | Discipline | तपस् | 30 |
 | Discipline and punishment | दण्ड | 9 |
 | Effort | उद्यम | 56 |
 | Enemies and false friends | शत्रु | 11 |
-| Envy | मत्सर | 21 |
-| Equanimity | समत्व | 61 |
+| Envy | मत्सर | 20 |
+| Equanimity | समत्व | 59 |
 | Faith | श्रद्धा | 33 |
-| Fate and effort | दैव | 21 |
-| Fear | भय | 8 |
-| Forgiveness and forbearance | क्षमा | 49 |
+| Fate and effort | दैव | 20 |
+| Fear | भय | 7 |
+| Forgiveness and forbearance | क्षमा | 48 |
 | Free while living | स्थितप्रज्ञ | 20 |
-| Friendship | मित्र | 34 |
-| Giving | दान | 50 |
-| Gratitude | कृतज्ञता | 12 |
+| Friendship | मित्र | 33 |
+| Giving | दान | 49 |
+| Gratitude | कृतज्ञता | 11 |
 | Greed | लोभ | 31 |
 | Grief | शोक | 12 |
-| Impermanence | अनित्य | 57 |
+| Impermanence | अनित्य | 56 |
 | Leadership | नेतृत्व | 43 |
-| Learning | विद्या | 84 |
+| Learning | विद्या | 83 |
 | Liberation | मोक्ष | 46 |
-| Lifting oneself | आत्मोद्धार | 20 |
-| Making peace | सन्धि | 32 |
+| Lifting oneself | आत्मोद्धार | 19 |
+| Making peace | सन्धि | 31 |
 | Meditation | ध्यान | 27 |
-| Non-harm | अहिंसा | 31 |
+| Non-harm | अहिंसा | 30 |
 | One's own path | स्वधर्म | 8 |
-| Patience and steadiness | धैर्य | 28 |
-| Pride and arrogance | मद | 46 |
-| Quarrel and division | कलह | 33 |
-| Renunciation | त्याग | 33 |
+| Patience and steadiness | धैर्य | 27 |
+| Pride and arrogance | मद | 45 |
+| Quarrel and division | कलह | 32 |
+| Renunciation | त्याग | 32 |
 | Respect for elders | वृद्ध | 45 |
-| Right conduct | धर्म | 74 |
-| Self-control | दम | 133 |
+| Right conduct | धर्म | 73 |
+| Self-control | दम | 129 |
 | Self-knowledge | आत्मज्ञान | 38 |
 | Silence | मौन | 15 |
-| Speech | वाक् | 77 |
-| The company one keeps | सङ्ग | 46 |
-| The fool | मूर्ख | 27 |
+| Speech | वाक् | 76 |
+| The company one keeps | सङ्ग | 44 |
+| The fool | मूर्ख | 26 |
 | The good person | साधु | 32 |
 | The restless mind | मनस् | 53 |
 | The right time | काल | 26 |
 | The teacher | गुरु | 16 |
-| The wicked | दुर्जन | 24 |
+| The wicked | दुर्जन | 22 |
 | The wise person | पण्डित | 38 |
 | Trust | विश्वास | 14 |
-| Truth | सत्य | 56 |
-| Unity | ऐक्य | 33 |
-| Wealth | अर्थ | 37 |
+| Truth | सत्य | 54 |
+| Unity | ऐक्य | 31 |
+| Wealth | अर्थ | 36 |
