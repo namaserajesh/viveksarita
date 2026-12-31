@@ -190,7 +190,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   word or in word order, eight verses rest on the 1901 print, and seven misprints are corrected. Verse numbers and page
   addresses stay the same. 464 verses are now `print-checked`, 92 `witness-checked`, 1 `single-source` and 1 `doubtful`.
   Every quote of a changed verse in the map and the indexes follows; 26 concept tags were mended and 52 withdrawn because
-  the print has other words. The list of changed verses is in the text's README. The English lines follow in the next
+  the print has other words, and a new tagging pass, audited like the earlier ones, put back 42 that the print carries. The list of changed verses is in the text's README. The English lines follow in the next
   change.
 - English meanings of 14 Chanakya Niti verses and 11 Krishna Niti blocks, after an outside reader's Sanskrit-first reading
   of both books (GitHub issue #229, batches 16 and 17). Each reported place was judged against the Sanskrit; five were

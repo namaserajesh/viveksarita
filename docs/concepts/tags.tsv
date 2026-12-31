@@ -2703,6 +2703,7 @@ v:Vidura 5.33.39	pandita	पण्डित उच्यते	accepted	Defines 
 v:Vidura 5.33.40	dana	योऽसंविभज्य भृत्येभ्यः	accepted	Not sharing with dependents is the height of cruelty.	Not sharing with dependents is cruel.
 v:Vidura 5.33.43	dama	पञ्च जित्वा	accepted	Conquer the five senses.	Conquer the five senses.
 v:Vidura 5.33.43	viveka	एकया द्वे विनिश्चित्य	accepted	Judge right and wrong by reason.	Judge right and wrong by reason.
+v:Vidura 5.33.44	mantra	मन्त्रविप्लवः	accepted	Counsel gone wrong destroys king and kingdom.	Counsel gone wrong destroys the kingdom; main point
 v:Vidura 5.33.45	dana	एकः स्वादु न भुञ्जीत	accepted	Do not eat delicacies alone; share.	Do not eat a delicacy alone; share.
 v:Vidura 5.33.45	mantra	एकश्चार्थान्न चिन्तयेत्	accepted	Do not deliberate on affairs alone; take counsel.	Do not ponder money matters alone.
 v:Vidura 5.33.46	satya	सत्यं स्वर्गस्य सोपानं	accepted	Truth is the stairway to heaven.	Truth is the stairway to heaven.
@@ -2710,9 +2711,11 @@ v:Vidura 5.33.47	kshama	क्षमावतां	accepted	The one fault peopl
 v:Vidura 5.33.47+1	kshama	क्षमा हि परमं बलम्	accepted	Forgiveness is the greatest strength.	Forgiveness is the greatest strength.
 v:Vidura 5.33.47+2	kshama	क्षमा वशीकृतिर्लोके	accepted	Forgiveness wins the world; disarms the wicked.	Forgiveness wins the world.
 v:Vidura 5.33.47+3	kshama	अक्षमावान्	accepted	The unforgiving harm others and themselves.	The unforgiving harm themselves.
+v:Vidura 5.33.48	ahimsa	तृप्तिरहिंसैका सुखावहा	accepted	Non-violence alone brings happiness.	Non-harm alone brings happiness, a full claim
 v:Vidura 5.33.48	dharma	एको धर्मः परं श्रेयः	accepted	Dharma alone is the highest good.	Dharma alone the highest good.
 v:Vidura 5.33.48	kshama	क्षमैका शान्तिरुत्तमा	accepted	Forgiveness alone is the best peace.	Forgiveness the best peace.
 v:Vidura 5.33.49	netritva	राजानं चाविरोद्धारं	accepted	A king who never resists enemies is swallowed up.	King who never resists enemies fails.
+v:Vidura 5.33.50	durjana	किञ्चिदसतोऽनर्चयंस्तथा	accepted	Do not honor the wicked.	Not honoring the wicked is one of two teachings
 v:Vidura 5.33.50	vak	अब्रुवन्परुषं	accepted	Never speaking harshly makes one shine.	Never speaking harshly is the teaching.
 v:Vidura 5.33.52	kama	यश्चाधनः कामयते	accepted	Craving without means withers the body.	The poor man who craves.
 v:Vidura 5.33.52	krodha	कुप्यत्यनीश्वरः	accepted	Powerless rage withers the body.	Powerless man who rages.
@@ -2777,6 +2780,7 @@ v:Vidura 5.33.89	sanga	पापैः सन्धिं	accepted	No pact with 
 v:Vidura 5.33.89	vak	पैशुनं	accepted	Avoiding slander brings lasting happiness.	Avoiding slander brings happiness.
 v:Vidura 5.33.90	kalaha	नमित्रार्थेरोचयतेविवादं	accepted	No relish for quarrels over trifles.	No quarrel over a trifle.
 v:Vidura 5.33.90	krodha	नापूजितः कुप्यति	accepted	Not angry when not honored.	Not angry when not honored.
+v:Vidura 5.33.90	satya	शंसति तत्त्वमेव	accepted	Says only what is true when asked.	Full clause: says only what is true when asked
 v:Vidura 5.33.91	kshama	क्षमते विवादं	accepted	Lets a dispute pass.	Lets a dispute pass.
 v:Vidura 5.33.91	matsara	योऽभ्यसूयत्यनुकम्पते	accepted	Envies no one; wins praise everywhere.	Envies no one.
 v:Vidura 5.33.92	mada	न पौरुषेणापि विकत्थतेऽन्यान्	accepted	Does not boast or dress for show.	Does not boast or show off.
@@ -2791,11 +2795,13 @@ v:Vidura 5.33.96	durjana	दुर्जनैश्चापि वादं	ac
 v:Vidura 5.33.96	kalaha	पूगवैरम्	accepted	Avoid feuds with associations.	Feuds with associations to avoid.
 v:Vidura 5.33.96	matsara	मत्सरं	accepted	The wise avoid envy.	The wise avoid envy.
 v:Vidura 5.33.97	dama	दमं शौचं	accepted	Daily self-control and purity win divine favor.	Daily self-control favored by gods.
+v:Vidura 5.33.98	sanga	समैः सख्यं व्यवहारं कथां च	accepted	Keep friendship, dealings and talk with equals.	Whom to keep friendship and conversation with
 v:Vidura 5.33.99	dama	मितं भुङ्क्ते	accepted	Eats moderately; self-restraint.	Moderation in eating and sleep; self-possessed.
 v:Vidura 5.33.99	dana	ददात्यमित्रेष्वपि याचितः	accepted	Gives even to enemies when asked.	Gives even to enemies.
 v:Vidura 5.34.10	netritva	न स राज्येऽवतिष्ठते	accepted	A king ignorant of right measures loses his throne.	King must know right measure to last.
 v:Vidura 5.34.11	netritva	स राज्यमधिगच्छति	accepted	A ruler versed in measures, duty and gain wins rule.	Versed in measures, he wins the kingdom.
 v:Vidura 5.34.12	mada	ह्यविनयो	accepted	Misconduct after gaining power kills fortune.	Arrogant misconduct kills fortune.
+v:Vidura 5.34.13	kama	अन्नाभिलाषी	accepted	Craving for the bait leads to ruin.	Craving makes the fish swallow the hook
 v:Vidura 5.34.13	viveka	नानुबन्धमवेक्षते	accepted	The fish fails to see what follows the bait.	Fails to foresee consequences.
 v:Vidura 5.34.14	viveka	हितं च परिणामे	accepted	Take only what does good in its outcome.	Take only what can be digested.
 v:Vidura 5.34.15	kala	वनस्पतेरपक्वानि फलानि	accepted	Picking fruit before its time yields nothing.	Unripe fruit picked too early.
@@ -2816,11 +2822,13 @@ v:Vidura 5.34.27	dharma	सन्त्यजतो धर्ममधर्म�
 v:Vidura 5.34.28	netritva	स्वराष्ट्र परिपालने	accepted	A ruler must put effort into protecting his own.	Protect one's own kingdom.
 v:Vidura 5.34.29	dharma	धर्मेण राज्यं विन्देत	accepted	Win and protect rule by dharma.	Win and protect a kingdom by dharma.
 v:Vidura 5.34.30	vidya	सर्वतः सारमादद्यादश्मभ्य	accepted	Take what is valuable from any source.	Take value from every source.
+v:Vidura 5.34.31	vidya	सुव्याहृतानि महतां	accepted	Gather the good words of the great.	Gathering the words of the great is learning
 v:Vidura 5.34.35	sandhi	संनमेत बलीयसे	accepted	Bow to the stronger rather than fight.	Bow to the stronger; yielding avoids war.
 v:Vidura 5.34.37	dharma	रक्ष्यते धर्मो	accepted	Dharma is guarded by truth.	Dharma protected by truth.
 v:Vidura 5.34.37	satya	सत्येन रक्ष्यते धर्मो	accepted	Truth protects dharma.	Dharma protected by truth.
 v:Vidura 5.34.39	sadhu	वृत्तमेव विशिष्यते	accepted	Conduct, not birth, makes a person worthy.	Conduct, not birth, is what counts.
 v:Vidura 5.34.4	vak	अपृष्टस्तस्य तद्ब्रूयाद्यस्य नेच्छेत्पराभवम्	accepted	Speak hard truths unasked to one you wish well.	Speaking unasked to warn a friend.
+v:Vidura 5.34.40	matsara	ईर्षुः परवित्तेषु	accepted	Envy of others' fortune is an endless disease.	Envy as endless disease is the whole verse
 v:Vidura 5.34.41	dama	येन माद्येन्न तत्पिबेत्	accepted	Do not drink what intoxicates.	Abstain from intoxicants.
 v:Vidura 5.34.41	mantra	अकाले मन्त्रभेदाच्च	accepted	Fear leaking a plan at the wrong time.	Leaking a plan at the wrong time.
 v:Vidura 5.34.42	mada	विद्यामदो धनमदस्तृतीयोऽभिजनो मदः	accepted	Pride of learning, wealth and family.	Pride of learning, wealth and family.
@@ -2834,16 +2842,19 @@ v:Vidura 5.34.52	dama	इन्द्रियैरिन्द्रिया�
 v:Vidura 5.34.53	dama	यो जितः पञ्चवर्गेण	accepted	One beaten by his senses sees troubles grow.	Beaten by the senses, troubles grow.
 v:Vidura 5.34.54	dama	अविजित्य य आत्मानममात्यान्विजिगीषते	accepted	Master yourself before mastering others.	Master oneself before others.
 v:Vidura 5.34.54	netritva	अमित्रान्वाजितामात्यः	accepted	A ruler must control ministers before enemies.	Master self, then ministers, then enemies.
+v:Vidura 5.34.55	dama	आत्मानमेव प्रथमं द्वेष्यरूपेण यो जयेत्	accepted	Conquer yourself first, then others.	Conquering oneself first is the main point
 v:Vidura 5.34.56	dama	वश्येन्द्रियं	accepted	Senses in hand bring lasting fortune.	Senses in hand bring fortune.
 v:Vidura 5.34.56	danda	धृतदण्डं विकारिषु	accepted	Punishment kept ready for wrongdoers.	Punishment ready for wrongdoers.
 v:Vidura 5.34.56	viveka	परीक्ष्य कारिणं	accepted	Act only after examining.	Acts after examining.
 v:Vidura 5.34.57	dama	दान्तैः सुखं याति	accepted	Well-trained senses, like horses, carry one safely.	Trained sense-horses; self-mastery.
 v:Vidura 5.34.58	dama	एतान्यनिगृहीतानि	accepted	Unchecked senses can kill.	Unchecked senses can kill.
 v:Vidura 5.34.59	moha	अनर्थमर्थतः पश्यन्	accepted	Seeing gain in harm; confused judgment.	Fool deluded, seeing gain in harm.
+v:Vidura 5.34.59	murkha	इन्द्रियैरजितैर्बालः	accepted	The fool whose senses are unconquered.	Fool with unconquered senses is the subject
 v:Vidura 5.34.6	satya	मिथ्योपेतानि कर्माणि	accepted	Do not pursue deeds succeeding through falsehood.	Shun success won through falsehood.
 v:Vidura 5.34.60	dama	स्यादिन्द्रियवशानुगः	accepted	Following the senses loses fortune and life.	Following the senses brings ruin.
 v:Vidura 5.34.61	dama	स्यादिन्द्रियाणामनीश्वरः	accepted	Not mastering the senses loses wealth.	Master of wealth but not senses falls.
 v:Vidura 5.34.62	atmajnana	आत्मनात्मानमन्विच्छेन्	refused	The verse teaches seeking the self through the self, with mind, intellect and senses restrained.	The verse teaches self-mastery (the self as friend or enemy), not knowledge of the atman.
+v:Vidura 5.34.62	atmoddhara	आत्मा ह्येवात्मनो बन्धुरात्मैव रिपुरात्मनः	accepted	The self is its own friend and enemy.	Self as own friend and enemy, stated outright
 v:Vidura 5.34.62	dama	मनो बुद्धीन्द्रियैर्यतैः	accepted	Seek the self with mind and senses restrained.	Mind and senses restrained.
 v:Vidura 5.34.62	manas	मनो बुद्धीन्द्रियैर्यतैः	refused	Seek the self with mind and senses restrained.	OTHER-SUBJECT: self as friend or enemy (atmoddhara).
 v:Vidura 5.34.63	kama	कामश्च	accepted	Desire tears through wisdom.	Desire tears through wisdom.
@@ -2881,6 +2892,7 @@ v:Vidura 5.35.16	satya	प्रह्लादोनानृतंवदेत
 v:Vidura 5.35.2	satya	सर्वभूतेषु चार्जवम्	accepted	Straightness with all beings excels pilgrimage.	Straightness with all beings praised.
 v:Vidura 5.35.23	satya	दुर्विवक्ता स्म किं वसेत्	accepted	Asks the fate of a witness who will not answer truly.	Concerns the fate of one withholding truth.
 v:Vidura 5.35.24	satya	दुर्विवक्ता स्म तां वसेत्	accepted	The false answerer suffers miserable nights.	Fate of the false answerer.
+v:Vidura 5.35.25	satya	दुर्विवक्ता तु तां वसेत्	accepted	The false answerer suffers like one shut out.	Punishment of the false answerer is the whole verse
 v:Vidura 5.35.26	satya	पुरुषानृते	accepted	Lies destroy, and lies about people most.	Lies about persons gravely harmful.
 v:Vidura 5.35.27	satya	मास्मभूम्यनृतंवदेः	accepted	Never lie about land or for gold.	Never lie about land.
 v:Vidura 5.35.3	satya	आर्जवं प्रतिपद्यस्व	accepted	Be straight and honest with your sons.	Be straight with your sons.
@@ -2888,6 +2900,7 @@ v:Vidura 5.35.30	dharma	यद्धर्ममवृणीथास्त्�
 v:Vidura 5.35.30	satya	न कामादनृतं वदीः	accepted	Prahlada did not lie out of desire.	Did not lie out of desire.
 v:Vidura 5.35.32	satya	भूम्यर्थे नानृतं वक्तुमर्हसि	accepted	Do not lie for the sake of land.	Do not lie for land.
 v:Vidura 5.35.33	daiva	न देवा यष्टिमादाय रक्षन्ति	accepted	The gods protect by granting judgment, not force.	Gods protect by granting judgment, not directly.
+v:Vidura 5.35.33	viveka	बुद्ध्या संयोजयन्ति	accepted	Good judgment is the gods' protection.	Judgment is the gods' means of protection
 v:Vidura 5.35.34	dharma	कल्याणे कुरुते मनः	accepted	Setting the mind on good makes aims succeed.	Setting mind on the good brings success.
 v:Vidura 5.35.35	satya	मायाविनं मायया वर्तमानम्	accepted	Scripture cannot save one who lives by deceit.	Deceit condemned; Vedas do not save deceiver.
 v:Vidura 5.35.36	kalaha	कलहं पूगवैरं	accepted	Avoid quarrels, feuds and splitting kin.	Quarrels and splitting kin to be avoided.
@@ -2915,6 +2928,7 @@ v:Vidura 5.35.49	vriddha	न ते वृद्धा ये न वदन्�
 v:Vidura 5.35.51	dharma	पुण्यं कुर्वन्पुण्यकीर्तिः	accepted	Good deeds bring good fruit; evil, evil.	Doing good reaps good.
 v:Vidura 5.35.52	moha	पापं प्रज्ञां नाशयति	accepted	Repeated evil destroys understanding.	Repeated evil destroys understanding.
 v:Vidura 5.35.53	viveka	पुण्यं प्रज्ञां वर्धयति	accepted	Repeated good increases understanding.	Repeated good increases understanding.
+v:Vidura 5.35.54	durjana	वैरकृच्छठः	accepted	The deceitful enemy-maker comes to grief.	Whole verse portrays the wicked man and his end
 v:Vidura 5.35.54	matsara	असूयको	accepted	The envious man meets great hardship.	The envious man meets hardship.
 v:Vidura 5.35.55	matsara	अनसूय	accepted	Freedom from envy brings happiness.	Free of envy, he shines.
 v:Vidura 5.35.56	pandita	स पण्डितः	accepted	One who learns from the wise is wise.	Defines the wise person.
@@ -2928,6 +2942,8 @@ v:Vidura 5.35.63	dana	दाता	accepted	A generous ruler wins heaven and lon
 v:Vidura 5.35.66	netritva	कर्णे चैश्वर्यमाधाय	accepted	A ruler who hands power to bad men cannot prosper.	Entrusting power to the wicked dooms a ruler.
 v:Vidura 5.36.10	sanga	वासो यथा रङ्ग वशं प्रयाति	accepted	One takes the color of the company one serves.	Company colors a person like dye.
 v:Vidura 5.36.11	ahimsa	यो नाहतः प्रतिहन्यान्न घातयेत्	accepted	Do not strike back or have others strike.	Does not strike back; wishes no harm.
+v:Vidura 5.36.11	kshama	हन्तुं च यो नेच्छति पापकं वै	accepted	Does not wish to kill even the wrongdoer.	Not wishing harm even to the wrongdoer who struck
+v:Vidura 5.36.11	vak	अतिवादं न प्रवदेन्न वादयेद्	accepted	Do not speak abuse or have it spoken.	Not speaking or prompting abuse is a main instruction
 v:Vidura 5.36.12	mauna	अव्याहृतं व्याहृताच्छ्रेय आहुः	accepted	Silence is better than speech.	Silence better than speech.
 v:Vidura 5.36.12	satya	सत्यं वदेद्	accepted	Speaking truth is second best.	Speaking the truth ranked.
 v:Vidura 5.36.12	vak	प्रियंवदेद्	accepted	Ranks kinds of speech: kind and right speech.	Ranks kinds of speech.
@@ -2948,6 +2964,7 @@ v:Vidura 5.36.19	vishvasa	परेभ्योऽप्यात्मशङ्
 v:Vidura 5.36.20	sanga	उत्तमानेव सेवेत	accepted	Keep company with the best, never the lowest.	Keep company with the best.
 v:Vidura 5.36.21	artha	प्राप्नोति वै वित्तमसद्बलेन	accepted	Wealth gained unscrupulously earns no real praise.	Ways of gaining wealth weighed.
 v:Vidura 5.36.23	dama	दमो	accepted	Self-control marks a great family.	Self-control among family virtues.
+v:Vidura 5.36.23	dana	सान्त्वनं चान्नदानम्	refused	Gifts of food mark a great family.	Food gifts one of eight listed qualities; verse is about great families
 v:Vidura 5.36.23	tapas	तपो	accepted	Austerity marks a great family.	Austerity among family virtues.
 v:Vidura 5.36.24	dharma	चरन्ति धर्मम्	accepted	Great families practice dharma.	Practice dharma with good conduct.
 v:Vidura 5.36.24	satya	त्यक्तानृतास्तानि	accepted	Great families have given up falsehood.	Giving up falsehood marks great families.
@@ -2971,6 +2988,7 @@ v:Vidura 5.36.38	manas	चलचित्तमनात्मानमिन्
 v:Vidura 5.36.39	durjana	शीलमेतदसाधूनामभ्रं	accepted	Erratic moods are the nature of the bad.	Nature of the bad described.
 v:Vidura 5.36.39	krodha	अकस्मादेव कुप्यन्ति	accepted	Sudden anger without cause.	Sudden anger as mark of the bad.
 v:Vidura 5.36.4	dhairya	धृतिः	accepted	Steadiness is the task taught.	Steadiness named as the task.
+v:Vidura 5.36.4	samatva	प्रियाप्रिये चात्मसमं नयीत	accepted	Bring the pleasant and the unpleasant into sameness.	Pleasant and unpleasant brought to sameness; the verse's close
 v:Vidura 5.36.4	shanti	शमः	accepted	Calm is the task taught.	Calm named as the task to pursue.
 v:Vidura 5.36.40	kritajnata	कृतघ्नान्	accepted	Ingrates who desert helpful friends.	Ingrates who desert friends.
 v:Vidura 5.36.41	mitra	मित्राणां सारफल्गुताम्	accepted	Test friends by asking for help.	Testing friends by asking.
@@ -2979,6 +2997,8 @@ v:Vidura 5.36.43	dhairya	मा स्म शोके मनः कृथाः
 v:Vidura 5.36.43	shoka	मा स्म शोके मनः कृथाः	accepted	Grief gains nothing and delights enemies; do not dwell in it.	Grief gains nothing and harms; do not dwell on it.
 v:Vidura 5.36.44	anitya	पुनर्नरो म्रियते जायते च	accepted	Birth, death, rise and fall come again and again.	Again and again one dies and is born.
 v:Vidura 5.36.44	shoka	पुनर्नरः शोचति शोच्यते पुनः	refused	Grieving and being grieved for come round again and again.	ASIDE: cycle of worldly life; grief in passing.
+v:Vidura 5.36.45	anitya	पर्यायशः सर्वमेते स्पृशन्ति	accepted	Joy, sorrow, gain and loss touch everyone in turn.	Everything touches everyone in turn; ground of the teaching
+v:Vidura 5.36.45	samatva	न च हृष्येन्न शोचेत्	accepted	Neither exult nor grieve.	Neither exult nor grieve is the conclusion
 v:Vidura 5.36.45	shoka	नैव हृष्येन्न शोचेत्	refused	All things come in turn, so the steady should not grieve.	OTHER-SUBJECT: equanimity in turns of fortune (samatva).
 v:Vidura 5.36.46	dama	चलानि हीमानि षडिन्द्रियाणि	accepted	Restless senses leak away understanding.	Restless senses drain understanding.
 v:Vidura 5.36.46	manas	चलानि हीमानि षडिन्द्रियाणि	accepted	The six restless senses let understanding leak away.	Restless senses make understanding leak away.
@@ -2996,6 +3016,7 @@ v:Vidura 5.36.51	vairagya	रागद्वेषविनिर्मुक्
 v:Vidura 5.36.53	kalaha	न वै भिन्ना जातु निद्रां लभन्ते	accepted	Those divided from kin find no rest.	Division from kin and its misery.
 v:Vidura 5.36.54	kalaha	न वै भिन्ना जातु चरन्ति धर्मं	accepted	The divided never find happiness or peace.	The divided never find peace.
 v:Vidura 5.36.55	kalaha	भिन्नानां वै मनुजेन्द्र	accepted	For the divided, only ruin awaits.	The divided meet only ruin.
+v:Vidura 5.36.57	aikya	तनवो बहुलाः समाः	accepted	Many thin threads together bear strain.	Many even threads together bear strain; image of unity
 v:Vidura 5.36.58	aikya	ज्वलन्ति सहितानि च	accepted	Kinsmen together blaze, apart they smoke.	Kinsmen blaze together, smoke apart.
 v:Vidura 5.36.6	mada	नचाभिमानी	accepted	Do not be arrogant.	Do not be arrogant.
 v:Vidura 5.36.6	mitra	मित्रद्रोही	accepted	Never betray a friend.	Do not betray a friend.
@@ -3007,7 +3028,10 @@ v:Vidura 5.36.63	aikya	अन्योन्यसमुपष्टम्भा
 v:Vidura 5.36.64	ahimsa	अवध्याब्राह्मणागाव	accepted	Those who must never be killed.	Who must never be killed.
 v:Vidura 5.36.66	krodha	मन्युं महाराज पिब प्रशाम्य	accepted	Swallow your anger and be at peace.	Swallow anger and be at peace.
 v:Vidura 5.36.69	daya	मृदुप्रौढा	accepted	Fortune grown through gentleness endures; cruelty ruins.	Gentleness over cruelty taught.
+v:Vidura 5.36.7	vak	रूक्षा वाचो	accepted	Harsh words burn a person's vitals.	Harm done by harsh words is the subject
+v:Vidura 5.36.70	aikya	एकारिमित्राः कुरवो ह्येककार्या	accepted	Let the Kurus stand as one with one purpose.	Kurus with shared friends, enemies and purpose
 v:Vidura 5.36.72	aikya	मा तेऽन्तरं रिपवः प्रार्थयन्तु	accepted	Unity leaves enemies no gap.	Unite so enemies find no gap.
+v:Vidura 5.36.72	sandhi	सन्धत्स्व त्वं कौरव पाण्डुपुत्रैर्	accepted	Make peace with the sons of Pandu.	Direct appeal to make peace with the Pandavas
 v:Vidura 5.36.8	vak	वाक्कण्टकैर्वितुदन्तं	accepted	The harsh-tongued man carries ruin in his mouth.	Harsh, cutting speech condemned.
 v:Vidura 5.36.9	kshama	विद्यात्कविः सुकृतं मे दधाति	accepted	The wise bear attacks, knowing it adds merit.	Bearing injury adds to merit.
 v:Vidura 5.37.11	vishvasa	विश्वस्तस्यैति यो दारान्	refused	Betraying one who trusts you is a grave sin.	List of grave sins; not about whom to trust.
@@ -3023,15 +3047,19 @@ v:Vidura 5.37.17	artha	आपदर्थेधनंरक्षेद्	accep
 v:Vidura 5.37.20	krodha	न क्रुध्यति सर्वकालं	accepted	A master never angry with loyal servants.	Master never angry with servants.
 v:Vidura 5.37.20	vishvasa	भृत्या भर्तरि विश्वसन्ति	accepted	Such a master wins his servants' trust.	Servants trust a master who is not angry.
 v:Vidura 5.37.21	netritva	न भृत्यानां वृत्ति संरोधनेन	accepted	Do not cut servants' pay to court outsiders.	Do not cut servants' pay.
+v:Vidura 5.37.22	artha	आयव्यये चानुरूपां	accepted	Fit the pay to income and expenses.	Pay matched to income and expenses; borderline but a real instruction
 v:Vidura 5.37.22	netritva	सङ्गृह्णीयादनुरूपान्सहायान्	accepted	Gather suitable helpers for hard tasks.	Plan work and gather suitable helpers.
 v:Vidura 5.37.23	netritva	आत्मेव हि सोऽनुकम्प्यः	accepted	A leader cherishes a devoted, capable servant.	A master should cherish a loyal servant.
 v:Vidura 5.37.24	mada	प्रज्ञाभिमानी	accepted	Pride in one's own cleverness.	Servant proud of his own cleverness.
 v:Vidura 5.37.24	netritva	त्याज्यः स तादृक्त्वरयैव भृत्यः	accepted	Dismiss a defiant servant at once.	Master should dismiss an insolent servant.
 v:Vidura 5.37.26	vishvasa	नविश्वासाज्जातुपरस्यगेह	accepted	Do not trustingly visit another's house at odd hours.	Do not trustingly visit at odd hours.
 v:Vidura 5.37.27	vishvasa	नाश्वसिमित्वयीति	accepted	Never openly say "I do not trust you".	How to handle distrust tactfully.
+v:Vidura 5.37.28	artha	व्यवहारेषु वर्जनीयाः	accepted	People to avoid in money dealings.	Whole verse lists whom to avoid in money dealings
 v:Vidura 5.37.30	dama	षण्मितभुक्तं	accepted	Moderate eating brings six benefits.	Moderate eating brings benefits.
 v:Vidura 5.37.31	sanga	एतान्गृहेनप्रतिवासयेत	accepted	Do not house idle, deceitful or cruel people.	Whom not to keep in one's house.
 v:Vidura 5.37.33	sanga	एतान्न सेवेत नराधमान्षट्	accepted	Do not serve or associate with base men.	Whom not to serve or keep company with.
+v:Vidura 5.37.35	tyaga	अरण्यसंस्थोऽथ मुनिर्बुभूषेत्	accepted	Once family duties are discharged, leave home and live in the forest.	Leaving home for forest life is the conclusion
+v:Vidura 5.37.35	vairagya	मुनिर्बुभूषेत्	refused	After duties are done, withdraw and seek to be a sage.	Phrase says become a sage; detachment not stated, renunciation is the topic
 v:Vidura 5.37.36	netritva	तत्कुर्यादीश्वरो	accepted	One in charge should do what benefits all beings.	One in charge does good for all.
 v:Vidura 5.37.37	bhaya	तस्यावृत्ति भयं कुतः	refused	One with judgment, energy and resolve need not fear for livelihood.	ASIDE: qualities for success; fear for livelihood in passing.
 v:Vidura 5.37.37	udyama	सत्त्वमुत्थानमेव च	accepted	Enterprise and resolve secure one's livelihood.	Enterprise and resolve secure livelihood.
@@ -3050,8 +3078,11 @@ v:Vidura 5.37.52	shatru	दूरस्थोऽस्मीति नाश्�
 v:Vidura 5.37.53	vishvasa	विश्वासं कः प्राज्ञः कर्तुमर्हति	accepted	Whom the wise should not trust.	Whom a wise man does not trust.
 v:Vidura 5.37.58	kshama	क्षमावन्तो निराकाराः	accepted	The noble are forgiving, power held in reserve.	Noble are forgiving.
 v:Vidura 5.37.59	aikya	न लता वर्धते जातु महाद्रुममनाश्रिता	accepted	The creeper needs the tree; mutual dependence.	Creeper must lean on the tree.
+v:Vidura 5.37.6	kritajnata	लब्ध्वा न स्मरामीति वादी	accepted	Denying a favor received leads to ruin.	Denying what one received is ingratitude, condemned with hell
 v:Vidura 5.37.60	aikya	सिंहैर्विहीनं हि वनं विनश्येत्	accepted	Forest and lions perish without each other.	Forest and lions perish apart; unity.
 v:Vidura 5.37.7	dharma	स धर्मः	accepted	Treat others as they treat you; that is dharma.	Reciprocal conduct declared as dharma.
+v:Vidura 5.37.9	krodha	क्रोधश्चात्मविधित्सा	refused	Anger is one of the six swords that cut life short.	Anger is one bare item in a list of six
+v:Vidura 5.37.9	mada	अतिमानोऽतिवादश्च	refused	Excessive pride is one of the six.	Pride is one bare item in a list of six
 v:Vidura 5.37.9	mitra	मित्रद्रोहश्च	accepted	Betraying friends shortens life.	Betrayal of friends among six faults.
 v:Vidura 5.38.1	vriddha	प्रत्युत्थानाभिवादाभ्यां	accepted	Rise and greet elders when they approach.	Rising to greet elders.
 v:Vidura 5.38.10	dana	संविभागी	accepted	Share what you have.	Share what you have.
@@ -3071,10 +3102,12 @@ v:Vidura 5.38.23	artha	आत्मप्रत्यय कोशस्य	acce
 v:Vidura 5.38.23	netritva	स्वयंकृत्वान्ववेक्षिणः	accepted	A ruler oversees work himself.	Ruler oversees work himself.
 v:Vidura 5.38.24	dana	भृत्येभ्यो विसृजेदर्थान्	accepted	Share wealth with those who serve.	Ruler should share wealth with servants.
 v:Vidura 5.38.24	netritva	नाममात्रेण तुष्येत छत्रेण च महीपतिः	accepted	A ruler should not take everything for himself.	Ruler content with title, shares wealth.
+v:Vidura 5.38.26	shatru	न शत्रुर्वशमापन्नो मोक्तव्यो	accepted	Do not release a dangerous captured enemy.	Whole verse concerns handling a captured enemy
 v:Vidura 5.38.27	krodha	नियन्तव्यः सदा क्रोधो	accepted	Always restrain anger toward elders, the young, the sick.	Hold back anger, as counsel.
 v:Vidura 5.38.28	kalaha	निरर्थं कलहं प्राज्ञो वर्जयेन्	accepted	The wise avoid pointless quarrels.	Avoid pointless quarrels.
 v:Vidura 5.38.28	murkha	मूढ सेवितम्	refused	Pointless quarrels are what fools pursue.	Fools an aside; the verse is about quarrels.
 v:Vidura 5.38.29	netritva	न तं भर्तारमिच्छन्ति	accepted	A master with fruitless favor and anger is unwanted.	Master whose favor and anger are empty.
+v:Vidura 5.38.3	lobha	लोभाद्भयादथ कार्पण्यतो	refused	Greed and stinginess in hosting make life vain.	Greed is one of three listed causes; verse is about failed hospitality
 v:Vidura 5.38.30	daiva	लोकपर्याय वृत्तान्तं	accepted	Wealth does not follow intelligence; the world turns.	Wealth not tied to intelligence; world turns.
 v:Vidura 5.38.31	murkha	नित्यं मूढोऽवमन्यते	accepted	The fool despises his seniors.	The fool despises his seniors.
 v:Vidura 5.38.31	vriddha	शीलवयोवृद्धान्	accepted	Elders in learning and age deserve respect.	Fool despises seniors in age and learning.
@@ -3096,9 +3129,12 @@ v:Vidura 5.38.41	pandita	तानहं पण्डितान्मन्य
 v:Vidura 5.38.43	netritva	आहितं भारतैश्वर्यं त्वया दुर्योधने	refused	Power given to the unworthy heir.	Narrative reproach, describes a past act.
 v:Vidura 5.38.44	mada	ऐश्वर्यमदसंमूढं	accepted	Intoxication of power leads to a fall.	Power-intoxicated man will fall.
 v:Vidura 5.38.6	krodha	अरोषणो	accepted	Free of anger.	Free of anger.
+v:Vidura 5.38.6	samatva	समलोष्टाश्मकाञ्चनः	accepted	Sees a clod, a stone and gold alike.	Clod, stone and gold alike; evenness runs through verse
 v:Vidura 5.38.6	shoka	प्रहीण शोको	refused	The true mendicant is past grief.	LIST: traits of the true mendicant.
 v:Vidura 5.38.6	sthitaprajna	समलोष्ट काञ्चनः	refused	The verse gives the marks of the steady free person: clod and gold alike, past grief, beyond blame and praise, indifferent to pleasant and unpleasant.	Seeing clod and gold alike is equanimity, and the verse defines the mendicant, not the free one.
 v:Vidura 5.38.6	tyaga	भिक्षुकः	accepted	The verse defines the true mendicant (renunciant) by his inner marks.	The verse defines the true mendicant, the renunciant, and bhikshuka carries it.
+v:Vidura 5.38.6	vairagya	त्यजन्नुदासीनवदेष	accepted	Gives up the pleasant and unpleasant as if indifferent.	Giving up pleasant and unpleasant as one indifferent
+v:Vidura 5.38.7	dama	सुसंयतात्माग्निकार्येषु	refused	The ascetic is self-restrained.	One epithet in a list describing the forest ascetic
 v:Vidura 5.38.7	tapas	पुण्यकृदेष तापसः	accepted	Marks of the true ascetic.	The foremost ascetic described.
 v:Vidura 5.38.8	shatru	दूरस्थोऽस्मीति नाश्वसेत्	accepted	Do not rest easy after wronging a wise man.	Wronged wise man strikes back.
 v:Vidura 5.38.9	vishvasa	न विश्वसेदविश्वस्ते	accepted	Do not trust the untrustworthy, nor the trustworthy too far.	Do not trust the untrustworthy.
@@ -3119,11 +3155,13 @@ v:Vidura 5.39.21	kalaha	ज्ञातिभिर्विग्रहस्�
 v:Vidura 5.39.22	aikya	सम्भोजनं सङ्कथनं सम्प्रीतिश्	accepted	Eat, talk and share affection with kin.	Sharing and affection among kinsmen.
 v:Vidura 5.39.24	sandhi	सुवृत्तो भव राजेन्द्र पाण्डवान्प्रति	accepted	Behave well toward the Pandavas and be secure.	Behave well toward the Pandavas.
 v:Vidura 5.39.27	anitya	तत्कुर्यादध्रुवे जीविते सति	accepted	Life is uncertain; avoid deeds you will regret.	Life is uncertain.
+v:Vidura 5.39.31	viveka	फलतः परिचिन्त्य	accepted	Weigh advice by its results before acting.	Weighing words by results before acting
 v:Vidura 5.39.32	kshama	हन्ति नित्यं क्षमा क्रोधमाचारो	accepted	Forgiveness overcomes anger.	Forgiveness overcomes anger, stated as counsel.
 v:Vidura 5.39.34	mitra	तयोर्मैत्रीनजीर्यत	accepted	Friendship of like minds does not wear out.	Lasting friendship of meeting minds.
 v:Vidura 5.39.35	mitra	तस्मिन्मैत्री प्रणश्यति	accepted	Avoid friendship with the dull-witted.	Friendship with the dull-witted perishes.
 v:Vidura 5.39.36	mitra	न मैत्रीमाचरेद्बुधः	accepted	Do not befriend the arrogant, fools or violent.	Whom a wise man should not befriend.
 v:Vidura 5.39.37	kritajnata	कृतज्ञं	accepted	A friend should be grateful.	Gratitude marks a friend worth seeking.
+v:Vidura 5.39.37	mitra	मित्रमित्यभिवाञ्छति	accepted	Qualities one longs for in a friend.	Whole verse describes the friend one wants
 v:Vidura 5.39.38	dama	इन्द्रियाणामनुत्सर्गो	accepted	Neither total denial nor excess of the senses.	Balanced control of the senses.
 v:Vidura 5.39.39	kshama	क्षमा धृतिः	accepted	Forgiveness lengthens life.	Forgiveness lengthens life.
 v:Vidura 5.39.39	matsara	मार्दवं सर्वभूतानामनसूया	accepted	Freedom from envy lengthens life.	Freedom from envy lengthens life.
@@ -3144,6 +3182,7 @@ v:Vidura 5.39.51	artha	दत्तभुक्त फलं धनम्	accept
 v:Vidura 5.39.51	vidya	शीलवृत्तफलं श्रुतम्	accepted	Learning bears fruit in character.	Learning bears fruit in conduct.
 v:Vidura 5.39.52	artha	अधर्मोपार्जितैरर्थैर्	accepted	Ill-gotten wealth yields no merit.	Ill-gotten wealth bears no fruit.
 v:Vidura 5.39.53	apad	कृच्छ्रास्वापत्सु	accepted	Those with reserves fear no calamity.	Reserves for hard times.
+v:Vidura 5.39.53	bhaya	नास्ति सत्त्ववतां भयम्	accepted	Those with strength of spirit feel no fear in danger.	Strong in spirit feel no fear; main point
 v:Vidura 5.39.54	dama	संयमो	accepted	Restraint is a root of prosperity.	Restraint as root of prosperity.
 v:Vidura 5.39.54	udyama	उत्थानं	accepted	Effort is a root of prosperity.	Effort as root of prosperity.
 v:Vidura 5.39.54	viveka	समीक्ष्य च समारम्भो	accepted	Start only after careful thought.	Begin only after careful thought.
@@ -3155,12 +3194,15 @@ v:Vidura 5.39.58	dana	जयेत्कदर्यं दानेन	accepted
 v:Vidura 5.39.58	krodha	अक्रोधेन जयेत्क्रोधमसाधुं	accepted	Conquer anger with calm.	Conquer anger with calm.
 v:Vidura 5.39.58	satya	जयेत्सत्येन चानृतम्	accepted	Conquer falsehood with truth.	Conquer falsehood with truth.
 v:Vidura 5.39.59	vishvasa	विश्वासो न कार्यो	accepted	People not to be trusted.	Whom not to trust.
+v:Vidura 5.39.6	sanga	धनवृद्धान्गुणैर्हीनान्धृतराष्ट्र विवर्जय	accepted	Avoid those rich in wealth but poor in virtue.	Tells whom to avoid as company
 v:Vidura 5.39.60	vriddha	नित्यं वृद्धोपसेविनः	accepted	Greeting and serving elders brings long life and fame.	Greeting and serving elders brings growth.
 v:Vidura 5.39.61	artha	अतिक्लेशेन येऽर्थाः	accepted	Gains not worth setting one's heart on.	Do not covet wrongful gains.
 v:Vidura 5.39.61	dharma	धर्मस्यातिक्रमेण	accepted	Do not seek gain by violating dharma.	Shun gains that violate dharma.
 v:Vidura 5.39.62	netritva	राष्ट्रमराजकम्	accepted	A country without a ruler is pitiable.	A country without a ruler is pitiable.
 v:Vidura 5.39.62	vidya	अविद्यः पुरुषः शोच्यः	accepted	The uneducated man is pitiable.	The uneducated man is pitiable.
 v:Vidura 5.39.63	vak	वाक्शल्यं मनसो जरा	accepted	Wounding speech ages the mind.	Dart of speech ages the mind.
+v:Vidura 5.39.66	kama	न कामेन जयेत्स्त्रियः	accepted	Indulgence never conquers desire.	Desire is not conquered by feeding it
+v:Vidura 5.39.67	mitra	दानजितं मित्रं	accepted	Win friends by gifts.	States how friends are won; borderline but a full claim
 v:Vidura 5.39.68	santosha	विमुञ्चेच्छां	accepted	Let go of craving; one can live on little.	Let go of craving; enough to live.
 v:Vidura 5.39.69	lobha	नालमेकस्य तत्सर्वमिति	accepted	All the earth's wealth is not enough for one.	Nothing on earth is enough for one.
 v:Vidura 5.39.7	dharma	यतो धर्मस्ततो जयः	accepted	Where there is dharma there is victory.	Where dharma is, there is victory.
@@ -3169,10 +3211,12 @@ v:Vidura 5.39.9	kalaha	परस्परविरोधे च यतन्त�
 v:Vidura 5.39.9	vak	परापवाद निरताः	accepted	Those devoted to slandering others.	Slandering others.
 v:Vidura 5.40.1	udyama	शक्तिमहापयित्वा	accepted	Do a task readily and to the full of one's strength.	Working to the full of one's strength.
 v:Vidura 5.40.11	bhaya	भयान्न	refused	Never give up dharma out of fear, even to save your life.	LIST: subject is never abandoning dharma.
+v:Vidura 5.40.11	dharma	धर्मं जह्याज्जीवितस्यापि हेतोः	accepted	Never give up dharma, even to save your life.	Never abandon dharma, even for life
 v:Vidura 5.40.11	kama	न जातु कामान्न	accepted	Never abandon dharma out of desire.	Never abandon dharma from desire.
 v:Vidura 5.40.11	lobha	भयान्न लोभाद्	accepted	Never abandon dharma out of greed.	Never give up dharma out of greed.
 v:Vidura 5.40.12	anitya	सुखदुःखे त्वनित्ये	accepted	Pleasure and pain are passing.	Pleasure and pain are passing.
 v:Vidura 5.40.12	dharma	नित्यो धर्मः	accepted	Dharma is eternal.	Dharma is eternal; stand firm in it.
+v:Vidura 5.40.12	santosha	सन्तुष्य सन्तोषपरा हि सन्तः	accepted	Be content, for good people are devoted to contentment.	Be content; the good are devoted to contentment
 v:Vidura 5.40.13	anitya	गतान्नरेन्द्रान्वशमन्तकस्य	accepted	Mighty kings all passed into death's power.	Mighty kings pass into death.
 v:Vidura 5.40.14	anitya	चितामध्ये काष्ठमिव क्षिपन्ति	accepted	The dearest son is cast on the pyre.	Death: the son thrown on the pyre.
 v:Vidura 5.40.14	shoka	करुणं रुदन्तश्	refused	Mourners weep for the dead son, then cast him on the pyre.	NARRATIVE: funeral scene; subject is impermanence.
@@ -3180,19 +3224,24 @@ v:Vidura 5.40.15	anitya	अन्यो धनं प्रेतगतस्य
 v:Vidura 5.40.16	anitya	उत्सृज्य विनिवर्तन्ते	accepted	Kin turn back at death; only deeds follow.	All leave a man at death.
 v:Vidura 5.40.17	moha	महामोहनमिन्द्रियाणां	accepted	Do not let the great bewilderment seize you.	Great bewildering of the senses.
 v:Vidura 5.40.18	bhaya	भयं न चामुत्र न चेह तेऽस्ति	refused	Acting on this counsel leaves no fear here or hereafter.	judged wrong by audit-supplement: Closing promise of reward; fear only an aside.
+v:Vidura 5.40.19	daya	दयोर्मिः	accepted	Compassion is the waves of the self's river.	River image gives compassion its own role as waves
 v:Vidura 5.40.19	dhairya	धृतिकूला	accepted	Steadiness is its banks.	Steadiness as banks of the inner river.
 v:Vidura 5.40.19	satya	सत्योदया	accepted	Truth is the water of the self's river.	Truth as water of the inner river.
 v:Vidura 5.40.2	artha	महान्तमप्यर्थमधर्मयुक्तं	accepted	Give up even great gain tainted by wrong.	Give up wrongful gain.
+v:Vidura 5.40.20	dhairya	नावं धृतिमयीं कृत्वा	accepted	Make steadiness the boat across.	Steadiness is the boat across; central image
 v:Vidura 5.40.20	kama	कामक्रोधग्राहवतीं	accepted	Desire and anger are the crocodiles to cross.	Desire as crocodile in the river.
 v:Vidura 5.40.21	mantra	यः सम्पृच्छेन्न स मुह्येत्	accepted	Consulting elders keeps one from confusion.	Consult elders on what to do.
 v:Vidura 5.40.21	vriddha	विद्या वृद्धं वयसा चापि वृद्धम्	accepted	Honor elders in wisdom, learning and years.	Honor and consult elders.
 v:Vidura 5.40.22	dama	धृत्या शिश्नोदरं रक्षेत्	accepted	Guard the senses with steadiness and mind.	Guard the senses with steadiness.
 v:Vidura 5.40.22	manas	मनो वाचं च कर्मणा	refused	Guard the senses with the mind, and the mind with action.	OTHER-SUBJECT: guarding organs (dama).
+v:Vidura 5.40.23	satya	सत्यं ब्रुवन्	refused	Speaking truth keeps one from falling.	Two words in a list of brahmin's duties
 v:Vidura 5.40.23	vriddha	गुरवे कर्म कुर्वन्	accepted	Serving the teacher.	Serving the teacher.
 v:Vidura 5.40.25	dana	धनैः काले संविभज्याश्रितांश्	accepted	Sharing wealth with dependents in due time.	Shared wealth with dependents.
 v:Vidura 5.40.27	dharma	चातुर्वर्ण्यस्यैष धर्मस्तवोक्तो	accepted	Sets out duty by station; urges duty of kings.	Dharma of the varnas and king's duty.
 v:Vidura 5.40.29	manas	पुनर्विपरिवर्तते	refused	The king's resolve turns around again whenever he meets Duryodhana.	NARRATIVE: Dhritarashtra describing his own wavering mind.
+v:Vidura 5.40.3	satya	अनृते च समुत्कर्षो	accepted	Getting ahead by lying is a grave sin.	Lying and persisting in falsehood are condemned throughout
 v:Vidura 5.40.3	vak	राजगामि च पैशुनम्	accepted	Slander reaching the king is a grave sin.	Slander reaching the king.
+v:Vidura 5.40.30	daiva	दिष्टमेव ध्रुवं मन्ये पौरुषं तु निरर्थकम्	accepted	Holds that fate alone is certain and effort futile.	Fate certain, effort futile; the whole verse
 v:Vidura 5.40.4	matsara	असूयैक पदं मृत्युर	accepted	Envy is death in a single step.	Envy is death in one step.
 v:Vidura 5.40.4	vak	रतिवादः श्रियो वधः	accepted	Excessive talk kills fortune.	Excessive talk kills fortune.
 v:Vidura 5.40.4	vidya	विद्यायाः शत्रवस्त्रयः	accepted	Not listening, haste, boasting are enemies of learning.	Three enemies of learning.
