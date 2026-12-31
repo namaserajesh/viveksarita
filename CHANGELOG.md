@@ -192,6 +192,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   Every quote of a changed verse in the map and the indexes follows; 26 concept tags were mended and 52 withdrawn because
   the print has other words, and a new tagging pass, audited like the earlier ones, put back 42 that the print carries. The list of changed verses is in the text's README. The English lines follow in the next
   change.
+- English meanings of 173 Vidura Niti verses follow the 1907 print, each checked against the Sanskrit by a second reader.
+  One more verse carries a "Do not use in groups" line (131 in all) and four have a changed reason. Every sentence that leaned on an old wording follows: the map, the
+  indexes, openings and topic introductions, and 50 guidance texts (advice, longer answers, next steps and scenes). Three
+  situations have a new line because the old one no longer fits: "Nothing set aside for a bad day" now rests on Chanakya
+  1.7, "A quarrel over a trifle" on Vidura 5.33.91, and "The dishonest seem to prosper" adds Vidura 5.35.60 in place of
+  5.34.66 (proposed by Claude, 2026-12-31, for Rajesh Namase to confirm).
 - English meanings of 14 Chanakya Niti verses and 11 Krishna Niti blocks, after an outside reader's Sanskrit-first reading
   of both books (GitHub issue #229, batches 16 and 17). Each reported place was judged against the Sanskrit; five were
   not taken, and each README says why. Six more Chanakya Niti verses carry a "Do not use in groups" line (115 in all). No
