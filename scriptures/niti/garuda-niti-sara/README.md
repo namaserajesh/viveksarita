@@ -8,8 +8,8 @@ for review of this one.
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images. Stage 3
 (meanings) done 2027-01-02: every verse has our one-line English, read by a fresh reviewer the same day
-(see Meanings below). Of stage 4 the caution lines are done and the indexes are not; the introduction below is
-a draft, waiting for approval. The text is registered in `docs/texts.json` with `released: false`, in the `reading` layer,
+(see Meanings below). Stage 4 is done 2027-01-02: the caution lines, "How to use a line", Index A and
+Index B below; no MAP row is added yet. The introduction below is a draft, waiting for approval. The text is registered in `docs/texts.json` with `released: false`, in the `reading` layer,
 so no verse is offered as guidance and none carries a `Guide:` line.
 
 **What the chapter is.** Suta speaks (सूत उवाच before verse 1, in both prints; the speaker line is
@@ -46,6 +46,49 @@ in the terms of their time (108.18 to 108.24 and 108.27). Those verses carry cau
 > likens a woman to a snake and a tiger, holds her dark color and her cleverness against her, and says not to approach
 > her (108.27). Another says that prostitutes never love (108.28). Two verses have a meaning that is not settled
 > (108.3, 108.28).
+
+## How to use a line
+
+0. **Only where the audience shares the tradition.** This is Sanskrit scripture to many readers: in a
+   mixed-faith thread, use a saying from another tradition instead. The text is unreleased and in the
+   reading layer, so no verse here is offered as guidance by the site, and none carries a `Guide:` line.
+1. For a group, pick only from Index A below. Open [`chapter-108.md`](chapter-108.md), copy the
+   Sanskrit exactly, and quote **one line** (half a verse) unless the verse is short.
+2. Give the reference and our one-line meaning in plain English in the same message, for example:
+   `Garuda Niti-sara 108.14: "परोऽपि हितवान्बन्धुर्बन्धुरप्यहितः परः ।" (even a stranger who does good is kin, and even kin who does harm is a stranger).`
+3. A verse supports a point; it never labels a person. Never aim a verse about the wicked or the bad
+   at a named person, and never use one that sets a community or a gender against another. One
+   reference per reply.
+4. **A caution verse is never advice.** The 20 verses with a "Do not use in groups" line (listed under
+   "Do not use in groups" below) are in neither index, are never to be quoted in a group, and are not
+   advice from us, in a group or in private. Read them only as what the text says, with their caution.
+5. Index B is for one's own decisions, not for quoting at a person. 108.8 and 108.9, on time's
+   movement, are in neither index: they are not counsel. The indexes therefore cover 7 of the 29
+   verses; the other 22 are the 20 caution verses and those two.
+
+## Index A: for groups
+
+Every verse here is `witness-checked` and carries no caution line. The line to quote is copied word
+for word from `chapter-108.md`; the meaning is ours, from the same file.
+
+| Situation in a thread | Verse | Line to quote | Our meaning |
+|---|---|---|---|
+| Choosing company | **108.2** | सद्भिः सङ्गं प्रकुर्वीत सिद्धिकामः सदा नरः । | A person who wants success should always keep company with the good; (company) with the bad is good neither for this world nor for the next. |
+| Company, conversation and friendship | **108.12** | उत्तमैः सह साङ्गत्यं पण्डितैः सह सत्कथाम् । | One who keeps company with the best people, good conversation with the learned, and friendship with those who are not greedy does not come to grief. |
+| Who is really kin | **108.14** | परोऽपि हितवान्बन्धुर्बन्धुरप्यहितः परः । | Even a stranger who does good is kin, and even kin who does harm is a stranger: illness, born of the body, does harm, and medicine, from the forest, does good. |
+| What a friend is | **108.15** | तन्मित्रं यत्र विश्वासः स देशो यत्र जीव्यते ॥ १५ ॥ | Kin is one who is intent on your good, a father is one who provides, a friend is one you can trust, and a country is where one can live. |
+
+## Index B: personal conduct
+
+For one's own decisions; not for quoting at a person. Every verse here is `witness-checked` and
+carries no caution line.
+
+| Situation | Verse | Line | Our meaning |
+|---|---|---|---|
+| Time passing | **108.7** | कालः सुप्तेषु जागर्त्ति कालो हि दुरतिक्रमः ॥ ७ ॥ | Time ripens all beings, time destroys all creatures, time stays awake while others sleep; time cannot be escaped. |
+| Things never to have anything to do with | **108.13** | परीवादं परार्थं च परिहासं परस्त्रियम् । | Never have anything to do with slander, what belongs to another, mockery, another man's wife, or living in another's house. |
+| Company and impermanence, for oneself | **108.26** | त्यज दुर्जनसंसर्गं भज साधुसमागमम् । | Give up the company of the wicked, seek the society of the good, do meritorious deeds day and night, and always keep in mind that things do not last. Never aim "the wicked" at a named person. |
+
 
 ## Numbering
 
@@ -262,12 +305,18 @@ Notes on single verses:
 - **2027-01-02, meanings, cautions and a draft introduction.** One English line for each of the 29 verses, 20 caution
   lines and the introduction were written from the Sanskrit and then read by a fresh reviewer: 10 English lines, 4
   cautions and the introduction were corrected. No Sanskrit and no status changed.
+- **2027-01-02, stage 4 indexes.** "How to use a line", Index A (108.2, 108.12, 108.14 and 108.15) and
+  Index B (108.7, 108.13 and 108.26) were written on the model of the Chanakya Niti README. Every
+  quoted line and meaning was checked word for word against `chapter-108.md` by script. No caution
+  verse is in either index, and no caution verse is advice. 108.8 and 108.9 are in neither index.
+  MAP candidates are listed in the pull request only; `MAP.md` is not changed. The draft introduction
+  was checked against all 29 verses: every claim in it stands on the verse it names, and it does not
+  mention 108.8, 108.9 or 108.15. No Sanskrit, English, status or caution changed.
 
 ## Not yet done
 
 - **Meanings against a pre-1930 translation.**
-- **Stage 4, the rest:** Index A, Index B, how to use a line, and MAP rows. No verse of this text should be quoted in a
-  group before that.
+- **MAP rows**, which wait for a decision on the candidates listed in the stage 4 pull request.
 - **Introduction:** the draft above waits for approval.
 - **Chapters 109 to 115** of the Niti-sara, which wait until this chapter is corrected and a method
   that gives clean letters is agreed.
