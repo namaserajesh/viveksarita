@@ -53,10 +53,10 @@ never to use in a group.
 | Upanishads | [Shariraka Upanishad](upanishads/shariraka-upanishad/README.md) | 20 (the whole text; released 2026-12-29) | passage number (`Shariraka 4`) |
 | Upanishads | [Surya Upanishad](upanishads/surya-upanishad/README.md) | 8 (the whole text; released 2026-12-29) | passage number (`Surya 3`) |
 | Upanishads | [Savitri Upanishad](upanishads/savitri-upanishad/README.md) | 15 (the whole text; released 2026-12-29) | passage number (`Savitri 9`) |
-| Upanishads | [Akshi Upanishad](upanishads/akshi-upanishad/README.md) | 49 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | khanda.passage (`Akshi 2.5`) |
-| Upanishads | [Adhyatma Upanishad](upanishads/adhyatma-upanishad/README.md) | 72 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | part.passage (`Adhyatma 2.10`) |
-| Upanishads | [Pranagnihotra Upanishad](upanishads/pranagnihotra-upanishad/README.md) | 23 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Pranagnihotra 8`) |
-| Upanishads | [Mudgala Upanishad](upanishads/mudgala-upanishad/README.md) | 30 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | khanda.passage (`Mudgala 2.3`) |
+| Upanishads | [Akshi Upanishad](upanishads/akshi-upanishad/README.md) | 49 (the whole text; released 2027-01-02) | khanda.passage (`Akshi 2.5`) |
+| Upanishads | [Adhyatma Upanishad](upanishads/adhyatma-upanishad/README.md) | 72 (the whole text; released 2027-01-02) | part.passage (`Adhyatma 2.10`) |
+| Upanishads | [Pranagnihotra Upanishad](upanishads/pranagnihotra-upanishad/README.md) | 23 (the whole text; released 2027-01-02) | passage number (`Pranagnihotra 8`) |
+| Upanishads | [Mudgala Upanishad](upanishads/mudgala-upanishad/README.md) | 30 (the whole text; released 2027-01-02) | khanda.passage (`Mudgala 2.3`) |
 | Upanishads | [Paingala Upanishad](upanishads/paingala-upanishad/README.md) | 74 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.passage (`Paingala 4.3`) |
 | Upanishads | [Shukarahasya Upanishad](upanishads/shukarahasya-upanishad/README.md) | 53 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Shukarahasya 20`) |
 | Upanishads | [Muktika Upanishad](upanishads/muktika-upanishad/README.md) | 137 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.part.passage (`Muktika 2.2.10`) |
@@ -161,7 +161,7 @@ The whole Kaivalya and Skanda Upanishads (2026-12-23, released 2026-12-27), and 
 The whole Chandogya Upanishad (2026-12-23, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet; the Vedic selection keeps its twelve Chandogya excerpts.
 The whole Brihadaranyaka Upanishad (2026-12-24, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet; the Vedic selection keeps its three Brihadaranyaka excerpts.
 The whole Atma, Atmabodha, Ekakshara, Garbha, Mantrika, Shariraka, Surya and Savitri Upanishads (2026-12-23, released 2026-12-29) are in the `reading` layer; Surya 2 carries `Guide: yes` (Rajesh Namase, 2026-12-29), and no other passage of the eight does yet.
-The whole Akshi, Adhyatma, Pranagnihotra, Mudgala, Paingala and Shukarahasya Upanishads (2026-12-23, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
+The whole Akshi, Adhyatma, Pranagnihotra and Mudgala Upanishads (2026-12-23, released 2027-01-02) and the whole Paingala and Shukarahasya (2026-12-23, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Muktika, Maitrayani and Subala Upanishads (2026-12-24, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Kaushitaki, Annapurna and Maha Upanishads (2026-12-24, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 Thirteen Shaiva Upanishads, each the whole text (Akshamalika, Atharvashikha, Atharvashiras, Kalagnirudra, Ganapati, Jabali, Dakshinamurti, Panchabrahma, Rudrahridaya, Rudrakshajabala, Sharabha, Brihajjabala and Bhasmajabala; 2026-12-27, unreleased), are in the `reading` layer, with no `Guide: yes` lines yet.
@@ -221,10 +221,10 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Shariraka Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, released 2026-12-29) | 6 (a recorded witness variant with the base kept) | 0 | 0 | 14 (both reads match) |
 | Surya Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, released 2026-12-29) | 4 (a recorded witness variant with the base kept) | 0 | 0 | 4 (both reads match) |
 | Savitri Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, released 2026-12-29) | 7 (a recorded witness variant with the base kept) | 0 | 0 | 8 (both reads match) |
-| Akshi Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 12 (a recorded witness variant with the base kept) | 0 | 0 | 37 (both reads match) |
-| Adhyatma Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 16 (a recorded witness variant with the base kept) | 0 | 0 | 56 (both reads match) |
-| Pranagnihotra Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 16 (a recorded witness variant with the base kept) | 0 | 0 | 7 (both reads match) |
-| Mudgala Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 7 (a recorded witness variant with the base kept) | 0 | 0 | 23 (both reads match) |
+| Akshi Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, released 2027-01-02) | 12 (a recorded witness variant with the base kept) | 0 | 0 | 37 (both reads match) |
+| Adhyatma Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, released 2027-01-02) | 16 (a recorded witness variant with the base kept) | 0 | 0 | 56 (both reads match) |
+| Pranagnihotra Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, released 2027-01-02) | 16 (a recorded witness variant with the base kept) | 0 | 0 | 7 (both reads match) |
+| Mudgala Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, released 2027-01-02) | 7 (a recorded witness variant with the base kept) | 0 | 0 | 23 (both reads match) |
 | Paingala Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 21 (a recorded witness variant with the base kept) | 0 | 0 | 53 (both reads match) |
 | Shukarahasya Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 16 (a recorded witness variant with the base kept) | 0 | 0 | 37 (both reads match) |
 | Muktika Upanishad (whole text, 2026-12-24; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 40 (a recorded witness variant with the base kept) | 0 | 0 | 97 (both reads match) |

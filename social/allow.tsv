@@ -45,12 +45,13 @@ saying	y:stoics:12	yes	e16725f1ca	Seneca, On Anger II.29: Wait before you reply	
 saying	y:english-proverbs:10	yes	516ea8ac97	An English proverb: A stitch in time saves nine	verified; fits a mixed public audience
 saying	y:marathi-proverbs:17	yes	a5419f6546	A Marathi proverb: Digging a well once thirsty	verified; fits a mixed public audience
 saying	y:hindi-proverbs:22	yes	c9d0fce2a0	A Hindi proverb: Keep your critic near; give them a hut in your courtyard	verified; fits a mixed public audience
-# Long threads PROPOSED on 2026-12-14 (issue #95 item 12), waiting for review: see them drafted, marked NOT APPROVED,
-# with `python3 -I -B tools/make_social.py --threads`.
-thread	s:L2:losing-heart-after-setbacks		6a6d4f57e2	Losing heart after setbacks	situation; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
-thread	s:13:taking-good-advice-without-ego		e7454435e8	Taking good advice without ego	situation; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
-thread	s:13:read-the-document-yourself		eaaa622dba	Read the document yourself	situation; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
-thread	s:6:judge-the-proposal-not-the-proposer		62434a0443	Judge the proposal, not the proposer	situation; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
-thread	k:dhairya		0307ed22de	Patience and steadiness	topic; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
-thread	k:satya		6d946859dd	Truth	topic; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
-thread	k:udyama		d52e30ceea	Effort	topic; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
+# Long threads proposed on 2026-12-14 (issue #95 item 12): five approved, two not (Rajesh Namase, 2027-01-02). Draft them
+# with `python3 -I -B tools/make_social.py --threads`. Two approved checksums are newer than the proposal, because the
+# Vidura verses they quote moved to another print on 2026-12-31.
+thread	s:L2:losing-heart-after-setbacks	yes	24e3df6768	Losing heart after setbacks	situation; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
+thread	s:13:taking-good-advice-without-ego	yes	e7454435e8	Taking good advice without ego	situation; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
+thread	s:13:read-the-document-yourself	yes	eaaa622dba	Read the document yourself	situation; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
+thread	s:6:judge-the-proposal-not-the-proposer	yes	0f26757996	Judge the proposal, not the proposer	situation; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
+thread	k:dhairya	no	b61096233f	Patience and steadiness	topic; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
+thread	k:satya	no	6d946859dd	Truth	topic; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
+thread	k:udyama	yes	d52e30ceea	Effort	topic; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates

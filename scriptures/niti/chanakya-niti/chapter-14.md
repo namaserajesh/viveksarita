@@ -122,10 +122,12 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026
 स जीवति गुणा यस्य यस्य धर्मः स जीवति ।  
 गुणधर्मविहीनस्य जीवितं निष्प्रयोजनम् ॥14.13॥  
 
-EN (ours): He lives whose virtues live and whose dharma lives; the life of one without virtue and dharma has no purpose.
+EN (ours): He lives who has virtues, and he lives who has dharma; the life of one without virtue and dharma has no purpose.
 
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n85, one reading): agrees apart from spelling.
+
+**Do not use in groups:** Never quote to someone who feels that their life is worthless, or about anyone: it says that a life without virtue and dharma has no purpose. Readable, never guidance.
 
 ## 14.14
 यदीच्छसि वशीकर्तुं जगदेकेन कर्मणा ।  
