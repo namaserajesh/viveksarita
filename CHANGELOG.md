@@ -91,6 +91,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
 ### Fixed
+- The question box answers only this site's own pages: a question sent from another website gets 403, and one that is not
+  JSON gets 415, before anything is read or asked (audit of 2026-12-22, S1; Rajesh Namase, 2027-01-02). Tried in Chromium,
+  Firefox and WebKit. The local server passes the browser's headers on, so it checks the same way.
 - The introduction to the topic of enemies no longer rests on Chanakya 7.10, whose reading is not settled: its README says
   not to quote it (Rajesh Namase, 2026-12-31).
 - Chanakya 7.10 carries `Guide: no`, so no answer and no topic page offers it as a line to quote until its reading is

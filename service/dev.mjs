@@ -85,8 +85,10 @@ http.createServer(async (req, res) => {
     if (size > MAX_BODY) { res.writeHead(413, { 'content-type': 'application/json' }).end('{"error":"length"}'); return; }
     chunks.push(chunk);
   }
-  const request = new Request(`http://localhost${req.url}`, {
-    method: req.method, body: req.method === 'POST' ? Buffer.concat(chunks) : undefined,
+  const headers = new Headers();   // the handler checks where a question comes from, so it gets what the browser sent
+  for (const name of ['origin', 'sec-fetch-site', 'content-type']) if (req.headers[name]) headers.set(name, req.headers[name]);
+  const request = new Request(`http://${req.headers.host}${req.url}`, {
+    method: req.method, headers, body: req.method === 'POST' ? Buffer.concat(chunks) : undefined,
   });
   const response = await handleRequest(ask, request);
   res.writeHead(response.status, Object.fromEntries(response.headers));

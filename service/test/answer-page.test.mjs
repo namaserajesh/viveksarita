@@ -504,7 +504,7 @@ const standIn = {
 const service = (client) => {
   const ask = makeAsk({ library: { BUILD, RULES: 'R\n', PICKER: 'P\n', PACK, ASK_LEX: LEX }, client, mode: 'single', names: [], turnKey: 'k',
     budget: { spent: async () => 0, add: async () => {} }, log: { put: async () => {} } });
-  return (url, init) => handleRequest(ask, new Request('http://localhost/' + url, { method: init.method, headers: init.headers, body: init.body, signal: init.signal }));
+  return (url, init) => handleRequest(ask, new Request('http://localhost/' + url, { method: init.method, headers: { origin: 'http://localhost', ...init.headers }, body: init.body, signal: init.signal }));
 };
 
 test('against the real handler: a streamed answer reads whole, and its turn is accepted on the follow-up', async () => {
