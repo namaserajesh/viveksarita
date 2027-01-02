@@ -1040,9 +1040,9 @@
    "license_url": null,
    "attribution": "Garuda Mahapurana (Shri Venkateshwar Steam Press, Mumbai, Samvat 1963, Shaka 1828); public domain, credited by choice.",
    "witnesses": [
-    "Garudapuranam, ed. Jivananda Vidyasagara Bhattacharya, Sarasvati Press, Calcutta, 1890 (archive.org kakp_garuda-purana-jibananda-vidyasagara-1890-jivananda-vidyasagar-calcutta), chapter 108 on printed pp. 266 to 268, leaves n285 to n287, read once"
+    "Garudapuranam, ed. Jivananda Vidyasagara Bhattacharya, Sarasvati Press, Calcutta, 1890 (archive.org kakp_garuda-purana-jibananda-vidyasagar-1890-jivananda-vidyasagar-calcutta), chapter 108 on printed pp. 266 to 268, leaves n285 to n287, read once; chapter 112 on printed pp. 279 to 281, leaves n298 to n300, read once"
    ],
-   "changes": "Since 2026-12-29 the base of chapter 108 of the Garuda Purana Niti-sara (scriptures/niti/garuda-niti-sara/), folios 69 and 70, leaves 157 and 158, read twice by one agent from the page images, then read afresh by a reviewer on 2026-12-29 and corrected to the page; see that text's corrections log.",
+   "changes": "Since 2026-12-29 the base of chapter 108 of the Garuda Purana Niti-sara (scriptures/niti/garuda-niti-sara/), folios 69 and 70, leaves 157 and 158, read twice by one agent from the page images, then read afresh by a reviewer on 2026-12-29 and corrected to the page; see that text's corrections log. Since 2027-01-02 also the base of chapter 112, folios 72 and 73, leaves 163 and 164, read twice separately by one agent from enlarged page images, the two reads compared by script (6 of 25 verses differed, every one a ligature read two ways).",
    "log": "scriptures/niti/garuda-niti-sara/README.md",
    "note": "The title page carries no year; the year is read in the closing colophon on leaf n544, Samvat 1963 and Shaka 1828, which fall in 1906 to 1907 CE. Public domain as a work published before 1930."
   }

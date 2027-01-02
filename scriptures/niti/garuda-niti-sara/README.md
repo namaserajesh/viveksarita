@@ -1,16 +1,20 @@
-# Garuda Purana Niti-sara: chapter 108 only
+# Garuda Purana Niti-sara: chapters 108 and 112
 
 The *Garuda Purana Niti-sara* (नीतिसारः, the name as the chapter's own colophon gives it in
-बृहस्पतिप्रोक्तनीतिसारनिरूपणम्): chapter 108 only, 29 verses, in one file,
-[`chapter-108.md`](chapter-108.md). Chapters 109 to 115 are not stored yet. This chapter is the trial
-chapter for the Puranas conduct chapters (GitHub issue #234, batch C1); the other seven chapters wait
-for review of this one.
+बृहस्पतिप्रोक्तनीतिसारनिरूपणम्): chapter 108, 29 verses, in
+[`chapter-108.md`](chapter-108.md), and chapter 112, 25 verses, in
+[`chapter-112.md`](chapter-112.md). Chapters 109 to 111 and 113 to 115 are not stored yet. Chapter
+108 was the trial chapter for the Puranas conduct chapters (GitHub issue #234, batch C1) and was
+accepted letter for letter; chapter 112 is the first chapter of the next batch and is itself a trial:
+no other new Garuda chapter opens until it is accepted.
 
-**Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images. Stage 3
-(meanings) done 2027-01-02: every verse has our one-line English, read by a fresh reviewer the same day
-(see Meanings below). Of stage 4 the caution lines are done and the indexes are not; the introduction below is
-a draft, waiting for approval. The text is registered in `docs/texts.json` with `released: false`, in the `reading` layer,
-so no verse is offered as guidance and none carries a `Guide:` line.
+**Build status.** Chapter 108: stages 1 and 2 (ingest and check) done 2026-12-29 from page images.
+Stage 3 (meanings) done 2027-01-02: every verse has our one-line English, read by a fresh reviewer the
+same day (see Meanings below). Of stage 4 the caution lines are done and the indexes are not; the
+introduction below is a draft, waiting for approval, and it covers chapter 108 only. Chapter 112:
+stages 1 and 2 done 2027-01-02 from page images, with caution lines; no English yet, and stage 3 waits
+until stages 1 and 2 are merged. The text is registered in `docs/texts.json` with `released: false`, in
+the `reading` layer, so no verse is offered as guidance and none carries a `Guide:` line.
 
 **What the chapter is.** Suta speaks (सूत उवाच before verse 1, in both prints; the speaker line is
 not stored as a verse). Verse 1 promises the Niti-sara; verse 10 says Brihaspati spoke it to
@@ -50,9 +54,10 @@ in the terms of their time (108.18 to 108.24 and 108.27). Those verses carry cau
 ## Numbering
 
 By chapter and verse (`Garuda Niti-sara 108.1`): the base print's chapter number and its verse
-numbers 1 to 29, with no number missing or doubled. The witness numbers the same chapter 108 but
-has 28 verses, because it does not have the base print's verse 28; its verse 28 is the base print's
-29. Quote the Sanskrit with the number.
+numbers, with no number missing or doubled in either stored chapter (108: 1 to 29; 112: 1 to 25). The
+witness numbers chapter 108 the same but has 28 verses there, because it does not have the base
+print's verse 28; its verse 28 is the base print's 29. In chapter 112 the witness has the same 25
+verses with the same numbers. Quote the Sanskrit with the number.
 
 ## Edition and conventions
 
@@ -86,15 +91,37 @@ has 28 verses, because it does not have the base print's verse 28; its verse 28 
 - **Not stored:** the speaker line सूत उवाच, the chapter colophon, the margin headings, and the base print's
   footnotes. Two footnotes bear on this chapter and are named on the Check line of 108.19: हितास्नाता and भाषिणी
   as other readings. The other footnotes on the two pages belong to chapters 107 and 109.
-- **Chanakya parallels not checked.** Many Niti-sara verses also stand in the Chanakya Niti, but
-  no pre-1930 Chanakya print was opened in this build, so no parallel is named. Each Check line
-  says so.
+- **Chapter 112, base and witness.** Base: folios 72 and 73, leaves 163 and 164 of the same Khemraj
+  scan; anusvara and visarga dots are clear on both leaves. Witness: the same Jivananda print of 1890,
+  chapter 112 on printed pp. 279 to 281, leaves n298 to n300, read once and compared verse by verse.
+  Its colophon reads इति गारुडे महापुराणे नीतिसारे द्वादशाधिकशततमोऽध्यायः. The base colophon
+  prints द्वादशोत्तरकशततमोऽध्यायः and बृहस्पत्युक्त without the final vowel sign; the colophon is
+  not stored.
+- **Chapter 112, two reads, one agent.** The base leaves were read twice separately on 2027-01-02, in
+  two separate transcription files, by the same agent, from enlarged page images, letter by letter,
+  misprints included. The two reads were compared by script: 6 of the 25 verses differed (112.3,
+  112.5, 112.16, 112.22, 112.24 and 112.25), every difference a ligature read two ways, and each such
+  verse's Check line says what the page showed and how the stored form reads it. They are not
+  independent readers, so no verse is `print-checked`; the highest status in chapter 112 is
+  `witness-checked`, and 112.18 and 112.23 are `doubtful`.
+- **Chapter 112, no word changed on judgment.** The stored text is the base print's, odd forms and
+  doubled consonants (शौर्य्यवीर्य्य, परिहर्त्तव्यो, कुर्य्यान्, भृत्यकार्य्यतः) included. No slip of type
+  is claimed in chapter 112: where a printed word cannot be construed (112.18 मृदुमन्दवावया, 112.23
+  मूर्खान्नियोजयेद्वस्तु, and the list word 112.3 कलेन against the witness's कुलेन), the printed
+  letters are kept, the witness reading is named on the Check line, and the doubt is marked. Those
+  three, 112.3, 112.18 and 112.23, are the three least sure passages in the chapter. Every reading
+  where the witness differs in words is on that verse's Check line, with the base kept.
+- **Chanakya parallels.** For chapter 108 no pre-1930 Chanakya print was opened, so no parallel is
+  named there. For chapter 112 the stored Chanakya Niti was searched by words: one parallel was found,
+  112.3 with Chanakya Niti 5.2 (first half word for word, second half different), and it is named on
+  that verse's Check line with the Garuda words kept. No other parallel was found that way, and no
+  pre-1930 Chanakya print was opened.
 
 ## Sources and rights
 
 | Part | Source | Rights and use |
 |---|---|---|
-| Base text | Garuda Mahapurana, Shri Venkateshwar Steam Press, Mumbai, Kshemaraja son of Shrikrishnadasa; colophon Samvat 1963, Shaka 1828 (1906 to 1907 CE), leaf n544; chapter 108 on folios 69 and 70, leaves 157 and 158; archive.org `garudamahapurana1906` (edition `khemraj-garuda-purana-1906`) | Public domain by the library's pre-1930 rule; the Sanskrit is copied from the page images, never from OCR or an e-text |
+| Base text | Garuda Mahapurana, Shri Venkateshwar Steam Press, Mumbai, Kshemaraja son of Shrikrishnadasa; colophon Samvat 1963, Shaka 1828 (1906 to 1907 CE), leaf n544; chapter 108 on folios 69 and 70, leaves 157 and 158, and chapter 112 on folios 72 and 73, leaves 163 and 164; archive.org `garudamahapurana1906` (edition `khemraj-garuda-purana-1906`) | Public domain by the library's pre-1930 rule; the Sanskrit is copied from the page images, never from OCR or an e-text |
 | Witness | Garudapuranam, ed. Jivananda Vidyasagara Bhattacharya, Sarasvati Press, Calcutta, 1890; chapter 108 on printed pp. 266 to 268, leaves n285 to n287; archive.org `kakp_garuda-purana-jibananda-vidyasagara-1890-jivananda-vidyasagar-calcutta` | Public domain by the library's pre-1930 rule; compared verse by verse, its readings recorded on the Check lines and never adopted |
 
 No e-text was used for the text, and no text layer was used; the chapter was found from the
@@ -114,6 +141,19 @@ contents and the chapter headings on the page images.
 have. Each reading is on that verse's Check line. At 108.3 the witness reading दुष्टस्य चैव is the
 one the sense expects, against the base print's अदुष्टस्य तु; the base is kept, as the reviewer
 recommended, with its note on the Check line.
+
+Chapter 112, 25 verses:
+
+| Status | Count |
+|---|---|
+| print-checked | 0 (the two base reads are by one agent, not independent readers) |
+| witness-checked | 23 |
+| single-source | 0 |
+| doubtful | 2 (112.18: the base print's मृदुमन्दवावया cannot be construed, against the witness's मृदुमन्दवाक्या; 112.23: the ligature in मूर्खान्नियोजयेद्वस्तु is unclear, against the witness's मूर्खान्नियोजयेद् यस्तु) |
+
+**Chapter 112 verses where the witness differs in words, the base kept:** 112.2, 112.3, 112.13,
+112.16, 112.18, 112.19, 112.20, 112.23 and 112.25. Each reading is on that verse's Check line. 11 of
+the 25 verses carry a caution line (112.12, 112.14 to 112.18, 112.20 to 112.23 and 112.25).
 
 ## Meanings
 
@@ -262,6 +302,16 @@ Notes on single verses:
 - **2027-01-02, meanings, cautions and a draft introduction.** One English line for each of the 29 verses, 20 caution
   lines and the introduction were written from the Sanskrit and then read by a fresh reviewer: 10 English lines, 4
   cautions and the introduction were corrected. No Sanskrit and no status changed.
+- **2027-01-02, chapter 112 ingest.** The 25 verses were transcribed from the page images of folios 72
+  and 73 (leaves 163 and 164) twice, in two separate files, by the same agent, and the two
+  transcriptions were compared by script: 6 verses differed, every one a ligature read two ways
+  (112.3, 112.5, 112.16, 112.22, 112.24 and 112.25). Because one agent made both reads, they do not
+  count as independent reads, and no verse is `print-checked`.
+- **2027-01-02, chapter 112 witness.** The Jivananda print of 1890, printed pp. 279 to 281, was read
+  once and compared verse by verse: 9 verses differ in words and the rest agree in words. No Sanskrit
+  letter was changed from the witness. 11 caution lines were written and their labels added to
+  `docs/caution-labels.tsv` from the labels already in use; the two labels in pull request #282 are
+  not in `main` yet and were not used. No English was written.
 
 ## Not yet done
 
@@ -269,9 +319,12 @@ Notes on single verses:
 - **Stage 4, the rest:** Index A, Index B, how to use a line, and MAP rows. No verse of this text should be quoted in a
   group before that.
 - **Introduction:** the draft above waits for approval.
-- **Chapters 109 to 115** of the Niti-sara, which wait until this chapter is corrected and a method
-  that gives clean letters is agreed.
+- **Chapter 112, stage 3** (meanings), which waits until stages 1 and 2 are merged, and its indexes.
+- **Chapters 109 to 111 and 113 to 115** of the Niti-sara, in the order 110, 111, 109, 113, 114, 115,
+  which wait until chapter 112 is accepted.
 - **Chanakya parallels**, from a pre-1930 print opened for the purpose.
 - **A further independent read** of leaves 157 and 158 that agrees with the corrected text, which alone could
   raise verses to `print-checked`; the reviewer's read differed from the builder's in ten verses, so
-  it does not. 108.3 keeps the base reading with its note, and 108.28 stays `doubtful`.
+  it does not. 108.3 keeps the base reading with its note, and 108.28 stays `doubtful`. The same
+  holds for chapter 112: a fresh independent read of leaves 163 and 164, above all of 112.3, 112.18
+  and 112.23.
