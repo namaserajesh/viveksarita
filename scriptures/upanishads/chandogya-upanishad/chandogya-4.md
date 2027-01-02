@@ -174,7 +174,7 @@ EN (ours): Raising her face, he said: You have brought these, Shudra! By this fa
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
-Check: base: the Vani Vilas print, vol. 7, printed p. 211, page image read twice independently on 2026-12-23 (leaf n20; see README.md), the two reads agreeing on every letter. In this scan the tail of the last स is worn away and it looks like म; a second scan of the same print (archive.org `wg1062`, leaf n23) has it whole. Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading उवास for उवास स.
+Check: base: the Vani Vilas print, vol. 7, printed p. 211, page image read twice independently on 2026-12-23 (leaf n20; see README.md), the two reads agreeing on every letter. In this scan the tail of the last स is worn away and it looks like म; a second scan of the same print (archive.org `wg1062`, leaf n23) shows the tail. Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading उवास for उवास स.
 
 **Do not use in groups:** Never quote to or about anyone by caste, and never to a woman or girl or on marriage: a man is called Shudra, and a girl given as a gift is said to have won the teaching by her face. Readable, never guidance.
 

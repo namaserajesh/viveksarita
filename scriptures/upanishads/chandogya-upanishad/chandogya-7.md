@@ -28,7 +28,7 @@ EN (ours): Sir, I know the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
-Check: base: the Vani Vilas print, vol. 7, printed pp. 416 and 417, page image read twice independently on 2026-12-23 (leaves n222 and n223; see README.md), the two reads differing in one mark. The print writes ꣳ in यजुर्वेदꣳ, पित्र्यꣳ, नक्षत्रविद्याꣳ (written ं). One reader keyed क्षत्रविद्यां and the other क्षत्त्रविद्यां; the page image and a second scan of the same print (archive.org `wg1062`, leaf n229) show the conjunct त्त्र, beside the plain त्र of नक्षत्रविद्यां in the same line, so क्षत्त्रविद्यां is stored. Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23: agrees in words.
+Check: base: the Vani Vilas print, vol. 7, printed pp. 416 and 417, page image read twice independently on 2026-12-23 (leaves n222 and n223; see README.md), the two reads differing in one mark. The print writes ꣳ in यजुर्वेदꣳ, पित्र्यꣳ, नक्षत्रविद्याꣳ (written ं). One reader keyed क्षत्रविद्यां and the other क्षत्त्रविद्यां; the page image and a second scan of the same print (archive.org `wg1062`, leaf n229) show the conjunct त्त्र, another sign than the single त्र of नक्षत्रविद्यां in the same line, so क्षत्त्रविद्यां is stored. Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23: agrees in words.
 
 ## 7.1.3
 
@@ -342,7 +342,7 @@ EN (ours): Strength indeed is greater than understanding. One strong person make
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
-Check: base: the Vani Vilas print, vol. 7, printed p. 435, page image read twice independently on 2026-12-23 (leaf n241; see README.md), the two reads agreeing on every letter. The print writes ꣳ in वयाꣳसि (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 65, page image read once on 2026-12-23: agrees in words.
+Check: base: the Vani Vilas print, vol. 7, printed p. 435, page image read twice independently on 2026-12-23 (leaf n241; see README.md), the two reads agreeing on every letter. The print writes ꣳ in वयाꣳसि (written ं). In this scan the tail of the स of वयाꣳसि is worn away and it looks like म; a second scan of the same print (archive.org `wg1062`, leaf n247) shows it. Witness: the 1925 Nirnaya Sagar print, printed p. 65, page image read once on 2026-12-23: agrees in words.
 
 **Do not use in groups:** Never quote to someone weak, ill, aged or disabled, as if they counted for less, or to someone who has been bullied or beaten: it says that one strong person makes a hundred others tremble. Readable, never guidance.
 

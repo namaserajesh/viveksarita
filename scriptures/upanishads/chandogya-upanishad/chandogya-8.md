@@ -703,7 +703,7 @@ EN (ours): He came back again with fuel in hand. Prajapati said to him: Maghavan
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
-Check: base: the Vani Vilas print, vol. 7, printed p. 520, page image read twice independently on 2026-12-23 (leaf n327; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). In this scan the tail of the first letter of साध्वलंकृतो is worn away and it looks like म; a second scan of the same print (archive.org `wg1062`, leaf n332) has it whole. Witness: the 1925 Nirnaya Sagar print, printed p. 72, page image read once on 2026-12-23: agrees in words.
+Check: base: the Vani Vilas print, vol. 7, printed p. 520, page image read twice independently on 2026-12-23 (leaf n327; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). In this scan the tail of the first letter of साध्वलंकृतो is worn away and it looks like म; a second scan of the same print (archive.org `wg1062`, leaf n332) shows the tail. Witness: the 1925 Nirnaya Sagar print, printed p. 72, page image read once on 2026-12-23: agrees in words.
 
 **Do not use in groups:** Never quote to or about a person who is blind, lame, disabled or has lost a limb: it uses these conditions as examples of a flaw. Readable, never guidance.
 
