@@ -13,7 +13,7 @@ Every edge says how we know it:
 | `text` | the files' own structure | 9,001 |
 | `derived` | a fixed rule anyone can rerun | 1,487 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,234 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,432 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,431 |
 
 | Node type | Count |
 |---|---|
@@ -1010,7 +1010,7 @@ flowchart TD
 | [Chanakya 12.6](../scriptures/niti/chanakya-niti/chapter-12.md#L66) | [Niti Shataka 93](../scriptures/niti/niti-shataka/section-09.md#L62) | identical |
 | [Chanakya 13.12](../scriptures/niti/chanakya-niti/chapter-13.md#L104) | [Maitrayani 4.3.11](../scriptures/upanishads/maitrayani-upanishad/maitrayani.md#L507) | identical |
 | [Chanakya 13.18](../scriptures/niti/chanakya-niti/chapter-13.md#L158) | [Niti Shataka 89](../scriptures/niti/niti-shataka/section-09.md#L17) | identical |
-| [Chanakya 14.20](../scriptures/niti/chanakya-niti/chapter-14.md#L186) | [Garuda Niti-sara 108.26](../scriptures/niti/garuda-niti-sara/chapter-108.md#L289) | identical |
+| [Chanakya 14.20](../scriptures/niti/chanakya-niti/chapter-14.md#L188) | [Garuda Niti-sara 108.26](../scriptures/niti/garuda-niti-sara/chapter-108.md#L289) | identical |
 | [Chanakya 16.1](../scriptures/niti/chanakya-niti/chapter-16.md#L5) | [Vairagya Shataka 11](../scriptures/kavya/vairagya-shataka/verses-011-020.md#L5) | identical |
 | [Chanakya 17.12](../scriptures/niti/chanakya-niti/chapter-17.md#L122) | [Niti Shataka 71](../scriptures/niti/niti-shataka/section-07.md#L17) | identical |
 | [Chanakya 17.4](../scriptures/niti/chanakya-niti/chapter-17.md#L36) | [Niti Shataka 55](../scriptures/niti/niti-shataka/section-05.md#L42) | identical |
@@ -1162,7 +1162,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Quarrel and division | कलह | 32 |
 | Renunciation | त्याग | 33 |
 | Respect for elders | वृद्ध | 45 |
-| Right conduct | धर्म | 74 |
+| Right conduct | धर्म | 73 |
 | Self-control | दम | 130 |
 | Self-knowledge | आत्मज्ञान | 38 |
 | Silence | मौन | 15 |

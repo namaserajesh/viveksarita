@@ -5,7 +5,8 @@ The *Hayagriva Upanishad*: 20 numbered passages, prose with verses (3 to 5, the 
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images read on 2026-12-27, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
-the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
+the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is
+confirmed (Rajesh Namase, 2027-01-02).
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
 review) done 2026-12-29. The introduction below is approved after cross review (see the Corrections log). The text is
@@ -314,10 +315,9 @@ all evil", in the words of Kaivalya 1, which carries no caution. A caution was a
   that this is not true, answers the promise of greatness in 19 and explains its names. Cautions added: 6 and 19 (9
   passages now carry one). 20 is no longer a MAP candidate, since it carries a caution. No Sanskrit, English line or
   status was changed.
+- **2027-01-02, base print.** Rajesh Namase, 2027-01-02, confirmed the base print.
 
 ## Not yet done
 
 - **MAP rows:** none yet; the candidate is listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
-  is ours.

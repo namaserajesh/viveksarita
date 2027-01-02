@@ -16,7 +16,8 @@ The *Chandogya Upanishad*: eight adhyayas, 154 khandas, 629 passages, all stored
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the Vani Vilas print of Shankara's text,
 the print already chosen for the Katha, Mundaka, Prashna and Mandukya (Rajesh Namase, 2026-12-03); that the same
-choice holds for the Chandogya is inferred from that decision and not yet confirmed. Stage 3 (meanings) done
+choice holds for the Chandogya was inferred from that decision and is now
+confirmed (Rajesh Namase, 2027-01-02). Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English, drafted adhyaya by adhyaya (see Meanings below). Stage 5 (a
 fresh-context review, one reviewer to an adhyaya, then one pass across the eight for terms) was done on 2026-12-23 and
 its fixes are in the files. Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below.
@@ -2193,10 +2194,11 @@ be searched for within.
   Sanskrit letter and no status changed.
 - **2026-12-23, meanings and registration.** English lines drafted; the text registered as unreleased in the `reading`
   layer.
+- **2027-01-02, base print and meter check.** Rajesh Namase, 2027-01-02, confirmed the base print, and that the meter
+  check skips this folder: the text is prose.
 
 ## Not yet done
 
 
 - **A second witness** of Shankara's text, to sort the recorded readings.
-- **Confirm the base print** (Rajesh Namase to decide): that the Vani Vilas print is the base for the Chandogya is inferred from his choice for the other Upanishads.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Akshi, Adhyatma, Pranagnihotra and Mudgala Upanishads released, 174 passages, after a second reading of every letter
+  from the page images. They are in the reading section, with no guide lines (Rajesh Namase, 2027-01-02).
+- The base prints of the 33 other unreleased Upanishads that waited for a decision are confirmed, and so is the meter
+  check's skip of the Chandogya and the Brihadaranyaka, which are prose (Rajesh Namase, 2027-01-02).
+- Five long threads of the social kit are approved and two are not (Rajesh Namase, 2027-01-02).
 - English for the 29 verses of the unreleased Garuda Niti-sara, chapter 108, with 20 caution lines and a draft
   introduction, each read by a fresh reviewer (GitHub issue #234). Its indexes are not written yet.
 - Indexes and 207 caution lines for the unreleased Maha Upanishad, 549 passages, and an introduction rewritten so that
@@ -91,6 +96,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
 ### Fixed
+- Chanakya 14.13: the English said "whose virtues live" where the verse says that he lives who has virtues and who has
+  dharma. It also carries a caution now, and the sentence built on the old English is out of the answer on dharma
+  (Rajesh Namase, 2027-01-02).
 - The introduction to the topic of enemies no longer rests on Chanakya 7.10, whose reading is not settled: its README says
   not to quote it (Rajesh Namase, 2026-12-31).
 - Chanakya 7.10 carries `Guide: no`, so no answer and no topic page offers it as a line to quote until its reading is

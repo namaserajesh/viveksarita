@@ -4,7 +4,8 @@ The *Subala Upanishad*: 67 passages in sixteen khandas, prose with a few verses,
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-24, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
-made for this text on 2026-12-24 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
+made for this text on 2026-12-24 (see Edition and conventions), and is
+confirmed (Rajesh Namase, 2027-01-02). Stage 3 (meanings) done
 2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are
 listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the Corrections log). The text is registered
 in `docs/texts.json` with `released: false`.
@@ -532,10 +533,9 @@ worlds woven in the self like gems on a cord.
 - **2027-01-02, introduction approved.** Readers who did not write it checked the introduction against the passages
   (2026-12-30 and 2026-12-31) and their corrections are in, so it stands approved (Rajesh Namase, 2026-12-29: an
   introduction is reviewed by a second reader and then approved). No text changed.
+- **2027-01-02, base print.** Rajesh Namase, 2027-01-02, confirmed the base print.
 
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
-  is ours.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

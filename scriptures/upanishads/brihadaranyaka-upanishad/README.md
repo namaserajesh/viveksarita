@@ -14,7 +14,8 @@ The *Brihadaranyaka Upanishad*: six adhyayas, 47 brahmanas, 435 passages, all st
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-24, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the Vani Vilas print of Shankara's text,
 the print already chosen for the Katha, Mundaka, Prashna and Mandukya (Rajesh Namase, 2026-12-03); that the same
-choice holds for the Brihadaranyaka is inferred from that decision and not yet confirmed. Stage 3 (meanings) done
+choice holds for the Brihadaranyaka was inferred from that decision and is now
+confirmed (Rajesh Namase, 2027-01-02). Stage 3 (meanings) done
 2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below.
 Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is approved after cross review (see the
 Corrections log). The text is registered
@@ -1736,14 +1737,12 @@ for the teaching that will not name what it points to; 4.3.6, the self itself is
   6.2.8, 6.2.15, 6.2.16, 6.3.6, 6.3.12, 6.4.19, 6.4.24 and 6.4.28. In 6.4.19 the wife is joined with her husband, as
   in the Rigveda form of the verse, where the line had "leave". Notes were added or changed at the same places, and
   the caution lead for 6.3.1 to 6.3.3 now takes in 6.3.4. No Sanskrit letter and no status changed.
+- **2027-01-02, base print and meter check.** Rajesh Namase, 2027-01-02, confirmed the base print, and that the meter
+  check skips this folder: the text is prose with a few quoted verses.
 
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **The two missing pages** (printed pp. 356 and 357 of volume 9): read 3.1.2 and 3.1.3 again when a whole copy is
   found.
-- **Confirm the base print** (Rajesh Namase to decide): that the 1910 Vani Vilas print, chosen for the Katha, Mundaka,
-  Prashna and Mandukya, is also the base for this text is our inference.
-- **The meter check** skips this folder, as it does the Chandogya's: the text is prose with a few quoted verses
-  (Rajesh Namase to confirm).
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).
