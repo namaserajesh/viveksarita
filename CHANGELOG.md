@@ -5,6 +5,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Mahavakya and Advayataraka Upanishads, unreleased, 12 and 19 passages (GitHub issue #235, part E2): the Sanskrit of
+  the 1920 Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the
+  witness, our English, the introductions, indexes and 30 caution lines. A fresh reviewer read all of it. No passage
+  is safe to try from a book, and the introduction says so.
 - Akshi, Adhyatma, Pranagnihotra and Mudgala Upanishads released, 174 passages, after a second reading of every letter
   from the page images. They are in the reading section, with no guide lines (Rajesh Namase, 2027-01-02).
 - The base prints of the 33 other unreleased Upanishads that waited for a decision are confirmed, and so is the meter

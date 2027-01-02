@@ -2314,6 +2314,66 @@
    "cover": null
   },
   {
+   "id": "Advayataraka",
+   "name": "Advayataraka Upanishad",
+   "short": "Advayataraka",
+   "nav": null,
+   "in_sentence": "the Advayataraka Upanishad",
+   "sa": "अद्वयतारकोपनिषत्",
+   "attested": "scriptures/upanishads/advayataraka-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/advayataraka-upanishad",
+   "url": "scriptures/advayataraka-upanishad",
+   "pigment": "advayataraka",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 19 passages of the 1920 Adyar print. The 1925 Nirnaya Sagar print sets no numbers in this text.",
+   "blurb": "The yoga of the light that carries one across, its three marks within, without and between, and who is a teacher.",
+   "aliases": [
+    "advayataraka upanishad",
+    "advaya taraka upanishad",
+    "advayatarakopanishad",
+    "advayataraka"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Mahavakya",
+   "name": "Mahavakya Upanishad",
+   "short": "Mahavakya",
+   "nav": null,
+   "in_sentence": "the Mahavakya Upanishad",
+   "sa": "महावाक्योपनिषत्",
+   "attested": "scriptures/upanishads/mahavakya-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/mahavakya-upanishad",
+   "url": "scriptures/mahavakya-upanishad",
+   "pigment": "mahavakya",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 12 passages of the 1920 Adyar print. The 1925 Nirnaya Sagar print sets no numbers in this text.",
+   "blurb": "Brahma teaches knowledge and ignorance, the swan in the breath, and a state that is no samadhi and no feat of yoga.",
+   "aliases": [
+    "mahavakya upanishad",
+    "mahavakyopanishad",
+    "maha vakya upanishad",
+    "mahavakya"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
    "id": "Kaushitaki",
    "name": "Kaushitaki Upanishad",
    "short": "Kaushitaki",
