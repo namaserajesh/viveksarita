@@ -41,6 +41,7 @@ METER = {
     ('Vedic', 'Aitareya Brahmana 7.15, verse 5', 20): _REFRAIN,
     ('Vedic', 'Atharvaveda 12.1.12', 32): 'a three-line verse stored on two lines; the text agrees with both witnesses',
     ('Vedic', 'Rigveda 10.117.5', 20): 'sandhi contractions in line 2; both witnesses agree',
+    ('Rigveda hymns', '10.117.5', 20): 'sandhi contractions in line 2 (रथ्येव, चक्रान्यम्); the 1877 base and the 1892 witness agree',
     ('Vedic', 'Rigveda 10.129.7', 20): 'the second quarter (यदि वा दधे यदि वा न) is a short, irregular quarter in every witness (GRETIL Aufrecht and the Sayana text agree)',
     ('Vedic', 'Mundaka Upanishad 3.1.6', 10): 'the first quarter is irregular in every witness',
     ('Vedic', 'Taittiriya Upanishad 1.11.1', 50): _PROSE,

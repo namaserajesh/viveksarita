@@ -3314,6 +3314,35 @@
      "fy": 0.5
     }
    }
+  },
+  {
+   "id": "Rigveda hymns",
+   "name": "Rigveda hymns 10.117 and 10.191",
+   "short": "Rigveda hymns",
+   "nav": null,
+   "in_sentence": "the Rigveda hymns",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/vedic/rigveda-hymns",
+   "url": "scriptures/rigveda-hymns",
+   "pigment": "rigveda-hymns",
+   "icon": null,
+   "unit": "hymns",
+   "numbering": "Cited as mandala.hymn.verse: 10.117.1 is book 10, hymn 117, verse 1, in Mueller's Samhita and Pada edition of 1877, vol. II.",
+   "blurb": "Two whole Rigveda hymns, on giving (10.117) and concord (10.191), Sanskrit checked, meanings not yet written.",
+   "part_of": "Rigveda, book 10, hymns 117 and 191 (trial; placement beside the Vedic selection waits for review)",
+   "part_of_from": "scriptures/vedic/rigveda-hymns/README.md",
+   "aliases": [
+    "rigveda hymns"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "mueller-rigveda-samhita-pada-1877"
+   ],
+   "cover": null
   }
  ]
 }

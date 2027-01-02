@@ -1045,6 +1045,23 @@
    "changes": "Since 2026-12-29 the base of chapter 108 of the Garuda Purana Niti-sara (scriptures/niti/garuda-niti-sara/), folios 69 and 70, leaves 157 and 158, read twice by one agent from the page images, then read afresh by a reviewer on 2026-12-29 and corrected to the page; see that text's corrections log.",
    "log": "scriptures/niti/garuda-niti-sara/README.md",
    "note": "The title page carries no year; the year is read in the closing colophon on leaf n544, Samvat 1963 and Shaka 1828, which fall in 1906 to 1907 CE. Public domain as a work published before 1930."
+  },
+  {
+   "id": "mueller-rigveda-samhita-pada-1877",
+   "title": "The Hymns of the Rig-Veda in the Samhita and Pada Texts, reprinted from the editio princeps, ed. F. Max Mueller, second edition, vol. II, London, Truebner and Co., 1877",
+   "host": "a scan on the Internet Archive (item hymnsrigvedains02mlgoog), read from the page images",
+   "url": "https://archive.org/details/hymnsrigvedains02mlgoog",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2027-01-02",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "The Hymns of the Rig-Veda in the Samhita and Pada Texts, ed. F. Max Mueller (1877), vol. II; public domain, credited by choice.",
+   "witnesses": [
+    "Rig-Veda-Samhita with the Commentary of Sayanakarya, ed. F. Max Mueller, second edition, volume IV, Mandala X, London, Henry Frowde, 1892 (archive.org in.ernet.dli.2015.523062), hymn 10.117 on printed pp. 389 to 391 and hymn 10.191 on printed pp. 514 to 515, read once"
+   ],
+   "changes": "Since 2027-01-02 the base of Rigveda hymns 10.117 and 10.191 (scriptures/vedic/rigveda-hymns/), Samhita printed pp. 378 to 379 and 414, read twice separately by one agent from enlarged page images, the Pada pages used for word division only; accent marks removed; one slip corrected (10.117.2), named in the corrections log.",
+   "log": "scriptures/vedic/rigveda-hymns/README.md"
   }
  ]
 }
