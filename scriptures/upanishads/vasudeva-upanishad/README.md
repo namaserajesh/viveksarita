@@ -5,7 +5,8 @@ The *Vasudeva Upanishad*: 28 numbered passages, prose with verses set among it (
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images read on 2026-12-27, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
-the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
+the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is
+confirmed (Rajesh Namase, 2027-01-02).
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
 review) done 2026-12-29. The introduction below is approved after cross review (see the Corrections log). The text is
@@ -308,10 +309,9 @@ Krishna is Brahman, known by devotion; they are in no index.
   15 now quote whole sentences, and the MAP candidate for 21 moved to L15. No caution changed. No Sanskrit, English
   line or status was changed. The introduction is approved after this cross review (Rajesh Namase, 2026-12-29:
   introductions are reviewed by a second reader and then approved).
+- **2027-01-02, base print.** Rajesh Namase, 2027-01-02, confirmed the base print.
 
 ## Not yet done
 
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
-  is ours.

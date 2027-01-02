@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Akshi, Adhyatma, Pranagnihotra and Mudgala Upanishads released, 174 passages, after a second reading of every letter
+  from the page images. They are in the reading section, with no guide lines (Rajesh Namase, 2027-01-02).
+- The base prints of the 33 other unreleased Upanishads that waited for a decision are confirmed, and so is the meter
+  check's skip of the Chandogya and the Brihadaranyaka, which are prose (Rajesh Namase, 2027-01-02).
+- Five long threads of the social kit are approved and two are not (Rajesh Namase, 2027-01-02).
 - English for the 29 verses of the unreleased Garuda Niti-sara, chapter 108, with 20 caution lines and a draft
   introduction, each read by a fresh reviewer (GitHub issue #234). Its indexes are not written yet.
 - Indexes and 207 caution lines for the unreleased Maha Upanishad, 549 passages, and an introduction rewritten so that
@@ -91,6 +96,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   use a line, both indexes, the do-not-use list and caution lines. They are in the reading section, with no guide lines.
 
 ### Fixed
+- Chanakya 14.13: the English said "whose virtues live" where the verse says that he lives who has virtues and who has
+  dharma. It also carries a caution now, and the sentence built on the old English is out of the answer on dharma
+  (Rajesh Namase, 2027-01-02).
 - The question box answers only this site's own pages: a question sent from another website gets 403, and one that is not
   JSON gets 415, before anything is read or asked (audit of 2026-12-22, S1; Rajesh Namase, 2027-01-02). Tried in Chromium,
   Firefox and WebKit. The local server passes the browser's headers on, so it checks the same way.
@@ -193,6 +201,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Unreleased Brihadaranyaka Upanishad: all 435 passages were copied a third time from the page images by fresh readers and
   compared with the stored text by script. Two letters changed: 4.5.6, क्षत्त्रं for क्षत्रं in its last place (printed p. 663),
   and 6.4.2, आत्मन एष for आत्मन एव (printed p. 797). No English line and no status changed.
+- The checks job may run 10 minutes instead of 5: it reached 4 minutes 20 seconds, and the `live` branch now accepts only a
+  commit this job has passed.
 - 23 unreleased Upanishads (13 Shaiva, 10 Vaishnava) had a second reading of their introductions, indexes and caution
   lines against every passage, 872 in all. Promises of cures, wealth, purity and freedom from sin that an introduction
   reported without an answer now have one, hard passages are named, 15 passages gained a caution line and one lost it. These

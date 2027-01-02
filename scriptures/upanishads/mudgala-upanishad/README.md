@@ -4,11 +4,13 @@ The *Mudgala Upanishad*: 30 numbered passages in four khandas: nine verses with 
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
-made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
+made for this text on 2026-12-23 (see Edition and conventions), and is
+confirmed (Rajesh Namase, 2027-01-02). Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are
 listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the
 Corrections log). The text is registered
-in `docs/texts.json` with `released: false`.
+in `docs/texts.json` and released to the
+public site on 2027-01-02.
 
 **Name.** Both prints head the text मुद्गलोपनिषत्, so the registry's Devanagari title is मुद्गलोपनिषत्. The 1925 print
 adds ॥ ६० ॥, its number in that book, and closes the text इति मुद्गलोपनिषत्समाप्ता. The Adyar print has no closing
@@ -310,10 +312,10 @@ living being.
   copied all 30 passages from the enlarged page images of the base print. Compared by script, the two agree with each
   other and with the stored text in every letter; the only difference is the letters हस्रो that the print sets in
   square brackets in 1.1, which are named on its Check line and not stored. Nothing changed.
+- **2027-01-02, base print and release.** Rajesh Namase, 2027-01-02, confirmed the base print. Released to
+  the public site with three other Upanishads.
 
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
-  is ours.
-- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).
+- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).

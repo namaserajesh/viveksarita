@@ -10,7 +10,8 @@ The *Gopala Tapini Upanishad*: 117 numbered passages in two parts, prose and ver
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images read on 2026-12-27, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
-the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
+the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is
+confirmed (Rajesh Namase, 2027-01-02).
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
 review) done 2026-12-29, before stage 4. The introduction below is approved after cross review (see the Corrections
@@ -692,10 +693,9 @@ for a group that shares the tradition or for one's own reading:
   parts of Om. Cautions added: 1.10 and 2.60 (36 passages now carry one). Index rows 1.21, 2.32, 2.37 and 2.49 now
   give the whole verse; 2.37 is no longer a MAP candidate, and 1.14 and 2.38 are proposed for another heading. No
   Sanskrit, English line or status was changed.
+- **2027-01-02, base print.** Rajesh Namase, 2027-01-02, confirmed the base print.
 
 ## Not yet done
 
 - **MAP rows:** none yet; the candidates are listed above.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
-  is ours.

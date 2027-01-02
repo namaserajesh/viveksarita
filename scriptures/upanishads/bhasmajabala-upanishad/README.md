@@ -10,7 +10,8 @@ prose, in one file, [`bhasmajabala.md`](bhasmajabala.md):
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-27 from page images read on 2026-12-24, on the
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
-the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
+the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is
+confirmed (Rajesh Namase, 2027-01-02).
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
 review) done 2026-12-27. The introduction below is approved after cross review (see the Corrections log). The text is
@@ -466,10 +467,9 @@ the same reason. 2.4 teaches the mantra to beings who are Shaiva and calls no ot
   Inner House; cautions were added to 1.1 and 2.18 and reworded in 1.6 and 2.21, 25 passages in all; 2.16, a cautioned
   passage, left the MAP candidates. No Sanskrit, English line or status was changed. The introduction is approved after
   this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
+- **2027-01-02, base print.** Rajesh Namase, 2027-01-02, confirmed the base print.
 
 ## Not yet done
 
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text
-  is ours.
