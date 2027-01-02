@@ -70,6 +70,8 @@ EN (ours): The seers are Brahma, Atri, Ravi, Savitar and Bhargava. The meters ar
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 384, page image read twice independently on 2026-12-27 (leaf n409; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 540, page image read twice independently on 2026-12-27: differs in words, reading ल्हौ ( ह्सौ ) for ह्लौं; ल्हू ( ह्सौ ) for ह्लूं.
 
+**Do not use in groups:** "I am that" is named here as "the power" of the mantras: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 7
 
 ॐ श्रीमिति द्वे अक्षरे । ह्लौमित्येकाक्षरम् । ॐ नमो  
@@ -222,6 +224,8 @@ EN (ours): Whoever recites this knowledge of Brahman on the eleventh day becomes
 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 389, page image read twice independently on 2026-12-27 (leaf n414; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 541, page image read twice independently on 2026-12-27: differs in words, reading पठेद्धयग्रीवप्रभावेन for पठेद्धयग्रीवप्रभावेण.
+
+**Do not use in groups:** religion-specific, and a promised result, "becomes a great person" and "liberated while living" for reciting on one day: read as a guarantee it misleads. Readable, never guidance.
 
 ## 20
 

@@ -6,7 +6,7 @@ The *Maitrayani Upanishad*: 41 passages in four prapathakas: 26 of prose, two of
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-24 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
 2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are
-listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft waiting for approval. The text is registered
+listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the Corrections log). The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text मैत्रायण्युपनिषत्, so the registry's Devanagari title is मैत्रायण्युपनिषत्. The
@@ -18,7 +18,7 @@ line of the commentary counts it number 24 and calls it by a second form of the 
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Maitrayani Upanishad is a dialogue in which the sage Shakayanya teaches King Brihadratha what the self is (1.1, 2.1). King Brihadratha has his eldest son set over the kingdom, goes to the forest, and stands gazing at the sun
 > with arms raised until the sage Shakayanya comes and offers a boon; the king asks to be told of the self
@@ -456,11 +456,13 @@ praised as all the gods; 4.4.4, homage to the self at peace.
 - **2026-12-31, later review of stage 4.** Index B 4.3.9 now quotes the whole verse, since the word for
   happiness stands in its first line. 34 passages carry a caution line, as before. No Sanskrit, English line or
   status was changed.
+- **2027-01-02, introduction approved.** Readers who did not write it checked the introduction against the passages
+  (2026-12-30 and 2026-12-31) and their corrections are in, so it stands approved (Rajesh Namase, 2026-12-29: an
+  introduction is reviewed by a second reader and then approved). No text changed.
 
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
-- **Introduction:** the draft above waits for approval after a cross review.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

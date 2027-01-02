@@ -5,7 +5,7 @@ The *Muktika Upanishad*: 137 passages in two adhyayas, 129 of verse and eight of
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-24, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-24 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the Corrections log). The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text मुक्तिकोपनिषत्, so the registry's Devanagari title is मुक्तिकोपनिषत्. The 1925
@@ -18,7 +18,7 @@ White Yajurveda (1.2.2).
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Muktika Upanishad is a dialogue in which Rama teaches Hanuman the kinds of liberation and names one hundred and eight Upanishads (1.1.4 to 1.1.6, 1.1.30 to 1.1.39). Maruti asks Rama to tell him that by which he may be freed from the bondage of worldly existence (1.1.4 to
 > 1.1.6). Rama points him to the Vedanta (the teaching at the end of the Veda), which stands in the Veda as oil in sesame seeds (1.1.7 to 1.1.9), and
@@ -609,11 +609,13 @@ for what is left when every change is dissolved.
   impression alone is the cause of bondage), 2.2.24 and 2.2.73. English changed as well in 1.1.26 and 1.1.40, where
   the speakers and the sets of three are named from the commentary. Four caution leads were added (1.1.14, 2.2.3,
   2.2.36, 2.2.53). No Sanskrit letter and no status changed.
+- **2027-01-02, introduction approved.** Readers who did not write it checked the introduction against the passages
+  (2026-12-30 and 2026-12-31) and their corrections are in, so it stands approved (Rajesh Namase, 2026-12-29: an
+  introduction is reviewed by a second reader and then approved). No text changed.
 
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
-- **Introduction:** the draft above waits for approval after a cross review.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

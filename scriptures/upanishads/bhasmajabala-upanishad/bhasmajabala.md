@@ -23,6 +23,8 @@ EN (ours): Now Bhusunda Jabala bowed to Mahadeva, who dwells on the peak of Kail
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed pp. 129 and 130, page image read twice independently on 2026-12-24 (leaves n144 and n145; see README.md), the two reads differing in one word (वेदसारमुद्धृत्य and वेदसारमुद्धृय), settled as वेदसारमुद्धृत्य: a letter is lost in printing in both scans, and its gap is left. Witness: the 1925 Nirnaya Sagar print, printed pp. 487 to 489, page image read twice independently on 2026-12-24: differs in words, reading तिर्यक्त्रिपुण्ड्ररेखाविराजमानभालप्रदेशं for तिर्यक्त्रिपुण्ड्ररेखाविराजमानफालप्रदेशं.
 
+**Do not use in groups:** calls Shiva "beyond Brahma, Vishnu and Rudra" and asks for a rule from which liberation comes "with no need of anything else": to a worshiper of Vishnu it puts their god down, and it is one side's claim of rank. Liberation by a mark of ash is not promised by us. Readable, never guidance.
+
 ## 1.2
 
 अथ स होवाच भगवान् परमेश्वरः परमकारुणिकः प्रमथान्  
@@ -94,7 +96,7 @@ EN (ours): Then (comes) the use of the ash that is left. One should gather the a
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed pp. 131 and 132, page image read twice independently on 2026-12-24 (leaves n146 and n147; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 487 to 489, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** ends with the ash being washed off into water, to "drink it (in the water)": to someone ill, or looking for a remedy, it is dangerous as advice. Water with ash in it is no medicine. Readable, never guidance.
+**Do not use in groups:** puts ash on the eyes and the mouth and ends with the ash being washed off into water, to "drink it (in the water)": to someone ill, or looking for a remedy, it is dangerous as advice. Ash can hurt the eyes, and water with ash in it is no medicine. Readable, never guidance.
 
 ## 1.7
 
@@ -401,6 +403,8 @@ EN (ours): In Kashi there are four places. Of them the Inner House is the most h
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed pp. 140 and 141, page image read twice independently on 2026-12-24 (leaves n155 and n156; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** has Brahma, Vishnu and Indra serve Shiva "day by day": to a worshiper of Vishnu it puts their god down. It is one side's claim of rank. Readable, never guidance.
+
 ## 2.19
 
 नैव भासयन्ति तल्लिङ्गं भानुश्चन्द्रोऽग्निर्वा स्वप्रकाशं विश्वेश्व-  
@@ -444,7 +448,7 @@ EN (ours): Without having worshiped that, one should not eat fruit, food or anyt
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 142, page image read twice independently on 2026-12-24 (leaf n157; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 489 to 492, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** compares one who eats or drinks before worship to "an eater of seed" and "a drinker of pus", and says that such a one "undergoes torment" when dead: to someone with an eating disorder, or anxious about rites, it is dangerous, and it is a threat. Readable, never guidance.
+**Do not use in groups:** compares one who eats or drinks before worship to "an eater of seed" and "a drinker of pus", and says that such a one "undergoes torment" when dead: to someone with an eating disorder, or anxious about rites, it is dangerous, and it is a threat. The "five products of the cow" it prescribes include urine and dung, which can carry infection and are no remedy. Readable, never guidance.
 
 ## 2.22
 

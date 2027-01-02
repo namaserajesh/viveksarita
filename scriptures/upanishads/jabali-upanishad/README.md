@@ -8,8 +8,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-27. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text जाबाल्युपनिषत्, so that is the registry's Devanagari title. The 1925 Nirnaya Sagar
 print adds ॥ १०८ ॥, its number in that book, and closes the text इति श्रीजाबाल्युपनिषत्समाप्ता. The base print has no
@@ -21,26 +21,26 @@ whom Paippaladi asks in 1. The Jabala Upanishad is another text: the list in the
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
-> The Jabali Upanishad is a short talk in question and answer about the soul, its Lord and the wearing of ash (1 to
-> 23). Paippaladi asks Jabali for the secret of the highest reality: what the reality is, what the living being is,
-> what the bound creature is, who the Lord is, and what the means to liberation is (1, 2). "Well asked", says Jabali
-> (3). Paippaladi then asks where he has it from, and Jabali names the line: from the six-faced one, who had it from
-> Ishana, whose name means the Lord, by meditating on him (4 to 9).
+> The Jabali Upanishad is a short talk in question and answer about the soul, its Lord and the wearing of ash (1 to 23).
+> Paippaladi asks Jabali for the secret of the highest reality: what the reality is, what the living being is, what the
+> bound creature is, who the Lord is, and what the means to liberation is (1, 2). "Well asked", says Jabali (3).
+> Paippaladi then asks where he has it from, and Jabali names the line: from the six-faced one (Skanda, the son of
+> Shiva), who had it from Ishana, a name of Shiva that means the Lord, by meditating on him (4 to 9).
 >
 > The answer is that Pashupati, the lord of bound creatures, when the sense of "I" has entered him, is himself the
-> living being that goes round through birth and death; the all-knowing Lord of all is Pashupati (11). Living beings
-> are called "bound creatures" with a word that also means cattle, and the text draws the picture out: cattle eat
-> grass, have no discernment, are sent about by others, are put to plowing and other work, bear every pain and are
-> tied by their masters, and as cattle have masters, so living beings have the Lord (12 to 15). The picture is of the
-> soul; it never means that any person or group is like cattle or may be owned. The knowledge of this is said to come
-> by the wearing of ash alone (17). The text gives the mantras (sacred words) and the places for the three lines of
-> ash, one mantra asking for no harm to our child, and calls this the vow of Shambhu, a name of Shiva, for one who
-> longs not to be born again (19). It gives the measure of the lines (20) and what each line stands for (21). Whoever
-> knows this and wears them, it says, is purified of great sins and lesser sins, has studied all the Vedas (the oldest
-> sacred collections), has bathed in all the sacred fords and does not return again (22). That is not true: ash gives
-> no knowledge by itself, purifies no one of a sin, undoes no wrong, and settles nothing about what follows death.
+> living being that goes round through birth and death; the all-knowing Lord of all is Pashupati (11). Living beings are
+> called "bound creatures" with a word that also means cattle, and the text draws the picture out: cattle eat grass,
+> have no discernment, are sent about by others, are put to plowing and other work, bear every pain and are tied by
+> their masters, and as cattle have masters, so living beings have the Lord (12 to 15). The picture is of the soul; it
+> never means that any person or group is like cattle or may be owned. The knowledge of this is said to come by the
+> wearing of ash alone (17). The text gives the mantras (sacred words) and the places for the three lines of ash, one
+> mantra asking for no harm to our child, and calls this the vow of Shambhu, a name of Shiva, for one who longs not to
+> be born again (19). It gives the measure of the lines (20) and what each line stands for (21). Whoever knows this and
+> wears them, it says, is purified of great sins and lesser sins, has studied all the Vedas (the oldest sacred
+> collections), has bathed in all the sacred fords and does not return again (22). That is not true: ash gives no
+> knowledge by itself, purifies no one of a sin, undoes no wrong, and settles nothing about what follows death.
 
 ## Numbering
 
@@ -200,7 +200,7 @@ Places marked as uncertain:
    the Sanskrit exactly (a hyphen at a line end is the print's; leave it out), and give the reference and our meaning
    in the same message. Quote only the words the row gives. The meaning beside them is the part of our own line that
    goes with those words.
-2. Format: `Jabali 3: "साधु पृष्टं सर्वं निवेदयामि" (Well asked. I make known (to you) everything).`
+2. Format: `Jabali 3: "साधु पृष्टं सर्वं निवेदयामि यदाज्ञातमिति" (Well asked. I make known (to you) everything that has been understood).`
 3. Hard lines apply: a line supports the point and never labels a person. Never call a person or a people पशु, "bound
    creature", "cattle" or "animal", with this text or without it.
 4. **The ash is a sign of one tradition.** Never use 17 ("by the wearing of vibhuti alone") to tell anyone that study,
@@ -211,7 +211,7 @@ Places marked as uncertain:
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
-| Someone asks a question that others think too simple | **3** | साधु पृष्टं सर्वं निवेदयामि | Well asked. I make known (to you) everything. Quote these words only; or the first two alone, साधु पृष्टं, "Well asked" |
+| Someone asks a question that others think too simple | **3** | साधु पृष्टं सर्वं निवेदयामि यदाज्ञातमिति | Well asked. I make known (to you) everything that has been understood. Quote these words only; or the first two alone, साधु पृष्टं, "Well asked" |
 | A teaching or a claim is passed on and nobody says where it is from | **4** | कुतस्त्वया ज्ञातमिति | From where did you come to know it? Quote these words only. A fair question that Jabali answers at once, naming his teacher; ask it openly, never as a taunt |
 | Someone asks what the three lines of ash stand for (a group that shares the tradition) | **21** | याऽस्य प्रथमा रेखा सा गार्हपत्यश्चाकारो रजो भूर्लोकः स्वात्मा क्रियाशक्तिः ऋग्वेदः प्रातःसवनं प्रजापतिर्देवो देवतेति | Its first line is the Garhapatya fire, the sound a, rajas, the world of earth, one's own self, the power of action, the Rigveda, the morning pressing, and the god Prajapati is its deity. The first of three sentences; the second and third lines follow in the same form, with Vishnu and Mahadeva as their deities. Kalagnirudra 6 to 8 gives other gods for the first two |
 
@@ -220,7 +220,7 @@ Places marked as uncertain:
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
 | I notice how much of what I do turns around "I" | **11** | पशुपतिरहंकाराविष्टः संसारी जीवः | Pashupati, entered by the sense of I, is the living being in the round of birth and death. Quote these words only, and only of oneself. The point is the sense of I that binds; it never means that I, this person, am God |
-| I want to understand something and have only been told about it | **9** | तदुपासनादिति | By meditating on him. The answer to how the six-faced one came to know it from Ishana: he stayed with it himself |
+| I want to understand something and have only been told about it | **9** | तदुपासनादिति | By meditating on him. The answer to how the six-faced one came to know it from Ishana: he meditated on Ishana. The step from there to staying with a question myself is my own |
 
 ## Do not use in groups
 
@@ -251,7 +251,6 @@ alone").
 
 - Asking for the source of a claim: Jabali 4 (Index A).
 - A question asked in good faith is welcome: Jabali 3 (Index A).
-- Ego and the sense of "I": Jabali 11 (Index B).
 
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
 
@@ -278,12 +277,15 @@ alone").
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
   opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
   ours.
+- **2027-01-02, second reading of stage 4.** A reader who had not worked on stage 4 read every passage against the
+  introduction, the indexes, the MAP candidates and the cautions. Index A now quotes the whole answer in 3, the note on
+  9 in Index B keeps to the passage, 11 was taken out of the MAP candidates because it carries a caution, and the
+  introduction explains the six-faced one and Ishana. No Sanskrit, English line or status was changed. The introduction
+  is approved after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then
+  approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
-  second reader has yet checked the indexes.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

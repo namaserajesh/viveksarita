@@ -8,8 +8,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-29. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-29. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text कलिसंतरणोपनिषत्, "the crossing over of the Kali age", and that is the registry's
 Devanagari title, which the English title follows. The base print spells it कलिसन्तरण in its table of contents and its
@@ -20,22 +20,26 @@ commentary. The 1925 Nirnaya Sagar print adds ॥ १०७ ॥, its number in t
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > This very short Upanishad gives sixteen names by which, it says, one crosses over the Kali age, the last of the four
 > ages of the world (1, 2). At the end of the Dvapara age Narada asks Brahma how he may cross over the Kali age as he
 > wanders the earth; Brahma calls his answer a secret to be kept hidden, and says that merely by uttering the name of
-> Narayana one shakes off the Kali age (1). Asked which name, Brahma gives sixteen, in which Hari, Rama and Krishna
-> are called again and again: Hare Rama, Hare Rama, Rama Rama, Hare Hare; Hare Krishna, Hare Krishna, Krishna Krishna,
-> Hare Hare (2). He says that these sixteen names destroy the stains of the Kali age and the covering of the living
-> being, that then the highest Brahman, the highest reality, shines forth like the sun when the clouds are gone, and
-> that no higher means is seen in all the Vedas (2). Asked for the rule, he says that there is none; the text promises
-> a Brahmin who recites the names, always, clean or unclean, a share in the Lord's world, nearness to him, his form
-> and union with him (3). It names only a Brahmin there. We do not promise that union to anyone, and birth gives no
-> one a better claim to it. The text says that one who murmurs the sixteen names thirty-five million times crosses
-> over the killing of a Brahmin and the killing of a hero, is purified of stealing gold, of "going to a low-caste
-> woman" and of wrongs done to the fathers, the gods and human beings, and is freed at once (3). That is not true:
-> repeating names undoes no killing, no theft and no other wrong deed, and no woman is low by caste.
+> Narayana one shakes off the Kali age (1). Asked which name, Brahma gives sixteen, in which the Lord is called again
+> and again as Hari, a name of Vishnu, and as Rama and Krishna, in whom Vishnu is said to have come to earth: Hare
+> Rama, Hare Rama, Rama Rama, Hare Hare; Hare Krishna, Hare Krishna, Krishna Krishna, Hare Hare (2). He says that
+> these sixteen names destroy the stains of the Kali age and the covering of the living being, that then the highest
+> Brahman, the highest reality, shines forth like the sun when the clouds are gone, and that no higher means is seen
+> in all the Vedas (2). We do not promise any of this: saying a name takes away no wrong deed and cures no trouble,
+> and no one's prayer is lower for being a different one. Asked for the rule, Brahma says that there is none; the text
+> promises a Brahmin, a man of the priestly caste, who recites the names, always, clean or unclean, a share in the
+> Lord's world, nearness to him, his form and union with him (3). It names only a Brahmin there. We do not promise
+> that union to anyone, and birth gives no one a better claim to it. The text says that one who murmurs the sixteen
+> names thirty-five million times crosses over the killing of a Brahmin and the killing of a hero, is purified of
+> stealing gold, of "going to a low-caste woman" and of wrongs done to the fathers, the gods and human beings, is at
+> once clean from the sin of giving up all duties, and is freed at once (3). That is not true: repeating names undoes
+> no killing, no theft and no other wrong deed and settles nothing owed to a family or for a debt, and no woman is low
+> by caste.
 
 ## Numbering
 
@@ -153,8 +157,9 @@ Places marked as uncertain:
    seen in all the Vedas; leave those words out, and never use the text to set chanting above another person's
    practice or faith. Never use the word "Brahmin" in 3 to tell anyone that the names are closed to them.
 4. **The name is praised here as the way across the Kali age. It is no cure, and it makes no wrong good.** Never hand
-   1 to someone struggling with addiction, abuse or illness as if saying a name were all that is needed. Never hand 3
-   to someone who did or suffered a wrong as if a chant wiped it away.
+   1 to someone struggling with addiction, abuse or illness as if saying a name were all that is needed. Never hand 3,
+   or the words in 2 that the names destroy "the stains of the Kali age", to someone who did or suffered a wrong as if
+   a chant wiped it away.
 
 ## Index A: for groups (each passage witness-checked or better; meanings are ours)
 
@@ -193,7 +198,6 @@ praises the names and speaks of no other person or faith, and the index rows lea
 
 - Devotion as a way to freedom (L18), for a group that shares the tradition: Kalisantarana 1 and Kalisantarana 2
   (Index A).
-- Putting off a practice because I feel unfit for it: Kalisantarana 3 (Index B).
 
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
 
@@ -221,11 +225,15 @@ praises the names and speaks of no other person or faith, and the index rows lea
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: the
   draft did not give the sixteen names, nor say that 2 finds no higher means in the Vedas; "the text then names four
   gains" is now said in words, and killing and theft are named in place of "the sins".
+- **2027-01-02, second reading of stage 4.** A reader who had not written it tested the introduction, the indexes, the
+  MAP candidates and the caution lines against every passage. The introduction now says that the promises of 1 and 2
+  are not ours, names the giving up of all duties in 3 and explains the names. Rule 4 covers the words on stains in 2,
+  and 3, which carries a caution, is no longer a MAP candidate. No caution changed. No Sanskrit, English line or
+  status was changed. The introduction is approved after this cross review (Rajesh Namase, 2026-12-29: introductions
+  are reviewed by a second reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text

@@ -32,6 +32,8 @@ EN (ours): Now, Narayana is eternal. Brahma is Narayana. And Shiva is Narayana. 
 Status: witness-checked  
 Check: base: the 1923 Adyar print, printed p. 169, page image read twice independently on 2026-12-27 (leaf n194; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 136, page image read twice independently on 2026-12-27: differs in words, reading एतद्यजुर्वेदशिरोऽधोते for एतद्यजुर्वेदशिरोऽधीते.
 
+**Do not use in groups:** says that whoever knows this "becomes Vishnu himself": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 3
 
 ॐमित्यग्रे व्याहरेत् । नम इति पश्चात् । नारायणायेत्यु-  

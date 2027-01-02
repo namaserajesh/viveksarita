@@ -230,7 +230,7 @@ EN (ours): To abide in (the thought) I am that, for as long as (life) lasts: tha
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 75, page image read twice independently on 2026-12-24 (leaf n92; see README.md), the two reads agreeing on every letter. The print numbers this passage २०; it is numbered 21 by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 304, page image read twice independently on 2026-12-24: differs in words: it adds मौनमुद्रा before सोऽहमिति; it reads सनिष्ठा for सा निष्ठा.
 
-**Do not use in groups:** teaches one to abide in the thought "I am that" for as long as life lasts: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It is said of the one self, not of any one person. Readable, never guidance.
+**Do not use in groups:** teaches one to abide in the thought "I am that" for as long as life lasts: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It is a thought held in meditation on the god, and it gives no person a god's power or rank. Readable, never guidance.
 
 ## 22
 

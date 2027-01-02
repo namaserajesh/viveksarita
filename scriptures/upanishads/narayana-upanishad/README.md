@@ -7,9 +7,9 @@ The *Narayana Upanishad*: 5 passages in prose, with half a verse set into 4, in 
 instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
-caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-29. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+caution lines) done 2026-12-29; no MAP row is added, and there is no MAP candidate. Stage 5 (a fresh-context
+review) done 2026-12-29. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text नारायणोपनिषत्, and that is the registry's Devanagari title, which the English
 title follows. The 1925 Nirnaya Sagar print adds ॥ १८ ॥, its number in that book, and closes the text इति
@@ -20,25 +20,27 @@ Atharvaveda. The Mahanarayana is another Upanishad and is not in this library.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > This short Upanishad calls Narayana the source of all things and counts out his mantra, a sacred formula for
 > reciting (1 to 5). It says that Narayana wished to create creatures, and that breath, mind, the senses, space, air,
-> fire, water and earth, the gods Brahma, Rudra, Indra and Prajapati, the Adityas, the Rudras, the Vasus and all the
-> meters of verse are born from him, go on from him and dissolve in him (1). It says that Brahma, Shiva, Shakra, time
-> and every direction are Narayana, that he alone is all that has been and will be, the one God with no second, and it
-> promises that whoever knows this becomes Vishnu (2). It then counts out the mantra of eight syllables, Om namo
-> narayanaya, "Om, homage to Narayana", and promises one who studies it a full span of life, the state of Prajapati,
-> more wealth, lordship of cattle and then deathlessness (3). That is not true of life, wealth or cattle: studying a
-> mantra gives no one a longer life or more wealth. The text says that Om is made of the letters a, u and m, that a
-> yogi, one who practices meditation, is freed by uttering it from the bondage of birth, and that one who meditates on
-> the mantra will go to the dwelling of Vaikuntha (4). We do not promise deathlessness or Vaikuntha; these are the
-> text's words about what lies beyond death. It calls the son of Devaki "devoted to Brahmins", and it calls the one
-> Narayana, who stands in all beings, the cause that has no cause, the supreme Brahman, the highest reality (4). Each
-> of these four passages is called the head of one Veda (1 to 4). The text says that study in the morning, in the
-> evening and at midday destroys sin, even the five great sins, and that whoever knows it gains the merit of reciting
-> all the Vedas and reaches union with Narayana (5). That is not true of sin: reciting a text does not undo a wrong
-> deed. We do not promise the union.
+> fire, water and earth, the gods Brahma, Rudra, Indra and Prajapati, the groups of gods called the Adityas, the
+> Rudras and the Vasus, and all the meters of verse are born from him, go on from him and dissolve in him (1). It says
+> that Brahma, Shiva, Shakra (Indra), time and every direction are Narayana, that he alone is all that has been and
+> will be, the one God with no second, and it promises that whoever knows this becomes Vishnu, another name of
+> Narayana (2). That is the belief of the text, and we do not promise it. It then counts out the mantra of eight
+> syllables, Om namo narayanaya, "Om, homage to Narayana", and promises one who studies it a full span of life, the
+> state of Prajapati, more wealth, lordship of cattle and then deathlessness (3). That is not true of life, wealth or
+> cattle: studying a mantra gives no one a longer life or more wealth. The text says that Om is made of the letters a,
+> u and m, that a yogi, one who practices meditation, is freed by uttering it from the bondage of birth, and that one
+> who meditates on the mantra will go to the dwelling of Vaikuntha, the heaven of Vishnu (4). We do not promise
+> deathlessness, freedom from birth or Vaikuntha; these are the text's words about what lies beyond death. It calls
+> the son of Devaki, that is Krishna, "devoted to Brahmins", the priestly caste. That singles out one caste; no one is
+> worth more by birth. It calls the one Narayana, who stands in all beings, the cause that has no cause, the supreme
+> Brahman, the highest reality (4). Each of these four passages is called the head of one Veda (1 to 4). The text says
+> that study in the morning, in the evening and at midday destroys sin, even the five great sins, and that whoever
+> knows it gains the merit of reciting all the Vedas and reaches union with Narayana (5). That is not true of sin:
+> reciting a text does not undo a wrong deed. We do not promise the merit or the union.
 
 ## Numbering
 
@@ -183,19 +185,19 @@ Places marked as uncertain:
    copy the Sanskrit exactly (a hyphen at a line end is the print's; leave it out), and give the reference and our
    meaning in the same message. Quote only the words the row gives. The meaning beside them is the part of our own
    line that goes with those words.
-2. Format: `Narayana 2: "नारायण एवेदं सर्वं यद्भूतं यच्च भव्यम्" (Narayana alone is all this, whatever has been and whatever is to be).`
+2. Format: `Narayana 1: "नारायणादेव समुत्पद्यन्ते नारायणात् प्रवर्तन्ते नारायणे प्रलीयन्ते" (from Narayana alone they arise, from Narayana they go on, in Narayana they dissolve).`
 3. Hard lines apply: a line supports the point and never labels a person. Passage 1 has Brahma, Rudra and Indra born
    from Narayana, and 2 calls Shiva Narayana; never use either to rank one group's god below another's.
 4. **Promises and high claims stay in the text.** Never hand 3, 4 or 5 to someone ill, dying, bereaved, short of money
    or weighed down by guilt as if the promise were made to them. Never hand 2, which says that whoever knows this
-   becomes Vishnu, to someone in mania or psychosis or who believes they are God.
+   becomes Vishnu, to someone in mania or psychosis or who believes they are God; for that reason no line of 2 is in
+   an index.
 
 ## Index A: for groups (each passage witness-checked or better; meanings are ours)
 
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
 | A talk, among devotees of Vishnu, on where all things come from and where they go | **1** | नारायणादेव समुत्पद्यन्ते नारायणात् प्रवर्तन्ते नारायणे प्रलीयन्ते | From Narayana alone they arise, from Narayana they go on, in Narayana they dissolve. Quote these words only. "They" are the gods and the meters named just before; the passage opens with breath, mind and the elements, also born from him |
-| Seeing the Lord in everything, among devotees of Narayana | **2** | नारायण एवेदं सर्वं यद्भूतं यच्च भव्यम् | Narayana alone is all this, whatever has been and whatever is to be. Quote these words only. The passage goes on to say that whoever knows this becomes Vishnu, which is left out here (rule 4) |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
@@ -212,18 +214,16 @@ not listed as a reason here.
 
 | Passages | Why |
 |---|---|
+| 2 | "Becomes Vishnu himself", said of whoever knows this: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Never guidance |
 | 3 | A full span of life, wealth, cattle and deathlessness, promised for the study of a mantra: to someone ill, dying, bereaved or in money trouble it raises a false hope. In Index B for the words of the mantra, as private counsel only |
 | 4 | "Will go to the dwelling of Vaikuntha": to someone dying or bereaved a promise about where a person goes after death. "Devoted to Brahmins", said of the Lord, wounds someone ranked lower because of caste. Never guidance |
 | 5 | Study morning, midday and evening said to destroy sin, the five great sins among them: to someone weighed down by guilt, or to someone they have wronged, it can sound as if a recitation wipes the deed out. Never guidance |
 
-The rest of the text (1, 2) carries no caution. Rules 3 and 4 say how far each may be used.
+The rest of the text (1) carries no caution. Rule 3 says how far it may be used.
 
-**Leads tested.** No caution lead was dropped.
+**Leads tested.** No caution lead was dropped; a caution was added for 2 in the second reading of 2027-01-02.
 
-**MAP candidates.** No row is added to `MAP.md` yet. For a later change:
-
-- Seeing the Lord in everything, for a group that shares the tradition (L17, beside "Seeing myself in others"):
-  Narayana 2 (Index A).
+**MAP candidates.** None. Narayana 2, listed here at first, now carries a caution.
 
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
 
@@ -249,12 +249,16 @@ The rest of the text (1, 2) carries no caution. Rules 3 and 4 say how far each m
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: the
   draft said "every god" where 2 names Brahma, Shiva and Indra; it made Vaikuntha the lotus of understanding, which is
   the commentary's reading of 4; and it left the fruits in 3 and 5 unnamed.
+- **2027-01-02, second reading of stage 4.** A reader who had not written it tested the introduction, the indexes, the
+  MAP candidates and the caution lines against every passage. A caution was added for 2, which takes it out of Index A
+  and out of the MAP candidates; rules 2 and 4 follow. The introduction now says that the promises of 2, 4 and 5 are
+  not ours, names caste in 4 and explains Shakra and Vaikuntha. No Sanskrit, English line or status was changed. The
+  introduction is approved after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second
+  reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
-- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
+- **MAP rows:** none, and no candidate (see Do not use in groups).
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

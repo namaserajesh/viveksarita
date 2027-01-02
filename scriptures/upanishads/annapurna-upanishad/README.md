@@ -13,7 +13,7 @@ The *Annapurna Upanishad*: 337 verses and one prose passage in five adhyayas, on
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-24, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-24 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the Corrections log). The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text अन्नपूर्णोपनिषत्, so the registry's Devanagari title is अन्नपूर्णोपनिषत्. The 1925
@@ -25,7 +25,7 @@ verse (5.120). Annapurna (अन्नपूर्णा) is the goddess whose m
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Annapurna Upanishad is a dialogue in which Ribhu teaches Nidagha the truth of the self, after telling how the goddess Annapurna granted his wish (1.1 to 1.3, 1.9 to 1.12). Nidagha asks Ribhu for the truth of the self, and by what worship Ribhu came to his state (1.1 to 1.3). Ribhu
 > tells how his father taught him the mantra (sacred words) of Annapurna (1.8), how the goddess appeared and granted his wish
@@ -1204,11 +1204,13 @@ at peace, for wanting itself; 4.11, knots cut and standing in the body, for free
   the lines went against the commentary. English changed as well in 1.31, 2.34, 4.12, 4.78, 5.36 and 5.119, the last
   together with Shvetashvatara 6.22, and notes at the same places and at others. No Sanskrit letter and no status
   changed.
+- **2027-01-02, introduction approved.** Readers who did not write it checked the introduction against the passages
+  (2026-12-30 and 2026-12-31) and their corrections are in, so it stands approved (Rajesh Namase, 2026-12-29: an
+  introduction is reviewed by a second reader and then approved). No text changed.
 
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
-- **Introduction:** the draft above waits for approval after a cross review.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

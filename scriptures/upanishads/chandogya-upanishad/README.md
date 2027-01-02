@@ -1919,7 +1919,7 @@ more passages were added in review.
 | 2.19.2 | Never quote to anyone with a disability, an injury or an illness, or who is childless or bereaved: it promises whole and straight limbs, long life and offspring to the one who knows the chant. Never quote as diet advice, or to someone with an eating disorder: it forbids a food for a year or for good. Never guidance |
 | 2.20.2 | Never quote in any talk of caste: the vow singles out Brahmins as beyond criticism. Never quote to anyone ill, childless or bereaved: it promises a full life, offspring and the world of the deities. Never guidance |
 | 2.21.2 | Never quote to anyone in a manic, grandiose or detached state: it says that the one who knows becomes everything. Never guidance |
-| 2.21.4 | Never quote to anyone in a manic, grandiose or detached state: I am everything, with the world bringing tribute, is a meditation at the end of a long teaching and no estimate of oneself. Never guidance |
+| 2.21.4 | Never quote to anyone in a manic, grandiose or detached state: I am everything, with the world bringing gifts, is a meditation at the end of a long teaching and no estimate of oneself. Never guidance |
 | 2.22.2 | Never quote to the bereaved as a promise: it speaks of winning heaven for someone by singing. Never guidance |
 | 2.22.3 | Never quote to anyone who stammers or has another speech difficulty: it has someone faulted for how the sounds are said. Never guidance |
 | 2.22.4 | Never quote to anyone under threat or in a quarrel, or as an answer to criticism: it threatens the critic with being crushed and burned. Never guidance |
@@ -2130,6 +2130,11 @@ be searched for within.
 
 ## Corrections log
 
+- **2027-01-02, terms across the eight adhyayas.** One reader read all 629 passages for a word or a repeated sentence that
+  had two English wordings. 19 passages now use one: 1.9.3, 2.9.3, 2.14.2, 2.21.4, 3.11.4, 3.11.5, 3.14.4, 3.17.1, 3.17.2,
+  5.1.15, 5.3.2, 6.1.7, 6.9.3, 6.10.2, 7.10.2, 8.1.5, 8.8.4, 8.12.3 and 8.15.1. Kept as they were: "destroys evil action"
+  (4.11.2, 4.12.2, 4.13.2), "seek ... as the root" (6.8.4, 6.8.6) and "full of light" (7.12.2, where "shining" is the
+  word for भास्वतः beside it in 7.11.2). No Sanskrit and no status changed.
 - **2026-12-29, stage 4.** Added: How to use a line, Index A (6 passages), Index B (4), the do-not-use list,
   MAP candidates in this README with no MAP row added, and a caution line in the block of 321 passages, with
   their rows in `docs/caution-labels.tsv`. No caution lead was dropped; in review some were
@@ -2192,7 +2197,6 @@ be searched for within.
 ## Not yet done
 
 
-- **Terms across the eight adhyayas:** stage 5 was done adhyaya by adhyaya; one more pass should read the whole text for a term given two English words in two adhyayas.
 - **A second witness** of Shankara's text, to sort the recorded readings.
 - **Confirm the base print** (Rajesh Namase to decide): that the Vani Vilas print is the base for the Chandogya is inferred from his choice for the other Upanishads.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

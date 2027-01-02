@@ -56,6 +56,8 @@ EN (ours): You are made of speech, you are made of consciousness. You are made o
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 59, page image read twice independently on 2026-12-24 (leaf n76; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 495 and 496, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says "You are Brahman seen face to face" and "you are made of Brahman" to the god and not to a person: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Readable, never guidance.
+
 ## 6
 
 सर्वं जगदिदं त्वत्तो जायते । सर्वं जगदिदं त्वत्तस्तिष्ठति ।  

@@ -13,8 +13,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-27. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text भस्मजाबालोपनिषत्, and that is the registry's Devanagari title, which the English
 title follows. The 1925 Nirnaya Sagar print adds ॥ ९० ॥, its number in that book, and closes the text इति
@@ -26,45 +26,52 @@ line that names the text. The closing line of its commentary counts it as the 87
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Bhasmajabala Upanishad is a prose text about ash, the worship of Shiva and the city of Kashi, which is Varanasi.
 > Bhusunda Jabala bows to Mahadeva, who is Shiva, described as beyond Brahma, Vishnu and Rudra, and asks for the rule
 > of the tripundra, the three lines of ash, "from which, with no need of anything else, liberation is attained" (1.1).
 > Part 1 tells how the ash is made from cow dung, blessed, and put on the body with a mantra (sacred words) for each
 > place; at the end the ash is washed off and the water is drunk (1.3 to 1.6). Ash in water is no medicine, and nobody
-> should drink it. Brahmins, it says, must wear it at the three times of day, and without it may not take water or
-> food, murmur the Gayatri, a verse of the Veda, or offer into the fire; it calls this duty the destroyer of all sin
-> and the cause of liberation. One who leaves it off through carelessness falls into fault and has to stand in the
-> middle of water, murmur the Gayatri a hundred and eight times and fast, and ascetics who leave it off are
-> threatened: Indra throws them down to the wild dogs (1.7 to 1.9). This is a duty set for one caste, and we put it on
-> nobody. Nobody should stand in deep water or go without food over a missed rite. The text says that one who uses
-> this is purified of drinking liquor, stealing gold, and killing a Brahmin, a cow, a horse, a teacher, a mother or a
-> father, and gains the full span of life, more wealth and lordship of cattle (1.11). That is not true: no rite undoes
-> a killing or a theft, or brings a long life, wealth or cattle.
+> should drink it; ash can carry infection and does not belong on a wound or on a newborn child. Brahmins, the priestly class, it says,
+> must wear it at the three times of day, and without it may not take water or food, murmur the Gayatri, a verse of
+> the Veda, or offer into the fire; it calls this duty the destroyer of all sin and the cause of liberation. One who
+> leaves it off through carelessness falls into fault and has to stand in the middle of water, murmur the Gayatri a
+> hundred and eight times and fast. An ascetic who leaves it off has to fast and murmur the syllable Om twelve
+> thousand times; otherwise, it threatens, the god Indra throws the ascetics down to the wild dogs (1.7 to 1.9). This
+> is a duty set for one caste, and we put it on nobody. Ash destroys no sin, and we do not promise liberation by it.
+> Nobody should stand in deep water or go without food over a missed rite. The text says that one who uses this is
+> purified of drinking liquor, stealing gold, and killing a Brahmin, a cow, a horse, a teacher, a mother or a father,
+> and gains the full span of life, more wealth and lordship of cattle (1.11). That is not true: no rite undoes a
+> killing or a theft, or brings a long life, wealth or cattle.
 >
-> In part 2 Shiva speaks of himself. He describes the daily worship (2.2 to 2.4) and says that he is Soma, the
-> begetter of the earth, the sun, Indra and Vishnu too, the self within all, the one in whom all is founded, and that
-> one who knows him alone goes to deathlessness and crosses sorrow (2.5 to 2.11). We do not promise that: knowing this
-> spares nobody from dying or from grief. Then he turns to Kashi. The text promises union with Shiva to those who die
-> in Kashi: those who settle there and die there, it says, enter into him alone and do not get such a body again
-> (2.15). He brings the Shaivas, the worshipers of Shiva, who have died in Kashi, adorned with ash and rudraksha
-> beads, sets them on his lap and teaches them the mantra that carries across, so that there is no birth and death for
-> them; they enter into him and do not return, and he says that this is not for others (2.28). It is a comfort to
-> those who hold this faith, and a hard word for a family whose dead died elsewhere. We do not promise that union:
-> nobody's death is worth less for its place, and no place makes a death better. The linga of Vishveshvara, a sign of
-> Shiva, is to be bathed and worshiped before one eats or drinks. Drinking the bathing liquid is said to free one of
-> great sins and of sorrow, and one who eats before worship is called an eater of seed, one who drinks a drinker of
-> pus, and is threatened with torment after death (2.18 to 2.21). Bathing the linga with milk, curds, ghee, honey and
+> In part 2 Shiva speaks of himself. He describes the daily worship (2.2 to 2.4) and says that he is Soma, the sacred
+> drink of the Veda that is also praised as a god, and the begetter of the earth, the sun, Indra and Vishnu too, the
+> self within all, the one in whom all is founded, and that one who knows him alone goes to deathlessness and crosses
+> sorrow (2.5 to 2.11). We do not promise that: knowing this spares nobody from dying or from grief. He is also set
+> above Vishnu and Brahma, who meditate on him with palms joined (2.27); that is one side's claim, and we rank no
+> one's god below another's. Then he turns to Kashi. The text promises union with Shiva to those who die in Kashi:
+> those who settle there and die there, it says, enter into him alone and do not get such a body again (2.15). He
+> brings the Shaivas, the worshipers of Shiva, who have died in Kashi, adorned with ash and rudraksha beads, sets them
+> on his lap and teaches them the mantra that carries across, so that there is no birth and death for them; they enter
+> into him and do not return, and he says that this is not for others (2.28). It is a comfort to those who hold this
+> faith, and a hard word for a family whose dead died elsewhere. We do not promise that union: nobody's death is worth
+> less for its place, and no place makes a death better. The linga of Vishveshvara, a sign of Shiva, is to be bathed
+> and worshiped before one eats or drinks. Drinking the bathing liquid is said to free one of great sins and of
+> sorrow; it is no remedy, and nobody should drink it as one. One who eats before worship is called an eater of seed,
+> and one who drinks a drinker of pus. Whoever did so through carelessness has to shave the hair, take the five
+> products of the cow, urine and dung among them, and fast, and is otherwise threatened with torment after death (2.18
+> to 2.21). Nobody should do this to the body over a missed rite. Bathing the linga with milk, curds, ghee, honey and
 > white sugar is said to purify one of killing a Brahmin, drinking liquor, stealing gold, "going to a teacher's wife"
-> and killing any living being (2.22), and bathing it with hundreds of measures of grain to win one world after
-> another, up to Shiva's own (2.25). That is not true: no offering undoes a killing or ends sorrow. We do not promise
-> any world after death, for grain or for anything else. Last come torments after death for those who void excrement
-> in Kashi, who delight in taking gifts, or who have given up ash, rudraksha, the Monday vow or the worship: they
-> undergo "the torment of Bhairava" and then, purified, come to him too, and one who fouls the Inner House is thrown
-> by Bhairava into pits of blazing fire (2.30). These are threats of their time and we do not repeat them as true. Two
-> things stay, each from the middle of a rule that we do not pass on: that one must never stray from truth (2.16), and
-> that leaves, fruit or water are enough for worship (2.21).
+> and killing any living being (2.22), and to bring all that one wishes (2.23), and bathing it with hundreds of
+> measures of grain to win one world after another, up to Shiva's own (2.25). That is not true: no offering undoes a
+> killing, ends sorrow or brings what one wishes. We do not promise any world after death, for grain or for anything
+> else. Last come torments after death for those who void excrement in Kashi, who delight in taking gifts, or who have
+> given up ash, rudraksha, the Monday vow or the worship: they undergo "the torment of Bhairava", the terrible form of
+> Shiva who guards Kashi, and then, purified, come to him too, and one who fouls the Inner House, the most honored of the four places of Kashi
+> (2.18), is thrown by Bhairava into pits of blazing fire (2.30). These are threats of their time and we
+> do not repeat them as true. Two things stay, each from a passage whose other rules we do not pass on: that one must
+> never stray from truth (2.16), and that leaves, fruit or water are enough for worship (2.21).
 
 ## Numbering
 
@@ -279,7 +286,8 @@ Notes on single lines:
 - **2.16:** The wording follows Taittiriya 1.11 (सत्यान्न प्रमदितव्यम्, "do not stray from truth") and 1.9 (तद्धि
   तपस्तद्धि तपः, "for that is austerity, that is austerity").
 - **2.17:** "That" (तत्) is Kashi, as the commentary says; it could also be the vow of 2.16.
-- **2.18:** अन्तर्गृह, "the Inner House", is the innermost part of the sacred city. अभ्यर्हित is "most honored" (the
+- **2.18:** अन्तर्गृह, "the Inner House", is one of the four places of Kashi that the passage names, with the house of
+  Shiva inside it. अभ्यर्हित is "most honored" (the
   commentary: श्रेष्ठम्, best). विचालन is "setting in motion"; it can also be "moving away". अप्रच्यव is "never
   slipping away". Purandara is Indra. The accusatives मामेव stand beside उपासितव्यम्, "must be meditated on".
 - **2.19:** नैव भासयन्ति recalls "The sun does not shine there" (Katha 2.2.15 and Mundaka 2.2.10). Patala (पाताल) is
@@ -389,8 +397,9 @@ not listed as a reason here. The table is made from the caution lines in the ver
 
 | Passages | Why |
 |---|---|
+| 1.1 | Calls Shiva "beyond Brahma, Vishnu and Rudra" and asks for a rule from which liberation comes "with no need of anything else": to a worshiper of Vishnu it puts their god down, and it is one side's claim of rank. Liberation by a mark of ash is not promised by us. Never guidance. |
 | 1.5 | Tells how the whole body is dusted with ash that "at once chastises all evil": to someone with a wound, broken skin or a burn, or with a newborn, it is dangerous as advice, since ash can carry infection. It is a rite and heals nothing. Never guidance |
-| 1.6 | Ends with the ash being washed off into water, to "drink it (in the water)": to someone ill, or looking for a remedy, it is dangerous as advice. Water with ash in it is no medicine. Never guidance |
+| 1.6 | Puts ash on the eyes and the mouth and ends with the ash being washed off into water, to "drink it (in the water)": to someone ill, or looking for a remedy, it is dangerous as advice. Ash can hurt the eyes, and water with ash in it is no medicine. Never guidance. |
 | 1.7 | Says that "through carelessness one becomes fallen": to someone anxious about missed prayers or rites it feeds the fear. To forget a rite is no fall. Never guidance |
 | 1.8 | Says that "for Brahmins this alone is the duty" and forbids food, water and prayer to one who has not worn ash: it is set for one class only, which wounds someone shut out over caste, and to someone anxious about rites or with an eating disorder a ban on food and water is dangerous. Never guidance |
 | 1.9 | Sets "standing in the middle of water" and a fast as a penance and says that otherwise Indra "throws the ascetics down to the wild dogs": to someone who fasts to punish the body, or who is anxious about missed rites, it is dangerous, and it is a threat. Never guidance |
@@ -402,8 +411,9 @@ not listed as a reason here. The table is made from the caution lines in the ver
 | 2.15 | Says that those who "have (only) given up their breath" in Kashi "enter into me alone": to someone thinking of ending their life it can sound like an invitation, and to a family whose dead died elsewhere as if those were lost. No place makes a death better, and this is not promised by us. Never guidance |
 | 2.16 | Private counsel only. It tells the people of Kashi never to stray from truth, but it goes on to forbid that one should "void excrement inside a house of the gods": to someone ill or frail who cannot control the bowels it shames the body for what it cannot help. In Index B, never guidance |
 | 2.17 | Says that "there is no place higher than Avimukta", the holy part of Kashi: to someone dying far from there, or to a bereaved family, it can sound as if their place were worth less. No place makes a life or a death worth more. Never guidance |
+| 2.18 | Has Brahma, Vishnu and Indra serve Shiva "day by day": to a worshiper of Vishnu it puts their god down. It is one side's claim of rank. Never guidance. |
 | 2.20 | Says that one who "drinks that same bathing liquid three times is freed of great sins" and "does not come to sorrow": to someone ill it is no safe drink and no remedy, and to someone who was wronged it says that a rite wiped it out. This is not promised by us. Never guidance |
-| 2.21 | Compares one who eats or drinks before worship to "an eater of seed" and "a drinker of pus", and says that such a one "undergoes torment" when dead: to someone with an eating disorder, or anxious about rites, it is dangerous, and it is a threat. Never guidance |
+| 2.21 | Compares one who eats or drinks before worship to "an eater of seed" and "a drinker of pus", and says that such a one "undergoes torment" when dead: to someone with an eating disorder, or anxious about rites, it is dangerous, and it is a threat. The "five products of the cow" it prescribes include urine and dung, which can carry infection and are no remedy. Never guidance. |
 | 2.22 | Says that bathing the linga purifies one of "killing a Brahmin", "killing any living being" and "going to a teacher's wife": to a family that lost someone to a killing, or to someone betrayed or abused, it says that milk and honey set it right. This is not promised by us. Never guidance |
 | 2.23 | Says that by such bathing "one gains all wishes", and asks for hundreds of measures of milk and the like: to someone poor or in need it raises a false hope and can work as pressure to give. Neither wishes nor freedom are for sale. Never guidance |
 | 2.25 | Ties one world after death after another to the amount of grain given: to someone poor, dying or bereaved it can sound as if heaven were bought. "That person does not return again" is no word for someone thinking of ending their life. None of this is promised by us. Never guidance |
@@ -411,19 +421,17 @@ not listed as a reason here. The table is made from the caution lines in the ver
 | 2.29 | Says of those who sit in Kashi and long for liberation that "their bonds given up, they are dissolved in me alone": to someone dying, bereaved or thinking of ending their life it can sound like a call to die. Never guidance |
 | 2.30 | Threatens those who break the rules of Kashi, or "void excrement" there, with torments after death and "pits of blazing fire": to someone dying, ill, unable to control the bowels or afraid of punishment after death it is cruel. We do not repeat it as true. Never guidance |
 
-The rest of the text (1.1 to 1.4, 1.10, 2.2, 2.4, 2.6, 2.7, 2.9 to 2.13, 2.18, 2.19, 2.24, 2.26) carries no caution.
-Of it, 2.7, 2.11, 2.19 are in Index A and 2.12 in Index B. 1.1 and 1.2 open the text, 1.3, 1.4 and 1.10 tell how ash
-is made, 2.2 and 2.4 give the daily rite and the mantras, 2.6, 2.9, 2.10 and 2.13 are praise that Shiva speaks of
-himself, 2.18 describes the holy places of Kashi, 2.24 names days for the bathing, and 2.26 sums up; they are in no
-index.
+The rest of the text (1.2 to 1.4, 1.10, 2.2, 2.4, 2.6, 2.7, 2.9 to 2.13, 2.19, 2.24, 2.26) carries no caution. Of it,
+2.7, 2.11, 2.19 are in Index A and 2.12 in Index B. 1.2 opens the speech of Shiva, 1.3, 1.4 and 1.10 tell how ash is
+made, 2.2 and 2.4 give the daily rite and the mantras, 2.6, 2.9, 2.10 and 2.13 are praise that Shiva speaks of
+himself, 2.24 names days for the bathing, and 2.26 sums up; they are in no index.
 
 **Leads tested.** Every lead held and none was dropped. Added on reading every passage: 1.5 (ash on the skin), 2.1 (a
-duty asked for one class) and 2.3, 2.5 and 2.27 (Shiva placed above Vishnu). 2.4 teaches the mantra to beings who are
-Shaiva and calls no other mantra higher; rule 3 covers it.
+duty asked for one class) and 2.3, 2.5 and 2.27 (Shiva placed above Vishnu); at the second reading, 1.1 and 2.18 for
+the same reason. 2.4 teaches the mantra to beings who are Shaiva and calls no other mantra higher; rule 3 covers it.
 
 **MAP candidates.** No row is added to `MAP.md` yet. For a later change:
 
-- Never straying from truth: Bhasmajabala 2.16 (Index B), beside Taittiriya 1.11.1.
 - The divine in fire, water and plants, for a group that shares the tradition: Bhasmajabala 2.7 (Index A).
 
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
@@ -452,12 +460,15 @@ Shaiva and calls no other mantra higher; rule 3 covers it.
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
   opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
   ours.
+- **2027-01-02, second reading of stage 4.** A second reader read all 41 passages against the introduction, the
+  indexes, the MAP candidates and the caution lines. The introduction now names the penances of 1.9 and 2.21, the
+  promise of 2.23 and the rank given to Shiva in 2.27, denies that ash destroys sin, and explains Soma, Bhairava and the
+  Inner House; cautions were added to 1.1 and 2.18 and reworded in 1.6 and 2.21, 25 passages in all; 2.16, a cautioned
+  passage, left the MAP candidates. No Sanskrit, English line or status was changed. The introduction is approved after
+  this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** a second reader (Muse, 2026-12-30) checked the introduction, and the corrections are in. No
-  second reader has yet checked the indexes and the caution lines.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

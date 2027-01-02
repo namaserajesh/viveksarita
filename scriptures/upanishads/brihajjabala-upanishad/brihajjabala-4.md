@@ -99,8 +99,6 @@ EN (ours): At the two twilights and in the middle of the night, and likewise at 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 106, page image read twice independently on 2026-12-24 (leaf n123; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** tells how ash or what comes from the cow is put on the body or made ready for it: to someone with a wound, broken skin, a burn or a newborn child it is a danger if taken as advice, since it can carry infection. It is a rite and heals nothing. Readable, never guidance.
-
 ## 4.9
 
 स्त्रियं नपुंसकं गृध्रं बिडालं बकमूषिकम् ।  
@@ -200,6 +198,8 @@ EN (ours): On the head, on the forehead, on the two ears and on the two eyes, on
 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 107, page image read twice independently on 2026-12-24 (leaf n124; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: differs in words, reading नासावक्रे for नासावक्त्रे.
+
+**Do not use in groups:** puts ash "on the two eyes, on the nose and mouth": taken as advice it can hurt the eyes and the breath. It is a rite and heals nothing. Readable, never guidance.
 
 ## 4.18
 

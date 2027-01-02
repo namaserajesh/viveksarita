@@ -356,6 +356,8 @@ EN (ours): with Sadyojata the feet, and with the pranava the whole body. Then, h
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 103, page image read twice independently on 2026-12-24 (leaf n120; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 178, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** tells how ash or what comes from the cow is put on the body or made ready for it: to someone with a wound, broken skin, a burn or a newborn child it is a danger if taken as advice, since it can carry infection. It is a rite and heals nothing. Readable, never guidance.
+
 ## 3.35
 
 आचम्य वसनं धौतं ततश्चैतत् प्रधारयेत् ।  

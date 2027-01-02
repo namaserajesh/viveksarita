@@ -937,7 +937,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 62, page image read twice 
 मुद्गीथं वेदिष्यन्ते परोवरीयो हैभ्यस्ता-  
 वदस्मिँल्लोके जीवनं भविष्यति ॥ ३ ॥  
 
-EN (ours): Atidhanvan Shaunaka taught this (Udgitha) to Udarashandilya and said: As long as those among your offspring know this Udgitha, so long will their life in this world be ever higher and better than these (common lives).
+EN (ours): Atidhanvan Shaunaka told this (Udgitha) to Udarashandilya and said: As long as those among your offspring know this Udgitha, so long will their life in this world be ever higher and better than these (common lives).
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 62, page image read twice independently on 2026-12-23 (leaf n228; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 35, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading प्रयाजमुद्गीथं for प्रजायामुद्गीथं.

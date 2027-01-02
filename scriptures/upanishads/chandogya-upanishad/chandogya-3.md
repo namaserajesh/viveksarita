@@ -458,7 +458,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 157, page image read twice
 तिर्मनवे मनुः प्रजाभ्यस्तद्धैतदुद्दालकाया-  
 रुणये ज्येष्ठाय पुत्राय पिता ब्रह्म प्रोवाच ॥ ४ ॥  
 
-EN (ours): Brahma told this to Prajapati, Prajapati to Manu, and Manu to his offspring. And it was this Brahman that his father told to Uddalaka Aruni, the eldest son.
+EN (ours): Brahma told this to Prajapati, Prajapati to Manu, and Manu to his offspring. And it was this Brahman that his father taught to Uddalaka Aruni, the eldest son.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 157, page image read twice independently on 2026-12-23 (leaf n321; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
@@ -470,7 +470,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 157, page image read twice
 इदं वाव तज्ज्येष्ठाय पुत्राय पिता ब्र-  
 ह्म प्रब्रूयात्प्रणाय्याय वान्तेवासिने ॥ ५ ॥  
 
-EN (ours): This, then, is the Brahman that a father should tell to his eldest son, or to a worthy resident student,
+EN (ours): This, then, is the Brahman that a father should teach to his eldest son, or to a worthy resident student,
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 158, page image read twice independently on 2026-12-23 (leaf n322; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
@@ -739,7 +739,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 176 and 177, page image r
 विचिकित्सास्तीति ह स्माह शाण्डिल्यः  
 शाण्डिल्यः ॥ ४ ॥  
 
-EN (ours): Having all action, all desire, all scent, all taste, reaching through all this, without speech, without concern: this is my self within the heart, this is Brahman. On going from here I shall reach it: one who has this certainty, and has no doubt, (does reach it). So said Shandilya, Shandilya.
+EN (ours): Having all action, all desire, all scent, all taste, reaching through all this, without speech, without concern: this is my self within the heart, this is Brahman. After going on from here I shall reach it: one who has this certainty, and has no doubt, (does reach it). So said Shandilya, Shandilya.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 177, page image read twice independently on 2026-12-23 (leaf n341; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23: agrees in words.
@@ -942,7 +942,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 187, page image read twice
 स यदशिशिषति यत्पिपासति यन्न  
 रमते ता अस्य दीक्षाः ॥ १ ॥  
 
-EN (ours): That a person is hungry, that a person is thirsty, that a person finds no pleasure: these are that person's rites of consecration.
+EN (ours): That a person is hungry, that a person is thirsty, that a person finds no delight: these are that person's rites of consecration.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 188, page image read twice independently on 2026-12-23 (leaf n352; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
@@ -954,7 +954,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 188, page image read twice
 अथ यदश्नाति यत्पिबति यद्रमते तदु-  
 पसदैरेति ॥ २ ॥  
 
-EN (ours): And that a person eats, that a person drinks, that a person finds pleasure: this goes with the Upasad rites.
+EN (ours): And that a person eats, that a person drinks, that a person finds delight: this goes with the Upasad rites.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 188, page image read twice independently on 2026-12-23 (leaf n352; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तदुपसदैवेति for तदुपसदैरेति.

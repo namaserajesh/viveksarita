@@ -424,6 +424,8 @@ EN (ours): Two birds, named the living being and the Lord, stand together in thi
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 153, page image read twice independently on 2026-12-24 (leaf n168; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 479, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that the living being "eats the fruit of karma": to someone bereaved, ill or suffering it can sound as if they were to blame for it. Readable, never guidance.
+
 ## 42
 
 केवलं साक्षिरूपेण विना भोगं महेश्वरः ।  
@@ -475,7 +477,7 @@ EN (ours): Since the oneness of consciousness is established both by reasoning a
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 154, page image read twice independently on 2026-12-24 (leaf n169; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 479 and 480, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** says that one who knows the oneness of consciousness is free of grief: to someone bereaved or in depression it can sound as if grief were a lack of understanding. That the sage is the ground of the whole world is said of the one self; to someone in mania or psychosis it can feed the delusion. Readable, never guidance.
+**Do not use in groups:** says that one who knows the oneness of consciousness is free of grief: to someone bereaved or in depression it can sound as if grief were a lack of understanding. The sage of 47 is certain, "I am the ground of the whole world": to someone in mania or psychosis it can feed the delusion. That is the text's own belief about one who knows, and it gives no person a god's power or rank. Readable, never guidance.
 
 ## 47
 
@@ -487,7 +489,7 @@ EN (ours): Being certain, I am the ground of the whole world, a solid mass of tr
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 154, page image read twice independently on 2026-12-24 (leaf n169; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 480, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** says that one who knows the oneness of consciousness is free of grief: to someone bereaved or in depression it can sound as if grief were a lack of understanding. That the sage is the ground of the whole world is said of the one self; to someone in mania or psychosis it can feed the delusion. Readable, never guidance.
+**Do not use in groups:** says that one who knows the oneness of consciousness is free of grief: to someone bereaved or in depression it can sound as if grief were a lack of understanding. The sage of 47 is certain, "I am the ground of the whole world": to someone in mania or psychosis it can feed the delusion. That is the text's own belief about one who knows, and it gives no person a god's power or rank. Readable, never guidance.
 
 ## 48
 
@@ -531,4 +533,4 @@ EN (ours): The sage who indeed knows that highest Brahman becomes Brahman itself
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 155, page image read twice independently on 2026-12-24 (leaf n170; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 480, page image read twice independently on 2026-12-24: differs in words, reading सच्चिदानन्दमातृकः for सच्चिदानन्दमात्रकः.
 
-**Do not use in groups:** says that one who knows "becomes Brahman itself": to someone who believes they are God it can feed the delusion. It is said of the one self, not of any one person. Readable, never guidance.
+**Do not use in groups:** says that one who knows "becomes Brahman itself": to someone who believes they are God it can feed the delusion. That is the text's own belief about one who knows, and it gives no person a god's power or rank. Readable, never guidance.

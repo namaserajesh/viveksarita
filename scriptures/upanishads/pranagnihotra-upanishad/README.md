@@ -327,6 +327,9 @@ form.
   every passage. The introduction was corrected at 7, 14 and 22, and it and the caution on 5 now say that the herb
   charm is no treatment. Caution lines changed: 4, 5, 22, 23; labels changed: 9, 22, 23. Index rows changed: 6, 8,
   15; dropped: 2. No Sanskrit, English line or status was changed.
+- **2027-01-02, letters read again.** Two new readers, neither seeing the other's copy, the stored text or an e-text,
+  copied all 23 passages from the enlarged page images of the base print. Compared by script, the two agree with each
+  other and with the stored text in every letter. Nothing changed.
 
 ## Not yet done
 

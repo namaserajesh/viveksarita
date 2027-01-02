@@ -14,8 +14,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-29. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-29. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text दत्तात्रेयोपनिषत्, and that is the registry's Devanagari title, which the English
 title follows. The 1925 Nirnaya Sagar print adds ॥ १०५ ॥, its number in that book, and closes the text इति
@@ -25,30 +25,33 @@ title follows. The 1925 Nirnaya Sagar print adds ॥ १०५ ॥, its number i
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
-> This short Upanishad gives the mantras, the sacred formulas for reciting, of Dattatreya (1.2 to 2.1). Brahma asks
-> Narayana for the taraka, that which carries across, and is told to meditate on Narayana's abode, made of truth,
-> bliss and consciousness; the text says that those who always say "I am Datta", that is, Dattatreya, do not wander in
-> the round of birth and death (1.1). We do not promise that. Brahma meditates on Dattatreya as Vishnu and Narayana
-> (1.1). The mantras of Dattatreya follow. The text says that the whole world stands in the seed of his one-syllabled
-> mantra, like what stands in the seed of a banyan (1.2), and then gives mantras of six, eight, twelve and sixteen
-> syllables (1.3 to 1.6). It says that the six-syllabled mantra makes all prosperity grow (1.3). That is not true: no
-> mantra makes anyone prosper. It says that whoever knows the twelve-syllabled mantra becomes one with him (1.5) and
-> that whoever studies the sixteen-syllabled one daily becomes liberated (1.6); we do not promise that. The
-> sixteen-syllabled mantra is to be told only to a devoted student of good qualities, intent on great service; breath,
-> honor, the eye and the ear may be given, the text says, and one may cut off sixteen heads, but this mantra is not to
-> be given (1.6). That is its way of saying how closely the mantra is guarded; no one may act on those words. A mantra
-> in verse calls on him as Hari, Krishna, mad one, sky-clad one, child, pishacha, a flesh-eating spirit, and ocean of
-> knowledge, and the text says that by it "the faults of a birth without Brahman" are wiped out (1.7). No birth is a
-> fault. A long mantra then does homage to the son of Atri, who is content with being remembered and no more; it has
-> calls to bring others under control, to make them hostile, to drive them away and to kill, and it asks him to turn
-> away diseases and to drive off sorrow and poverty (2.1). No one may use those calls against another person, and none
-> of it is true: a mantra gives no power over anyone, cures no disease and ends no poverty. An illness needs a doctor.
+> This short Upanishad gives the mantras, the sacred formulas for reciting, of Dattatreya, the son of the sage Atri;
+> it worships Dattatreya as Vishnu (1.1 to 2.1). Brahma asks Narayana for the taraka, that which carries across, and
+> is told to meditate on Narayana's abode, made of truth, bliss and consciousness; the text says that those who always
+> say "I am Datta", that is, Dattatreya, do not wander in the round of birth and death (1.1). We do not promise that.
+> Brahma meditates on Dattatreya as Vishnu and Narayana (1.1). The mantras of Dattatreya follow. The text gives his
+> mantra of one syllable and says that the whole world stands in the seed of Datta, like what stands in the seed of a
+> banyan (1.2), and then gives mantras of six, eight, twelve and sixteen syllables (1.3 to 1.6). It says that the
+> six-syllabled mantra makes all prosperity grow (1.3). That is not true: no mantra makes anyone prosper. It says that
+> whoever knows the twelve-syllabled mantra becomes one with him (1.5) and that whoever studies the sixteen-syllabled
+> one daily becomes liberated, and one who murmurs it comes to have the form of Vishnu (1.6); we do not promise that.
+> The sixteen-syllabled mantra is to be told only to a devoted student of good qualities, intent on great service;
+> breath, honor, the eye and the ear may be given, the text says, and one may cut off sixteen heads, but this mantra
+> is not to be given (1.6). That is its way of saying how closely the mantra is guarded; no one may act on those
+> words. A mantra in verse calls on him as Hari, Krishna, mad one, sky-clad one, child, pishacha, a flesh-eating
+> spirit, and ocean of knowledge, and the text says that by it "the faults of a birth without Brahman" are wiped out
+> (1.7). That can be read as calling a birth outside the Brahmin caste, the priests, a fault. No birth is a fault. A
+> long mantra then does homage to the son of Atri, who is content with being remembered and no more; it has calls to
+> bring others under control, to make them hostile, to drive them away and to kill, and it asks him to turn away
+> diseases and to drive off sorrow and poverty (2.1). No one may use those calls against another person, and none of
+> it is true: a mantra gives no power over anyone, cures no disease and ends no poverty. An illness needs a doctor.
 > The text says that whoever studies this daily purifies a hundred before and a hundred after, is freed from the
 > killing of a Brahmin, the killing of a cow and all sins, that such a person alone is a Brahmin, and that such a
-> person becomes liberated while living (3.1). That is not true of sin: daily study undoes no killing and no other
-> wrong deed, and it makes no one worth more than another. We do not promise liberation.
+> person becomes liberated while living (3.1). That is not true of sin or of purity: daily study undoes no killing and
+> no other wrong deed, purifies no one's family, and makes no one worth more than another. To single out the killing
+> of a Brahmin ranks lives by caste; every life counts the same. We do not promise liberation.
 
 ## Numbering
 
@@ -280,11 +283,14 @@ lost a pregnancy.
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: the
   draft called 2.1 "a long garland of epithets and calls" and did not say that some of the calls are to harm others;
   it now says so, and it gives what 1.1, 1.2 and 1.6 say in plain words.
+- **2027-01-02, second reading of stage 4.** A reader who had not written it tested the introduction, the indexes, the
+  MAP candidates and the caution lines against every passage. Only the introduction changed: it says who Dattatreya
+  is, words 1.2 as the text does, gives the second promise of 1.6, names caste in 1.7 and 3.1 and says that study
+  purifies no family. No Sanskrit, English line or status was changed. The introduction is approved after this cross
+  review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text

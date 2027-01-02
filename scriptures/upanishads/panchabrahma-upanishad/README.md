@@ -8,8 +8,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-27. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text पञ्चब्रह्मोपनिषत्, so that is the registry's Devanagari title, and the library's
 English title follows it. The 1925 Nirnaya Sagar print adds ॥ ९६ ॥, its number in that book, and closes the text इति
@@ -22,17 +22,18 @@ order in 1.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Panchabrahma Upanishad is a short text about five names of the god Shiva, which it calls the five Brahmans (26).
 > Brahman is the Upanishads' word for the highest reality. It opens with questions: what was there in the beginning,
 > and what was born? The answers are the names Sadyojata, Aghora, Vamadeva, Tatpurusha and Ishana (1). The commentary
-> takes Shakala as the one who asks and Paippalada as the one who answers; the words can also be read with Paippalada
-> asking. Then Mahesha, the great Lord, who is Shiva, speaks (4). Each name is matched with other things, among them
-> an element: Sadyojata with earth, Aghora with water, Vamadeva with fire, Tatpurusha with air and Ishana with space
-> (5 to 20). The text also says that these names give the fruit of every wish, good fortune and lordship, and it calls
-> one of them a medicine for all ailments (6, 9, 13, 17). That is praise and it is not true as a promise: a name heals
-> no illness and brings no wealth.
+> printed with the text takes Shakala, who is addressed later (5, 34), as the one who asks and Paippalada as the one
+> who answers; the words of 1 can also be read with Paippalada asking. Then Mahesha, the great Lord, who is Shiva,
+> speaks (4). Each name is matched with other things, among them an element: Sadyojata with earth, Aghora with water,
+> Vamadeva with fire, Tatpurusha with air and Ishana with space (5 to 20). The text also says that these names give
+> the fruit of every wish, good fortune and lordship, destroy all evils and quell all that is wicked, and it calls one
+> of them a medicine for all ailments (6, 8, 9, 13, 17). That is praise and it is not true as a promise: a name heals
+> no illness, brings no wealth and shields nobody from harm.
 >
 > Beyond the five is one who shines by his own light and through no other cause (22, 23), and all the gods, the text
 > says, are deluded and do not know him (24). Whatever is seen and heard has the five as its self (26). One who has
@@ -287,19 +288,21 @@ not listed as a reason here. The table is made from the caution lines in the ver
 | 8, 9 | Praises the name Aghora as a power that destroys all evils, quells the wicked and gives all lordship: to someone who was harmed it can sound as if a name would have protected them, and to someone in a quarrel it can feed the wish to crush the other side. A name does neither. Never guidance |
 | 13 | Calls the name Vamadeva "the giver of every good fortune to people, the giver of the fruit of all deeds": to someone poor, ill or unlucky it raises a false hope, and it can sound as if their lack were a lack of devotion. This is not promised by us. Never guidance |
 | 17 | Calls the name Tatpurusha "the medicine for all ailments of mind and body" and says "it grants desires": this is not true, and to someone with an illness of the body or the mind it can delay real help. A person who is ill needs a doctor. Never guidance |
+| 18 | Says that Tatpurusha, a name of Shiva, is "worthy to be served by Brahma, Vishnu and the rest, the highest begetter of all": to a worshiper of Vishnu it puts their god down. It is one side's claim of rank. Never guidance |
 | 24 | Says that "all the gods do not know Mahadeva" and that they are "deluded by the maya of Shambhu": to someone who prays to another god it calls that god blind. It is praise from within one faith. Never guidance |
-| 25 | Says "That Brahman I am, the highest place": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It is said of the one self, not of any one person. Never guidance |
+| 25 | Says "That Brahman I am, the highest place": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It speaks of Brahman, by which the universe shines, and it gives no person a god's power or rank. Never guidance |
 | 28, 29 | Says that one who knows this becomes Brahman and deathless, and is liberated without a doubt: to someone dying or bereaved it reads as a promise about death that nobody can make, and to someone who believes they are God or cannot die it can feed the delusion. Never guidance |
 | 39 | Says that "difference is everywhere only a false appearance": to someone treated unjustly, or who is told that their pain is not real, it wounds, and to someone for whom the world feels unreal it can make that worse. It speaks of the one cause behind things, not of people's lives. Never guidance |
 
-The rest of the text (1 to 5, 7, 10 to 12, 14 to 16, 18 to 23, 26, 27, 30 to 38, 40, 41) carries no caution. Of it, 3,
-35, 40, 41 are in Index A and 19, 34 in Index B. 2, 4 and 5 lead into the teaching, 7, 10 to 12, 14 to 16, 18 and 20
-to 23 describe the five names and the one beyond them, 26, 27 and 30 to 33 tell how to know and to murmur them, and 36
-to 38 carry the reasoning on; they are in no index.
+The rest of the text (1 to 5, 7, 10 to 12, 14 to 16, 19 to 23, 26, 27, 30 to 38, 40, 41) carries no caution. Of it, 3,
+35, 40, 41 are in Index A and 19, 34 in Index B. 1, 2, 4 and 5 lead into the teaching, 7, 10 to 12, 14 to 16 and 20 to
+23 describe the five names and the one beyond them, 26, 27 and 30 to 33 tell how to know and to murmur them, and 36 to
+38 carry the reasoning on; they are in no index.
 
 **Leads tested.** The leads in 6, 8, 9, 13, 17 and 39 held and none was dropped; 8 and 9 share one caution, since the
 sentence runs on. Added on reading every passage: 24 (the gods called deluded), 25 ("I am" Brahman) and 28 and 29
-(deathless and liberated). 38 calls speech of difference false; it was looked at with 39 and is covered by rule 4.
+(deathless and liberated). Added at the second reading: 18 (Vishnu as one who serves). 38 calls speech of difference
+false; it was looked at with 39 and is covered by rule 4.
 
 **MAP candidates.** No row is added to `MAP.md` yet. For a later change:
 
@@ -331,12 +334,15 @@ sentence runs on. Added on reading every passage: 24 (the gods called deluded), 
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
   opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
   ours.
+- **2027-01-02, second reading of stage 4.** A reader who had not written stage 4 tested the introduction, the
+  indexes, the MAP candidates and the cautions against every passage. Changed: two places in the introduction (the
+  promises of 8 and 9, and who asks in 1), a new caution on 18, the last sentence of the caution on 25, and the list
+  of passages without a caution. 11 passages now carry a caution. No Sanskrit, English line or status was changed. The
+  introduction is approved after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second
+  reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** a second reader (Muse, 2026-12-30) checked the introduction, and the corrections are in. No
-  second reader has yet checked the indexes and the caution lines.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

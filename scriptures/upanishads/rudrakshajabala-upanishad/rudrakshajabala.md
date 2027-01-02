@@ -229,6 +229,8 @@ EN (ours): in the armlet and bracelet, a thread (of them), and above all in the 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 159, page image read twice independently on 2026-12-24 (leaf n174; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that "asleep or drinking, at all times, a person should wear the rudraksha": a string worn in sleep can choke, above all a small child. Readable, never guidance.
+
 ## 22
 
 त्रिशतं त्वधमं पञ्चशतं मध्यममुच्यते ।  
@@ -335,7 +337,7 @@ EN (ours): The five-faced rudraksha has the five Brahmans as its own nature. The
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 161, page image read twice independently on 2026-12-24 (leaf n176; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 494, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** says that the five-faced bead "drives away even the killing of a man": to a family that lost someone to a killing it wounds, and to someone who did harm it can sound like leave. This is not true: nothing worn on the body undoes a killing. Readable, never guidance.
+**Do not use in groups:** says in praise of the five-faced bead that the Five-faced one, Shiva, "drives away even the killing of a man": to a family that lost someone to a killing it wounds, and to someone who did harm it can sound like leave. This is not true: nothing worn on the body undoes a killing. Readable, never guidance.
 
 ## 32
 
@@ -560,4 +562,4 @@ EN (ours): Whoever studies this Rudrakshajabala Upanishad daily, a child or a yo
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 164, page image read twice independently on 2026-12-24 (leaf n179; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 495, page image read twice independently on 2026-12-24: differs in words: it reads रक्षोघ्नं for राक्षोघ्नं; it lacks प्रातरधीयानो रात्रिकृतं पापं नाशयति between ब्राह्मणः and सायमधीयानो; it reads दिवसकृतं पापं for दिवसकृतपापं; it reads षड्जन्मकृतं पापं for षड्जन्मकृतपापं; it reads प्रयुञ्जानोऽनेकजन्मकृतं पापं for प्रयुञ्जानोऽनेकजन्मकृतपापं.
 
-**Do not use in groups:** names "a Brahmin who studies this", says that one is purified "of talking with the fallen", and wipes away "killing a Brahmin, drinking liquor, stealing gold": it tells some that speaking with them defiles, and those who were wronged that a recitation undoes it. "Carries across death" and not returning again are no word for someone gravely ill or thinking of ending their life. None of this is promised by us. Readable, never guidance.
+**Do not use in groups:** names "a Brahmin who studies this", says that one is purified "of talking with the fallen", and wipes away "killing a Brahmin, drinking liquor, stealing gold": it tells some that speaking with them defiles, and those who were wronged that a recitation undoes it. "Carries across death" and not returning again are no word for someone gravely ill or thinking of ending their life. That the whole earth "is not enough for the teacher's fee", and that "whatever cow one gives with faith" is the fee, can be used to press a student for money. None of this is promised by us. Readable, never guidance.

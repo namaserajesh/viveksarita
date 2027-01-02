@@ -8,8 +8,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-27. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text दक्षिणामूर्त्युपनिषत्, so that is the registry's Devanagari title, and the
 library's English title follows it. The 1925 Nirnaya Sagar print adds ॥ ५१ ॥, its number in that book, and closes the
@@ -21,28 +21,34 @@ Dakshinamurti (दक्षिणामूर्ति) is Shiva as the one who 
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
-> The Dakshinamurti Upanishad is about Dakshinamurti, Shiva who faces south, pictured as a teacher beneath a banyan
-> tree (1 to 34). Seers ask the long-lived sage Markandeya by what he lives long and what makes him glad (1), and he
-> answers: by the knowledge of the truth of Shiva (2). They ask what that knowledge is and what belongs to it: the
-> god, the mantras (sacred words), the firm abiding, the means, the equipment, the offering, the time and the place
-> (3). It is that by which Shiva, who faces south, becomes directly evident (4). Mantras follow, spelled out word by
-> word, with verses that picture him (6 to 20): he holds a string of beads, a jar of nectar and a book, or the vina, a
-> stringed instrument, the moon is on his crest, and sages sit around him (9, 11, 14, 16). One mantra asks for
+> The Dakshinamurti Upanishad is about Dakshinamurti, Shiva who faces south, pictured as a teacher beneath a banyan tree
+> (1 to 34). Seers ask the long-lived sage Markandeya by what he lives long and what makes him glad (1), and he answers:
+> by the knowledge of the truth of Shiva (2). They ask what that knowledge is and what belongs to it: the god, the
+> mantras (sacred words), the firm abiding, the means, the equipment, the offering, the time and the place (3). It is
+> that by which Shiva, who faces south, becomes directly evident (4). The god is the one who, when everything comes to
+> rest, draws all together into the self and delights in the bliss of his own self (5). Mantras follow, spelled out word
+> by word, with verses that picture him (6 to 20): he holds a string of beads, a jar of nectar and a book, or the vina,
+> a stringed instrument, the moon is on his crest, and sages sit around him (9, 11, 14, 16). One mantra asks for
 > intelligence and wisdom (8), another for knowledge (13).
 >
 > Then those questions are answered one by one. To abide in the thought "I am that" for as long as life lasts is the
-> firm abiding (21); repeating the mantra without any difference from that one is the means (22); thought flowing to
-> that one in a single stream is the equipment (23); the movements of the limbs, offered up, are the offering (24);
-> the time is the three abodes (25), and the place is the spot at the end of the twelve (26). The text explains
-> neither of these two. Asked again (27), Markandeya speaks in pictures: a lamp of knowing, with dispassion for oil
-> and devotion for a wick (28), and the god who rises of himself when delusion has lost its substance (29). In another
-> picture the son of Mrikandu, called discernment, is overtaken by the son of the sun, who is delusion, and the god
-> brings him to life (30, 31). Insight is called dakshina, and so he is called the one who faces dakshina (32).
-> Virinchi, a name of the creator, is said to have gained the power to create by meditating on him (33). The text ends
-> with the promise that whoever studies it is freed from all sins (34). That is not true: study undoes no wrong. Nor
-> does any knowledge make a life long (2): a long life is no sign of wisdom, and an early death no sign of its lack.
+> firm abiding (21); repeating the mantra without any difference from that one, the god, is the means (22), and neither
+> gives a person a god's power or rank; thought flowing to that one in a single stream is the equipment (23); the
+> movements of the limbs, offered up, are the offering (24); the time is the three abodes (25), and the place is the
+> spot at the end of the twelve (26). The text explains neither of these two. Asked again (27), Markandeya speaks in
+> pictures: a lamp of knowing, with dispassion for oil and devotion for a wick (28), and the god who rises of himself
+> when delusion has lost its substance (29). Another picture uses the old story of Markandeya's own boyhood, when Shiva saved him
+> from Yama, the lord of death: the son of Mrikandu (Markandeya) is discernment, he is overtaken by the son of the sun
+> (Yama), who is delusion, and the god brings him to life (30, 31). It is a picture of understanding, and no promise
+> that a child is kept from death. The word dakshina means "south"; the text gives it the sense "insight" as well, and
+> so he is called the one who faces dakshina (32). Virinchi, a name of the creator, is said to have gained the power to
+> create, and the things he wished for, by meditating on him (33), and one verse meditates on him "to gain what is
+> wished for" (20). That is not true as a promise: no mantra and no meditation brings what one wishes for. The text ends
+> with two promises: whoever studies it is freed from all sins, and whoever knows it experiences aloneness, its word for
+> release (34). The first is not true, since study undoes no wrong, and we do not promise the second. Nor does any
+> knowledge make a life long (2): a long life is no sign of wisdom, and an early death no sign of its lack.
 
 ## Numbering
 
@@ -253,9 +259,10 @@ Places marked as uncertain:
 2. Format: `Dakshinamurti 9: "स्फटिकरजतवर्णं मौक्तिकीमक्षमालाममृतकलशविद्यां ज्ञानमुद्रां कराग्रे । दधतमुरगकक्ष्यं चन्द्रचूडं त्रिणेत्रं विधृतविविधभूषं दक्षिणामूर्तिमीडे" (I praise Dakshinamurti, the color of crystal and silver, who holds a string of beads of pearl, a jar of nectar, knowledge (as a book), and at the tip of the hand the gesture of knowledge, girt with a serpent, the moon on his crest, three-eyed, wearing ornaments of many kinds).`
 3. Hard lines apply: a line supports the point and never labels a person. When you quote the picture of the teacher
    (9, 11, 14, 16), it is of Shiva; never use it to ask for obedience to a living teacher.
-4. **"I am that" is said of the one self** (21, 22). Never hand those lines to someone in mania or psychosis or who
-   believes they are God. The mantras of 7 to 18 are given in code for those taught in this tradition; never offer
-   them for a cure, for success in an examination or as a way to gain what is wished for, which 20 and 33 speak of.
+4. **"I am that" is a thought held in meditation on the god** (21, 22). Never hand those lines to someone in mania or
+   psychosis or who believes they are God. The mantras of 7 to 18 are given in code for those taught in this tradition;
+   never offer them for a cure, for success in an examination or as a way to gain what is wished for, which 20 and 33
+   speak of.
 
 ## Index A: for groups (each passage witness-checked or better; meanings are ours)
 
@@ -286,7 +293,7 @@ not listed as a reason here. The table is made from the caution lines in the ver
 | Passages | Why |
 |---|---|
 | 2 | Gives "the knowledge of the truth of Shiva" as the reason why a man lives long: to someone gravely ill, or to those who mourn an early death, it can sound as if the dead had lacked the right knowledge. That is not true: no knowledge of this kind lengthens a life. Never guidance |
-| 21 | Teaches one to abide in the thought "I am that" for as long as life lasts: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It is said of the one self, not of any one person. Never guidance |
+| 21 | Teaches one to abide in the thought "I am that" for as long as life lasts: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It is a thought held in meditation on the god, and it gives no person a god's power or rank. Never guidance |
 | 22 | Teaches one to repeat the mantra "without any difference from that one", the god: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Never guidance |
 | 30 | Pictures the son of Mrikandu, a boy in the old story, "overtaken by the son of the sun", who is death: to someone who has lost a child, or whose child is dying, it wounds, though discernment and delusion are what is meant. Never guidance |
 | 31 | Ends the story of the boy caught by death, "bringing him to life": to someone who has lost a child, or whose child is dying, it wounds, and it can sound as if a god had saved that boy and not theirs. The "noose" is a picture of not inquiring, but it can harm someone who is suicidal. Never guidance |
@@ -332,12 +339,15 @@ wished for) are covered by rule 4.
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
   opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
   ours.
+- **2027-01-02, second reading of stage 4.** A reader who had not worked on stage 4 read every passage against the
+  introduction, the indexes, the MAP candidates and the cautions. The caution on 21 and rule 4 now keep to the passage;
+  the introduction now has the answer in 5, the story of Yama behind 30 and 31, the wishes of 20 and 33, the second
+  promise of 34 and the two senses of dakshina. No Sanskrit, English line or status was changed. The introduction is
+  approved after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then
+  approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
-  second reader has yet checked the indexes.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

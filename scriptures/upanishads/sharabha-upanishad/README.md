@@ -8,8 +8,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-27. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text शरभोपनिषत्, so that is the registry's Devanagari title, and the library's English
 title follows it. The 1925 Nirnaya Sagar print adds ॥ ५२ ॥, its number in that book, and closes the text इति
@@ -21,7 +21,7 @@ Shiva kills Nrisimha in 6, and 30 explains the name.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Sharabha Upanishad praises Shiva as the highest of the gods. Paippalada asks Brahma, the creator, which of
 > Brahma, Vishnu and Rudra is the greater one, who should be meditated on (1). Rudra is another name of Shiva. Brahma
@@ -29,27 +29,34 @@ Guide with a `Guide: yes` line.
 > Hari, who is Vishnu, and the gods led by Indra were born from his body, and that the gods do not know him, out of
 > delusion (3). He made Brahma, gave him the Vedas (the oldest sacred collections), is the father of the gods and the
 > begetter of Vishnu too, and at the time of the end drew in all the worlds (4, 5). Then come stories of Shiva's
-> strength. In the terrible guise named Sharabha he killed Nrisimha, the man-lion form of Vishnu, whom the passage
-> calls "the slayer of the world" (6). He tore Vishnu with sharp claws "out of compassion" (8), killed Kala, who is
-> Death, with his left foot, drank the burning poison halahala and killed Apasmriti with his right foot (11), was
+> strength. In the terrible guise named Sharabha, a fabled beast stronger than a lion, he killed Nrisimha, the
+> man-lion form of Vishnu, whom the passage calls "the slayer of the world" (6). He tore Vishnu with sharp claws "out
+> of compassion" (8), killed Kala, who is Death, with his left foot, drank the burning poison halahala and killed
+> Apasmriti, a demon whose name means loss of memory and is also a word for epilepsy, with his right foot (11), was
 > worshiped on the left foot with Vishnu's eye and gave him the discus (12), conquered the gods at Daksha's sacrifice
 > and bound Vishnu with serpents (13), and turned to ash the forms of Vishnu from the fish to the dwarf, "distressed
-> and tormented", and also Manmatha and Yama (15). Harm is not compassion, and no worship asks for an injury. These
-> are the text's own claims of rank, told from the side of Shiva's worshipers. To a worshiper of Vishnu they are
-> painful, and we do not repeat them as true or as fair.
+> and tormented", and also Manmatha, the god of love, and Yama, the god of death (15). Harm is not compassion, no
+> worship asks for an injury, and epilepsy is an illness and no demon. These are the text's own claims of rank, told
+> from the side of Shiva's worshipers. To a worshiper of Vishnu they are painful, and we do not repeat them as true or
+> as fair.
 >
-> The gods then ask for forgiveness (16), and Shiva grants their prayer and protects all creatures (18). The rest is
-> calmer in part: the text says that one who knows the bliss of Brahman, the highest reality, fears nothing ever (20),
-> and that the self, smaller than the small and greater than the great, is set in the cave of the heart (21), and
-> Vishnu too is praised, as the self of beings who pervades the three worlds (27), and asked to be gracious (28). But
-> the text goes back to ranking: none is equal to Shiva or greater (32), Shiva alone is eternal and everything else is
-> false, so all other gods, "Vishnu and the rest", are to be given up (33), and he alone is to be meditated on, as the
-> one who frees from the whole round of birth and death (34). It is not to be given to just anyone, and one who denies
-> is named beside the ungrateful and the evil (35). At the end it promises that a "twice-born person", a man of the
-> three upper castes, who studies it or has it heard is freed from births and deaths and from dwelling in the womb, is
-> purified of drinking liquor, stealing gold, killing a Brahmin and "going to the teacher's bed", and of all great and
-> lesser sins, and goes to union with Shiva and does not return (39). That is not true: no reading undoes a killing or
-> a theft. We do not promise an end to births or anything after death, and we do not share the limit by birth.
+> The gods then ask for forgiveness (16), the text says that the highest Lord took away the sufferings that come
+> through birth, death and old age (17), and Shiva grants their prayer and protects all creatures (18). We do not
+> promise that: people who pray still fall ill, grow old and die. The rest is calmer in part: the text says that one
+> who knows the bliss of Brahman, the highest reality, fears nothing ever (20), and that the self, smaller than the
+> small and greater than the great, is set in the cave of the heart (21), and Vishnu too is praised, as the self of
+> beings who pervades the three worlds (27), and asked to be gracious (28). But the text goes back to ranking: none is
+> equal to Shiva or greater (32), Shiva alone is eternal and everything else is false, so all other gods, "Vishnu and
+> the rest", are to be given up (33), and he alone is to be meditated on, as the one who frees from the whole round of
+> birth and death (34). We do not say this and do not promise that freedom: nobody has to give up the god they pray
+> to. The text is not to be given to just anyone, and one who denies is named beside the ungrateful and the evil (35).
+> A lack of belief is not a bad character. The teaching is to go only to one devoted to the teacher who gives it, and
+> is always to be guarded (38); a teacher who asks for secrecy and personal devotion is a reason for care. At the end
+> the text promises that a "twice-born person", a man of the three upper castes, who studies it or has it heard is
+> freed from births and deaths and from dwelling in the womb, is purified of drinking liquor, stealing gold, killing a
+> Brahmin and "going to the teacher's bed", and of all great and lesser sins, and goes to union with Shiva and does
+> not return (39). That is not true: no reading undoes a killing or a theft. We do not promise an end to births or
+> anything after death, and we do not share the limit by birth.
 
 ## Numbering
 
@@ -293,7 +300,7 @@ Places marked as uncertain:
 | Situation in a thread | Passage | Line to quote | Our meaning |
 |---|---|---|---|
 | A closing word among worshipers of Shiva: the god who looks after everyone | **18** | शङ्करो भगवानाद्यो ररक्ष सकलाः प्रजाः | Shankara, the blessed one, the first, protected all creatures. The second half of the verse only. Say it as praise, never as a promise to someone in danger |
-| A prayer to Vishnu in a mixed group of Hindu worshipers | **28** | स मे विष्णुः प्रसीदतु | may that Vishnu be gracious to me. The last words only. The numbers before them stand for the words of the sacrifice, and a group will not follow them |
+| A prayer to Vishnu in a mixed group of Hindu worshipers | **28** | स मे विष्णुः प्रसीदतु | may that Vishnu be gracious to me. The last words only. The numbers before them stand for the words of the sacrifice, and a group will not follow them. Never go on to 3, 5 to 8, 12 to 15, 19, 24, 25 or 32 to 34, where the same text places Vishnu below Shiva |
 | Offering a piece of work or a meal, among people who know the Gita | **29** | ब्रह्मार्पणं ब्रह्म हविर्ब्रह्माग्नौ ब्रह्मणा हुतम् । ब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना | The offering is Brahman, the oblation is Brahman, poured by Brahman into the fire that is Brahman; one who is absorbed in Brahman in action will reach Brahman. The whole verse. It is Gita 4.24; name the Gita when you quote it |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
@@ -301,7 +308,7 @@ Places marked as uncertain:
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
 | I look for something great and pass over what is near | **21** | अणोरणीयान् महतो महीयानात्माऽस्य जन्तोर्निहितो गुहायाम् | Smaller than the small, greater than the great, the self is set in the cave of this creature('s heart). The first half of the verse only. Katha 1.2.20 and Shvetashvatara 3.20 have it too, with small differences |
-| Words and thinking do not get me any further | **20** | यतो वाचो निवर्तन्ते अप्राप्य मनसा सह | from which words turn back with the mind, not reaching it. The first half of the verse only. Taittiriya 2.9 has it too. The rest, "fears nothing ever", is no measure for someone who is afraid |
+| Words and thinking do not get me any further | **20** | यतो वाचो निवर्तन्ते अप्राप्य मनसा सह | from which words turn back with the mind, not reaching it. The first half of the verse only. "Which" is the bliss of Brahman, named in the second half. Taittiriya 2.9 has it too. The rest, "fears nothing ever", is no measure for someone who is afraid |
 
 ## Do not use in groups
 
@@ -373,12 +380,15 @@ and 38 (devotion to the teacher and secrecy). 20 says that the knower fears noth
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
   opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
   ours.
+- **2027-01-02, second reading of stage 4.** A reader who had not written stage 4 tested the introduction, the
+  indexes, the MAP candidates and the cautions against every passage. Changed: seven places in the introduction (names
+  explained, the promises of 17 and 34, the call to give up other gods, the secrecy of 38), the notes on 28 in Index A
+  and 20 in Index B, and the label of 26. No caution line changed; 24 passages carry one. No Sanskrit, English line or
+  status was changed. The introduction is approved after this cross review (Rajesh Namase, 2026-12-29: introductions
+  are reviewed by a second reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** a second reader (Muse, 2026-12-30) checked the introduction, and the corrections are in. No
-  second reader has yet checked the indexes and the caution lines.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

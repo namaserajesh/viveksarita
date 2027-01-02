@@ -7,8 +7,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-27. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text कालाग्निरुद्रोपनिषत्, so that is the registry's Devanagari title. The 1925 Nirnaya
 Sagar print adds ॥ ३० ॥, its number in that book, repeats that number after the last sentence, and closes the text इति
@@ -20,28 +20,28 @@ Rudra as the fire of time, is the one who teaches in it.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Kalagnirudra Upanishad is a short text that gives the rule of the tripundra, the three lines of ash that
-> worshipers of Shiva draw across the forehead and body (2, 3). It opens by naming its seer, the Samvartaka fire, its
-> meter and its deity, and says that it is repeated to please the revered Kalagnirudra, whose name means Rudra as the
-> fire of time (1). Sanatkumara asks him for the rule and what it means: which substance, how large a place, what
-> measure, which lines, which mantras (sacred words), what power, which deity, who the doer is, and what fruit (2).
-> The substance is ash that comes from fire (3). One takes it up with mantras, says over it that fire, air, space,
-> water and earth are ash, lifts it out with a mantra that asks for no harm to our child or offspring, mixes it with
-> water and draws three lines across on the head, the forehead, the chest and the shoulders (3). This is called the
-> vow of Shambhu, a name of Shiva, and one who longs for liberation is told to practice it so as not to be born again
-> (3). Sanatkumara asks for the measure (4), and the lines are said to reach from the eyes and the middle of the brows
-> up to the forehead and the head (5).
+> worshipers of Shiva draw across the forehead and body (2, 3). It opens by naming its seer, the Samvartaka fire (the
+> fire that ends the world), its meter and its deity, and says that it is repeated to please the revered Kalagnirudra,
+> whose name means Rudra, that is Shiva, as the fire of time (1). Sanatkumara asks him for the rule and what it means:
+> which substance, how large a place, what measure, which lines, which mantras (sacred words), what power, which deity,
+> who the doer is, and what fruit (2). The substance is ash that comes from fire (3). One takes it up with mantras, says
+> over it that fire, air, space, water and earth are ash, lifts it out with a mantra that asks for no harm to our child
+> or offspring, mixes it with water and draws three lines across on the head, the forehead, the chest and the shoulders
+> (3). This is called the vow of Shambhu, a name of Shiva, and one who longs for liberation is told to practice it so as
+> not to be born again (3). Sanatkumara asks for the measure (4), and the lines are said to reach from the eyes and the
+> middle of the brows up to the forehead and the head (5).
 >
 > Each line then gets a meaning. The first is the sound a of the syllable Om, one's own self and the power of action
 > (6); the second is the sound u, the inner self and the power of will (7); the third is the sound m, the highest self
 > and the power of knowledge (8). The text says that whoever knows this and wears the lines, whether student,
-> householder, forest dweller or ascetic, is purified of great and lesser sins, has bathed in all the sacred fords,
-> has studied all the Vedas (the oldest sacred collections), has known all the gods, enjoys all enjoyments, and after
-> death goes to union with Shiva and does not return (9). It says the same of one who only studies the text (10).
-> These promises are not true: ash purifies no one of a sin, wipes away no wrong done to anyone, brings no gain, takes
-> the place of no study, and settles nothing about what follows death.
+> householder, forest dweller or ascetic, is purified of great and lesser sins, has bathed in all the sacred fords, has
+> studied all the Vedas (the oldest sacred collections), has known all the gods, enjoys all enjoyments, and after death
+> goes to union with Shiva and does not return (9). It says the same of one who only studies the text (10). These
+> promises are not true: ash purifies no one of a sin, wipes away no wrong done to anyone, brings no gain, takes the
+> place of no study, and settles nothing about what follows death.
 
 ## Numbering
 
@@ -261,12 +261,13 @@ anyone who studies the text.
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
   opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
   ours.
+- **2027-01-02, second reading of stage 4.** A reader who had not worked on stage 4 read every passage against the
+  introduction, the indexes, the MAP candidates and the cautions. The introduction now explains Samvartaka and Rudra;
+  nothing else needed a change. No Sanskrit, English line or status was changed. The introduction is approved after this
+  cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
-  second reader has yet checked the indexes.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

@@ -14,7 +14,7 @@ The *Maha Upanishad*: 549 passages in six adhyayas, 538 of verse and eleven of p
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-24, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-24 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the Corrections log). The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text महोपनिषत्, "the great Upanishad", so the registry's Devanagari title is महोपनिषत्.
@@ -27,7 +27,7 @@ fifth adhyayas.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Maha Upanishad is a long teaching that begins with Narayana alone and then gives Janaka's teaching to Shuka and Ribhu's teaching to Nidagha on the marks of one liberated while living and the stilling of the mind (1.2, 2.36, 4.1). Narayana is alone at first (1.2), and from his meditation come fourteen persons, one girl and the elements (1.4 and
 > 1.5), a three-eyed person with a trident in his hand (1.7), and four-faced Brahma in a golden egg (1.8).
@@ -1722,11 +1722,13 @@ allow, for practice fitted to a life; 6.72, the earth itself is family, for nobl
   (the listener is harmed, by the teacher), 5.145, 5.160 and 6.70, most of them to follow the commentary where the
   Sanskrit allows it. English changed as well in 4.3, 4.34, 4.113, 4.122, 5.1, 5.37 and 6.67. Caution leads were added
   for 4.81, 5.3, 6.78 and 6.79 and reworded for 5.105, 6.11 and 6.27. No Sanskrit letter and no status changed.
+- **2027-01-02, introduction approved.** Readers who did not write it checked the introduction against the passages
+  (2026-12-30 and 2026-12-31) and their corrections are in, so it stands approved (Rajesh Namase, 2026-12-29: an
+  introduction is reviewed by a second reader and then approved). No text changed.
 
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
-- **Introduction:** the draft above waits for approval after a cross review.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

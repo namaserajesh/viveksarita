@@ -268,6 +268,8 @@ EN (ours): Whoever thinks the highest self unestablished and slack because of th
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 13, page image read twice independently on 2026-12-27 (leaf n38; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 425, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** private counsel only, and only the first sentence: the second promises that whoever knows this "becomes more excellent than the rivals": read as a guarantee it misleads, and it sets one person above the others.
+
 ## 7.1
 
 य इमां विद्यामधीते स सर्वान् वेदानधीते । स सर्वैः  

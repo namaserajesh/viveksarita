@@ -7,8 +7,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-27. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text अक्षमालिकोपनिषत्, so that is the registry's Devanagari title. The 1925 Nirnaya
 Sagar print adds ॥ ७० ॥, its number in that book, and closes the text इत्यक्षमालिकोपनिषत्समाप्ता. The base print has
@@ -20,29 +20,30 @@ English name with it, has the second form.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Akshamalika Upanishad is a short text on how a string of prayer beads is made, blessed and used (1 to 16).
-> Prajapati, the lord of creatures, asks the blessed Guha what kinds of string there are, how one is put together,
-> what its letters are, which deity presides over it and what its fruit is (1). Guha names ten kinds of bead, among
-> them coral, pearl, sandalwood and rudraksha (a seed used for beads), and three threads, of gold, silver and copper
-> (2). Each part stands for something: the inner thread is Brahman, the highest reality, the face of the bead is the
-> goddess Sarasvati, and its hole is knowledge (3). The string is purified and bathed with the five products of the
-> cow, urine and dung among them, and with scented water, and is worshiped with rice and flowers (4). That is for the
-> string, never for a person to drink or put on the body.
+> Prajapati, the lord of creatures, asks the blessed Guha (Skanda, the son of Shiva) what kinds of string there are, how
+> one is put together, what its letters are, which deity presides over it and what its fruit is (1). Guha names ten
+> kinds of bead, among them coral, pearl, sandalwood and rudraksha (a seed used for beads), and three threads, of gold,
+> silver and copper (2). Each part stands for something: the inner thread is Brahman, the highest reality, the face of
+> the bead is the goddess Sarasvati, and its hole is knowledge (3). The string is purified and bathed with the five
+> products of the cow, urine and dung among them, and with scented water, and is worshiped with rice and flowers (4).
+> That is for the string, never for a person to drink or put on the body.
 >
-> Then each letter of the alphabet is called into its own bead, fifty beads and a crest jewel (5). Many of these calls
-> name powers: to take away poison, fever and all diseases and to destroy death, but also to bring persons under
-> control, to cause hatred and to drive away (5). These are formulas of ritual magic, and they are not true as
-> promises: no letter, bead or mantra (sacred words) cures a fever, an illness or a poisoning or keeps death away, and
-> none gives power over another person. A poisoning needs a doctor at once. Homage goes to the gods of earth, of the
-> space between and of heaven (6 to 8), to the mantras and the knowledges (9), to the gods Brahma, Vishnu and Rudra, a
-> name of Shiva (10), to the principles of Samkhya, a school of thought (11), to the followers of Shiva, of Vishnu and
-> of the goddess Shakti together (12) and to the powers of Death (13). The string is touched a hundred and eight times
-> (14) and praised as a goddess, the mother of mantras, who brings all under control, brings everything to a
-> standstill and drives away (15). At the end the text says that one who studies it morning and evening becomes free
-> of sin, and that a mantra murmured with the string gives accomplishment at once (16). None of that is true as a
-> promise: no recitation undoes a wrong, makes a wish come true or gives power over anyone.
+> Then each letter of the alphabet is called into its own bead, fifty beads and a crest jewel, the head bead (5). Many
+> of these calls name powers: to take away poison, fever and all diseases, to destroy death, to give riches, and to
+> strike down sorcery, witchcraft and spirits, but also to bring persons under control, to cause hatred and to drive
+> away (5). These are formulas of ritual magic, and they are not true as promises: no letter, bead or mantra (sacred
+> words) cures a fever, an illness or a poisoning, keeps death away or brings riches, none gives power over another
+> person, and nothing here is a reason to call anyone a witch. A poisoning needs a doctor at once. Homage goes to the
+> gods of earth, of the space between and of heaven (6 to 8), to the mantras and the knowledges (9), to the gods Brahma,
+> Vishnu and Rudra, a name of Shiva (10), to the principles of Samkhya, a school of thought (11), to the followers of
+> Shiva, of Vishnu and of the goddess Shakti together (12) and to the powers of Death (13). The string is touched a
+> hundred and eight times (14) and praised as a goddess, the mother of mantras, who brings all under control, brings
+> everything to a standstill and drives away (15). At the end the text says that one who studies it morning and evening
+> becomes free of sin, and that a mantra murmured with the string gives accomplishment at once (16). None of that is
+> true as a promise: no recitation undoes a wrong, makes a wish come true or gives power over anyone.
 
 ## Numbering
 
@@ -246,7 +247,7 @@ Places marked as uncertain:
 |---|---|---|---|
 | Someone asks what holds a string of prayer beads together, among people who use one | **3** | यदस्यान्तरं सूत्रं तद्ब्रह्म | Its inner thread is Brahman. Quote these words only. The next words give the threads on the right and the left to Shiva and to Vishnu |
 | A gathering of worshipers of Shiva, of Vishnu and of the goddess, each greeting the others | **12** | ये शैवा वैष्णवाः शाक्ताः शतसहस्रशस्तेभ्यो नमो नमो भगवन्तोऽनुमदन्त्वनुगृह्णन्तु | Those of Shiva, those of Vishnu and those of Shakti, in hundreds of thousands, to them homage, homage. May the blessed ones approve; may they show favor. The whole call but for "Then he said". It names three groups of one tradition; the step from there to other faiths is the speaker's own |
-| Someone asks where the count of a hundred and eight comes in the use of the beads | **14** | तन्मयीं महोपहारैरुपहृत्यादिक्षान्तैरक्षैरक्षमालामष्टोत्तरशतं स्पृशेत् | having presented it, made of that, with great offerings, one should touch the string of beads, with the beads from a to ksha, a hundred and eight times. Quote these words only. The text gives the count and no reason for it; the commentary explains it by the letters. No number of repetitions brings a result by itself |
+| Someone asks where the count of a hundred and eight comes in the use of the beads | **14** | तन्मयीं महोपहारैरुपहृत्यादिक्षान्तैरक्षैरक्षमालामष्टोत्तरशतं स्पृशेत् | having presented it, made of that, with great offerings, one should touch the string of beads, with the beads from a to ksha, a hundred and eight times. Quote these words only. "Made of that" points back to the string first built up in thought. The text gives the count and no reason for it; the commentary explains it by the letters. No number of repetitions brings a result by itself |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
@@ -305,12 +306,14 @@ for a caution as well, and none was added. The cow products in 4 are covered by 
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
   opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
   ours.
+- **2027-01-02, second reading of stage 4.** A reader who had not worked on stage 4 read every passage against the
+  introduction, the indexes, the MAP candidates and the cautions. The introduction now names the promises of riches and
+  of power over sorcery and spirits, and explains Guha and the crest jewel; the note on 14 in Index A says what "made of
+  that" points to. No Sanskrit, English line or status was changed. The introduction is approved after this cross review
+  (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
-  second reader has yet checked the indexes.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

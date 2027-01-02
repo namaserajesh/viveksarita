@@ -191,6 +191,8 @@ EN (ours): beyond the three states, the fourth, known by the name Brahman, worth
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 82, page image read twice independently on 2026-12-24 (leaf n99; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 510, page image read twice independently on 2026-12-24: agrees in words.
 
+**Do not use in groups:** says that Tatpurusha, a name of Shiva, is "worthy to be served by Brahma, Vishnu and the rest, the highest begetter of all": to a worshiper of Vishnu it puts their god down. It is one side's claim of rank. Readable, never guidance.
+
 ## 19
 
 ईशानं परमं विद्यात् प्रेरकं बुद्धिसाक्षिणम् ।  
@@ -263,7 +265,7 @@ EN (ours): That by which the universe shines, that in which alone it dissolves, 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 83, page image read twice independently on 2026-12-24 (leaf n100; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 511, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** says "That Brahman I am, the highest place": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It is said of the one self, not of any one person. Readable, never guidance.
+**Do not use in groups:** says "That Brahman I am, the highest place": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It speaks of Brahman, by which the universe shines, and it gives no person a god's power or rank. Readable, never guidance.
 
 ## 26
 

@@ -14,8 +14,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-29. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-29. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text तारसारोपनिषत्, "the essence of the taraka", the mantra that carries across, and
 that is the registry's Devanagari title, which the English title follows. The 1925 Nirnaya Sagar print adds ॥ ९४ ॥,
@@ -25,26 +25,28 @@ the text; its commentary counts it as the 91st of the 108.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > This short Upanishad teaches the taraka, "that which carries across": a mantra, a sacred formula for reciting, by
 > which, it says, a person becomes deathless (1.2, 1.5, 2.1). Brihaspati tells Yajnavalkya that Avimukta, "the place
 > never left", is Kurukshetra, the gods' place of sacrifice and the seat of Brahman, the highest reality, for all
-> beings (1.1). The text says that there, when a creature's breaths are departing, Rudra explains the taraka, by which
-> that creature becomes deathless and is liberated, and that one should therefore resort to Avimukta and not leave it
-> (1.2). We do not promise that: it is the text's word about death, and no place makes a death better. Bharadvaja asks
-> what the taraka is, and Yajnavalkya answers with the mantra of eight syllables, Om namo narayanaya, "Om, homage to
-> Narayana"; he says what each syllable is, from Brahma to the highest self, and that whoever knows this becomes
-> deathless (1.4, 1.5). The text then calls Om by itself the highest Brahman and the subtle form of the same mantra,
-> with eight parts of its own (2.1). In the verses that follow, the eight parts are Brahma, who bears the name
-> Jambavan, Upendra, the leader of the monkeys, Shiva, remembered as Hanuman, Shatrughna, Bharata, Lakshmana, Sita,
-> and beyond them the highest self, Rama (2.2 to 2.5). Asked by which mantras the highest self is pleased, Yajnavalkya
-> gives eight, one for each part, all of them homage to Narayana; the last says: I am the highest self, Brahman alone;
-> I am Rama (3.1 to 3.9). The text says that whoever studies this eightfold mantra becomes purified by fire, by air
-> and by the sun and purifies ten before and ten after, and that whoever knows it reaches the place of Narayana
-> (3.10). That is not true of purity: no study purifies a person, or anyone before or after them. We do not promise
-> the place of Narayana. Two verses on the highest place of Vishnu, which the wise always see, stand near the end
-> (3.11, 3.12).
+> beings (1.1). The text says that wherever one goes one should think of that very place as Kurukshetra, that there,
+> when a creature's breaths are departing, Rudra, that is Shiva, explains the taraka, by which that creature becomes
+> deathless and is liberated, and that one should therefore resort to Avimukta and not leave it (1.2). We do not
+> promise that: it is the text's word about death, and no place makes a death better. Bharadvaja asks what the taraka
+> is, and Yajnavalkya answers with the mantra of eight syllables, Om namo narayanaya, "Om, homage to Narayana"; he
+> says what each syllable is, from Brahma to the highest self, and that whoever knows this becomes deathless (1.4,
+> 1.5). That means release from birth and death, and we do not promise it; no mantra keeps anyone from dying. The text
+> then calls Om by itself the highest Brahman and the subtle form of the same mantra, with eight parts of its own
+> (2.1). In the verses that follow, the eight parts are Rama, the hero of the Ramayana, and his companions: Brahma,
+> who bears the name Jambavan, Upendra (a name of Vishnu), the leader of the monkeys, Shiva, remembered as Hanuman,
+> Shatrughna, Bharata, Lakshmana, Sita, and last, beyond them, Rama himself as the highest self (2.2 to 2.5). Asked by
+> which mantras the highest self is pleased, Yajnavalkya gives eight, one for each part, all of them homage to
+> Narayana; the last says: I am the highest self, Brahman alone; I am Rama (3.1 to 3.9). The text says that whoever
+> studies this eightfold mantra becomes purified by fire, by air and by the sun and purifies ten before and ten after,
+> and that whoever knows it reaches the place of Narayana (3.10). That is not true of purity: no study purifies a
+> person, or anyone before or after them. We do not promise the place of Narayana. Two verses on the highest place of
+> Vishnu, which the wise always see, stand near the end (3.11, 3.12).
 
 ## Numbering
 
@@ -222,8 +224,8 @@ Places marked as uncertain:
 |---|---|---|---|
 | Devotees of Shiva and devotees of Rama in one group, or a talk on Hanuman | **2.3** | मकाराक्षरसंभूतः शिवस्तु हनुमान् स्मृतः | And Shiva, arisen from the letter m, is remembered as Hanuman. Quote these words only. The letter m is the third letter of Om (2.1); 3.4 says the same, "Hanuman, whose own nature is Shiva" |
 | Rama honored as the highest self, among his devotees | **2.5** | तत्परः परमात्मा च श्रीरामः पुरुषोत्तमः | And what is beyond that is the highest self, the revered Rama, Purushottama. Quote the second half. "That" is the seventh part of Om, which the first half names as Sita. Purushottama means the highest person |
-| Sita honored in her own right, among devotees of Sita and Rama | **3.8** | भगवती सीता चित्स्वरूपा | the blessed lady Sita, whose own nature is consciousness. Quote these words only. They stand in one of the eight mantras of homage; the mantra calls the highest self Narayana by her name too |
-| Closing a reading or a prayer among devotees of Vishnu | **3.11** | तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः | The wise always see that highest place of Vishnu. Quote these words; the verse ends "like an eye stretched out in the sky". The text itself closes with it. It is a verse of the Rigveda (1.22.20) |
+| Sita honored as the highest self, among devotees of Sita and Rama | **3.8** | यो ह वै श्रीपरमात्मा नारायणः स भगवान् कलाऽतीता भगवती सीता चित्स्वरूपा | He who is the revered highest self Narayana is the blessed one, what is beyond the part, the blessed lady Sita, whose own nature is consciousness. Quote these words only. They stand in one of the eight mantras of homage. "The part" is the sixth part of Om (2.1), and Sita is the seventh |
+| Closing a reading or a prayer among devotees of Vishnu | **3.11** | तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः | The wise always see that highest place of Vishnu. Quote these words; the verse ends "like an eye stretched out in the sky". The text itself sets it near its end, with one more verse after it. It is a verse of the Rigveda (1.22.20) |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
@@ -278,11 +280,15 @@ Rama, 2.6 says that all that has been, is and will be is Om, and 3.12 goes with 
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: the
   draft did not explain Avimukta, Kurukshetra or the taraka; it said that the eight parts are the eight names from
   Jambavan to Rama without saying that these are Rama and his companions; it left out what study is said to do (3.10).
+- **2027-01-02, second reading of stage 4.** A reader who had not written it tested the introduction, the indexes, the
+  MAP candidates and the caution lines against every passage. The introduction now says that the deathlessness of 1.5
+  is not promised by us, gives the opening of 1.2 and says that the eight parts of Om are Rama and his companions.
+  Index A 3.8 has a new heading and quotes a whole clause, and the note on 3.11 is corrected. No caution changed. No
+  Sanskrit, English line or status was changed. The introduction is approved after this cross review (Rajesh Namase,
+  2026-12-29: introductions are reviewed by a second reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
