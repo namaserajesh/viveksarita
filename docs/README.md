@@ -10,8 +10,8 @@ Every edge says how we know it:
 
 | Basis | Meaning | Edges |
 |---|---|---|
-| `text` | the files' own structure | 9,001 |
-| `derived` | a fixed rule anyone can rerun | 1,487 |
+| `text` | the files' own structure | 9,032 |
+| `derived` | a fixed rule anyone can rerun | 1,489 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,234 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,431 |
 
@@ -23,12 +23,12 @@ Every edge says how we know it:
 | feeling | 33 |
 | saying | 268 |
 | situation | 253 |
-| text | 81 |
+| text | 83 |
 | theme | 41 |
-| verse | 9,001 |
+| verse | 9,032 |
 
-**Repeated lines (derived):** 509 verse pairs share an identical half-line and 978 share a
-near-identical one (4-gram overlap of at least 0.6). Negative controls: 0 of
+**Repeated lines (derived):** 509 verse pairs share an identical half-line and 980 share a
+near-identical one (4-gram overlap of at least 0.6). Negative controls: 2 of
 200,000 fixed pseudo-random line pairs and 256 of 947 near pairs re-scored against the
 next verse reached the threshold.
 
@@ -756,14 +756,16 @@ flowchart TD
 
 ## The same line in two texts
 
-350 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
+352 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
 
 | Verse | Also in | Match |
 |---|---|---|
 | [Adhyatma 1.1](../scriptures/upanishads/adhyatma-upanishad/adhyatma.md#L5) | [Subala 7.1](../scriptures/upanishads/subala-upanishad/subala.md#L495) | near, 0.933 |
 | [Adhyatma 2.71](../scriptures/upanishads/adhyatma-upanishad/adhyatma.md#L792) | [Subala 7.2](../scriptures/upanishads/subala-upanishad/subala.md#L518) | near, 0.63 |
+| [Advayataraka 19](../scriptures/upanishads/advayataraka-upanishad/advayataraka.md#L261) | [Ganapati 19](../scriptures/upanishads/ganapati-upanishad/ganapati.md#L213) | near, 0.625 |
 | [Aitareya 2.1.6](../scriptures/upanishads/aitareya-upanishad/aitareya-2.md#L78) | [Atmabodha 1.7](../scriptures/upanishads/atmabodha-upanishad/atmabodha.md#L72) | near, 0.633 |
 | [Aitareya 3.1.3](../scriptures/upanishads/aitareya-upanishad/aitareya-3.md#L32) | [Atmabodha 1.6](../scriptures/upanishads/atmabodha-upanishad/atmabodha.md#L62) | near, 0.778 |
+| [Akshamalika 16](../scriptures/upanishads/akshamalika-upanishad/akshamalika.md#L219) | [Mahavakya 12](../scriptures/upanishads/mahavakya-upanishad/mahavakya.md#L141) | near, 0.696 |
 | [Akshi 1.1](../scriptures/upanishads/akshi-upanishad/akshi.md#L5) | [Brihadaranyaka 1.3.28](../scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-1.md#L552) | near, 0.732 |
 | [Akshi 1.1](../scriptures/upanishads/akshi-upanishad/akshi.md#L5) | [Brihadaranyaka Upanishad 1.3.28](../scriptures/vedic/upanishads.md#L171) | near, 0.72 |
 | [Akshi 2.1](../scriptures/upanishads/akshi-upanishad/akshi.md#L28) | [Annapurna 1.4](../scriptures/upanishads/annapurna-upanishad/annapurna-1.md#L35) | near, 0.789 |

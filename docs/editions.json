@@ -903,6 +903,24 @@
    "note": "Printed in 1923 (its title pages carry the year in English and in Sanskrit); public domain as a work published before 1930."
   },
   {
+   "id": "adyar-yoga-upanishads-1920",
+   "title": "The Yoga Upanishads with the commentary of Sri Upanishad-Brahma-Yogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1920",
+   "host": "a scan on the Internet Archive (item wg1249), read from the page images",
+   "url": "https://archive.org/details/wg1249",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2027-01-02",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "The Yoga Upanishads, ed. A. Mahadeva Sastri (Adyar Library, Madras, 1920); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Mahavakya printed p. 509, Advayataraka printed pp. 330 to 332, read twice"
+   ],
+   "changes": "Since 2027-01-02 the base of these whole Upanishads (scriptures/upanishads/), the Upanishad text only, read twice from the page images: Mahavakya printed pp. 301 to 306; Advayataraka printed pp. 1 to 9. The commentary is not stored. See each text's corrections log.",
+   "log": "scriptures/upanishads/mahavakya-upanishad/README.md",
+   "note": "Printed in 1920 (the year stands on the first leaf of the scan); public domain as a work published before 1930."
+  },
+  {
    "id": "vani-vilas-sankara-works-6-1910",
    "title": "Works of Sri Sankaracharya, vol. 6 (Taittiriya and Chandogya 1 to 3 with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
    "host": "a scan on the Internet Archive (item dli.ernet.496572), read from the page images",
