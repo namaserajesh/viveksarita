@@ -149,11 +149,12 @@ numbers the seven verses १ to ७ and gives the passage no number of its own. 
   text. Every passage was read, but for printed pp. 356 and 357, which the scan lacks; the end of 3.1.2 and the whole
   of 3.1.3 were read again in the 1925 print they are stored from, and agree. Where the reading differed from the
   stored text, another fresh reader looked at the page again without being told which reading is stored. Two letters
-  changed, both among the five places above: 4.5.6 (क्षत्त्रं) and 6.4.2 (एष). Every slip of type listed below was
-  seen again as printed; the भ of 1.3.4 may be a broken क्ष. Worn type that was looked at again and keeps its letter:
-  a स without its tail, which looks like म, in 2.1.6 and 2.1.8; the first letter of वृहेत् in संवृहेत्, 6.1.13, which
-  can also be read as ब; and a dot that is a speck or too faint to count, over स्तान in 2.1.9, over स्प in 1.5.21,
-  beside द्यौ in 3.9.7 and over न्ति in 6.3.13.
+  changed, both among the five places above: 4.5.6 (क्षत्त्रं) and 6.4.2 (एष). Of the 15 slips of type listed below,
+  14 were seen again as printed; in 1.3.4 the third reader keyed यश्चक्षुषि with a mark of doubt, so the भ may be a
+  broken क्ष. Worn type that was looked at again and keeps its letter: a स without its tail, which looks like म, in
+  2.1.6 and 2.1.8; the first letter of वृहेत् in संवृहेत्, 6.1.13, which can also be read as ब; and a dot that is a
+  speck or too faint to count, over स्तान in 2.1.9, over स्प in 1.5.21, over य in दयध्वम् in 5.2.3, beside द्यौ in
+  3.9.7 and over न्ति in 6.3.13.
 - **Signs of this type.** The print has two forms of त्र, and the second looks like त्न in the scan (श्रोत्रं in 1.4.17,
   गौतमीपुत्रो in 6.5.1); beside a sure त्न (रत्नधा in 6.4.27) it is another sign. In लोकाञ्जित 5.4.1 and
   लोकान् 5.14.6 the moon and dot stand over ल्लो in the print; they are written on the letter before it. In 3.9.12 the
@@ -165,8 +166,9 @@ numbers the seven verses १ to ७ and gives the passage no number of its own. 
   printed याज्ञवल्क्यस्य वेद; 3.9.22 हृदय इति, printed हदय इति; 3.9.26 विवक्ष्यसि, printed विवक्ष्यति; 3.9.28
   कस्मान्मूला, printed कस्मन्मूला; 6.1.10 प्राणन्तः, printed प्राणान्तः; 6.3.3 सꣳस्रवमवनयति, printed सꣳस्रवमनयति;
   6.5.4 शाण्डिल्याच्छाण्डिल्यो, printed शाण्डिल्याच्छण्डिल्यो; 4.6.3 दैवादथर्वा, printed र्दैवादथर्वा. A letter is
-  corrected only where the print's letters cannot be read as they stand. Everything else is the base print's, odd
-  forms included.
+  corrected only where the print's letters cannot be read as they stand. Two more places rest on the witness, because
+  the type is damaged: 4.5.12 कर्मणां, where no clear nasal sign is printed after कर्मणा, and 5.10.1 गच्छत्य, where
+  the damaged letter has the shape of त्स. Everything else is the base print's, odd forms included.
 - **Edition lines.** The text's first edition in the registry is volume 8, which holds adhyayas 1 and 2. Every later
   passage carries an `Edition:` line naming volume 9 or 10, and 3.1.3 one naming the 1925 print, so each passage is
   credited to the volume it was copied from.
@@ -208,7 +210,7 @@ No e-text was used for the text, and none was opened by the readers.
 | Status | Count |
 |---|---|
 | print-checked | 272 (both reads match letter for letter, and the witness does not differ in words) |
-| witness-checked | 161 (the witness differs in words, with the base kept and the reading on the Check line; or, in 11 of them, the print has a slip of type or its two reads differed in a letter, settled on the page) |
+| witness-checked | 161 (the witness differs in words, with the base kept and the reading on the Check line; or, in 11 of them, the print has a slip of type or its two reads differed in a letter, settled on the page or, in 3.9.27 and 5.10.1, with the help of the witness) |
 | single-source | 2 (3.1.2 and 3.1.3, for the missing pages) |
 | doubtful | 0 |
 
@@ -1113,10 +1115,10 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
 - **5.8.1:** The four are ritual calls: svaha and vashat go with offerings to the gods, hanta with food given to
   people, svadha with offerings to the ancestors.
 - **5.9.1:** The same words stand in Maitrayani 2.8, and the English is the library's English there.
-- **5.10.1:** One letter is damaged in the print; the enlarged page shows a broken त्य, so the word is अशोकम् "without
-  sorrow", as the sense and the commentary (अशोकम् मानसेन दुःखेन विवर्जितम्) also have it. The commentary explains
-  लम्बर as a kind of musical instrument, and says that the traveler here is one who knows. अहिमम् is "without cold";
-  हिम is also "snow", and the commentary takes it as pain of the body.
+- **5.10.1:** One letter is damaged in the print and has the shape of त्स; गच्छत्य is stored, so the word is अशोकम्
+  "without sorrow", as the sense, the witness and the commentary (अशोकम् मानसेन दुःखेन विवर्जितम्) have it. The
+  commentary explains लम्बर as a kind of musical instrument, and says that the traveler here is one who knows. अहिमम्
+  is "without cold"; हिम is also "snow", and the commentary takes it as pain of the body.
 - **5.11.1:** तप्यते is "suffers", literally "is heated", from the root of तपस् "discipline". The print gives the
   number ११ to this only passage of its brahmana.
 - **5.12.1:** "A wave of" the hand follows the commentary (हस्तेन निवारयन्, "checking him with the hand"). Pratrida
@@ -1244,9 +1246,9 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
 - **6.4.1:** Set out like Chandogya 1.1.2, which begins the same way. The word रसः "essence" stands once in the
   Sanskrit and is understood each time.
 - **6.4.2:** "It" is the seed. अध उपास्त is "attended on below"; the commentary explains it as sexual union, and the
-  pressing stone (ग्रावन्, the stone that presses Soma) as the male organ. आत्मन एष is "from himself, this
-  one"; "he" stands for एष in the line. Its last letter is damaged in the print and was settled on the enlarged page;
-  the witness has आत्मन एव, "from himself indeed", and the line fits both. अभ्यसृजत् is taken with the
+  pressing stone (ग्रावन्, the stone that presses Soma) as the male organ. आत्मन एष is "from himself, this one"; "he"
+  in the line stands for स and एष together. Its last letter is damaged in the print and was settled on the enlarged
+  page; the witness has आत्मन एव, "from himself indeed", and the line fits both. अभ्यसृजत् is taken with the
   commentary (अभिसंसर्गं कृतवान्).
 - **6.4.3:** चर्माधिषवणे is one word, broken at the line in the print. The commentary joins the two मुष्कौ, here the
   lips of the woman's organ, with the boards on which Soma is pressed, and understands the fire as lit in the middle;
@@ -1733,7 +1735,8 @@ for the teaching that will not name what it points to; 4.3.6, the self itself is
   caution lines; its corrections are applied. No Sanskrit, English line or status changed. The introduction is approved
   after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 - **2026-12-27, wording of 6.1.8 to 6.1.12.** "How were you able to live without me?", with the simple past of the
-  Sanskrit, where the line had "have you been"; changed together with Chandogya 5.1.8 to 5.1.11, which tell the same story.
+  Sanskrit, where the line had "have you been"; changed together with Chandogya 5.1.8 to 5.1.11, which tell the same
+  story.
 - **2026-12-24, ingest.** Two readers for each part transcribed the 435 passages from the page images of the 1910
   print, each without seeing the other's work. The script comparison found five places, each looked at again on the
   enlarged page image (see Edition and conventions).
