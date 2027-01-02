@@ -2314,6 +2314,99 @@
    "cover": null
   },
   {
+   "id": "Paramahamsaparivrajaka",
+   "name": "Paramahamsaparivrajaka Upanishad",
+   "short": "Paramahamsaparivrajaka",
+   "nav": null,
+   "in_sentence": "the Paramahamsaparivrajaka Upanishad",
+   "sa": "परमहंसपरिव्राजकोपनिषत्",
+   "attested": "scriptures/upanishads/paramahamsaparivrajaka-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/paramahamsaparivrajaka-upanishad",
+   "url": "scriptures/paramahamsaparivrajaka-upanishad",
+   "pigment": "paramahamsaparivrajaka",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 5 passages of the 1929 Adyar print. The 1925 Nirnaya Sagar print sets no numbers in this text.",
+   "blurb": "Narayana tells Brahma who may become a wandering paramahamsa, by what rite, and what the Om of Brahman is.",
+   "aliases": [
+    "paramahamsaparivrajaka upanishad",
+    "paramahamsa parivrajaka upanishad",
+    "paramahansa parivrajaka upanishad",
+    "paramahamsaparivrajakopanishad",
+    "paramahamsaparivrajaka"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samnyasa-upanishads-1929"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Turiyatita",
+   "name": "Turiyatita Upanishad",
+   "short": "Turiyatita",
+   "nav": null,
+   "in_sentence": "the Turiyatita Upanishad",
+   "sa": "तुरीयातीतावधूतोपनिषत्",
+   "attested": "scriptures/upanishads/turiyatita-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/turiyatita-upanishad",
+   "url": "scriptures/turiyatita-upanishad",
+   "pigment": "turiyatita",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: the 1929 Adyar print sets the whole text as passage 1. The 1925 Nirnaya Sagar print sets no numbers in this text.",
+   "blurb": "Narayana tells Brahma the way of the avadhuta, who has shaken off every rule and sign of a stage of life.",
+   "aliases": [
+    "turiyatita upanishad",
+    "turiyatitavadhuta upanishad",
+    "turiyatita avadhuta upanishad",
+    "turiyatitopanishad",
+    "turiyatita"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samnyasa-upanishads-1929"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Amritanada",
+   "name": "Amritanada Upanishad",
+   "short": "Amritanada",
+   "nav": null,
+   "in_sentence": "the Amritanada Upanishad",
+   "sa": "अमृतनादोपनिषत्",
+   "attested": "scriptures/upanishads/amritanada-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/amritanada-upanishad",
+   "url": "scriptures/amritanada-upanishad",
+   "pigment": "amritanada",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 38 passages of the 1920 Adyar print. The 1925 Nirnaya Sagar print has one more half-verse and numbers its verses 1 to 39, so quote the Sanskrit with the number.",
+   "blurb": "Om as a chariot, and a yoga of six limbs: withdrawal, meditation, breath control, concentration, reasoning and samadhi.",
+   "aliases": [
+    "amritanada upanishad",
+    "amrita nada upanishad",
+    "amritanadopanishad",
+    "amrtanada upanishad",
+    "amritanada"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
    "id": "Kshurika",
    "name": "Kshurika Upanishad",
    "short": "Kshurika",

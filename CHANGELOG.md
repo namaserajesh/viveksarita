@@ -10,6 +10,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Two caution labels that speak to the reader (Rajesh Namase, 2027-01-02): "Not for a time when you think of dying or of
   hurting yourself" and "A breath or body practice: not safe to try from a book". They replace the bare "A hard verse"
   on the cautions that already named such a reader or such a practice, in released and unreleased texts.
+- Turiyatita and Paramahamsaparivrajaka Upanishads, unreleased, 1 and 5 passages (GitHub issue #235, part E3): the
+  Sanskrit of the 1929 Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as
+  the witness, our English, the introductions, indexes and 6 caution lines. A fresh reviewer read all of it. Leaving a
+  family, caste rules and giving up the body are named and answered, and are never offered as advice.
+- Amritanada Upanishad, unreleased, 38 passages (GitHub issue #235, part E2): the Sanskrit of the 1920 Adyar print
+  read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the witness, our English, the
+  introduction, indexes and 36 caution lines. A fresh reviewer read all of it. No passage is safe to try from a book,
+  and the introduction says so.
 - Hamsa and Kshurika Upanishads, unreleased, 21 and 24 passages (GitHub issue #235, part E2): the Sanskrit of the 1920
   Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the witness, our
   English, the introductions, indexes and 43 caution lines. A fresh reviewer read all of it. No passage is safe to try
