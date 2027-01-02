@@ -2314,6 +2314,67 @@
    "cover": null
   },
   {
+   "id": "Brahmavidya",
+   "name": "Brahmavidya Upanishad",
+   "short": "Brahmavidya",
+   "nav": null,
+   "in_sentence": "the Brahmavidya Upanishad",
+   "sa": "ब्रह्मविद्योपनिषत्",
+   "attested": "scriptures/upanishads/brahmavidya-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/brahmavidya-upanishad",
+   "url": "scriptures/brahmavidya-upanishad",
+   "pigment": "brahmavidya",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 110 passages of the 1920 Adyar print. It sets no number at 104, which is numbered by its place. The 1925 Nirnaya Sagar print numbers the same verses 1 to 110.",
+   "blurb": "Om and its parts, the swan that is the breath and the self, the teacher, and a long hymn of the self that says \"I am\".",
+   "aliases": [
+    "brahmavidya upanishad",
+    "brahma vidya upanishad",
+    "brahmavidyopanishad",
+    "brahmavidya"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Dhyanabindu",
+   "name": "Dhyanabindu Upanishad",
+   "short": "Dhyanabindu",
+   "nav": null,
+   "in_sentence": "the Dhyanabindu Upanishad",
+   "sa": "ध्यानबिन्दूपनिषत्",
+   "attested": "scriptures/upanishads/dhyanabindu-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/dhyanabindu-upanishad",
+   "url": "scriptures/dhyanabindu-upanishad",
+   "pigment": "dhyanabindu",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is verse 2 of the 1920 Adyar print. Its prose after verse 93 is numbered there 93-1 to 93-15 and cited 93.1 to 93.15; the verses go on to 106, 121 passages in all. The 1925 Nirnaya Sagar print sets that prose without numbers and ends at 105, so quote the Sanskrit with the number.",
+   "blurb": "Om and the lotus of the heart, a yoga of breath and posture, and a sound heard within. Read its introduction first.",
+   "aliases": [
+    "dhyanabindu upanishad",
+    "dhyana bindu upanishad",
+    "dhyanabindopanishad",
+    "dhyanabindupanishad",
+    "dhyanabindu"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
    "id": "Pashupatabrahma",
    "name": "Pashupatabrahma Upanishad",
    "short": "Pashupatabrahma",

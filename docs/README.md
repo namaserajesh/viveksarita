@@ -10,8 +10,8 @@ Every edge says how we know it:
 
 | Basis | Meaning | Edges |
 |---|---|---|
-| `text` | the files' own structure | 9,273 |
-| `derived` | a fixed rule anyone can rerun | 1,518 |
+| `text` | the files' own structure | 9,504 |
+| `derived` | a fixed rule anyone can rerun | 1,530 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,233 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,429 |
 
@@ -23,13 +23,13 @@ Every edge says how we know it:
 | feeling | 33 |
 | saying | 268 |
 | situation | 253 |
-| text | 93 |
+| text | 95 |
 | theme | 41 |
-| verse | 9,273 |
+| verse | 9,504 |
 
-**Repeated lines (derived):** 528 verse pairs share an identical half-line and 990 share a
+**Repeated lines (derived):** 533 verse pairs share an identical half-line and 997 share a
 near-identical one (4-gram overlap of at least 0.6). Negative controls: 1 of
-200,000 fixed pseudo-random line pairs and 256 of 954 near pairs re-scored against the
+200,000 fixed pseudo-random line pairs and 256 of 961 near pairs re-scored against the
 next verse reached the threshold.
 
 Green nodes are lines fit for a group that shares the tradition (Index A, not flagged, witness-checked or better);
@@ -756,7 +756,7 @@ flowchart TD
 
 ## The same line in two texts
 
-380 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
+390 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
 
 | Verse | Also in | Match |
 |---|---|---|
@@ -799,6 +799,9 @@ flowchart TD
 | [Atmabodha 1.1](../scriptures/upanishads/atmabodha-upanishad/atmabodha.md#L5) | [Narayana 4](../scriptures/upanishads/narayana-upanishad/narayana.md#L53) | near, 0.827 |
 | [Atmabodha 1.5](../scriptures/upanishads/atmabodha-upanishad/atmabodha.md#L50) | [Brihadaranyaka 4.4.19](../scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-4.md#L1123) | near, 0.694 |
 | [Bhasmajabala 2.10](../scriptures/upanishads/bhasmajabala-upanishad/bhasmajabala.md#L294) | [Taittiriya 2.8](../scriptures/upanishads/taittiriya-upanishad/taittiriya-2.md#L152) | near, 0.969 |
+| [Brahmavidya 107](../scriptures/upanishads/brahmavidya-upanishad/brahmavidya.md#L1260) | [Gita 13.14](../scriptures/gita/bhagavad-gita/chapter-13.md#L119) | near, 0.686 |
+| [Brahmavidya 107](../scriptures/upanishads/brahmavidya-upanishad/brahmavidya.md#L1260) | [Shvetashvatara 3.17](../scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-3.md#L175) | near, 0.686 |
+| [Brahmavidya 35](../scriptures/upanishads/brahmavidya-upanishad/brahmavidya.md#L405) | [Dhyanabindu 7](../scriptures/upanishads/dhyanabindu-upanishad/dhyanabindu.md#L75) | near, 0.683 |
 | [Brihadaranyaka 1.3.28](../scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-1.md#L552) | [Brihadaranyaka Upanishad 1.3.28](../scriptures/vedic/upanishads.md#L171) | near, 0.667 |
 | [Brihadaranyaka 2.1.2](../scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-2.md#L18) | [Kaushitaki 4.2](../scriptures/upanishads/kaushitaki-upanishad/kaushitaki-4.md#L17) | near, 0.633 |
 | [Brihadaranyaka 2.4.10](../scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-2.md#L602) | [Subala 2.2](../scriptures/upanishads/subala-upanishad/subala.md#L84) | near, 0.674 |
@@ -862,6 +865,9 @@ flowchart TD
 | [Chandogya 7.1.4](../scriptures/upanishads/chandogya-upanishad/chandogya-7.md#L50) | [Mundaka 1.1.5](../scriptures/upanishads/mundaka-upanishad/mundaka-1-khanda-1.md#L47) | near, 0.633 |
 | [Chandogya 8.10.1](../scriptures/upanishads/chandogya-upanishad/chandogya-8.md#L725) | [Maitrayani 2.2](../scriptures/upanishads/maitrayani-upanishad/maitrayani.md#L115) | near, 0.879 |
 | [Chandogya 8.6.6](../scriptures/upanishads/chandogya-upanishad/chandogya-8.md#L502) | [Katha 2.3.16](../scriptures/upanishads/katha-upanishad/adhyaya-2-valli-3.md#L179) | near, 0.793 |
+| [Dhyanabindu 14](../scriptures/upanishads/dhyanabindu-upanishad/dhyanabindu.md#L155) | [Rudrahridaya 38](../scriptures/upanishads/rudrahridaya-upanishad/rudrahridaya.md#L387) | near, 0.612 |
+| [Dhyanabindu 22](../scriptures/upanishads/dhyanabindu-upanishad/dhyanabindu.md#L251) | [Shvetashvatara 1.14](../scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-1.md#L139) | near, 0.846 |
+| [Dhyanabindu 6](../scriptures/upanishads/dhyanabindu-upanishad/dhyanabindu.md#L63) | [Gita 5.20](../scriptures/gita/bhagavad-gita/chapter-05.md#L159) | near, 0.775 |
 | [Garuda 4](../scriptures/upanishads/garuda-upanishad/garuda.md#L44) | [Shukarahasya 20](../scriptures/upanishads/shukarahasya-upanishad/shukarahasya.md#L211) | near, 0.676 |
 | [Garuda 4](../scriptures/upanishads/garuda-upanishad/garuda.md#L44) | [Shukarahasya 23](../scriptures/upanishads/shukarahasya-upanishad/shukarahasya.md#L256) | near, 0.885 |
 | [Gita 12.17](../scriptures/gita/bhagavad-gita/chapter-12.md#L135) | [Yoga Vasistha 5.18.7](../scriptures/vedanta/yoga-vasistha/upasama-5.md#L155) | near, 0.6 |
@@ -1040,6 +1046,10 @@ flowchart TD
 | [Chanakya 3.10](../scriptures/niti/chanakya-niti/chapter-03.md#L92) | [Krishna Niti 5.126.48](../scriptures/niti/krishna-niti/udyoga-5-126-reply-and-counsel-to-elders.md#L393) | identical |
 | [Chanakya 3.10](../scriptures/niti/chanakya-niti/chapter-03.md#L92) | [Vidura 5.37.16](../scriptures/niti/vidura-niti/chapter-37.md#L165) | identical |
 | [Chanakya 6.7](../scriptures/niti/chanakya-niti/chapter-06.md#L67) | [Garuda Niti-sara 108.7](../scriptures/niti/garuda-niti-sara/chapter-108.md#L75) | identical |
+| [Dhyanabindu 15](../scriptures/upanishads/dhyanabindu-upanishad/dhyanabindu.md#L167) | [Rudrahridaya 38](../scriptures/upanishads/rudrahridaya-upanishad/rudrahridaya.md#L387) | identical |
+| [Dhyanabindu 2](../scriptures/upanishads/dhyanabindu-upanishad/dhyanabindu.md#L17) | [Nadabindu 49](../scriptures/upanishads/nadabindu-upanishad/nadabindu.md#L571) | identical |
+| [Dhyanabindu 22](../scriptures/upanishads/dhyanabindu-upanishad/dhyanabindu.md#L251) | [Kaivalya 11](../scriptures/upanishads/kaivalya-upanishad/kaivalya.md#L116) | identical |
+| [Dhyanabindu 93.14](../scriptures/upanishads/dhyanabindu-upanishad/dhyanabindu.md#L1271) | [Gita 6.25](../scriptures/gita/bhagavad-gita/chapter-06.md#L198) | identical |
 | [Garuda 4](../scriptures/upanishads/garuda-upanishad/garuda.md#L44) | [Shukarahasya 27](../scriptures/upanishads/shukarahasya-upanishad/shukarahasya.md#L308) | identical |
 | [Gita 13.13](../scriptures/gita/bhagavad-gita/chapter-13.md#L111) | [Shvetashvatara 3.16](../scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-3.md#L165) | identical |
 | [Gita 13.14](../scriptures/gita/bhagavad-gita/chapter-13.md#L119) | [Shvetashvatara 3.17](../scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-3.md#L175) | identical |
