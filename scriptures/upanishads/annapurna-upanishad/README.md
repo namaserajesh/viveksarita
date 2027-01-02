@@ -67,6 +67,14 @@ through to 3.23, 4.20 through to 4.22, 4.26 into 4.27, 4.60 into 4.61, 4.74 into
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-24), by two readers working
   separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
   reads match on every letter of all 338 passages.
+- **A third reading, letters only** (2027-01-02). Two fresh readers, one for chapters 1 to 4 and one for chapter 5,
+  copied all 338 passages again from the enlarged page images, told to write the misprints too, and a script compared
+  every letter with the stored text. Every passage was read. Where the reading differed from the stored text, another
+  fresh reader looked at the page again without being told which reading is stored. One letter changed: 2.11 has
+  चिद्धनः in the print, which the first two readers had written as चिद्घनः, the word that is meant and that the 1925
+  print has; it is now stored as printed. Seen again and left as it was: a speck beside the र् of स्थैर्यमासाद्य in
+  3.18, and the print's second form of त्र, which looks like त्न in the scan, in मन्त्रेण 5.14 and जगत्त्रयम् 5.33.
+  The द्व्य of चिद्व्योमेव in 5.36 is a single sign that looks like द्द्य, this type's own form.
 - **No mark is supplied and no letter corrected from the witness.** The stored text is the base print's throughout.
 - **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
   Check line names every reading that differs in words.
@@ -106,8 +114,8 @@ No e-text was used for the text, and none was opened by the readers.
 
 | Status | Count |
 |---|---|
-| print-checked | 274 (both reads match letter for letter, and the witness does not differ in words) |
-| witness-checked | 64 (the two reads match, and the witness differs in words, with the base kept; the reading is on the Check line) |
+| print-checked | 273 (both reads match letter for letter, and the witness does not differ in words) |
+| witness-checked | 65 (the two reads match, and the witness differs in words, with the base kept; the reading is on the Check line) |
 | single-source | 0 |
 | doubtful | 0 |
 
@@ -119,7 +127,7 @@ again on the page image (five places in this text; see the Corrections log). The
 are those of its own passage that holds the words, so two neighboring passages here can name the same page turn.
 
 **Passages where the witness differs in words, the base kept:** 1.3, 1.4, 1.8, 1.29, 1.30, 1.38, 1.56, 2.1, 2.5, 2.7,
-2.21, 2.24, 2.25, 2.27, 2.30, 2.35, 2.36, 2.37, 2.44, 3.1, 3.8, 3.11, 3.15, 3.16, 3.19, 3.23, 3.24, 4.1, 4.2, 4.5,
+2.11, 2.21, 2.24, 2.25, 2.27, 2.30, 2.35, 2.36, 2.37, 2.44, 3.1, 3.8, 3.11, 3.15, 3.16, 3.19, 3.23, 3.24, 4.1, 4.2, 4.5,
 4.7, 4.8, 4.11, 4.22, 4.30, 4.32, 4.39, 4.41, 4.67, 4.80, 4.86, 4.87, 4.89, 4.91, 5.2, 5.13, 5.15, 5.17, 5.24, 5.27,
 5.28, 5.40, 5.46, 5.48, 5.58, 5.65, 5.74, 5.82, 5.94, 5.97, 5.99, 5.109, 5.113, 5.119. Each reading is on that
 passage's Check line.
@@ -329,7 +337,8 @@ Notes on single lines:
 - **2.10:** व्यवहार is "everyday dealings". स्वात्मरतिक्रिय is "whose action is delight in its own self". The verb
   करोतु has no subject of its own: "it" is taken as the mind of 2.9, and it could also be the living being of the
   second half.
-- **2.11:** चिद्घन is "solid consciousness", as in Adhyatma 2.61. "That part" is the hold on an object of
+- **2.11:** The print has चिद्धनः, stored as printed; the sense is चिद्घनः, "solid consciousness", as in Adhyatma 2.61.
+  Maha 4.25 has the same slip. "That part" is the hold on an object of
   consciousness allowed in 2.9.
 - **2.12:** चित्त and चेतस् are both "thought". The condition of having an object is चैत्यदशा. एव is "even": deep
   sleep in the very midst of waking.
@@ -1160,6 +1169,10 @@ at peace, for wanting itself; 4.11, knots cut and standing in the body, for free
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 338 passages were copied again from the page images by two fresh
+  readers and compared by script (see Edition and conventions). One letter changed: 2.11, चिद्धनः for चिद्घनः, as the
+  print has it (printed p. 40). Its English line stays, since चिद्घनः is meant, and its status goes from print-checked
+  to witness-checked.
 - **2026-12-31, later review of stage 4.** Caution lines added for 4.7 (a wish and its attainment) and 5.34, and
   completed for 3.8, 4.5, 4.6, 4.35, 5.13, 5.20, 5.57, 5.91, 5.93 and 5.94, in the verse files, the do-not-use
   list and `docs/caution-labels.tsv`. 4.7 taken out of Index B, which now has 4 passages. 1.29 and 2.27 now quote
@@ -1178,16 +1191,17 @@ at peace, for wanting itself; 4.11, knots cut and standing in the body, for free
   caution line. 159 passages carry a caution line. No Sanskrit, English line or status was changed; the
   Sanskrit lines in Index A and B are copied from the verse files.
 
-- **2026-12-29, stage 4.** Added: How to use a line, Index A (6 passages), Index B (5), the do-not-use list,
-  MAP candidates in this README with no MAP row added, and a caution line in the block of 149 passages, with
-  their rows in `docs/caution-labels.tsv`. No caution lead was dropped; the leads for 1.15, 1.27, 3.19, 4.69, 5.41, 5.50, 5.51 and 5.119
-  were reworded to their verses (see the do-not-use list). The draft introduction was
-  reviewed sentence by sentence against the passages it names and rewritten where a sentence was unsupported,
-  overstated or unclear; it still waits for approval. No Sanskrit, English line or status was changed.
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (6 passages), Index B (5), the do-not-use list, MAP
+  candidates in this README with no MAP row added, and a caution line in the block of 149 passages, with their rows in
+  `docs/caution-labels.tsv`. No caution lead was dropped; the leads for 1.15, 1.27, 3.19, 4.69, 5.41, 5.50, 5.51 and
+  5.119 were reworded to their verses (see the do-not-use list). The draft introduction was reviewed sentence by
+  sentence against the passages it names and rewritten where a sentence was unsupported, overstated or unclear; it
+  still waits for approval. No Sanskrit, English line or status was changed.
 - **2026-12-24, ingest.** Two readers transcribed the 338 passages from the page images of the 1921 Adyar print, each
   without seeing the other's work. The script comparison found no difference in any passage.
 - **2026-12-24, witness.** The 1925 Nirnaya Sagar print was read twice independently from its page images and compared
-  by script: 64 passages differ in words (listed under Verification) and the rest only in spelling, sandhi, word
+  by script: 64 passages differ in words (listed under Verification, where 2.11 was added when the letters were read
+  a third time) and the rest only in spelling, sandhi, word
   division and dandas. The two transcriptions of the witness differed at five places, each looked at again on the
   enlarged page image: 1.38 लोष्ठवत्, 4.40 बीजमस्य, 4.41 बीजे, 5.17 the ऋ after the reph, and 5.50, where a pen stroke
   covers one letter of पदमा?ताः and a later hand has written ग in the margin; that place is not counted as a

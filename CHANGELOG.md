@@ -198,6 +198,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   all 215 verses stay witness-checked.
 
 ### Changed
+- The Sanskrit of eight unreleased Upanishads was copied a third time from the page images by fresh readers and
+  compared by script: Kaushitaki, Maitrayani, Subala, Paingala, Shukarahasya, Muktika, Annapurna and Maha, 1,310
+  passages. Two letters changed: Annapurna 2.11 चिद्धनः, as printed (p. 40), and Maha 5.147 तद्घनतां (p. 318). One
+  slip of type that had been corrected without a word is now named on its Check line: Muktika 2.2.14, क्कचित् for
+  क्वचित् (p. 361). Two statuses went down from print-checked to witness-checked, Annapurna 2.11 and Muktika 2.2.14;
+  no English line changed.
 - The checks job may run 10 minutes instead of 5: it reached 4 minutes 20 seconds, and the `live` branch now accepts only a
   commit this job has passed.
 - 23 unreleased Upanishads (13 Shaiva, 10 Vaishnava) had a second reading of their introductions, indexes and caution
