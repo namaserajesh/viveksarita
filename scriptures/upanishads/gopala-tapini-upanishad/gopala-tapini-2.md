@@ -689,6 +689,8 @@ EN (ours): Whoever always meditates on (this form), dear to me, goes to liberati
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 74, page image read twice independently on 2026-12-27 (leaf n99; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 520, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** promises release from birth and death to one who meditates on Krishna: said to someone dying, gravely ill or bereaved it reads as a guarantee about what follows death. Readable, never guidance.
+
 ## 2.61
 
 एतत्सर्वं भविष्यद्वै मया प्रोक्तं विधे तव ।  

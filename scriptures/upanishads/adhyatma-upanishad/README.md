@@ -414,6 +414,10 @@ up, for the knower's questions.
   1.1, 2.4, 2.5, 2.6, 2.39, 2.49, 2.50, 2.53; label changed: 2.59; added: 2.10, 2.21, 2.22, so 33 passages carry
   one. Index rows changed: 2.11, 2.15, 2.19, 2.28, 2.67; dropped: 2.10. No Sanskrit, English line or status was
   changed.
+- **2027-01-02, letters read again.** Two new readers, neither seeing the other's copy, the stored text or an e-text,
+  copied all 72 passages from the enlarged page images of the base print. Compared by script, the two agree with each
+  other and with the stored text in every letter; the only difference is the letter स that the print sets in square
+  brackets in 2.58, which is named on its Check line and not stored. Nothing changed.
 
 ## Not yet done
 

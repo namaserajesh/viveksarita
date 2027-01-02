@@ -360,6 +360,10 @@ words suited to place and time; 2.13, casting off pride and envy like a snake it
   and the introduction names the Lord (2.21 to 2.25) and Vasudeva (2.46). Caution lines changed: 1.1, 2.3, 2.6,
   2.21, 2.39, 2.46; added: 2.48, so 18 passages carry one. Index lines changed: 2.2, 2.12, 2.13. No Sanskrit,
   English line or status was changed.
+- **2027-01-02, letters read again.** Two new readers, neither seeing the other's copy, the stored text or an e-text,
+  copied all 49 passages from the enlarged page images of the base print. Compared by script, the two agree with each
+  other and with the stored text in every letter; the only difference is the closing word इत्युपनिषत् after 2.48,
+  which is named above and not stored. Nothing changed.
 
 ## Not yet done
 

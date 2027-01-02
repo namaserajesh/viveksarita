@@ -14,8 +14,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-27. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text अथर्वशिखोपनिषत्, so that is the registry's Devanagari title. The 1925 Nirnaya
 Sagar print adds ॥ २४ ॥, its number in that book, and closes the text इत्यथर्वशिखोपनिषत्समाप्ता. The base print closes
@@ -26,27 +26,31 @@ in 3.5. The Atharvashiras, which stands next to it in both books, is another Upa
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Atharvashikha Upanishad is a short prose text on the syllable Om and on how to meditate with it (1.1 to 3.5).
-> Paippalada, Angiras and Sanatkumara ask Atharvan which meditation is to be used at the beginning, what that
-> meditation is, who the one is who meditates, and who is to be meditated on (1.1). Om, he answers, is the meditation,
-> and this syllable is the highest Brahman, the highest reality (1.2). It has three measures, the sounds a, u and m,
-> and a half measure at its end; each is matched with a world, a Veda (one of the four oldest sacred collections),
-> gods and a fire (1.3 to 1.6), and with colors and a deity (1.7). The text then explains the names of the syllable by
-> words of like sound (1.10 to 2.5). It carries one across all sufferings and fears, he says, so it is the syllable
-> that carries across (2.1); the gods enter into it, so it is Vishnu (2.2); and it makes all things grow great, so it
-> is Brahman (2.3). That is not true as a promise: a syllable does not end suffering, and someone in pain or fear
-> needs help from people as well.
+> Three sages, Paippalada, Angiras and Sanatkumara, ask the sage Atharvan which meditation is to be used at the
+> beginning, what that meditation is, who the one is who meditates, and who is to be meditated on (1.1). Om, he answers,
+> is the meditation, and this syllable is the highest Brahman, the highest reality (1.2). It has three measures, the
+> sounds a, u and m, and a half measure at its end; each is matched with a world, a Veda (one of the four oldest sacred
+> collections), gods and a fire (1.3 to 1.6), and with colors and a deity (1.7). The text then explains the names of the
+> syllable by words of like sound (1.10 to 2.5). It carries one across all sufferings and fears, he says, so it is the
+> syllable that carries across (2.1); the gods enter into it, so it is Vishnu (2.2); and it makes all things grow great,
+> so it is Brahman (2.3). That it carries one across all sufferings and fears is not true as a promise: a syllable does
+> not end suffering, and someone in pain or fear needs help from people as well.
 >
-> The last part ties the measures to states of the mind: waking, dream, deep sleep and a fourth (3.1). It says that
-> one who knows becomes Brahman oneself (3.2), and answers the last questions: the meditation is Vishnu, the one who
-> meditates is Rudra, and the one to be meditated on is Ishana, the Lord (3.3). It says that Shiva alone is to be
-> meditated on, all else being given up, and that one who holds him still for one moment or longer gains the whole
-> fruit of a hundred and seventy-four rites (3.4). That is praise, and it is not true as a measure of what meditation
-> gives. The close says twice that a "twice-born" person who studies the text is fully freed from dwelling in the
-> womb, which means from being born again (3.5). The word means a man of the three upper castes, so the promise leaves
-> out everyone else; we do not share that limit, and we do not promise the result.
+> The last part ties the measures to states of the mind: waking, dream, deep sleep and a fourth (3.1). It says that one
+> who knows becomes Brahman oneself (3.2); that is the text's belief, we do not promise it, and it gives no person a
+> god's power or rank. Then the text answers the last questions: the meditation is Vishnu, the one who meditates is Rudra, and
+> the one to be meditated on is Ishana, the Lord (3.3); Rudra and Ishana are names of Shiva. The passage speaks of
+> setting the breath and the senses firmly in the mind, and that is no method to try from this page. The text says that
+> Shiva alone is to be meditated on, all else being given up, and that one who holds him still for one moment or longer
+> gains the whole fruit of a hundred and seventy-four rites (3.4). That is praise, and it is not true as a measure of
+> what meditation gives. That Shiva alone is to be meditated on is this text's view, and we rank no one's worship by it;
+> "all else being given up" is no advice to leave family, work or treatment. The close says twice that a "twice-born"
+> person who studies the text is fully freed from dwelling in the womb, which means from being born again (3.5). The
+> word means a man of the three upper castes, so the promise leaves out everyone else; we do not share that limit, and
+> we do not promise the result.
 
 ## Numbering
 
@@ -265,19 +269,20 @@ not listed as a reason here. The table is made from the caution lines in the ver
 
 | Passages | Why |
 |---|---|
+| 1.10 | Says that the syllable "dissolves all the breaths": to someone suicidal, or with a heart, lung or panic condition, it can sound like a call to stop or hold the breath. It only explains a name of the syllable by its sound. Never guidance |
 | 2.1 | Says that the syllable Om carries one across "out of all sufferings and fears": to someone in pain, in danger, grieving or in crisis it raises a false hope, as if saying a syllable were all that is needed. That is not promised by us: suffering and danger need help from people. Never guidance |
-| 3.2 | Says that one who knows the measures of Om "becomes Brahman oneself": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It is said of the one self, not of any one person. Never guidance |
+| 3.2 | Says that one who knows the measures of Om "becomes Brahman oneself": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. That is the text's own belief about one who knows, and it gives no person a god's power or rank. Never guidance |
 | 3.3 | Speaks of having "firmly set the breath in the mind" and says that "the one who meditates is Rudra": breath practice is no method to try from this page, least of all with a heart, lung or panic condition, and to someone who believes they are God the words can feed the delusion. Never guidance |
 | 3.4 | Says that "Shiva alone, is to be meditated on", "all else being given up": to someone who prays to another god it puts their worship down, and to someone thinking of leaving family, work or treatment it can sound like advice. It also promises the fruit of "a hundred and seventy-four rites" for one moment of meditation, which is praise and is not true as a measure. Never guidance |
 | 3.5 | Promises that a "twice-born one" who studies this is "fully freed from dwelling in the womb": it names only the three upper classes, which shuts out everyone else by birth. To someone pregnant, or who has lost a pregnancy, it makes the womb a thing to escape, and to someone dying or bereaved it reads as a promise about what follows death that nobody can make. Never guidance |
 
-The rest of the text (1.1 to 1.10, 2.2 to 2.5, 3.1) carries no caution. Of it, 1.2, 2.2, 3.1 are in Index A and 1.1,
-2.4 in Index B. 1.3 to 1.8 match the measures of Om with worlds, gods and colors and describe its form, 1.9, 1.10, 2.3
-and 2.5 explain how it is used and named; they are in no index.
+The rest of the text (1.1 to 1.9, 2.2 to 2.5, 3.1) carries no caution. Of it, 1.2, 2.2, 3.1 are in Index A and 1.1, 2.4
+in Index B. 1.3 to 1.8 match the measures of Om with worlds, gods and colors and describe its form, 1.9, 2.3 and 2.5
+explain how it is used and named; they are in no index.
 
-**Leads tested.** Both caution leads held (3.4 and 3.5). Three cautions were added on reading every passage: 2.1 (an
-end of all sufferings and fears), 3.2 (becoming Brahman) and 3.3 (the breath). 1.10 was looked at for "it dissolves
-all the breaths" and is covered by rule 4.
+**Leads tested.** Both caution leads held (3.4 and 3.5). Three cautions were added on reading every passage: 2.1 (an end
+of all sufferings and fears), 3.2 (becoming Brahman) and 3.3 (the breath). A fourth, 1.10 ("it dissolves all the
+breaths"), was added on the second reading of 2027-01-02; rule 4 covers it too.
 
 **MAP candidates.** No row is added to `MAP.md` yet. For a later change:
 
@@ -310,12 +315,15 @@ all the breaths" and is covered by rule 4.
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
   opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
   ours.
+- **2027-01-02, second reading of stage 4.** A reader who had not worked on stage 4 read every passage against the
+  introduction, the indexes, the MAP candidates and the cautions. A caution was added to 1.10 (six passages now carry
+  one) and the caution on 3.2 reworded; the introduction now says what we do not promise in 2.1 and 3.2, names the
+  setting of the breath in 3.3, and answers "all else being given up" in 3.4. No Sanskrit, English line or status was
+  changed. The introduction is approved after this cross review (Rajesh Namase, 2026-12-29: introductions are reviewed
+  by a second reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
-  second reader has yet checked the indexes.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

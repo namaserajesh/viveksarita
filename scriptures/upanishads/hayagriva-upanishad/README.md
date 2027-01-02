@@ -8,8 +8,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-29. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-29. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text हयग्रीवोपनिषत्, and that is the registry's Devanagari title, which the English
 title follows: Hayagriva, "the horse-necked", is Vishnu with the head of a horse. The 1925 Nirnaya Sagar print adds ॥
@@ -19,31 +19,34 @@ that names the text; its commentary counts it as the 100th of the 108.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > This short Upanishad gives the mantras, the sacred formulas for reciting, of Hayagriva, Vishnu with the head of a
-> horse (2 to 11). Narada asks Brahma for the knowledge of Brahman, the highest reality, by which one soon puts away
-> all evil and comes to have lordship (1). Brahma answers that whoever knows the mantras of Hayagriva knows the
-> revealed and the remembered texts, the histories and the Puranas, and comes to have all lordship (2). That is not
-> true: no mantra gives knowledge of books that one has not studied, and none gives lordship. Three verses do homage
-> to Hayagriva as the king of knowledge and as Vishnu, whose work was bringing back the Vedas and who has the great
-> head of a horse, and ask him to make the speaker know everything (3 to 5). The seers, the meters and the deity of
-> these verses are named, and a picture for meditation is given: Hayagriva like the full moon, four-armed, with conch,
-> discus and book (6). Two longer mantras are counted out syllable by syllable; both ask for intelligence and wisdom
-> (7, 8). One syllable, hlaum, is called the king of mantras: the text promises those who murmur it wealth and "the
-> gift of Sarasvati", the goddess of learning, and those who know its nature liberation; it says that such a person
-> becomes the overlord of kings, and that the sun goes about its work at that person's command (9). That is not true:
-> murmuring a syllable gives no one wealth, learning or power over others. Two short mantras follow: one asks to be
-> made deathless, and the text promises those who murmur it accomplishment in speech and in prosperity (10). That
-> promise is not true either. The other says: "With the whole empire bring about accomplishment" (11). The text says
-> that whoever knows these mantras becomes pure, is purified of going to one who must not be gone to and of talking
-> with the fallen, is freed from the killing of a Brahmin and other sins, and at the end of the body enters the
-> highest self (12). That is not true of purity or of sin: knowing a mantra undoes no killing and no other wrong deed.
-> The text says that the mantras set forth the meaning of the great sayings, such as "This self is Brahman" (13). Four
-> verses follow, the first of which praises Speech, the queen of the gods (15 to 18). The text says that whoever
-> recites it on the eleventh day becomes a great person by the power of Hayagriva and is liberated while living (19),
-> and a closing prayer asks that what the ears have heard may not fall away (20). We do not promise liberation, here
-> or at the end of the body.
+> horse (3 to 11). The sage Narada asks Brahma, the creator god, for the knowledge of Brahman, the highest reality, by
+> which one soon puts away all evil and comes to have lordship (1). Brahma answers that whoever knows the mantras of
+> Hayagriva knows the revealed and the remembered texts, the histories and the Puranas, the old books of stories about
+> the gods, and comes to have all lordship (2). That is not true: no mantra gives knowledge of books that one has not
+> studied, and none gives lordship. Three verses do homage to Hayagriva as the king of knowledge and as Vishnu, whose
+> work was bringing back the Vedas, the oldest sacred texts, and who has the great head of a horse, and ask him to
+> make the speaker know everything (3 to 5). The seers, the meters and the deity of these verses are named, and a
+> picture for meditation is given: Hayagriva like the full moon, four-armed, with conch, discus and book (6). Two
+> longer mantras are counted out syllable by syllable; both ask for intelligence and wisdom (7, 8). One syllable,
+> hlaum, is called the king of mantras: the text promises those who murmur it wealth and "the gift of Sarasvati", the
+> goddess of learning, and those who know its nature liberation; it says that such a person becomes the overlord of
+> kings, and that the sun goes about its work at that person's command (9). That is not true: murmuring a syllable
+> gives no one wealth, learning or power over others. Two short mantras follow: one asks to be made deathless, and the
+> text promises those who murmur it accomplishment in speech and in prosperity (10). That promise is not true either.
+> The other says: "With the whole empire bring about accomplishment" (11). The text says that whoever knows these
+> mantras becomes pure, is purified of going to one who must not be gone to, which means a forbidden sexual act, and
+> of talking with the fallen, people cast out for their sins, is freed from the killing of a Brahmin, a man of the
+> priestly class, and other sins, and at the end of the body enters the highest self (12). That is not true of purity
+> or of sin: knowing a mantra undoes no sexual wrong, no killing and no other wrong deed. Talking with anyone is no
+> stain, and no life counts for more than another because of caste. The text says that the mantras set forth the
+> meaning of the great sayings, such as "This self is Brahman" (13). Four verses follow, the first of which praises
+> Speech, the queen of the gods (15 to 18). The text says that whoever recites this knowledge of Brahman on the
+> eleventh day of the lunar half month becomes a great person by the power of Hayagriva and is liberated while living
+> (19), and a closing prayer asks that what the ears have heard may not fall away (20). No recitation makes anyone
+> great, and we do not promise liberation, here or at the end of the body.
 
 ## Numbering
 
@@ -260,23 +263,24 @@ not listed as a reason here.
 | Passages | Why |
 |---|---|
 | 2 | "All lordship", promised to one who knows the mantras: read as a guarantee it misleads. Never guidance |
+| 6 | "I am that", named as the power of the mantras: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Never guidance |
 | 9 | Wealth, learning and power over kings and the sun, promised for one syllable: a false hope for someone in debt, out of work or failing at studies, and it can feed the delusion of someone in mania. Never guidance |
 | 10 | Speech, prosperity and a prayer for deathlessness: a false hope for someone who cannot speak, or who faces death or poverty. Never guidance |
 | 12 | A forbidden sexual act and killing said to be wiped away by knowing mantras: it wounds anyone who suffered such a wrong. "Talking with the fallen" shuts people out, and singling out the killing of a Brahmin ranks lives by caste. Never guidance |
 | 13 | "I am Brahman", "You are that", said of the inward self: to someone in mania or psychosis, or who believes they are God, they can feed the delusion. Never guidance |
 | 17 | A prayer for beautiful speech: aimed at someone who stammers or cannot speak it can sound like a taunt. In Index B, as private counsel only |
+| 19 | Greatness and liberation while living, promised for reciting on one day: read as a guarantee it misleads. Never guidance |
 | 20 | A prayer that nothing heard may fall away: aimed at someone losing their memory or hearing it wounds. In Index B, as private counsel only |
 
-The rest of the text (1, 3 to 8, 11, 14 to 16, 18, 19) carries no caution. 1 is Narada's request, 6 to 8 and 11 give
-the setting and the syllables of the mantras, 14 divides them into vowels and consonants, 15, 16 and 18 are riddling
-verses on Speech, and 19 names the fruit of reciting; they are in no index.
+The rest of the text (1, 3 to 5, 7, 8, 11, 14 to 16, 18) carries no caution. Of it, 3, 4 and 5 are in the indexes
+above. 1 is Narada's request, 7, 8 and 11 give the syllables of the mantras, 14 divides them into vowels and
+consonants, and 15, 16 and 18 are riddling verses on Speech; they are in no index.
 
 **Leads tested.** One caution lead was dropped: 1, where Narada only asks for a knowledge "by which one soon puts away
 all evil", in the words of Kaivalya 1, which carries no caution. A caution was added for 2.
 
 **MAP candidates.** No row is added to `MAP.md` yet. For a later change:
 
-- Forgetting what one has learned: Hayagriva 20 (Index B).
 - Opening a time of study, for a group that shares the tradition: Hayagriva 3 (Index A); no row in the map fits yet.
 
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
@@ -305,12 +309,15 @@ all evil", in the words of Kaivalya 1, which carries no caution. A caution was a
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: the
   draft did not say who Hayagriva is; it said that knowing the mantras "brings purity", where 12 names grave sins; it
   now says what 7 to 9 ask for and promise, and which great saying is meant.
+- **2027-01-02, second reading of stage 4.** A second reader read all 20 passages against the introduction, the
+  indexes, the MAP candidates and the caution lines. The introduction now says plainly what 12 claims to purify and
+  that this is not true, answers the promise of greatness in 19 and explains its names. Cautions added: 6 and 19 (9
+  passages now carry one). 20 is no longer a MAP candidate, since it carries a caution. No Sanskrit, English line or
+  status was changed.
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
-- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
+- **MAP rows:** none yet; the candidate is listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

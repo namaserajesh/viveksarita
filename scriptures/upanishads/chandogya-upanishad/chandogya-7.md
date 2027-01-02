@@ -423,7 +423,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 439, page image read twice
 द्भ्यो वाव भूयोऽस्तीति तन्मे भगवान्ब्र-  
 वीत्विति ॥ २ ॥  
 
-EN (ours): Whoever meditates on water as Brahman attains all desires and becomes content; as far as water reaches, that person moves as they wish, whoever meditates on water as Brahman. (Narada asked:) Sir, is there anything greater than water? (Sanatkumara said:) There is indeed something greater than water. (Narada said:) Sir, tell me that.
+EN (ours): Whoever meditates on water as Brahman attains all desires and becomes satisfied; as far as water reaches, that person moves as they wish, whoever meditates on water as Brahman. (Narada asked:) Sir, is there anything greater than water? (Sanatkumara said:) There is indeed something greater than water. (Narada said:) Sir, tell me that.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  

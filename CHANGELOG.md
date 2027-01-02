@@ -5,6 +5,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- English for the 29 verses of the unreleased Garuda Niti-sara, chapter 108, with 20 caution lines and a draft
+  introduction, each read by a fresh reviewer (GitHub issue #234). Its indexes are not written yet.
 - Indexes and 207 caution lines for the unreleased Maha Upanishad, 549 passages, and an introduction rewritten so that
   every sentence stands on a passage (GitHub issue #235, batch D11). A second reader checked the introduction and read
   every passage for a missing caution; the introduction stays a draft until it is approved. No Sanskrit, English line or
@@ -185,6 +187,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   all 215 verses stay witness-checked.
 
 ### Changed
+- 23 unreleased Upanishads (13 Shaiva, 10 Vaishnava) had a second reading of their introductions, indexes and caution
+  lines against every passage, 872 in all. Promises of cures, wealth, purity and freedom from sin that an introduction
+  reported without an answer now have one, hard passages are named, 15 passages gained a caution line and one lost it. These
+  introductions, and those of eight more unreleased Upanishads that two readers had already checked, are approved after
+  cross review (Rajesh Namase, 2026-12-29). No Sanskrit or status changed.
+- Unreleased Chandogya Upanishad: 19 English lines changed so that one Sanskrit word or repeated sentence has one English
+  wording in all eight chapters.
+- Unreleased Akshi, Adhyatma, Pranagnihotra and Mudgala Upanishads: all 174 passages read twice more from the page images;
+  no letter changed.
 - Twelve chapters of the Uddhava Gita (11.6, 7, 10, 11, 12, 15, 16, 19, 21, 22, 23 and 25; 520 verses) rest on a printed
   edition from before 1930: T. R. Krishnacharya's print of 1916, every page read twice independently, with a print of about
   1902 beside it (Rajesh Namase, 2026-12-31). 56 verses changed in a word or in word order. 459 verses are now

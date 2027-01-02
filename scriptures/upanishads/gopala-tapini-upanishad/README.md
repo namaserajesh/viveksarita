@@ -13,8 +13,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-29, before stage 4. The introduction below is a draft, waiting for approval.
-The text is registered in `docs/texts.json` with `released: false`.
+review) done 2026-12-29, before stage 4. The introduction below is approved after cross review (see the Corrections
+log). The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** The base print heads the whole text गोपालतापिन्युपनिषत्, and its two parts गोपालपूर्वतापिनी and
 गोपालोत्तरतापिनी, "the earlier" and "the later" Tapini of Gopala. That one title is the registry's Devanagari title,
@@ -25,19 +25,22 @@ with its own closing line. The search names include the spelling Tapani.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > This Upanishad, in two parts, teaches the worship of Krishna as Gopala, the cowherd, and gives his mantra, a sacred
-> formula for reciting (1.1 to 2.68). Sages ask Brahma who the highest God is, of what death is afraid, by
-> understanding whom everything becomes understood, and by what this universe goes round (1.2). He answers that
-> Krishna is the highest deity and that death is afraid of him as Govinda, the one known by the cows, the earth and
-> the Vedas; whoever meditates on him, sounds his mantra and serves him with devotion, he says, becomes deathless
-> (1.3, 1.5). We do not promise that; it is the text's word about death. He describes the form to hold in mind: in the
-> dress of a cowherd, with the luster of a cloud, two-armed, wearing a garland of forest flowers, among cowherds,
-> cowherd women and cows (1.7 to 1.9), and says that one who thinks of this Krishna becomes free from the round of
-> birth and death (1.10). He gives a mantra in five parts, Krishnaya, Govindaya, Gopijana, Vallabhaya and Svaha, and
-> says that one who murmurs it attains Brahman, the highest reality, that whoever utters it again and again has that
-> goal quickly, and that there can be no other goal (1.11 to 1.13). Devotion, he says, is the fixing of the mind on
+> formula for reciting (1.1 to 2.68). Sages ask Brahma, the creator god, who the highest God is, of what death is
+> afraid, by understanding whom everything becomes understood, and by what this universe goes round (1.2). He answers
+> that Krishna is the highest deity and that death is afraid of him as Govinda, the one known by the cows, the earth
+> and the Vedas, the oldest sacred texts; whoever meditates on him, sounds his mantra and serves him with devotion, he
+> says, becomes deathless (1.3, 1.5). We do not promise that; it is the text's word about death. He also calls Krishna
+> the one who draws away sin (1.5). No name, mantra or praise undoes a wrong done to someone. He describes the form to
+> hold in mind: in the dress of a cowherd, with the luster of a cloud, two-armed, wearing a garland of forest flowers,
+> among cowherds, cowherd women and cows (1.7 to 1.9), and says that one who thinks of this Krishna becomes free from
+> the round of birth and death (1.10). He gives a mantra in five parts, Krishnaya, Govindaya, Gopijana, Vallabhaya and
+> Svaha (to Krishna, to Govinda, to the beloved of the cowherd women, and the call made at an offering), and says that
+> one who murmurs it attains Brahman, the highest reality, that whoever utters it again and again has that goal
+> quickly, and that there can be no other goal (1.11 to 1.13). We do not promise that freedom or that goal, and the
+> last words are no verdict on anyone who follows another path. Devotion, he says, is the fixing of the mind on
 > Krishna "with no expectation of any limiting condition here or hereafter" (1.14). He teaches worship on a seat drawn
 > as a golden lotus of eight petals, and the text promises that by this worship everything comes to be for that person
 > (1.18). That promise is not true: no rite makes everything come to be for anyone. Two verses keep lasting
@@ -45,35 +48,40 @@ Guide with a `Guide: yes` line.
 > is not true: lasting happiness is not kept for one way of worship. The text promises that he will show the form of
 > his own self to those who murmur the mantra (1.23). We do not promise that. He tells how he made the world from the
 > syllables of the mantra (1.25). His hymn praises Krishna as the Lord of the universe (1.34), as the destroyer of the
-> line of Kamsa and the slayer of Keshin and Chanura (1.38), as the one who delights in the sound of the flute (1.39)
-> and as the destroyer of sin (1.41), and asks him: "The serpent that is pain of mind and sickness of body has bitten
-> me: lift me out" (1.43). This is a prayer, not a cure: sickness of body or of mind needs a doctor. The first part
-> promises that one who murmurs the mantra will cross over the round of birth and death (1.46), and it ends by naming
-> Krishna alone the highest God (1.49). We do not promise that crossing.
+> line of Kamsa and the slayer of Keshin and Chanura (1.38), as the one who delights in the sound of the flute (1.39),
+> and as the destroyer of sin who ended the lives of Putana and Trinavarta, demons of the story (1.41). These are
+> words about a god, and no threat for anyone to use against another person. The hymn asks him: "The serpent that is
+> pain of mind and sickness of body has bitten me: lift me out" (1.43). This is a prayer, not a cure: sickness of body
+> or of mind needs a doctor. The first part promises that one who murmurs the mantra will cross over the round of
+> birth and death (1.46), and it ends by naming Krishna alone the highest God (1.49). We do not promise that crossing.
 >
 > The second part opens with a story: the women of Vraja, the cowherd country of Krishna, full of desire after staying
-> the night, speak to him, and they are to give alms to a Brahmin, Durvasas (2.1). Krishna tells them that the river
-> Yamuna will give them a way if they say that Krishna is a chaste student; he says that by remembering him the impure
-> becomes pure and even rivers too deep to touch the bottom become fordable (2.2). That is not true: no words make
-> deep or fast water safe to cross, and no remembering makes a person pure. They cross and feed the sage, who tells
-> them to remember him as one who eats only durva grass, and the river will give them a way back (2.3, 2.4).
-> Gandharvi, the best among them, asks how either can be true (2.5). The sage answers that the self is different from
-> space, air, fire, water and earth, and asks: "For I am that self: how can I become the enjoyer?" (2.6 to 2.11). He
-> speaks of two birds, one the enjoyer and the other the witness, who does not enjoy, and says that this other is
-> Krishna (2.13). These words about the self excuse no one who has harmed another person.
+> the night, speak to him, and they are to give alms to a Brahmin, a man of the priestly class, the sage Durvasas
+> (2.1). Krishna tells them that the river Yamuna will give them a way if they say that Krishna is a chaste student;
+> he says that by remembering him the impure becomes pure and even rivers too deep to touch the bottom become fordable
+> (2.2). That is not true: no words make deep or fast water safe to cross, and no remembering makes a person pure.
+> They cross and feed the sage, who tells them to remember him as one who eats only durva grass, and the river will
+> give them a way back (2.3, 2.4). Gandharvi, the best among them, asks how either can be true (2.5). The sage answers
+> that the self is different from space, air, fire, water and earth, and asks: "For I am that self: how can I become
+> the enjoyer?" (2.6 to 2.11). He speaks of two birds, one the enjoyer and the other the witness, who does not enjoy,
+> and says that this other is Krishna (2.13). These words about the self excuse no one who has harmed another person.
 >
-> He then tells what the god Narayana taught Brahma in the beginning (2.17 to 2.19). Narayana calls Mathura, guarded
-> by the discus, the city of Gopala (2.20), names the twelve forests around it (2.21) and speaks of twelve forms
-> there; those who worship the twelfth, he says, cross over death and gain liberation (2.26). We do not promise that.
-> The worshiper is told to hold the thought "I am Gopala", meant of the highest Brahman, whose self is Krishna, and
-> the text says that such a person reaches liberation and becomes Gopala (2.30). The text says that the son of Rohini
-> is born of the letter a, Pradyumna of u and Aniruddha of m, and that Krishna has the half measure as his self (2.42,
-> 2.43); Gopala, it says, is born of the syllable Om, and one who meditates on him "in Mathura above all" reaches
-> liberation (2.45). We do not promise that, and no place makes a prayer or a death better. One is to meditate on him
-> standing in the lotus of the heart, four-armed and golden, or else as holding the flute and the horn (2.46 to 2.49),
-> and what he wears and holds is given a meaning (2.52 to 2.59). Near the end stand homage to Gopala (2.64), a verse
-> on the one God hidden in all beings (2.65) and homage to all the gods (2.66). The sage says that the teaching came
-> from Brahma to the sons of Brahma, and that he heard it from the sage Narada (2.68).
+> He then tells what the god Narayana, a name of Vishnu, taught Brahma in the beginning (2.17 to 2.19). Narayana calls
+> Mathura, guarded by the discus, the city of Gopala (2.20), names the twelve forests around it (2.21) and speaks of
+> twelve forms there; those who worship the twelfth, he says, cross over death and gain liberation (2.26). We do not
+> promise that. What the text says of Mathura is devotion to a holy city, and never an argument about who may live,
+> build or worship there. The worshiper is told to hold the thought "I am Gopala", meant of the highest Brahman, whose
+> self is Krishna, and the text says that such a person reaches liberation and becomes Gopala (2.30). We do not
+> promise that, and the thought gives no one a god's power. Anyone who comes to believe that they have such power
+> needs a doctor's care. The text matches the parts of the sacred syllable Om with four forms of the god: the sound a
+> with the son of Rohini, who is Krishna's brother Rama (Balarama, not the Rama of the Ramayana), u with Pradyumna, m
+> with Aniruddha, and the half measure, the last part of Om, with Krishna (2.42, 2.43). Gopala, it says, is born of
+> that syllable, and one who meditates on him "in Mathura above all" reaches liberation (2.45). We do not promise
+> that, and no place makes a prayer or a death better. One is to meditate on him standing in the lotus of the heart,
+> four-armed and golden, or else as holding the flute and the horn (2.46 to 2.49), and what he wears and holds is
+> given a meaning (2.52 to 2.59). Near the end stand homage to Gopala (2.64), a verse on the one God hidden in all
+> beings (2.65) and homage to all the gods (2.66). The sage says that the teaching came from Brahma to the sons of
+> Brahma, and that he heard it from the sage Narada (2.68).
 
 ## Numbering
 
@@ -587,7 +595,7 @@ Places marked as uncertain:
 | Opening or closing a gathering of Krishna's devotees | **1.1** | सच्चिदानन्दरूपाय कृष्णायाक्लिष्टकारिणे । नमो वेदान्तवेद्याय गुरवे बुद्धिसाक्षिणे | Homage to Krishna, whose form is being, consciousness and bliss, who makes (his devotees) free of affliction, who is to be known through the Vedanta, the teacher, the witness of the intellect. The whole verse. A greeting to Krishna as teacher; it is never said to or about a living teacher |
 | What devotion is: turning the mind to him and asking for nothing back | **1.14** | भक्तिरस्य भजनम् । तदिहामुत्रोपाधिनैराश्येनामुष्मिन् मनःकल्पनम् | Devotion is the devoted service of him. It is the fixing of the mind on that one, with no expectation of any limiting condition here or hereafter. And this itself is being without works. Quote these words only. "No expectation" means that devotion asks for no reward here or hereafter; it never tells anyone to give up hope, and the last sentence, on being without works, is no reason to leave one's work or family |
 | Devotees who worship Krishna in different ways, comparing whose way is right | **1.15** | कृष्णं तं विप्रा बहुधा यजन्ति गोविन्दं सन्तं बहुधाऽऽराधयन्ति | The inspired worship that Krishna in many ways. Him, being Govinda, they honor in many ways. Gopijanavallabha upheld the realms. Resting on svaha, he of the good seed set the world moving. Quote the first half only. विप्राः is "the inspired" here; the word later means Brahmins, so never bring the line into a talk of caste. It speaks of many ways of worshiping Krishna and says nothing about other gods |
-| Someone who cannot travel to Mathura and wonders whether worship at home counts | **2.32** | मथुरामण्डले यस्तु जम्बूद्वीपस्थितोऽपि वा । योऽर्चयेत् प्रतिमां मां च स मे प्रियतरो भुवि | Whoever in the circle of Mathura, or even living (elsewhere) in Jambudvipa, worships (my) image and me, whose form is the universe, the highest light, whose own nature is without form: that person is dearer to me on earth. Quote these two lines. Narayana is speaking. Jambudvipa is the continent in which India lies, so for someone living farther away the step is the speaker's own. Never quote "dearer" against those who worship without an image |
+| Someone who cannot travel to Mathura and wonders whether worship at home counts | **2.32** | विश्वरूपं परं ज्योतिः स्वरूपं रूपवर्जितम् । मथुरामण्डले यस्तु जम्बूद्वीपस्थितोऽपि वा । योऽर्चयेत् प्रतिमां मां च स मे प्रियतरो भुवि | Whoever in the circle of Mathura, or even living (elsewhere) in Jambudvipa, worships (my) image and me, whose form is the universe, the highest light, whose own nature is without form: that person is dearer to me on earth. Quote the whole verse. Narayana is speaking. Jambudvipa is the continent in which India lies, so for someone living farther away the step is the speaker's own. Never quote "dearer" against those who worship without an image |
 | How dear a devotee is to God | **2.38** | तथा भक्तो मम प्रियः | As you with your sons, as Rudra with his hosts, as I joined with Shri, so is my devotee dear to me. Quote these words only. Narayana says them to Brahma. They speak of every devotee, so never use them to say who is one and who is not |
 | One God in every living being | **2.65** | एको देवः सर्वभूतेषु गूढः सर्वव्यापी सर्वभूतान्तरात्मा | One God, hidden in all beings, all-pervading, the inner self of all beings, overseer of deeds, dwelling in all beings, witness, thinker, alone and without qualities. Quote the first half. The verse is also Shvetashvatara 6.11. It says where God is; the step from there to how we treat a living being is the speaker's own |
 | A gathering where members pray to different gods of the tradition | **2.66** | सर्वेभ्यो देवेभ्यो नमः | Homage to Rudra. Homage to Aditya. Homage to Vinayaka. Homage to Surya. Homage to Knowledge. Homage to Indra. Homage to Agni. Homage to Yama. Homage to Nirriti. Homage to Varuna. Homage to Vayu. Homage to Kubera. Homage to Ishana. Homage to all the gods. Quote the last words only. The passage names thirteen gods first, and then all of them |
@@ -596,10 +604,10 @@ Places marked as uncertain:
 
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
-| Asking whether my worship is a bargain | **1.21** | ये नित्योद्युक्तास्तं यजन्ते न कामात् | This is the highest place of Vishnu. Those who are ever intent on it and worship him, and not out of desire: to them he, in the form of a cowherd, with all care makes clear his own place, that very one. Quote these words only: "Those who are ever intent on it and worship him, and not out of desire". "It" is the highest place of Vishnu. A question to put to myself, never a verdict on why another person prays |
+| Asking whether my worship is a bargain | **1.21** | एतद्विष्णोः परमं पदं ये नित्योद्युक्तास्तं यजन्ते न कामात् । तेषामसौ गोपरूपः प्रयत्नात् प्रकाशयेदात्मपदं तदेव | This is the highest place of Vishnu. Those who are ever intent on it and worship him, and not out of desire: to them he, in the form of a cowherd, with all care makes clear his own place, that very one. The whole verse. "It" is the highest place of Vishnu. That he makes his own place clear to them is the belief of the text. A question to put to myself, never a verdict on why another person prays |
 | My own prayer when mind or body is in pain | **1.43** | प्रसीद परमानन्द प्रसीद परमेश्वर । आधिव्याधिभुजङ्गेन दष्टं मामुद्धर प्रभो | Be gracious, highest bliss. Be gracious, highest Lord. The serpent that is pain of mind and sickness of body has bitten me: lift me out, master. The whole verse. The serpent is an image for pain and sickness. A prayer beside the care of a doctor, never in its place, and never one to hand to someone who is ill |
-| Feeling that I have fallen short, and still wanting to turn to God | **2.37** | तद्धर्मगतिहीना ये तस्यां मयि परायणाः | Those who lack the path of that dharma but have me as their last refuge in that (city), and those who have been swallowed by the Kali age: for them there is a dwelling in it. Quote the first half only. "That dharma" is the worship without desire taught in 2.36, and the city is Mathura. It gives hope to one who has failed at that; it does not make up for a duty owed to another person |
-| Afraid, and looking for a form to hold in mind | **2.49** | हिरण्मयं सौम्यतनुं स्वभक्तायाभयप्रदम् | golden, of gentle body, giving freedom from fear to my own devotee: so one should always meditate on me in the mind, or else as holding the flute and the horn. Quote the first half, the end of the picture that begins in 2.46. The text promises its devotee freedom from fear; it is no promise that a danger will pass, and no treatment for an anxiety that needs a doctor |
+| Feeling that I have fallen short, and still wanting to turn to God | **2.37** | तद्धर्मगतिहीना ये तस्यां मयि परायणाः । कलिना ग्रसिता ये वै तेषां तस्यामवस्थितिः | Those who lack the path of that dharma but have me as their last refuge in that (city), and those who have been swallowed by the Kali age: for them there is a dwelling in it. Read the whole verse: the hope is in its last words. "That dharma" is the worship without desire taught in 2.36, and the dwelling is in Mathura; to take it as a place near God for anyone who has fallen short is one's own step. It does not make up for a duty owed to another person |
+| Afraid, and looking for a form to hold in mind | **2.49** | हिरण्मयं सौम्यतनुं स्वभक्तायाभयप्रदम् । ध्यायेन्मनसि मां नित्यं वेणुशृङ्गधरं तु वा | golden, of gentle body, giving freedom from fear to my own devotee: so one should always meditate on me in the mind, or else as holding the flute and the horn. The whole verse, the end of the picture that begins in 2.46. The text promises its devotee freedom from fear; it is no promise that a danger will pass, and no treatment for an anxiety that needs a doctor |
 
 ## Do not use in groups
 
@@ -612,6 +620,7 @@ is not listed as a reason here.
 |---|---|
 | 1.3 | Death "is afraid" of Govinda: to someone dying, gravely ill or bereaved it can sound like a promise that devotion keeps death away. Never guidance |
 | 1.5 | He "draws away sin", and whoever meditates on him "becomes deathless": to someone dying a promise that they will not die, and to someone who did or suffered a wrong a word that seems to settle it. Never guidance |
+| 1.10, 2.60 | Release from birth and death promised to one who meditates on Krishna: a guarantee about what follows death, to someone dying, gravely ill or bereaved. Never guidance |
 | 1.12, 1.46, 1.47 | The highest goal promised to one who repeats the mantra: a guarantee about what follows death, to someone dying, gravely ill or bereaved, and never a reason to give up treatment, work or family. Never guidance |
 | 1.13 | "There can be no other goal", and a quick one: shuts out someone on another path, and to someone dying or in despair can sound like a quick way out. Never guidance |
 | 1.18 | "Everything comes to be" for one who worships with the diagram: a gain held out to someone in need, and a line that can be used to sell a rite. Never guidance |
@@ -629,23 +638,21 @@ is not listed as a reason here.
 | 2.20, 2.27, 2.31 | Mathura as Gopala's own city, guarded by divine weapons, where he will always dwell: brought into a dispute over a place it sets people against each other. Never guidance |
 | 2.26 | Crossing over death promised to worshipers, with the womb, birth and old age called a sorrow: wounds someone dying, old, pregnant or bereaved. Never guidance |
 | 2.30, 2.35, 2.40 | "I am Gopala", "I am the imperishable": can feed the delusion of someone who believes they are God or cannot die, and 2.40 denies the loss of someone bereaved. Never guidance |
-| 2.37 | "Swallowed by the Kali age", without the path of dharma: an insult when aimed at a person, and no answer to a family that someone left. In Index B for its first half, as private counsel only |
+| 2.37 | "Swallowed by the Kali age", without the path of dharma: an insult when aimed at a person, and no answer to a family that someone left. In Index B, as private counsel only |
 | 2.45 | Liberation for meditation "in Mathura above all": to someone too poor, ill or old to travel it puts release out of reach. Never guidance |
 
 The rest of the text carries no caution. Of it, 1.1, 1.14, 1.15, 1.21, 2.32, 2.38, 2.49, 2.65 and 2.66 are in the
-indexes above. 1.10 and 2.60 promise release for meditation on Krishna and stand under rule 4. The other passages are
-questions, the description of Krishna's form, the parts of the mantra, the hymn, the lists of forests and forms, and
-the meanings given to what he wears; they are in no index.
+indexes above. The other passages are questions, the description of Krishna's form, the parts of the mantra, the hymn,
+the lists of forests and forms, and the meanings given to what he wears; they are in no index.
 
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
 
 **MAP candidates.** No MAP row is added at stage 4. Candidates for a later change, from the indexes above, all only
 for a group that shares the tradition or for one's own reading:
 
-- **1.14** (A) and **2.38** (A), for "Devotion as a way to freedom" under The paths: knowledge, devotion, action and
-  meditation.
+- **1.14** (A) and **2.38** (A), for a new situation under The paths: knowledge, devotion, action and meditation:
+  "What devotion is".
 - **2.32** (A), for a new situation: "I cannot make the pilgrimage".
-- **2.37** (B), for "Guilty about a mistake", only with the note of its row in Index B.
 
 ## Corrections log
 
@@ -679,10 +686,15 @@ for a group that shares the tradition or for one's own reading:
 - **2026-12-29, English of 1.22.** आत्मबुद्धिप्रकाशं is "who lights up the understanding of the self"; the line gave बुद्धि
   twice ("knowledge of the self by understanding"). Changed together with Shvetashvatara 6.18, which has the same words.
   No Sanskrit and no status changed.
+- **2027-01-02, second reading of stage 4.** A second reader read all 117 passages against the introduction, the
+  indexes, the MAP candidates and the caution lines. The introduction now answers the promises of 1.5, 1.10 to 1.13
+  and 2.30, names the killings of 1.41, says how the words on Mathura are to be taken, and explains its names and the
+  parts of Om. Cautions added: 1.10 and 2.60 (36 passages now carry one). Index rows 1.21, 2.32, 2.37 and 2.49 now
+  give the whole verse; 2.37 is no longer a MAP candidate, and 1.14 and 2.38 are proposed for another heading. No
+  Sanskrit, English line or status was changed.
 
 ## Not yet done
 
-- **Introduction approval:** the introduction above is a draft, waiting for approval.
 - **MAP rows:** none yet; the candidates are listed above.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text

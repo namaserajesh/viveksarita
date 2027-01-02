@@ -8,8 +8,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-27. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** The 1925 Nirnaya Sagar print heads the text अथर्वशिरउपनिषत्, which is the registry's Devanagari title, adds
 ॥ २३ ॥, its number in that book, and closes it इत्यथर्वशिरउपनिषत्समाप्ता. The base print has the same heading with a
@@ -21,39 +21,42 @@ text names itself अथर्वशिरस्, "the head of Atharvan", in 68,
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Atharvashiras Upanishad praises Rudra, a name of Shiva, as the one behind all the gods and all things (1 to 70).
 > The gods go to the heavenly world and ask him who he is (1). He alone was at first, is and will be, he answers, and
 > there is no one apart from him (2); he is the lasting and the passing, male and not male, and women too, water and
-> fire, the perishable and the imperishable (4). He says that he satisfies Brahmins with Brahminhood (5); that is a
-> word of caste, and it ranks no one here. The gods do not see him because of his own light, so they meditate on him
-> and praise him with raised arms (6). In a long row of salutations they bow to him as Brahma, Vishnu, Uma and other
-> gods, as the worlds, the elements, the sun, time, death and the deathless (6 to 39). He is peace, thriving and
-> contentment, and Brahman, the highest reality (40). The speakers say that they drank soma, the drink of the rite,
-> and became deathless (41), and that the syllable swallows the person by its own light (42). Neither is true of a
-> body: no drink keeps death away. All the deities stand in the heart, and he is in the heart, beyond the three
-> measures of the syllable Om (43).
+> fire, the perishable and the imperishable (4). He says that he satisfies Brahmins with Brahminhood (5); that is a word
+> of caste, and we rank no one by it. The gods do not see him because of his own light, so they meditate on him and
+> praise him with raised arms (6). In a long row of salutations they bow to him as Brahma, Vishnu, Uma and other gods,
+> as the worlds, the elements, the sun, time, death and the deathless (6 to 39). He is peace, thriving and contentment,
+> and Brahman, the highest reality (40). The speakers say that they drank soma, the drink of the rite, and became
+> deathless (41), and that the syllable swallows the person by its own light (42). Neither is true of a body: no drink
+> keeps death away. All the deities stand in the heart, and he is in the heart, beyond the three measures of the
+> syllable Om (43).
 >
 > Next the names of that syllable and of Rudra are listed (44) and explained one by one, by words of like sound (45 to
-> 60). Om is said to raise the whole body upward (45), to be all-pervading as oil is in ground sesame (47), to carry
-> one across birth, old age and death (49) and to preside over the bodies of others (50). That is praise, and it is
-> not true of a body: no syllable lifts or rules one, or keeps age and death away. Rudra is the devourer who devours
-> all the worlds and creates them (59), and he is Mahadeva, "the great god", because he is exalted in the knowledge of
-> the self and in yoga (60). Verses say that he is born and will be born, with faces everywhere (61), and that the
-> wise who see him within themselves have lasting peace, and no one else (64). Deep meditation on him is said to bring
-> peace forever (65), which we do not promise, and oneness in him is said to come when one has cut off thirst, the
-> root of the net of causes, and has set the mind in him (66). The Pashupata vow, a vow of the worshipers of Shiva as
-> lord of creatures, is to rub on ash and touch the limbs with it, saying that fire, air, water, earth, the sky, the
-> mind and the eyes are ash (67). The ash is a sign of the vow, and it heals nothing.
+> 60). Om is said to raise the whole body upward (45), to make the Vedas (the oldest sacred collections) and Brahman bow
+> to the Brahmins at the sacrifice (46), to be all-pervading as oil is in ground sesame (47), to carry one across birth,
+> old age and death (49) and to preside over the bodies of others (50). That is praise, and it is not true of a body: no
+> syllable lifts or rules one, or keeps age and death away. The bow to the Brahmins (46) sets one class above the others
+> by birth, and we do not share that. Rudra is called one alone, with no second allowed (55), which is this text's view
+> and no measure of anyone's faith. He is the devourer who devours all the worlds and creates them (59), and he is
+> Mahadeva, "the great god", because he is exalted in the knowledge of the self and in yoga (60). Verses say that he is
+> born and will be born, with faces everywhere (61), and that the wise who see him within themselves have lasting peace,
+> and no one else (64); we shut no one out of peace. Deep meditation on him is said to bring peace forever (65), which
+> we do not promise, and oneness in him is said to come when one has cut off thirst, the root of the net of causes, and
+> has set the mind in him (66). The Pashupata vow, a vow of the worshipers of Shiva as lord of creatures, is to rub on
+> ash and touch the limbs with it, saying that fire, air, water, earth, the sky, the mind and the eyes are ash (67). The
+> ash is a sign of the vow, and it heals nothing.
 >
 > The close promises much to a Brahmin who studies the text: to be purified by fire, air, the sun and truth, to have
-> studied all the Vedas (the oldest sacred collections) and bathed in all the sacred fords, to purify ten before and
-> ten after, at the second murmuring to gain lordship over the hosts, and at the third to enter into the god himself
-> (68). That is not true as a promise: no recitation purifies a person, undoes a wrong, gives lordship over anyone or
-> decides what becomes of the dead. The promise names Brahmins only, a limit of caste from its age that we do not
-> share. The text ends with homage to Rudra in fire, waters and plants (69) and with a prayer that the breath may
-> guard the head of Atharvan, and fortune, food, knowledge, liberation and the mind (70).
+> studied all the Vedas and bathed in all the sacred fords, to purify ten before and ten after, at the second murmuring
+> to gain lordship over the hosts, and at the third to enter into the god himself (68). That is not true as a promise:
+> no recitation purifies a person, undoes a wrong, gives lordship over anyone or decides what becomes of the dead. The
+> promise names Brahmins only, a limit of caste from its age that we do not share. The text ends with homage to Rudra in
+> fire, waters and plants (69) and with a prayer that the breath may guard the head of Atharvan, and fortune, food,
+> knowledge, liberation and the mind (70).
 
 ## Numbering
 
@@ -376,7 +379,7 @@ Places marked as uncertain:
 | Someone asks who Rudra is to those who praise him (a group that shares the tradition) | **40** | शान्तिश्च त्वं पुष्टिश्च त्वं तुष्टिश्च त्वं | you are peace, you are thriving, you are contentment. Quote these words only. The gods say them to Rudra, never one person to another |
 | Where the gods are to be found: a talk on inner worship | **43** | हृदिस्था देवताः सर्वा हृदि प्राणाः प्रतिष्ठिताः | All the deities stand in the heart; in the heart the breaths are set. The first half of the verse. It speaks of the heart as the place of worship within, not of the organ |
 | A picture for what is everywhere and not seen | **47** | यस्मादुच्चार्यमाण एव सर्वान् लोकान् व्याप्नोति स्नेहो यथा पललपिण्डं शान्तमूलमोतं प्रोतमनुप्राप्य व्यतिषिक्तस्तस्मादुच्यते सर्वव्यापी | Because, even as it is being uttered, it pervades all the worlds, as oil, having reached a lump of ground sesame whose root is at rest, warp and weft, is poured all through it. Therefore it is called all-pervading. The answer without its question. "It" is the syllable Om. The wording is hard; the picture is oil in ground sesame (see Meanings) |
-| What a teacher is for: turning a person toward knowledge of the self | **58** | यः सर्वान् भावान् निरीक्षित्यात्मज्ञानं निरीक्षयति योगं गमयति तस्मादुच्यते भगवान् | (It is) he who, having looked over all things, makes (one) look upon the knowledge of the self and brings (one) to yoga. Therefore he is called the Blessed one. The answer without its question. It is said of Rudra; never give a living teacher the name "Blessed one" from it |
+| Someone asks why Rudra is called the Blessed one (a group that shares the tradition) | **58** | यः सर्वान् भावान् निरीक्षित्यात्मज्ञानं निरीक्षयति योगं गमयति तस्मादुच्यते भगवान् | (It is) he who, having looked over all things, makes (one) look upon the knowledge of the self and brings (one) to yoga. Therefore he is called the Blessed one. The answer without its question. It is said of Rudra; never give a living teacher the name "Blessed one" from it |
 | Rudra in the living world: plants, water and fire (worshipers of Shiva) | **69** | यो रुद्रो अग्नौ यो अप्स्वन्तर्य ओषधीर्वीरुधः आविवेश । य इमा विश्वा भुवनानि चक्लृपे तस्मै रुद्राय नमो अस्तु | Rudra who is in fire, who is within the waters, who has entered the plants and the creepers, who has shaped all these worlds: to that Rudra let there be homage. The whole passage. The step from there to how we treat water and plants is the speaker's own |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
@@ -424,7 +427,6 @@ swallower), 55 and 64 ("no second", "no one else") and 65 (peace forever).
 
 **MAP candidates.** No row is added to `MAP.md` yet. For a later change:
 
-- Someone's ill will: Atharvashiras 41 (Index B).
 - My own anger and impatience: Atharvashiras 66 (Index B).
 - God in plants, water and fire, for a group that shares the tradition: Atharvashiras 69 (Index A).
 
@@ -454,12 +456,15 @@ swallower), 55 and 64 ("no second", "no one else") and 65 (peace forever).
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
   opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
   ours.
+- **2027-01-02, second reading of stage 4.** A reader who had not worked on stage 4 read every passage against the
+  introduction, the indexes, the MAP candidates and the cautions. The introduction now names the bow to the Brahmins
+  (46) and "no second" (55) and no longer softens the word of caste in 5; the heading of 58 in Index A was corrected, 41
+  was taken out of the MAP candidates because it carries a caution, and 59 has a second label. No Sanskrit, English line
+  or status was changed. The introduction is approved after this cross review (Rajesh Namase, 2026-12-29: introductions
+  are reviewed by a second reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
-  second reader has yet checked the indexes.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

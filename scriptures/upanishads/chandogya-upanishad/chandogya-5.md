@@ -198,7 +198,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 265, page image read twice
 न मनांसीत्याचक्षते प्राणा इत्येवाच-  
 क्षते प्राणो ह्येवैतानि सर्वाणि भवति ॥ १५ ॥  
 
-EN (ours): People do not call them speeches, or sights, or hearings, or minds. They call them breaths, for it is breath that becomes all of these.
+EN (ours): People do not call them speeches, or sights, or hearings, or minds. They call them breaths, for it is breath that is all these.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -353,7 +353,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 276, page image read twice
 याणस्य च व्यावर्तना३ इति न भगव  
 इति ॥ २ ॥  
 
-EN (ours): Do you know where creatures go, up from here? No, sir. Do you know how they come back again? No, sir. Do you know the parting of the two paths, the way of the gods and the way of the ancestors? No, sir.
+EN (ours): Do you know where creatures go, up from here? No, sir. Do you know how they return again? No, sir. Do you know the parting of the two paths, the way of the gods and the way of the ancestors? No, sir.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  

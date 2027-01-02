@@ -6,7 +6,7 @@ The *Paingala Upanishad*: 74 passages in four adhyayas, prose and verse mixed, a
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are
-listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft waiting for approval. The text is registered
+listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the Corrections log). The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text पैङ्गलोपनिषत्, so the registry's Devanagari title is पैङ्गलोपनिषत्. The 1925 print
@@ -17,7 +17,7 @@ line that names the text, which ends with इत्युपनिषत् insi
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Paingala Upanishad is a dialogue in which Yajnavalkya teaches Paingala what the self is and how the knower lives (1.1, 4.1). Paingala comes to Yajnavalkya and, after twelve years of serving him, asks to be taught the aloneness that
 > is the highest secret (1.1). The first adhyaya (chapter) begins with being alone, which is Brahman (1.2), and
@@ -466,11 +466,13 @@ self as rider and the body as chariot; 4.15, water into water, for the oneness o
   and 4.28 ("I am Brahman"), in the verse file, the do-not-use list and `docs/caution-labels.tsv`. The draft
   introduction now names the wrongs that 4.29 says study purifies. 30 passages carry a caution line: the 26 of the
   entry above, 3.2, 4.12 and 4.14 added on its review, and 2.3. No Sanskrit, English line or status was changed.
+- **2027-01-02, introduction approved.** Readers who did not write it checked the introduction against the passages
+  (2026-12-30 and 2026-12-31) and their corrections are in, so it stands approved (Rajesh Namase, 2026-12-29: an
+  introduction is reviewed by a second reader and then approved). No text changed.
 
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
-- **Introduction:** the draft above waits for approval after a cross review.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

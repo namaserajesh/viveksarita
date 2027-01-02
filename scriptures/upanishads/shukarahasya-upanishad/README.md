@@ -6,7 +6,7 @@ The *Shukarahasya Upanishad*: 53 passages: 44 of verse and nine of prose, all st
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
 2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are
-listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft waiting for approval. The text is registered
+listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the Corrections log). The text is registered
 in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text शुकरहस्योपनिषत्, so the registry's Devanagari title is शुकरहस्योपनिषत्. The 1925
@@ -18,7 +18,7 @@ inside 53; the closing line of the commentary counts it number 35.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Shukarahasya Upanishad is a secret teaching in which Shiva teaches Shuka the four great sayings and the rite for repeating them (14, 20 to 22). The secret Upanishad is a teaching the divine seers ask Brahma for, and Brahma begins by telling of Vyasa (1
 > to 3). Vyasa asks Shiva to teach Brahman to his son Shuka at the boy's initiation (the rite that begins a boy's study); Shiva warns that the son
@@ -357,11 +357,13 @@ one when the adjunct is set aside.
 - **2026-12-31, later review of stage 4.** Index A 35 and the example under "How to use a line" now quote
   the whole verse, since "before creation" stands in its second line. 18 passages carry a caution line, as before.
   No Sanskrit, English line or status was changed.
+- **2027-01-02, introduction approved.** Readers who did not write it checked the introduction against the passages
+  (2026-12-30 and 2026-12-31) and their corrections are in, so it stands approved (Rajesh Namase, 2026-12-29: an
+  introduction is reviewed by a second reader and then approved). No text changed.
 
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
-- **Introduction:** the draft above waits for approval after a cross review.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

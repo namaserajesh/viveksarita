@@ -19,8 +19,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-27. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text बृहज्जाबालोपनिषत्, and that is the registry's Devanagari title, which the English
 title follows. The 1925 Nirnaya Sagar print adds ॥ २७ ॥, its number in that book, and closes the text
@@ -32,7 +32,7 @@ when it is asked for in 1.9, and again in 6.18 and in 8.1 to 8.8.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Brihajjabala Upanishad is a long text about ash: how worshipers of Shiva make it, what it stands for, and how
 > they wear it. Bhusunda asks Kalagnirudra, whose name means Rudra as the fire of time, and Rudra is a name of Shiva,
@@ -43,35 +43,44 @@ Guide with a `Guide: yes` line.
 > true: ash guards against nothing, and epilepsy is an illness to be treated, not a spirit. The world, it says, has
 > fire and soma as its nature, and soma here is made of the nectar of Shakti, the power of Shiva. Nothing is
 > unpervaded by Shiva and Shakti, and the world, burned by fire again and again, has turned to ash, which is the
-> strength of fire (2.3 to 2.13). Part 3 tells how ash is made from cow dung kneaded with cow urine, with a fast, a
-> fire and many mantras, sacred words. It first leaves aside cows it calls unfit, among them one with misshapen limbs,
-> a sick one and one without a calf, and it ends by saying that such ash would cut away all sin and gives liberation
-> (3.2 to 3.38). Part 4 gives the bath of ash, which means dusting the body with it, and says that the powder gives
-> knowledge (4.1 to 4.12), and the tripundra, three lines drawn on the body, which is said to destroy all sin, even
-> from another birth, and place by place the sin done by the arms, the mind, the penis and the anus, and "embracing
-> another's wife" (4.13 to 4.41). This is a rite and no treatment: ash, dung and urine can carry infection and do not
+> strength of fire (2.3 to 2.13). Part 2 ends by asking how there could be death once the nectar of Shiva and Shakti
+> is gained, and says that one who knows this is not born again, and that one who has burned the body with the fire of
+> Shiva and floods it with nectar, by the path of yoga, becomes fit for deathlessness (2.17 to 2.19). This is a
+> picture for meditation and never something to do to a body, and we promise nobody freedom from death or from birth.
+> Part 3 tells how ash is made from cow dung kneaded with cow urine, with a fast, a fire and many mantras, sacred
+> words. It first leaves aside cows it calls unfit, among them one with misshapen limbs, a sick one and one without a
+> calf, and it ends by saying that such ash would cut away all sin and gives liberation (3.2 to 3.38). Part 4 gives
+> the bath of ash, which means dusting the body with it, and says that the powder gives knowledge (4.1 to 4.12), and
+> the tripundra, three lines drawn on the body, which is said to destroy all sin, even from another birth, and place
+> by place the sin done by the arms, the mind, the penis and the anus, and "embracing another's wife" (4.13 to 4.41).
+> It also speaks of "the sin made by diseases of the ear" (4.38): an illness is no sin, and ash does not heal it. The
+> bath of ash and the three lines are a rite and no treatment: ash, dung and urine can carry infection and do not
 > belong on a wound or on a newborn child.
 >
-> Much of the text is hard to read today. It gives the three upper castes ash from the Agnihotra, a fire offering,
-> Shudras ash from the cooking fire in the house of one learned in the Veda, and those beyond caste and stage of life
-> ash from the cremation ground (5.3 to 5.7). It puts touching a woman, or a person who is neither man nor woman, in
-> one list with touching a vulture, a cat, a heron or a mouse, as things that call for a bath (4.9), and forbids
-> dusting at the sight of a person called lowest-born, as on impure ground (4.10). Those who give up wearing ash, it
-> says, have no release from birth and death, even in crores, tens of millions, of births (5.10). Anger at the sight
-> of ash is taken as a sign of mixed birth (5.12) and of great sins (5.15), and striking a wearer of ash as a sign of
-> birth from a Chandala, a person placed lowest by birth (5.14). These are insults of their time and we share none of
-> them. In its stories ash brings back to life a husband who had been cursed to be a fly and killed in oil (6.2 to
-> 6.5), quiets "the killing of a Brahmin and the rest" (6.6), and turns the god Vishnu the color of a pearl when he
-> eats it (6.11 to 6.13).
+> Much of the text is hard to read today. It gives the three upper castes ash from the Agnihotra, a fire offering.
+> Shudras, the class placed fourth and last, get ash from the cooking fire in the house of one learned in the Veda,
+> and those beyond caste and stage of life get ash from the cremation ground (5.3 to 5.6). It puts touching a woman,
+> or a person who is neither man nor woman, in one list with touching a vulture, a cat, a heron or a mouse, as things
+> that call for a bath (4.9), and forbids dusting at the sight of a person called lowest-born, as on impure ground
+> (4.10). Those who give up wearing ash, it says, have no release from birth and death, even in crores, tens of
+> millions, of births (5.10). Anger at the sight of ash is taken as a sign of mixed birth (5.12) and of great sins
+> (5.15), and striking a wearer of ash as a sign of birth from a Chandala, a person placed lowest by birth (5.14). It
+> cries shame on a forehead without ash, on a village without a temple of Shiva and on knowledge that is not of Shiva
+> (5.17). These are insults of their time and we share none of them. In its stories ash brings back to life a husband
+> who had been cursed to be a fly and killed in oil (6.2 to 6.5), quiets "the killing of a Brahmin and the rest", a
+> Brahmin being a member of the priestly class (6.6), and turns the god Vishnu the color of a pearl when he eats it,
+> after which he goes to Shiva for refuge (6.11 to 6.15). That is one side's story, and we rank no one's god below
+> another's.
 >
 > In part 7 the sage Yajnavalkya tells King Janaka that wearing ash is enough for liberation (7.4), and rudraksha
 > beads are praised with large figures (7.17). In part 8 daily study of the text is said to hold fire, air, the sun,
 > water, the planets and poison still (8.3) and to carry one across death, sin, the killing of a Brahmin, of an unborn
-> child and of a hero, and all killing (8.4). None of this is true as a promise: ash raises no one from the dead,
-> undoes no wrong, saves no one from poison, treats no illness and gives no knowledge, and it is not to be eaten. We
-> do not promise liberation by it. What stays for a reader without the rite is smaller: the word follows the mind and
-> the deed follows the word (1.1), one does what place and time allow (4.31), and a verse is of little use to one who
-> does not know what it rests on (6.17).
+> child and of a hero, and all killing (8.4). It also counts a hundred people without the sacred thread as equal to
+> one who has it (8.7); no person is worth a hundredth of another. None of this is true as a promise: ash raises no
+> one from the dead, undoes no wrong, saves no one from poison, treats no illness and gives no knowledge, and it is
+> not to be eaten. We do not promise liberation by it. What stays for a reader without the rite is smaller: the word
+> follows the mind and the deed follows the word (1.1), one does what place and time allow (4.31), and a verse is of
+> little use to one who does not know what it rests on (6.17).
 
 ## Numbering
 
@@ -674,8 +683,8 @@ Places marked as uncertain:
 | The god and the goddess as one power, in a group that shares the tradition | **2.12** | तदित्थं शिवशक्तिभ्यां नाव्याप्तमिह किंचन | So, in this way, nothing at all here is unpervaded by Shiva and Shakti. The second half of the verse only. Shakti is power, thought of as the goddess |
 | Someone asks what the three lines of ash mean | **4.14** | त्रिपुण्ड्रं कारयेत् पश्चाद्ब्रह्मविष्णुशिवात्मकम् | one should make the tripundra, whose self is Brahma, Vishnu and Shiva. The first half of the verse only. त्रिपुण्ड्र is the mark of three lines |
 | Members of a group are hard on one another about how fully each keeps a practice | **4.31** | यथासंभवतः कुर्याद्देशकालाद्यपेक्षया | One should do as far as is possible, with regard to place, time and the rest. The second half of the verse only. In the text it is about the places for ash; say so when you use it more widely |
-| Someone is told that the mark of ash is not for their class | **7.8** | ब्राह्मणो वा क्षत्रियो वा वैश्यो वा शूद्रो वा तद्भस्मधारणादेतच्छब्दस्य रूपं यस्यां तस्यां ह्येवावतिष्ठते | Whether Brahmin or Kshatriya or Vaishya or Shudra, from the wearing of that ash the form of this word stays in whatever (body) it may be. The second part of the passage only. It names all four classes alike, where part 5 divides them; it does not name those outside the four |
-| Closing a reading, where worshipers of Vishnu and of Shiva sit together | **8.9** | तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः । दिवीव चक्षुराततम् | The wise always see that highest place of Vishnu, like an eye stretched out in the sky. The verse without its opening words. A text of Shiva's worshipers ends with a verse to Vishnu |
+| Someone is told that the mark of ash is not for their class | **7.8** | यस्य कस्यचिच्छरीरे यावन्तो रोमकूपास्तावन्ति लिङ्गानि भूत्वा तिष्ठन्ति ब्राह्मणो वा क्षत्रियो वा वैश्यो वा शूद्रो वा तद्भस्मधारणादेतच्छब्दस्य रूपं यस्यां तस्यां ह्येवावतिष्ठते | In the body of anyone at all, as many pores of the hair as there are, so many lingas come to be and stay. Whether Brahmin or Kshatriya or Vaishya or Shudra, from the wearing of that ash the form of this word stays in whatever (body) it may be. The whole passage. It opens with "anyone at all" and names all four classes alike, where part 5 divides them |
+| Closing a reading, where worshipers of Vishnu and of Shiva sit together | **8.9** | तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः । दिवीव चक्षुराततम् | The wise always see that highest place of Vishnu, like an eye stretched out in the sky. The verse without its opening words. A text of Shiva's worshipers ends with two verses on the highest place of Vishnu, this one and 8.10 |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
@@ -702,12 +711,13 @@ agree.
 | 2.19 | Speaks of "having burned the body with the fire of Shiva" to become deathless: to someone who harms themselves or thinks of ending their life it is dangerous. It is an inner picture of yoga and never something to do. Never guidance |
 | 3.2 | Lists cows unfit for the rite, "with misshapen limbs, a mad one", "one without a calf", "one that is sick": turned on a person who is disabled, ill or without children it wounds. The dung is for a rite; on a wound, on broken skin or on a newborn it can carry infection. Never guidance |
 | 3.6 | Has the keeper of a vow fast on the fourteenth day of the moon: to someone ill, pregnant, diabetic or with an eating disorder a fast can do harm. It is a step of an old rite and no advice. Never guidance |
-| 3.11, 3.29, 4.2 to 4.6, 4.8, 4.11, 4.12 | Tells how ash or what comes from the cow is put on the body or made ready for it: to someone with a wound, broken skin, a burn or a newborn child it is a danger if taken as advice, since it can carry infection. It is a rite and heals nothing. Never guidance |
+| 3.11, 3.29, 3.34, 4.2 to 4.6, 4.11, 4.12 | Tells how ash or what comes from the cow is put on the body or made ready for it: to someone with a wound, broken skin, a burn or a newborn child it is a danger if taken as advice, since it can carry infection. It is a rite and heals nothing. Never guidance |
 | 3.38 | Says that ash "would cut away all sin" and "gives liberation": to someone burdened by guilt it takes the place of help and of making amends, and to someone who was wronged it can sound as if the wrong were gone. This is not promised by us. Never guidance |
 | 4.7 | Has a rule of its own "for a man of the royal class", who leaves out the face: it divides people by birth. Dusting the body with ash is a rite; on a wound, on broken skin or on a newborn it can carry infection. Never guidance |
 | 4.9 | Counts "touching a woman, one who is neither man nor woman" with touching a vulture, a cat or a mouse, as things that call for a bath: it demeans women and transgender and intersex people as unclean. No one's touch defiles. It is a rule of its time and never to be repeated to or about anyone. Never guidance |
 | 4.10 | Forbids the dusting "at the sight of someone (called) lowest-born": it treats a person as a stain by being seen, and to anyone from a community called untouchable it is a deep insult. No one's sight defiles. Never guidance |
 | 4.15 | Gives the Brahmin one rule, the Kshatriya another, and says nothing of anyone else: it divides people by birth, which wounds someone shut out by caste. Never guidance |
+| 4.17 | Puts ash "on the two eyes, on the nose and mouth": taken as advice it can hurt the eyes and the breath. It is a rite and heals nothing. Never guidance. |
 | 4.37 | Says that ash "destroys all sin, even what was gained in another birth": to someone ill or bereaved it can sound as if they had earned it, and to someone who was wronged as if the wrong were wiped away. This is not promised by us. Never guidance |
 | 4.38 | Speaks of "the sin made by diseases of the ear": to someone deaf, hard of hearing or ill, or to the parent of a sick child, it ties an illness to sin. An illness is no sin, and ash does not heal it. Never guidance |
 | 4.39 | Names sins "done by the penis" and "by the anus" that ash is said to take away: to a survivor of sexual abuse it makes little of the deed, and to a gay person it can sound like a judgment. Ash undoes nothing. Never guidance |
@@ -726,7 +736,8 @@ agree.
 | 5.16 | Says that "those who revile the tripundra revile Shiva himself": it turns a remark about a mark into an insult to God, and such a charge can put a person in danger. Never guidance |
 | 5.17 | Cries shame on "a forehead without ash", "a village without a temple of Shiva" and knowledge that is not of Shiva: it shames a person, a family or a village for another faith or for none. Never guidance |
 | 5.18 | Says that "one joined with ash has strength at all times": to someone weak or ill it raises a false hope, and it can sound as if they lacked devotion. Ash gives no strength to the body. Never guidance |
-| 5.19, 5.20 | Praises one who dusts the whole body with ash or lies down on it: to someone with burns, a skin illness or trouble breathing it is dangerous as advice, and no fault is burned away by it. It is a practice of ascetics of one tradition. Never guidance |
+| 5.19 | Says that "faults are burned away by contact with the fire of ash": to someone burdened by guilt it can take the place of making amends, and to someone with burns or a skin illness the bath of ash is dangerous as advice. Ash burns away no fault. Never guidance. |
+| 5.20 | Praises one who dusts the whole body with ash or lies down on it: to someone with burns, a skin illness or trouble breathing it is dangerous as advice, and no fault is burned away by it. It is a practice of ascetics of one tradition. Never guidance |
 | 6.2 | Tells how kinsmen killed a man turned into a fly "in oil" and how his widow is told "enough of grief" and promised that ash "will bring him to life": to someone bereaved, or to the family of someone gravely ill, it is cruel. It is a story in praise of ash. This is not true of anyone: the dead do not come back. Never guidance |
 | 6.3 to 6.5 | Tells of the dead brought back to life by ash: to someone bereaved, dying or gravely ill it raises a hope that nobody can keep. It is a story in praise of ash and is not true as a promise. Never guidance |
 | 6.6 | Tells that all the gods, seeing a bride, "were sick with desire", and that ash quieted this and "the killing of a Brahmin": to someone who was harassed or assaulted, or who lost a person to a killing, it makes the wrong a stain to wipe off, and nobody asks the woman. Never guidance |
@@ -734,7 +745,7 @@ agree.
 | 6.10, 6.14, 6.15 | Has Vishnu take ash from Shiva and go to him for refuge or devotion: to a worshiper of Vishnu it puts their god down. It is one side's story. Never guidance |
 | 6.11, 6.12 | Tells how Vishnu ate ash at Shiva's word: it is part of a story about gods, and to someone ill, or who eats what is not food, it is dangerous as advice, since eating ash can do harm. To a worshiper of Vishnu it puts their god down. Never guidance |
 | 6.13 | Says that Vishnu "in a moment became the color of a pure pearl" and "had a white glow" from then on: to someone shamed for dark skin it can sound as if white were better, and Krishna, whose name Vasudeva is, is loved as dark. Never guidance |
-| 6.18 | Says that the text "fulfills every desire" and "carries across death": to someone gravely ill or in need it raises a false hope. That no fee is enough for the teacher, and that "whatever cow one gives with faith" is due, can be used to press a student for money. Never guidance |
+| 6.18 | Says that the text "fulfills every desire" and "carries across death": to someone gravely ill or in need it raises a false hope. That the whole earth "is not enough for the teacher's fee", and that "whatever cow one gives with faith" is the fee, can be used to press a student for money. Never guidance |
 | 7.2, 7.6 | Says that wearing ash purifies and frees: to someone burdened by guilt it can take the place of making amends, and to someone who was wronged it can sound as if a mark set it right. This is not promised by us. Never guidance |
 | 7.4 | Says that "from the wearing of that ash alone liberation comes" and that such a person "does not return again": to someone dying, bereaved or thinking of ending their life it can make not coming back sound like the thing to wish for. It is not promised by us. Never guidance |
 | 7.14 | Says that "one who lies on a bed of ash" gains union with Shiva and "does not return again", and that ash equals bathing in every sacred place: to someone dying, bereaved or thinking of ending their life it can sound like a call, and lying on ash harms the skin and the breath. None of it is promised by us. Never guidance |
@@ -747,19 +758,21 @@ agree.
 | 8.8 | Tells of an abode "where death does not enter, where sorrows do not enter", from which yogis "do not turn back": to someone thinking of ending their life it can sound like a call to go there, and to someone dying or bereaved like a promise nobody can make. Never guidance |
 
 The rest of the text (1.1, 1.3 to 1.14, 2.1 to 2.12, 2.14 to 2.16, 3.1, 3.3 to 3.5, 3.7 to 3.10, 3.12 to 3.28, 3.30 to
-3.37, 4.1, 4.13, 4.14, 4.16 to 4.36, 4.41, 5.1, 5.4, 5.7, 5.9, 6.1, 6.7, 6.8, 6.16, 6.17, 7.1, 7.3, 7.5, 7.7 to 7.13,
-7.15, 7.16, 8.1, 8.6, 8.9, 8.10) carries no caution. Of it, 2.2, 2.12, 4.14, 4.31, 7.8, 8.9 are in Index A and 1.1,
-6.17 in Index B. 1.3 to 1.14 are questions and answers and the origin of ash, 2.1, 2.3 to 2.11 and 2.14 to 2.16 teach
-fire and soma, the rest of part 3 and of part 4 gives the steps, mantras, places and deities of the rite, 5.1, 5.4,
-5.7 and 5.9 say whose ash comes from where, 6.1, 6.7, 6.8 and 6.16 belong to the stories, 7.1, 7.3, 7.5, 7.7, 7.9 to
-7.13, 7.15 and 7.16 are questions and short answers, and 8.1, 8.6 and 8.10 frame the praise of study; they are in no
-index.
+3.33, 3.35 to 3.37, 4.1, 4.8, 4.13, 4.14, 4.16, 4.18 to 4.36, 4.41, 5.1, 5.4, 5.7, 5.9, 6.1, 6.7, 6.8, 6.16, 6.17,
+7.1, 7.3, 7.5, 7.7 to 7.13, 7.15, 7.16, 8.1, 8.6, 8.9, 8.10) carries no caution. Of it, 2.2, 2.12, 4.14, 4.31, 7.8,
+8.9 are in Index A and 1.1, 6.17 in Index B. 1.3 to 1.14 are questions and answers and the origin of ash, 2.1, 2.3 to
+2.11 and 2.14 to 2.16 teach fire and soma, the rest of part 3 and of part 4 gives the steps, mantras, places and
+deities of the rite, 5.4 and 5.7 say whose ash comes from where, 5.1 names the mantra and the marks, 5.9 honors one
+who wears the mark even once, 6.1, 6.7, 6.8 and 6.16 belong to the stories, 7.1, 7.3, 7.5, 7.7, 7.9 to 7.13, 7.15 and
+7.16 are questions and short answers, and 8.1, 8.6 and 8.10 frame the praise of study; they are in no index.
 
-**Leads tested.** Every lead held and none was dropped. The lead on infection is one caution for 3.11, 3.29, 4.2 to
-4.6, 4.8, 4.11 and 4.12, and stands inside the cautions of 3.2 and 4.7; in 4.9 and 4.10 the insult is named alone,
-since it must not stand behind a word on hygiene, and rule 4 covers the ash. Added on reading every passage: 5.18
+**Leads tested.** Every lead held and none was dropped. The lead on infection is one caution for 3.11, 3.29, 3.34, 4.2
+to 4.6, 4.11 and 4.12, and stands inside the cautions of 3.2 and 4.7; in 4.9 and 4.10 the insult is named alone, since
+it must not stand behind a word on hygiene, and rule 4 covers the ash. Added on reading every passage: 5.18
 (strength), 6.10, 6.14 and 6.15 (Vishnu placed below Shiva), 7.2 and 7.6 (freed by ash) and 8.2 (purified by study).
-Cow urine in 3.8 and 3.9 and the feeding of Brahmins in 3.23 are steps of the rite; rule 4 covers the first.
+Added at the second reading: 3.34 (ash on the whole body) and 4.17 (ash on the eyes, nose and mouth); 4.8, a list of
+times, lost its caution. Cow urine in 3.8 and 3.9 and the feeding of Brahmins in 3.23 are steps of the rite; rule 4
+covers the first.
 
 **MAP candidates.** No row is added to `MAP.md` yet. For a later change:
 
@@ -797,12 +810,15 @@ Cow urine in 3.8 and 3.9 and the feeding of Brahmins in 3.23 are steps of the ri
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
   opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
   ours.
+- **2027-01-02, second reading of stage 4.** A second reader read all 178 passages against the introduction, the
+  indexes, the MAP candidates and the caution lines. The introduction now names 2.17 to 2.19, 4.38, 5.17, 6.14, 6.15 and
+  8.7 and explains Shudra and Brahmin; the Index A rows of 7.8 and 8.9 changed; cautions were added to 3.34 and 4.17,
+  removed from 4.8 and reworded in 5.19, 68 passages in all; the label of 5.8 changed. No Sanskrit, English line or
+  status was changed. The introduction is approved after this cross review (Rajesh Namase, 2026-12-29: introductions are
+  reviewed by a second reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** a second reader (Muse, 2026-12-30) checked the introduction, and the corrections are in. No
-  second reader has yet checked the indexes and the caution lines.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

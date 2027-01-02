@@ -7,8 +7,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-27. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text रुद्रहृदयोपनिषत्, "the Upanishad of Rudra's heart", so that is the registry's
 Devanagari title, and the library's English title follows it. The 1925 Nirnaya Sagar print adds ॥ ८८ ॥, its number in
@@ -19,7 +19,7 @@ number 85 of the 108. The word हृदय does not occur in the 51 stored pass
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Rudrahridaya Upanishad is a short verse text on Rudra, a name of the god Shiva, and on the one consciousness
 > that it finds in Shiva and in every living being. Shuka bows to his father Vyasa and asks which god is in all the
@@ -30,21 +30,26 @@ Guide with a `Guide: yes` line.
 > and woman, sun and shadow, day and night, sacrifice and altar, tree and vine, scent and flower, and the linga, a
 > sign of Shiva, and its base (17 to 23). In several of these pairs Uma is given the lesser place, as shadow to the
 > sun and night to the day, in the terms of that time. The text says that whoever says "Revered Rudra, Rudra, Rudra"
-> is freed from all sins (16), and even that a killer of a Brahmin is freed by this mantra (sacred words) in the
-> middle of water (25). That is not true: no word undoes a killing, and nobody should go into deep water for it.
+> is freed from all sins (16), and even that a killer of a Brahmin, a member of the priestly class, is freed from all
+> sins by uttering the mantra (sacred words) made of the greetings to Rudra and Uma in the middle of water (24, 25).
+> That is not true: no word undoes a killing, and nobody should go into deep water for it.
 >
 > From 26 the text turns to knowledge. The highest Brahman, the highest reality, is the ground of all and out of the
 > range of speech and mind (26). Two kinds of knowledge are named, a lower one, the Vedas (the oldest sacred
-> collections) and the studies that go with them, and a higher one by which the self is reached (28 to 30). The round
-> of birth and death, it says, ends only through knowledge and never through action, and one should go in due form to
-> a teacher learned in the Veda and grounded in Brahman (35). That puts no teacher beyond question. Three old pictures
-> explain this. The syllable that carries across is the bow, the self the arrow and Brahman the target; one who does
-> not waver hits it and becomes one with it, like the arrow in its target (38). Two birds stand together in one body,
-> and only one of them eats the fruit of its deeds (41). The space in a pot and the space in a hut are supposed by a
-> division of space, and in the same way, it says, the living being and Shiva are supposed (43). So, the text says,
-> consciousness is always one (45), and one who fully knows that oneness does not grieve, is not deluded, and goes to
-> Shiva alone, nondual, the highest bliss (46). The hard part is that last step: people who know a great deal still
-> grieve, and grief is no sign of a failed faith or a poor understanding.
+> collections) and the studies that go with them, and a higher one by which the self is reached (28 to 30). All the
+> worlds, it says, only appear as if true, like a snake seen where there is a rope (34). That sets the worlds beside
+> the one reality behind them, and it does not make anyone's pain or danger unreal. The round of birth and death, it
+> says, ends only through knowledge and never through action, and one should go in due form to a teacher learned in
+> the Veda and grounded in Brahman (35). That puts no teacher beyond question. Three old pictures explain this. The
+> syllable that carries across is the bow, the self the arrow and Brahman the target; one who does not waver hits it
+> and becomes one with it, like the arrow in its target (38). Two birds stand together in one body, and only one of
+> them, the living being, eats the fruit of its deeds (41). That is no judgment on anyone who suffers: nobody can say
+> that a person's pain was earned. The space in a pot and the space in a hut are supposed by a division of space, and
+> in the same way, it says, the living being and Shiva are supposed (43). So, the text says, consciousness is always
+> one (45), and one who fully knows that oneness does not grieve, is not deluded, and goes to Shiva alone, nondual,
+> the highest bliss (46). The hard part is the claim that such a person does not grieve: people who know a great deal
+> still grieve, and grief is no sign of a failed faith or a poor understanding. The text also says that one who knows
+> is freed (34), goes to everlasting Shiva (37) and becomes Brahman itself (51). We do not promise any of this.
 
 ## Numbering
 
@@ -258,9 +263,9 @@ Places marked as uncertain:
 3. Hard lines apply: a line supports the point and never labels a person. 5 honors Vishnu and Shiva together, while 4,
    12 and 14 give Vishnu the lower place; quote the first for what the two share, and never the others to rank one god
    over another.
-4. **The text speaks of the one self, not of any single person, and it is no treatment.** Never hand "I am the ground
-   of the whole world" (47) to someone in mania or psychosis. Never use 46 or 47 to tell a grieving person that they
-   should be past grief.
+4. **What the text says of one who knows is its own belief; it gives no person a god's power or rank, and it is no
+   treatment.** Never hand "I am the ground of the whole world" (47) to someone in mania or psychosis. Never use 46 or
+   47 to tell a grieving person that they should be past grief.
 
 ## Index A: for groups (each passage witness-checked or better; meanings are ours)
 
@@ -268,7 +273,7 @@ Places marked as uncertain:
 |---|---|---|---|
 | Worshipers of Vishnu and of Shiva in one family | **5** | ये नमस्यन्ति गोविन्दं ते नमस्यन्ति शंकरम् । येऽर्चयन्ति हरिं भक्त्या तेऽर्चयन्ति वृषध्वजम् | Those who bow to Govinda bow to Shankara. Those who worship Hari with devotion worship the one whose banner is the bull. The whole verse. Govinda and Hari are Vishnu; Shankara and the one with the bull banner are Shiva. Never go on to 6, which turns it into a reproach |
 | Three gods, and the question whether they are rivals | **13** | अस्य त्रैलोक्यवृक्षस्य भूमौ विटपशाखिनः । अग्रं मध्यं तथा मूलं विष्णुब्रह्ममहेश्वराः | Of this tree of the three worlds, with its boughs and branches on the earth, the top, the middle and the root are Vishnu, Brahma and Maheshvara. The whole verse. One tree with three parts; Maheshvara is Shiva |
-| A greeting to Shiva and the goddess together, among their worshipers | **22** | रुद्रो गन्ध उमा पुष्पं तस्मै तस्यै नमो नमः | Rudra is the scent, Uma is the flower: to him, to her, we bow, we bow. The second half of the verse only. A pair where neither is anything without the other |
+| A greeting to Shiva and the goddess together, among their worshipers | **22** | रुद्रो गन्ध उमा पुष्पं तस्मै तस्यै नमो नमः | Rudra is the scent, Uma is the flower: to him, to her, we bow, we bow. The second half of the verse only. One of the pairs in which 17 to 23 greet the two together |
 | Someone asks what the highest is, beyond any one name | **26** | सर्वाधिष्ठानमद्वन्द्वं परं ब्रह्म सनातनम् । सच्चिदानन्दरूपं तदवाङ्मनसगोचरम् | The ground of all, free of pairs, is the highest Brahman, everlasting. Its form is being, consciousness and bliss; it is out of the range of speech and mind. The whole verse. A mark of the tradition's own teaching, not a point to win a debate with |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
@@ -276,7 +281,7 @@ Places marked as uncertain:
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
 | Settling to one practice instead of trying many | **38** | धनुस्तारं शरो ह्यात्मा ब्रह्म तल्लक्ष्यमुच्यते । अप्रमत्तेन वेद्धव्यं | The syllable that carries across is the bow, the self is the arrow, and Brahman is called the target. It is to be hit by one who does not waver. The verse without its last three words. तार, "that which carries across", is the syllable Om. Mundaka 2.2.4 has the same picture |
-| Busy with what I do and get, I forget the one who looks on | **41** | द्वौ सुपर्णौ शरीरेऽस्मिन् जीवेशाख्यौ सह स्थितौ | Two birds, named the living being and the Lord, stand together in this body. The first half of the verse only. Mundaka 3.1.1 has the fuller picture. Never turn the second half on someone who suffers, as if they had earned it |
+| Busy with what I do and get, I forget the one who looks on | **42** | केवलं साक्षिरूपेण विना भोगं महेश्वरः । प्रकाशते स्वयं | Maheshvara, without enjoyment, shines of himself, simply as the witness. The first sentence of the verse only. Maheshvara is Shiva; 41 names him as the second of two birds in one body, and Mundaka 3.1.1 has the fuller picture |
 
 ## Do not use in groups
 
@@ -294,26 +299,27 @@ not listed as a reason here. The table is made from the caution lines in the ver
 | 25 | Says that a "killer of a Brahmin", uttering the mantra "in the middle of water, is freed from all sins": to the family of someone killed it wounds, and to someone who did harm it can sound like leave. It is never a practice to try: deep water is a danger, above all to someone thinking of ending their life. Never guidance |
 | 34 | Says that all things appear "as if true", "like the snake in a rope": to someone for whom the world feels unreal, or who sees or hears what others do not, it can make that worse, and to someone in real danger it can sound as if the danger were imagined. Never guidance |
 | 35 | Says that the round of birth and death is destroyed "only through knowledge, never through action": to someone whose life is work and care for others it can sound as if what they do were worth nothing. It speaks of liberation alone, and it is no reason to put a teacher beyond question. Never guidance |
-| 46, 47 | Says that one who knows the oneness of consciousness is free of grief: to someone bereaved or in depression it can sound as if grief were a lack of understanding. That the sage is the ground of the whole world is said of the one self; to someone in mania or psychosis it can feed the delusion. Never guidance |
+| 41 | Says that the living being "eats the fruit of karma": to someone bereaved, ill or suffering it can sound as if they were to blame for it. Never guidance |
+| 46, 47 | Says that one who knows the oneness of consciousness is free of grief: to someone bereaved or in depression it can sound as if grief were a lack of understanding. The sage of 47 is certain, "I am the ground of the whole world": to someone in mania or psychosis it can feed the delusion. That is the text's own belief about one who knows, and it gives no person a god's power or rank. Never guidance |
 | 48 | Says that those "whose faults have worn away" see the witness within, and that others, "covered over by maya, do not": to someone who sees nothing in meditation, or does not share the faith, it calls that a fault of their own. Never guidance |
-| 51 | Says that one who knows "becomes Brahman itself": to someone who believes they are God it can feed the delusion. It is said of the one self, not of any one person. Never guidance |
+| 51 | Says that one who knows "becomes Brahman itself": to someone who believes they are God it can feed the delusion. That is the text's own belief about one who knows, and it gives no person a god's power or rank. Never guidance |
 
-The rest of the text (1 to 5, 7, 9 to 15, 17, 18, 20 to 24, 26 to 33, 36 to 45, 49, 50) carries no caution. Of it, 5,
-13, 22, 26 are in Index A and 38, 41 in Index B. 1 and 2 are the question, 3, 4, 7, 9 to 12, 14 and 15 match the gods
-with each other and with the self, 17, 18, 20, 21, 23 and 24 are greetings to the divine pair, 27 to 33, 36, 37, 39
-and 40 teach the higher knowledge, and 42 to 45, 49 and 50 reason about the oneness of consciousness; they are in no
-index.
+The rest of the text (1 to 5, 7, 9 to 15, 17, 18, 20 to 24, 26 to 33, 36 to 40, 42 to 45, 49, 50) carries no caution.
+Of it, 5, 13, 22, 26 are in Index A and 38, 42 in Index B. 1 and 2 are the question, 3, 4, 7, 9 to 12, 14 and 15 match
+the gods with each other and with the self, 17, 18, 20, 21, 23 and 24 are greetings to the divine pair, 27 to 33, 36,
+37, 39 and 40 teach the higher knowledge, and 43 to 45, 49 and 50 reason about the oneness of consciousness; they are
+in no index.
 
 **Leads tested.** The leads in 16, 19, 25, 34, 35, 46 and 47 held and none was dropped; 46 and 47 share one caution.
 Added on reading every passage: 6 (a reproach to worshipers of Vishnu), 8 (all things sorted as male or female), 48
-(others called deluded) and 51 (becoming Brahman). 4, 12 and 14 place Vishnu below Shiva without a hard word, and rule
-3 covers them.
+(others called deluded) and 51 (becoming Brahman). Added at the second reading: 41 (the fruit of karma), as in
+Annapurna 4.32, the same verse. 4, 12 and 14 place Vishnu below Shiva without a hard word, and rule 3 covers them.
 
 **MAP candidates.** No row is added to `MAP.md` yet. For a later change:
 
 - Worshipers of Vishnu and of Shiva together, for a group that shares the tradition: Rudrahridaya 5 and 13 (Index A).
 - One aim in practice: Rudrahridaya 38 (Index B), beside Mundaka 2.2.4.
-- The one who looks on: Rudrahridaya 41 (Index B), beside Mundaka 3.1.1.
+- The one who looks on: Rudrahridaya 42 (Index B), beside Mundaka 3.1.1.
 
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
 
@@ -341,12 +347,15 @@ Added on reading every passage: 6 (a reproach to worshipers of Vishnu), 8 (all t
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
   opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
   ours.
+- **2027-01-02, second reading of stage 4.** A reader who had not written stage 4 tested the introduction, the
+  indexes, the MAP candidates and the cautions against every passage. Changed: four places in the introduction (the
+  mantra of 25, the teaching of 34, the fruit of deeds in 41, the promises to one who knows), a new caution on 41, the
+  cautions on 46, 47 and 51, the note on 22 in Index A, and 42 for 41 in Index B and the MAP candidates. 12 passages
+  now carry a caution. No Sanskrit, English line or status was changed. The introduction is approved after this cross
+  review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** a second reader (Muse, 2026-12-30) checked the introduction, and the corrections are in. No
-  second reader has yet checked the indexes and the caution lines.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

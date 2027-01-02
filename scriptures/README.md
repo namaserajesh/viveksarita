@@ -13,7 +13,7 @@ never to use in a group.
 | Niti | [Vidura Niti](niti/vidura-niti/README.md) | 558 | Mahabharata critical edition 5.33 to 5.40 |
 | Niti | [Krishna Niti](niti/krishna-niti/README.md) | 570 (a selection) | Krishna's counsel in the Mahabharata (Sabha, Udyoga, Karna, Stri and Shanti Parvas), critical edition |
 | Niti | [Niti Shataka](niti/niti-shataka/README.md) | 110 (Reading Room) | Bhartrihari, Telang's 1874 numbering, 1 to 110 straight through (`Niti Shataka 27`) |
-| Niti | [Garuda Purana Niti-sara](niti/garuda-niti-sara/README.md) | 29 (chapter 108 only; unreleased, no meanings yet) | Garuda Purana, Achara kanda, chapter.verse in the Khemraj print (`Garuda Niti-sara 108.1`; the 1890 print has 28 verses in the chapter) |
+| Niti | [Garuda Purana Niti-sara](niti/garuda-niti-sara/README.md) | 29 (chapter 108 only; unreleased: Sanskrit and our English, caution lines done, no indexes yet) | Garuda Purana, Achara kanda, chapter.verse in the Khemraj print (`Garuda Niti-sara 108.1`; the 1890 print has 28 verses in the chapter) |
 | Niti | [Arthashastra](niti/arthashastra/README.md) | 2 (a selection) | Kangle book.chapter.paragraph (`Arthashastra 9.4.26`) |
 | Ramayana | [Ramayana selection](ramayana/README.md) | 323 (a selection) | Valmiki, vulgate kanda.sarga.verse with critical-edition cross-references |
 | Vedanta | [Yoga Vasistha](vedanta/yoga-vasistha/README.md) | 195 (a selection) | Vulgate book.sarga.verse (`Yoga Vasistha 2.6.4`; book 6 as `6.1.S.V` and `6.2.S.V`), with Moksopaya cross-references |

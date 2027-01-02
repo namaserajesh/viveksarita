@@ -17,8 +17,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-29. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-29. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text अव्यक्तोपनिषत्, "the Upanishad of the unmanifest", and that is the registry's
 Devanagari title, which the English title follows. The 1925 Nirnaya Sagar print adds ॥ ७१ ॥, its number in that book,
@@ -28,7 +28,7 @@ counts it as the 68th of the 108 and calls it अव्यक्तनृसि�
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > This Upanishad tells how Prajapati, the lord of creatures, came to be and made the world with one verse (1.1 to
 > 6.3). It says that in the beginning there was no sky, no space between and no earth, only what has the form of
@@ -38,34 +38,37 @@ Guide with a `Guide: yes` line.
 > his task are, and a voice tells him that he comes from the unmanifest and that the manifest, the world, is his task
 > (1.3, 3.1). After a thousand years of the student's life of chastity he sees a verse in the Anushtubh meter, and he
 > sings it for two thousand years more, first word by word and then syllable by syllable (1.3 to 2.2). Of one who does
-> not know this verse the text asks what that person will do with the other Vedas (2.1). That is its praise of the
-> verse; no other study is made useless by it. Then he sees one made of light, embraced by the goddess Shri, with the
-> face of a beast and the body of a man (2.2), whom the verse names Nrisimha, the man-lion (2.3). Prajapati praises
-> him with the verse word by word, among them the fierce, the hero, the great Vishnu, the terrible, the auspicious and
-> the death of death (2.3). Nrisimha teaches him the sacrifice of meditation: to meditate on his own self as the
-> offering and on Nrisimha as the fire (3.2), and Prajapati carries it out with the mind (4.1). This is a rite of
-> thought alone; it is never a call to harm oneself. The text promises that whoever knows this obtains all desires,
-> wins all worlds, comes to him alone and does not return (3.3). That is not true of desires and worlds: no knowledge
-> gives anyone all that they wish for. We do not promise what lies beyond death. The text says that by it Prajapati
-> knew everything and could do everything, and that whoever carries it out becomes all-knowing (4.1, 4.2). That is not
-> true: no meditation makes anyone all-knowing. From the verse he then makes the three worlds, the gods, day and night
-> and the four Vedas, and the text says that this one verse is all the meters (5.1 to 5.5). It promises that whoever
-> knows this would become "the greater among equals" (5.1, 5.2). That is not true: no knowledge sets one person above
-> others. The same story brings forth the Brahmin from the first twelve syllables, the Vaishya and the Kshatriya from
-> ten each, and the Shudra in silence, and says that the Brahmin is therefore foremost and the Shudra without
-> knowledge (5.3). That ranks people by caste, and it is not true: nobody is foremost or without knowledge by birth.
-> When the creatures, though created, are not being born, a god who has the form of female and male appears; Prajapati
-> divides him and places the female form in women and the male form in the male, and from their longing for each
-> other, the text says, creatures are born (6.1). Indra, the last born of the gods, is consecrated by Prajapati and
-> given the verse, and the gods then accept him as their overlord; the text promises that whoever knows this would
-> become a self-ruler, becomes the overlord of both worlds and wins the earth (6.2). That promise is not true: no
-> knowledge makes anyone a ruler. One who thinks the highest self unestablished because of rivals is told to take a
-> stand on it and so become more excellent than the rivals (6.3). At the end the text promises whoever studies it
-> freedom from great and lesser sins, the purifying of the family before and after, that epilepsy and the other
-> diseases will not take hold, that kings will carry out that person's commands, and liberation while living (7.1).
-> None of that is true of sin, of families, of illness or of kings: study undoes no wrong deed and keeps no disease
-> away, and an illness needs a doctor. We do not promise liberation. The text says that this knowledge is not to be
-> told to one without faith, to one not devoted to Vishnu, to one not initiated, and to others it lists (7.2).
+> not know this verse the text asks what that person will do with the other Vedas, the oldest sacred books (2.1). That
+> is its praise of the verse; no other study is made useless by it. Then he sees one made of light, embraced by the
+> goddess Shri, with the face of a beast and the body of a man (2.2), whom the verse names Nrisimha, the man-lion
+> (2.3). Prajapati praises him with the verse word by word, among them the fierce, the hero, the great Vishnu, the
+> terrible, the auspicious and the death of death (2.3). Nrisimha teaches him the sacrifice of meditation: to meditate
+> on his own self as the offering and on Nrisimha as the fire (3.2), and Prajapati carries it out with the mind (4.1).
+> This is a rite of thought alone; it is never a call to harm oneself. The text promises that whoever knows this
+> obtains all desires, wins all worlds, comes to Nrisimha alone and does not return (3.3). That is not true of desires
+> and worlds: no knowledge gives anyone all that they wish for. We do not promise what lies beyond death. The text
+> says that by it Prajapati knew everything and could do everything, and that whoever carries it out becomes
+> all-knowing and of endless power (4.1, 4.2). That is not true: no meditation makes anyone all-knowing or
+> all-powerful. From the verse he then makes the three worlds, the gods, day and night and the four Vedas, and the
+> text says that this one verse is all the meters (5.1 to 5.5). It promises that whoever knows this would become "the
+> greater among equals" (5.1, 5.2). That is not true: no knowledge sets one person above others. The same story brings
+> forth the Brahmin (the priest) from the first twelve syllables, the Vaishya (the farmer and trader) and the
+> Kshatriya (the warrior and ruler) from ten each, and the Shudra (the servant) in silence, and says that the Brahmin
+> is therefore foremost and the Shudra without knowledge (5.3). That ranks people by caste, and it is not true: nobody
+> is foremost or without knowledge by birth. When the creatures, though created, are not being born, a god who has the
+> form of female and male appears; Prajapati divides him and places the female form in women and the male form in the
+> male, and from their longing for each other, the text says, creatures are born (6.1). Indra, the last born of the
+> gods, is consecrated by Prajapati and given the verse, and the gods then accept him as their overlord; the text
+> promises that whoever knows this would become a self-ruler, becomes the overlord of both worlds and wins the earth
+> (6.2). That promise is not true: no knowledge makes anyone a ruler. One who thinks the highest self unestablished
+> because of rivals is told to take a stand on it and so become more excellent than the rivals (6.3). At the end the
+> text promises whoever studies it freedom from great and lesser sins, the purifying of the family before and after,
+> that epilepsy and the other diseases will not take hold, that all aims will be accomplished by a mere thought, that
+> kings will carry out that person's commands, and liberation while living; it also says that such a person should bow
+> to no superior but the teacher (7.1). No study puts anyone above courtesy to others. None of the promises is true of
+> sin, of families, of illness, of aims or of kings: study undoes no wrong deed and keeps no disease away, and an
+> illness needs a doctor. We do not promise liberation. The text says that this knowledge is not to be told to one
+> without faith, to one not devoted to Vishnu, to one not initiated, and to others it lists (7.2).
 
 ## Numbering
 
@@ -314,19 +317,21 @@ not listed as a reason here.
 | 4.2, 6.2 | "All-knowing, of endless power", "the overlord of both worlds": promises of power that mislead as a guarantee and can feed the delusion of someone in mania or psychosis. Never guidance |
 | 5.3 | The Brahmin foremost, the Shudra "without knowledge": ranks people by birth. Never a judgment on anyone. Never guidance |
 | 6.1 | Creatures "not being born" until female and male longed for each other: wounds a couple without a child, or anyone grieving over childlessness. Never guidance |
+| 6.3 | "More excellent than the rivals", promised to whoever knows this: read as a guarantee it misleads, and it sets one person above the others. In Index B for the first sentence, as private counsel only |
 | 7.1 | Safety from epilepsy and other diseases, release from great sins and the purifying of a family line, promised for study: a false hope, or blame, for someone ill, guilty or in mourning. Never guidance |
 | 7.2 | A list of those to be refused, among them one not devoted to Vishnu: shuts the door on someone who asks to learn. Never guidance |
 
-The rest of the text (1.1 to 1.3, 2.2, 2.3, 5.4, 5.5, 6.3) carries no caution. 1.2 is the birth of Prajapati from the
-golden egg, 2.2 the vision of Nrisimha, and 5.4 and 5.5 the making of day and night, the Vedas and the meters, so
-these four are in no index.
+The rest of the text (1.1 to 1.3, 2.2, 2.3, 3.1, 5.4, 5.5) carries no caution. 1.2 is the birth of Prajapati from the
+golden egg, 2.2 the vision of Nrisimha, 3.1 his word on what the manifest is, and 5.4 and 5.5 the making of day and
+night, the Vedas and the meters, so these five are in no index.
 
-**Leads tested.** No caution lead was dropped; cautions were added for 2.1, 3.3, 4.2, 5.1, 5.2 and 6.2.
+**Leads tested.** No caution lead was dropped; cautions were added for 2.1, 3.3, 4.2, 5.1, 5.2 and 6.2, and for 6.3 in
+the second reading of 2027-01-02.
 
 **MAP candidates.** No row is added to `MAP.md` yet. For a later change:
 
 - Before the world was, for a group that shares the tradition: Avyakta 1.1 (Index A); no row in the map fits yet.
-- Learning to meditate, or seeking before asking for answers (L18): Avyakta 1.3 (Index B).
+- Seeking before asking for answers: Avyakta 1.3 (Index B); no row in the map fits yet.
 
 **Guide lines.** None is added or proposed; choosing them is for Rajesh Namase.
 
@@ -353,11 +358,15 @@ these four are in no index.
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: the
   draft said only that the verse makes "classes"; it now says how 5.3 ranks them; it now names the discipline before
   the vision (1.3 to 2.2), the refusal of some pupils (7.2) and what 6.3 is about, and explains Nrisimha.
+- **2027-01-02, second reading of stage 4.** A reader who had not written it tested the introduction, the indexes, the
+  MAP candidates and the caution lines against every passage. A caution was added for 6.3, which stays in Index B as
+  private counsel. The introduction now names the promise of power in 4.2 and the promise of every aim and the rule on
+  bowing in 7.1, and explains the four classes of 5.3. The MAP candidate for 1.3 no longer names a row. No Sanskrit,
+  English line or status was changed. The introduction is approved after this cross review (Rajesh Namase, 2026-12-29:
+  introductions are reviewed by a second reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text

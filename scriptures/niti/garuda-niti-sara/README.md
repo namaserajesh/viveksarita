@@ -7,8 +7,9 @@ chapter for the Puranas conduct chapters (GitHub issue #234, batch C1); the othe
 for review of this one.
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-29 from page images. Stage 3
-(meanings), stage 4 (indexes and cautions) and stage 5 (review) are not done, and no English line is
-stored. The text is registered in `docs/texts.json` with `released: false`, in the `reading` layer,
+(meanings) done 2027-01-02: every verse has our one-line English, read by a fresh reviewer the same day
+(see Meanings below). Of stage 4 the caution lines are done and the indexes are not; the introduction below is
+a draft, waiting for approval. The text is registered in `docs/texts.json` with `released: false`, in the `reading` layer,
 so no verse is offered as guidance and none carries a `Guide:` line.
 
 **What the chapter is.** Suta speaks (सूत उवाच before verse 1, in both prints; the speaker line is
@@ -16,8 +17,35 @@ not stored as a verse). Verse 1 promises the Niti-sara; verse 10 says Brihaspati
 Surendra (Indra). The colophon names the chapter बृहस्पतिप्रोक्तनीतिसारनिरूपणम्, "the setting out
 of the Niti-sara spoken by Brihaspati", chapter 108 of the Achara kanda of the first part of the
 Purva khanda. The verses judge company, time, friends and servants, and then wives, good and bad,
-in the terms of their time (108.18 to 108.24 and 108.27). Those verses will need caution lines at
-stage 4; none is written yet, and the text is unreleased.
+in the terms of their time (108.18 to 108.24 and 108.27). Those verses carry caution lines, and the text is unreleased.
+
+## Introduction (draft, waiting for approval)
+
+> This is one chapter of the Garuda Purana, a Sanskrit book of sacred tradition. It calls itself the Niti-sara, "the
+> essence of right conduct", good for kings and others (108.1). Brihaspati, the teacher of the gods, is said to have
+> spoken it to Indra, their lord, who became all-knowing by it (108.10). It also says that it gives long life and
+> heaven; we do not promise that (108.1).
+>
+> Much of it is about company: keep to the good, the learned and those who are not greedy, and leave the wicked
+> (108.2, 108.4, 108.12, 108.26). It warns against slander, mockery, another's goods, another man's wife and living in
+> another's house (108.13). A stranger who does good is kin, it says, and kin who does harm is a stranger (108.14).
+> Time, in its words, ripens all beings and destroys them, and cannot be escaped (108.7). The last verse asks who can
+> stay steady with a snake in the house, an illness whose treatment has been given up, and a body that passes through
+> its ages (108.29).
+>
+> Other verses are hard, and none of them is advice from us (108.4 to 108.6, 108.11, 108.16 to 108.25, 108.27,
+> 108.28). One gives war with a friend its time (108.6). One tells the reader to keep far from a shudra, a member of
+> the class set to serve, for knowing how to read and write (108.5). One has brahmins, the priestly class, worshiped
+> along with the gods, and says that the horse sacrifice destroys great sins; no rite undoes a wrong (108.11). One
+> counts as a son only a son who lives, which can wound a bereaved parent (108.16). One calls a life without virtue
+> and dharma, what is right, fruitless; we say that of no one's life (108.17).
+>
+> Supporting a wicked woman is said to bring a learned man to grief (108.4). A wife is praised for pleasing speech,
+> devotion, desire in her season, and eating, speaking and asking little (108.16, 108.18 to 108.21, 108.24). A
+> quarrelsome or unfaithful wife is called old age, and a wicked one death itself (108.22, 108.23, 108.25). One verse
+> likens a woman to a snake and a tiger, holds her dark color and her cleverness against her, and says not to approach
+> her (108.27). Another says that prostitutes never love (108.28). Two verses have a meaning that is not settled
+> (108.3, 108.28).
 
 ## Numbering
 
@@ -87,6 +115,126 @@ have. Each reading is on that verse's Check line. At 108.3 the witness reading �
 one the sense expects, against the base print's अदुष्टस्य तु; the base is kept, as the reviewer
 recommended, with its note on the Check line.
 
+## Meanings
+
+Each verse carries one line of our own plain English (`EN (ours)`), written from the Sanskrit on 2027-01-02. No
+translation was opened while writing. A fresh reader wrote out a meaning of every verse from the Sanskrit before seeing
+the lines, and the corrections are in. Six verses are shared with our Chanakya Niti in whole or in part and keep that
+English where the words are the same: 108.4 (Chanakya 1.4), 108.7 (6.7), 108.15 (2.4, two quarters), 108.18 (4.13, one
+quarter), 108.25 (1.5) and 108.26 (14.20); these matches are between our stored texts, not between prints.
+
+Notes on single verses:
+
+- **108.1:** नीति is right conduct and also policy. अर्थशास्त्र is taken as the class of treatises on statecraft; it
+  can also be the title of one book, the Arthashastra. आयुः is life or lifespan; as something given, long life.
+- **108.2:** सिद्धि is success; it can also be accomplishment or perfection in a religious sense. The second half has
+  no noun of its own; सङ्ग, company, is supplied from the first.
+- **108.3:** The base print reads अदुष्टस्य, "of one who is not wicked". One verb, वर्जयेत्, governs all four things,
+  so the plain grammar tells the reader to avoid the sight of a person who is not wicked. The 1890 witness reads
+  दुष्टस्य चैव, "and of a wicked one", which is the sense the list expects; the base is kept and the doubt is marked
+  in the line. To supply a verb ("but seek the sight of one who is not wicked") would break the list, which goes on in
+  the second half under the same verb. क्षुद्रसंवाद can also be "petty talk", and दर्शन "meeting".
+- **108.4:** Chanakya Niti 1.4 with one word changed: दुष्टानां, the wicked, where Chanakya has दुःखितैः, the
+  miserable. The rest of the English is that verse's. स्त्री is woman; with भरण, support, a wife may be meant.
+- **108.5:** अक्षर is a letter or syllable, so अक्षरसंयुक्त is one who can read and write; it can also be "joined with
+  the sacred syllable", that is, with Vedic learning. Either way the verse shuns a shudra for having learning. बालिश
+  can also be "childish". The four words name the four classes: brahmins, warriors, traders and farmers, and the class
+  set to serve.
+- **108.6:** कालेन, "by time", and काले, "in time", are both taken as "in its time". कालेन रिपुणा could also be read
+  together, "with time, an enemy, (make) alliance". कार्य्यकारण can be "the reason for the task" or "effect and
+  cause". कालं क्षिपति is "lets time go by", that is, bides his time until the moment for the one or the other.
+- **108.7:** Word for word Chanakya Niti 6.7, whose English is kept. In it "all" (twice) and "others" are supplied.
+  दुरतिक्रम is strictly "hard to get past", and पचति can also be "cooks".
+- **108.8:** The first half names no subject; time is supplied from 108.7 and from the second half. वीर्य is vigor and
+  also semen: with that sense, and with the witness readings चरते and वर्द्धते, the half verse would be about
+  conception ("at times semen moves, and in time it grows in the womb"). संहरेत् is an optative, "would destroy" or
+  "will destroy".
+- **108.9:** The two compounds of the second half are terse. संग्रह is "gathering, sum", so the first may be time
+  counted in large sums. सूक्ष्मचारान्तर is taken as "another movement, a subtle one"; it can also be "the interval of
+  a subtle movement".
+- **108.10:** The Daityas are the demons who fight the gods. आप्नुयात् is an optative after a past verb, so "could
+  win" or "would win"; हत्वा is "having killed". दिवम् is heaven or the sky.
+- **108.11:** राजर्षिब्राह्मण can also be split in three: kings, sages and brahmins. महापातक, great sin, is the term
+  for the gravest class of sins. महापातकनाशनम् is neuter, so it does not agree with the word अश्वमेध itself; it goes
+  with the act of sacrificing (यष्टव्यम्), which stands nearest, or with the worship (पूजनम्), or with both.
+- **108.12:** उत्तम is "best, highest"; the verse does not say best in what, and a reader could take it as rank.
+- **108.13:** One verb, कुर्वीत, "do", with न, governs all five things; "have anything to do with" is used to cover
+  them in one English phrase. परार्थ can also be "another's affairs". परिहास is joking or jesting as well as mockery;
+  the witness reads परिहासं परस्त्रिया, "joking with another man's wife". परस्त्री is "another's woman", in use the
+  wife of another man.
+- **108.14:** हितवान् is "having what is good", taken as "who does good"; it can also be "who wishes one well".
+- **108.15:** The father and friend clauses are word for word those of Chanakya Niti 2.4 and keep its English ("for
+  them" is left off, since no sons are named here). जीव्यते is "one lives"; it can also mean "one makes a living".
+- **108.16:** प्रियं ब्रूते is strictly "says what is pleasant"; "speaks kindly" is the library's English for such
+  words. जीवति is "lives", as in 108.17; "makes his living" is possible but less direct.
+- **108.17:** The first half has the words of Chanakya Niti 14.13 in another order. गुणाः is plural and जीवति
+  singular, so the one who lives is सः, "he", both times, and यस्य is "who has". The second half has other words in
+  Chanakya (जीवितं निष्प्रयोजनम्, has no purpose).
+- **108.18:** Built like Chanakya Niti 4.13, and the last quarter, सा भार्या या पतिव्रता, is that verse's second
+  quarter with its English.
+- **108.19:** The sentence runs on through 108.20 to 108.21. नित्य stands apart from स्नाता without an ending and is
+  read with it, "always bathed". भुक्ता is by form "eaten", here "one who has eaten"; भाषी is a masculine form used of
+  a woman. The witness and the base print's own footnotes have हिता स्नाता, "kind, bathed", and भाषिणी. मङ्गल can be
+  auspicious marks, ornaments or rites.
+- **108.20:** The sentence runs on from 108.19 to 108.21; "(A wife who is)" is repeated so that the line can be read
+  alone. ऋतु is the fertile time after a woman's period. पतिप्रिया can also be "to whom her husband is dear".
+- **108.21:** The end of the sentence begun in 108.19. The lord of the gods is Indra (108.10). "(A wife)" is repeated
+  so that the line can be read alone.
+- **108.22:** विरूपाक्षी is "with misshapen eyes", ugly or squinting. स्या is odd: it can be an old pronoun, "she", or
+  stand for स्यात्, "may be"; the witness prints वादास्या as one word, "in whose mouth is one answer after another".
+  The sense is the same each way. कश्मल is foul or dirty.
+- **108.23:** श्रितान्यञ्च is divided श्रिता अन्यम् च. अन्यम् is masculine, so "another man"; श्रिता can also be
+  "relying on". The witness reads श्रितान्यत्र, "has gone elsewhere".
+- **108.24:** The last quarter has the pattern of 108.22 and 108.23, where the thing named is denied its own name.
+  गुणज्ञा is one who can tell and value merit, perhaps her husband's.
+- **108.25:** Word for word Chanakya Niti 1.5, whose English is kept.
+- **108.26:** Chanakya Niti 14.20 but for the last word: अनित्यताम्, "impermanence", here, where Chanakya has
+  अनित्यतः. Three quarters keep that verse's English; the last quarter differs because the word does.
+- **108.27:** The first line is read व्यालीकण्ठप्रदेशा हि अपि च; the base prints it joined and one syllable short.
+  सेव्या is "to be approached, served or courted". कराला is "gaping" or "dreadful". विदग्धा is "clever", a word of
+  praise elsewhere, here counted among her faults; it can also be "artful", and by its root "burnt". परपुर is
+  another's town or another's house. कृष्णा is "dark" or "black", said of her color. The Sanskrit does not say whether
+  one woman has all these marks or each is a separate case.
+- **108.28:** The print's words (सीतापहौ ह्यतपयैव)?, with its own brackets and question mark, cannot be construed.
+  हैमे after them is "in what is of snow" or "in what is of gold"; a word for heat before it would make a fourth
+  impossible thing, heat in snow, but none can be read with certainty. सुतोके is taken as सु + तोक, "a good child";
+  why attachment there should need fate is not clear, so that word is uncertain too. वेश्यासु रागः is taken as love
+  felt by prostitutes, because in each pair the place named is where the thing would arise; it can also be "love for
+  prostitutes should never be".
+- **108.29:** चिकित्साविनिवर्त्तित is taken as an illness that treatment has given up, which suits the list of
+  dangers; by form it can as well be an illness "turned back by treatment", that is, cured. अन्वित is "joined with";
+  "passes through" fills it out. विनिवर्त्तित is "turned back". काल is time and also death. धृति is steadiness,
+  firmness or calm. असौ adds "that one" and is left out of the English.
+
+## Do not use in groups
+
+20 of the 29 verses carry a caution line, in the verse file:
+
+| Verse | Why |
+|---|---|
+| 108.1 | religion-specific: it promises long life and heaven from the teaching; we do not promise that. |
+| 108.3 | its meaning is unsettled: as the base print has it, the line says to avoid the sight of one who is not wicked; the 1890 print says "who is wicked". |
+| 108.4 | misogyny. |
+| 108.5 | caste; insult to a group (it tells the reader to shun a shudra for being able to read and write). |
+| 108.6 | private counsel only: in a dispute it reads as leave to turn on a friend when the time suits. |
+| 108.10 | religion-specific (gods and demons). |
+| 108.11 | caste; religion-specific: brahmins are to be worshiped along with the gods, and a rite that kills a horse is said to destroy great sins; no rite undoes a wrong. |
+| 108.16 | wounds a bereaved parent (it counts as a son only one who lives); misogyny (it counts as a wife only one whose speech pleases). |
+| 108.17 | calls the life of one without virtue and dharma fruitless: to someone in despair or shame it can read as a verdict that their life is worth nothing. |
+| 108.18 | misogyny. |
+| 108.19 | misogyny (it praises a wife for eating little and speaking little); never to a woman or girl about how much she eats. |
+| 108.20 | misogyny; sexual content. |
+| 108.21 | misogyny (the praise rests on the list in 108.19 and 108.20). |
+| 108.22 | misogyny; insult (it mocks a woman's eyes and calls her old age). |
+| 108.23 | misogyny; an accusation of unfaithfulness. |
+| 108.24 | misogyny (a wife is dear for following and for asking little). |
+| 108.25 | misogyny. |
+| 108.27 | misogyny; insult (it likens a woman to a snake and a tiger, and holds her dark color, her looks, her cleverness and a confused mind against her). |
+| 108.28 | misogyny; insult to a group (it says prostitutes never love); part of the verse cannot be read. |
+| 108.29 | speaks of an illness that treatment has given up and of time closing in: never to someone ill, dying, caring for them or bereaved. |
+
+108.2, 108.7 to 108.9, 108.12 to 108.15 and 108.26 carry none.
+
 ## Corrections log
 
 - **2026-12-29, ingest.** The 29 verses were transcribed from the page images of folios 69 and 70 (leaves
@@ -111,15 +259,16 @@ recommended, with its note on the Check line.
   verse was wrong, and its folio was incomplete: the chapter begins on folio 69 and ends on folio 70.
 - **2026-12-29, registration.** The text was registered as unreleased in the `reading` layer, with
   the Khemraj print as its base edition. No meanings, indexes or caution lines were written.
+- **2027-01-02, meanings, cautions and a draft introduction.** One English line for each of the 29 verses, 20 caution
+  lines and the introduction were written from the Sanskrit and then read by a fresh reviewer: 10 English lines, 4
+  cautions and the introduction were corrected. No Sanskrit and no status changed.
 
 ## Not yet done
 
-- **Stage 3:** our own one-line English for each verse, written from the Sanskrit, then compared
-  with a pre-1930 translation.
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads
-  for whoever writes that list: 108.5 judges people by caste and calling; 108.18 to 108.24 and
-  108.27 judge wives, and 108.27 and 108.28 speak of women in harsh terms; 108.11 promises that
-  a rite destroys great sin. No verse of this text should be quoted in a group before stage 4.
+- **Meanings against a pre-1930 translation.**
+- **Stage 4, the rest:** Index A, Index B, how to use a line, and MAP rows. No verse of this text should be quoted in a
+  group before that.
+- **Introduction:** the draft above waits for approval.
 - **Chapters 109 to 115** of the Niti-sara, which wait until this chapter is corrected and a method
   that gives clean letters is agreed.
 - **Chanakya parallels**, from a pre-1930 print opened for the purpose.

@@ -13,7 +13,7 @@ The *Kaushitaki Upanishad*: 51 numbered passages in four adhyayas, prose with a 
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1925 Nirnaya Sagar print; that choice
 is ours, made for this text on 2026-12-24 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings)
 done 2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are
-listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft waiting for approval. The text is
+listed below. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is approved after cross review (see the Corrections log). The text is
 registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text कौषीतकिब्राह्मणोपनिषत्, the Upanishad of the Kaushitaki Brahmana, so that is the
@@ -27,7 +27,7 @@ meditations of his are given in 2.7 to 2.9.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft, waiting for approval)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Kaushitaki Upanishad is a teaching in four chapters on where the dead go, breath as Brahman (the highest reality), and the self that knows (1.2, 2.1, 3.2). Chitra Gargyayani, about to offer a sacrifice, questions Shvetaketu, who does not know and goes to his
 > father Aruni; father and son come together, fuel in hand, as pupils (1.1). Those who depart from this world
@@ -204,10 +204,10 @@ longest of them in 4.19: पिङ्गलस्याणिम्ना ति
 "blue" there. The last words of 4.19, आ लोमभ्य आ नखेभ्यः, also stand in Chandogya 8.8.1, with the same English, "to
 the very hairs, to the very nails". The words पूर्णमप्रवर्ति in 4.6 also stand in Chandogya 3.12.9, with the same
 English, "full and unchanging". The words कीटो वा पतङ्गो वा ("a worm, or a moth") and सिंहो वा ("a lion") in the list
-of births in 1.2 also stand in the list in Chandogya 6.9.3, in another order, with the same English words. The words स
-होवाच नाहमेतद्वेद in 1.1 also stand in Chandogya 4.4.4, with the same English, "He said: I do not know this". The
-words प्राणो ब्रह्मेति, which open 2.1 and 2.2 ("Breath is Brahman"), also open Taittiriya 3.3, where the English is
-"He knew breath as Brahman".
+of births in 1.2 also stand in the list in Chandogya 6.9.3, in another order; पतङ्ग is "winged insect" there. The
+words स होवाच नाहमेतद्वेद in 1.1 also stand in Chandogya 4.4.4, with the same English, "He said: I do not know this".
+The words प्राणो ब्रह्मेति, which open 2.1 and 2.2 ("Breath is Brahman"), also open Taittiriya 3.3, where the English
+is "He knew breath as Brahman".
 
 Notes on single lines:
 
@@ -252,12 +252,13 @@ Notes on single lines:
 - **2.1:** परिवेष्ट्री is the woman who serves a meal. गात्रम्, "limb", is what the print has where sight is first
   named; the next sentence has गोप्तृ, "guard", and that is surely what is meant. In "without asking" the print has
   अयाचमानाः, of the deities; in 2.2 and in the 1921 print the word goes with the breath. उपनिषद् is "hidden teaching",
-  as in the Chandogya. बलिं हरन्ति is "bring tribute", as in Chandogya 2.21.4. भिक्षित्वा लब्ध्वा is divided
-  भिक्षित्वा अलब्ध्वा, "having gotten nothing", which the letters allow; as the print spaces it, it would be "having
-  gotten". धर्मो याचतः is read धर्मोऽयाचतः, "the dharma of one who does not ask": the print leaves out the avagraha in
-  1.6 (सोहम्) and 2.9 (विशोत्सि) too, the teaching just given is न याचेत्, "one should not ask", and the commentary of
-  the 1921 print has the offer made to one who has not asked. Read as printed, the words would be "of one who asks".
-  अनन्तरः, "the next one", is singular beside a plural verb. "At all" carries एव.
+  as in the Chandogya. बलिं हरन्ति is "bring tribute"; the same words in Chandogya 2.21.4 are "bring gifts".
+  भिक्षित्वा लब्ध्वा is divided भिक्षित्वा अलब्ध्वा, "having gotten nothing", which the letters allow; as the print
+  spaces it, it would be "having gotten". धर्मो याचतः is read धर्मोऽयाचतः, "the dharma of one who does not ask": the
+  print leaves out the avagraha in 1.6 (सोहम्) and 2.9 (विशोत्सि) too, the teaching just given is न याचेत्, "one
+  should not ask", and the commentary of the 1921 print has the offer made to one who has not asked. Read as printed,
+  the words would be "of one who asks". अनन्तरः, "the next one", is singular beside a plural verb. "At all" carries
+  एव.
 - **2.2:** आरुन्धे is "encloses": each power stands behind the one before it, and the breath behind them all. The rest
   repeats 2.1, but here "without asking" goes with the breath (अयाचमानाय), and एव is missing in the sentence on all
   beings.
@@ -623,11 +624,13 @@ speech and breath offered in each other, for the inner Agnihotra.
   list of promises completed. 47 passages carry a caution line: the 41 of the entry above, 4.2 and 4.8 added on
   review (2026-12-29 and 2026-12-30), and these four. Index B has 1 passage since that review took 4.2 out. No
   Sanskrit, English line or status was changed.
+- **2027-01-02, introduction approved.** Readers who did not write it checked the introduction against the passages
+  (2026-12-30 and 2026-12-31) and their corrections are in, so it stands approved (Rajesh Namase, 2026-12-29: an
+  introduction is reviewed by a second reader and then approved). No text changed.
 
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Nirnaya Sagar print as the base for
   this text is ours.
-- **Introduction:** the draft above waits for approval after a cross review.
 - **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).

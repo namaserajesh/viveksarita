@@ -8,8 +8,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-29, before stage 4. The introduction below is a draft, waiting for approval.
-The text is registered in `docs/texts.json` with `released: false`.
+review) done 2026-12-29, before stage 4. The introduction below is approved after cross review (see the Corrections
+log). The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text कृष्णोपनिषत्, and that is the registry's Devanagari title, which the English title
 follows. The 1925 Nirnaya Sagar print adds ॥ १०० ॥, its number in that book, and closes the text इति
@@ -19,35 +19,42 @@ the 108.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
-> This short Upanishad says what each person, place and thing in Krishna's story is (3 to 26). It opens with sages who
-> lived in the forest seeing Ramachandra, whom it calls the great Vishnu, beautiful in every limb, and being filled
-> with wonder (1). They say "We embrace you"; he answers that in another birth, in his descent as Krishna, they will
-> become cowherd women and embrace him. They ask to be made women, for the touch of his limbs (1), and he says: "I
-> will come into touch with (your) limbs" (2). No one may use these words to excuse touching another person.
+> This short Upanishad is about Krishna, who, it says, is the god Vishnu come down to earth as a cowherd, and it tells
+> what many of the persons, places and things in his story stand for (3 to 25). It opens with sages who lived in the
+> forest seeing Ramachandra, the prince Rama, whom it calls the great Vishnu, beautiful in every limb, and being
+> filled with wonder (1). They say "We embrace you"; he answers that in another birth, in his descent as Krishna, they
+> will become cowherd women and embrace him. They ask to be made women, for the touch of his limbs (1), and he says:
+> "I will come into touch with (your) limbs" (2). No one may use these words to excuse touching another person.
 >
-> The text calls Nanda the highest bliss and Yashoda the lady of the house of liberation (3). It calls the cowherd
-> women and the cows verses of the Rigveda, Krishna's staff Brahma, his flute Rudra and his horn Indra (8), and Gokula
-> the forest Vaikuntha, the heaven of Vishnu (9). It calls the women around him, more than sixteen thousand, verses of
-> the Rigveda and the Upanishads (13). That is never an approval of having many wives or partners. It says that Hari
-> himself has the form of a cowherd, wearing a body by maya, the power that deludes the world (10), and that Krishna
-> is everlasting Brahman, the highest reality, itself (12). It calls the wrestler Chanura hatred, Mushtika envy,
-> Kuvalayapida arrogance and the bird Baka pride (14). It calls the mother Rohini compassion, the demon Agha the great
-> disease and King Kamsa the Kali age (15), and the friend Sudama calm, Akrura truth and Uddhava self-control (16). An
-> illness is no demon; it needs a doctor. It says that, having become a child, he plays, and that he stands ready for
-> the destruction of enemies and for protection (18); it calls him the protector, for the sake of compassion toward
-> all beings (19), and his mace Kalika, "who destroys all enemies" (23). These are words about a god; they are no
-> threat for anyone to use against another person. It says that all this is not different from him, nor is it not
-> different (25), and that all Vaikuntha was brought down to the earth (26).
+> The text calls Nanda, Krishna's foster father, the highest bliss and Yashoda, his foster mother, the lady of the
+> house of liberation (3). It calls the cowherd women and the cows verses of the Rigveda, the oldest book of hymns,
+> and Krishna's staff, flute and horn the gods Brahma, Rudra and Indra (8). It calls Gokula, the cowherds' village,
+> the forest Vaikuntha, the heaven of Vishnu, and says that greed, anger and the rest are the Daityas, the demons of
+> the story (9). It calls the women around him, more than sixteen thousand, verses of the Rigveda and the Upanishads
+> (13). That is never an approval of having many wives or partners. It says that Vishnu himself, here called Hari, has
+> the form of a cowherd, wearing a body by maya, the power that deludes the world (10), and that Krishna is
+> everlasting Brahman, the highest reality, itself (12). It calls the wrestler Chanura hatred, Mushtika envy,
+> Kuvalayapida arrogance and the bird Baka pride (14). It calls the mother Rohini compassion and the demon Agha the
+> great disease, and says that King Kamsa, who tried to kill Krishna, is the Kali age, the last and worst of the four
+> ages (15). It calls the friend Sudama calm, Akrura truth and Uddhava self-control (16). An illness is no demon; it
+> needs a doctor. It says that, having become a child, he plays, and that he stands ready for the destruction of
+> enemies and for protection (18); it calls him the protector, for the sake of compassion toward all beings (19), and
+> his mace the goddess Kalika, "who destroys all enemies" (23). These are words about a god; they are no threat for
+> anyone to use against another person. It says that all this is not different from him, nor is it not different (25),
+> and that all Vaikuntha was brought down to the earth (26).
 >
 > A closing section in prose tells of Shesha, the serpent who holds the whole earth on one head and is born again age
-> after age: as the son of Sumitra, who kills all the rakshasas and sets going the duties of the four classes; as the
-> son of Rohini; and, in the fourth age, in a family of Brahmins, where he buries "all the heretics" (27). These are
-> the text's stories: killing and the burying of people of another faith are never a model, and the four classes are
-> no measure of anyone's worth. The section says that remembering him frees one from all sins and that studying it
-> destroys the sin done by night and by day (27). That is not true: remembering or studying undoes no wrong deed. It
-> also says that chanting his name brings union with Vishnu, that he alone gives liberation, and that whoever knows
+> after age: as the son of Sumitra, Rama's brother Lakshmana, who kills all the rakshasas, the demons of that story,
+> and sets going the duties of the four classes; as the son of Rohini, Krishna's brother, who wishes to drive out many
+> circles of kings and buries the whole burden of the earth; and, in the fourth age, in a family of Brahmins, the
+> priestly class, where he buries "all the heretics" (27). These are the text's stories: killing and the burying of
+> people of another faith are never a model, and the four classes are no measure of anyone's worth. The section says
+> that remembering him frees one from all sins and that studying it destroys the sin done by night and by day, and
+> gives peace, purity of mind and the fruit of all rites and of all the sacred bathing places (27). That is not true
+> of sin or of purity: remembering or studying undoes no wrong deed and makes no one pure. The rest we do not promise.
+> It also says that chanting his name brings union with Vishnu, that he alone gives liberation, and that whoever knows
 > this is freed from the bond of the body (27). We do not promise that, and those last words are never for someone who
 > thinks of ending their life. Of the two prints compared here, one has only the last words of this section.
 
@@ -256,14 +263,14 @@ Places marked as uncertain:
 |---|---|---|---|
 | A talk on reading the stories of Krishna inwardly: what the demons stand for | **9** | लोभक्रोधादयो दैत्याः | Gokula is the forest Vaikuntha. Those trees there are ascetics. Greed, anger and the rest are the Daityas. The Kali age is put to shame. Quote these words only. The Daityas are the demons of the story. The line names greed and anger, and never a person or a people |
 | The friends around Krishna as qualities to grow in oneself | **16** | शमो मित्रः सुदामा च सत्याऽक्रूरोद्धवो दमः | The friend Sudama is calm. Akrura is truth. Uddhava is self-control. The conch is Vishnu himself, standing in the form of Lakshmi. Quote the first half: calm, truth and self-control. The text says what each friend is; that we should grow these in ourselves is the speaker's own step |
-| What Krishna's coming is for (a group that shares the tradition) | **19** | कृपार्थे सर्वभूतानां गोप्तारं | For the sake of compassion toward all beings, (know him as) the protector, as dharma, born of himself. What was made by the Lord, that wheel (of the world), bears the form of Brahman. Quote these words only: "For the sake of compassion toward all beings", "the protector". The Sanskrit has no verb here, and "(know him as)" is supplied from the commentary |
-| Members who hold different forms of God dear | **22** | यावन्ति देवरूपाणि वदन्ति विबुधा जनाः । नमन्ति देवरूपेभ्य | As many divine forms as wise people speak of, to those divine forms, to these and the others, they bow: there is no doubt. Quote as far as "to those divine forms", with its verb "they bow". The commentary gives the reason: the one Lord is the self of all. Never use "wise" to call someone who does not bow unwise |
+| Krishna as the protector of all beings (a group that shares the tradition) | **19** | कृपार्थे सर्वभूतानां गोप्तारं धर्ममात्मजम् | For the sake of compassion toward all beings, (know him as) the protector, as dharma, born of himself. What was made by the Lord, that wheel (of the world), bears the form of Brahman. Quote the first half: "For the sake of compassion toward all beings, (know him as) the protector, as dharma, born of himself." The Sanskrit has no verb here, and "(know him as)" is supplied from the commentary |
+| Members who hold different forms of God dear | **22** | यावन्ति देवरूपाणि वदन्ति विबुधा जनाः । नमन्ति देवरूपेभ्य एवमादि न संशयः | As many divine forms as wise people speak of, to those divine forms, to these and the others, they bow: there is no doubt. Quote the whole verse. The commentary gives the reason: the one Lord is the self of all. Never use "wise" to call someone who does not bow unwise |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
-| Looking for what I have to fight in myself | **14** | द्वेषश्चाणूरमल्लोऽयं मत्सरो मुष्टिको जयः । दर्पः कुवलयापीडो गर्वो रक्षः खगो बकः | This wrestler Chanura is hatred. Mushtika the victor is envy. Kuvalayapida is arrogance. The rakshasa, the bird Baka, is pride. The whole verse: hatred, envy, arrogance and pride, each as an enemy whom Krishna killed. A list to hold against myself; never give one of these names to another person |
+| Looking for what I have to fight in myself | **14** | द्वेषश्चाणूरमल्लोऽयं मत्सरो मुष्टिको जयः । दर्पः कुवलयापीडो गर्वो रक्षः खगो बकः | This wrestler Chanura is hatred. Mushtika the victor is envy. Kuvalayapida is arrogance. The rakshasa, the bird Baka, is pride. The whole verse: hatred, envy, arrogance and pride, each as one of the enemies in the story of Krishna. A list to hold against myself; never give one of these names to another person |
 
 ## Do not use in groups
 
@@ -308,10 +315,14 @@ knows the story of Krishna, so none of them is proposed.
   lead (1, 2, 13, 15, 27) held against its passage; 18 and 23 are new. The draft introduction was rewritten so that a
   reader who does not know the story can follow it: who the people are, what 25 says, and that one of the two prints
   has only the last words of 27. No Sanskrit, English line or status was changed.
+- **2027-01-02, second reading of stage 4.** A second reader read all 27 passages against the introduction, the
+  indexes, the MAP candidate and the caution lines. The introduction now says who the people of the story are, names
+  the violence told of the son of Rohini and answers the promises of purity and of the fruit of rites in 27. Index
+  rows 14, 19 and 22 were corrected, and the label of 1 and 2 is now "Sexual content". No caution line, Sanskrit,
+  English line or status was changed.
 
 ## Not yet done
 
-- **Introduction approval:** the introduction above is a draft, waiting for approval.
 - **MAP rows:** none yet; the candidate is listed above.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text

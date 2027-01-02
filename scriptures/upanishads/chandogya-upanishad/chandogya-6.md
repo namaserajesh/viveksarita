@@ -89,7 +89,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 339, page image read twice
 भगवांस्त्वेव मे तद्ब्रवीत्विति तथा सो-  
 म्येति होवाच ॥ ७ ॥  
 
-EN (ours): (The son said:) Surely those revered ones did not know this. For if they had known it, why would they not have told me? But you yourself, sir, tell it to me. (The father) said: So be it, my dear.
+EN (ours): (The son said:) Surely those revered ones did not know this. For if they had known it, how would they not have told me? But you yourself, sir, tell it to me. (The father) said: So be it, my dear.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -656,7 +656,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 386, page image read twice
 शो वा मशको वा यद्यद्भवन्ति तदा-  
 भवन्ति ॥ ३ ॥  
 
-EN (ours): Whatever they are here, tiger or lion or wolf or boar or worm or moth or gnat or mosquito, that they become (again).
+EN (ours): Whatever they are here, tiger or lion or wolf or boar or worm or winged insect or gnat or mosquito, that they become (again).
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -700,7 +700,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 389, page image read twice
 वा वराहो वा कीटो वा पतङ्गो वा दंशो  
 वा मशको वा यद्यद्भवन्ति तदाभवन्ति ॥ २ ॥  
 
-EN (ours): in the same way, my dear, all these creatures, having come from being, do not know: We come from being. Whatever they are here, tiger or lion or wolf or boar or worm or moth or gnat or mosquito, that they become (again).
+EN (ours): in the same way, my dear, all these creatures, having come from being, do not know: We come from being. Whatever they are here, tiger or lion or wolf or boar or worm or winged insect or gnat or mosquito, that they become (again).
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  

@@ -263,7 +263,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 96 and 97, page image rea
 माः प्रशंसाकामाः प्रस्तावभाजिनो ह्ये-  
 तस्य साम्नः ॥ ३ ॥  
 
-EN (ours): Now, what it is when it has just risen is the prastava. Human beings are attached to that (form) of it. That is why they long for praise and long for acclaim, for they share in the prastava of this Saman.
+EN (ours): Now, what it is when it has just risen is the prastava. Human beings are attached to that (form) of it. That is why they desire praise and desire acclaim, for they share in the prastava of this Saman.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 97, page image read twice independently on 2026-12-23 (leaf n262; see README.md), the two reads agreeing on every letter. The print writes ꣳ in प्रशꣳसाकामाः (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 38, page image read once on 2026-12-23: agrees in words.
@@ -503,7 +503,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 108, page image read twice
 ग्जीवति महान्प्रजया पशुभिर्भवति म-  
 हान्कीर्त्या तपन्तं न निन्देत्तद्व्रतम् ॥ २ ॥  
 
-EN (ours): Whoever knows this Brihat in this way, woven into the sun, becomes brilliant and an eater of food, reaches the full span of life, lives long, becomes great in offspring and animals, and great in fame. One should not speak ill of (the sun) when it burns: that is the vow.
+EN (ours): Whoever knows this Brihat in this way, woven into the sun, becomes brilliant and an eater of food, reaches the full span of life, lives long, becomes great in offspring and animals, and great in fame. One should not speak ill of (the sun) when it gives heat: that is the vow.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 108, page image read twice independently on 2026-12-23 (leaf n273; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 39, page image read once on 2026-12-23: agrees in words.
@@ -708,12 +708,12 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 116, page image read twice
 बलिमस्मै हरन्ति सर्वमस्मीत्युपासीत त-  
 द्व्रतं तद्व्रतम् ॥ ४ ॥  
 
-EN (ours): Whoever knows that knows everything. All the directions bring tribute to that person. One should meditate: I am everything. That is the vow, that is the vow.
+EN (ours): Whoever knows that knows everything. All the directions bring gifts to that person. One should meditate: I am everything. That is the vow, that is the vow.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 116, page image read twice independently on 2026-12-23 (leaf n281; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सर्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 40, page image read once on 2026-12-23: agrees in words.
 
-**Do not use in groups:** Never quote to anyone in a manic, grandiose or detached state: I am everything, with the world bringing tribute, is a meditation at the end of a long teaching and no estimate of oneself. Readable, never guidance.
+**Do not use in groups:** Never quote to anyone in a manic, grandiose or detached state: I am everything, with the world bringing gifts, is a meditation at the end of a long teaching and no estimate of oneself. Readable, never guidance.
 
 ## 2.22.1
 

@@ -306,6 +306,10 @@ living being.
   and purity are not true. Rule 5 on the caste verse of the hymn was added; the Mudgala does not retell that
   verse. Caution lines changed: 2.7, 3.3, 4.10, 4.11; labels changed: 3.3, 4.8, 4.10. Index A rows changed: 2.3,
   4.9; Index B now holds 4.4 in place of 1.9 and 3.2. No Sanskrit, English line or status was changed.
+- **2027-01-02, letters read again.** Two new readers, neither seeing the other's copy, the stored text or an e-text,
+  copied all 30 passages from the enlarged page images of the base print. Compared by script, the two agree with each
+  other and with the stored text in every letter; the only difference is the letters हस्रो that the print sets in
+  square brackets in 1.1, which are named on its Check line and not stored. Nothing changed.
 
 ## Not yet done
 

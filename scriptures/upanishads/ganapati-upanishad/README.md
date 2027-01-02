@@ -8,8 +8,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1925 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-27. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-27. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text गणपत्युपनिषत्, so that is the registry's Devanagari title. The 1925 Nirnaya Sagar
 print adds ॥ ९२ ॥, its number in that book, and closes the text इति गणपत्युपनिषत्समाप्ता; the verse it sets over the
@@ -21,32 +21,32 @@ Atharvashirsha. The Atharvashiras, on Rudra, is another Upanishad.
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > The Ganapati Upanishad is a hymn to Ganapati, the god Ganesha, with his mantra (sacred words), a picture of him for
-> meditation and a list of rewards (1 to 19). The speaker greets him (1) and calls him the sole maker, the sole
-> upholder and the sole one who takes away, all this, which is Brahman, the highest reality, and the self (2). The
-> speaker says that the words are right and true (3) and asks for protection on every side, for the one who speaks,
-> the one who hears and the student (4). Ganapati is called made of speech, consciousness, bliss and Brahman (5). The
-> world, it says, is born from him, stands through him and returns into him, and he is Brahma, Vishnu, Rudra and other
-> gods (6). His seed syllable, a short sound that stands for him, is built up letter by letter (7, 8), its seer, its
-> meter and its deity are named (9), and a verse asks him to urge us forward (10). For meditation he is pictured
-> one-tusked and four-handed, with noose and goad, freedom from fear and the giving of boons, a mouse on his banner,
-> clothed in red, compassionate to devotees (11 to 14).
+> meditation and a list of rewards (1 to 19). The speaker greets him (1) and calls him the sole maker, the sole upholder
+> and the sole one who takes away, all this, which is Brahman, the highest reality, and the self (2). The speaker says
+> that the words are right and true (3) and asks for protection on every side, for the one who speaks, the one who hears
+> and the student (4). Ganapati is called made of speech, consciousness, bliss and Brahman (5). The world, it says, is
+> born from him, stands through him and returns into him, and he is Brahma, Vishnu, Rudra and other gods (6). His seed
+> syllable, a short sound that stands for him, is built up letter by letter (7, 8), its seer, its meter and its deity
+> are named (9), and a verse asks him to urge us forward (10). For meditation he is pictured one-tusked and four-handed,
+> with noose and goad, freedom from fear and the giving of boons, a mouse on his banner, clothed in red, compassionate
+> to devotees (11 to 14).
 >
-> Homage to him as the destroyer of obstacles and the son of Shiva follows (15), and the rest is about rewards. Study
-> is said to bring happiness on every side, to let no obstacle hold one back, to free one from the five great sins and
-> the lesser ones, and to give dharma (right conduct), wealth, desire and liberation (16). The text is not to be given
-> to one who is not a student, and whoever gives it away out of delusion becomes more sinful (17). A thousand
-> repetitions are said to bring about whatever one desires. Worship with durva (a grass) is said to make one like
-> Vaishravana, the god of riches, with parched grain to bring fame and wisdom, and with a thousand sweet balls the
-> fruit wished for; murmuring it while fasting is said to bring knowledge, murmuring it at an eclipse of the sun, in a
-> great river or near an image to make the mantra succeed, and having eight Brahmins learn it to bring the luster of
-> the sun (18). One who knows this becomes a knower of all, it ends (19). None of this is true as a promise: no
-> recitation, fast or offering brings wealth, success in studies or a cure, and none undoes a wrong. A fast can harm
-> someone who is ill, looking at an eclipse can harm the eyes, and a great river is dangerous. That only a student may
-> be given the text (17) and that Brahmins learn it (18) are rules of its age, and neither birth nor standing shuts
-> anyone out of it here.
+> Homage to him as the destroyer of obstacles and the son of Shiva follows (15), and the rest is about rewards. Study is
+> said to make one fit to be one with Brahman, to bring happiness on every side, to let no obstacle hold one back, to
+> free one from the five great sins and the lesser ones, and to give dharma (right conduct), wealth, desire and
+> liberation (16). The text is not to be given to one who is not a student, and whoever gives it away out of delusion
+> becomes more sinful (17). A thousand repetitions are said to bring about whatever one desires. Worship with durva (a
+> grass) is said to make one like Vaishravana, the god of riches, with parched grain to bring fame and wisdom, and with
+> a thousand sweet balls the fruit wished for; murmuring it while fasting is said to bring knowledge, murmuring it at an
+> eclipse of the sun, in a great river or near an image to make the mantra succeed, and having eight Brahmins learn it
+> to bring the luster of the sun (18). One who knows this becomes a knower of all, it ends (19). None of this is true as
+> a promise: no recitation, fast or offering brings wealth, success in studies or a cure, and none undoes a wrong. A
+> fast can harm someone who is ill, looking at an eclipse can harm the eyes, and a great river is dangerous. That only a
+> student may be given the text (17) and that Brahmins learn it (18) are rules of its age, and neither birth nor
+> standing shuts anyone out of it here.
 
 ## Numbering
 
@@ -262,18 +262,19 @@ not listed as a reason here. The table is made from the caution lines in the ver
 | Passages | Why |
 |---|---|
 | 2 | Calls Ganapati "the sole one who takes away": to someone newly bereaved it can sound as if a god had taken the person from them. "You are directly the self" is said to the god and not to a person, and to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Never guidance |
+| 5 | Says "You are Brahman seen face to face" and "you are made of Brahman" to the god and not to a person: to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Never guidance |
 | 16 | Says that one who studies this "thrives in happiness on every side", "is not held back by any obstacle" and "is freed from the five great sins": to someone in trouble it raises a false hope, and to someone who did or suffered a grave wrong it can sound as if a recitation wiped the deed out. None of this is promised by us, and a wrong still has to be made good. Never guidance |
 | 17 | Says that anyone who gives this text to "one who is not a student" "becomes more sinful": to someone who has shared it, sung it or heard it without a teacher it reads as a judgment. It is a rule of its time about teaching, and no one does wrong by reading or sharing the text. Never guidance |
 | 18 | Promises that repetitions, a fast and offerings bring "whatever desire one studies it for", wealth, fame and learning: to someone poor, ill, childless, in debt or before an examination it raises a false hope, and it is not true. Fasting can harm someone ill, weak or with an eating disorder, and an eclipse or a "great river" is a danger to eyes and life. It also has "eight Brahmins" learn the text, which wounds someone shut out of learning by birth. Never guidance |
 | 19 | Says that whoever knows this "becomes a knower of all": to someone in mania it can feed the belief that they know everything, and to a student it is a false promise. No text gives all knowledge. Never guidance |
 
-The rest of the text (1, 3 to 15) carries no caution. Of it, 4, 6, 9, 10, 15 are in Index A and 3 in Index B. 1 is the
-greeting, 5 praises Ganapati as consciousness and bliss, 7 and 8 build his seed syllable, and 11 to 14 are one
-sentence that pictures him; they are in no index.
+The rest of the text (1, 3, 4, 6 to 15) carries no caution. Of it, 4, 6, 9, 10, 15 are in Index A and 3 in Index B. 1 is
+the greeting, 7 and 8 build his seed syllable, and 11 to 14 are one sentence that pictures him; they are in no index.
 
 **Leads tested.** All three caution leads held (16, 17 and 18). Two cautions were added on reading every passage: 2
-("the one who takes away", and the address to the self) and 19 ("a knower of all"). The words on the god's body in 11,
-12 and 15 are covered by rule 3.
+("the one who takes away", and the address to the self) and 19 ("a knower of all"). A third, 5 ("You are Brahman seen
+face to face"), was added on the second reading of 2027-01-02, for the same reason as 2. The words on the god's body in
+11, 12 and 15 are covered by rule 3.
 
 **MAP candidates.** No row is added to `MAP.md` yet. For a later change:
 
@@ -304,12 +305,14 @@ sentence that pictures him; they are in no index.
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: it now
   opens by saying what the text is, explains its Sanskrit words, and says plainly where a promise of the text is not
   ours.
+- **2027-01-02, second reading of stage 4.** A reader who had not worked on stage 4 read every passage against the
+  introduction, the indexes, the MAP candidates and the cautions. A caution was added to 5 (six passages now carry one),
+  and the introduction now names the first promise of 16, to be fit to be one with Brahman. No Sanskrit, English line or
+  status was changed. The introduction is approved after this cross review (Rajesh Namase, 2026-12-29: introductions are
+  reviewed by a second reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** a second reader (Muse, 2026-12-29) checked the introduction, and the corrections are in. No
-  second reader has yet checked the indexes.
 - **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Adyar print as the base for this text

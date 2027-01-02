@@ -222,7 +222,7 @@ EN (ours): For one steadfast in ash, faults are burned away by contact with the 
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed p. 114, page image read twice independently on 2026-12-24 (leaf n131; see README.md), the two reads differing in one dot (विशुद्धात्मा and विशुंद्धात्मा), settled as विशुद्धात्मा, the dot being absent in the second scan of the print, archive.org `in.ernet.dli.2015.345350`. Witness: the 1925 Nirnaya Sagar print, printed p. 181, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** praises one who dusts the whole body with ash or lies down on it: to someone with burns, a skin illness or trouble breathing it is dangerous as advice, and no fault is burned away by it. It is a practice of ascetics of one tradition. Readable, never guidance.
+**Do not use in groups:** says that "faults are burned away by contact with the fire of ash": to someone burdened by guilt it can take the place of making amends, and to someone with burns or a skin illness the bath of ash is dangerous as advice. Ash burns away no fault. Readable, never guidance.
 
 ## 5.20
 

@@ -8,8 +8,8 @@ instruction to add every Upanishad to the reading section (Rajesh Namase, 2026-1
 the 1923 Adyar print; that choice is ours, made for this text (see Edition and conventions), and is not yet confirmed.
 Stage 3 (meanings) done 2026-12-27: every passage has our one-line English (see Meanings below). Stage 4 (indexes and
 caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below. Stage 5 (a fresh-context
-review) done 2026-12-29. The introduction below is a draft, waiting for approval. The text is registered in
-`docs/texts.json` with `released: false`.
+review) done 2026-12-29. The introduction below is approved after cross review (see the Corrections log). The text is
+registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text गरुडोपनिषत्, and that is the registry's Devanagari title, which the English title
 follows. The 1925 Nirnaya Sagar print closes the text इति श्रीगारुडोपनिषत्समाप्ता; its heading gives the number ॥ १०३
@@ -19,24 +19,25 @@ follows. The 1925 Nirnaya Sagar print closes the text इति श्रीग�
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (DRAFT, not yet approved)
+## Introduction (approved after cross review; Rajesh Namase, 2026-12-29)
 
 > This short Upanishad hands down a set of mantras, sacred formulas for reciting, against poison; it calls them the
-> Garuda knowledge of Brahman, the highest reality (1, 2). What it says of poison is not true: a mantra destroys no
-> poison and keeps no snake away. The text says that Brahma taught this knowledge to Narada, and that it came through
-> Brihatsena and Indra to Bharadvaja, who gave it to his students, who wished to live (1). Its stated use is in
-> murmuring, to please Garuda and to destroy all poison (2). First its words of homage are placed on the fingers and
-> hands, and the directions are bound (3, 4). In the meditation that follows, Garuda, whom it calls the mount of
-> Vishnu, wears the great serpents as bracelet, sacred thread, girdle and necklace; he is golden to the knees, white
-> as snow to the hips and red as saffron to the neck, and the text says that he quickly destroys poison, as fire
-> destroys a heap of cotton (5). Mantras call on him to destroy, to remove and to cut the poison (6, 7, 10), and one
-> passage praises him as the fair-winged bird whose head, wings and limbs are hymns, chants and meters (11). A spell
-> declares that the poison is slain, by Brahman and by Indra's thunderbolt (9, 12); it is said again against each of
-> ten great serpents (13 to 22), against spiders, scorpions and other creatures (23), and against a long list of
-> creatures, wounds, sores and spirits (24). The text promises that snakes do not harm, as long as life lasts, one who
-> recites or hears it on the day of the new moon, and that one who has had Brahmins learn it may free a person from
-> poison with a blade of grass, with the eye or with the mind (25). None of these promises is true. A bite or a
-> poisoning needs a doctor at once; a mantra is no treatment.
+> Garuda knowledge of Brahman, the highest reality. Garuda is the great bird on which the god Vishnu rides (1, 2, 5).
+> What it says of poison is not true: a mantra destroys no poison and keeps no snake away. The text says that Brahma
+> taught this knowledge to Narada, and that it came through Brihatsena and Indra to Bharadvaja, who gave it to his
+> students, who wished to live (1). Its stated use is in murmuring, to please Garuda and to destroy all poison (2).
+> First its words of homage are placed on the fingers and hands, and the directions are bound (3, 4). In the
+> meditation that follows, Garuda, whom it calls the mount of Vishnu, wears the great serpents as bracelet, sacred
+> thread, girdle and necklace; he is golden to the knees, white as snow to the hips and red as saffron to the neck,
+> and the text says that he quickly destroys poison, as fire destroys a heap of cotton (5). Mantras call on him to
+> destroy, to remove and to cut the poison (6, 7, 10), and one passage praises him as the fair-winged bird whose head,
+> wings and limbs are hymns, chants and meters (11). A spell declares that the poison is slain, by Brahman and by
+> Indra's thunderbolt (9, 12); it is said again against each of ten great serpents (13 to 22), against spiders,
+> scorpions and other creatures (23), and against a long list of creatures, wounds, sores and spirits (24). The text
+> promises that snakes do not harm, as long as life lasts, one who recites or hears it on the day of the new moon, and
+> that one who has had Brahmins learn it may free a person from poison with a blade of grass, with the eye or with the
+> mind (25). None of these promises is true. A bite, a sting, a poisoning or a serious wound needs a doctor at once,
+> and a sore that does not heal needs one too; a mantra is no treatment and no protection.
 
 ## Numbering
 
@@ -285,12 +286,15 @@ text.
 - **2026-12-29, introduction.** The draft was read one sentence at a time against the passages and rewritten: the
   draft said "spiders, scorpions and other creatures" for 23 and 24, where 24 also names wounds and spirits; it now
   tells who Garuda is, what the spell says (9, 12) and the promise about snakes in the words of 25.
+- **2027-01-02, second reading of stage 4.** A reader who had not written it tested the introduction, the indexes, the
+  MAP candidates and the caution lines against every passage. Only the introduction changed: it says at the start who
+  Garuda is, and its closing warning now covers stings, wounds and sores (23, 24). No Sanskrit, English line or status
+  was changed. The introduction is approved after this cross review (Rajesh Namase, 2026-12-29: introductions are
+  reviewed by a second reader and then approved).
 
 ## Not yet done
 
-- **Introduction:** a draft, waiting for approval.
-- **A fresh review of stage 4:** no second reader has yet checked the introduction, the indexes and the caution lines.
-- **MAP rows:** none yet; the candidates are listed above, under Do not use in groups.
+- **MAP rows:** none, and no candidate (see Do not use in groups).
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1923 Adyar print as the base for this text
   is ours.

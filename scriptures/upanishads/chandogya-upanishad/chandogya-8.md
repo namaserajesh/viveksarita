@@ -69,7 +69,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 475, page image read twice
 शासनं यं यमन्तमभिकामा भवन्ति यं  
 जनपदं यं क्षेत्रभागं तं तमेवोपजीवन्ति ॥ ५ ॥  
 
-EN (ours): (The teacher) should say: With the aging of this (body), that (space) does not grow old; with the killing of this (body), that is not killed. This is the true city of Brahman; in it the desires are gathered. This is the self, free of evil, free of old age, free of death, free of sorrow, free of hunger, free of thirst, whose desires are true and whose resolve is true. For it is just as people here follow as they are ordered, and live on just that region, that country, that piece of land which each comes to desire.
+EN (ours): (The teacher) should say: By the aging of this (body), that (space) does not grow old; by the killing of this (body), that is not killed. This is the true city of Brahman; in it the desires are gathered. This is the self, free of evil, free of old age, free of death, free of sorrow, free of hunger, free of thirst, whose desires are true and whose resolve is true. For it is just as people here follow as they are ordered, and live on just that region, that country, that piece of land which each comes to desire.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -644,7 +644,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 515, page image read twice
 रिचर्य आत्मानमेवेह महयन्नात्मानं परि-  
 चरन्नुभौ लोकाववाप्नोतीमं चामुं चेति ॥ ४ ॥  
 
-EN (ours): Looking after them, Prajapati said: They go away without having grasped the self, without having found it. Whichever side holds to this hidden teaching, gods or demons, will be defeated. With his heart quite at peace, Virochana went to the demons and declared to them this hidden teaching: The self alone is to be exalted here; the self is to be served. One who exalts the self alone here and serves the self attains both worlds, this one and that one.
+EN (ours): Looking after them, Prajapati said: They go away without having grasped the self, without having found it. Whichever side holds to this hidden teaching, gods or demons, will be defeated. With his heart quite at peace, Virochana went to the demons and taught them this hidden teaching: The self alone is to be exalted here; the self is to be served. One who exalts the self alone here and serves the self attains both worlds, this one and that one.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -885,7 +885,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 538, page image read twice
 शरीरं स यथा प्रयोग्य आचरणे युक्त  
 एवमेवायमस्मिञ्छरीरे प्राणो युक्तः ॥ ३ ॥  
 
-EN (ours): Just so, this calm one, rising up from this body and reaching the highest light, comes forth in its own form. It is the highest person. There it moves about, laughing, playing, delighting with women or carriages or kinsfolk, not remembering this body that was born beside it. As a draft animal is harnessed to a cart, just so this breath is harnessed to this body.
+EN (ours): Just so, this calm one, rising up from this body and reaching the highest light, comes forth in its own form. It is the highest person. There it moves about, laughing, playing, delighting with women or carriages or relatives, not remembering this body that was born beside it. As a draft animal is harnessed to a cart, just so this breath is harnessed to this body.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -982,7 +982,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 549, page image read twice
 न्यावदायुषं ब्रह्मलोकमभिसंपद्यते न च  
 पुनरावर्तते न च पुनरावर्तते ॥ १ ॥  
 
-EN (ours): Brahma told this to Prajapati, Prajapati to Manu, and Manu to his offspring. One learns the Veda in the teacher's house according to rule, in the time left over from work for the teacher, and then comes home. In one's own household, in a clean place, one goes on reciting one's own portion (of the Veda), brings up (others) in dharma, brings all the senses to rest in the self, and harms no living being except where sacred rule allows. One who indeed lives in this way as long as life lasts reaches the world of Brahman and does not return again, does not return again.
+EN (ours): Brahma told this to Prajapati, Prajapati to Manu, and Manu to his offspring. One studies the Veda in the teacher's house according to rule, in the time left over from work for the teacher, and then comes home. In one's own household, in a clean place, one goes on reciting one's own portion (of the Veda), brings up (others) in dharma, brings all the senses to rest in the self, and harms no living being except where sacred rule allows. One who indeed lives in this way as long as life lasts reaches the world of Brahman and does not return again, does not return again.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  

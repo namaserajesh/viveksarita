@@ -109,6 +109,8 @@ EN (ours): attended by the wind that keeps company with the waves of the Kalindi
 Status: print-checked  
 Check: base: the 1923 Adyar print, printed p. 44, page image read twice independently on 2026-12-27 (leaf n69; see README.md), the two reads agreeing on every letter. The print sets the number before the closing इति; it is written after it. Witness: the 1925 Nirnaya Sagar print, printed p. 514, page image read twice independently on 2026-12-27: agrees in words.
 
+**Do not use in groups:** promises release from birth and death to one who meditates on Krishna: said to someone dying, gravely ill or bereaved it reads as a guarantee about what follows death. Readable, never guidance.
+
 ## 1.11
 
 तस्य पुना रसनमिति—जलभूमीन्दु संपातकामादिकृष्णाये-  

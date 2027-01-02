@@ -107,6 +107,8 @@ EN (ours): Merely by being uttered once it raises (one) upward: so it is the syl
 Status: witness-checked  
 Check: base: the 1925 Adyar print, printed pp. 13 and 14, page image read twice independently on 2026-12-24 (leaves n30 and n31; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 158, page image read twice independently on 2026-12-24: differs in words, reading सकृदुच्चारितमात्रः स एष ऊर्ध्वमन्नमयतीत्योंकारः for सकृदुच्चारितमात्रेणोर्ध्वमुन्नामयतीत्योंकारः; प्रणानयतीत्येतस्मात्प्रणवः for प्रणामयतीत्येतस्मात् प्रणवः; चतुर्थावस्थित for चतुर्धाऽवस्थित.
 
+**Do not use in groups:** says that the syllable "dissolves all the breaths": to someone suicidal, or with a heart, lung or panic condition, it can sound like a call to stop or hold the breath. It only explains a name of the syllable by its sound. Readable, never guidance.
+
 ## 2.1
 
 देवाश्चेति संधत्तां सर्वेभ्यो दुःखभयेभ्यः संतारयतीति  
@@ -179,7 +181,7 @@ EN (ours): The measures of the measure having gone each into the next measure, (
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 17, page image read twice independently on 2026-12-24 (leaf n34; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 158 and 159, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** says that one who knows the measures of Om "becomes Brahman oneself": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. It is said of the one self, not of any one person. Readable, never guidance.
+**Do not use in groups:** says that one who knows the measures of Om "becomes Brahman oneself": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. That is the text's own belief about one who knows, and it gives no person a god's power or rank. Readable, never guidance.
 
 ## 3.3
 
