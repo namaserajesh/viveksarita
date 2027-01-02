@@ -16795,6 +16795,43 @@
    }
   }
  },
+ "scriptures/upanishads/aruni-upanishad/aruni.md": {
+  "intro": [
+   "The whole text, 9 passages, from the 1929 Adyar print (see README.md). Every passage was read twice independently on 2027-01-02 from the page images of archive.org `in.ernet.dli.2015.553699`, and the two reads agree on every letter. Witness, its page images read twice independently on 2027-01-02: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2027-01-02."
+  ],
+  "sections": [],
+  "text": "Aruni",
+  "title": "Aruni Upanishad",
+  "verses": {
+   "105": {
+    "check": "base: the 1929 Adyar print, printed p. 15, page image read twice independently on 2027-01-02 (leaf n39; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 133, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "115": {
+    "check": "base: the 1929 Adyar print, printed p. 15, page image read twice independently on 2027-01-02 (leaf n39; see README.md), the two reads agreeing on every letter. The print sets its number before the closing words एवं निर्वाणानुशासनं and so on. Witness: the 1925 Nirnaya Sagar print, printed p. 133, page image read twice independently on 2027-01-02: differs in words, reading वेदानुशासनमिति for वेदानुशासनम् इत्युपनिषत्."
+   },
+   "21": {
+    "check": "base: the 1929 Adyar print, printed p. 10, page image read twice independently on 2027-01-02 (leaf n34; see README.md), the two reads agreeing on every letter. The print has बह्मसूत्रमहमेवं, a slip of type; ब्रह्मसूत्रमहमेवं is stored, as in the same sentence just before. Witness: the 1925 Nirnaya Sagar print, printed p. 133, page image read twice independently on 2027-01-02: differs in words, reading लौकिकाग्नीनुदराग्नौ for अलौकिकाग्नीनुदराग्नौ; स्ववाचाग्नौ for स्ववाच्यग्नौ; कुटीचरो for कुटीचको; दण्डाँल्लोकांश्च for दण्डाँल्लोकाग्नीन्; त्रिसंध्यादौ for त्रिसंध्यां; वेदेष्वारण्यकमावर्तयेदुपनिषदमावर्तयेदुपनिषदमावर्तयेदिति for वेदेष्वारणमावर्तयेदुपनिषदमावर्तयेदुपनिषदमावर्तयेत्; ब्रह्मसूचनात्सूत्रं for ब्रह्मसूत्रं सूचनात् सूत्रं; ब्रह्मसूत्रमहमेव विद्वान् for ब्रह्मसूत्रमहमेवं विद्यात्; it adds वा after ब्रह्मचारी; it sets उपवीतं भूमावप्सु वा विसृजेत् after वानप्रस्थो वा."
+   },
+   "40": {
+    "check": "base: the 1929 Adyar print, printed p. 12, page image read twice independently on 2027-01-02 (leaf n36; see README.md), the two reads agreeing on every letter. Over यो in गोपायोजः the page has a small looped mark that is not type, perhaps a reader's correction to गोपायौजः; the printed यो is stored, as in the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 133, page image read twice independently on 2027-01-02: differs in words, reading हे रक्षत हे रक्षत हे रक्षत for हे रक्षतो हे रक्षतो हे रक्षत."
+   },
+   "5": {
+    "check": "base: the 1929 Adyar print, printed p. 9, page image read twice independently on 2027-01-02 (leaf n33; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 132 and 133, page image read twice independently on 2027-01-02: differs in words, reading विसृजामीति for विसृजानीति; भूर्लोक for भूलोक; चातलतलातलवितलसुतलरसातलमहातलपातालं ब्रह्माण्डं for च अतलवितलसुतलपातालरसातलतलातलमहातलब्रह्माण्डं; it adds ॐ before आरुणिः; it lacks सूत्रं after यागं; it lacks च after स्वाध्यायं; it adds चैव after दण्डमाच्छादनं."
+   },
+   "56": {
+    "check": "base: the 1929 Adyar print, printed p. 13, page image read twice independently on 2027-01-02 (leaf n37; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 133, page image read twice independently on 2027-01-02: differs in words, reading परमहंसपरिव्राजकानामासनशयनादिकं for परमहंसपरिव्राजकानामासनशयनाभ्यां; ब्रह्मचर्यं for ब्रह्मचारिणाम्; परित्यजेत् for त्यजेत्; द्वावेव वा विचरेद्द्वावेव वा विचरेदिति for द्वावेवाचरेत् द्वावेवाचरेत्; it lacks वा after मृत्पात्रं; it adds यतीनां after दारुपात्रं वा; it adds हर्षरोष after कामक्रोध."
+   },
+   "72": {
+    "check": "base: the 1929 Adyar print, printed p. 14, page image read twice independently on 2027-01-02 (leaf n38; see README.md), the two reads agreeing on every letter. The print has मिक्षार्थं, a slip of type; भिक्षार्थं is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 133, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "83": {
+    "check": "base: the 1929 Adyar print, printed p. 14, page image read twice independently on 2027-01-02 (leaf n38; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 133, page image read twice independently on 2027-01-02: differs in words: it adds खल्वेतदुपनिषदं before विद्वान्य एवं वेद."
+   },
+   "93": {
+    "check": "base: the 1929 Adyar print, printed p. 15, page image read twice independently on 2027-01-02 (leaf n39; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 133, page image read twice independently on 2027-01-02: differs in words, reading बैल्वमाश्वत्थमौदुम्बरं for बैल्वमौदुम्बरं."
+   }
+  }
+ },
  "scriptures/upanishads/atharvashikha-upanishad/atharvashikha.md": {
   "intro": [
    "The whole text, 20 passages in three khandas, from the 1925 Adyar print (see README.md). Every passage was read twice independently on 2026-12-24 from the page images of archive.org `dli.ernet.496565`, and the two reads agree on every letter. Witness, its page images read twice independently on 2026-12-24: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2026-12-27."

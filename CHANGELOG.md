@@ -5,6 +5,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Aruni Upanishad, unreleased, 9 passages (GitHub issue #235, part E3): the Sanskrit of the 1929 Adyar print read
+  twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the witness, our English, the
+  introduction, indexes and 6 caution lines. A fresh reviewer read all of it. Leaving a family, caste rules and giving
+  up the body are named and answered, and are never offered as advice.
 - Turiyatita and Paramahamsaparivrajaka Upanishads, unreleased, 1 and 5 passages (GitHub issue #235, part E3): the
   Sanskrit of the 1929 Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as
   the witness, our English, the introductions, indexes and 6 caution lines. A fresh reviewer read all of it. Leaving a
