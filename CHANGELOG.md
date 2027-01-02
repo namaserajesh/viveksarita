@@ -5,6 +5,30 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Paramahamsa and Bhikshu Upanishads, unreleased, 4 and 5 passages (GitHub issue #235, part E3): the Sanskrit of the
+  1929 Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the witness,
+  our English, the introductions, indexes and 8 caution lines. A fresh reviewer read all of it. Leaving a family,
+  caste rules and giving up the body are named and answered, and are never offered as advice.
+- Aruni Upanishad, unreleased, 9 passages (GitHub issue #235, part E3): the Sanskrit of the 1929 Adyar print read
+  twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the witness, our English, the
+  introduction, indexes and 6 caution lines. A fresh reviewer read all of it. Leaving a family, caste rules and giving
+  up the body are named and answered, and are never offered as advice.
+- Turiyatita and Paramahamsaparivrajaka Upanishads, unreleased, 1 and 5 passages (GitHub issue #235, part E3): the
+  Sanskrit of the 1929 Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as
+  the witness, our English, the introductions, indexes and 6 caution lines. A fresh reviewer read all of it. Leaving a
+  family, caste rules and giving up the body are named and answered, and are never offered as advice.
+- Amritanada Upanishad, unreleased, 38 passages (GitHub issue #235, part E2): the Sanskrit of the 1920 Adyar print
+  read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the witness, our English, the
+  introduction, indexes and 36 caution lines. A fresh reviewer read all of it. No passage is safe to try from a book,
+  and the introduction says so.
+- Hamsa and Kshurika Upanishads, unreleased, 21 and 24 passages (GitHub issue #235, part E2): the Sanskrit of the 1920
+  Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the witness, our
+  English, the introductions, indexes and 43 caution lines. A fresh reviewer read all of it. No passage is safe to try
+  from a book, and the introduction says so.
+- Mahavakya and Advayataraka Upanishads, unreleased, 12 and 19 passages (GitHub issue #235, part E2): the Sanskrit of
+  the 1920 Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the
+  witness, our English, the introductions, indexes and 30 caution lines. A fresh reviewer read all of it. No passage
+  is safe to try from a book, and the introduction says so.
 - Akshi, Adhyatma, Pranagnihotra and Mudgala Upanishads released, 174 passages, after a second reading of every letter
   from the page images. They are in the reading section, with no guide lines (Rajesh Namase, 2027-01-02).
 - The base prints of the 33 other unreleased Upanishads that waited for a decision are confirmed, and so is the meter
@@ -204,6 +228,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   slip of type that had been corrected without a word is now named on its Check line: Muktika 2.2.14, क्कचित् for
   क्वचित् (p. 361). Two statuses went down from print-checked to witness-checked, Annapurna 2.11 and Muktika 2.2.14;
   no English line changed.
+- Unreleased Chandogya Upanishad: all 629 passages were copied a third time from the page images by fresh readers and
+  compared with the stored text by script. No letter, English line or status changed.
+- Unreleased Brihadaranyaka Upanishad: all 435 passages were copied a third time from the page images by fresh readers and
+  compared with the stored text by script. Two letters changed: 4.5.6, क्षत्त्रं for क्षत्रं in its last place (printed p. 663),
+  and 6.4.2, आत्मन एष for आत्मन एव (printed p. 797). No English line and no status changed.
 - The checks job may run 10 minutes instead of 5: it reached 4 minutes 20 seconds, and the `live` branch now accepts only a
   commit this job has passed.
 - 23 unreleased Upanishads (13 Shaiva, 10 Vaishnava) had a second reading of their introductions, indexes and caution
