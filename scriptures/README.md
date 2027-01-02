@@ -105,6 +105,7 @@ never to use in a group.
 | Upanishads | [Yogachudamani Upanishad](upanishads/yogachudamani-upanishad/README.md) | 121 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Yogachudamani 2`) |
 | Upanishads | [Mandalabrahmana Upanishad](upanishads/mandalabrahmana-upanishad/README.md) | 89 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Mandalabrahmana 1.1.2`) |
 | Upanishads | [Trishikhibrahmana Upanishad](upanishads/trishikhibrahmana-upanishad/README.md) | 174 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Trishikhibrahmana 1.2`) |
+| Upanishads | [Yogakundalini Upanishad](upanishads/yogakundalini-upanishad/README.md) | 171 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Yogakundalini 1.2`) |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and
@@ -202,6 +203,7 @@ The whole Brahmavidya Upanishad (2027-01-02, unreleased) is in the `reading` lay
 The whole Yogachudamani Upanishad (2027-01-02, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Mandalabrahmana Upanishad (2027-01-02, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Trishikhibrahmana Upanishad (2027-01-02, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
+The whole Yogakundalini Upanishad (2027-01-02, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
 Every other text keeps the default rule.
 
 ## Edition lines
@@ -307,6 +309,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Yogachudamani Upanishad (whole text, 2027-01-02; the 1920 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 121 (40 with a recorded witness variant and the base kept, 81 where the two prints agree in words) | 0 | 0 | 0 (not given in this round) |
 | Mandalabrahmana Upanishad (whole text, 2027-01-02; the 1920 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 89 (33 with a recorded witness variant and the base kept, 56 where the two prints agree in words) | 0 | 0 | 0 (not given in this round) |
 | Trishikhibrahmana Upanishad (whole text, 2027-01-02; the 1920 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 174 (65 with a recorded witness variant and the base kept, 109 where the two prints agree in words) | 0 | 0 | 0 (not given in this round) |
+| Yogakundalini Upanishad (whole text, 2027-01-02; the 1920 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 171 (45 with a recorded witness variant and the base kept, 126 where the two prints agree in words) | 0 | 0 | 0 (not given in this round) |
 | Niti Shataka (2026-11-22; Telang's 1874 print read twice, the 1922 Nirnaya Sagar print compared; read again blind 2026-12-29) | 7 (4, 57, 63, 71, 77, 100, 106: a misprint or an old order of the type, the usual form stored) | 0 | 0 | 103 (as the 1874 print has it) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Sarvadarshanasangraha, chapter 1 (2026-11-22) | 11 (a worn letter or a type slip settled by a third look and the 1889 print; 1.6, 1.p9 and 1.p10 settled 2026-11-29 by the Anandashrama print and its manuscript notes) | 0 | 0 | 22 (both reads of the 1858 page match and the 1889 print agrees; 1.p7 added 2026-11-29) |

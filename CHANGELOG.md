@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Yogakundalini Upanishad, unreleased, 171 passages (GitHub issue #235, part E2): the Sanskrit of the 1920 Adyar print
+  read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the witness, our English, the
+  introduction, indexes and 171 caution lines. A fresh reviewer read all of it. It teaches the cutting of the tongue
+  and a further injury, never to be done by anyone, and the introduction opens with that. None of its breath practices
+  is safe to try from a book.
 - Hidden Upanishads, cautions reworded (GitHub issue #235): 68 cautions of 11 Upanishads, and one of the
   Rudrahridaya, speak to a person who thinks of dying, hurts themselves, is dying or is bereaved. They no longer say why
   a passage could draw such a person, nor what a practice does to the body; they say what is not promised and that help

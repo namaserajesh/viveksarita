@@ -2314,6 +2314,37 @@
    "cover": null
   },
   {
+   "id": "Yogakundalini",
+   "name": "Yogakundalini Upanishad",
+   "short": "Yogakundalini",
+   "nav": null,
+   "in_sentence": "the Yogakundalini Upanishad",
+   "sa": "योगकुण्डल्युपनिषत्",
+   "attested": "scriptures/upanishads/yogakundalini-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/yogakundalini-upanishad",
+   "url": "scriptures/yogakundalini-upanishad",
+   "pigment": "yogakundalini",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by chapter and verse: 2.4 is verse 4 of the second chapter in the 1920 Adyar print, which has 87, 49 and 35 verses. The 1925 Nirnaya Sagar print numbers them in the same way, but sets no number at the last half verse of chapter 1, our 1.87.",
+   "blurb": "Breath practices, a power said to sleep in the body, and injuries that no one should ever do. For study only. Read its introduction first.",
+   "aliases": [
+    "yogakundalini upanishad",
+    "yoga kundalini upanishad",
+    "yogakundali upanishad",
+    "yogakundalyupanishad",
+    "yogakundalini"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
    "id": "Trishikhibrahmana",
    "name": "Trishikhibrahmana Upanishad",
    "short": "Trishikhibrahmana",

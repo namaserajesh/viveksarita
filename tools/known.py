@@ -1622,6 +1622,12 @@ METER = {
     ('Trishikhibrahmana', '1.9', 10): _PROSE,
     ('Trishikhibrahmana', '2.34', 2): _PROSE,
     ('Trishikhibrahmana', '2.165', 5): _PROSE,
+    # Yogakundalini
+    ('Yogakundalini', '1.87', 2): _PROSE,
+    ('Yogakundalini', '2.49', 2): _PROSE,
+    ('Yogakundalini', '3.1', 7): _PROSE,
+    ('Yogakundalini', '3.1', 6): _PROSE,
+    ('Yogakundalini', '3.35', 5): _PROSE,
     # Kalisantarana
     ('Kalisantarana', '2', 5): _PROSE,
     ('Kalisantarana', '2', 18): _PROSE,
