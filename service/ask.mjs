@@ -1407,6 +1407,13 @@ export async function handleRequest(ask, request) {
   // 2026-12-13, #16); a bare GET still gets the 405 that pages opened before this change look for.
   if (request.method === 'GET' && new URL(request.url).searchParams.get('probe') === '1') return json(200, { service: 'ask', v: 2 });
   if (request.method !== 'POST') return json(405, { error: 'method', v: 2 });
+  // Only this site's own pages may ask: another site could otherwise spend the month's cap through its visitors
+  // (audit 2026-12-22, S1). The browser writes both headers and no page can forge them. A page asks with
+  // referrerPolicy no-referrer, for which an older browser may send "Origin: null", so Sec-Fetch-Site counts as well.
+  const own = request.headers.get('origin') === new URL(request.url).origin || request.headers.get('sec-fetch-site') === 'same-origin';
+  if (!own) return json(403, { error: 'origin' });
+  // JSON only: it makes a browser on another site ask permission first, which this service never grants.
+  if (!/^application\/json\s*(?:;|$)/i.test(request.headers.get('content-type') || '')) return json(415, { error: 'type' });
   if (Number(request.headers.get('content-length')) > MAX_BODY) return json(413, { error: 'length' });
   const raw = await readBody(request);
   if (raw === null) return json(413, { error: 'length' });

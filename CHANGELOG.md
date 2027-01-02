@@ -99,6 +99,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Chanakya 14.13: the English said "whose virtues live" where the verse says that he lives who has virtues and who has
   dharma. It also carries a caution now, and the sentence built on the old English is out of the answer on dharma
   (Rajesh Namase, 2027-01-02).
+- The question box answers only this site's own pages: a question sent from another website gets 403, and one that is not
+  JSON gets 415, before anything is read or asked (audit of 2026-12-22, S1; Rajesh Namase, 2027-01-02). Tried in Chromium,
+  Firefox and WebKit. The local server passes the browser's headers on, so it checks the same way.
 - The introduction to the topic of enemies no longer rests on Chanakya 7.10, whose reading is not settled: its README says
   not to quote it (Rajesh Namase, 2026-12-31).
 - Chanakya 7.10 carries `Guide: no`, so no answer and no topic page offers it as a line to quote until its reading is

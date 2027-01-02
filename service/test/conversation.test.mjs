@@ -551,6 +551,7 @@ function bodyOf(size) {
   assert.ok(text.includes('\\"quoted\\"') && text.includes('\\n'), 'escaped text is in it');
   return text;
 }
+const OWN = { origin: 'http://x', 'content-type': 'application/json' };   // what the site's own page sends
 const streamed = (text) => new ReadableStream({
   start(c) { const bytes = enc.encode(text); for (let i = 0; i < bytes.length; i += 7001) c.enqueue(bytes.slice(i, i + 7001)); c.close(); },
 });
@@ -559,8 +560,8 @@ test(`the body cap: exactly ${MAX_BODY} bytes is read, one more is refused, with
   const { ask } = setup(fakeClient());
   for (const [size, status] of [[MAX_BODY, 200], [MAX_BODY + 1, 413]]) {
     const text = bodyOf(size);
-    const withLength = new Request('http://x/api/ask', { method: 'POST', body: text, headers: { 'content-length': String(size) } });
-    const noLength = new Request('http://x/api/ask', { method: 'POST', body: streamed(text), duplex: 'half' });
+    const withLength = new Request('http://x/api/ask', { method: 'POST', body: text, headers: { ...OWN, 'content-length': String(size) } });
+    const noLength = new Request('http://x/api/ask', { method: 'POST', headers: OWN, body: streamed(text), duplex: 'half' });
     assert.equal(noLength.headers.get('content-length'), null);
     for (const [how, req] of [['with Content-Length', withLength], ['streamed, no Content-Length', noLength]]) {
       const res = await handleRequest(ask, req);
@@ -575,7 +576,7 @@ test('a Content-Length that understates the body is still cut off by the running
   const { ask } = setup(fakeClient());
   const text = bodyOf(MAX_BODY + 50);
   // The header claims a small body; the stream holds more. (A runtime may refuse such a request itself; the count does not rely on it.)
-  const req = new Request('http://x/api/ask', { method: 'POST', body: streamed(text), duplex: 'half', headers: { 'content-length': '100' } });
+  const req = new Request('http://x/api/ask', { method: 'POST', body: streamed(text), duplex: 'half', headers: { ...OWN, 'content-length': '100' } });
   assert.equal((await handleRequest(ask, req)).status, 413);
 });
 
