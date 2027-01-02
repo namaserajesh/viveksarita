@@ -1454,6 +1454,16 @@ METER = {
     ('Paramahamsaparivrajaka', '5', 25): _PROSE,
     ('Paramahamsaparivrajaka', '5', 27): _PROSE,
     ('Paramahamsaparivrajaka', '5', 6): _PROSE,
+    # Aruni
+    ('Aruni', '2', 33): _PROSE,
+    ('Aruni', '2', 9): _PROSE,
+    ('Aruni', '3', 25): _PROSE,
+    ('Aruni', '3', 29): _PROSE,
+    ('Aruni', '3', 18): _PROSE,
+    ('Aruni', '4', 25): _PROSE,
+    ('Aruni', '4', 27): _PROSE,
+    ('Aruni', '6', 4): _PROSE,
+    ('Aruni', '7', 9): _PROSE,
     # Kalisantarana
     ('Kalisantarana', '2', 5): _PROSE,
     ('Kalisantarana', '2', 18): _PROSE,

@@ -2314,6 +2314,39 @@
    "cover": null
   },
   {
+   "id": "Aruni",
+   "name": "Aruni Upanishad",
+   "short": "Aruni",
+   "nav": null,
+   "in_sentence": "the Aruni Upanishad",
+   "sa": "आरुण्युपनिषत्",
+   "attested": "scriptures/upanishads/aruni-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/aruni-upanishad",
+   "url": "scriptures/aruni-upanishad",
+   "pigment": "aruni",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 9 passages of the 1929 Adyar print. The 1925 Nirnaya Sagar print numbers the same text 1 to 5, so quote the Sanskrit with the number.",
+   "blurb": "Prajapati tells Aruni what one who renounces lets go of, what that person keeps, and how that person is to live.",
+   "aliases": [
+    "aruni upanishad",
+    "aruneya upanishad",
+    "arunika upanishad",
+    "aruneyi upanishad",
+    "arunyupanishad",
+    "aruni",
+    "arunikopanishad"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samnyasa-upanishads-1929"
+   ],
+   "cover": null
+  },
+  {
    "id": "Paramahamsaparivrajaka",
    "name": "Paramahamsaparivrajaka Upanishad",
    "short": "Paramahamsaparivrajaka",
