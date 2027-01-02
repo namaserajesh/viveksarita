@@ -89,6 +89,12 @@ said in a verse") and the verse opens 1.7. The words अथाध्यात्
   separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
   reads match on every letter of all 51 passages but one, looked at again on the enlarged page image: in 1.6 one
   reader keyed त्तद्यं and the other तद्यं, and तद्यं is stored, a smudge standing at the left of the letter.
+- **A third reading, letters only** (2027-01-02). A fresh reader copied all 51 passages again from the enlarged page
+  images, told to write the misprints too, and a script compared every letter with the stored text. Every passage was
+  read. No letter changed. Two dots were written down by this reader and are taken as marks, as before: over
+  बालाकिर्य in 4.16 and over प्रवव्राज in 4.18. Every slip of type named on a Check line was seen again as printed
+  but one: this reader wrote एवाथैतच्छ्रोत्रं in 2.14, where the enlarged page has the घ् of the Check line. The same
+  reader wrote द्वितीयाद्वितीयवान् in 4.11 and एतद्वालाके in 4.19; the enlarged page has द्द्वि and द्बा, as stored.
 - **Slips of type corrected, most with the help of the witness,** each named, with its ground, on its Check line: 1.1
   पृच्छानीति, printed प्रच्छानीति; 1.1 प्रतिचक्राम, printed प्रतिचक्रम; 1.3 विभु प्रमितं, printed विभुं प्रमितं; 1.7
   प्रब्रूयात्तमाहापो, printed प्रब्रूयात्तमहापो; 2.4 जुहोम्यसौ, printed जुम्यसौ; 2.6 भूतानां, printed भूतनां; 2.8
@@ -594,6 +600,8 @@ speech and breath offered in each other, for the inner Agnihotra.
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 51 passages were copied again from the page images by a fresh reader
+  and compared by script (see Edition and conventions). No letter, English line or status changed.
 - **2026-12-24, ingest.** Two readers transcribed the 51 passages from the page images of the 1925 Nirnaya Sagar
   print, each without seeing the other's work. The script comparison found one difference, a single letter in 1.6,
   which was looked at again on the enlarged page image (see Edition and conventions).

@@ -67,6 +67,11 @@ no numbers inside them, so it gives no number for a passage.
   separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
   reads match on every letter and mark of all 67 passages but one, looked at again on the enlarged page image: in 9.3
   one reader keyed बिज्ञान and the other विज्ञान, and विज्ञान is stored, where ink partly fills the bowl of the व.
+- **A third reading, letters only** (2027-01-02). A fresh reader copied all 67 passages again from the enlarged page
+  images, told to write the misprints too, and a script compared every letter with the stored text. Every passage was
+  read, printed p. 473 (5.1 to 5.6) in the second scan named above. The reading agrees with the stored text on every
+  letter, but for the words the print sets in square brackets, which are not stored, and for विज्ञान in 9.3, whose
+  first letter is half filled with ink and is settled on its Check line.
 - **No mark is supplied and no letter corrected from the witness.** The stored text is the base print's throughout.
 - **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
   Check line names every reading that differs in words.
@@ -496,6 +501,8 @@ worlds woven in the self like gems on a cord.
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 67 passages were copied again from the page images by a fresh reader
+  and compared by script (see Edition and conventions). No letter, English line or status changed.
 - **2026-12-24, ingest.** Two readers transcribed the 67 passages from the page images of the 1921 Adyar print, each
   without seeing the other's work. The script comparison found one difference, a single letter in 9.3, which was
   looked at again on the enlarged page image (see Edition and conventions).
@@ -525,9 +532,9 @@ worlds woven in the self like gems on a cord.
   and rewritten; it is still a draft waiting for approval. In `docs/texts.json` the unit is set to `parts`,
   since the text is held in one file. No Sanskrit or status was changed; the Meanings notes carried in are
   fresh main f34d8be, verified 2026-12-29.
-- **2026-12-31, later review of stage 4.** Caution lines added for 5.13, 5.14, 6.2 and 9.10, and the one for 9.9 extended (they name organs) and
-  completed for 11.1 (its picture of the heart), in the verse file, the do-not-use list and
-  `docs/caution-labels.tsv`. The quoted line of Index A 5.15 now ends with सर्वस्य, "of all", and the draft
+- **2026-12-31, later review of stage 4.** Caution lines added for 5.13, 5.14, 6.2 and 9.10, and the one for 9.9
+  extended (they name organs) and completed for 11.1 (its picture of the heart), in the verse file, the do-not-use
+  list and `docs/caution-labels.tsv`. The quoted line of Index A 5.15 now ends with सर्वस्य, "of all", and the draft
   introduction names the fasting of 3.3. 29 passages carry a caution line. No Sanskrit, English line or status was
   changed.
 - **2027-01-02, introduction approved.** Readers who did not write it checked the introduction against the passages

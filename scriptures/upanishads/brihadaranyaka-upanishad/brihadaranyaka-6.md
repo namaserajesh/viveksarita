@@ -761,14 +761,14 @@ Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 796, page image read
 स ह प्रजापतिरीक्षांचक्रे हन्तास्मै प्र-  
 तिष्ठां कल्पयानीति स स्त्रियं ससृजे  
 तां सृष्ट्वाध उपास्त तस्मात्स्त्रियमध उपा-  
-सीत स एतं प्राञ्चं ग्रावाणमात्मन एव  
+सीत स एतं प्राञ्चं ग्रावाणमात्मन एष  
 समुदपारयत्तेनैनामभ्यसृजत् ॥ २ ॥  
 
 EN (ours): Prajapati thought: Come, let me make a foundation for it. He created woman. Having created her, he attended on her below (in union). That is why one should attend on a woman below. He stretched out from himself this pressing stone that points forward. With it he joined himself to her.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
-Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 797, page image read twice independently on 2026-12-24 (leaf n125; see README.md), the two reads differing in one damaged letter (एष and एव), settled on the enlarged page image as एव. The print writes ꣳ in स्त्रियꣳ, ताꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 117 and 118, page image read twice independently on 2026-12-24: agrees in words.
+Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 797, page image read twice independently on 2026-12-24 (leaf n125; see README.md), the two reads differing in one damaged letter (एष and एव), settled as एष on 2027-01-02, when a third blind reading had it and the enlarged page image showed what is left of the slanting stroke of ष inside the letter. The print writes ꣳ in स्त्रियꣳ, ताꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 117 and 118, page image read twice independently on 2026-12-24: differs in words, reading आत्मन एव for आत्मन एष.
 
 **Do not use in groups:** Never quote to or about a woman, in talk of anyone's body, or to a young person: it speaks plainly of sexual union, and it says that woman was made to hold a man's seed. Readable, never guidance.
 

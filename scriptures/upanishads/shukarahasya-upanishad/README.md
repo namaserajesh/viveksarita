@@ -61,6 +61,14 @@ be used. Some sentences run across two passages: 4 into 5, 7 into 8, 12 into 13,
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-23), by two readers working
   separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
   reads match on every letter and mark of all 53 passages.
+- **A third reading, letters only** (2027-01-02). A fresh reader copied all 53 passages again from the enlarged page
+  images, told to write the misprints too, and a script compared every letter with the stored text. Every passage was
+  read. Where the reading differed from the stored text, another fresh reader looked at the page again without being
+  told which reading is stored. No letter changed. The dark spot over महामन्त्रस्य in 20 is a stain, and the small
+  mark over मया in 46 a speck.
+- **Two forms of द्व्य:** in 27 the द्व्य of द्व्यणुकाय is set in two pieces after अब् and in the last word, and with
+  a single sign that looks like द्द्य after पृथ्वी, तेजो, वायु and आकाश. That is this type's own form: it stands for
+  द्व्य in other Upanishads of the Adyar prints too, and a real द्द्य, as in Savitri 6, is set in two pieces.
 - **No mark is supplied and no letter corrected from the witness.** The stored text is the base print's throughout.
 - **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
   Check line names every reading that differs in words.
@@ -329,6 +337,8 @@ one when the adjunct is set aside.
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 53 passages were copied again from the page images by a fresh reader
+  and compared by script (see Edition and conventions). No letter, English line or status changed.
 - **2026-12-23, ingest.** Two readers transcribed the 53 passages from the page images of the 1921 Adyar print, each
   without seeing the other's work. The script comparison found no difference in any passage.
 - **2026-12-23, witness.** The 1925 Nirnaya Sagar print was read twice independently from its page images and compared

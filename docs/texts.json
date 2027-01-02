@@ -2314,6 +2314,313 @@
    "cover": null
   },
   {
+   "id": "Bhikshu",
+   "name": "Bhikshu Upanishad",
+   "short": "Bhikshu",
+   "nav": null,
+   "in_sentence": "the Bhikshu Upanishad",
+   "sa": "भिक्षुकोपनिषत्",
+   "attested": "scriptures/upanishads/bhikshu-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/bhikshu-upanishad",
+   "url": "scriptures/bhikshu-upanishad",
+   "pigment": "bhikshu",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 5 passages of the 1929 Adyar print. The 1925 Nirnaya Sagar print sets no numbers in this text.",
+   "blurb": "The four kinds of mendicants who seek liberation, and how each of them lives and eats.",
+   "aliases": [
+    "bhikshu upanishad",
+    "bhikshuka upanishad",
+    "bhikshukopanishad",
+    "bhikshu"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samnyasa-upanishads-1929"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Paramahamsa",
+   "name": "Paramahamsa Upanishad",
+   "short": "Paramahamsa",
+   "nav": null,
+   "in_sentence": "the Paramahamsa Upanishad",
+   "sa": "परमहंसोपनिषत्",
+   "attested": "scriptures/upanishads/paramahamsa-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/paramahamsa-upanishad",
+   "url": "scriptures/paramahamsa-upanishad",
+   "pigment": "paramahamsa",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 4 passages of the 1929 Adyar print. The 1925 Nirnaya Sagar print sets no numbers in this text.",
+   "blurb": "The Blessed one tells Narada the path and the state of the paramahamsa, whose staff is knowledge.",
+   "aliases": [
+    "paramahamsa upanishad",
+    "paramahansa upanishad",
+    "paramahamsopanishad",
+    "paramahamsa"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samnyasa-upanishads-1929"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Aruni",
+   "name": "Aruni Upanishad",
+   "short": "Aruni",
+   "nav": null,
+   "in_sentence": "the Aruni Upanishad",
+   "sa": "आरुण्युपनिषत्",
+   "attested": "scriptures/upanishads/aruni-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/aruni-upanishad",
+   "url": "scriptures/aruni-upanishad",
+   "pigment": "aruni",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 9 passages of the 1929 Adyar print. The 1925 Nirnaya Sagar print numbers the same text 1 to 5, so quote the Sanskrit with the number.",
+   "blurb": "Prajapati tells Aruni what one who renounces lets go of, what that person keeps, and how that person is to live.",
+   "aliases": [
+    "aruni upanishad",
+    "aruneya upanishad",
+    "arunika upanishad",
+    "aruneyi upanishad",
+    "arunyupanishad",
+    "aruni",
+    "arunikopanishad"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samnyasa-upanishads-1929"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Paramahamsaparivrajaka",
+   "name": "Paramahamsaparivrajaka Upanishad",
+   "short": "Paramahamsaparivrajaka",
+   "nav": null,
+   "in_sentence": "the Paramahamsaparivrajaka Upanishad",
+   "sa": "परमहंसपरिव्राजकोपनिषत्",
+   "attested": "scriptures/upanishads/paramahamsaparivrajaka-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/paramahamsaparivrajaka-upanishad",
+   "url": "scriptures/paramahamsaparivrajaka-upanishad",
+   "pigment": "paramahamsaparivrajaka",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 5 passages of the 1929 Adyar print. The 1925 Nirnaya Sagar print sets no numbers in this text.",
+   "blurb": "Narayana tells Brahma who may become a wandering paramahamsa, by what rite, and what the Om of Brahman is.",
+   "aliases": [
+    "paramahamsaparivrajaka upanishad",
+    "paramahamsa parivrajaka upanishad",
+    "paramahansa parivrajaka upanishad",
+    "paramahamsaparivrajakopanishad",
+    "paramahamsaparivrajaka"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samnyasa-upanishads-1929"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Turiyatita",
+   "name": "Turiyatita Upanishad",
+   "short": "Turiyatita",
+   "nav": null,
+   "in_sentence": "the Turiyatita Upanishad",
+   "sa": "तुरीयातीतावधूतोपनिषत्",
+   "attested": "scriptures/upanishads/turiyatita-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/turiyatita-upanishad",
+   "url": "scriptures/turiyatita-upanishad",
+   "pigment": "turiyatita",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: the 1929 Adyar print sets the whole text as passage 1. The 1925 Nirnaya Sagar print sets no numbers in this text.",
+   "blurb": "Narayana tells Brahma the way of the avadhuta, who has shaken off every rule and sign of a stage of life.",
+   "aliases": [
+    "turiyatita upanishad",
+    "turiyatitavadhuta upanishad",
+    "turiyatita avadhuta upanishad",
+    "turiyatitopanishad",
+    "turiyatita"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samnyasa-upanishads-1929"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Amritanada",
+   "name": "Amritanada Upanishad",
+   "short": "Amritanada",
+   "nav": null,
+   "in_sentence": "the Amritanada Upanishad",
+   "sa": "अमृतनादोपनिषत्",
+   "attested": "scriptures/upanishads/amritanada-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/amritanada-upanishad",
+   "url": "scriptures/amritanada-upanishad",
+   "pigment": "amritanada",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 38 passages of the 1920 Adyar print. The 1925 Nirnaya Sagar print has one more half-verse and numbers its verses 1 to 39, so quote the Sanskrit with the number.",
+   "blurb": "Om as a chariot, and a yoga of six limbs: withdrawal, meditation, breath control, concentration, reasoning and samadhi.",
+   "aliases": [
+    "amritanada upanishad",
+    "amrita nada upanishad",
+    "amritanadopanishad",
+    "amrtanada upanishad",
+    "amritanada"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Kshurika",
+   "name": "Kshurika Upanishad",
+   "short": "Kshurika",
+   "nav": null,
+   "in_sentence": "the Kshurika Upanishad",
+   "sa": "क्षुरिकोपनिषत्",
+   "attested": "scriptures/upanishads/kshurika-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/kshurika-upanishad",
+   "url": "scriptures/kshurika-upanishad",
+   "pigment": "kshurika",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 24 passages of the 1920 Adyar print. The 1925 Nirnaya Sagar print numbers the same verses 1 to 24 too, and has one more verse, without a number, after 24.",
+   "blurb": "A short, hard text on holding the mind to one thing, with old pictures of breath and body. Read its introduction first.",
+   "aliases": [
+    "kshurika upanishad",
+    "ksurika upanishad",
+    "kshurikopanishad",
+    "churika upanishad",
+    "kshurika"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Hamsa",
+   "name": "Hamsa Upanishad",
+   "short": "Hamsa",
+   "nav": null,
+   "in_sentence": "the Hamsa Upanishad",
+   "sa": "हंसोपनिषत्",
+   "attested": "scriptures/upanishads/hamsa-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/hamsa-upanishad",
+   "url": "scriptures/hamsa-upanishad",
+   "pigment": "hamsa",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 21 passages of the 1920 Adyar print. The 1925 Nirnaya Sagar print has two parts, numbered 1 to 3 and 1 to 2, so quote the Sanskrit with the number.",
+   "blurb": "Sanatkumara tells Gautama of the swan, the self that is in all bodies, and of ten sounds said to be heard within.",
+   "aliases": [
+    "hamsa upanishad",
+    "hansa upanishad",
+    "hamsopanishad",
+    "hamsa"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Advayataraka",
+   "name": "Advayataraka Upanishad",
+   "short": "Advayataraka",
+   "nav": null,
+   "in_sentence": "the Advayataraka Upanishad",
+   "sa": "अद्वयतारकोपनिषत्",
+   "attested": "scriptures/upanishads/advayataraka-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/advayataraka-upanishad",
+   "url": "scriptures/advayataraka-upanishad",
+   "pigment": "advayataraka",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 19 passages of the 1920 Adyar print. The 1925 Nirnaya Sagar print sets no numbers in this text.",
+   "blurb": "The yoga of the light that carries one across, its three marks within, without and between, and who is a teacher.",
+   "aliases": [
+    "advayataraka upanishad",
+    "advaya taraka upanishad",
+    "advayatarakopanishad",
+    "advayataraka"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Mahavakya",
+   "name": "Mahavakya Upanishad",
+   "short": "Mahavakya",
+   "nav": null,
+   "in_sentence": "the Mahavakya Upanishad",
+   "sa": "महावाक्योपनिषत्",
+   "attested": "scriptures/upanishads/mahavakya-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/mahavakya-upanishad",
+   "url": "scriptures/mahavakya-upanishad",
+   "pigment": "mahavakya",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 12 passages of the 1920 Adyar print. The 1925 Nirnaya Sagar print sets no numbers in this text.",
+   "blurb": "Brahma teaches knowledge and ignorance, the swan in the breath, and a state that is no samadhi and no feat of yoga.",
+   "aliases": [
+    "mahavakya upanishad",
+    "mahavakyopanishad",
+    "maha vakya upanishad",
+    "mahavakya"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
    "id": "Kaushitaki",
    "name": "Kaushitaki Upanishad",
    "short": "Kaushitaki",

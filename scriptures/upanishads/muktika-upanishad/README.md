@@ -70,7 +70,18 @@ sentences run on from one verse into the next, for example 1.1.1 through to 1.1.
   stored, where प and ष differ only by a faint cross-stroke in this worn type, and the witness has प; in 2.2.59 one
   reader keyed मद्वस्त्विति and the other सद्वस्त्विति, and सद्वस्त्विति is stored, where the letter स is worn to the
   shape of म in संपश्यति and वासना on the same page, and the witness has स.
-- **No mark is supplied and no letter corrected from the witness.** The stored text is the base print's throughout.
+- **A third reading, letters only** (2027-01-02). A fresh reader copied all 137 passages again from the enlarged page
+  images, told to write the misprints too, and a script compared every letter with the stored text. Every passage was
+  read, printed pp. 366 and 367 in the second scan named above. Where the reading differed from the stored text,
+  another fresh reader looked at the page again without being told which reading is stored. One slip of type came to
+  light that the first two readers had put right without noticing: the print has क्कचित् for क्वचित् in 2.2.14. The
+  stored letter stays, the Check line names the slip, and the passage is now `witness-checked`. The द्व्य of
+  अतद्व्यावृत्ति in 2.2.55 is set with a single sign that looks like द्द्य. That is this type's own form: it stands
+  for द्व्य in other Upanishads of the Adyar prints too, and a real द्द्य, as in Savitri 6, is set in two pieces. Worn
+  type seen again: a स that looks like म in 1.1.2, 2.2.58 and 2.2.59, and a ष that looks like प in 1.1.11 and 1.2.2.
+  In 1.1.28 this reader too saw द्वात्रिंशाख्योषनिषदं.
+- **No mark is supplied, and one letter is corrected with the help of the witness:** क्वचित् in 2.2.14, printed
+  क्कचित्, which is no word. Everything else is the base print's.
 - **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
   Check line names every reading that differs in words.
 - **Line breaks** follow the print. A hyphen at a line end is the print's.
@@ -109,8 +120,8 @@ No e-text was used for the text, and none was opened by the readers.
 
 | Status | Count |
 |---|---|
-| print-checked | 97 (both reads match letter for letter, and the witness does not differ in words) |
-| witness-checked | 40 (the two reads match, and the witness differs in words, with the base kept; the reading is on the Check line; 1.1.28 and 2.2.59 are counted here because the two reads of the base differed there in a letter, settled on the page) |
+| print-checked | 96 (both reads match letter for letter, and the witness does not differ in words) |
+| witness-checked | 41 (the witness differs in words, with the base kept; the reading is on the Check line; 2.2.14 is counted here because the base print has a slip of type there that the witness does not have, and 1.1.28 and 2.2.59 are counted here because the two reads of the base differed there in a letter, settled on the page) |
 | single-source | 0 |
 | doubtful | 0 |
 
@@ -568,6 +579,10 @@ for what is left when every change is dissolved.
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 137 passages were copied again from the page images by a fresh reader
+  and compared by script (see Edition and conventions). One slip of type is now named, क्कचित् for क्वचित् in 2.2.14
+  (printed p. 361), and the passage goes from print-checked to witness-checked. No stored letter and no English line
+  changed.
 - **2026-12-31, later review of stage 4.** The caution line of 1.1.46 completed: it now also covers the promise
   that reading frees from bondage, in the verse file, the do-not-use list and `docs/caution-labels.tsv`. 74
   passages carry a caution line, as before. No Sanskrit, English line or status was changed.
@@ -578,12 +593,13 @@ for what is left when every change is dissolved.
   every caution line. 74 passages carry a caution line. No Sanskrit, English line or status was changed; the
   Sanskrit lines in Index A and B are copied from the verse file.
 
-- **2026-12-29, stage 4.** Added: How to use a line, Index A (6 passages), Index B (5), the do-not-use list,
-  MAP candidates in this README with no MAP row added, and a caution line in the block of 72 passages, with
-  their rows in `docs/caution-labels.tsv`. No caution lead was dropped; the leads for 2.2.31 and 2.2.70 were reworded to their verses, and
-  1.1.23's line was narrowed (see the do-not-use list). Cautions added at the stage 4 review (1.1.50 and 2.2.18) are in the list below. The draft introduction was
-  reviewed sentence by sentence against the passages it names and rewritten where a sentence was unsupported,
-  overstated or unclear; it still waits for approval. No Sanskrit, English line or status was changed.
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (6 passages), Index B (5), the do-not-use list, MAP
+  candidates in this README with no MAP row added, and a caution line in the block of 72 passages, with their rows in
+  `docs/caution-labels.tsv`. No caution lead was dropped; the leads for 2.2.31 and 2.2.70 were reworded to their
+  verses, and 1.1.23's line was narrowed (see the do-not-use list). Cautions added at the stage 4 review (1.1.50 and
+  2.2.18) are in the list below. The draft introduction was reviewed sentence by sentence against the passages it
+  names and rewritten where a sentence was unsupported, overstated or unclear; it still waits for approval. No
+  Sanskrit, English line or status was changed.
 - **2026-12-24, ingest.** Two readers transcribed the 137 passages from the page images of the 1921 Adyar print, each
   without seeing the other's work. The script comparison found two differences of a single letter, in 1.1.28 and
   2.2.59, each looked at again on the enlarged page image (see Edition and conventions).

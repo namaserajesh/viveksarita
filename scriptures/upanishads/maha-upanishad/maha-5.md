@@ -1564,12 +1564,12 @@ Check: base: the 1921 Adyar print, printed p. 318, page image read twice indepen
 ## 5.147
 
 आकाशभावनामच्छां शब्दबीजरसोन्मुखीम् ।  
-ततस्तद्धनतां यातं घनस्पन्दक्रमान्मनः ॥ १४७ ॥  
+ततस्तद्घनतां यातं घनस्पन्दक्रमान्मनः ॥ १४७ ॥  
 
 EN (ours): with a clear dwelling on space, turned toward the essence of the seed of sound. Then, having reached its density through the course of dense stirring, the mind
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 318, page image read twice independently on 2026-12-24 (leaf n351; see README.md), the two reads differing in one letter (तद्धनतां and तद्घनतां), settled on the enlarged page image as तद्धनतां. Witness: the 1925 Nirnaya Sagar print, printed p. 386, page image read twice independently on 2026-12-24: differs in words, reading ततस्तद्घनतां for ततस्तद्धनतां.
+Check: base: the 1921 Adyar print, printed p. 318, page image read twice independently on 2026-12-24 (leaf n351; see README.md), the two reads differing in one letter (तद्धनतां and तद्घनतां), settled then as तद्धनतां and on 2027-01-02, after a third and a fourth reader had looked at the enlarged page, as तद्घनतां: the sign has the closed second loop of the द्घ in 4.70 and 4.117, which the द्ध of this print does not have. Witness: the 1925 Nirnaya Sagar print, printed p. 386, page image read twice independently on 2026-12-24: agrees in words.
 
 ## 5.148
 

@@ -152,9 +152,25 @@ it.
   script, the two reads match on every letter and mark in 624 of the 629 passages. In five they differed by one mark,
   and each was settled on the page image and then on a second scan of the same print (archive.org `wg1061` for volume
   6, `wg1062` for volume 7): a cast of त्र that looks like त्न (1.6.4, read त्र); the conjunct of क्षत्त्रविद्या
-  (7.1.2, 7.1.4, 7.7.1, read त्त्र beside the plain त्र of नक्षत्रविद्या in the same line); and a dot over होद्वा
-  (8.6.5) that the second scan does not have. These five keep the status their witness gives them, and each Check line
-  says what the readers differed on.
+  (7.1.2, 7.1.4, 7.7.1, read त्त्र, another sign than the single त्र of नक्षत्रविद्या in the same line); and a dot
+  over होद्वा (8.6.5) that the second scan does not have. These five keep the status their witness gives them, and
+  each Check line says what the readers differed on.
+- **A third reading, letters only** (2027-01-02). Eight fresh readers, one to an adhyaya, copied all 629 passages
+  again from the enlarged page images, told to write the misprints too, and a script compared every letter with the
+  stored text. Every passage was read, and no letter changed. Where the reading differed from the stored text, another
+  fresh reader looked at the page again without being told which reading is stored; of the 25 places of one sign (त्र,
+  below) that reader saw 14 and the reviewer of this change the other 11. Besides the signs in the next entry, what
+  was looked at and stays as it was: a स without its tail, which looks like म, in 4.2.5, in 8.9.2 and in वयांसि of
+  7.8.1, where the second scan (`wg1062`, leaves n23, n332 and n247) shows the tail; a speck over लोक in 7.14.1, which
+  the second scan (leaf n259) does not have; the strip over च्छरीरा in 8.12.3, stored with black and white exchanged,
+  which the second scan (leaf n351) has undamaged; and a blot or speck taken as no anusvara from its shape, size and
+  place, over दित्य in 3.13.1, over तत in 3.16.2 and over द्दाल in 3.11.4. The dots over 4.12.1 and 8.6.5 were seen
+  again and are settled on the second scan, as told in this list. विद्वांꣳश्च in 4.8.4 and सर्वांꣳश्च in 8.7.2 have
+  both signs, as said under Vedic nasal sign.
+- **Signs of this type.** The print has two forms of त्र, and the second looks like त्न in the scan (the second
+  गायत्री of 3.12.1, मन्त्रा in 7.26.1); beside a sure त्न (प्रत्नस्य in 3.17.7, स्तनयित्नु in 8.12.2) it is another
+  sign. In विद्वाँल्लोकेषु (2.2.3) and in लोके after स्मि or ष्मि (1.9.3, 1.9.4, 4.5.3, 4.6.4, 4.7.4, 4.8.4) the moon
+  and dot stand over ल्लो in the print; they are written on the letter before it.
 - **One mark removed (4.12.1).** Both readers keyed हैनंमन्वाहार्य from a dot over न in the first scan. The second
   scan of the same print has no dot there, the witness has none, and the word is एनम्; the dot is taken as a mark on
   the first copy and हैनमन्वाहार्य is stored. This is the only place where the stored text departs from what both
@@ -1216,9 +1232,9 @@ in 1.3.12, 2.1.4 and 3.19.4); अधिपति, आधिपत्य "lord, l
   (3.14.4, 8.13.1).
 - **5.10.3:** इष्टापूर्त is the pair "sacrifices" and "good works" for the public, such as wells and gardens. "The
   sun" is supplied. उपासते is "devote themselves to", as in 5.10.1.
-- **5.10.4:** The commentary takes this of the people who have reached the moon, and says that the gods do not eat them in
-  mouthfuls (न हि ते कबलोत्क्षेपेण देवैर्भक्ष्यन्ते): "food" means what serves the gods, and these people live there happily with
-  them.
+- **5.10.4:** The commentary takes this of the people who have reached the moon, and says that the gods do not eat
+  them in mouthfuls (न हि ते कबलोत्क्षेपेण देवैर्भक्ष्यन्ते): "food" means what serves the gods, and these people live
+  there happily with them.
 - **5.10.5:** यावत्संपातम्, "until the running out", follows the commentary: until the works that earned it are used
   up. The sentence runs on into 5.10.6. The Sanskrit changes from "they" to one. The way back has another verb,
   निवर्तन्ते, "return", and so "to" in place of "into".
@@ -2131,11 +2147,14 @@ be searched for within.
 
 ## Corrections log
 
-- **2027-01-02, terms across the eight adhyayas.** One reader read all 629 passages for a word or a repeated sentence that
-  had two English wordings. 19 passages now use one: 1.9.3, 2.9.3, 2.14.2, 2.21.4, 3.11.4, 3.11.5, 3.14.4, 3.17.1, 3.17.2,
-  5.1.15, 5.3.2, 6.1.7, 6.9.3, 6.10.2, 7.10.2, 8.1.5, 8.8.4, 8.12.3 and 8.15.1. Kept as they were: "destroys evil action"
-  (4.11.2, 4.12.2, 4.13.2), "seek ... as the root" (6.8.4, 6.8.6) and "full of light" (7.12.2, where "shining" is the
-  word for भास्वतः beside it in 7.11.2). No Sanskrit and no status changed.
+- **2027-01-02, letters read a third time.** All 629 passages were copied again from the page images by fresh readers
+  and compared by script (see Edition and conventions). No letter, English line or status changed. The Check lines of
+  4.2.5, 7.8.1 and 8.9.2 now name a worn letter, and that of 7.1.2 words its conjunct more exactly.
+- **2027-01-02, terms across the eight adhyayas.** One reader read all 629 passages for a word or a repeated sentence
+  that had two English wordings. 19 passages now use one: 1.9.3, 2.9.3, 2.14.2, 2.21.4, 3.11.4, 3.11.5, 3.14.4,
+  3.17.1, 3.17.2, 5.1.15, 5.3.2, 6.1.7, 6.9.3, 6.10.2, 7.10.2, 8.1.5, 8.8.4, 8.12.3 and 8.15.1. Kept as they were:
+  "destroys evil action" (4.11.2, 4.12.2, 4.13.2), "seek ... as the root" (6.8.4, 6.8.6) and "full of light" (7.12.2,
+  where "shining" is the word for भास्वतः beside it in 7.11.2). No Sanskrit and no status changed.
 - **2026-12-29, stage 4.** Added: How to use a line, Index A (6 passages), Index B (4), the do-not-use list,
   MAP candidates in this README with no MAP row added, and a caution line in the block of 321 passages, with
   their rows in `docs/caution-labels.tsv`. No caution lead was dropped; in review some were
