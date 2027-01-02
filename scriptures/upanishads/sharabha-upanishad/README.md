@@ -83,9 +83,18 @@ the next number.
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-24), by two readers working
   separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
   reads match on every letter of all 39 passages.
-- **Slips of type corrected,** each named, with its ground, on its Check line: 3 कृतानि, printed कृताति. A letter is
-  corrected only where the print's letters cannot be read as they stand. Everything else is the base print's, odd
-  forms included.
+- **A third reading, letters only** (2027-01-02). A fresh reader copied all 39 passages again, told to write the
+  misprints too, and a script compared every letter with the stored text. Every passage was read. This reading was
+  made from enlarged page images of a second scan of the same print, archive.org `in.ernet.dli.2015.345350` (leaf =
+  printed page plus 24), not of the scan named under Base, whose server could not be reached that day. Where the
+  reading differed from the stored text, or a letter was worn, another fresh reader looked at the page again without
+  being told which reading is stored. Two slips of type came to light that the first two readers had put right without
+  noticing: ब्रह्माणभुवाच for ब्रह्माणमुवाच in 1 and तस्मात्तल्योऽधिको for तस्मात्तुल्योऽधिको in 32. The stored
+  letters stay and the Check lines name them. कृताति in 3 was seen again as printed. The third reader wrote
+  विविक्लवं in 15; the fourth saw ब.
+- **Slips of type corrected,** each named, with its ground, on its Check line: 1 ब्रह्माणमुवाच, printed ब्रह्माणभुवाच;
+  3 कृतानि, printed कृताति; 32 तस्मात्तुल्यो, printed तस्मात्तल्यो. A letter is corrected only where the print's
+  letters cannot be read as they stand. Everything else is the base print's, odd forms included.
 - **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
   Check line names every reading that differs in words.
 - **Line breaks** follow the print. A hyphen at a line end is the print's.
@@ -129,8 +138,8 @@ No e-text was used for the text, and none was opened by the readers.
 
 | Status | Count |
 |---|---|
-| print-checked | 25 (both reads match letter for letter, and the witness does not differ in words) |
-| witness-checked | 14 (the witness differs in words, with the base kept and the reading on the Check line; or, in 3, the print has a slip of type) |
+| print-checked | 24 (both reads match letter for letter, and the witness does not differ in words) |
+| witness-checked | 15 (the witness differs in words, with the base kept and the reading on the Check line; or, in 1 and 3, the print has a slip of type) |
 | single-source | 0 |
 | doubtful | 0 |
 
@@ -358,6 +367,10 @@ and 38 (devotion to the teacher and secrecy). 20 says that the knower fears noth
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 39 passages were copied again by a fresh reader from a second scan of
+  the print and compared by script (see Edition and conventions). Two slips of type are now named, ब्रह्माणभुवाच for
+  ब्रह्माणमुवाच in 1 (printed p. 166), which goes from print-checked to witness-checked, and तस्मात्तल्योऽधिको for
+  तस्मात्तुल्योऽधिको in 32 (printed p. 172). No stored letter and no English line changed.
 - **2026-12-24, ingest.** Two readers transcribed the 39 passages from the page images of the 1925 Adyar print, each
   without seeing the other's work. The script comparison found no difference in any passage.
 - **2026-12-27, witness.** The 1925 Nirnaya Sagar print was read twice independently from its page images on

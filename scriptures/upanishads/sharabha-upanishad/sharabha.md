@@ -10,8 +10,8 @@ The whole text, 39 passages, from the 1925 Adyar print (see README.md). Every pa
 
 EN (ours): Now Paippalada said to him, to Brahma: Blessed one, sir, among Brahma, Vishnu and Rudra, who is the greater one, who should be meditated on? Tell us just the truth.
 
-Status: print-checked  
-Check: base: the 1925 Adyar print, printed p. 166, page image read twice independently on 2026-12-24 (leaf n181; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: agrees in words.
+Status: witness-checked  
+Check: base: the 1925 Adyar print, printed p. 166, page image read twice independently on 2026-12-24 (leaf n181; see README.md), the two reads agreeing with each other. The print has ब्रह्माणभुवाच, a slip of type that the first two readers put right without noticing and a third and a fourth reader saw on the enlarged page of a second scan (archive.org `in.ernet.dli.2015.345350`, leaf n190) on 2027-01-02; ब्रह्माणमुवाच is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: agrees in words.
 
 ## 2
 
@@ -360,7 +360,7 @@ Check: base: the 1925 Adyar print, printed p. 172, page image read twice indepen
 EN (ours): What is higher than the high is Brahman; higher than the high is Hari; higher than that which is higher than the high is the Lord. For there is none equal to him or greater.
 
 Status: witness-checked  
-Check: base: the 1925 Adyar print, printed p. 172, page image read twice independently on 2026-12-24 (leaf n187; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: differs in words: it lacks तत् between हरिः and परात्परतरो.
+Check: base: the 1925 Adyar print, printed p. 172, page image read twice independently on 2026-12-24 (leaf n187; see README.md), the two reads agreeing with each other. The print has तस्मात्तल्योऽधिको, a slip of type that the first two readers put right without noticing and a third and a fourth reader saw on the enlarged page of a second scan (archive.org `in.ernet.dli.2015.345350`, leaf n196) on 2027-01-02; तस्मात्तुल्योऽधिको is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: differs in words: it lacks तत् between हरिः and परात्परतरो.
 
 **Do not use in groups:** says that none is equal to Shiva and that all other gods are to be given up, since he alone is to be meditated on: to someone of another faith or another form of worship it says that their prayer is worth nothing. Never use it to move someone away from the god they pray to. Readable, never guidance.
 

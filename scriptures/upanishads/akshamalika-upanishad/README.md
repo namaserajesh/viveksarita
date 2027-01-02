@@ -70,6 +70,15 @@ after its last word.
   reads match on every letter of 15 of the 16 passages. The other: 5, the two reads differing in one letter
   (भुक्तिमुक्तिप्रद and मुक्तिमुक्तिप्रद), settled on the enlarged page image as भुक्तिमुक्तिप्रद, the head line
   standing open as in भ.
+- **A third reading, letters only** (2027-01-02). A fresh reader copied all 16 passages again, told to write the
+  misprints too, and a script compared every letter with the stored text. Every passage was read. This reading was
+  made from enlarged page images of a second scan of the same print, archive.org `in.ernet.dli.2015.345350` (leaf =
+  printed page plus 24), not of the scan named under Base, whose server could not be reached that day. Where the
+  reading differed from the stored text, or a letter was worn, another fresh reader looked at the page again without
+  being told which reading is stored. No letter changed. Two marks look like a dot and are taken as blots: over the
+  last letter of धर्मप्राप्तिकर in 5, where every other epithet of the kind ends in कर, and over प्रतिष्ठापयति in 10.
+  A spot of this size stands at the same place on many leaves of the scan. The heavy ink of भुक्ति in 5 and of
+  स्तम्भिन्यों in 15 was looked at again and has भु and म्भि.
 - **No mark is supplied and no letter corrected.** The stored text is the base print's throughout.
 - **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
   Check line names every reading that differs in words.
@@ -285,6 +294,8 @@ for a caution as well, and none was added. The cow products in 4 are covered by 
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 16 passages were copied again by a fresh reader from a second scan of
+  the print and compared by script (see Edition and conventions). No letter, English line or status changed.
 - **2026-12-24, ingest.** Two readers transcribed the 16 passages from the page images of the 1925 Adyar print, each
   without seeing the other's work. The script comparison found a difference in 5; each place was looked at again on
   the enlarged page image on 2026-12-27 (see Edition and conventions).

@@ -73,6 +73,11 @@ lines of our 46 and its 47 the third, so its 48 to 52 are our 47 to 51.
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-24), by two readers working
   separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
   reads match on every letter of all 51 passages.
+- **A third reading, letters only** (2027-01-02). A fresh reader copied all 51 passages again, told to write the
+  misprints too, and a script compared every letter with the stored text. Every passage was read. This reading was
+  made from enlarged page images of a second scan of the same print, archive.org `in.ernet.dli.2015.345350` (leaf =
+  printed page plus 24), not of the scan named under Base, whose server could not be reached that day. The reading
+  agrees with the stored text on every letter. The mark over उमा in 18 and 19 is a speck.
 - **No mark is supplied and no letter corrected.** The stored text is the base print's throughout.
 - **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
   Check line names every reading that differs in words.
@@ -326,6 +331,8 @@ Annapurna 4.32, the same verse. 4, 12 and 14 place Vishnu below Shiva without a 
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 51 passages were copied again by a fresh reader from a second scan of
+  the print and compared by script (see Edition and conventions). No letter, English line or status changed.
 - **2026-12-24, ingest.** Two readers transcribed the 51 passages from the page images of the 1925 Adyar print, each
   without seeing the other's work. The script comparison found no difference in any passage.
 - **2026-12-27, witness.** The 1925 Nirnaya Sagar print was read twice independently from its page images on

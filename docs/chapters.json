@@ -17016,7 +17016,8 @@
     "check": "base: the 1925 Adyar print, printed p. 24, page image read twice independently on 2026-12-24 (leaf n41; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 155, page image read twice independently on 2026-12-24: differs in words, reading धूर्तिरमृतं मार्त्यस्य for धूर्तिरमृत मर्त्यस्य."
    },
    "409": {
-    "check": "base: the 1925 Adyar print, printed p. 24, page image read twice independently on 2026-12-24 (leaf n41; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 155, page image read twice independently on 2026-12-24: differs in words, reading सोमसूर्यपुरस्तात् सूक्ष्मः पुरुषः । सर्वं जगद्धितं for सर्वजगद्धितं; पुरुषं ग्राह्यमग्राह्येण भावं भावेन सौम्यं सौम्येन सूक्ष्मं सूक्ष्मेण वायव्यं वायव्येन for पुरुषमग्राह्यमग्राह्येण वायुं वायव्येन सोमं सौम्येन; तस्मादुपसंहर्त्रे for तस्मा उपसंहर्त्रे."
+    "check": "base: the 1925 Adyar print, printed p. 24, page image read twice independently on 2026-12-24 (leaf n41; see README.md), the two reads agreeing with each other. The print has नमों नमः, a slip of type that the first two readers put right without noticing and a third and a fourth reader saw on the enlarged page of a second scan (archive.org `in.ernet.dli.2015.345350`, leaf n48) on 2027-01-02; नमो नमः is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 155, page image read twice independently on 2026-12-24: differs in words, reading सोमसूर्यपुरस्तात् सूक्ष्मः पुरुषः । सर्वं जगद्धितं for सर्वजगद्धितं; पुरुषं ग्राह्यमग्राह्येण भावं भावेन सौम्यं सौम्येन सूक्ष्मं सूक्ष्मेण वायव्यं वायव्येन for पुरुषमग्राह्यमग्राह्येण वायुं वायव्येन सोमं सौम्येन; तस्मादुपसंहर्त्रे for तस्मा उपसंहर्त्रे.",
+    "print_url": "https://archive.org/details/in.ernet.dli.2015.345350/page/n48/mode/1up"
    },
    "422": {
     "check": "base: the 1925 Adyar print, printed p. 25, page image read twice independently on 2026-12-24 (leaf n42; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 155, page image read twice independently on 2026-12-24: agrees in words."
@@ -19221,7 +19222,8 @@
     "check": "base: the 1925 Adyar print, printed p. 106, page image read twice independently on 2026-12-24 (leaf n123; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words."
    },
    "126": {
-    "check": "base: the 1925 Adyar print, printed p. 106, page image read twice independently on 2026-12-24 (leaf n123; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words."
+    "check": "base: the 1925 Adyar print, printed p. 106, page image read twice independently on 2026-12-24 (leaf n123; see README.md), the two reads agreeing on every letter. In a second scan of the print (archive.org `in.ernet.dli.2015.345350`, leaf n130) a dark mark stands over the last letter of वारिणा, as if the print had वारिणां; it looks like a blot, the first two readers saw no dot, and वारिणा is stored. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words.",
+    "print_url": "https://archive.org/details/in.ernet.dli.2015.345350/page/n130/mode/1up"
    },
    "138": {
     "check": "base: the 1925 Adyar print, printed p. 106, page image read twice independently on 2026-12-24 (leaf n123; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words."
@@ -19272,7 +19274,8 @@
     "check": "base: the 1925 Adyar print, printed p. 104, page image read twice independently on 2026-12-24 (leaf n121; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: differs in words: it reads ईशानाद्यैः for ईशाद्यैः; it reads गुह्यकं वामदेवतः for गुह्यं वामेन; it adds तु after प्रणवेन."
    },
    "284": {
-    "check": "base: the 1925 Adyar print, printed p. 108, page image read twice independently on 2026-12-24 (leaf n125; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 180, page image read twice independently on 2026-12-24: agrees in words."
+    "check": "base: the 1925 Adyar print, printed p. 108, page image read twice independently on 2026-12-24 (leaf n125; see README.md), the two reads agreeing on every letter. In a second scan of the print (archive.org `in.ernet.dli.2015.345350`, leaf n132) the stroke over र is heavy and has two tips, as if the print had विष्णुरैव; it may be one stroke with too much ink, the first two readers saw one, and विष्णुरेव is stored. Witness: the 1925 Nirnaya Sagar print, printed p. 180, page image read twice independently on 2026-12-24: agrees in words.",
+    "print_url": "https://archive.org/details/in.ernet.dli.2015.345350/page/n132/mode/1up"
    },
    "294": {
     "check": "base: the 1925 Adyar print, printed p. 108, page image read twice independently on 2026-12-24 (leaf n125; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 180, page image read twice independently on 2026-12-24: agrees in words."
@@ -19445,7 +19448,8 @@
     "check": "base: the 1925 Adyar print, printed p. 118, page image read twice independently on 2026-12-24 (leaf n135; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: differs in words, reading याभ्यां for नाभ्यां."
    },
    "207": {
-    "check": "base: the 1925 Adyar print, printed p. 118, page image read twice independently on 2026-12-24 (leaf n135; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: agrees in words."
+    "check": "base: the 1925 Adyar print, printed p. 118, page image read twice independently on 2026-12-24 (leaf n135; see README.md), the two reads agreeing on every letter. In a second scan of the print (archive.org `in.ernet.dli.2015.345350`, leaf n142) the top of this line is cut off and the vowel stroke of तदेतदृचा is lost with it; the commentary on the same page quotes the word with the stroke. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: agrees in words.",
+    "print_url": "https://archive.org/details/in.ernet.dli.2015.345350/page/n142/mode/1up"
    },
    "218": {
     "check": "base: the 1925 Adyar print, printed p. 119, page image read twice independently on 2026-12-24 (leaf n136; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: differs in words: it reads य एतद्बृहज्जाबालं सार्वकामिकं for यदेतद्बृहज्जाबालं सार्वकामिकं; it reads य एतद्बृहज्जाबालं बालो for यदेतद्बृहज्जाबालं बालो; it lacks वा युवा between बालो and वा."
@@ -19564,7 +19568,8 @@
     "check": "base: the 1925 Adyar print, printed p. 125, page image read twice independently on 2026-12-24 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 184, page image read twice independently on 2026-12-24: differs in words: it sets तपोलोकं before जनोलोकं, not after it."
    },
    "69": {
-    "check": "base: the 1925 Adyar print, printed pp. 125 and 126, page image read twice independently on 2026-12-24 (leaves n140 and n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 184, page image read twice independently on 2026-12-24: agrees in words."
+    "check": "base: the 1925 Adyar print, printed pp. 125 and 126, page image read twice independently on 2026-12-24 (leaves n140 and n141; see README.md), the two reads agreeing on every letter. In a second scan of the print (archive.org `in.ernet.dli.2015.345350`, leaf n149) a dark mark stands over the last letter of शाखा, as if the print had शाखां; it looks like a blot, the first two readers saw no dot, and शाखा is stored. Witness: the 1925 Nirnaya Sagar print, printed p. 184, page image read twice independently on 2026-12-24: agrees in words.",
+    "print_url": "https://archive.org/details/in.ernet.dli.2015.345350/page/n149/mode/1up"
    },
    "81": {
     "check": "base: the 1925 Adyar print, printed p. 126, page image read twice independently on 2026-12-24 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 184, page image read twice independently on 2026-12-24: agrees in words."
@@ -28781,7 +28786,8 @@
     "check": "base: the 1925 Adyar print, printed p. 172, page image read twice independently on 2026-12-24 (leaf n187; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: agrees in words."
    },
    "355": {
-    "check": "base: the 1925 Adyar print, printed p. 172, page image read twice independently on 2026-12-24 (leaf n187; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: differs in words: it lacks तत् between हरिः and परात्परतरो."
+    "check": "base: the 1925 Adyar print, printed p. 172, page image read twice independently on 2026-12-24 (leaf n187; see README.md), the two reads agreeing with each other. The print has तस्मात्तल्योऽधिको, a slip of type that the first two readers put right without noticing and a third and a fourth reader saw on the enlarged page of a second scan (archive.org `in.ernet.dli.2015.345350`, leaf n196) on 2027-01-02; तस्मात्तुल्योऽधिको is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: differs in words: it lacks तत् between हरिः and परात्परतरो.",
+    "print_url": "https://archive.org/details/in.ernet.dli.2015.345350/page/n196/mode/1up"
    },
    "367": {
     "check": "base: the 1925 Adyar print, printed pp. 172 and 173, page image read twice independently on 2026-12-24 (leaves n187 and n188; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 306, page image read twice independently on 2026-12-24: agrees in words."
@@ -28811,7 +28817,8 @@
     "check": "base: the 1925 Adyar print, printed p. 167, page image read twice independently on 2026-12-24 (leaf n182; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: differs in words: it adds सर्वशास्ता स एव before वरिष्ठश्च."
    },
    "5": {
-    "check": "base: the 1925 Adyar print, printed p. 166, page image read twice independently on 2026-12-24 (leaf n181; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: agrees in words."
+    "check": "base: the 1925 Adyar print, printed p. 166, page image read twice independently on 2026-12-24 (leaf n181; see README.md), the two reads agreeing with each other. The print has ब्रह्माणभुवाच, a slip of type that the first two readers put right without noticing and a third and a fourth reader saw on the enlarged page of a second scan (archive.org `in.ernet.dli.2015.345350`, leaf n190) on 2027-01-02; ब्रह्माणमुवाच is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: agrees in words.",
+    "print_url": "https://archive.org/details/in.ernet.dli.2015.345350/page/n190/mode/1up"
    },
    "59": {
     "check": "base: the 1925 Adyar print, printed p. 167, page image read twice independently on 2026-12-24 (leaf n182; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 305, page image read twice independently on 2026-12-24: agrees in words."

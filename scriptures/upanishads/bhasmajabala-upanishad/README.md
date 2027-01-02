@@ -98,6 +98,15 @@ other print has it once and goes straight on to the trident and Kashi of 2.15.
   (वेदसारमुद्धृत्य and वेदसारमुद्धृय), settled as वेदसारमुद्धृत्य: a letter is lost in printing in both scans, and its
   gap is left; 2.2, the two reads differing in one sign (श्वेतेनैव and श्वतेनैव), settled on the enlarged page image
   as श्वतेनैव.
+- **A third reading, letters only** (2027-01-02). A fresh reader copied all 41 passages again, told to write the
+  misprints too, and a script compared every letter with the stored text. Every passage was read. This reading was
+  made from enlarged page images of a second scan of the same print, archive.org `in.ernet.dli.2015.345350` (leaf =
+  printed page plus 24), not of the scan named under Base, whose server could not be reached that day. Where the
+  reading differed from the stored text, or a letter was worn, another fresh reader looked at the page again without
+  being told which reading is stored. No letter changed. The slips named below were seen again as printed: 2.2 and
+  2.29 by the fourth reader, 2.22 by both; in 2.29 the third reader put the dot over the next letter. भुक्त्वा in 2.21
+  and in 2.30 was read as मुक्त्वा by the third reader; the fourth saw the notch of भ in both. In this scan the stroke
+  under the last letter is worn away in स्विष्टकृत्, 1.3, and twice in पिबेत्, 2.21.
 - **Slips of type corrected,** each named, with its ground, on its Check line: 2.2 श्वेतेनैव, printed श्वतेनैव; 2.22
   दध्नाऽभिषिच्य, printed दध्नाऽाभिषिच्य; 2.29 पश्यति, printed पश्ंयति; 2.29 पश्यन्ति, printed पश्ंयन्ति. A letter is
   corrected only where the print's letters cannot be read as they stand. Everything else is the base print's, odd
@@ -439,6 +448,8 @@ the same reason. 2.4 teaches the mantra to beings who are Shaiva and calls no ot
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 41 passages were copied again by a fresh reader from a second scan of
+  the print and compared by script (see Edition and conventions). No letter, English line or status changed.
 - **2026-12-24, ingest.** Two readers transcribed the 41 passages from the page images of the 1925 Adyar print, each
   without seeing the other's work. The script comparison found a difference in 1.1 and 2.2; each place was looked at
   again on the enlarged page image on 2026-12-27 (see Edition and conventions).
