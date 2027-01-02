@@ -232,11 +232,11 @@ covers that, so it is not listed as a reason here.
 | Passages | Why |
 |---|---|
 | 2 | Secrecy and ranking: the teaching kept from "an ordinary person" and given to one "eager to serve". It can shut out someone who asks in good faith, or be used to demand service for teaching. Never guidance |
-| 3, 4 | What is seen through ignorance called "the sight of darkness", and the world of the body called darkness: to someone low in spirits, ill in body or thinking of dying, it can sound as if living were worth nothing. 4 also puts down prayer and rites done for a wish. Never guidance |
+| 3, 4 | What is seen through ignorance called "the sight of darkness", and the world of the body called darkness: never to someone low in spirits, ill in body or thinking of dying; every body and every life is worth care. 4 also puts down prayer and rites done for a wish. Never guidance |
 | 5 | The "(lowly) egg", and a "disk of light" that "is to be grasped, nothing else": contempt for the world, and words that could be read as leave to stare at the sun. In Index B for the words that the self is not that darkness, as private counsel only |
 | 6 | A prayer joined to the breath going both ways, said to bear fruit after a long time: not safe to try from a book. Never leave to look at the sun. "I am that" can feed a delusion of being God. The appearing of the highest self is a promise we do not make. Never guidance |
 | 7 | "A thousand suns" and a mind that "does not melt away": to someone in mania or who sees lights it can feed the illness. The three denials can be used to belittle another person's yoga or meditation. Never guidance |
-| 8 | Light "on the far shore of darkness": to someone who thinks of dying, is dying or mourns, it can sound like a word about death, even a call to it. Never guidance |
+| 8 | Light "on the far shore of darkness": never to someone who thinks of dying, is dying or mourns. It speaks of what the wise one declares, not of dying. Never guidance |
 | 9 | "Becomes deathless here" and "no other path to go": a false hope for the dying and their families, and a closed door for people of another faith or practice. Never guidance |
 | 10 | Sacrifice as the first dharma, with heaven for the great ones: it can press a person to give up money, health or life, and it is a promise about what follows death. Never guidance |
 | 11 | "I am that sun" and "I am Shiva": to someone in mania or psychosis, or who believes they are God, it can feed the delusion. Never guidance |

@@ -32,9 +32,9 @@ Guide with a `Guide: yes` line.
 > the seat, the bound posture, the closed nostril, the steady gaze and the lengths of time (17 to 23), a syllable
 > that does not perish (24), and the breath's path and the doors in the body (25, 26).
 > 
-> None of this is safe to try from a book: holding the breath can make a person faint and even die, and staring can
-> harm (7 to 31). It is learned, if at all, from a qualified teacher, and with a doctor's word in illness, in
-> pregnancy or after fits, fainting or psychosis.
+> None of this is safe to try from a book: holding the breath or staring can harm (7 to 31), above all with an illness
+> of heart, lungs or eyes, high blood pressure or pregnancy, or after fits, fainting or psychosis. It is learned, if
+> at all, from a qualified teacher, with a doctor's word.
 > 
 > A yogi, one who practices yoga, avoids fear, anger, laziness, and too much or too little food and sleep (27). The
 > text promises knowledge in three months and sight of the gods in four (28, 29). That is not true. It promises
@@ -272,7 +272,8 @@ Places marked as uncertain:
    anger and laziness"; they can sound like blame. In 3 leave out the second sentence, on leaving the chariot and
    going on. Never use 2 to tell a person which god to worship.
 5. **The promises are the text's, not ours.** Never repeat 7, 8 or 20 as if a practice cleared a wrong or made a
-   person clean, 28 or 29 as if knowledge, visions or freedom came by a date, or 38 as if a death were a gain.
+   person clean, 28 or 29 as if knowledge, visions or freedom came by a date, or 38 as if we knew what comes after
+   death.
 6. If someone speaks of wanting to die, quote nothing from this text. Stay with them, and help them reach someone
    they trust or a crisis line in their country.
 
@@ -298,7 +299,7 @@ covers that, so it is not listed as a reason here.
 
 | Passages | Why |
 |---|---|
-| 7, 9, 10, 12, 13, 18, 19, 23 | Breath drawn in, thrown out, held and counted, a recitation on a held breath, and the posture bound for it: never an exercise for anyone to try, least of all a child or a teenager, or someone ill, pregnant, short of breath, or with a past of fits or fainting. 13, neither breathing in nor out, is the gravest: a person can faint and be badly hurt. Not safe to try from a book. 7 also says that holding the breath burns away faults, which is not true. Never guidance |
+| 7, 9, 10, 12, 13, 18, 19, 23 | Breath drawn in, thrown out, held and counted, a recitation on a held breath, and the posture bound for it: never an exercise for anyone to try, least of all a child or a teenager, or someone ill, pregnant, short of breath, or with a past of fits or fainting. 13, neither breathing in nor out, is the gravest. Not safe to try from a book. 7 also says that holding the breath burns away faults, which is not true. Never guidance |
 | 6 | Breath control listed among the six limbs: never a plan of practice to follow from a book. Never guidance |
 | 11 | The breath thrown out and made "empty and without a self": the same danger, and never to someone who feels empty or unreal. Never guidance |
 | 8, 20 | Faults, sin and impurity said to be taken away by breath control, concentration and Om held in: that is not true. Never to someone who did or suffered a wrong, or who is tormented by a fear of being unclean; the breath practice is not safe to try from a book, least of all for someone ill, pregnant, or with a past of fits or fainting. Never guidance |
@@ -308,7 +309,7 @@ covers that, so it is not listed as a reason here.
 | 17 | A protection made out of the mind: it protects no one in danger, and it opens the breath practice. Never guidance |
 | 28, 29 | Knowledge in three months, sight of the gods in four, "aloneness" in the sixth, "no doubt": promises that are not ours. Never to someone ill, grieving, lonely, thinking of ending their life, in the hands of a teacher, or who sees or hears what others do not. Never guidance |
 | 30, 32 to 37 | Measures of the elements, and the length, number, places and colors of the breaths: not facts of the body. Never to explain an illness, to put off a doctor, or to someone who watches their breathing in fear. Never guidance |
-| 4, 25, 26, 38 | Going to a subtle place, the path of the breath, the doors of the head and of liberation, and no birth again wherever one dies: never to someone dying, bereaved or thinking of ending their life, as it can make death sound like a way out or a gain. Never an instruction to drive the breath upward. Never guidance |
+| 4, 25, 26, 38 | Going to a subtle place, the path of the breath, the doors of the head and of liberation, and no birth again wherever one dies: never to someone dying, bereaved or thinking of ending their life. We promise none of it, and it is no reason to die. Never an instruction to drive the breath upward. Never guidance |
 | 1 | The scriptures cast off like a firebrand: never to a student who wants to give up study, and never to belittle books or teachers. Never guidance |
 | 3 | Leaving the chariot and going on: the same danger as 4. In Index B for its first sentence only, as private counsel only |
 | 27 | "Fear, anger and laziness" can sound like blame to someone anxious, depressed or abused, and the words on food and sleep can hurt a person with an eating disorder or one who cannot sleep. In Index B for the words on food and sleep only, as private counsel only |
@@ -320,7 +321,7 @@ caution line: 2 names Vishnu, Rudra and the world of Brahman, but it asks nothin
 no one, so rule 0 and rule 4 cover it. One was made more exact: 16 speaks of thinking all the same as a state of
 samadhi, so its line names mania and psychosis and guards against excusing a wrong and against silencing questions.
 Two were widened: 6, which had no lead, only lists breath control, but a list can be read as a plan; and 13 now says
-that holding the breath can make a person faint and be badly hurt. The other leads held.
+that holding the breath is not safe to try from a book. The other leads held.
 
 **MAP candidates.** No row is added to `MAP.md` yet. For a later change: under "Too much or too little", beside Gita
 6.16, the words on food and sleep of Amritanada 27 (Index B), for one's own reading only and with the limits of that
@@ -344,8 +345,8 @@ row. No passage is a candidate for a group.
   passages. It found 5 points that had to change and 21 that could be better, and no wrong letter; all are answered.
   With that the introduction is approved after cross review, by the rule of 2026-12-29 (Rajesh Namase).
 - **2027-01-02, two cautions.** A fresh reviewer of the Nadabindu saw two points here. The caution of 13 speaks to a
-  person who thinks of ending their life too, so it no longer says how holding the breath can kill; it says that a
-  person can faint and be badly hurt. The caution of 14 names a person who harms or starves their body, so it now
+  person who thinks of ending their life too, so it no longer says what holding the breath does to the body; it says
+  that it is not safe to try from a book. The caution of 14 names a person who harms or starves their body, so it now
   shows the label "Not for a time when you think of dying or of hurting yourself" too.
 
 ## Not yet done

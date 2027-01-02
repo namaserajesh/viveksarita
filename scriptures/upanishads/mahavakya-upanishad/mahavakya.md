@@ -34,7 +34,7 @@ EN (ours): Now, knowledge and ignorance are the two eyes, (the one) for liberati
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 302, page image read twice independently on 2027-01-02 (leaf n339; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 509, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. It calls what is seen through ignorance "the sight of darkness". Never quote it to someone low in spirits, or to someone who thinks of dying: it can sound as if the world they live in were only dark and being freed meant leaving it. Never use it to call a person ignorant or blind.
+**Do not use in groups:** never guidance. It calls what is seen through ignorance "the sight of darkness". Never quote it to someone low in spirits, or to someone who thinks of dying. It speaks of a way of seeing, not of their life. A dark time can pass, and help is there. Never use it to call a person ignorant or blind.
 
 ## 4
 
@@ -47,7 +47,7 @@ EN (ours): For darkness is the spread-out world of the body, from Brahma down to
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 302, page image read twice independently on 2027-01-02 (leaf n339; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 509, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. It calls "the spread-out world of the body" darkness, and sets "acts done with desire" beside it. Never quote it to someone who is ill, who hates their own body or who thinks of dying: it can sound as if a body and a life were worth nothing, which we do not say. Never quote it to someone who prays or has a rite done for a sick child or for any other need: it is scorn for their hope.
+**Do not use in groups:** never guidance. It calls "the spread-out world of the body" darkness, and sets "acts done with desire" beside it. Never quote it to someone who is ill, who hates their own body or who thinks of dying. Every body and every life is worth care, and help is there. Never quote it to someone who prays or has a rite done for a sick child or for any other need: it is scorn for their hope.
 
 ## 5
 
@@ -73,7 +73,7 @@ EN (ours): That sun yonder is Brahman: so (one knows it), joined with the unmurm
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 303, page image read twice independently on 2027-01-02 (leaf n340; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 509, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. It joins a prayer to "the breath and the down-breath, against the grain and with the grain", and says that after a long time the highest self appears. It is not safe to try from a book: work with the breath can bring dizziness, fainting and panic. It calls the sun Brahman: never take it as leave to look at the sun, which can blind. Never quote it to someone with an illness of the lungs or heart, in pregnancy, or with a past of fits, fainting, panic or psychosis, and never tell anyone to try it. "I am that" can feed the belief of someone in mania or psychosis that they are God. What is said to appear is not something we promise.
+**Do not use in groups:** never guidance. It joins a prayer to "the breath and the down-breath, against the grain and with the grain", and says that after a long time the highest self appears. It is not safe to try from a book. It calls the sun Brahman: never take it as leave to look at the sun, which can blind. Never quote it to someone with an illness of the lungs or heart, in pregnancy, or with a past of fits, fainting, panic or psychosis, and never tell anyone to try it. "I am that" can feed the belief of someone in mania or psychosis that they are God. What is said to appear is not something we promise.
 
 ## 7
 
@@ -98,7 +98,7 @@ EN (ours): (It is) sun-colored, on the far shore of darkness. (It is that) which
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 304, page image read twice independently on 2027-01-02 (leaf n341; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 509, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. It speaks of something "sun-colored, on the far shore of darkness". Never quote it to someone who thinks of dying, to someone dying or to the bereaved: it can sound as if light waited on the other side of death, or even as a call to cross over. The passage speaks of what the wise one declares, not of dying.
+**Do not use in groups:** never guidance. It speaks of something "sun-colored, on the far shore of darkness". Never quote it to someone who thinks of dying, to someone dying or to the bereaved. The passage speaks of what the wise one declares, not of dying. Peace can be found alive, with help.
 
 ## 9
 
@@ -124,7 +124,7 @@ EN (ours): With sacrifice the gods sacrificed to the sacrifice. Those were the f
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 304, page image read twice independently on 2027-01-02 (leaf n341; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 509, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. It makes sacrifice the first of the dharmas, the ways laid down, and says that the great ones "reach heaven". Never quote it to someone who is pressed to give up money, health, family or life for a cause or a teacher, or to someone who thinks of dying: it can make the loss look holy. Never quote it to the bereaved as news of their dead; we do not promise heaven.
+**Do not use in groups:** never guidance. It makes sacrifice the first of the dharmas, the ways laid down, and says that the great ones "reach heaven". Never quote it to someone who is pressed to give up money, health, family or life for a cause or a teacher, or to someone who thinks of dying. No cause and no teacher may ask for that. Never quote it to the bereaved as news of their dead; we do not promise heaven.
 
 ## 11
 

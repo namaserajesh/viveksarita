@@ -334,16 +334,16 @@ covers that, so it is not listed as a reason here.
 
 | Passages | Why |
 |---|---|
-| 12 to 17 | What a person becomes who dies in this or that measure of Om, a king, a spirit, one exalted among the gods, and a Brahman higher still: this makes a death sound like a gain. Never to someone who thinks of ending their life, is dying or is bereaved. We do not promise it, and it is no reason to die. Never guidance |
+| 12 to 17 | What a person becomes who dies in this or that measure of Om, a king, a spirit, one exalted among the gods, and a Brahman higher still: never to someone who thinks of ending their life, is dying or is bereaved. We do not promise it, and it is no reason to die. Never guidance |
 | 51, 52, 53 | One "like one dead", with a body like wood, who feels neither cold nor heat, called liberated: never to someone who thinks of ending their life, is dying, bereaved or numb, or harms their body. Someone who does not respond needs emergency help at once. Never guidance |
 | 18, 47, 48 | The mind dissolved or at its end, and that called the highest place: never to someone who wishes to be gone. Never guidance |
-| 50, 56 | Mind and air dissolved, and a gaze and a breath that stay still: not safe to try from a book; stopping the breath can make a person faint and be hurt. 50 is also never for someone who is dying or thinks of ending their life. Never guidance |
+| 50, 56 | Mind and air dissolved, and a gaze and a breath that stay still: not safe to try from a book, least of all with an illness of the heart or lungs, in pregnancy, or after fits, fainting or psychosis. 50 is also never for someone who is dying or thinks of ending their life. Never guidance |
 | 5, 6 | Not broken "by hundreds of crores of sins": that is not true. Never to someone who did or suffered a wrong, as an excuse, a pardon or a remedy. Never guidance |
 | 19, 20 | Letting go "in the matter of the family", then being "the lord of Kamala" in the highest bliss: never to push anyone to leave their people, never for a teacher's use, and never to someone in mania or psychosis or who thinks of ending their life. A person who is being harmed may always leave. Never guidance |
 | 21, 22 | Karma of earlier deeds that holds on, and one "should not be distressed": never to someone ill, poor, abused or bereaved, as if they had earned it. Then it "does not exist at all": never as if a wrong no longer counted. Never guidance |
 | 23 to 26, 28 | The body and the world not real, a dream, emptiness: never to someone who is ill, feels unreal, is in psychosis, lost a child, harms themselves or thinks of ending their life, and never to excuse a wrong. Never guidance |
 | 27 | "One of deluded mind" can be thrown at a person, and a snake that is only a rope can be used to deny a real danger. In Index B for its second sentence only, as private counsel only |
-| 29, 30 | Karma worn away by time, and then a light like the sun: it can sound like the end of life and what waits after it. Never to someone who is dying, bereaved or thinking of ending their life, or who sees lights that others do not. Never guidance |
+| 29, 30 | Karma worn away by time, and then a light like the sun: never to someone who is dying, bereaved or thinking of ending their life, or who sees lights that others do not. It is no reason to die. Never guidance |
 | 31, 32, 33 to 38, 40 | A seat, a seal with a fixed gaze, and sounds heard within and followed: not safe to try from a book. Never to someone with ringing in the ears, hearing loss or fits, or who hears voices or is depressed; such sounds can need a doctor. That a fortnight conquers all is not true. Never guidance |
 | 39, 41, 49 | The same practice, with all that is outer forgotten, every care given up and the syllable worn away: also never to someone who wishes to be gone or has given up. Never guidance |
 | 42 | A thought that longs for nothing: never to someone who has lost all joy, or who cannot stop a habit. Never guidance |
@@ -357,15 +357,14 @@ covers that, so it is not listed as a reason here.
 
 The rest of the text (1, 7, 9, 10, 11) carries no caution: the picture of the bird, and the names of the measures.
 
-**Leads tested.** Every lead of the notes was tested against its passage. The lead on 9 to 11 was turned into the
-note in Index A, not to go on to them from 1, in place of a caution line: the names promise nothing, and 11 names a
-measure "the woman" and says nothing of any woman. 7, which had no lead, was read for harm and has none. In 12 the
-lead also names the ranking of people by birth; the passage ranks no one, so its line speaks of the one grave danger
-alone. The same holds for "the lord of bound creatures" in 15. 20, 23, 26, 28, 30, 39 and 41 were widened to a
-person who thinks of ending their life, since they speak of bliss after letting go, of a body or world that is not
-real, of a light or of a dissolving. In 19 the danger for such a person is plainer in the 1925 print, which has the
-body where our base has the family; its words stand in the check note. The commentary reads 19 as letting go of
-ignorance, not of a family, but a reader of the plain words can still be hurt.
+**Leads tested.** Every lead of the notes was tested against its passage. The lead on 9 to 11 was turned into the note
+in Index A, not to go on to them from 1, in place of a caution line: the names promise nothing, and 11 names a measure
+"the woman" and says nothing of any woman. 7, which had no lead, was read for harm and has none. In 12 the lead also
+names the ranking of people by birth; the passage ranks no one, so its line speaks of the one grave danger alone. The
+same holds for "the lord of bound creatures" in 15. 20, 23, 26, 28, 30, 39 and 41 were widened to a person who thinks
+of ending their life. In 19 such a person is named too, also because of the reading of the 1925 print that stands in
+the check note. The commentary reads 19 as letting go of ignorance, not of a family, but a reader of the plain words
+can still be hurt.
 
 **MAP candidates.** No row is added to `MAP.md` yet. None is proposed: 1 is only a picture of the syllable, and 27 is
 for one's own reading, in its second sentence alone.

@@ -40,9 +40,9 @@ Guide with a `Guide: yes` line.
 > 
 > At the end the text says that whoever "gives up the body by being the pranava", the sound Om, "has done what was to
 > be done" (1). The commentary explains this as letting go of the thought of being a body, not as an act done to the
-> body; the bare words can still be heard as praise of dying on purpose (1). We do not repeat them as advice, and
-> nothing here is praise of ending a life. We do not promise freedom, or any good after death. Anyone who thinks of
-> ending their life should talk at once to someone they trust or to a crisis line in their country.
+> body (1). We do not repeat the words as advice, and nothing here is praise of ending a life. We do not promise
+> freedom, or any good after death. Anyone who thinks of ending their life should talk at once to someone they trust
+> or to a crisis line in their country.
 
 ## Numbering
 

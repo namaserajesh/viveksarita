@@ -40,9 +40,9 @@ Guide with a `Guide: yes` line.
 > are given to "the white meditation", which is not safe to try from a book (5).
 > 
 > At the end "they give up the body by renunciation" (5). The commentary printed with the text speaks here of letting
-> go of a mistaken notion about the body; it does not say that death is not meant, and the bare words can be heard as
-> praise of dying on purpose (5). We do not repeat them as advice. Anyone who thinks of ending their life should talk
-> at once to someone they trust or to a crisis line in their country.
+> go of a mistaken notion about the body (5). We do not repeat the words as advice, and nothing here is praise of
+> ending a life. Anyone who thinks of ending their life should talk at once to someone they trust or to a crisis line
+> in their country.
 
 ## Numbering
 
