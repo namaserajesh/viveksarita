@@ -596,10 +596,13 @@ test('the log blanks emails and long numbers and holds no identity', async () =>
   assert.equal(redact('my PAN is ABCDE1234F'), 'my PAN is [id]');   // invented placeholder shape. pii-allow
 });
 
+// What a browser sends with a question asked on the site's own page.
+const OWN = { origin: 'http://x', 'content-type': 'application/json' };
+
 test('over HTTP: one JSON object a line, and refusals as JSON with their status', async () => {
   const { handleRequest } = await import('../ask.mjs');
   const { ask } = setup('single', fakeClient({ chunks: [GOOD] }));
-  const post = (b, headers = {}) => new Request('http://x/api/ask', { method: 'POST', body: typeof b === 'string' ? b : JSON.stringify(b), headers });
+  const post = (b, headers = {}) => new Request('http://x/api/ask', { method: 'POST', body: typeof b === 'string' ? b : JSON.stringify(b), headers: { ...OWN, ...headers } });
   const ok = await handleRequest(ask, post(body('I was fired today')));
   assert.equal(ok.status, 200);
   assert.match(ok.headers.get('content-type'), /ndjson/);
@@ -613,6 +616,33 @@ test('over HTTP: one JSON object a line, and refusals as JSON with their status'
   assert.equal(probe.status, 200);
   assert.deepEqual(await probe.json(), { service: 'ask', v: 2 });
   assert.deepEqual(await (await handleRequest(ask, post({ q: 'hi', build: 'nope00000000' }))).json(), { error: 'build' });
+});
+
+test('only this site\'s own pages may ask, in JSON, and a refused request never reaches the model', async () => {
+  const { handleRequest } = await import('../ask.mjs');
+  const JSON_TYPE = { 'content-type': 'application/json' };
+  const cases = [
+    ['another site', { ...JSON_TYPE, origin: 'https://example.com' }, 403, 'origin'],
+    ['another site, as the browser marks it', { ...JSON_TYPE, origin: 'https://example.com', 'sec-fetch-site': 'cross-site' }, 403, 'origin'],
+    ['a sibling address', { ...JSON_TYPE, origin: 'http://blog.x', 'sec-fetch-site': 'same-site' }, 403, 'origin'],
+    ['no origin at all', JSON_TYPE, 403, 'origin'],
+    ['an opaque origin', { ...JSON_TYPE, origin: 'null' }, 403, 'origin'],
+    ['plain text from our own page', { origin: 'http://x', 'content-type': 'text/plain' }, 415, 'type'],
+    ['another type that starts the same', { origin: 'http://x', 'content-type': 'application/json-seq' }, 415, 'type'],
+    ['our own page', OWN, 200],
+    ['our own page, type with a charset', { origin: 'http://x', 'content-type': 'application/json; charset=utf-8' }, 200],
+    ['our own page in a browser that sends Origin: null', { ...JSON_TYPE, origin: 'null', 'sec-fetch-site': 'same-origin' }, 200],
+  ];
+  for (const [who, headers, status, error] of cases) {
+    let asked = 0;
+    const { ask } = setup('single', fakeClient({ chunks: [GOOD] }));
+    const counted = (b) => { asked += 1; return ask(b); };
+    const res = await handleRequest(counted, new Request('http://x/api/ask', { method: 'POST', headers, body: JSON.stringify(body('I was fired today')) }));
+    assert.equal(res.status, status, who);
+    if (error) assert.deepEqual(await res.json(), { error }, who);
+    else await res.text();
+    assert.equal(asked, status === 200 ? 1 : 0, who);
+  }
 });
 
 test('a bad body is refused', async () => {
@@ -688,7 +718,7 @@ for (const mode of ['picker+writer', 'single']) {
     const ev = await collect(await ask(body('I was fired today')));
     assert.equal(ev.at(-1).t, 'end');
     assert.ok(!ev.some((e) => e.t === 'withdraw'));
-    const res = await handleRequest(ask, new Request('http://x/api/ask', { method: 'POST', body: JSON.stringify(body('I was fired today')) }));
+    const res = await handleRequest(ask, new Request('http://x/api/ask', { method: 'POST', headers: OWN, body: JSON.stringify(body('I was fired today')) }));
     const wire = (await res.text()).trim().split('\n').map((l) => JSON.parse(l));
     assert.equal(wire.at(-1).t, 'end');
   });
