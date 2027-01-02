@@ -27803,6 +27803,31 @@
    }
   }
  },
+ "scriptures/upanishads/paramahamsaparivrajaka-upanishad/paramahamsaparivrajaka.md": {
+  "intro": [
+   "The whole text, 5 passages, from the 1929 Adyar print (see README.md). Every passage was read twice independently on 2027-01-02 from the page images of archive.org `in.ernet.dli.2015.553699`, and the two reads agree on every letter but for a mark or two in 1 and 2, named on the Check lines there. Witness, its page images read twice independently on 2027-01-02: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2027-01-02."
+  ],
+  "sections": [],
+  "text": "Paramahamsaparivrajaka",
+  "title": "Paramahamsaparivrajaka Upanishad",
+  "verses": {
+   "105": {
+    "check": "base: the 1929 Adyar print, printed pp. 166 and 167, page image read twice independently on 2027-01-02 (leaves n190 and n191; see README.md), the two reads agreeing on every letter. The print has ऽवन्थास्तुरीये, a slip of type; ऽवस्थास्तुरीये is stored, with the witness. The print has तृरीयप्राज्ञः, a slip of type; तुरीयप्राज्ञः is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed pp. 419 and 420, page image read twice independently on 2027-01-02: differs in words, reading जाग्रदादिचरस्रोऽवस्थाः for जाग्रदादिचतस्रोऽवस्थाः; जाग्रदवस्थायां for व्यष्टिजाग्रदवस्थायां; स्वप्नावस्थायां for व्यष्टिस्वप्नावस्थायां; it adds तुरीयतुरीय इति after तुरीयप्राज्ञः; ते for एते; तुरीयतुरीयः for तुर्यतुरीयः; it adds तेन before विदेहमुक्तिः."
+   },
+   "134": {
+    "check": "base: the 1929 Adyar print, printed pp. 168 and 169, page image read twice independently on 2027-01-02 (leaves n192 and n193; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print has श्रेष्टः, a slip of type; श्रेष्ठः is stored, with the witness. The print has सच्चिदानन्दाद्वयचिद्धनः, stored as printed; our line gives the sense of चिद्घनः, which the witness has. Witness: the 1925 Nirnaya Sagar print, printed p. 420, page image read twice independently on 2027-01-02: differs in words: it adds स एव जगद्गुरुः after सर्वज्येष्ठः; it reads सच्चिदानन्दाद्वयचिद्घनः, with स before it, for सच्चिदानन्दाद्वयचिद्धनः; it adds ह before परमहंसपरिव्राडित्युपनिषत्."
+   },
+   "21": {
+    "check": "base: the 1929 Adyar print, printed pp. 162 and 163, page image read twice independently on 2027-01-02 (leaves n186 and n187; see README.md), the two reads differing in two marks: one reader keyed योनिरृत्वियो for योनिर्ऋत्वियो, two ways to write one sign, and one saw a dot over वाचा, which is taken as a mark of the scan like the dots in its margins. The print has मूत्वा, a slip of type; भूत्वा is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 418, page image read twice independently on 2027-01-02: differs in words, reading हेयमधिगम्य for हेयमुपगम्य; it adds बुद्ध्वा before सर्वसंसारेषु; कलत्रपुत्रमाप्तबन्धुवर्गं for कलत्रमाप्तबन्धुवर्गं; आरोचथाः for अरोचथाः; वा संप्रवेशे for वापां प्रवेशे."
+   },
+   "5": {
+    "check": "base: the 1929 Adyar print, printed p. 161, page image read twice independently on 2027-01-02 (leaf n185; see README.md), the two reads differing in one mark: a dot stands over the first letter of भगवन् in this scan, whose pages have dots of the same size in the margins and over other letters that can carry none; it is taken as a mark of the scan, and भगवन् is stored. Witness: the 1925 Nirnaya Sagar print, printed pp. 417 and 418, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "52": {
+    "check": "base: the 1929 Adyar print, printed pp. 163 to 165, page image read twice independently on 2027-01-02 (leaves n187 to n189; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 418 and 419, page image read twice independently on 2027-01-02: differs in words, reading स्वस्थक्रमेणैव for स्वस्थः क्रमेणैव; स्वं रूपं for स्वरूपं; मन्द्रमध्यमतारध्वनिभिस्त्रिवारं त्रिगुणीकृतप्रेषोच्चारणं for मन्द्रमध्यमतारध्वनिभिस्त्रिवारत्रिगुणीकृतप्रैषोच्चारणं; तत्त्वमस्यादिवाक्यार्थस्वरूपानुसंधानं for तत्त्वमस्यादिमहावाक्यार्थस्वरूपानुसंधानं; व्रज्रोऽसि for वज्रोऽसि; जीर्णवल्कलाजिनं for जीर्णवस्त्रवल्कलाजिनं; शरीरसंधारणार्थं वा त्रिषु for शरीरसंधारणार्थं चतुर्षु; समौ कृत्वा परपात्रमाधूकरेणान्नमश्नन् for समौ भूत्वा करपात्रमाधूकरेणान्नमश्नन्; ग्राम एकरात्रं for ग्रामैकरात्रं; समौ कृत्वा गोवृत्त्या for समौ भूत्वा गोवृत्त्या; युक्तचातुर्मास्यव्रतनियमः for मुक्तचातुर्मास्यव्रतनियमः; it adds स before परमहंसपरिव्राजको भवति."
+   }
+  }
+ },
  "scriptures/upanishads/pranagnihotra-upanishad/pranagnihotra.md": {
   "intro": [
    "The 23 passages of the Pranagnihotra Upanishad, from the 1921 Adyar print (see README.md). Every passage was read twice independently on 2026-12-23 from the page images of archive.org `wg1243`, and the two reads agree on every letter. Witness, its page images read twice independently on 2026-12-23: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2026-12-23."
@@ -29864,6 +29889,19 @@
    },
    "91": {
     "check": "base: the 1923 Adyar print, printed p. 82, page image read twice independently on 2026-12-27 (leaf n107; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 507, page image read twice independently on 2026-12-27: agrees in words."
+   }
+  }
+ },
+ "scriptures/upanishads/turiyatita-upanishad/turiyatita.md": {
+  "intro": [
+   "The whole text, 1 passage, from the 1929 Adyar print (see README.md). Every passage was read twice independently on 2027-01-02 from the page images of archive.org `in.ernet.dli.2015.553699`, and the two reads agree on every letter. Witness, its page images read twice independently on 2027-01-02: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2027-01-02."
+  ],
+  "sections": [],
+  "text": "Turiyatita",
+  "title": "Turiyatita Upanishad",
+  "verses": {
+   "5": {
+    "check": "base: the 1929 Adyar print, printed pp. 51 and 52, page image read twice independently on 2027-01-02 (leaves n75 and n76; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 410 and 411, page image read twice independently on 2027-01-02: differs in words, reading पितामहो for सर्वलोकपितामहो; दण्डकमण्डलुकटिसूत्रकौपीनाच्छादनं स्वविध्युक्तक्रियादिकं for दण्डकमण्डलुकटिसूत्रकौपीनाच्छादनस्वविध्युक्तक्रियादिकं; लौकिकवैदिकमप्युपसंहृत्य for वैदिकलौकिकमप्युपसंहृत्य; पुण्यापुण्यवर्जितो for पुण्यापुण्यविवर्जितः; वासनात्रयपूर्वकं for देहादिवासनात्रयपूर्वकं; निन्दानिन्दागर्वमत्सरदम्भदर्पद्वेषकामक्रोधलोभमोहहर्षामर्षासूयात्मसंरक्षणादिकं for निन्दानिन्दागर्वमत्सरदम्भदर्पेच्छाद्वेषकामक्रोधलोभमोहहर्षामर्षासूयात्मसंरक्षणादिकं; पश्यन्नयत्नेनानियमेन for पश्यन् अप्रयत्नेनानियमेन; ज्येष्ठाज्येष्ठत्वानपलापकः for ज्येष्ठाज्येष्ठत्वापलापकः; it lacks भावनस्य after कश्चिन्नान्योऽस्तीति; it lacks सर्वत्र after दिवानक्तसमत्वेनास्वप्नः; संचरन्नसंभाषणपरः for संचरन् असम्भाषणपरस्य; स्वात्मनिष्टानुकूलेन for स्वात्मनिष्ठानुकूल्येन; तुरीयातीतावधूतवेषेणाद्वैतनिष्ठापरः for तुरीयातीतोऽवधूतवेषेणाद्वैतनिष्ठापरः."
    }
   }
  },

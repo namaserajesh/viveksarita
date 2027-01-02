@@ -903,6 +903,24 @@
    "note": "Printed in 1923 (its title pages carry the year in English and in Sanskrit); public domain as a work published before 1930."
   },
   {
+   "id": "adyar-samnyasa-upanishads-1929",
+   "title": "The Samnyasa Upanishads with the commentary of Sri Upanishad-Brahma-Yogin, ed. T. R. Chintamani Dikshit, Adyar Library, Madras, 1929",
+   "host": "a scan on the Internet Archive (item in.ernet.dli.2015.553699), read from the page images",
+   "url": "https://archive.org/details/in.ernet.dli.2015.553699",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2027-01-02",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "The Samnyasa Upanishads, ed. T. R. Chintamani Dikshit (Adyar Library, Madras, 1929); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Turiyatita printed pp. 410 and 411, Paramahamsaparivrajaka printed pp. 417 to 420, read twice"
+   ],
+   "changes": "Since 2027-01-02 the base of these whole Upanishads (scriptures/upanishads/), the Upanishad text only, read twice from the page images: Turiyatita printed pp. 51 and 52; Paramahamsaparivrajaka printed pp. 161 to 169. The commentary is not stored. See each text's corrections log.",
+   "log": "scriptures/upanishads/turiyatita-upanishad/README.md",
+   "note": "Printed in 1929 (its title page carries the year); public domain as a work published before 1930."
+  },
+  {
    "id": "adyar-yoga-upanishads-1920",
    "title": "The Yoga Upanishads with the commentary of Sri Upanishad-Brahma-Yogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1920",
    "host": "a scan on the Internet Archive (item wg1249), read from the page images",

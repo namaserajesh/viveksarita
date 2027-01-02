@@ -10,8 +10,8 @@ Every edge says how we know it:
 
 | Basis | Meaning | Edges |
 |---|---|---|
-| `text` | the files' own structure | 9,115 |
-| `derived` | a fixed rule anyone can rerun | 1,490 |
+| `text` | the files' own structure | 9,121 |
+| `derived` | a fixed rule anyone can rerun | 1,491 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,234 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,431 |
 
@@ -23,12 +23,12 @@ Every edge says how we know it:
 | feeling | 33 |
 | saying | 268 |
 | situation | 253 |
-| text | 86 |
+| text | 88 |
 | theme | 41 |
-| verse | 9,115 |
+| verse | 9,121 |
 
-**Repeated lines (derived):** 509 verse pairs share an identical half-line and 981 share a
-near-identical one (4-gram overlap of at least 0.6). Negative controls: 1 of
+**Repeated lines (derived):** 509 verse pairs share an identical half-line and 982 share a
+near-identical one (4-gram overlap of at least 0.6). Negative controls: 4 of
 200,000 fixed pseudo-random line pairs and 256 of 948 near pairs re-scored against the
 next verse reached the threshold.
 
@@ -756,7 +756,7 @@ flowchart TD
 
 ## The same line in two texts
 
-353 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
+354 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
 
 | Verse | Also in | Match |
 |---|---|---|
@@ -923,6 +923,7 @@ flowchart TD
 | [Paingala 4.29](../scriptures/upanishads/paingala-upanishad/paingala.md#L843) | [Tarasara 3.10](../scriptures/upanishads/tarasara-upanishad/tarasara.md#L252) | near, 0.811 |
 | [Paingala 4.30](../scriptures/upanishads/paingala-upanishad/paingala.md#L862) | [Tarasara 3.11](../scriptures/upanishads/tarasara-upanishad/tarasara.md#L268) | near, 0.857 |
 | [Paingala 4.32](../scriptures/upanishads/paingala-upanishad/paingala.md#L882) | [Rudrakshajabala 49](../scriptures/upanishads/rudrakshajabala-upanishad/rudrakshajabala.md#L544) | near, 0.65 |
+| [Paramahamsaparivrajaka 5](../scriptures/upanishads/paramahamsaparivrajaka-upanishad/paramahamsaparivrajaka.md#L134) | [Turiyatita 1](../scriptures/upanishads/turiyatita-upanishad/turiyatita.md#L5) | near, 0.852 |
 | [Prashna 1.4](../scriptures/upanishads/prashna-upanishad/prashna-1.md#L44) | [Taittiriya 3.1](../scriptures/upanishads/taittiriya-upanishad/taittiriya-3.md#L5) | near, 0.6 |
 | [Rudrakshajabala 27](../scriptures/upanishads/rudrakshajabala-upanishad/rudrakshajabala.md#L287) | [Tarasara 2.2](../scriptures/upanishads/tarasara-upanishad/tarasara.md#L91) | near, 0.882 |
 | [Rudrakshajabala 3](../scriptures/upanishads/rudrakshajabala-upanishad/rudrakshajabala.md#L29) | [Tarasara 2.2](../scriptures/upanishads/tarasara-upanishad/tarasara.md#L91) | near, 0.882 |
