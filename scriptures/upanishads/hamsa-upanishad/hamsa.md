@@ -32,7 +32,7 @@ Check: base: the 1920 Adyar print, printed p. 559, page image read twice indepen
 EN (ours): This is not to be told. It is secret, like a treasury, for the yogi. It is the unfolding of the form of the swan (Hamsa), and it gives the fruit of enjoyment and liberation.
 
 Status: witness-checked  
-Check: base: the 1920 Adyar print, printed p. 559, page image read twice independently on 2027-01-02 (leaf n570; see README.md), the two reads agreeing on every letter. The print has मुक्तिमुक्तिफलप्रदम्, a slip of type; भुक्तिमुक्तिफलप्रदम् is stored, with the witness and with the commentary under it, which explains भुक्ति and then मुक्ति. Witness: the 1925 Nirnaya Sagar print, printed p. 131, page image read twice independently on 2027-01-02: differs in words, reading योगिनां for योगिने.
+Check: base: the 1920 Adyar print, printed p. 559, page image read twice independently on 2027-01-02 (leaf n570; see README.md), the two reads agreeing on every letter. Both reads give मुक्तिमुक्तिफलप्रदम्. On the enlarged page the first letter is wider than the मु after it, and its top line dips where a भ has its small gap, so it is most likely a भु whose gap is filled with ink; भुक्तिमुक्तिफलप्रदम् is stored, with the witness and with the commentary under it, which explains भुक्ति and then मुक्ति. Witness: the 1925 Nirnaya Sagar print, printed p. 131, page image read twice independently on 2027-01-02: differs in words, reading योगिनां for योगिने.
 
 **Do not use in groups:** never guidance. Never quote it to someone whom a teacher, a partner or a group has told to keep silent: it calls the teaching secret and "not to be told", and a person who is being harmed may always tell. It also promises "the fruit of enjoyment and liberation"; we promise neither.
 

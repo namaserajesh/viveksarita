@@ -57,9 +57,10 @@ parts, numbered 1 to 3 and 1 to 2, so quote the Sanskrit with the number.
 - **Two reads.** Every passage was read from the page images twice, independently (2027-01-02), by two readers working
   separately, neither opening the other's transcription, the repository or an e-text, both told to copy misprints too.
   Compared by script, the two reads match on every letter of all 21 passages.
-- **Slips of type corrected with the help of the witness or of the words around them,** one in all, each named on its
-  Check line: 3 भुक्तिमुक्तिफलप्रदम्, printed मुक्तिमुक्तिफलप्रदम्. A letter is corrected only where the print's
-  letters cannot be read as they stand. Everything else is the base print's, odd forms included.
+- **One letter stored against both reads, and no slip of type corrected.** In 3 both readers wrote मुक्तिमुक्ति. On the
+  enlarged page the first letter is wider than the मु after it, and its top line dips where a भ has its small gap. It
+  is most likely a भु whose gap is filled with ink, and भुक्तिमुक्तिफलप्रदम् is stored, with the witness and the
+  commentary. The Check line says so. Everything else is the base print's, odd forms included.
 - **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
   Check line names every reading that differs in words.
 - **Line breaks** follow the print. A hyphen at a line end is the print's.
@@ -140,11 +141,11 @@ Notes on single lines:
 - **2:** The bearer of the Pinaka bow is Shiva. By the grammar it is Parvati who reflected and who knew his view.
   The commentary seems to take the first half of Sanatkumara, who then heard the truth from her. तन्मम is read as
   "that from me".
-- **3:** योगिने is "for the yogi": the commentary reads "not to be told" of those who are not yogis, and "to be
-  told" of the yogi. कोश is "treasury"; the commentary calls it a treasury of the jewels of knowledge. The print has
-  मुक्तिमुक्ति in the large type, but the commentary explains two words, भुक्ति and then मुक्ति (स्वातिरिक्तभुक्तेः
-  ... मुक्तिः, printed p. 560). It makes of them one thing, freedom from enjoying what is other than oneself; the
-  line keeps the plain sense, "enjoyment and liberation".
+- **3:** योगिने is "for the yogi": the commentary reads "not to be told" of those who are not yogis, and "to be told"
+  of the yogi. कोश is "treasury"; the commentary calls it a treasury of the jewels of knowledge. In the large type the
+  first word looks like मुक्ति (see Edition and conventions), but the commentary explains two words, भुक्ति and then
+  मुक्ति (स्वातिरिक्तभुक्तेः ... मुक्तिः, printed p. 560). It makes of them one thing, freedom from enjoying what is
+  other than oneself; the line keeps the plain sense, "enjoyment and liberation".
 - **4:** ध्यायन्, "meditating", has no noun in its own case. The commentary takes it of the student, and the line
   does too. It explains ब्रह्मचारिन् as one who wishes to be grounded in Brahman; the plain word "student" is kept.
 - **5:** "(It)" is the swan. The sentence has no named subject.
