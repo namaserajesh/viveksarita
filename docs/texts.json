@@ -2314,6 +2314,38 @@
    "cover": null
   },
   {
+   "id": "Trishikhibrahmana",
+   "name": "Trishikhibrahmana Upanishad",
+   "short": "Trishikhibrahmana",
+   "nav": null,
+   "in_sentence": "the Trishikhibrahmana Upanishad",
+   "sa": "त्रिशिखिब्राह्मणोपनिषत्",
+   "attested": "scriptures/upanishads/trishikhibrahmana-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/trishikhibrahmana-upanishad",
+   "url": "scriptures/trishikhibrahmana-upanishad",
+   "pigment": "trishikhibrahmana",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by part and passage: 2.4 is verse 4 of the second part in the 1920 Adyar print, which has 9 passages in the first part and 165 in the second. The 1925 Nirnaya Sagar print sets the first part without numbers and numbers the verses 1 to 164, so quote the Sanskrit with the number.",
+   "blurb": "A Brahmin goes to the world of the sun and asks what body, breath, cause and self are; then a yoga of eight limbs.",
+   "aliases": [
+    "trishikhibrahmana upanishad",
+    "trishikhi brahmana upanishad",
+    "trisikhibrahmana upanishad",
+    "trishikhibrahmanopanishad",
+    "trishikhi upanishad",
+    "trishikhibrahmana"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
    "id": "Mandalabrahmana",
    "name": "Mandalabrahmana Upanishad",
    "short": "Mandalabrahmana",
