@@ -2314,6 +2314,66 @@
    "cover": null
   },
   {
+   "id": "Bhikshu",
+   "name": "Bhikshu Upanishad",
+   "short": "Bhikshu",
+   "nav": null,
+   "in_sentence": "the Bhikshu Upanishad",
+   "sa": "भिक्षुकोपनिषत्",
+   "attested": "scriptures/upanishads/bhikshu-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/bhikshu-upanishad",
+   "url": "scriptures/bhikshu-upanishad",
+   "pigment": "bhikshu",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 5 passages of the 1929 Adyar print. The 1925 Nirnaya Sagar print sets no numbers in this text.",
+   "blurb": "The four kinds of mendicants who seek liberation, and how each of them lives and eats.",
+   "aliases": [
+    "bhikshu upanishad",
+    "bhikshuka upanishad",
+    "bhikshukopanishad",
+    "bhikshu"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samnyasa-upanishads-1929"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Paramahamsa",
+   "name": "Paramahamsa Upanishad",
+   "short": "Paramahamsa",
+   "nav": null,
+   "in_sentence": "the Paramahamsa Upanishad",
+   "sa": "परमहंसोपनिषत्",
+   "attested": "scriptures/upanishads/paramahamsa-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/paramahamsa-upanishad",
+   "url": "scriptures/paramahamsa-upanishad",
+   "pigment": "paramahamsa",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 4 passages of the 1929 Adyar print. The 1925 Nirnaya Sagar print sets no numbers in this text.",
+   "blurb": "The Blessed one tells Narada the path and the state of the paramahamsa, whose staff is knowledge.",
+   "aliases": [
+    "paramahamsa upanishad",
+    "paramahansa upanishad",
+    "paramahamsopanishad",
+    "paramahamsa"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samnyasa-upanishads-1929"
+   ],
+   "cover": null
+  },
+  {
    "id": "Aruni",
    "name": "Aruni Upanishad",
    "short": "Aruni",
