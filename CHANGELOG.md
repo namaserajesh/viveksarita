@@ -5,6 +5,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Trishikhibrahmana Upanishad, unreleased, 174 passages (GitHub issue #235, part E2): the Sanskrit of the 1920 Adyar
+  print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the witness, our English,
+  the introduction, indexes and 161 caution lines. A fresh reviewer read all of it. None of the practices in it is
+  safe to try from a book, and the introduction says so.
 - Yogachudamani and Mandalabrahmana Upanishads, unreleased, 121 and 89 passages (GitHub issue #235, part E2): the
   Sanskrit of the 1920 Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as
   the witness, our English, the introductions, indexes and 197 caution lines. A fresh reviewer read all of it. None of
