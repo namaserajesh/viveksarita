@@ -2314,6 +2314,37 @@
    "cover": null
   },
   {
+   "id": "Amritanada",
+   "name": "Amritanada Upanishad",
+   "short": "Amritanada",
+   "nav": null,
+   "in_sentence": "the Amritanada Upanishad",
+   "sa": "अमृतनादोपनिषत्",
+   "attested": "scriptures/upanishads/amritanada-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/amritanada-upanishad",
+   "url": "scriptures/amritanada-upanishad",
+   "pigment": "amritanada",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 38 passages of the 1920 Adyar print. The 1925 Nirnaya Sagar print has one more half-verse and numbers its verses 1 to 39, so quote the Sanskrit with the number.",
+   "blurb": "Om as a chariot, and a yoga of six limbs: withdrawal, meditation, breath control, concentration, reasoning and samadhi.",
+   "aliases": [
+    "amritanada upanishad",
+    "amrita nada upanishad",
+    "amritanadopanishad",
+    "amrtanada upanishad",
+    "amritanada"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
    "id": "Kshurika",
    "name": "Kshurika Upanishad",
    "short": "Kshurika",

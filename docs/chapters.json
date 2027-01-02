@@ -15607,6 +15607,130 @@
    }
   }
  },
+ "scriptures/upanishads/amritanada-upanishad/amritanada.md": {
+  "intro": [
+   "The whole text, 38 passages, from the 1920 Adyar print (see README.md). Every passage was read twice independently on 2027-01-02 from the page images of archive.org `wg1249`, and the two reads agree on every letter. Witness, its page images read twice independently on 2027-01-02: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2027-01-02."
+  ],
+  "sections": [],
+  "text": "Amritanada",
+  "title": "Amritanada Upanishad",
+  "verses": {
+   "111": {
+    "check": "base: the 1920 Adyar print, printed p. 15, page image read twice independently on 2027-01-02 (leaf n54; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 152, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "123": {
+    "check": "base: the 1920 Adyar print, printed p. 16, page image read twice independently on 2027-01-02 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 152, page image read twice independently on 2027-01-02: differs in words, reading वायुमाकाशं for वायुमाकाशे."
+   },
+   "135": {
+    "check": "base: the 1920 Adyar print, printed p. 16, page image read twice independently on 2027-01-02 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 152, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "147": {
+    "check": "base: the 1920 Adyar print, printed p. 16, page image read twice independently on 2027-01-02 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 152 and 153, page image read twice independently on 2027-01-02: differs in words, reading निश्वसेन्नैव for निश्वासेत् नैव."
+   },
+   "159": {
+    "check": "base: the 1920 Adyar print, printed p. 17, page image read twice independently on 2027-01-02 (leaf n56; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading प्रशान्तस्यैति for प्रशान्तस्येति."
+   },
+   "17": {
+    "check": "base: the 1920 Adyar print, printed p. 12, page image read twice independently on 2027-01-02 (leaf n51; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 152, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "171": {
+    "check": "base: the 1920 Adyar print, printed p. 17, page image read twice independently on 2027-01-02 (leaf n56; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "183": {
+    "check": "base: the 1920 Adyar print, printed pp. 17 and 18, page image read twice independently on 2027-01-02 (leaves n56 and n57; see README.md), the two reads agreeing on every letter. The print sets no number after the first line; it stands between its numbers 15 and 16, and the line is stored at the head of the passage whose number follows it. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading यल्लब्ध्वा for यं लब्ध्वा."
+   },
+   "195": {
+    "check": "base: the 1920 Adyar print, printed p. 18, page image read twice independently on 2027-01-02 (leaf n57; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading मनोमयीमृक्षां for मनोमयीं रक्षां."
+   },
+   "207": {
+    "check": "base: the 1920 Adyar print, printed p. 18, page image read twice independently on 2027-01-02 (leaf n57; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "219": {
+    "check": "base: the 1920 Adyar print, printed p. 18, page image read twice independently on 2027-01-02 (leaf n57; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "231": {
+    "check": "base: the 1920 Adyar print, printed p. 18, page image read twice independently on 2027-01-02 (leaf n57; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading ओमित्येतेन for ओमित्येतन्न; कुर्यादामलमुक्तये for कुर्यान्मलविमुक्तये."
+   },
+   "243": {
+    "check": "base: the 1920 Adyar print, printed p. 18, page image read twice independently on 2027-01-02 (leaf n57; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "255": {
+    "check": "base: the 1920 Adyar print, printed p. 19, page image read twice independently on 2027-01-02 (leaf n58; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "267": {
+    "check": "base: the 1920 Adyar print, printed p. 19, page image read twice independently on 2027-01-02 (leaf n58; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading नालमात्रविनिष्कम्पो for तालमात्राविनिष्कम्पो."
+   },
+   "27": {
+    "check": "base: the 1920 Adyar print, printed p. 12, page image read twice independently on 2027-01-02 (leaf n51; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 152, page image read twice independently on 2027-01-02: differs in words, reading स्थाता for स्थात्वा; रथपतिस्थानं for रथपथिस्थानं."
+   },
+   "279": {
+    "check": "base: the 1920 Adyar print, printed p. 19, page image read twice independently on 2027-01-02 (leaf n58; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading यत्तालुकण्ठोष्ठमनासिकं for अतालुकण्ठोष्ठमनासिकं."
+   },
+   "289": {
+    "check": "base: the 1920 Adyar print, printed p. 20, page image read twice independently on 2027-01-02 (leaf n59; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading गच्छते for पश्यते."
+   },
+   "301": {
+    "check": "base: the 1920 Adyar print, printed p. 20, page image read twice independently on 2027-01-02 (leaf n59; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading मूर्ध्नि द्वारमथापरम् for मूर्धद्वारमथापरम्."
+   },
+   "313": {
+    "check": "base: the 1920 Adyar print, printed p. 21, page image read twice independently on 2027-01-02 (leaf n60; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "325": {
+    "check": "base: the 1920 Adyar print, printed p. 22, page image read twice independently on 2027-01-02 (leaf n61; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "337": {
+    "check": "base: the 1920 Adyar print, printed p. 22, page image read twice independently on 2027-01-02 (leaf n61; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading विततक्रमान् for विततः क्रमः."
+   },
+   "349": {
+    "check": "base: the 1920 Adyar print, printed p. 22, page image read twice independently on 2027-01-02 (leaf n61; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "361": {
+    "check": "base: the 1920 Adyar print, printed pp. 22 and 23, page image read twice independently on 2027-01-02 (leaves n61 and n62; see README.md), the two reads agreeing on every letter. The print sets no number after the first line; it stands between its numbers 30 and 31, and the line is stored at the head of the passage whose number follows it. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "373": {
+    "check": "base: the 1920 Adyar print, printed p. 23, page image read twice independently on 2027-01-02 (leaf n62; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading त्रिंशत्पर्वाङ्गुलः for त्रिंशत्सार्धाङ्गुलः."
+   },
+   "385": {
+    "check": "base: the 1920 Adyar print, printed p. 23, page image read twice independently on 2027-01-02 (leaf n62; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading लक्षश्चैको विनिश्वास for लक्षश्चैकोननिश्वास."
+   },
+   "39": {
+    "check": "base: the 1920 Adyar print, printed p. 13, page image read twice independently on 2027-01-02 (leaf n52; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 152, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "397": {
+    "check": "base: the 1920 Adyar print, printed p. 24, page image read twice independently on 2027-01-02 (leaf n63; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "409": {
+    "check": "base: the 1920 Adyar print, printed p. 24, page image read twice independently on 2027-01-02 (leaf n63; see README.md), the two reads agreeing on every letter. The print sets no number after the first line; it stands between its numbers 34 and 35, and the line is stored at the head of the passage whose number follows it. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading सर्वदां for सर्वदा."
+   },
+   "421": {
+    "check": "base: the 1920 Adyar print, printed p. 24, page image read twice independently on 2027-01-02 (leaf n63; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading इन्द्रगोपसमप्रभः for इन्द्रकोपसमप्रभः."
+   },
+   "433": {
+    "check": "base: the 1920 Adyar print, printed p. 24, page image read twice independently on 2027-01-02 (leaf n63; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading ह्यर्चिःसमप्रभः for ह्यर्चिसमप्रभः."
+   },
+   "445": {
+    "check": "base: the 1920 Adyar print, printed p. 24, page image read twice independently on 2027-01-02 (leaf n63; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 153 and 154, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "5": {
+    "check": "base: the 1920 Adyar print, printed p. 11, page image read twice independently on 2027-01-02 (leaf n50; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 152, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "51": {
+    "check": "base: the 1920 Adyar print, printed p. 14, page image read twice independently on 2027-01-02 (leaf n53; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 152, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "63": {
+    "check": "base: the 1920 Adyar print, printed p. 14, page image read twice independently on 2027-01-02 (leaf n53; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 152, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "75": {
+    "check": "base: the 1920 Adyar print, printed p. 14, page image read twice independently on 2027-01-02 (leaf n53; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 152, page image read twice independently on 2027-01-02: differs in words, reading धमनान्मलाः for धमता मलाः."
+   },
+   "87": {
+    "check": "base: the 1920 Adyar print, printed p. 15, page image read twice independently on 2027-01-02 (leaf n54; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 152, page image read twice independently on 2027-01-02: differs in words: it adds प्रत्याहारेण संसर्गान्ध्यानेनानीश्वरान्गुणान् after किल्बिषम्."
+   },
+   "99": {
+    "check": "base: the 1920 Adyar print, printed p. 15, page image read twice independently on 2027-01-02 (leaf n54; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 152, page image read twice independently on 2027-01-02: agrees in words."
+   }
+  }
+ },
  "scriptures/upanishads/annapurna-upanishad/annapurna-1.md": {
   "intro": [
    "The 58 passages of adhyaya 1 of the Annapurna Upanishad, from the 1921 Adyar print (see README.md). Every passage was read twice independently on 2026-12-24 from the page images of archive.org `wg1243`, and the two reads agree on every letter. Witness, its page images read twice independently on 2026-12-24: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2026-12-24."
