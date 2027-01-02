@@ -122,6 +122,18 @@ its 6 holds our 8.7 to 8.10.
   second scan of the print, archive.org `in.ernet.dli.2015.345350`; 5.19, the two reads differing in one dot
   (विशुद्धात्मा and विशुंद्धात्मा), settled as विशुद्धात्मा, the dot being absent in the second scan of the print,
   archive.org `in.ernet.dli.2015.345350`.
+- **A third reading, letters only** (2027-01-02). A fresh reader copied all 178 passages again, told to write the
+  misprints too, and a script compared every letter with the stored text. Every passage was read. This reading was
+  made from enlarged page images of a second scan of the same print, archive.org `in.ernet.dli.2015.345350` (leaf =
+  printed page plus 24), not of the scan named under Base, whose server could not be reached that day. Where the
+  reading differed from the stored text, or a letter was worn, another fresh reader looked at the page again without
+  being told which reading is stored. No letter changed. In 4.26 the stroke over र in विष्णुरेव is heavy and could be
+  taken for ै, and in 6.17 the top of the line is cut off in this scan, and the vowel stroke of तदेतदृचा with it; the
+  Check lines say so. Of the eight slips named below,
+  the third reader wrote 4.16 and 4.21 as printed and doubted 7.14 and 7.17; the fourth reader saw 1.1, 2.2, 2.3,
+  4.15, 4.16 and 4.21 as printed. The third reader wrote ब्रह्मविष्णु in 4.41; the fourth saw ब.
+  Two marks look like a dot and are taken as blots: over वारिणा in 4.11 and over शाखा
+  in 8.6.
 - **Slips of type corrected,** each named, with its ground, on its Check line: 1.1 कर्मणा, printed कर्मंणा; 2.2 यथैको,
   printed यथेको; 2.3 तनूः, printed तनृः; 4.15 मध्यमाङ्गुष्ठै, printed मध्यमाङ्गुष्टै; 4.16 द्वात्रिंशत्, printed
   द्वात्रिशत्; 4.21 त्रिपुण्ड्रं, printed त्रिपुड्रं; 7.14 वक्तुं, printed वंक्तुं; 7.17 वक्तुं, printed वंक्तुं. A
@@ -785,6 +797,9 @@ covers the first.
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 178 passages were copied again by a fresh reader from a second scan
+  of the print and compared by script (see Edition and conventions). The Check lines of 4.11, 4.26, 6.17
+  and 8.6 now say what that scan shows. No letter, English line or status changed.
 - **2026-12-24, ingest.** Two readers transcribed the 178 passages from the page images of the 1925 Adyar print, each
   without seeing the other's work. The script comparison found a difference in 1.1, 3.31, 4.38 and 5.19; each place
   was looked at again on the enlarged page image on 2026-12-27 (see Edition and conventions).

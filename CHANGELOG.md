@@ -198,6 +198,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   all 215 verses stay witness-checked.
 
 ### Changed
+- The Sanskrit of the 13 unreleased Shaiva Upanishads, 591 passages, was copied a third time by fresh readers and
+  compared by script, this time from a second scan of the same print. No stored letter changed. Three slips of type
+  that had been corrected without a word are now named on their Check lines: Sharabha 1 (p. 166) and 32 (p. 172) and
+  Atharvashiras 42 (p. 24). One status, that of Sharabha 1, went down from print-checked to witness-checked.
 - The checks job may run 10 minutes instead of 5: it reached 4 minutes 20 seconds, and the `live` branch now accepts only a
   commit this job has passed.
 - 23 unreleased Upanishads (13 Shaiva, 10 Vaishnava) had a second reading of their introductions, indexes and caution

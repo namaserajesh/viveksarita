@@ -76,7 +76,7 @@ Check: base: the 1925 Adyar print, printed p. 125, page image read twice indepen
 EN (ours): Whoever studies this Brihajjabala daily studies the Rig verses. That person studies the Yajus formulas. That person studies the Samans. That person studies the Atharvan. That person studies the Angiras. That person studies the branches. That person studies the Kalpas. That person studies the Narashamsis. That person studies the Puranas. That person studies the pranava that is Brahman. That person studies the pranava that is Brahman.
 
 Status: print-checked  
-Check: base: the 1925 Adyar print, printed pp. 125 and 126, page image read twice independently on 2026-12-24 (leaves n140 and n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 184, page image read twice independently on 2026-12-24: agrees in words.
+Check: base: the 1925 Adyar print, printed pp. 125 and 126, page image read twice independently on 2026-12-24 (leaves n140 and n141; see README.md), the two reads agreeing on every letter. In a second scan of the print (archive.org `in.ernet.dli.2015.345350`, leaf n149) a dark mark stands over the last letter of शाखा, as if the print had शाखां; it looks like a blot, the first two readers saw no dot, and शाखा is stored. Witness: the 1925 Nirnaya Sagar print, printed p. 184, page image read twice independently on 2026-12-24: agrees in words.
 
 ## 8.7
 

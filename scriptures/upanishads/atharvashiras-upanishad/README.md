@@ -85,9 +85,17 @@ numbers of the two prints do not match, so those of the Nirnaya Sagar print cann
   separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
   reads match on every letter of 69 of the 70 passages. The other: 68, the two reads differing in one word (पङ्क्तिं
   and पङ्किं), settled on the enlarged page image as पङ्किं.
-- **Slips of type corrected,** each named, with its ground, on its Check line: 68 पङ्क्तिं, printed पङ्किं. A letter
-  is corrected only where the print's letters cannot be read as they stand. Everything else is the base print's, odd
-  forms included.
+- **A third reading, letters only** (2027-01-02). A fresh reader copied all 70 passages again, told to write the
+  misprints too, and a script compared every letter with the stored text. Every passage was read. This reading was
+  made from enlarged page images of a second scan of the same print, archive.org `in.ernet.dli.2015.345350` (leaf =
+  printed page plus 24), not of the scan named under Base, whose server could not be reached that day. Where the
+  reading differed from the stored text, or a letter was worn, another fresh reader looked at the page again without
+  being told which reading is stored. One slip of type came to light that the first two readers had put right without
+  noticing: नमों नमः for नमो नमः in 42, where the dot is run into the stroke. The stored letter stays and the Check
+  line names it. The third reader wrote पङ्क्तिं in 68; the fourth saw पङ्किं, as the Check line says.
+- **Slips of type corrected,** each named, with its ground, on its Check line: 42 नमो नमः, printed नमों नमः; 68
+  पङ्क्तिं, printed पङ्किं. A letter is corrected only where the print's letters cannot be read as they stand.
+  Everything else is the base print's, odd forms included.
 - **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
   Check line names every reading that differs in words.
 - **Line breaks** follow the print. A hyphen at a line end is the print's.
@@ -435,6 +443,9 @@ swallower), 55 and 64 ("no second", "no one else") and 65 (peace forever).
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 70 passages were copied again by a fresh reader from a second scan of
+  the print and compared by script (see Edition and conventions). One slip of type is now named, नमों नमः for
+  नमो नमः in 42 (printed p. 24). No stored letter, English line or status changed.
 - **2026-12-24, ingest.** Two readers transcribed the 70 passages from the page images of the 1925 Adyar print, each
   without seeing the other's work. The script comparison found a difference in 68; each place was looked at again on
   the enlarged page image on 2026-12-27 (see Edition and conventions).

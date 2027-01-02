@@ -131,7 +131,7 @@ Check: base: the 1925 Adyar print, printed p. 106, page image read twice indepen
 EN (ours): With water from a conch, with the root (mantra), there should be a mixing with ash. What is combined with ash, joined with sandalwood and with water,
 
 Status: print-checked  
-Check: base: the 1925 Adyar print, printed p. 106, page image read twice independently on 2026-12-24 (leaf n123; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words.
+Check: base: the 1925 Adyar print, printed p. 106, page image read twice independently on 2026-12-24 (leaf n123; see README.md), the two reads agreeing on every letter. In a second scan of the print (archive.org `in.ernet.dli.2015.345350`, leaf n130) a dark mark stands over the last letter of वारिणा, as if the print had वारिणां; it looks like a blot, the first two readers saw no dot, and वारिणा is stored. Witness: the 1925 Nirnaya Sagar print, printed p. 179, page image read twice independently on 2026-12-24: agrees in words.
 
 **Do not use in groups:** tells how ash or what comes from the cow is put on the body or made ready for it: to someone with a wound, broken skin, a burn or a newborn child it is a danger if taken as advice, since it can carry infection. It is a rite and heals nothing. Readable, never guidance.
 
@@ -289,7 +289,7 @@ Check: base: the 1925 Adyar print, printed p. 108, page image read twice indepen
 EN (ours): on the two knees, on the two feet and on the back: sixteen. Shiva, Indra, Rudra and the Sun, the lord of obstacles, and Vishnu,
 
 Status: print-checked  
-Check: base: the 1925 Adyar print, printed p. 108, page image read twice independently on 2026-12-24 (leaf n125; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 180, page image read twice independently on 2026-12-24: agrees in words.
+Check: base: the 1925 Adyar print, printed p. 108, page image read twice independently on 2026-12-24 (leaf n125; see README.md), the two reads agreeing on every letter. In a second scan of the print (archive.org `in.ernet.dli.2015.345350`, leaf n132) the stroke over र is heavy and has two tips, as if the print had विष्णुरैव; it may be one stroke with too much ink, the first two readers saw one, and विष्णुरेव is stored. Witness: the 1925 Nirnaya Sagar print, printed p. 180, page image read twice independently on 2026-12-24: agrees in words.
 
 ## 4.27
 

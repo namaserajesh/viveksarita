@@ -213,7 +213,7 @@ Check: base: the 1925 Adyar print, printed p. 118, page image read twice indepen
 EN (ours): This is said in a verse: The verses of the Rig rest in the highest imperishable space, where all the gods have taken their seat; what will one who does not know that do with a Rig verse? Those who know it sit here together.
 
 Status: print-checked  
-Check: base: the 1925 Adyar print, printed p. 118, page image read twice independently on 2026-12-24 (leaf n135; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: agrees in words.
+Check: base: the 1925 Adyar print, printed p. 118, page image read twice independently on 2026-12-24 (leaf n135; see README.md), the two reads agreeing on every letter. In a second scan of the print (archive.org `in.ernet.dli.2015.345350`, leaf n142) the top of this line is cut off and the vowel stroke of तदेतदृचा is lost with it; the commentary on the same page quotes the word with the stroke. Witness: the 1925 Nirnaya Sagar print, printed p. 182, page image read twice independently on 2026-12-24: agrees in words.
 
 ## 6.18
 

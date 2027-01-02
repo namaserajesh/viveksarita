@@ -71,6 +71,14 @@ right". Passages 11 to 14 are one sentence.
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-24), by two readers working
   separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
   reads match on every letter of all 19 passages.
+- **A third reading, letters only** (2027-01-02). A fresh reader copied all 19 passages again, told to write the
+  misprints too, and a script compared every letter with the stored text. Every passage was read. This reading was
+  made from enlarged page images of a second scan of the same print, archive.org `in.ernet.dli.2015.345350` (leaf =
+  printed page plus 24), not of the scan named under Base, whose server could not be reached that day. Where the
+  reading differed from the stored text, or a letter was worn, another fresh reader looked at the page again without
+  being told which reading is stored. No letter changed. नृचद्गायत्री in 9 was seen again as
+  printed. The round mark at पूर्वमुच्चार्य in 7, read by both as a vowel stroke, and the one over शिरो in 16 are a
+  loose spot of the scan, which stands at the same place on many of its leaves.
 - **Slips of type corrected,** each named, with its ground, on its Check line: 9 निचृद्गायत्री, printed नृचद्गायत्री.
   A letter is corrected only where the print's letters cannot be read as they stand. Everything else is the base
   print's, odd forms included.
@@ -286,6 +294,8 @@ face to face"), was added on the second reading of 2027-01-02, for the same reas
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 19 passages were copied again by a fresh reader from a second scan of
+  the print and compared by script (see Edition and conventions). No letter, English line or status changed.
 - **2026-12-24, ingest.** Two readers transcribed the 19 passages from the page images of the 1925 Adyar print, each
   without seeing the other's work. The script comparison found no difference in any passage.
 - **2026-12-27, witness.** The 1925 Nirnaya Sagar print was read twice independently from its page images on
