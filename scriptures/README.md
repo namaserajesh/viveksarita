@@ -100,6 +100,8 @@ never to use in a group.
 | Upanishads | [Bhikshu Upanishad](upanishads/bhikshu-upanishad/README.md) | 5 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Bhikshu 2`) |
 | Upanishads | [Nadabindu Upanishad](upanishads/nadabindu-upanishad/README.md) | 56 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Nadabindu 2`) |
 | Upanishads | [Pashupatabrahma Upanishad](upanishads/pashupatabrahma-upanishad/README.md) | 78 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Pashupatabrahma 1.2`) |
+| Upanishads | [Dhyanabindu Upanishad](upanishads/dhyanabindu-upanishad/README.md) | 121 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Dhyanabindu 2`) |
+| Upanishads | [Brahmavidya Upanishad](upanishads/brahmavidya-upanishad/README.md) | 110 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Brahmavidya 2`) |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and
@@ -192,6 +194,8 @@ The whole Paramahamsa Upanishad (2027-01-02, unreleased) is in the `reading` lay
 The whole Bhikshu Upanishad (2027-01-02, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Nadabindu Upanishad (2027-01-02, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Pashupatabrahma Upanishad (2027-01-02, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
+The whole Dhyanabindu Upanishad (2027-01-02, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
+The whole Brahmavidya Upanishad (2027-01-02, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
 Every other text keeps the default rule.
 
 ## Edition lines
@@ -292,6 +296,8 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Bhikshu Upanishad (whole text, 2027-01-02; the 1929 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 5 (3 with a recorded witness variant and the base kept, 2 where the two prints agree in words) | 0 | 0 | 0 (not given in this round) |
 | Nadabindu Upanishad (whole text, 2027-01-02; the 1920 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 56 (20 with a recorded witness variant and the base kept, 36 where the two prints agree in words) | 0 | 0 | 0 (not given in this round) |
 | Pashupatabrahma Upanishad (whole text, 2027-01-02; the 1920 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 78 (27 with a recorded witness variant and the base kept, 51 where the two prints agree in words) | 0 | 0 | 0 (not given in this round) |
+| Dhyanabindu Upanishad (whole text, 2027-01-02; the 1920 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 121 (40 with a recorded witness variant and the base kept, 81 where the two prints agree in words) | 0 | 0 | 0 (not given in this round) |
+| Brahmavidya Upanishad (whole text, 2027-01-02; the 1920 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 110 (38 with a recorded witness variant and the base kept, 72 where the two prints agree in words) | 0 | 0 | 0 (not given in this round) |
 | Niti Shataka (2026-11-22; Telang's 1874 print read twice, the 1922 Nirnaya Sagar print compared; read again blind 2026-12-29) | 7 (4, 57, 63, 71, 77, 100, 106: a misprint or an old order of the type, the usual form stored) | 0 | 0 | 103 (as the 1874 print has it) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Sarvadarshanasangraha, chapter 1 (2026-11-22) | 11 (a worn letter or a type slip settled by a third look and the 1889 print; 1.6, 1.p9 and 1.p10 settled 2026-11-29 by the Anandashrama print and its manuscript notes) | 0 | 0 | 22 (both reads of the 1858 page match and the 1889 print agrees; 1.p7 added 2026-11-29) |

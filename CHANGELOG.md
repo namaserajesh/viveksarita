@@ -5,6 +5,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Dhyanabindu and Brahmavidya Upanishads, unreleased, 121 and 110 passages (GitHub issue #235, part E2): the Sanskrit
+  of the 1920 Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the
+  witness, our English, the introductions, indexes and 213 caution lines. A fresh reviewer read all of it. None of the
+  practices in them is safe to try from a book, and the introductions say so.
 - Nadabindu and Pashupatabrahma Upanishads, unreleased, 56 and 78 passages (GitHub issue #235, part E2): the Sanskrit
   of the 1920 Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the
   witness, our English, the introductions, indexes and 118 caution lines. A fresh reviewer read all of it. None of the
