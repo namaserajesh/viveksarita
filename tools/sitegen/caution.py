@@ -33,6 +33,11 @@ LABELS = [
     ('Cynical about money or people', r'money-worship|cynic'),
     ('Slavery or servitude', r'slave'),
     ('Describes a suicide', r'suicide'),
+    # The two below speak to the reader, who sees only the label and never the stored reason (Rajesh Namase, 2027-01-02).
+    ('Not for a time when you think of dying or of hurting yourself', r'suicid|(end|ending|ends) (their|a) (own )?life|(harm|hurt)(s|ing)? (themsel|their own body)|self-harm|'
+                                                                       r'want(s|ing)? to die|think(s|ing)? of dying|wishes to be gone'),
+    ('A breath or body practice: not safe to try from a book', r'from a book|method to try from this page|(hold|stop)(ing)? (awareness or )?(back )?(or stop )?the breath|'
+                                                            r'breathing (advice|exercise|instruction)|a posture to take|gazing at the sun'),
 ]
 OWN = [
     ('Speaks from within one faith', r'religion-specific|devotional|same-faith|ritual|vedic'),

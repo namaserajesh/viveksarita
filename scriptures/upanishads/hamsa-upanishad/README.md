@@ -278,12 +278,10 @@ the passages that answer it carry a caution.
   passages. It found 10 points that had to change and 10 that could be better, and no wrong letter. All are answered;
   two new caution labels that it asks for wait for Rajesh Namase (see Not yet done). With that the introduction is
   approved after cross review, by the rule of 2026-12-29 (Rajesh Namase).
+- **2027-01-02, two new caution labels.** The labels asked for in the review are in use across the library (Rajesh Namase,
+  2027-01-02): one for a person who thinks of dying or of hurting themselves, one for breath and body practices.
 
 ## Not yet done
 
 - **MAP rows:** none, and none is proposed; the reason is given above, under Do not use in groups.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
-- **Before release:** the reader sees only the short label beside a passage, not the words of its caution. Two new
-  labels are proposed for the owner to approve, one that speaks to a person who thinks of hurting themselves or of
-  dying, and one for breath and body practices that are not safe to try from a book. The text should stay hidden until
-  this is decided.

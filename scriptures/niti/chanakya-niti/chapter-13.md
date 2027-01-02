@@ -83,6 +83,8 @@ EN (ours): I regard a living person without dharma as dead; one joined to dharma
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n79, one reading): agrees apart from spelling.
 
+**Do not use in groups:** Never quote to someone who feels that their life is worthless, or about anyone: it regards a living person without dharma as dead. Readable, never guidance.
+
 ## 13.10
 धर्मार्थकाममोक्षाणां यस्यैकोऽपि न विद्यते ।  
 अजागलस्तनस्येव तस्य जन्म निरर्थकम् ॥13.10॥  
@@ -91,6 +93,8 @@ EN (ours): For one who has not even one of the four aims, dharma, wealth, pleasu
 
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n79, one reading): it reads यस्य कोऽपि for our यस्यैकोऽपि; ours kept.
+
+**Do not use in groups:** Never quote to someone who feels that their life is worthless, or about anyone: it calls the birth of a person who has none of the four aims useless. Readable, never guidance.
 
 ## 13.11
 दह्यमानाः सुतीव्रेण नीचाः परयशोऽग्निना ।  
