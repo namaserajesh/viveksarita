@@ -17570,6 +17570,31 @@
    }
   }
  },
+ "scriptures/upanishads/bhikshu-upanishad/bhikshu.md": {
+  "intro": [
+   "The whole text, 5 passages, from the 1929 Adyar print (see README.md). Every passage was read twice independently on 2027-01-02 from the page images of archive.org `in.ernet.dli.2015.553699`, and the two reads agree on every letter. Witness, its page images read twice independently on 2027-01-02: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2027-01-02."
+  ],
+  "sections": [],
+  "text": "Bhikshu",
+  "title": "Bhikshu Upanishad",
+  "verses": {
+   "15": {
+    "check": "base: the 1929 Adyar print, printed p. 190, page image read twice independently on 2027-01-02 (leaf n214; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 368, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "27": {
+    "check": "base: the 1929 Adyar print, printed p. 191, page image read twice independently on 2027-01-02 (leaf n215; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 368, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "40": {
+    "check": "base: the 1929 Adyar print, printed p. 191, page image read twice independently on 2027-01-02 (leaf n215; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 368, page image read twice independently on 2027-01-02: differs in words, reading ग्राम एकरात्रं for ग्रामैकरात्रं."
+   },
+   "5": {
+    "check": "base: the 1929 Adyar print, printed p. 190, page image read twice independently on 2027-01-02 (leaf n214; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 368, page image read twice independently on 2027-01-02: differs in words: it adds ॐ before अथ."
+   },
+   "53": {
+    "check": "base: the 1929 Adyar print, printed pp. 191 and 192, page image read twice independently on 2027-01-02 (leaves n215 and n216; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 368, page image read twice independently on 2027-01-02: differs in words, reading न तेषां धर्माधर्मौ लाभालाभौ शुद्धाशुद्धौं द्वैतवर्जिता for न तेषां धर्माधर्मौ न हि तेषां लाभालाभकलनास्ति शुद्धाशुद्धद्वैतवर्जिताः; सर्वत्रात्मैवेति for सर्वत्रात्मैव; आत्मनिष्ठाः for आत्ममात्रनिष्ठाः."
+   }
+  }
+ },
  "scriptures/upanishads/brihadaranyaka-upanishad/brihadaranyaka-1.md": {
   "intro": [
    "The 80 passages of adhyaya 1 of the Brihadaranyaka Upanishad, in six brahmanas, from the 1910 Vani Vilas print of Shankara's text, volume 8 (see README.md). Every passage was read twice independently on 2026-12-24 from the page images of archive.org `dli.ernet.496574`, and the two reads agree on every letter. Witness, its page images read twice independently on 2026-12-24: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2026-12-24."
@@ -27837,6 +27862,28 @@
    },
    "90": {
     "check": "base: the 1925 Adyar print, printed p. 81, page image read twice independently on 2026-12-24 (leaf n98; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 510, page image read twice independently on 2026-12-24: agrees in words."
+   }
+  }
+ },
+ "scriptures/upanishads/paramahamsa-upanishad/paramahamsa.md": {
+  "intro": [
+   "The whole text, 4 passages, from the 1929 Adyar print (see README.md). Every passage was read twice independently on 2027-01-02 from the page images of archive.org `in.ernet.dli.2015.553699`, and the two reads agree on every letter but for a mark or two in 3 and 4, named on the Check lines there. Witness, its page images read twice independently on 2027-01-02: the 1925 Nirnaya Sagar print (archive.org `Ishadi108Upanishads1925INirnaySagarPress`). Line breaks follow the print. English: our own meanings, one line per passage, written from the Sanskrit on 2027-01-02."
+  ],
+  "sections": [],
+  "text": "Paramahamsa",
+  "title": "Paramahamsa Upanishad",
+  "verses": {
+   "24": {
+    "check": "base: the 1929 Adyar print, printed pp. 172 and 173, page image read twice independently on 2027-01-02 (leaves n196 and n197; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 150, page image read twice independently on 2027-01-02: differs in words, reading मानावमान for मानावमानं; निन्दागर्वमत्सरदम्भदर्पेच्छाद्वेषसुखदुःखकामक्रोधलोभमोहहर्षासूयाहंकरादींश्च for निन्दागर्वमत्सरदम्भदर्पेच्छाद्वेषसुखदुःखकामक्रोधलोभमोहहर्षासूयाहंकारादींश्च; यतस्तद्वपुरपध्वस्तसंशयविपरीतमिथ्याज्ञानानां for यतस्तद्वपुरपध्वस्तसंशयमिथ्याज्ञानानां; नित्यनिवृत्तस्तं नित्यबोधस्तत् for नित्यनिवृत्तस्तन्नित्यबोधस्तत्; स्वयमेवावस्थितस्तं for स्वयमेवावस्थितिस्तं; शान्तमचलमद्वयानन्दविज्ञानघन for शान्तमचलमद्वयानन्दचिद्घन; it adds न कमण्डलुं after न दण्डं; it adds न शब्दं न स्पर्शं न रूपं न रसं न गन्धं न च मनोऽप्येवं after षडूर्मिवर्जितो."
+   },
+   "42": {
+    "check": "base: the 1929 Adyar print, printed p. 173, page image read twice independently on 2027-01-02 (leaf n197; see README.md), the two reads differing in one mark: a dot stands over the last letter of एकदण्डी in this scan, whose pages have dots of the same size in the margins and over other letters that can carry none; the same dot stands over the word in the commentary on p. 175, so a misprint एकदण्डीं cannot be ruled out; it is taken as a mark of the scan, and एकदण्डी is stored. Witness: the 1925 Nirnaya Sagar print, printed p. 150, page image read twice independently on 2027-01-02: agrees in words."
+   },
+   "5": {
+    "check": "base: the 1929 Adyar print, printed p. 171, page image read twice independently on 2027-01-02 (leaf n195; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 150, page image read twice independently on 2027-01-02: differs in words, reading नित्यकूटस्थः for नित्यपूतः; स्वपुत्रमित्रकलत्रबन्ध्वादीञ्छिखां यज्ञोपवीतं यागं सत्रं स्वाध्यायं for स्वपुत्रमित्रकलत्रबन्ध्वादीञ्छिखायज्ञोपवीतं स्वाध्यायं; लोकस्यैवोपकारार्थाय for लोकस्येवोपकारार्थाय; कोऽयं मुख्य इति च यदयं मुख्यः for को मुख्य इति चेदयं मुख्यः; it adds हरिः before ॐ."
+   },
+   "59": {
+    "check": "base: the 1929 Adyar print, printed pp. 173 and 174, page image read twice independently on 2027-01-02 (leaves n197 and n198; see README.md), the two reads differing in one mark: a dot stands over the न before नमस्कारो in this scan, whose pages have dots of the same size in the margins and over other letters that can carry none; it is taken as a mark of the scan, and न is stored. Witness: the 1925 Nirnaya Sagar print, printed pp. 150 and 151, page image read twice independently on 2027-01-02: differs in words, reading आकाशाम्बरो for आशाम्बरो; न निन्दा न स्तुतिर्यादृच्छिको भवेत्स भिक्षुः for न निन्दास्तुतिर्यादृच्छिको भवेद्भिक्षोः; व विसर्जनं for न विसर्जनं; नोपासितं for नोपासनं; नापृथगहं न सत्त्वं स सर्वं चानिकेतः स्थिरमतिरेवं for नापृथगहर्न सर्वं च अनिकेतस्थिरमतिरेव; नावलोकनं च बाधको न चाबाधकः for नावलोकनं च न च बाधकः; चेदबाधकोऽस्त्येव for चेद्बाधकोऽस्त्येव; दुःखे च नोद्विग्नः for दुःखे नोद्विग्नः; शुभाशुभयोरनभिस्नेहो न मोदते च for शुभाशुभयोरनभिस्नेहो न द्वेष्टि न मोदं च; यत्पूर्णानन्दैकबोधस्तद्ब्रह्मैवाहमस्मीति for तत्पूर्णानन्दैकबोधस्तद्ब्रह्मैवाहमस्मीति; कृतकृत्यो भवति for कृतकृत्यो भवतीत्युपनिषत्; it lacks न स्वधाकारो after न स्वाहाकारो."
    }
   }
  },
