@@ -213,6 +213,11 @@ Notes on single lines:
   अयमेव is "this very one".
 - **3:** शुक्लध्यान is kept as "the white meditation", the pure one. The last sentence has two verbs and no relative
   word in our print; "(and)" is supplied.
+- **3:** संन्यासेन देहत्यागं करोति is "gives up the body by renunciation". The commentary does not explain these words
+  here (p. 166), nor say whether death is meant; it ends by saying that the whole Upanishad is for the most part
+  explained in its commentary on the Naradaparivrajaka Upanishad, which was not read for this. On nearly the same
+  words in Bhikshu 5 it speaks of letting go of a mistaken notion about the body, and does not say there either
+  whether death is meant too. Either way the words are no advice and no reason to die.
 - **4:** अवस्थाचतुष्टयचतुष्टयगोचर is four times four states. Our print names only three kinds of Turiya and then
   speaks of four; the commentary says that three are to be understood, because the fourth of the fourth has no
   distinctions and is known apart. The 1925 print names the fourth too.
@@ -296,9 +301,9 @@ covers that, so it is not listed as a reason here.
 | Passages | Why |
 |---|---|
 | 1 | Asks "Who is qualified to go forth as a wanderer?", and the answer in 2 and 3 leads away from wife, children and parents: it can hurt someone who thinks of leaving home, or the one left behind. It takes the duties of the classes, which is caste, as a settled order. Never guidance |
-| 2 | Lets a person leave parents and wife "on the very day one becomes dispassionate", does not name children, and gives one rule for "eating nothing", "entering water", "entering fire" and "the great journey", which are ways of dying on purpose: the gravest passage of the text, a danger to anyone who thinks of dying, is ill, does not eat, is urged to fight or die for a cause, is drawn away from home by a teacher or a group, or thinks of leaving those who need them. Never guidance |
+| 2 | Lets a person leave parents and wife "on the very day one becomes dispassionate", does not name children, and has a rule for what are commonly understood as ways of dying on purpose: the gravest passage of the text, a danger to anyone who thinks of dying, is ill, does not eat, is urged to fight or die for a cause, is drawn away from home by a teacher or a group, or thinks of leaving those who need them. Never guidance |
 | 3 | Tells of the rite for the dead done for oneself, of going off naked, becoming thin, being without sleep and home, acting "like one who is mad" and giving up the body "by renunciation"; it turns away from women as from wealth, and passes over "the accused and the fallen" when begging: it can harm someone who thinks of dying, is ill in mind or body, is poor, is being abused, is pressed by a teacher or a group to give things up, or was left behind. Never guidance |
-| 4 | Has sixteen states to be meditated on in the sound Om, and says that by this alone Brahman shines forth and that there is "liberation without the body": not safe to try from a book, least of all in mania or psychosis, and the last words can be heard as praise of death. Never guidance |
+| 4 | Has sixteen states to be meditated on in the sound Om, and says that by this alone Brahman shines forth and that there is "liberation without the body": not safe to try from a book, least of all in mania or psychosis, and never for someone who thinks of dying, is dying or is grieving; the last words are no reason to die. Never guidance |
 | 5 | Calls the one who knows the self a Brahmin, "the best", "a god" and Vishnu himself, who has given up all action and "bears blame": it can be used to judge caste, to belittle worship, to raise a teacher above others, to keep someone in abuse, or to feed a delusion. In Index B for the words on the sacred thread, as private counsel only |
 
 Every passage has a caution.
@@ -333,6 +338,9 @@ Index B is private counsel.
   every English line with the Sanskrit, and the introduction, the indexes, the cautions and this file with the
   passages. It found 5 points that had to change and 19 that could be better, and no wrong letter; all are answered.
   With that the introduction is approved after cross review, by the rule of 2026-12-29 (Rajesh Namase).
+- **2027-01-02, cautions reworded.** A caution that speaks to a person who thinks of dying or of hurting themselves,
+  is dying or is bereaved no longer says why the passage could draw them, nor what a practice does to the body. It
+  says that help is there. A fresh reviewer read the new lines. A note on the last words of 3 was added from the page.
 
 ## Not yet done
 

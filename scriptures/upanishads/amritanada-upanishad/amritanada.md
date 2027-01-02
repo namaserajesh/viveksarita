@@ -34,7 +34,7 @@ EN (ours): One should go by the chariot for as long as one is on the chariot's p
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 12, page image read twice independently on 2027-01-02 (leaf n51; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 152, page image read twice independently on 2027-01-02: differs in words, reading स्थाता for स्थात्वा; रथपतिस्थानं for रथपथिस्थानं.
 
-**Do not use in groups:** private counsel only, and only the words "One should go by the chariot for as long as one is on the chariot's path". The rest says that one then "leaves the chariot and goes on": never to someone who is dying, bereaved or thinking of ending their life, to whom it can sound like leaving the body.
+**Do not use in groups:** private counsel only, and only the words "One should go by the chariot for as long as one is on the chariot's path". The rest says that one then "leaves the chariot and goes on": never to someone who is dying, bereaved or thinking of ending their life. The chariot is the syllable Om, not a body or a life.
 
 ## 4
 
@@ -46,7 +46,7 @@ EN (ours): Having given up the place of measure and mark, one goes, by the lette
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 13, page image read twice independently on 2027-01-02 (leaf n52; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 152, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never to someone who is dying, bereaved or thinking of ending their life: it speaks of giving up one place and going to a subtle one without sound, which can be heard as a call to leave life. Never as a practice with Om to try alone.
+**Do not use in groups:** never guidance. Never to someone who is dying, bereaved or thinking of ending their life: it speaks of giving up one place and going to a subtle one without sound. That is said of the sounds of Om, not of dying. Never as a practice with Om to try alone.
 
 ## 5
 
@@ -118,7 +118,7 @@ EN (ours): With the breath restrained, one should recite three times the Gayatri
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 15, page image read twice independently on 2027-01-02 (leaf n54; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 152, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never as an exercise: it asks for a long recitation, three times over, with the breath restrained. It is not safe to try from a book, least of all with a heart, lung or panic illness, in pregnancy, or after fits or fainting: a person can faint, and that can kill. Never use it to shut anyone out from the Gayatri by birth or sex; the passage sets no such limit.
+**Do not use in groups:** never guidance. Never as an exercise: it asks for a long recitation, three times over, with the breath restrained. It is not safe to try from a book, least of all with a heart, lung or panic illness, in pregnancy, or after fits or fainting. Never use it to shut anyone out from the Gayatri by birth or sex; the passage sets no such limit.
 
 ## 11
 
@@ -154,7 +154,7 @@ EN (ours): One should not breathe in and should not breathe out, and should not 
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 16, page image read twice independently on 2027-01-02 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 152 and 153, page image read twice independently on 2027-01-02: differs in words, reading निश्वसेन्नैव for निश्वासेत् नैव.
 
-**Do not use in groups:** never guidance. Never to anyone as an instruction, least of all to a child or a teenager, to someone who is ill, pregnant or short of breath, or who has had fits, fainting or panic, and never to someone who is dying or thinking of ending their life: it says to breathe neither in nor out and not to move at all. Holding the breath can make a person faint and be badly hurt. It is not safe to try from a book.
+**Do not use in groups:** never guidance. Never to anyone as an instruction, least of all to a child or a teenager, to someone who is ill, pregnant or short of breath, or who has had fits, fainting or panic, and never to someone who is dying or thinking of ending their life: it says to breathe neither in nor out and not to move at all. Holding the breath is not safe to try from a book.
 
 ## 14
 
@@ -166,7 +166,7 @@ EN (ours): See forms as one who is blind (sees them); hear sound as one who is d
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 17, page image read twice independently on 2027-01-02 (leaf n56; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading प्रशान्तस्यैति for प्रशान्तस्येति.
 
-**Do not use in groups:** never guidance. Never to or about people who are blind, deaf or paralyzed, and never to someone who is numb, depressed or abused, or who harms or starves their body: it praises seeing like the blind, hearing like the deaf and looking on the body "as a piece of wood". That is contempt for the body, and it makes shutting down sound like peace. As a practice it is not safe to try from a book.
+**Do not use in groups:** never guidance. Never to or about people who are blind, deaf or paralyzed, and never to someone who is numb, depressed or abused, or who harms or starves their body: it praises seeing like the blind, hearing like the deaf and looking on the body "as a piece of wood". That is contempt for the body, and we do not share it: a body is alive and is to be cared for. As a practice it is not safe to try from a book.
 
 ## 15
 
@@ -238,7 +238,7 @@ EN (ours): Om: this one syllable is Brahman. One should not breathe out this Om.
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 18, page image read twice independently on 2027-01-02 (leaf n57; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading ओमित्येतेन for ओमित्येतन्न; कुर्यादामलमुक्तये for कुर्यान्मलविमुक्तये.
 
-**Do not use in groups:** never guidance. Never as an exercise, least of all with a heart, lung or panic illness, in pregnancy, or after fits or fainting, and never to someone who is tormented by a fear of being unclean: it says that Om is not to be breathed out, and that doing this many times brings "release from impurity". That is not true. Holding the breath can make a person faint, and that can kill. It is not safe to try from a book.
+**Do not use in groups:** never guidance. Never as an exercise, least of all with a heart, lung or panic illness, in pregnancy, or after fits or fainting, and never to someone who is tormented by a fear of being unclean: it says that Om is not to be breathed out, and that doing this many times brings "release from impurity". That is not true. Holding the breath is not safe to try from a book.
 
 ## 21
 
@@ -296,7 +296,7 @@ EN (ours): That by means of which this one sees the path: by it the breath goes 
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 20, page image read twice independently on 2027-01-02 (leaf n59; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading गच्छते for पश्यते.
 
-**Do not use in groups:** never guidance. Never to someone who is dying, bereaved or thinking of ending their life: it says that the breath goes forward on a path, and that one should always practice for the sake of going on it. This can sound like a way out of the body. The practice is not safe to try from a book.
+**Do not use in groups:** never guidance. Never to someone who is dying, bereaved or thinking of ending their life: it says that the breath goes forward on a path, and that one should always practice for the sake of going on it. That is said of a practice, not of dying, and the practice is not safe to try from a book. Help is there now.
 
 ## 26
 
@@ -308,7 +308,7 @@ EN (ours): They know the door of the heart, the door of air and then another, th
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 20, page image read twice independently on 2027-01-02 (leaf n59; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading मूर्ध्नि द्वारमथापरम् for मूर्धद्वारमथापरम्.
 
-**Do not use in groups:** never guidance. Never to someone who is dying, bereaved or thinking of ending their life, and never to explain a pain in the chest or head: it names doors of the heart, of air, of the head and of liberation, which can sound like ways out of the body. No one should try to drive the breath through them; that is not safe to try from a book.
+**Do not use in groups:** never guidance. Never to someone who is dying, bereaved or thinking of ending their life, and never to explain a pain in the chest or head: it names doors of the heart, of air, of the head and of liberation. These are not facts of the body. No one should try to drive the breath through them; that is not safe to try from a book. A pain in the chest or head needs a doctor. We do not promise liberation, and it is no reason to die.
 
 ## 27
 
@@ -453,4 +453,4 @@ EN (ours): One whose air pierces this circle and goes into the head, wherever th
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 24, page image read twice independently on 2027-01-02 (leaf n63; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 153 and 154, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never to someone who is dying, bereaved or thinking of ending their life: it says that one whose air pierces the circle and goes into the head is not born again, wherever they may die, which makes a death sound like a gain. We do not promise this. Never as an instruction to force the breath upward: that is not safe to try from a book.
+**Do not use in groups:** never guidance. Never to someone who is dying, bereaved or thinking of ending their life: it says that one whose air pierces the circle and goes into the head is not born again, wherever they may die. We do not promise this, and it is no reason to die. Never as an instruction to force the breath upward: that is not safe to try from a book.

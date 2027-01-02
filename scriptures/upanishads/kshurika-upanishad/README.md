@@ -245,7 +245,7 @@ covers that, so it is not listed as a reason here.
 | 11 | The heart's lotus split, the throat filled, and a secret that is "very sharp": never to someone ill or who harms themselves. Never guidance |
 | 12, 13, 14 | A vital point and the shin cut off, and cutting "without misgiving": never to anyone who harms themselves, thinks of dying or has lost a limb. Never guidance |
 | 15, 16 | The breath gathered in the throat, and channels at the left and the right: not anatomy, and not safe to try from a book. Never guidance |
-| 17 | "Whoever knows it knows the Vedas": a promise that is not true and a ranking of people; its last words run on into the cutting of 18. Never guidance |
+| 17 | "Whoever knows it knows the Vedas": a promise that is not true and a ranking of people; its last words run on into 18. Never guidance |
 | 18, 19 | A razor that cuts a hundred channels: never to anyone who harms themselves or thinks of it. Never guidance |
 | 20 | No birth again promised: never to someone who wishes to be gone. Never guidance |
 | 22 | Snares cut, and flying up without fear: never to someone who thinks of dying, or who lost a person in that way. Never guidance |
@@ -255,10 +255,10 @@ covers that, so it is not listed as a reason here.
 Every passage of the text has a caution.
 
 **Leads tested.** Every lead of the notes was tested against its passage and held, and every passage was read again
-for someone who harms themselves. 17, whose lead names only its promise, was widened, since its last words run on
-into the cutting of 18. 8 was widened in the same way, since its channels are those that are cut later. The
-commentary reads the knife as concentration and the cutting as the end of delusion; the cautions say so in few
-words, but this does not make the lines safe for a person in danger.
+for someone who harms themselves. 17, whose lead names only its promise, was widened, since its last words run on into
+18, and 8 was widened in the same way, since its channels come again there. The commentary reads the knife as
+concentration and the cutting as the end of delusion; the cautions say so in few words, but this does not make the
+lines safe for a person in danger.
 
 **MAP candidates.** No row is added to `MAP.md` yet. None is proposed: no passage is free of a caution.
 
@@ -282,6 +282,9 @@ words, but this does not make the lines safe for a person in danger.
   approved after cross review, by the rule of 2026-12-29 (Rajesh Namase).
 - **2027-01-02, two new caution labels.** The labels asked for in the review are in use across the library (Rajesh Namase,
   2027-01-02): one for a person who thinks of dying or of hurting themselves, one for breath and body practices.
+- **2027-01-02, cautions reworded.** A caution that speaks to a person who thinks of dying or of hurting themselves,
+  is dying or is bereaved no longer says why the passage could draw them, nor what a practice does to the body. It
+  says what we do not promise, and that help is there. A fresh reviewer read the new lines.
 
 ## Not yet done
 

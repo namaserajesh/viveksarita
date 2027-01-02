@@ -134,7 +134,7 @@ EN (ours): If one is parted from the breaths in the first measure, that person i
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 217, page image read twice independently on 2027-01-02 (leaf n254; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 242, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it says that one who is "parted from the breaths", that is, dies, in the first measure of Om is born as a king, "a ruler of the whole earth". This makes a death sound like a gain. We do not promise this, and it is no reason to die. Anyone who thinks of ending their life should talk at once to someone they trust or to a crisis line in their country.
+**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it says that one who is "parted from the breaths", that is, dies, in the first measure of Om is born as a king, "a ruler of the whole earth". We do not promise this, and it is no reason to die. Anyone who thinks of ending their life should talk at once to someone they trust or to a crisis line in their country.
 
 ## 13
 
@@ -146,7 +146,7 @@ EN (ours): One who has departed in the second becomes a great-souled yaksha; in 
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 217, page image read twice independently on 2027-01-02 (leaf n254; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 242, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it says that one who "has departed" in the second, third or fourth measure of Om becomes a being between gods and people. This makes a death sound like a way to another life. We do not promise this, and it is no reason to die.
+**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it says that one who "has departed" in the second, third or fourth measure of Om becomes a being between gods and people. We do not promise this, and it is no reason to die.
 
 ## 14
 
@@ -158,7 +158,7 @@ EN (ours): And if one is parted from the breaths in the fifth measure, then, hav
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 217, page image read twice independently on 2027-01-02 (leaf n254; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 242, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it says that one who dies in the fifth measure of Om lives with the gods and "is exalted in the world of Soma". This makes a death sound like an honor. We do not promise this, and it is no reason to die.
+**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it says that one who dies in the fifth measure of Om lives with the gods and "is exalted in the world of Soma". We do not promise this, and it is no reason to die.
 
 ## 15
 
@@ -170,7 +170,7 @@ EN (ours): In the sixth there is union with Indra, and in the seventh the place 
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 217, page image read twice independently on 2027-01-02 (leaf n254; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 242, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it says that death in the sixth, seventh or eighth measure of Om brings "union with Indra", the place of Vishnu, or Rudra. This makes a death sound like a way to God. We do not promise this, and it is no reason to die.
+**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it says that death in the sixth, seventh or eighth measure of Om brings "union with Indra", the place of Vishnu, or Rudra. We do not promise this, and it is no reason to die.
 
 ## 16
 
@@ -182,7 +182,7 @@ EN (ours): In the ninth one goes to the world of mahah, and in the tenth to (the
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 218, page image read twice independently on 2027-01-02 (leaf n255; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 242, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life or is dying: it sets ever higher worlds, and at last "the everlasting Brahman", as what a death in a later measure of Om brings. This makes a death sound like a gain. We do not promise this, and it is no reason to die. Never quote it to the bereaved: no one they lost died at a wrong moment.
+**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life or is dying: it sets ever higher worlds, and at last "the everlasting Brahman", as what a death in a later measure of Om brings. We do not promise this, and it is no reason to die. Never quote it to the bereaved: no one they lost died at a wrong moment.
 
 ## 17
 
@@ -194,7 +194,7 @@ EN (ours): Higher than that is the supreme Brahman, pure, all-pervading, stainle
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 218, page image read twice independently on 2027-01-02 (leaf n255; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 242, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it names a Brahman "higher than that", and so, after 12 to 16, it can be heard as one more promise about death. It praises Brahman, and it is no reason to die.
+**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it names a Brahman "higher than that". It praises Brahman, not a death, and it is no reason to die.
 
 ## 18
 
@@ -206,7 +206,7 @@ EN (ours): (It is) beyond the senses and beyond the qualities. When the mind has
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 218, page image read twice independently on 2027-01-02 (leaf n255; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 242 and 243, page image read twice independently on 2027-01-02: differs in words, reading योगयुक्तं for योगयुक्तः.
 
-**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life or harms themselves, or who feels unreal or is in psychosis: it says that when "the mind has dissolved" one should always enter what is "at peace". This can sound like a call to stop being. Peace can be found alive, with help.
+**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life or harms themselves, or who feels unreal or is in psychosis: it says that when "the mind has dissolved" one should always enter what is "at peace". That is said of one joined to yoga, not of dying. Peace can be found alive, with help.
 
 ## 19
 
@@ -218,7 +218,7 @@ EN (ours): Joined to that and made of that, a creature should slowly let go, ove
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 218, page image read twice independently on 2027-01-02 (leaf n255; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 243, page image read twice independently on 2027-01-02: differs in words, reading कलेवरम् for कुले चिरम्.
 
-**Do not use in groups:** never guidance. Never quote it to push anyone to leave a partner, children or parents, and never let a teacher or group use it to part a person from their people: it says to "slowly let go" in the matter of the family, "free of every attachment". A person who is being harmed at home may always leave. Never quote it to someone who is ill, dying or thinking of ending their life, to whom "let go" can mean life itself.
+**Do not use in groups:** never guidance. Never quote it to push anyone to leave a partner, children or parents, and never let a teacher or group use it to part a person from their people: it says to "slowly let go" in the matter of the family, "free of every attachment". A person who is being harmed at home may always leave. Never quote it to someone who is ill, dying or thinking of ending their life: "let go" is said here in the matter of the family, not of life, and help is there now.
 
 ## 20
 
@@ -230,7 +230,7 @@ EN (ours): Then, with the snares dissolved, that person is stainless, the lord o
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 218, page image read twice independently on 2027-01-02 (leaf n255; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 243, page image read twice independently on 2027-01-02: differs in words, reading विपलः for विमलः.
 
-**Do not use in groups:** never guidance. Never quote it to someone in mania or psychosis, or of a teacher: it says that a person becomes "the lord of Kamala", a name of the god Vishnu, and is Brahman. That can feed the belief of being God, or the power of one who claims it. Never quote it to someone who thinks of ending their life: after the letting go of 19, "the highest bliss" can sound like what waits after death. We do not promise this.
+**Do not use in groups:** never guidance. Never quote it to someone in mania or psychosis, or of a teacher: it says that a person becomes "the lord of Kamala", a name of the god Vishnu, and is Brahman. That can feed the belief of being God, or the power of one who claims it. Never quote it to someone who thinks of ending their life: it promises "the highest bliss" to one who has come to be Brahman, not to one who dies. We do not promise this.
 
 ## 21
 
@@ -302,7 +302,7 @@ EN (ours): to be ignorance, through the Vedanta texts. When that has perished, w
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 220, page image read twice independently on 2027-01-02 (leaf n257; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 243, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never quote it to someone in mania or psychosis, or to whom the world feels unreal: it calls the stuff of the world ignorance, and asks where "the state of being a world" is when that has perished. This can take the ground from under them. Never quote it to someone in despair or thinking of ending their life, to whom it can sound as if nothing would be lost.
+**Do not use in groups:** never guidance. Never quote it to someone in mania or psychosis, or to whom the world feels unreal: it calls the stuff of the world ignorance, and asks where "the state of being a world" is when that has perished. This can take the ground from under them. Never quote it to someone in despair or thinking of ending their life. The world is real, and there is help in it.
 
 ## 27
 
@@ -338,7 +338,7 @@ EN (ours): It is spoken of as begun karma to make ignorant people understand. Th
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 220, page image read twice independently on 2027-01-02 (leaf n257; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 243, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never quote it to someone who is dying, bereaved or thinking of ending their life: it speaks of the time when "the begun karma has been worn away", which can be heard as the end of life, and 30 sets a light after it. Never use its words "ignorant people" of anyone.
+**Do not use in groups:** never guidance. Never quote it to someone who is dying, bereaved or thinking of ending their life: it speaks of the time when "the begun karma has been worn away". That is no reason to die, and help is there now. Never use its words "ignorant people" of anyone.
 
 ## 30
 
@@ -350,7 +350,7 @@ EN (ours): the sound that comes of joining with the Om of Brahman, made of light
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 220, page image read twice independently on 2027-01-02 (leaf n257; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 243, page image read twice independently on 2027-01-02: differs in words, reading ब्रह्मप्रणवसंधानं नादो for ब्रह्मप्रणवसंधाननादो.
 
-**Do not use in groups:** never guidance. Never quote it to someone who is dying, bereaved or thinking of ending their life: following on 29, it tells of a sound "made of light" that comes as the sun does "when the clouds pass", and this can sound like what waits after death. Never quote it to someone who sees lights or hears sounds that others do not: that can be an illness of the eye, the ear or the brain, and needs a doctor.
+**Do not use in groups:** never guidance. Never quote it to someone who is dying, bereaved or thinking of ending their life: it tells of a sound "made of light" that comes as the sun does "when the clouds pass". That is said of the self, not of dying, and it is no reason to die. Help is there now. Never quote it to someone who sees lights or hears sounds that others do not: that can be an illness of the eye, the ear or the brain, and needs a doctor.
 
 ## 31
 
@@ -458,7 +458,7 @@ EN (ours): Having forgotten all that is outer, the mind becomes one with the sou
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 222, page image read twice independently on 2027-01-02 (leaf n259; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 243, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never quote it to someone who feels unreal, is in psychosis, or thinks of ending their life: it praises a mind that has forgotten "all that is outer" and "at once dissolves", and this can sound like a way to be gone. Never use it to forget those in one's care, or while driving or at work. The practice of seat, gaze and listening that it belongs to is not safe to try from a book.
+**Do not use in groups:** never guidance. Never quote it to someone who feels unreal, is in psychosis, or thinks of ending their life: it praises a mind that has forgotten "all that is outer" and "at once dissolves". Quiet can be found alive, with help. Never use it to forget those in one's care, or while driving or at work. The practice of seat, gaze and listening that it belongs to is not safe to try from a book.
 
 ## 40
 
@@ -482,7 +482,7 @@ EN (ours): Having given up every care, free of all activity, one should dwell on
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 222, page image read twice independently on 2027-01-02 (leaf n259; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 243, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never quote it to someone who is depressed, has given up or thinks of ending their life: it praises a person who has "given up every care" and is "free of all activity", and a thought that dissolves. Never use it as a reason to drop treatment, work or people. The practice of seat, gaze and listening that it belongs to is not safe to try from a book.
+**Do not use in groups:** never guidance. Never quote it to someone who is depressed, has given up or thinks of ending their life: it praises a person who has "given up every care" and is "free of all activity", and a thought that dissolves. Cares can be shared with someone, and help is there. Never use it as a reason to drop treatment, work or people. The practice of seat, gaze and listening that it belongs to is not safe to try from a book.
 
 ## 42
 
@@ -554,7 +554,7 @@ EN (ours): There the mind goes to dissolution. That is the highest place of Vish
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 224, page image read twice independently on 2027-01-02 (leaf n261; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 244, page image read twice independently on 2027-01-02: differs in words, reading यावच्छब्दः for यावच्छन्दः.
 
-**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it says that the mind "goes to dissolution" and calls that "the highest place of Vishnu". This can make being gone sound like the goal. We do not promise such a place, and it is no reason to die.
+**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it says that the mind "goes to dissolution" and calls that "the highest place of Vishnu". We do not promise such a place, and it is no reason to die.
 
 ## 48
 
@@ -566,7 +566,7 @@ EN (ours): That supreme Brahman, without sound, is declared to be the highest se
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 224, page image read twice independently on 2027-01-02 (leaf n261; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 244, page image read twice independently on 2027-01-02: differs in words, reading समीयते for समीर्यते; यावन्मस्तावन्नादान्तेऽपि for यावन्मनस्तावन्नादान्ते तु.
 
-**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved, or who feels unreal: it sets the highest self "without sound", where the sound and the mind come to an end. This can make silence and being gone sound like the goal. It is no reason to die.
+**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved, or who feels unreal: it sets the highest self "without sound", where the sound and the mind come to an end. That is said of listening to a sound, and it is no reason to die.
 
 ## 49
 
@@ -578,7 +578,7 @@ EN (ours): And (this) is with sound; when the syllable has worn away, the highes
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 224, page image read twice independently on 2027-01-02 (leaf n261; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 244, page image read twice independently on 2027-01-02: differs in words, reading तु या for भवेत्.
 
-**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it calls what is left when the syllable "has worn away" the "highest place". Never offer it to someone with painful memories as a cure: it says that "latent impression" wears away by "always dwelling on the sound". It is no cure for them. The practice of seat, gaze and listening that it belongs to is not safe to try from a book.
+**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it calls what is left when the syllable "has worn away" the "highest place". We do not promise such a place, and it is no reason to die. Never offer it to someone with painful memories as a cure: it says that "latent impression" wears away by "always dwelling on the sound". It is no cure for them. The practice of seat, gaze and listening that it belongs to is not safe to try from a book.
 
 ## 50
 
@@ -590,7 +590,7 @@ EN (ours): In the stainless one the mind and the air dissolve; there is no doubt
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 224, page image read twice independently on 2027-01-02 (leaf n261; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 244, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never quote it as an instruction to still or hold the breath, least of all with a heart, lung or panic illness, in pregnancy, or after fits or fainting: it says that "the mind and the air dissolve", with "no doubt". That is not safe to try from a book: a person can faint and be hurt. Never quote it to someone who is dying or thinking of ending their life.
+**Do not use in groups:** never guidance. Never quote it as an instruction to still or hold the breath, least of all with a heart, lung or panic illness, in pregnancy, or after fits or fainting: it says that "the mind and the air dissolve", with "no doubt". That is not safe to try from a book. Never quote it to someone who is dying or thinking of ending their life.
 
 ## 51
 
@@ -602,7 +602,7 @@ EN (ours): all go to dissolution there, in the sound of the Om of Brahman. Freed
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed pp. 224 and 225, page image read twice independently on 2027-01-02 (leaves n261 and n262; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 244, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it says that all goes "to dissolution there", and praises one who is "free of every care"; in 52 that is one who stays "like one dead". This can sound like rest in death. It is no reason to die, and cares can be shared with someone.
+**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, is dying or is bereaved: it says that all goes "to dissolution there", and praises one who is "free of every care". It is no reason to die, and cares can be shared with someone.
 
 ## 52
 
@@ -664,4 +664,4 @@ EN (ours): One whose gaze is steady without anything to be seen, whose air is st
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 226, page image read twice independently on 2027-01-02 (leaf n263; see README.md), the two reads agreeing on every letter. The print sets its number before the closing words इत्युपनिषत्. Witness: the 1925 Nirnaya Sagar print, printed p. 244, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never quote it as an exercise: it praises a gaze that is steady "without anything to be seen" and an air, the breath, that is steady "without effort". To stare or to stop the breath is not safe to try from a book, least of all after fits, fainting or psychosis, in pregnancy, or with a heart or lung illness. Someone whose eyes stay fixed and who does not respond needs emergency help at once.
+**Do not use in groups:** never guidance. Never quote it as an exercise: it praises a gaze that is steady "without anything to be seen" and an air, the breath, that is steady "without effort". To keep the gaze or the breath still is not safe to try from a book, least of all after fits, fainting or psychosis, in pregnancy, or with a heart or lung illness. Someone whose eyes stay fixed and who does not respond needs emergency help at once.

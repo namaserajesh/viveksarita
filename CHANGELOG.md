@@ -5,6 +5,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Hidden Upanishads, cautions reworded (GitHub issue #235): 68 cautions of 11 Upanishads, and one of the
+  Rudrahridaya, speak to a person who thinks of dying, hurts themselves, is dying or is bereaved. They no longer say why
+  a passage could draw such a person, nor what a practice does to the body; they say what is not promised and that help
+  is there. A fresh reviewer read every new line.
 - Trishikhibrahmana Upanishad, unreleased, 174 passages (GitHub issue #235, part E2): the Sanskrit of the 1920 Adyar
   print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the witness, our English,
   the introduction, indexes and 161 caution lines. A fresh reviewer read all of it. None of the practices in it is

@@ -280,6 +280,9 @@ the passages that answer it carry a caution.
   approved after cross review, by the rule of 2026-12-29 (Rajesh Namase).
 - **2027-01-02, two new caution labels.** The labels asked for in the review are in use across the library (Rajesh Namase,
   2027-01-02): one for a person who thinks of dying or of hurting themselves, one for breath and body practices.
+- **2027-01-02, cautions reworded.** A caution that speaks to a person who thinks of dying or of hurting themselves,
+  is dying or is bereaved no longer says why the passage could draw them, nor what a practice does to the body. It
+  says what we do not promise, and that help is there. A fresh reviewer read the new lines.
 
 ## Not yet done
 

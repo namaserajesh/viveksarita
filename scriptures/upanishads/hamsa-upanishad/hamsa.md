@@ -58,7 +58,7 @@ EN (ours): (It) pervades all bodies and stays in them, as fire does in pieces of
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 561, page image read twice independently on 2027-01-02 (leaf n572; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 131, page image read twice independently on 2027-01-02: differs in words, reading मृत्युमत्येति for न मृत्युमेति.
 
-**Do not use in groups:** private counsel only, and only the words "(It) pervades all bodies and stays in them, as fire does in pieces of wood, as oil does in sesame seeds". The rest says that one who knows it "does not go to death": never quote that to someone who is dying or bereaved, or who thinks of ending their life. Every person dies, and no knowledge prevents it.
+**Do not use in groups:** private counsel only, and only the words "(It) pervades all bodies and stays in them, as fire does in pieces of wood, as oil does in sesame seeds". The rest says that one who knows it "does not go to death": never quote that to someone who is dying or bereaved, or who thinks of ending their life. That is not true, and it is no reason to die. Help is there now.
 
 ## 6
 
@@ -263,4 +263,4 @@ EN (ours): Therefore, when the mind has dissolved in the mind and is gone, when 
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 569, page image read twice independently on 2027-01-02 (leaf n580; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 132, page image read twice independently on 2027-01-02: differs in words, reading तस्मिन्मनो विलीयते मनसि for तस्मान्मनो विलीने मनसि गते; शान्तः for शान्ततमः; प्रकाशत इति for प्रकाशयतीति; इति वेदप्रवचनं वेदप्रवचनम् for वेदानुवचनं भवतीत्युपनिषत्.
 
-**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life or wishes to be gone: it speaks of the mind "dissolved" and "gone" as the goal. Never quote it to someone who did or suffered a wrong: it says that "merit and sin are burned", and no practice undoes what was done to another or settles what is owed.
+**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life or wishes to be gone: it speaks of the mind "dissolved" and "gone". That is said of the mind, not of a life, and it is no reason to die. Never quote it to someone who did or suffered a wrong: it says that "merit and sin are burned", and no practice undoes what was done to another or settles what is owed.

@@ -40,9 +40,9 @@ Guide with a `Guide: yes` line.
 > 
 > At the end the text says that whoever "gives up the body by being the pranava", the sound Om, "has done what was to
 > be done" (1). The commentary explains this as letting go of the thought of being a body, not as an act done to the
-> body; the bare words can still be heard as praise of dying on purpose (1). We do not repeat them as advice, and
-> nothing here is praise of ending a life. We do not promise freedom, or any good after death. Anyone who thinks of
-> ending their life should talk at once to someone they trust or to a crisis line in their country.
+> body (1). We do not repeat the words as advice, and nothing here is praise of ending a life. We do not promise
+> freedom, or any good after death. Anyone who thinks of ending their life should talk at once to someone they trust
+> or to a crisis line in their country.
 
 ## Numbering
 
@@ -244,6 +244,9 @@ thought; that is told in the introduction, but it does not make the bare words s
   every English line with the Sanskrit, and the introduction, the indexes, the cautions and this file with the
   passages. It found 5 points that had to change and 19 that could be better, and no wrong letter; all are answered.
   With that the introduction is approved after cross review, by the rule of 2026-12-29 (Rajesh Namase).
+- **2027-01-02, cautions reworded.** A caution that speaks to a person who thinks of dying or of hurting themselves,
+  is dying or is bereaved no longer says why the passage could draw them, nor what a practice does to the body. It
+  says that help is there. A fresh reviewer read the new lines. The introduction was reworded in the same way.
 
 ## Not yet done
 

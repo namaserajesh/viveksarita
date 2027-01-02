@@ -12,7 +12,7 @@ EN (ours): I will declare the knife (Kshurika), the concentration (dharana) for 
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 36, page image read twice independently on 2027-01-02 (leaf n75; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 212, page image read twice independently on 2027-01-02: differs in words: it adds ॐ before क्षुरिकां.
 
-**Do not use in groups:** never guidance. Never quote it to someone who harms themselves or thinks of ending their life: it names the teaching "the knife" and says that whoever reaches it is not born again, and it can be heard as praise of a blade and of being gone. The knife is a picture for concentration. We do not promise freedom from birth, and the breath practice that follows is not safe to try from a book.
+**Do not use in groups:** never guidance. Never quote it to someone who harms themselves or thinks of ending their life: it names the teaching "the knife" and says that whoever reaches it is not born again. The knife is a picture for concentration, and no body is to be hurt. Help is there now. We do not promise freedom from birth, and the breath practice that follows is not safe to try from a book.
 
 ## 2
 
@@ -48,7 +48,7 @@ EN (ours): one should fill the whole self, having closed every gate, with the ch
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 37, page image read twice independently on 2027-01-02 (leaf n76; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 213, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never quote it as an exercise: it tells a person to fill the body with breath with "every gate" closed, and that is not safe to try from a book. Holding the breath can harm, above all with an illness of the heart, lungs, eyes or mind, with high blood pressure, in pregnancy, or after fits or fainting. Never quote it to someone who may harm themselves.
+**Do not use in groups:** never guidance. Never quote it as an exercise: it tells a person to fill the body with breath with "every gate" closed, and that is not safe to try from a book, least of all with an illness of the heart, lungs, eyes or mind, with high blood pressure, in pregnancy, or after fits or fainting. Never quote it to someone who may harm themselves.
 
 ## 5
 
@@ -60,7 +60,7 @@ EN (ours): One should hold in it the breaths that move within the nostrils. When
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 37, page image read twice independently on 2027-01-02 (leaf n76; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 213, page image read twice independently on 2027-01-02: differs in words, reading तत्र गतः प्राणः for तत्रायतप्राणः; शनैरथ समुत्सृजेत् for शनैरुच्छ्वासमुच्छ्वसेत्.
 
-**Do not use in groups:** never guidance. Never quote it as an exercise: it tells a person to hold the breath and let it out slowly, and that is not safe to try from a book. It can harm someone ill in the heart, lungs or mind, someone pregnant, or someone who has had fits or fainting. Never quote it to someone who is short of breath, or who may harm themselves.
+**Do not use in groups:** never guidance. Never quote it as an exercise: it tells a person to hold the breath and let it out slowly, and that is not safe to try from a book, least of all for someone ill in the heart, lungs or mind, someone pregnant, or someone who has had fits or fainting. Never quote it to someone who is short of breath, or who may harm themselves.
 
 ## 6
 
@@ -96,7 +96,7 @@ EN (ours): There is the channel Sushumna, surrounded by ten channels. There is a
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 38, page image read twice independently on 2027-01-02 (leaf n77; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 213, page image read twice independently on 2027-01-02: differs in words, reading नाडीभिर्बहुभिर्वृता for नाडिभिर्दशभिर्वृता; अणु रक्ताश्च पीताश्च कृष्णास्ताम्रा विलोहिताः for तत्र रक्ता च पीता च कृष्णा ताम्रा विलोहिता.
 
-**Do not use in groups:** never guidance. Never quote it to someone ill as a fact about the body: the colored channels are an old picture, not anatomy, and no illness is to be judged by them. Never quote it to someone who harms themselves: these are the channels that the text later speaks of cutting. The practice is not safe to try from a book.
+**Do not use in groups:** never guidance. Never quote it to someone ill as a fact about the body: the colored channels are an old picture, not anatomy, and no illness is to be judged by them. Never quote it to someone who harms themselves; every part of a body is to be cared for. The practice is not safe to try from a book.
 
 ## 9
 
@@ -144,7 +144,7 @@ EN (ours): One should think of the form of the vital point that is above the foo
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 40, page image read twice independently on 2027-01-02 (leaf n79; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 213, page image read twice independently on 2027-01-02: differs in words, reading यन्मध्ये for यन्मर्म; कृन्तयेत् for चिन्तयेत्; मनोद्वारेण for मनोधारेण.
 
-**Do not use in groups:** never guidance. Never quote it to someone who harms themselves or thinks of it: it holds "the sharp edge of the mind" to a vital point of the body. The edge is a picture for attention, but in a bad hour it can be heard as a plan. To set the mind on a place in the body in this way is not safe to try from a book.
+**Do not use in groups:** never guidance. Never quote it to someone who harms themselves or thinks of it: it holds "the sharp edge of the mind" to a vital point of the body. The edge is a picture for attention, and no body is to be hurt. Pain can be eased, and help is there. To set the mind on a place in the body in this way is not safe to try from a book.
 
 ## 13
 
@@ -168,7 +168,7 @@ EN (ours): Having set (it) between the thighs, and having practiced four times t
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 40, page image read twice independently on 2027-01-02 (leaf n79; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 213, page image read twice independently on 2027-01-02: differs in words, reading चतुरभ्यासयोगेन for चतुरभ्यस्य योगेन.
 
-**Do not use in groups:** never guidance. Never quote it to someone who harms themselves or thinks of ending their life: it says that one should cut "without misgiving" and speaks of freeing the breath, and it can be heard as a call to die. The fear that holds a person back from harm is to be listened to. The practice is not safe to try from a book.
+**Do not use in groups:** never guidance. Never quote it to someone who harms themselves or thinks of ending their life: it says that one should cut "without misgiving". It speaks of yoga, and no part of any body is to be cut. The fear that holds a person back from harm is to be listened to. The practice is not safe to try from a book.
 
 ## 15
 
@@ -204,7 +204,7 @@ EN (ours): Between the two is the highest place. Whoever knows it knows the Veda
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 40, page image read twice independently on 2027-01-02 (leaf n79; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 213, page image read twice independently on 2027-01-02: differs in words, reading वरं for परं.
 
-**Do not use in groups:** never guidance. Never quote it to set one person above another, or to someone who believes they have a special knowledge: it says that whoever knows a place in the body "knows the Vedas", and that is not true. Never quote it to someone who harms themselves: its last words run on into the cutting of channels in the next passage. The practice is not safe to try from a book.
+**Do not use in groups:** never guidance. Never quote it to set one person above another, or to someone who believes they have a special knowledge: it says that whoever knows a place in the body "knows the Vedas", and that is not true. Never quote it to someone who harms themselves: its last words run on into the next passage, and no body is to be hurt. The practice is not safe to try from a book.
 
 ## 18
 
@@ -216,7 +216,7 @@ EN (ours): is cut by the yoga of meditation. The Sushumna alone is not cut. With
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 41, page image read twice independently on 2027-01-02 (leaf n80; see README.md), the two reads agreeing on every letter. The print has सुषुम्रैका, a slip of type; सुषुम्नैका is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 213, page image read twice independently on 2027-01-02: differs in words, reading योगनिर्मलधारेण for योगनिर्मलसारेण.
 
-**Do not use in groups:** never guidance. Never quote it to someone who harms themselves or thinks of it: it speaks of a razor bright as fire and of what is cut in the channels of the body. The razor is a picture for meditation, and no one is to take a blade to any body. The practice is not safe to try from a book.
+**Do not use in groups:** never guidance. Never quote it to someone who harms themselves or thinks of it: it speaks of a razor bright as fire and of what is cut in the channels of the body. The razor is a picture for meditation, and no body is to be hurt. Pain can be eased, and help is there. The practice is not safe to try from a book.
 
 ## 19
 
@@ -228,7 +228,7 @@ EN (ours): the wise one should cut the hundred channels, by (its) power, here in
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 41, page image read twice independently on 2027-01-02 (leaf n80; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 213, page image read twice independently on 2027-01-02: differs in words, reading प्रभावादिह for प्रभवादिह; जातीपुष्पसमायोगैर्यथा वास्यति for जातीपुष्पसमं योगी यदा पश्यति.
 
-**Do not use in groups:** never guidance. Never quote it to someone who harms themselves or thinks of ending their life: it says that the wise one "should cut the hundred channels" here in this birth, and it can be heard as a call to wound the body. It speaks of meditation. No one is wise for hurting a body, and the practice is not safe to try from a book.
+**Do not use in groups:** never guidance. Never quote it to someone who harms themselves or thinks of ending their life: it says that the wise one "should cut the hundred channels" here in this birth. It speaks of meditation. No one is wise for hurting a body, and the practice is not safe to try from a book.
 
 ## 20
 
@@ -240,7 +240,7 @@ EN (ours): one should in this way think of that (movement) of the channels as (g
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 41, page image read twice independently on 2027-01-02 (leaf n80; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 213, page image read twice independently on 2027-01-02: differs in words, reading नाडीति for नाडीनां.
 
-**Do not use in groups:** never guidance. Never quote it to someone who wishes to be gone, is dying or is bereaved: it promises to be "free of being born again", and we do not promise this. It carries on the cutting of channels from the passages before it, a practice that is not safe to try from a book.
+**Do not use in groups:** never guidance. Never quote it to someone who wishes to be gone, is dying or is bereaved: it promises to be "free of being born again", and we do not promise this. That is no reason to die, and help is there now. It carries on the practice of the passages before it, which is not safe to try from a book.
 
 ## 21
 
@@ -264,7 +264,7 @@ EN (ours): As a swan that has cut its snares would fly up into the sky without f
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 44, page image read twice independently on 2027-01-02 (leaf n83; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 213, page image read twice independently on 2027-01-02: differs in words, reading पाशं for पाशान्; खमुत्क्रमेत् for खमुत्पतेत्.
 
-**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, and never as comfort after such a death: it speaks of snares cut and of flying up into the sky "without fear", and it can be heard as praise of dying. We do not promise that anyone crosses over birth and death.
+**Do not use in groups:** never guidance. Never quote it to someone who thinks of ending their life, and never as comfort after such a death: it speaks of a swan that has cut its snares and flies up "without fear". That is a picture of being free, not of dying, and help is there now. We do not promise that anyone crosses over birth and death.
 
 ## 23
 
@@ -276,7 +276,7 @@ EN (ours): As a lamp, at the time of going out, having burned (its fuel), would 
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 44, page image read twice independently on 2027-01-02 (leaf n83; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 213, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. Never quote it to someone who wishes to be gone, is dying or is bereaved: it praises going out like a lamp. Never quote it to someone who did or suffered a wrong: it says that the yogi has "burned all actions", and no practice undoes what was done to another or settles what is owed.
+**Do not use in groups:** never guidance. Never quote it to someone who wishes to be gone, is dying or is bereaved: it likens the yogi to a lamp that goes out. That is no reason to die, and peace can be found alive, with help. Never quote it to someone who did or suffered a wrong: it says that the yogi has "burned all actions", and no practice undoes what was done to another or settles what is owed.
 
 ## 24
 
@@ -289,4 +289,4 @@ EN (ours): With (the knife) made very sharp by breath control, whose edge is the
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 44, page image read twice independently on 2027-01-02 (leaf n83; see README.md), the two reads agreeing on every letter. The print sets its number before the closing words इत्युपनिषत्. The print sets मात्राधारेणयोगवित् without a space. Witness: the 1925 Nirnaya Sagar print, printed p. 213, page image read twice independently on 2027-01-02: differs in words, reading तं तु for तन्तुं; it adds अमृतत्वं समाप्नोति यदा कामात्स मुच्यते । सर्वेषणाविनिर्मुक्तश्छित्त्वा तं तु न बध्यत before इत्युपनिषत्.
 
-**Do not use in groups:** never guidance. Never quote it to someone who harms themselves or thinks of ending their life: it speaks of a knife made "very sharp" and of cutting the thread, which can be heard as the thread of life. The knife is a picture for knowledge and concentration. Never quote it as an exercise: the breath control that sharpens it is not safe to try from a book.
+**Do not use in groups:** never guidance. Never quote it to someone who harms themselves or thinks of ending their life: it speaks of a knife made "very sharp" and of cutting the thread. The knife is a picture for knowledge and concentration, and the thread, in the commentary, is ignorance. No body is to be hurt, and help is there now. Never quote it as an exercise: the breath control that sharpens it is not safe to try from a book.

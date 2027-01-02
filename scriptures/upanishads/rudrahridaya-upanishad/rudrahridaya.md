@@ -258,7 +258,7 @@ EN (ours): Wherever one may be, one should utter this mantra, all together. And 
 Status: print-checked  
 Check: base: the 1925 Adyar print, printed p. 151, page image read twice independently on 2026-12-24 (leaf n166; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 479, page image read twice independently on 2026-12-24: agrees in words.
 
-**Do not use in groups:** says that a "killer of a Brahmin", uttering the mantra "in the middle of water, is freed from all sins": to the family of someone killed it wounds, and to someone who did harm it can sound like leave. It is never a practice to try: deep water is a danger, above all to someone thinking of ending their life. Readable, never guidance.
+**Do not use in groups:** says that a "killer of a Brahmin", uttering the mantra "in the middle of water, is freed from all sins": to the family of someone killed it wounds, and to someone who did harm it can sound like leave. It is never a practice to try, and never to be quoted to someone thinking of ending their life; help is there now. Readable, never guidance.
 
 ## 26
 

@@ -40,9 +40,9 @@ Guide with a `Guide: yes` line.
 > are given to "the white meditation", which is not safe to try from a book (5).
 > 
 > At the end "they give up the body by renunciation" (5). The commentary printed with the text speaks here of letting
-> go of a mistaken notion about the body; it does not say that death is not meant, and the bare words can be heard as
-> praise of dying on purpose (5). We do not repeat them as advice. Anyone who thinks of ending their life should talk
-> at once to someone they trust or to a crisis line in their country.
+> go of a mistaken notion about the body; it does not say whether death is meant too (5). Either way we do not repeat
+> the words as advice: they are no reason to die, and we praise no ending of a life. Anyone who thinks of ending their
+> life should talk at once to someone they trust or to a crisis line in their country.
 
 ## Numbering
 
@@ -157,8 +157,7 @@ Notes on single lines:
   is of the nature of white light. यथोक्तकाले is "at the time told", by other texts on begging. देवगृह is "a temple",
   literally a god's house; तृणकूट is a heap or a shelter of grass. देहत्यागं कुर्वन्ति is "they give up the body".
   The commentary explains this, or explains it also (its वा, "or", can be read both ways), as giving up the mistaken
-  notion that the body, and all that ignorance has made, is or is not; it says nothing, for or against, of bringing
-  about death.
+  notion that the body, and all that ignorance has made, is or is not; it does not say whether death is meant too.
 
 Places marked as uncertain:
 
@@ -197,7 +196,7 @@ Places marked as uncertain:
 ## Index A: for groups (each passage witness-checked or better; meanings are ours)
 
 No line is given. 1 only counts the four kinds and supports no point in a thread, and every other passage praises a
-way of living that can do harm, up to giving up the body.
+way of living that can do harm.
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 
@@ -225,11 +224,11 @@ lead on 1, that it ranks renouncers, is kept as rule 3: the passage gives four n
 higher. Added on reading every passage: in 4, that the text names no cure by cow urine and cow dung; in 5, the danger
 of the white meditation tried from a book, and of a wish to own nothing in a person who is giving away what they own.
 Added after a fresh review: in 2 to 5, a person who leaves to be safe from abuse; in 2 to 4, children and those who
-want to starve to death; in 5, a teacher or group that uses it on a follower, and those who lost a person to suicide.
-Two lines of 5 were weighed and left out of both indexes: "begging alms among all classes, they see the self alone
-everywhere", which is wider than 3 but still counts people by class, and "seeing a clod, a stone and gold as the
-same". Both are kind or plain words, but they stand in the passage that ends in giving up the body, and no index
-should send a reader there. Bhagavad Gita 6.8 has the second without that ending.
+think of dying; in 5, a teacher or group that uses it on a follower, and those who lost a person to suicide. Two lines
+of 5 were weighed and left out of both indexes: "begging alms among all classes, they see the self alone everywhere",
+which is wider than 3 but still counts people by class, and "seeing a clod, a stone and gold as the same". Both are
+kind or plain words, but they stand in the passage that ends in giving up the body, and no index should send a reader
+there. Bhagavad Gita 6.8 has the second without that ending.
 
 **MAP candidates.** No row is added to `MAP.md` yet. None is proposed: no line is in either index.
 
@@ -250,9 +249,13 @@ should send a reader there. Bhagavad Gita 6.8 has the second without that ending
   every English line with the Sanskrit, and the introduction, the indexes, the cautions and this file with the
   passages. It found 10 points that had to change and 20 that could be better, and no wrong letter; all are answered.
   With that the introduction is approved after cross review, by the rule of 2026-12-29 (Rajesh Namase).
-- **2027-01-02, one caution label.** The cautions of 2, 3 and 4 name a person who wants to starve to death or thinks
-  of fasting to death, so they now show the label "Not for a time when you think of dying or of hurting yourself" in
-  place of "A hard verse", like 5 (the rule of 2027-01-02, Rajesh Namase). No caution was reworded.
+- **2027-01-02, one caution label.** The cautions of 2, 3 and 4 name a person who thinks of dying, so they now show
+  the label "Not for a time when you think of dying or of hurting yourself" in place of "A hard verse", like 5 (the
+  rule of 2027-01-02, Rajesh Namase). No caution was reworded.
+- **2027-01-02, cautions reworded.** A caution that speaks to a person who thinks of dying or of hurting themselves,
+  is dying or is bereaved no longer says why the passage could draw them, nor names an act that the text does not
+  name. It says that help is there. A fresh reviewer read the new lines. The introduction was reworded in the same
+  way.
 
 ## Not yet done
 

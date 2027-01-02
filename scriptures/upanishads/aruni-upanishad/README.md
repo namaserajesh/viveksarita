@@ -307,6 +307,9 @@ reading and bears on no dilemma, and the one line of Index B is private counsel.
   every English line with the Sanskrit, and the introduction, the indexes, the cautions and this file with the
   passages. It found 10 points that had to change and 16 that could be better, and no wrong letter; all are answered.
   With that the introduction is approved after cross review, by the rule of 2026-12-29 (Rajesh Namase).
+- **2027-01-02, cautions reworded.** A caution that speaks to a person who thinks of dying or of hurting themselves,
+  is dying or is bereaved no longer says why the passage could draw them, nor what a practice does to the body. It
+  says that help is there. A fresh reviewer read the new lines.
 
 ## Not yet done
 

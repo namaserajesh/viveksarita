@@ -33,7 +33,7 @@ Guide with a `Guide: yes` line.
 > sun and night to the day, in the terms of that time. The text says that whoever says "Revered Rudra, Rudra, Rudra"
 > is freed from all sins (16), and even that a killer of a Brahmin, a member of the priestly class, is freed from all
 > sins by uttering the mantra (sacred words) made of the greetings to Rudra and Uma in the middle of water (24, 25).
-> That is not true: no word undoes a killing, and nobody should go into deep water for it.
+> That is not true: no word undoes a killing, and this is never a practice to try.
 >
 > From 26 the text turns to knowledge. The highest Brahman, the highest reality, is the ground of all and out of the
 > range of speech and mind (26). Two kinds of knowledge are named, a lower one, the Vedas (the oldest sacred
@@ -302,7 +302,7 @@ not listed as a reason here. The table is made from the caution lines in the ver
 | 8 | Sorts all there is into two, "everything male is Ishana" and everything female Uma: to an intersex or transgender person it can sound as if there were no place for them, and it is never a rule for what men and women should be. Never guidance |
 | 16 | Says that one who calls "Revered Rudra, Rudra, Rudra" is "freed from all sins": to someone who did or suffered a wrong it can sound as if a name wiped the deed out. That is not promised by us, and a wrong still has to be made good. Never guidance |
 | 19 | Greets Rudra as the sun and says that "Uma is the shadow": taken as a word about husbands and wives it makes the woman the shadow of the man. It is praise of a divine pair in the terms of its time. Never guidance |
-| 25 | Says that a "killer of a Brahmin", uttering the mantra "in the middle of water, is freed from all sins": to the family of someone killed it wounds, and to someone who did harm it can sound like leave. It is never a practice to try: deep water is a danger, above all to someone thinking of ending their life. Never guidance |
+| 25 | Says that a "killer of a Brahmin", uttering the mantra "in the middle of water, is freed from all sins": to the family of someone killed it wounds, and to someone who did harm it can sound like leave. It is never a practice to try, and never to be quoted to someone thinking of ending their life; help is there now. Never guidance |
 | 34 | Says that all things appear "as if true", "like the snake in a rope": to someone for whom the world feels unreal, or who sees or hears what others do not, it can make that worse, and to someone in real danger it can sound as if the danger were imagined. Never guidance |
 | 35 | Says that the round of birth and death is destroyed "only through knowledge, never through action": to someone whose life is work and care for others it can sound as if what they do were worth nothing. It speaks of liberation alone, and it is no reason to put a teacher beyond question. Never guidance |
 | 41 | Says that the living being "eats the fruit of karma": to someone bereaved, ill or suffering it can sound as if they were to blame for it. Never guidance |
@@ -362,6 +362,10 @@ Annapurna 4.32, the same verse. 4, 12 and 14 place Vishnu below Shiva without a 
   now carry a caution. No Sanskrit, English line or status was changed. The introduction is approved after this cross
   review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 - **2027-01-02, base print.** Rajesh Namase, 2027-01-02, confirmed the base print.
+- **2027-01-02, one caution and the introduction reworded.** The caution on 25, its line in the list above and the
+  introduction no longer say what the practice could do to a person. The caution says that it is never to be quoted to
+  someone who thinks of ending their life, and that help is there; the introduction says that it is never a practice
+  to try. A fresh reviewer read the new lines.
 
 ## Not yet done
 
