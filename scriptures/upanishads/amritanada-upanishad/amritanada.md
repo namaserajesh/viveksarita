@@ -154,7 +154,7 @@ EN (ours): One should not breathe in and should not breathe out, and should not 
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 16, page image read twice independently on 2027-01-02 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 152 and 153, page image read twice independently on 2027-01-02: differs in words, reading निश्वसेन्नैव for निश्वासेत् नैव.
 
-**Do not use in groups:** never guidance. Never to anyone as an instruction, least of all to a child or a teenager, to someone who is ill, pregnant or short of breath, or who has had fits, fainting or panic, and never to someone who is dying or thinking of ending their life: it says to breathe neither in nor out and not to move at all. Holding the breath can make a person faint, and that can kill, above all in or near water. It is not safe to try from a book.
+**Do not use in groups:** never guidance. Never to anyone as an instruction, least of all to a child or a teenager, to someone who is ill, pregnant or short of breath, or who has had fits, fainting or panic, and never to someone who is dying or thinking of ending their life: it says to breathe neither in nor out and not to move at all. Holding the breath can make a person faint and be badly hurt. It is not safe to try from a book.
 
 ## 14
 

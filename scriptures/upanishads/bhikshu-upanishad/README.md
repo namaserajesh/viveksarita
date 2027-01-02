@@ -251,8 +251,8 @@ should send a reader there. Bhagavad Gita 6.8 has the second without that ending
   passages. It found 10 points that had to change and 20 that could be better, and no wrong letter; all are answered.
   With that the introduction is approved after cross review, by the rule of 2026-12-29 (Rajesh Namase).
 - **2027-01-02, one caution label.** The cautions of 2, 3 and 4 name a person who wants to starve to death or thinks
-  of fasting to death, so they now show the label "Not for a time when you think of dying or of hurting yourself" too,
-  like 5 (the rule of 2027-01-02, Rajesh Namase). No caution was reworded.
+  of fasting to death, so they now show the label "Not for a time when you think of dying or of hurting yourself" in
+  place of "A hard verse", like 5 (the rule of 2027-01-02, Rajesh Namase). No caution was reworded.
 
 ## Not yet done
 
