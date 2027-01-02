@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Parabrahma Upanishad, unreleased, 20 passages, stages 1 and 2 only (GitHub issue #235, part E, Samnyasa part 1,
+  the trial first Sanskrit pull request of the missing Upanishads line): the Sanskrit of the 1929 Adyar print read
+  twice in separate passes, the second enlarged, the two reads differing in one letter, and the 1925 Nirnaya Sagar
+  print read once as the witness. No English, indexes or caution lines yet, and no second Upanishad Sanskrit pull
+  request in this line until the trial is accepted.
 - Paramahamsa and Bhikshu Upanishads, unreleased, 4 and 5 passages (GitHub issue #235, part E3): the Sanskrit of the
   1929 Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the witness,
   our English, the introductions, indexes and 8 caution lines. A fresh reviewer read all of it. Leaving a family,
