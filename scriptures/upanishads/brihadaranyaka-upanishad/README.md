@@ -19,7 +19,8 @@ confirmed (Rajesh Namase, 2027-01-02). Stage 3 (meanings) done
 2026-12-24: every passage has our one-line English (see Meanings below). Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below.
 Stage 5 (a fresh-context review) done 2026-12-27. The introduction below is approved after cross review (see the
 Corrections log). The text is registered
-in `docs/texts.json` with `released: false`.
+in `docs/texts.json` and released to the
+public site on 2027-01-02.
 
 **Name.** The 1925 Nirnaya Sagar print heads the text बृहदारण्यकोपनिषत्, counts it number १० in its book and closes it
 इति बृहदारण्यकोपनिषत्समाप्ता, so that is the registry's Devanagari title. The base print, an edition of the
@@ -1761,10 +1762,12 @@ for the teaching that will not name what it points to; 4.3.6, the self itself is
   the caution lead for 6.3.1 to 6.3.3 now takes in 6.3.4. No Sanskrit letter and no status changed.
 - **2027-01-02, base print and meter check.** Rajesh Namase, 2027-01-02, confirmed the base print, and that the meter
   check skips this folder: the text is prose with a few quoted verses.
+- **2027-01-02, release.** Released to the public site with the Chandogya (Rajesh Namase, 2027-01-02), in the `reading`
+  layer, with no guide lines.
 
 ## Not yet done
 
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **The two missing pages** (printed pp. 356 and 357 of volume 9): read 3.1.2 and 3.1.3 again when a whole copy is
   found.
-- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).
+- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).

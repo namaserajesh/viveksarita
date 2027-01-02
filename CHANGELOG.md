@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Chandogya and Brihadaranyaka Upanishads released, 1,064 passages, after a third, blind reading of every letter from
+  the page images. They are in the reading section, with no guide lines (Rajesh Namase, 2027-01-02).
+- Two caution labels that speak to the reader (Rajesh Namase, 2027-01-02): "Not for a time when you think of dying or of
+  hurting yourself" and "A breath or body practice: not safe to try from a book". They replace the bare "A hard verse"
+  on the cautions that already named such a reader or such a practice, in released and unreleased texts.
 - Paramahamsa and Bhikshu Upanishads, unreleased, 4 and 5 passages (GitHub issue #235, part E3): the Sanskrit of the
   1929 Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the witness,
   our English, the introductions, indexes and 8 caution lines. A fresh reviewer read all of it. Leaving a family,
@@ -222,6 +227,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   all 215 verses stay witness-checked.
 
 ### Changed
+- Chanakya 7.19, 13.9 and 13.10 carry a caution and are no longer offered as guidance: each calls a life useless or as
+  good as dead (Rajesh Namase, 2027-01-02). The advice and the longer answer to "What is life finally for?" are rewritten
+  on the lines that stay.
 - Unreleased Chandogya Upanishad: all 629 passages were copied a third time from the page images by fresh readers and
   compared with the stored text by script. No letter, English line or status changed.
 - Unreleased Brihadaranyaka Upanishad: all 435 passages were copied a third time from the page images by fresh readers and

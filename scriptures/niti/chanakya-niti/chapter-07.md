@@ -192,6 +192,8 @@ EN (ours): Life without learning is as useless as a dog's tail, which can neithe
 Status: witness-checked  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: read 2026-12-29 (leaf n44, one reading): agrees apart from spelling.
 
+**Do not use in groups:** Never quote to or about someone who had no schooling, cannot read or learns slowly: it calls a life without learning as useless as a dog's tail. Readable, never guidance.
+
 ## 7.20
 वाचां शौचं च मनसः शौचमिन्द्रियनिग्रहः ।  
 सर्वभूतदयाशौचमेतच्छौचं परार्थिनाम् ॥7.20॥  
