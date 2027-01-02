@@ -71,6 +71,10 @@ announced at the end of 1.1 begins in 1.2.
   separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
   reads match on every letter and mark of all 41 passages but one, looked at again on the enlarged page image: in 4.1
   one reader keyed विषद्दष्टं and the other विपद्दष्टं, and विपद्दष्टं is stored, which both scans of the page show.
+- **A third reading, letters only** (2027-01-02). A fresh reader copied all 41 passages again from the enlarged page
+  images, told to write the misprints too, and a script compared every letter with the stored text. Every passage was
+  read. The reading agrees with the stored text on every letter, but for the words the print sets in square brackets,
+  which are not stored.
 - **No mark is supplied and no letter corrected from the witness.** The stored text is the base print's throughout.
 - **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
   Check line names every reading that differs in words.
@@ -429,6 +433,8 @@ praised as all the gods; 4.4.4, homage to the self at peace.
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 41 passages were copied again from the page images by a fresh reader
+  and compared by script (see Edition and conventions). No letter, English line or status changed.
 - **2026-12-24, ingest.** Two readers transcribed the 41 passages from the page images of the 1921 Adyar print, each
   without seeing the other's work. The script comparison found one difference, a single letter in 4.1, which was
   looked at again on the enlarged page image (see Edition and conventions).

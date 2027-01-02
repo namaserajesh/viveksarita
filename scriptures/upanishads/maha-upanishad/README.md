@@ -79,9 +79,17 @@ to 5.150, 5.155 into 5.156, 5.157 through to 5.160, 5.183 into 5.184, 6.6 into 6
   reads match on every letter of all 549 passages but three, looked at again on the enlarged page image: in 4.25 one
   reader keyed चिद्घने and the other चिद्धने, and चिद्धने is stored, the ligature being the one of विद्धि in the line
   above; the sense is that of घन, which the witness prints; in 5.147 one reader keyed तद्घनतां and the other तद्धनतां,
-  and तद्धनतां is stored, the same ligature again; the witness has घ; in 5.148 one reader keyed दृढाभ्यामवशात् and the
+  and तद्घनतां is stored (see the next point); the witness has it too; in 5.148 one reader keyed दृढाभ्यामवशात् and the
   other दृढाभ्यासवशात्, and दृढाभ्यासवशात् is stored, where the letter स is worn to the shape of म, as in वासना of
   5.145 on the same page, and the witness has स.
+- **A third reading, letters only** (2027-01-02). Four fresh readers, each with one part, copied all 549 passages
+  again from the enlarged page images, told to write the misprints too, and a script compared every letter with the
+  stored text. Every passage was read. Where the reading differed from the stored text, and at two worn letters,
+  another fresh reader looked at the page again without being told which reading is stored. One letter changed: 5.147
+  has तद्घनतां, not तद्धनतां; the sign has the closed second loop of the द्घ in 4.70 and 4.117. चिद्धने in 4.25 was
+  read so again and stays. Worn type that was looked at and keeps its letter: भु in उपभुक्तो, 5.71, which looks like
+  मु; ने in गगने, 5.54, and त् in तत्, 6.35. The small dot after प्राप in 2.20 is a speck. In many places a स without
+  its tail looks like म, and a ष without its cross stroke like प.
 - **No mark is supplied and no letter corrected from the witness.** The stored text is the base print's throughout.
 - **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
   Check line names every reading that differs in words.
@@ -130,7 +138,7 @@ No e-text was used for the text, and none was opened by the readers.
 | Status | Count |
 |---|---|
 | print-checked | 412 (both reads match letter for letter, and the witness does not differ in words) |
-| witness-checked | 137 (the two reads match, and the witness differs in words, with the base kept; the reading is on the Check line; 5.148 is counted here because the two reads of the base differed there in a letter, settled on the page) |
+| witness-checked | 137 (the two reads match, and the witness differs in words, with the base kept; the reading is on the Check line; 5.147 and 5.148 are counted here because the two reads of the base differed there in a letter, settled on the page) |
 | single-source | 0 |
 | doubtful | 0 |
 
@@ -148,7 +156,7 @@ turn.
 4.64, 4.66, 4.68, 4.69, 4.78, 4.83, 4.85, 4.92, 4.94, 4.95, 4.98, 4.102, 4.104, 4.108, 4.111, 4.115, 4.121, 4.129,
 4.130, 5.1, 5.3, 5.4, 5.7, 5.8, 5.11, 5.12, 5.14, 5.15, 5.17, 5.18, 5.32, 5.36, 5.46, 5.50, 5.51, 5.64, 5.65, 5.67,
 5.69, 5.70, 5.74, 5.78, 5.81, 5.82, 5.89, 5.93, 5.96, 5.101, 5.103, 5.107, 5.108, 5.118, 5.119, 5.120, 5.121, 5.129,
-5.135, 5.142, 5.144, 5.147, 5.164, 5.168, 5.173, 5.174, 5.175, 5.179, 5.186, 6.8, 6.18, 6.27, 6.30, 6.34, 6.35, 6.41,
+5.135, 5.142, 5.144, 5.164, 5.168, 5.173, 5.174, 5.175, 5.179, 5.186, 6.8, 6.18, 6.27, 6.30, 6.34, 6.35, 6.41,
 6.46, 6.48, 6.63, 6.70, 6.71, 6.72, 6.73, 6.74, 6.75, 6.76, 6.78, 6.82, 6.83. Each reading is on that passage's Check
 line.
 
@@ -1046,9 +1054,8 @@ Notes on single lines:
   very (truth)", as in the commentary (printed p. 319), which has the highest truth, that of the Lord; it could also
   be "then". यदादत्ते is read as यदा आदत्ते, "when it takes on"; यत् आदत्ते, "which takes on", is also possible.
 - **5.146:** कलना is "supposition". The second sentence runs on into 5.147.
-- **5.147:** The print has तद्धनतां, stored as printed; the sense followed is तद्घनतां, "its becoming dense", which is
-  the reading of the 1925 print and the sense the commentary gives. भावनाम् is the object of भावयति in 5.146, a verb
-  and noun of one root: "dwells with a dwelling". रस is "essence" here and "taste" in 5.150.
+- **5.147:** तद्घनतां is "its becoming dense", the sense the commentary gives. भावनाम् is the object of भावयति in
+  5.146, a verb and noun of one root: "dwells with a dwelling". रस is "essence" here and "taste" in 5.150.
 - **5.148:** दृढाभ्यासवशात् is "by force of firm practice". अनिल and वात are both "air", the second element, as वायु
   is in the library's other lists of the elements.
 - **5.149:** The first sentence ends the one begun in 5.148. The second describes the mind of 5.150 (the words are
@@ -1379,8 +1386,6 @@ Places marked as uncertain:
 - 5.126: which accusative is the predicate, the body or the senses, is open.
 - 5.136: ब्रह्मणा can be "by Brahman" or "by Brahma"; Brahman is chosen because Brahma is one of the beings in 5.139.
 - 5.145: परम् is taken as "highest", going with तदेव, with the commentary; it could be "then".
-- 5.147: तद्धनतां is translated as तद्घनतां, "its density", the reading of the 1925 print and the sense of the
-  commentary.
 - 5.166: मातृभावम् is translated as printed, "being the one who knows". The variant readings मात्र, मात्रा point to मा
   अत्र भावं निवेशय, "do not set your feeling here", which suits the first half better.
 - 5.174: स्वदन्ते is taken as the verb, though plural beside श्रीः; the commentary reads it as describing the heart.
@@ -1681,6 +1686,10 @@ allow, for practice fitted to a life; 6.72, the earth itself is family, for nobl
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 549 passages were copied again from the page images by four fresh
+  readers and compared by script (see Edition and conventions). One letter changed: 5.147, तद्घनतां for तद्धनतां
+  (printed p. 318), which is the sense the English already followed and the reading of the 1925 print; the two prints
+  now agree in words there. No English line and no status changed.
 - **2026-12-31, later review of stage 4.** Index A 4.19, 4.66 and 6.30 and Index B 2.15 now quote the whole
   verse, since their situations name what the second line says. 207 passages carry a caution line, as before. No
   Sanskrit, English line or status was changed.
@@ -1693,19 +1702,19 @@ allow, for practice fitted to a life; 6.72, the earth itself is family, for nobl
   206 passages in all; labels corrected for 3.35, 3.41, 3.51, 3.52, 4.22, 5.83, 5.105, 6.31 and 6.83; the
   introduction, rule 3, Index A 2.39 and 4.39, Index B 5.173 and the cautions at 2.22 and 2.70 corrected;
   a blank line put after every caution line. No Sanskrit, English line or status was changed.
-- **2026-12-29, stage 4.** Added: How to use a line, Index A (7 passages), Index B (5), the do-not-use list,
-  MAP candidates in this README with no MAP row added, and a caution line in the block of 200 passages, with
-  their rows in `docs/caution-labels.tsv`. No caution lead was dropped; the leads for 2.11, 3.7 and 4.41 were reworded to their verses (see
-  the do-not-use list). The draft introduction was
-  reviewed sentence by sentence against the passages it names and rewritten where a sentence was unsupported,
-  overstated or unclear; it still waits for approval. No Sanskrit, English line or status was changed.
+- **2026-12-29, stage 4.** Added: How to use a line, Index A (7 passages), Index B (5), the do-not-use list, MAP
+  candidates in this README with no MAP row added, and a caution line in the block of 200 passages, with their rows in
+  `docs/caution-labels.tsv`. No caution lead was dropped; the leads for 2.11, 3.7 and 4.41 were reworded to their
+  verses (see the do-not-use list). The draft introduction was reviewed sentence by sentence against the passages it
+  names and rewritten where a sentence was unsupported, overstated or unclear; it still waits for approval. No
+  Sanskrit, English line or status was changed.
 - **2026-12-24, ingest.** Two readers transcribed the 549 passages from the page images of the 1921 Adyar print, each
   without seeing the other's work. The script comparison found three differences of a single letter, in 4.25, 5.147
   and 5.148, each looked at again on the enlarged page image (see Edition and conventions).
 - **2026-12-24, witness.** The 1925 Nirnaya Sagar print was read twice independently from its page images and compared
-  by script: 136 passages differ in words (listed under Verification) and the rest only in spelling, sandhi, word
-  division and dandas. The two transcriptions of the witness differed at one letter, in 2.54, looked at again on the
-  enlarged page image: भृष्टमेव.
+  by script: 136 passages differ in words (listed under Verification, but for 5.147, which agrees since the letters
+  were read a third time) and the rest only in spelling, sandhi, word division and dandas. The two transcriptions of
+  the witness differed at one letter, in 2.54, looked at again on the enlarged page image: भृष्टमेव.
 - **2026-12-24, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
   layer.
 - **2026-12-24, fresh review.** Four reviewers who had not seen the drafting each read a part of the text and this

@@ -66,6 +66,10 @@ unnumbered, so its numbers cannot be used. The sense runs on from 3.9 through 3.
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-23), by two readers working
   separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
   reads match on every letter and mark of all 74 passages.
+- **A third reading, letters only** (2027-01-02). A fresh reader copied all 74 passages again from the enlarged page
+  images, told to write the misprints too, and a script compared every letter with the stored text. Every passage was
+  read. No letter changed. In भुङ्क्ते, 2.13, ink fills the small gap in the top line of the भ, so that it looks like
+  म; this reader wrote it so. The width of the letter and a notch in its upper edge show भ, as in 2.11 and 2.12.
 - **No mark is supplied and no letter corrected from the witness.** The stored text is the base print's throughout.
 - **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
   Check line names every reading that differs in words.
@@ -82,7 +86,8 @@ unnumbered, so its numbers cannot be used. The sense runs on from 3.9 through 3.
 - **Uneven spelling in the print, kept:** 2.3 has भूतसत्वतुरीय with a single त् a few lines after भूतसत्त्वांश, and
   रजोंश without the avagraha that 1.8 has in रजोंऽशां.
 - **Letter forms:** the print's sorts for न्त्र, क्त्र and प्त्य do not look like the modern forms (they come close to
-  न्त्न, क्र and ह्य). Both readers give them by the value they have throughout the book, as in यन्त्र, चतुर्वक्त्रः
+  न्त्न, क्र and ह्य), nor does the single sign for द्व्य in 2.11 and 2.12, which looks like द्द्य; in 4.6 द्व्य is
+  set in two pieces. Both readers give them by the value they have throughout the book, as in यन्त्र, चतुर्वक्त्रः
   (2.3) and सुषुप्त्यवस्था.
 - **Question marks:** the two in 4.13 are the print's own and are stored.
 
@@ -433,6 +438,8 @@ self as rider and the body as chariot; 4.15, water into water, for the oneness o
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 74 passages were copied again from the page images by a fresh reader
+  and compared by script (see Edition and conventions). No letter, English line or status changed.
 - **2026-12-23, ingest.** Two readers transcribed the 74 passages from the page images of the 1921 Adyar print, each
   without seeing the other's work. The script comparison found no difference in any passage.
 - **2026-12-23, witness.** The 1925 Nirnaya Sagar print was read twice independently from its page images and compared

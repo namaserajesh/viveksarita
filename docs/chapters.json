@@ -15924,7 +15924,7 @@
   "title": "Annapurna Upanishad, adhyaya 2",
   "verses": {
    "110": {
-    "check": "base: the 1921 Adyar print, printed p. 40, page image read twice independently on 2026-12-24 (leaf n73; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 430, page image read twice independently on 2026-12-24: agrees in words."
+    "check": "base: the 1921 Adyar print, printed p. 40, page image read twice independently on 2026-12-24 (leaf n73; see README.md), the two reads agreeing with each other. The first two readers wrote चिद्घनः; a third and a fourth reader saw चिद्धनः on the enlarged page on 2027-01-02, and it is stored as printed. Witness: the 1925 Nirnaya Sagar print, printed p. 430, page image read twice independently on 2026-12-24: differs in words, reading शान्तचिद्घनः for शान्तचिद्धनः."
    },
    "120": {
     "check": "base: the 1921 Adyar print, printed p. 40, page image read twice independently on 2026-12-24 (leaf n73; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 430, page image read twice independently on 2026-12-24: agrees in words."
@@ -24887,7 +24887,7 @@
     "check": "base: the 1921 Adyar print, printed p. 318, page image read twice independently on 2026-12-24 (leaf n351; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 386, page image read twice independently on 2026-12-24: agrees in words."
    },
    "1564": {
-    "check": "base: the 1921 Adyar print, printed p. 318, page image read twice independently on 2026-12-24 (leaf n351; see README.md), the two reads differing in one letter (तद्धनतां and तद्घनतां), settled on the enlarged page image as तद्धनतां. Witness: the 1925 Nirnaya Sagar print, printed p. 386, page image read twice independently on 2026-12-24: differs in words, reading ततस्तद्घनतां for ततस्तद्धनतां."
+    "check": "base: the 1921 Adyar print, printed p. 318, page image read twice independently on 2026-12-24 (leaf n351; see README.md), the two reads differing in one letter (तद्धनतां and तद्घनतां), settled then as तद्धनतां and on 2027-01-02, after a third and a fourth reader had looked at the enlarged page, as तद्घनतां: the sign has the closed second loop of the द्घ in 4.70 and 4.117, which the द्ध of this print does not have. Witness: the 1925 Nirnaya Sagar print, printed p. 386, page image read twice independently on 2026-12-24: agrees in words."
    },
    "1574": {
     "check": "base: the 1921 Adyar print, printed p. 318, page image read twice independently on 2026-12-24 (leaf n351; see README.md), the two reads differing in one letter (दृढाभ्यासवशात् and दृढाभ्यामवशात्), settled on the enlarged page image as दृढाभ्यासवशात्: the letter स is worn to the shape of म, as in वासना of 5.145 on the same page. Witness: the 1925 Nirnaya Sagar print, printed p. 386, page image read twice independently on 2026-12-24: agrees in words."
@@ -26977,7 +26977,7 @@
     "check": "base: the 1921 Adyar print, printed p. 361, page image read twice independently on 2026-12-24 (leaf n394; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 560, page image read twice independently on 2026-12-24: agrees in words."
    },
    "836": {
-    "check": "base: the 1921 Adyar print, printed p. 361, page image read twice independently on 2026-12-24 (leaf n394; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 560, page image read twice independently on 2026-12-24: agrees in words."
+    "check": "base: the 1921 Adyar print, printed p. 361, page image read twice independently on 2026-12-24 (leaf n394; see README.md), the two reads agreeing with each other. The print has क्कचित्, a slip of type that the first two readers put right without noticing and a third and a fourth reader saw on the enlarged page on 2027-01-02; क्वचित् is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 560, page image read twice independently on 2026-12-24: agrees in words."
    },
    "848": {
     "check": "base: the 1921 Adyar print, printed p. 361, page image read twice independently on 2026-12-24 (leaf n394; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 560, page image read twice independently on 2026-12-24: differs in words, reading सौम्य for सोम्य."

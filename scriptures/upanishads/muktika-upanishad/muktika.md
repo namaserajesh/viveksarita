@@ -840,8 +840,8 @@ Check: base: the 1921 Adyar print, printed p. 361, page image read twice indepen
 
 EN (ours): The false latent impression of the round of birth and death has been practiced through hundreds of other births. Without the yoga of long practice it is never worn away.
 
-Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 361, page image read twice independently on 2026-12-24 (leaf n394; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 560, page image read twice independently on 2026-12-24: agrees in words.
+Status: witness-checked  
+Check: base: the 1921 Adyar print, printed p. 361, page image read twice independently on 2026-12-24 (leaf n394; see README.md), the two reads agreeing with each other. The print has क्कचित्, a slip of type that the first two readers put right without noticing and a third and a fourth reader saw on the enlarged page on 2027-01-02; क्वचित् is stored, with the witness. Witness: the 1925 Nirnaya Sagar print, printed p. 560, page image read twice independently on 2026-12-24: agrees in words.
 
 **Do not use in groups:** Never quote as an explanation of someone's suffering, illness or birth. Readable, never guidance.
 

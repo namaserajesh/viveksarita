@@ -109,13 +109,13 @@ Check: base: the 1921 Adyar print, printed p. 40, page image read twice independ
 
 ## 2.11
 
-अथवा तमपि त्यक्त्वा चैत्यांशं शान्तचिद्घनः ।  
+अथवा तमपि त्यक्त्वा चैत्यांशं शान्तचिद्धनः ।  
 जीवस्तिष्ठति संशान्तो ज्वलन्मणिरिवात्मनि ॥ ११ ॥  
 
 EN (ours): Or, giving up even that part that is an object of consciousness, the living being abides as solid consciousness at peace, fully at peace in the self, like a glowing jewel.
 
-Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 40, page image read twice independently on 2026-12-24 (leaf n73; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 430, page image read twice independently on 2026-12-24: agrees in words.
+Status: witness-checked  
+Check: base: the 1921 Adyar print, printed p. 40, page image read twice independently on 2026-12-24 (leaf n73; see README.md), the two reads agreeing with each other. The first two readers wrote चिद्घनः; a third and a fourth reader saw चिद्धनः on the enlarged page on 2027-01-02, and it is stored as printed. Witness: the 1925 Nirnaya Sagar print, printed p. 430, page image read twice independently on 2026-12-24: differs in words, reading शान्तचिद्घनः for शान्तचिद्धनः.
 
 ## 2.12
 
