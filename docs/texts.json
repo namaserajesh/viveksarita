@@ -2407,6 +2407,36 @@
    "cover": null
   },
   {
+   "id": "Parabrahma",
+   "name": "Parabrahma Upanishad",
+   "short": "Parabrahma",
+   "nav": null,
+   "in_sentence": "the Parabrahma Upanishad",
+   "sa": "परब्रह्मोपनिषत्",
+   "attested": "scriptures/upanishads/parabrahma-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/parabrahma-upanishad",
+   "url": "scriptures/parabrahma-upanishad",
+   "pigment": "parabrahma",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 20 passages of the 1929 Adyar print. The 1925 Nirnaya Sagar print numbers the verses of passages 6 to 19 as its own 1 to 15, so quote the Sanskrit with the number.",
+   "blurb": "Shaunaka asks Pippalada how the world is made, and the answer turns on the inner tuft and sacred thread of knowledge.",
+   "aliases": [
+    "parabrahma upanishad",
+    "parabrahmopanishad",
+    "parabrahmopanishat",
+    "parabrahma"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samnyasa-upanishads-1929"
+   ],
+   "cover": null
+  },
+  {
    "id": "Paramahamsaparivrajaka",
    "name": "Paramahamsaparivrajaka Upanishad",
    "short": "Paramahamsaparivrajaka",
