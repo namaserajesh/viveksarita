@@ -198,6 +198,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   all 215 verses stay witness-checked.
 
 ### Changed
+- Unreleased Chandogya Upanishad: all 629 passages were copied a third time from the page images by fresh readers and
+  compared with the stored text by script. No letter, English line or status changed.
 - The checks job may run 10 minutes instead of 5: it reached 4 minutes 20 seconds, and the `live` branch now accepts only a
   commit this job has passed.
 - 23 unreleased Upanishads (13 Shaiva, 10 Vaishnava) had a second reading of their introductions, indexes and caution

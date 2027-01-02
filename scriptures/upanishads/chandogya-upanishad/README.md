@@ -155,6 +155,17 @@ it.
   (7.1.2, 7.1.4, 7.7.1, read त्त्र beside the plain त्र of नक्षत्रविद्या in the same line); and a dot over होद्वा
   (8.6.5) that the second scan does not have. These five keep the status their witness gives them, and each Check line
   says what the readers differed on.
+- **A third reading, letters only** (2027-01-02). Eight fresh readers, one to an adhyaya, copied all 629 passages again
+  from the enlarged page images, told to write the misprints too, and a script compared every letter with the stored
+  text. Every passage was read, and no letter changed. Where the reading differed from the stored text, another fresh
+  reader looked at the page again without being told which reading is stored. What was looked at and stays as it was:
+  a स without its tail, which looks like म, in 4.2.5 and 8.9.2 (a second scan has both letters whole) and in वयांसि of
+  7.8.1; a blot or speck that is no anusvara, over दित्य in 3.13.1, over तत in 3.16.2, over द्दाल in 3.11.4 and over लोक in
+  7.14.1; and the damaged strip in 8.12.3, where two letters can be seen only in part in this scan. The dots over
+  4.12.1 and 8.6.5 were seen again and are settled on the second scan, as below.
+- **Signs of this type.** The print has two forms of त्र, and the second looks like त्न in the scan (गायत्री in 3.12.1,
+  मन्त्रा in 7.26.1); beside a sure त्न (स्तनयित्नु in 8.12.2) it is another sign. In लोके after स्मि or ष्मि (1.9.3, 1.9.4,
+  4.5.3, 4.6.4, 4.7.4, 4.8.4) the moon and dot stand over ल्लो in the print; they are written on the letter before it.
 - **One mark removed (4.12.1).** Both readers keyed हैनंमन्वाहार्य from a dot over न in the first scan. The second
   scan of the same print has no dot there, the witness has none, and the word is एनम्; the dot is taken as a mark on
   the first copy and हैनमन्वाहार्य is stored. This is the only place where the stored text departs from what both
@@ -2131,6 +2142,9 @@ be searched for within.
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 629 passages were copied again from the page images by fresh readers and
+  compared by script (see Edition and conventions). No letter, English line or status changed. The Check lines of 4.2.5
+  and 8.9.2 now name a worn letter.
 - **2027-01-02, terms across the eight adhyayas.** One reader read all 629 passages for a word or a repeated sentence that
   had two English wordings. 19 passages now use one: 1.9.3, 2.9.3, 2.14.2, 2.21.4, 3.11.4, 3.11.5, 3.14.4, 3.17.1, 3.17.2,
   5.1.15, 5.3.2, 6.1.7, 6.9.3, 6.10.2, 7.10.2, 8.1.5, 8.8.4, 8.12.3 and 8.15.1. Kept as they were: "destroys evil action"
