@@ -2314,6 +2314,67 @@
    "cover": null
   },
   {
+   "id": "Mandalabrahmana",
+   "name": "Mandalabrahmana Upanishad",
+   "short": "Mandalabrahmana",
+   "nav": null,
+   "in_sentence": "the Mandalabrahmana Upanishad",
+   "sa": "मण्डलब्राह्मणोपनिषत्",
+   "attested": "scriptures/upanishads/mandalabrahmana-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/mandalabrahmana-upanishad",
+   "url": "scriptures/mandalabrahmana-upanishad",
+   "pigment": "mandalabrahmana",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited as in the 1920 Adyar print: by part, section and passage in the first three parts (2.4.1 is passage 1 of section 4 of part 2), and by part and passage in the fourth and fifth, which have no sections (4.1, 5.9). The 1925 Nirnaya Sagar print numbers only the sections, so quote the Sanskrit with the number.",
+   "blurb": "Yajnavalkya asks the person in the disk of the sun about yoga, light seen within and a state \"without mind\".",
+   "aliases": [
+    "mandalabrahmana upanishad",
+    "mandala brahmana upanishad",
+    "mandalabrahmanopanishad",
+    "mandalabrahmana"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Yogachudamani",
+   "name": "Yogachudamani Upanishad",
+   "short": "Yogachudamani",
+   "nav": null,
+   "in_sentence": "the Yogachudamani Upanishad",
+   "sa": "योगचूडामण्युपनिषत्",
+   "attested": "scriptures/upanishads/yogachudamani-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/yogachudamani-upanishad",
+   "url": "scriptures/yogachudamani-upanishad",
+   "pigment": "yogachudamani",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 121 passages of the 1920 Adyar print. The 1925 Nirnaya Sagar print numbers the same verses 1 to 120 and sets the last verse without a number, so quote the Sanskrit with the number.",
+   "blurb": "A yoga of six limbs, with old pictures of channels and breaths in the body, and what Om stands for. Read its introduction first.",
+   "aliases": [
+    "yogachudamani upanishad",
+    "yoga chudamani upanishad",
+    "yogacudamani upanishad",
+    "yogachudamanyupanishad",
+    "yogachudamani"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
    "id": "Brahmavidya",
    "name": "Brahmavidya Upanishad",
    "short": "Brahmavidya",
