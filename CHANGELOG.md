@@ -190,6 +190,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   all 215 verses stay witness-checked.
 
 ### Changed
+- Unreleased Brihadaranyaka Upanishad: all 435 passages were copied a third time from the page images by fresh readers and
+  compared with the stored text by script. Two letters changed: 4.5.6, क्षत्त्रं for क्षत्रं in its last place (printed p. 663),
+  and 6.4.2, आत्मन एष for आत्मन एव (printed p. 797). No English line and no status changed.
 - 23 unreleased Upanishads (13 Shaiva, 10 Vaishnava) had a second reading of their introductions, indexes and caution
   lines against every passage, 872 in all. Promises of cures, wealth, purity and freedom from sin that an introduction
   reported without an answer now have one, hard passages are named, 15 passages gained a caution line and one lost it. These

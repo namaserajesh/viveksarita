@@ -243,7 +243,7 @@ EN (ours): When a person departs from this world, that person comes to the air. 
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-10-1910  
-Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 715, page image read twice independently on 2026-12-24 (leaf n44; see README.md), the two reads differing in one damaged letter (गच्छत्स and गच्छत्य), settled on the enlarged page image as a broken त्य. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: agrees in words.
+Check: base: the 1910 Vani Vilas print, vol. 10, printed p. 715, page image read twice independently on 2026-12-24 (leaf n44; see README.md), the two reads differing in one damaged letter (गच्छत्स and गच्छत्य). A third blind reading and a fresh look at the enlarged page image on 2027-01-02 find the shape of त्स; गच्छत्यशोकमहिमं is stored, with the witness and with गच्छति in the three sentences before it, since with त्स the world would be one "with sorrow". The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 111, page image read twice independently on 2026-12-24: agrees in words.
 
 **Do not use in groups:** Never quote to the newly bereaved as a certainty about where their dead have gone, or to anyone thinking of ending their life: it paints what follows death as a place without sorrow. Readable, never guidance.
 

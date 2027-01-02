@@ -140,9 +140,23 @@ numbers the seven verses १ to ७ and gives the passage no number of its own. 
   reads match on every letter in 430 of the 435 passages. The other five: 3.9.27, where the foot of the last word did
   not print: both readers saw the letters cut off below, and दधृषुः is stored, the word as it stands whole in 3.1.2
   and in the witness; 4.5.6, where one reader keyed क्षत्त्रं and the other क्षत्रं in its third place, and the page
-  has the plain क्षत्रं; 5.10.1, where one damaged letter was keyed as त्स and as त्य, and the page shows a broken त्य
-  (गच्छत्यशोकमहिमं); 6.4.2, where one damaged letter was keyed as ष and as व, and the page shows एव; 6.4.9, where one
-  reader keyed दिग्धविद्धामिव, the reading of the witness, and the page has दिग्धविद्धमिव.
+  has क्षत्त्रं; 5.10.1, where one damaged letter was keyed as त्स and as त्य: it has the shape of त्स, and गच्छत्य is
+  stored (see its Check line); 6.4.2, where one damaged letter was keyed as ष and as व, and the page shows एष; 6.4.9,
+  where one reader keyed दिग्धविद्धामिव, the reading of the witness, and the page has दिग्धविद्धमिव.
+- **A third reading, letters only** (2027-01-02). Ten fresh readers, each with one part, copied all 435 passages again
+  from the enlarged page images, told to write the misprints too, and a script compared every letter with the stored
+  text. Every passage was read, but for printed pp. 356 and 357, which the scan lacks; the end of 3.1.2 and the whole
+  of 3.1.3 were read again in the 1925 print they are stored from, and agree. Where the reading differed from the
+  stored text, another fresh reader looked at the page again without being told which reading is stored. Two letters
+  changed, both among the five places above: 4.5.6 (क्षत्त्रं) and 6.4.2 (एष). Every slip of type listed below was
+  seen again as printed; the भ of 1.3.4 may be a broken क्ष. Worn type that was looked at again and keeps its letter:
+  a स without its tail, which looks like म, in 2.1.6 and 2.1.8; the first letter of वृहेत् in संवृहेत्, 6.1.13, which
+  can also be read as ब; and a dot that is a speck or too faint to count, over स्तान in 2.1.9, over स्प in 1.5.21,
+  beside द्यौ in 3.9.7 and over न्ति in 6.3.13.
+- **Signs of this type.** The print has two forms of त्र, and the second looks like त्न in the scan (श्रोत्रं in 1.4.17,
+  गौतमीपुत्रो in 6.5.1); beside a sure त्न (रत्नधा in 6.4.27) it is another sign. In लोकाञ्जित 5.4.1 and
+  लोकान् 5.14.6 the moon and dot stand over ल्लो in the print; they are written on the letter before it. In 3.9.12 the
+  ꣳ of परायणꣳ lacks its lower stroke.
 - **Slips of type corrected with the help of the witness,** 15 in all, each named with its ground on its Check line:
   1.3.4 यश्चक्षुषि, printed यश्चभुषि; 1.4.8 योऽन्यमात्मनः, printed योऽन्यमात्मानः; 1.4.10 तद्धैतत्पश्यन्नृषिर्,
   printed तद्धैतत्पश्यनृषिर्; 1.5.20 भूतान्यवन्त्येवꣳ, printed भूतान्यवन्त्यैवꣳ; 2.6.2 पाराशर्यो, printed पारशर्यो;
@@ -193,7 +207,7 @@ No e-text was used for the text, and none was opened by the readers.
 | Status | Count |
 |---|---|
 | print-checked | 272 (both reads match letter for letter, and the witness does not differ in words) |
-| witness-checked | 161 (the witness differs in words, with the base kept and the reading on the Check line; or, in 12 of them, the print has a slip of type or its two reads differed in a letter, settled on the page) |
+| witness-checked | 161 (the witness differs in words, with the base kept and the reading on the Check line; or, in 11 of them, the print has a slip of type or its two reads differed in a letter, settled on the page) |
 | single-source | 2 (3.1.2 and 3.1.3, for the missing pages) |
 | doubtful | 0 |
 
@@ -1229,9 +1243,10 @@ the lines of teachers 2.6 and 4.6 are nearly the same; where the Sanskrit is the
 - **6.4.1:** Set out like Chandogya 1.1.2, which begins the same way. The word रसः "essence" stands once in the
   Sanskrit and is understood each time.
 - **6.4.2:** "It" is the seed. अध उपास्त is "attended on below"; the commentary explains it as sexual union, and the
-  pressing stone (ग्रावन्, the stone that presses Soma) as the male organ. आत्मन एव is "from himself"; its last letter
-  is damaged in the print and was settled on the enlarged page. अभ्यसृजत् is taken with the commentary (अभिसंसर्गं
-  कृतवान्).
+  pressing stone (ग्रावन्, the stone that presses Soma) as the male organ. आत्मन एष is "from himself, this
+  one"; "he" stands for एष in the line. Its last letter is damaged in the print and was settled on the enlarged page;
+  the witness has आत्मन एव, "from himself indeed", and the line fits both. अभ्यसृजत् is taken with the
+  commentary (अभिसंसर्गं कृतवान्).
 - **6.4.3:** चर्माधिषवणे is one word, broken at the line in the print. The commentary joins the two मुष्कौ, here the
   lips of the woman's organ, with the boards on which Soma is pressed, and understands the fire as lit in the middle;
   the construction is uncertain. अधोपहास is "union". सुकृत "good deeds" is the merit they bring. The Vajapeya is a
@@ -1702,6 +1717,10 @@ for the teaching that will not name what it points to; 4.3.6, the self itself is
 
 ## Corrections log
 
+- **2027-01-02, letters read a third time.** All 435 passages were copied again from the page images by fresh readers and
+  compared by script (see Edition and conventions). Two letters changed: 4.5.6, क्षत्त्रं for क्षत्रं in its last place,
+  printed p. 663; 6.4.2, आत्मन एष for आत्मन एव, printed p. 797. Neither changes the English. The Check lines of 4.5.6,
+  4.5.12, 5.10.1 and 6.4.2 now say what the ink shows. No status and no English line changed.
 - **2026-12-29, stage 4.** Added: How to use a line, Index A (7 passages), Index B (4), the do-not-use list,
   MAP candidates in this README with no MAP row added, and a caution line in the block of 251 passages, with
   their rows in `docs/caution-labels.tsv`. No caution lead was dropped; the range leads for 1.3.2 to 1.3.5 and

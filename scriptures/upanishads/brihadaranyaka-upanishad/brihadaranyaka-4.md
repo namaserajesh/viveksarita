@@ -1329,7 +1329,7 @@ Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 661 and 662, page im
 वा अरे ब्रह्मणः कामाय ब्रह्म प्रियं भव-  
 त्यात्मनस्तु कामाय ब्रह्म प्रियं भवति ।  
 न वा अरे क्षत्त्रस्य कामाय क्षत्त्रं प्रियं भ-  
-वत्यात्मनस्तु कामाय क्षत्रं प्रियं भवति ।  
+वत्यात्मनस्तु कामाय क्षत्त्रं प्रियं भवति ।  
 न वा अरे लोकानां कामाय लोकाः प्रिया  
 भवन्त्यात्मनस्तु कामाय लोकाः प्रिया  
 भवन्ति । न वा अरे देवानां कामाय देवाः  
@@ -1350,7 +1350,7 @@ EN (ours): He said: It is not for the sake of the husband, my dear, that the hus
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
-Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 662 and 663, page image read twice independently on 2026-12-24 (leaves n328 and n329; see README.md), the two reads differing in one letter (क्षत्त्रं and क्षत्रं in its last place), settled on the enlarged page image as क्षत्रं. The print writes ꣳ in इदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 107 and 108, page image read twice independently on 2026-12-24: agrees in words.
+Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 662 and 663, page image read twice independently on 2026-12-24 (leaves n328 and n329; see README.md), the two reads differing in one letter (क्षत्त्रं and क्षत्रं in its last place), settled as क्षत्त्रं on 2027-01-02, when a third blind reading had it and the enlarged page image showed the two strokes of त्त above the र. The print writes ꣳ in इदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 107 and 108, page image read twice independently on 2026-12-24: agrees in words.
 
 **Do not use in groups:** Never quote to someone whose marriage is in trouble, or who has lost a husband, a wife or a child: heard alone, it seems to say that no one is loved for their own sake. Readable, never guidance.
 
@@ -1449,7 +1449,7 @@ EN (ours): As the sea is the one meeting place of all waters, so the skin is the
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-9-1910  
-Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 665 and 666, page image read twice independently on 2026-12-24 (leaves n331 and n332; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सर्वासामपाꣳ, एकायनमेवꣳ, सर्वेषाꣳ, त्वगेकायनमेवꣳ, सर्वेषांꣳ, जिह्वैकायनमेवꣳ, चक्षुरेकायनमेवꣳ, शब्दानाꣳ, श्रोत्रमेकायनमेवꣳ, विद्यानाꣳ, हृदयमेकायनमेवꣳ, हस्तावेकायनमेवꣳ, पायुरेकायनमेवꣳ, पादावेकायनमेवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 108 and 109, page image read twice independently on 2026-12-24: differs in words, reading हस्तामेवेकायनमेवꣳ for हस्तावेकायनमेवꣳ.
+Check: base: the 1910 Vani Vilas print, vol. 9, printed pp. 665 and 666, page image read twice independently on 2026-12-24 (leaves n331 and n332; see README.md), the two reads agreeing on every letter. Of the nasal sign after कर्मणा only the dot is printed, a little to the right; कर्मणां is stored, with the witness. The print writes ꣳ in सर्वासामपाꣳ, एकायनमेवꣳ, सर्वेषाꣳ, त्वगेकायनमेवꣳ, सर्वेषांꣳ, जिह्वैकायनमेवꣳ, चक्षुरेकायनमेवꣳ, शब्दानाꣳ, श्रोत्रमेकायनमेवꣳ, विद्यानाꣳ, हृदयमेकायनमेवꣳ, हस्तावेकायनमेवꣳ, पायुरेकायनमेवꣳ, पादावेकायनमेवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 108 and 109, page image read twice independently on 2026-12-24: differs in words, reading हस्तामेवेकायनमेवꣳ for हस्तावेकायनमेवꣳ.
 
 **Do not use in groups:** Never quote to a child or in mixed company without need: it names the organs of generation and excretion. Readable, never guidance.
 
