@@ -12,8 +12,8 @@ Every edge says how we know it:
 |---|---|---|
 | `text` | the files' own structure | 9,077 |
 | `derived` | a fixed rule anyone can rerun | 1,490 |
-| `editorial` | our curated choices in MAP.md and the indexes | 1,234 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,431 |
+| `editorial` | our curated choices in MAP.md and the indexes | 1,233 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,429 |
 
 | Node type | Count |
 |---|---|
@@ -942,7 +942,7 @@ flowchart TD
 | [Akshamalika 16](../scriptures/upanishads/akshamalika-upanishad/akshamalika.md#L219) | [Narayana 5](../scriptures/upanishads/narayana-upanishad/narayana.md#L69) | identical |
 | [Akshi 2.7](../scriptures/upanishads/akshi-upanishad/akshi.md#L94) | [Yoga Vasistha 6.1.126.11](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L328) | identical |
 | [Amritabindu 1](../scriptures/upanishads/amritabindu-upanishad/amritabindu.md#L5) | [Maitrayani 4.3.6](../scriptures/upanishads/maitrayani-upanishad/maitrayani.md#L449) | identical |
-| [Amritabindu 2](../scriptures/upanishads/amritabindu-upanishad/amritabindu.md#L16) | [Chanakya 13.12](../scriptures/niti/chanakya-niti/chapter-13.md#L104) | identical |
+| [Amritabindu 2](../scriptures/upanishads/amritabindu-upanishad/amritabindu.md#L16) | [Chanakya 13.12](../scriptures/niti/chanakya-niti/chapter-13.md#L108) | identical |
 | [Amritabindu 2](../scriptures/upanishads/amritabindu-upanishad/amritabindu.md#L16) | [Maitrayani 4.3.11](../scriptures/upanishads/maitrayani-upanishad/maitrayani.md#L507) | identical |
 | [Annapurna 1.32](../scriptures/upanishads/annapurna-upanishad/annapurna-1.md#L348) | [Maha 4.8](../scriptures/upanishads/maha-upanishad/maha-4.md#L76) | identical |
 | [Annapurna 2.24](../scriptures/upanishads/annapurna-upanishad/annapurna-2.md#L248) | [Yoga Vasistha 5.74.9](../scriptures/vedanta/yoga-vasistha/upasama-5.md#L385) | identical |
@@ -1011,8 +1011,8 @@ flowchart TD
 | [Chanakya 10.7](../scriptures/niti/chanakya-niti/chapter-10.md#L61) | [Niti Shataka 13](../scriptures/niti/niti-shataka/section-01.md#L145) | identical |
 | [Chanakya 12.3](../scriptures/niti/chanakya-niti/chapter-12.md#L29) | [Niti Shataka 22](../scriptures/niti/niti-shataka/section-02.md#L83) | identical |
 | [Chanakya 12.6](../scriptures/niti/chanakya-niti/chapter-12.md#L66) | [Niti Shataka 93](../scriptures/niti/niti-shataka/section-09.md#L62) | identical |
-| [Chanakya 13.12](../scriptures/niti/chanakya-niti/chapter-13.md#L104) | [Maitrayani 4.3.11](../scriptures/upanishads/maitrayani-upanishad/maitrayani.md#L507) | identical |
-| [Chanakya 13.18](../scriptures/niti/chanakya-niti/chapter-13.md#L158) | [Niti Shataka 89](../scriptures/niti/niti-shataka/section-09.md#L17) | identical |
+| [Chanakya 13.12](../scriptures/niti/chanakya-niti/chapter-13.md#L108) | [Maitrayani 4.3.11](../scriptures/upanishads/maitrayani-upanishad/maitrayani.md#L507) | identical |
+| [Chanakya 13.18](../scriptures/niti/chanakya-niti/chapter-13.md#L162) | [Niti Shataka 89](../scriptures/niti/niti-shataka/section-09.md#L17) | identical |
 | [Chanakya 14.20](../scriptures/niti/chanakya-niti/chapter-14.md#L188) | [Garuda Niti-sara 108.26](../scriptures/niti/garuda-niti-sara/chapter-108.md#L289) | identical |
 | [Chanakya 16.1](../scriptures/niti/chanakya-niti/chapter-16.md#L5) | [Vairagya Shataka 11](../scriptures/kavya/vairagya-shataka/verses-011-020.md#L5) | identical |
 | [Chanakya 17.12](../scriptures/niti/chanakya-niti/chapter-17.md#L122) | [Niti Shataka 71](../scriptures/niti/niti-shataka/section-07.md#L17) | identical |
@@ -1153,7 +1153,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Grief | शोक | 12 |
 | Impermanence | अनित्य | 57 |
 | Leadership | नेतृत्व | 43 |
-| Learning | विद्या | 84 |
+| Learning | विद्या | 83 |
 | Liberation | मोक्ष | 46 |
 | Lifting oneself | आत्मोद्धार | 20 |
 | Making peace | सन्धि | 32 |
@@ -1165,7 +1165,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Quarrel and division | कलह | 32 |
 | Renunciation | त्याग | 33 |
 | Respect for elders | वृद्ध | 45 |
-| Right conduct | धर्म | 73 |
+| Right conduct | धर्म | 72 |
 | Self-control | दम | 130 |
 | Self-knowledge | आत्मज्ञान | 38 |
 | Silence | मौन | 15 |

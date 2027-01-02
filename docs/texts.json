@@ -810,7 +810,7 @@
     "chhandogya"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "vani-vilas-sankara-works-6-1910",
     "vani-vilas-sankara-works-7-1910"
@@ -844,7 +844,7 @@
     "brihad aranyaka"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "vani-vilas-sankara-works-8-1910",
     "vani-vilas-sankara-works-9-1910",
