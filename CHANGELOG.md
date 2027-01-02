@@ -198,6 +198,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   all 215 verses stay witness-checked.
 
 ### Changed
+- Unreleased Chandogya Upanishad: all 629 passages were copied a third time from the page images by fresh readers and
+  compared with the stored text by script. No letter, English line or status changed.
 - Unreleased Brihadaranyaka Upanishad: all 435 passages were copied a third time from the page images by fresh readers and
   compared with the stored text by script. Two letters changed: 4.5.6, क्षत्त्रं for क्षत्रं in its last place (printed p. 663),
   and 6.4.2, आत्मन एष for आत्मन एव (printed p. 797). No English line and no status changed.
