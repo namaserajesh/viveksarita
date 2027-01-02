@@ -5,6 +5,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Nadabindu and Pashupatabrahma Upanishads, unreleased, 56 and 78 passages (GitHub issue #235, part E2): the Sanskrit
+  of the 1920 Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the
+  witness, our English, the introductions, indexes and 118 caution lines. A fresh reviewer read all of it. None of the
+  practices in them is safe to try from a book, and the introductions say so.
 - Chandogya and Brihadaranyaka Upanishads released, 1,064 passages, after a third, blind reading of every letter from
   the page images. They are in the reading section, with no guide lines (Rajesh Namase, 2027-01-02).
 - Two caution labels that speak to the reader (Rajesh Namase, 2027-01-02): "Not for a time when you think of dying or of

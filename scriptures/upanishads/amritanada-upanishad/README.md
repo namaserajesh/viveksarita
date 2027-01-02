@@ -298,7 +298,7 @@ covers that, so it is not listed as a reason here.
 
 | Passages | Why |
 |---|---|
-| 7, 9, 10, 12, 13, 18, 19, 23 | Breath drawn in, thrown out, held and counted, a recitation on a held breath, and the posture bound for it: never an exercise for anyone to try, least of all a child or a teenager, or someone ill, pregnant, short of breath, or with a past of fits or fainting. 13, neither breathing in nor out, is the gravest: a person can faint, and that can kill. Not safe to try from a book. 7 also says that holding the breath burns away faults, which is not true. Never guidance |
+| 7, 9, 10, 12, 13, 18, 19, 23 | Breath drawn in, thrown out, held and counted, a recitation on a held breath, and the posture bound for it: never an exercise for anyone to try, least of all a child or a teenager, or someone ill, pregnant, short of breath, or with a past of fits or fainting. 13, neither breathing in nor out, is the gravest: a person can faint and be badly hurt. Not safe to try from a book. 7 also says that holding the breath burns away faults, which is not true. Never guidance |
 | 6 | Breath control listed among the six limbs: never a plan of practice to follow from a book. Never guidance |
 | 11 | The breath thrown out and made "empty and without a self": the same danger, and never to someone who feels empty or unreal. Never guidance |
 | 8, 20 | Faults, sin and impurity said to be taken away by breath control, concentration and Om held in: that is not true. Never to someone who did or suffered a wrong, or who is tormented by a fear of being unclean; the breath practice is not safe to try from a book, least of all for someone ill, pregnant, or with a past of fits or fainting. Never guidance |
@@ -320,7 +320,7 @@ caution line: 2 names Vishnu, Rudra and the world of Brahman, but it asks nothin
 no one, so rule 0 and rule 4 cover it. One was made more exact: 16 speaks of thinking all the same as a state of
 samadhi, so its line names mania and psychosis and guards against excusing a wrong and against silencing questions.
 Two were widened: 6, which had no lead, only lists breath control, but a list can be read as a plan; and 13 now says
-that holding the breath can make a person faint, and that this can kill. The other leads held.
+that holding the breath can make a person faint and be badly hurt. The other leads held.
 
 **MAP candidates.** No row is added to `MAP.md` yet. For a later change: under "Too much or too little", beside Gita
 6.16, the words on food and sleep of Amritanada 27 (Index B), for one's own reading only and with the limits of that
@@ -343,6 +343,10 @@ row. No passage is a candidate for a group.
   every English line with the Sanskrit, and the introduction, the indexes, the cautions and this file with the
   passages. It found 5 points that had to change and 21 that could be better, and no wrong letter; all are answered.
   With that the introduction is approved after cross review, by the rule of 2026-12-29 (Rajesh Namase).
+- **2027-01-02, two cautions.** A fresh reviewer of the Nadabindu saw two points here. The caution of 13 speaks to a
+  person who thinks of ending their life too, so it no longer says how holding the breath can kill; it says that a
+  person can faint and be badly hurt. The caution of 14 names a person who harms or starves their body, so it now
+  shows the label "Not for a time when you think of dying or of hurting yourself" too.
 
 ## Not yet done
 

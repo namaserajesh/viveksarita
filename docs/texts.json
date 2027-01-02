@@ -2314,6 +2314,68 @@
    "cover": null
   },
   {
+   "id": "Pashupatabrahma",
+   "name": "Pashupatabrahma Upanishad",
+   "short": "Pashupatabrahma",
+   "nav": null,
+   "in_sentence": "the Pashupatabrahma Upanishad",
+   "sa": "पाशुपतब्रह्मोपनिषत्",
+   "attested": "scriptures/upanishads/pashupatabrahma-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/pashupatabrahma-upanishad",
+   "url": "scriptures/pashupatabrahma-upanishad",
+   "pigment": "pashupatabrahma",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by part and passage: 2.4 is verse 4 of the second part (Uttarakanda) in the 1920 Adyar print, which has 32 passages in the first part and 46 in the second. The 1925 Nirnaya Sagar print sets the first part as one passage and numbers the verses 2 to 46, so quote the Sanskrit with the number.",
+   "blurb": "Seven questions of Vaishravana to Brahma, the swan as the inner sacrifice, and the self that shines by its own light.",
+   "aliases": [
+    "pashupatabrahma upanishad",
+    "pashupata brahma upanishad",
+    "pashupatabrahmopanishad",
+    "pasupatabrahma upanishad",
+    "pashupatabrahma"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Nadabindu",
+   "name": "Nadabindu Upanishad",
+   "short": "Nadabindu",
+   "nav": null,
+   "in_sentence": "the Nadabindu Upanishad",
+   "sa": "नादबिन्दूपनिषत्",
+   "attested": "scriptures/upanishads/nadabindu-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/nadabindu-upanishad",
+   "url": "scriptures/nadabindu-upanishad",
+   "pigment": "nadabindu",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 56 passages of the 1920 Adyar print. The 1925 Nirnaya Sagar print also numbers 56 verses, with other words in some of them, so quote the Sanskrit with the number.",
+   "blurb": "Om as a bird, its twelve measures, karma and the self, and a sound heard within.",
+   "aliases": [
+    "nadabindu upanishad",
+    "nada bindu upanishad",
+    "nadabindopanishad",
+    "nadabindupanishad",
+    "nadabindu"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
    "id": "Bhikshu",
    "name": "Bhikshu Upanishad",
    "short": "Bhikshu",
