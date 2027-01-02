@@ -23,7 +23,8 @@ fresh-context review, one reviewer to an adhyaya, then one pass across the eight
 its fixes are in the files. Stage 4 (indexes and caution lines) done 2026-12-29; no MAP row is added, and MAP candidates are listed below.
 The introduction below is approved after cross review (see the
 Corrections log).
-The text is registered in `docs/texts.json` with `released: false`.
+The text is registered in `docs/texts.json` and released to the
+public site on 2027-01-02.
 
 **Name.** The 1925 Nirnaya Sagar print heads the text छान्दोग्योपनिषत् ॥ ९ ॥ (the ninth Upanishad in its book) and
 closes it इति छान्दोग्योपनिषत्संपूर्णा ॥ ९ ॥, so the registry's Devanagari title is छान्दोग्योपनिषत्. The base print,
@@ -2215,9 +2216,10 @@ be searched for within.
   layer.
 - **2027-01-02, base print and meter check.** Rajesh Namase, 2027-01-02, confirmed the base print, and that the meter
   check skips this folder: the text is prose.
+- **2027-01-02, release.** Released to the public site with the Brihadaranyaka (Rajesh Namase, 2027-01-02), in the `reading`
+  layer, with no guide lines.
 
 ## Not yet done
 
-
 - **A second witness** of Shankara's text, to sort the recorded readings.
-- **Release and cover:** `released` stays false in `docs/texts.json`; no cover painted (`cover: null`).
+- **Cover**: none painted; the shelf shows the drawn cover (`cover: null`).

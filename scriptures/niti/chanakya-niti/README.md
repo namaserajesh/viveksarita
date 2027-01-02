@@ -103,6 +103,9 @@ The chapter files mark every such verse with a "Do not use in groups" line and t
 | 3.18 | Beating a child up to age sixteen |
 | 4.7 (वरं न मूर्खः) | Better a son dead at birth than a fool: it wounds a bereaved parent, or the parent of a child who is slow to learn |
 | 3.10 (त्यजेदेकं कुलस्यार्थे) | In a dispute it reads as "sacrifice that family", and its last line gives up the whole earth for oneself |
+| 7.19 (जीवितं विद्यया विना) | Never quote to or about someone who had no schooling, cannot read or learns slowly: it calls a life without learning as useless as a dog's tail. Readable, never guidance. |
+| 13.9 (जीवन्तं मृतवन्मन्ये) | Never quote to someone who feels that their life is worthless, or about anyone: it regards a living person without dharma as dead. Readable, never guidance. |
+| 13.10 (तस्य जन्म निरर्थकम्) | Never quote to someone who feels that their life is worthless, or about anyone: it calls the birth of a person who has none of the four aims useless. Readable, never guidance. |
 | 14.13 (गुणधर्मविहीनस्य) | Never quote to someone who feels that their life is worthless, or about anyone: it says that a life without virtue and dharma has no purpose. Readable, never guidance. |
 
 ## Sources and verification
@@ -127,8 +130,8 @@ block was left alone.
 - 8 meanings carried "[reading uncertain]" where the Sanskrit looked corrupt (5.10, 8.7, 11.18, 12.2, 12.16,
   12.19, 14.11, 15.19). After the print check of 2026-11-22 (below) three still did: 5.10, 12.16 and 15.19; the second print check of
   2026-11-29 settled those three and marked 9.7 instead, whose वृद्धं no print has.
-- 116 verses carry a "Do not use in groups" line (107 before the print check, which added 12.19 and 14.11 once their
-  meanings were settled; six more after the outside review of 2026-12-30, and 14.13 on 2027-01-02, below).
+- 119 verses carry a "Do not use in groups" line (107 before the print check, which added 12.19 and 14.11 once their
+  meanings were settled; six more after the outside review of 2026-12-30, and 7.19, 13.9, 13.10 and 14.13 on 2027-01-02, below).
 - Every verse in Index A and Index B was read against the 1905 print, and a fresh-context review on 2026-11-15
   checked every index line against the stored verse and 25 sampled meanings against the Sanskrit. Variants found there are stated in
   the index rows (16.20, 10.16) or corrected below.
@@ -291,3 +294,6 @@ Each was judged against the Sanskrit, and where a word was in doubt against the 
   has virtues and who has dharma (गुणा यस्य, यस्य धर्मः). Corrected, with a "Do not use in groups" line, and the
   sentence built on the old English is out of the answer on dharma (Rajesh Namase, 2027-01-02). No Sanskrit letter and
   no status changed.
+- **7.19, 13.9 and 13.10, 2027-01-02:** each calls a life or a birth useless, or a living person as good as dead, so each
+  carries a "Do not use in groups" line too and is no longer offered as guidance (Rajesh Namase, 2027-01-02). 13.10 is
+  out of the MAP row "What is life finally for?", whose advice and longer answer now rest on the lines that stay.
