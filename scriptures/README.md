@@ -93,6 +93,8 @@ never to use in a group.
 | Upanishads | [Hamsa Upanishad](upanishads/hamsa-upanishad/README.md) | 21 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Hamsa 2`) |
 | Upanishads | [Kshurika Upanishad](upanishads/kshurika-upanishad/README.md) | 24 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Kshurika 2`) |
 | Upanishads | [Amritanada Upanishad](upanishads/amritanada-upanishad/README.md) | 38 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Amritanada 2`) |
+| Upanishads | [Turiyatita Upanishad](upanishads/turiyatita-upanishad/README.md) | 1 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Turiyatita 1`) |
+| Upanishads | [Paramahamsaparivrajaka Upanishad](upanishads/paramahamsaparivrajaka-upanishad/README.md) | 5 (the whole text; unreleased: Sanskrit and our English, indexes and caution lines done) | passage (`Paramahamsaparivrajaka 2`) |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and
@@ -178,6 +180,8 @@ The whole Advayataraka Upanishad (2027-01-02, unreleased) is in the `reading` la
 The whole Hamsa Upanishad (2027-01-02, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Kshurika Upanishad (2027-01-02, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Amritanada Upanishad (2027-01-02, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
+The whole Turiyatita Upanishad (2027-01-02, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
+The whole Paramahamsaparivrajaka Upanishad (2027-01-02, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
 Every other text keeps the default rule.
 
 ## Edition lines
@@ -271,6 +275,8 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Hamsa Upanishad (whole text, 2027-01-02; the 1920 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 21 (19 with a recorded witness variant and the base kept, 2 where the two prints agree in words) | 0 | 0 | 0 (not given in this round) |
 | Kshurika Upanishad (whole text, 2027-01-02; the 1920 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 24 (20 with a recorded witness variant and the base kept, 4 where the two prints agree in words) | 0 | 0 | 0 (not given in this round) |
 | Amritanada Upanishad (whole text, 2027-01-02; the 1920 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 38 (19 with a recorded witness variant and the base kept, 19 where the two prints agree in words) | 0 | 0 | 0 (not given in this round) |
+| Turiyatita Upanishad (whole text, 2027-01-02; the 1929 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 1 (1 with a recorded witness variant and the base kept) | 0 | 0 | 0 (not given in this round) |
+| Paramahamsaparivrajaka Upanishad (whole text, 2027-01-02; the 1929 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 5 (4 with a recorded witness variant and the base kept, 1 where the two prints agree in words) | 0 | 0 | 0 (not given in this round) |
 | Niti Shataka (2026-11-22; Telang's 1874 print read twice, the 1922 Nirnaya Sagar print compared; read again blind 2026-12-29) | 7 (4, 57, 63, 71, 77, 100, 106: a misprint or an old order of the type, the usual form stored) | 0 | 0 | 103 (as the 1874 print has it) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Sarvadarshanasangraha, chapter 1 (2026-11-22) | 11 (a worn letter or a type slip settled by a third look and the 1889 print; 1.6, 1.p9 and 1.p10 settled 2026-11-29 by the Anandashrama print and its manuscript notes) | 0 | 0 | 22 (both reads of the 1858 page match and the 1889 print agrees; 1.p7 added 2026-11-29) |
