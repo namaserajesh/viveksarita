@@ -2833,9 +2833,9 @@
    "pigment": "garuda-niti-sara",
    "icon": null,
    "unit": "chapters",
-   "numbering": "Cited as chapter and verse of the Garuda Purana, Achara kanda: 108.1 is chapter 108, verse 1, in the Khemraj print (Samvat 1963, Shaka 1828). The Jivananda print of 1890 has 28 verses in the chapter, not 29, so quote the Sanskrit with the number.",
-   "blurb": "Brihaspati's Niti-sara in the Garuda Purana: chapter 108 so far, on company, time, friends, servants and wives, in the terms of its time.",
-   "part_of": "Garuda Purana, Purva khanda, Achara kanda, chapter 108 (chapters 109 to 115 not yet stored)",
+   "numbering": "Cited as chapter and verse of the Garuda Purana, Achara kanda: 108.1 is chapter 108, verse 1, in the Khemraj print (Samvat 1963, Shaka 1828). The Jivananda print of 1890 has 28 verses in chapter 108, not 29, so quote the Sanskrit with the number. Chapter 112 has 25 verses in both prints.",
+   "blurb": "Brihaspati's Niti-sara in the Garuda Purana: chapters 108 and 112 so far, on company, time, friends, servants and wives, and on choosing and testing servants, in the terms of its time.",
+   "part_of": "Garuda Purana, Purva khanda, Achara kanda, chapters 108 and 112 (chapters 109 to 111 and 113 to 115 not yet stored)",
    "part_of_from": "scriptures/niti/garuda-niti-sara/README.md",
    "aliases": [
     "garuda niti-sara",
