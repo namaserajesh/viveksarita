@@ -2314,6 +2314,67 @@
    "cover": null
   },
   {
+   "id": "Kshurika",
+   "name": "Kshurika Upanishad",
+   "short": "Kshurika",
+   "nav": null,
+   "in_sentence": "the Kshurika Upanishad",
+   "sa": "क्षुरिकोपनिषत्",
+   "attested": "scriptures/upanishads/kshurika-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/kshurika-upanishad",
+   "url": "scriptures/kshurika-upanishad",
+   "pigment": "kshurika",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 24 passages of the 1920 Adyar print. The 1925 Nirnaya Sagar print numbers the same verses 1 to 24 too, and has one more verse, without a number, after 24.",
+   "blurb": "A short, hard text on holding the mind to one thing, with old pictures of breath and body. Read its introduction first.",
+   "aliases": [
+    "kshurika upanishad",
+    "ksurika upanishad",
+    "kshurikopanishad",
+    "churika upanishad",
+    "kshurika"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Hamsa",
+   "name": "Hamsa Upanishad",
+   "short": "Hamsa",
+   "nav": null,
+   "in_sentence": "the Hamsa Upanishad",
+   "sa": "हंसोपनिषत्",
+   "attested": "scriptures/upanishads/hamsa-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/hamsa-upanishad",
+   "url": "scriptures/hamsa-upanishad",
+   "pigment": "hamsa",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited by passage number: 2 is the second of the 21 passages of the 1920 Adyar print. The 1925 Nirnaya Sagar print has two parts, numbered 1 to 3 and 1 to 2, so quote the Sanskrit with the number.",
+   "blurb": "Sanatkumara tells Gautama of the swan, the self that is in all bodies, and of ten sounds said to be heard within.",
+   "aliases": [
+    "hamsa upanishad",
+    "hansa upanishad",
+    "hamsopanishad",
+    "hamsa"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-yoga-upanishads-1920"
+   ],
+   "cover": null
+  },
+  {
    "id": "Advayataraka",
    "name": "Advayataraka Upanishad",
    "short": "Advayataraka",

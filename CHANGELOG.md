@@ -5,6 +5,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Hamsa and Kshurika Upanishads, unreleased, 21 and 24 passages (GitHub issue #235, part E2): the Sanskrit of the 1920
+  Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the witness, our
+  English, the introductions, indexes and 43 caution lines. A fresh reviewer read all of it. No passage is safe to try
+  from a book, and the introduction says so.
 - Mahavakya and Advayataraka Upanishads, unreleased, 12 and 19 passages (GitHub issue #235, part E2): the Sanskrit of
   the 1920 Adyar print read twice, blind, from the page images, the 1925 Nirnaya Sagar print read twice as the
   witness, our English, the introductions, indexes and 30 caution lines. A fresh reviewer read all of it. No passage

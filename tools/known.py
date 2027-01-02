@@ -1413,6 +1413,23 @@ METER = {
     ('Advayataraka', '13', 25): _PROSE,
     ('Advayataraka', '18', 18): _PROSE,
     ('Advayataraka', '19', 25): _PROSE,
+    # Hamsa
+    ('Hamsa', '1', 6): _PROSE,
+    ('Hamsa', '8', 20): _PROSE,
+    ('Hamsa', '8', 18): _PROSE,
+    ('Hamsa', '9', 4): _PROSE,
+    ('Hamsa', '9', 3): _PROSE,
+    ('Hamsa', '11', 25): _PROSE,
+    ('Hamsa', '11', 6): _PROSE,
+    ('Hamsa', '12', 7): _PROSE,
+    ('Hamsa', '13', 2): _PROSE,
+    ('Hamsa', '14', 20): _PROSE,
+    ('Hamsa', '15', 4): _PROSE,
+    ('Hamsa', '16', 4): _PROSE,
+    ('Hamsa', '21', 20): _PROSE,
+    ('Hamsa', '21', 7): _PROSE,
+    # Kshurika
+    ('Kshurika', '24', 5): _PROSE,
     # Kalisantarana
     ('Kalisantarana', '2', 5): _PROSE,
     ('Kalisantarana', '2', 18): _PROSE,

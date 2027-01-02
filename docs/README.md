@@ -10,8 +10,8 @@ Every edge says how we know it:
 
 | Basis | Meaning | Edges |
 |---|---|---|
-| `text` | the files' own structure | 9,032 |
-| `derived` | a fixed rule anyone can rerun | 1,489 |
+| `text` | the files' own structure | 9,077 |
+| `derived` | a fixed rule anyone can rerun | 1,490 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,234 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,431 |
 
@@ -23,13 +23,13 @@ Every edge says how we know it:
 | feeling | 33 |
 | saying | 268 |
 | situation | 253 |
-| text | 83 |
+| text | 85 |
 | theme | 41 |
-| verse | 9,032 |
+| verse | 9,077 |
 
-**Repeated lines (derived):** 509 verse pairs share an identical half-line and 980 share a
-near-identical one (4-gram overlap of at least 0.6). Negative controls: 2 of
-200,000 fixed pseudo-random line pairs and 256 of 947 near pairs re-scored against the
+**Repeated lines (derived):** 509 verse pairs share an identical half-line and 981 share a
+near-identical one (4-gram overlap of at least 0.6). Negative controls: 6 of
+200,000 fixed pseudo-random line pairs and 256 of 948 near pairs re-scored against the
 next verse reached the threshold.
 
 Green nodes are lines fit for a group that shares the tradition (Index A, not flagged, witness-checked or better);
@@ -756,7 +756,7 @@ flowchart TD
 
 ## The same line in two texts
 
-352 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
+353 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
 
 | Verse | Also in | Match |
 |---|---|---|
@@ -871,6 +871,7 @@ flowchart TD
 | [Gopala Tapini 2.64](../scriptures/upanishads/gopala-tapini-upanishad/gopala-tapini-2.md#L732) | [Tarasara 3.2](../scriptures/upanishads/tarasara-upanishad/tarasara.md#L163) | near, 0.719 |
 | [Gopala Tapini 2.64](../scriptures/upanishads/gopala-tapini-upanishad/gopala-tapini-2.md#L732) | [Tarasara 3.3](../scriptures/upanishads/tarasara-upanishad/tarasara.md#L174) | near, 0.821 |
 | [Gopala Tapini 2.64](../scriptures/upanishads/gopala-tapini-upanishad/gopala-tapini-2.md#L732) | [Tarasara 3.8](../scriptures/upanishads/tarasara-upanishad/tarasara.md#L227) | near, 0.652 |
+| [Hamsa 10](../scriptures/upanishads/hamsa-upanishad/hamsa.md#L118) | [Shukarahasya 23](../scriptures/upanishads/shukarahasya-upanishad/shukarahasya.md#L256) | near, 0.75 |
 | [Hayagriva 19](../scriptures/upanishads/hayagriva-upanishad/hayagriva.md#L218) | [Paingala 3.5](../scriptures/upanishads/paingala-upanishad/paingala.md#L427) | near, 0.75 |
 | [Jabali 20](../scriptures/upanishads/jabali-upanishad/jabali.md#L197) | [Kalagnirudra 5](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L53) | near, 0.68 |
 | [Jabali 21](../scriptures/upanishads/jabali-upanishad/jabali.md#L207) | [Kalagnirudra 6](../scriptures/upanishads/kalagnirudra-upanishad/kalagnirudra.md#L62) | near, 0.647 |
