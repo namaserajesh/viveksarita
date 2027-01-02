@@ -33,7 +33,7 @@ Guide with a `Guide: yes` line.
 > sun and night to the day, in the terms of that time. The text says that whoever says "Revered Rudra, Rudra, Rudra"
 > is freed from all sins (16), and even that a killer of a Brahmin, a member of the priestly class, is freed from all
 > sins by uttering the mantra (sacred words) made of the greetings to Rudra and Uma in the middle of water (24, 25).
-> That is not true: no word undoes a killing, and nobody should go into deep water for it.
+> That is not true: no word undoes a killing, and this is never a practice to try.
 >
 > From 26 the text turns to knowledge. The highest Brahman, the highest reality, is the ground of all and out of the
 > range of speech and mind (26). Two kinds of knowledge are named, a lower one, the Vedas (the oldest sacred
@@ -362,6 +362,10 @@ Annapurna 4.32, the same verse. 4, 12 and 14 place Vishnu below Shiva without a 
   now carry a caution. No Sanskrit, English line or status was changed. The introduction is approved after this cross
   review (Rajesh Namase, 2026-12-29: introductions are reviewed by a second reader and then approved).
 - **2027-01-02, base print.** Rajesh Namase, 2027-01-02, confirmed the base print.
+- **2027-01-02, one caution and the introduction reworded.** The caution on 25, its line in the list above and the
+  introduction no longer say what the practice could do to a person. The caution says that it is never to be quoted to
+  someone who thinks of ending their life, and that help is there; the introduction says that it is never a practice
+  to try. A fresh reviewer read the new lines.
 
 ## Not yet done
 

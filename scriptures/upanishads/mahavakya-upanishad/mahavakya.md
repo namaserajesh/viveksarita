@@ -34,7 +34,7 @@ EN (ours): Now, knowledge and ignorance are the two eyes, (the one) for liberati
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 302, page image read twice independently on 2027-01-02 (leaf n339; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 509, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. It calls what is seen through ignorance "the sight of darkness". Never quote it to someone low in spirits, or to someone who thinks of dying. It speaks of a way of seeing, not of their life. A dark time can pass, and help is there. Never use it to call a person ignorant or blind.
+**Do not use in groups:** never guidance. It calls what is seen through ignorance "the sight of darkness". Never quote it to someone low in spirits, or to someone who thinks of dying. It speaks of a way of seeing, not of their life, and help is there. Never use it to call a person ignorant or blind.
 
 ## 4
 
@@ -124,7 +124,7 @@ EN (ours): With sacrifice the gods sacrificed to the sacrifice. Those were the f
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 304, page image read twice independently on 2027-01-02 (leaf n341; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 509, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. It makes sacrifice the first of the dharmas, the ways laid down, and says that the great ones "reach heaven". Never quote it to someone who is pressed to give up money, health, family or life for a cause or a teacher, or to someone who thinks of dying. No cause and no teacher may ask for that. Never quote it to the bereaved as news of their dead; we do not promise heaven.
+**Do not use in groups:** never guidance. It makes sacrifice the first of the dharmas, the ways laid down, and says that the great ones "reach heaven". Never quote it to someone who is pressed to give up money, health, family or life for a cause or a teacher, or to someone who thinks of dying. No cause and no teacher may ask a person for their health, their family or their life. Never quote it to the bereaved as news of their dead; we do not promise heaven.
 
 ## 11
 

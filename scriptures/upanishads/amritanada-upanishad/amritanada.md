@@ -308,7 +308,7 @@ EN (ours): They know the door of the heart, the door of air and then another, th
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 20, page image read twice independently on 2027-01-02 (leaf n59; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 153, page image read twice independently on 2027-01-02: differs in words, reading मूर्ध्नि द्वारमथापरम् for मूर्धद्वारमथापरम्.
 
-**Do not use in groups:** never guidance. Never to someone who is dying, bereaved or thinking of ending their life, and never to explain a pain in the chest or head: it names doors of the heart, of air, of the head and of liberation. These are not facts of the body. No one should try to drive the breath through them; that is not safe to try from a book. Pain can be eased, and help is there.
+**Do not use in groups:** never guidance. Never to someone who is dying, bereaved or thinking of ending their life, and never to explain a pain in the chest or head: it names doors of the heart, of air, of the head and of liberation. These are not facts of the body. No one should try to drive the breath through them; that is not safe to try from a book. A pain in the chest or head needs a doctor. We do not promise liberation, and it is no reason to die.
 
 ## 27
 

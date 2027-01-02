@@ -411,11 +411,10 @@ and 7 say to whom no line of it is handed.
 Shiva and Shakti, bliss and the eye and says nothing that a person could take as a word about themselves. In 2.20
 the lead on silence does not apply, since the silence is named in 2.21; the words "there is only the nondual" are
 covered by rule 3. Three passages that had no lead were given a caution: 1.8, because a god calls the lights of the
-sky forms of his own; 1.15, because "the blazing" as a part of sacrifice can hurt someone who thinks of dying; and
-1.17, because of "the course to liberation". No passage has the label for a breath or body practice: 1.12, 1.20,
-1.24 and 2.6 name a sound, fires, a count and a meditation, but none tells a person to hold or steer the breath, to
-take a posture or to fix the gaze. Their cautions still say that no exercise should be made of them, or that no one
-should gaze at the sun.
+sky forms of his own; 1.15, for a person who thinks of dying or of hurting themselves; and 1.17, because of "the
+course to liberation". No passage has the label for a breath or body practice: 1.12, 1.20, 1.24 and 2.6 name a sound,
+fires, a count and a meditation, but none tells a person to hold or steer the breath, to take a posture or to fix the
+gaze. Their cautions still say that no exercise should be made of them, or that no one should gaze at the sun.
 
 **MAP candidates.** No row is added to `MAP.md` yet. None is proposed: the lines in Index A name or praise the
 highest and the letters, and answer no situation in a life.
@@ -438,6 +437,9 @@ highest and the letters, and answer no situation in a life.
   every English line with the Sanskrit, and the introduction, the indexes, the cautions and this file with the
   passages. It found 4 points that had to change and 17 that could be better, and no wrong letter; all are answered.
   With that the introduction is approved after cross review, by the rule of 2026-12-29 (Rajesh Namase).
+- **2027-01-02, cautions reworded.** A caution that speaks to a person who thinks of dying or of hurting themselves,
+  is dying or is bereaved no longer says why the passage could draw them, nor what a practice does to the body. It
+  says what we do not promise, and that help is there. A fresh reviewer read the new lines.
 
 ## Not yet done
 

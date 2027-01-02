@@ -172,7 +172,7 @@ EN (ours): The limb common to the sacrifices is the blazing without and within. 
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 231, page image read twice independently on 2027-01-02 (leaf n268; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 454, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. It calls "the blazing without and within" a limb that all sacrifices share. Never quote it to someone who thinks of dying or of hurting themselves, by fire or in any other way. Pain can be eased, and help is there. Never quote it to someone with burns, or who feels a burning inside that needs a doctor. Nothing here asks a person to give their body to fire.
+**Do not use in groups:** never guidance. It calls "the blazing without and within" a limb that all sacrifices share. Never quote it to someone who thinks of dying or of hurting themselves. Pain can be eased, and help is there. Never quote it to someone with burns, or who feels a burning inside that needs a doctor. The blazing, in the commentary, is the shining of threads, not a fire.
 
 ## 1.16
 
@@ -302,7 +302,7 @@ EN (ours): Those who know have the deathless as their fruit. At all times the sw
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 236, page image read twice independently on 2027-01-02 (leaf n273; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 454, page image read twice independently on 2027-01-02: differs in words: it lacks ये before जानन्ति; it lacks न after हंसं.
 
-**Do not use in groups:** never guidance. It promises "the deathless" as a fruit and says that without meditation on Om "there is no liberation". Never quote it to someone who thinks of ending their life, or to the dying or the bereaved: every person dies, and we promise nothing about what comes after. Never quote it to a person of another faith, or to someone who cannot meditate: it says that no other way leads to freedom, which we do not say.
+**Do not use in groups:** never guidance. It promises "the deathless" as a fruit and says that without meditation on Om "there is no liberation". Never quote it to someone who thinks of ending their life, or to the dying or the bereaved: we do not promise this, and it is no reason to die. Never quote it to a person of another faith, or to someone who cannot meditate: it says that no other way leads to freedom, which we do not say.
 
 ## 1.27
 
@@ -658,7 +658,7 @@ EN (ours): then even the appearance of this difference, pain and the rest, does 
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 244, page image read twice independently on 2027-01-02 (leaf n281; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 455, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. It says that pain "does not appear" for the one who knows. Never quote it to someone in pain, ill, grieving or abused: their pain is real, it is no lack of knowledge, and it calls for help. Never quote it to someone who thinks of ending their life or hurts themselves to stop a pain, or who has gone numb. Pain can be eased, and feeling can come back, with help.
+**Do not use in groups:** never guidance. It says that pain "does not appear" for the one who knows. Never quote it to someone in pain, ill, grieving or abused: their pain is real, it is no lack of knowledge, and it calls for help. Never quote it to someone who thinks of ending their life, who hurts themselves, or who has gone numb. Pain can be eased, and feeling can come back, with help.
 
 ## 2.25
 
@@ -824,7 +824,7 @@ EN (ours): It is not so for one who has right knowledge, for everything is indee
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 246, page image read twice independently on 2027-01-02 (leaf n283; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 456, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. It says "I am food, I am always the eater of food". Never quote it to someone who thinks of dying or of hurting themselves, or who has an eating disorder. No person is there to be used up, and help is there now. Never quote it to someone in psychosis who fears being eaten. Never use it as leave to use other people. It is an image of being one with all.
+**Do not use in groups:** never guidance. It says "I am food, I am always the eater of food". Never quote it to someone who thinks of dying or of hurting themselves, or who has an eating disorder. No person is to be used up, and help is there now. Never quote it to someone in psychosis who fears being eaten. Never use it as leave to use other people. It is an image of being one with all.
 
 ## 2.39
 
@@ -884,7 +884,7 @@ EN (ours): One eats one's own nature, oneself; there is nothing to be eaten apar
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 247, page image read twice independently on 2027-01-02 (leaf n284; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 456, page image read twice independently on 2027-01-02: agrees in words.
 
-**Do not use in groups:** never guidance. It says "One eats one's own nature, oneself". Never quote it to someone who thinks of hurting themselves, who bites or cuts their own body, or who has an eating disorder: taken by the letter it is about harm to oneself. It is an image of knowing, in which nothing stands apart from the self. Never quote it to someone in psychosis.
+**Do not use in groups:** never guidance. It says "One eats one's own nature, oneself". Never quote it to someone who hurts themselves or thinks of it, or who has an eating disorder. It is an image of knowing, in which nothing stands apart from the self, and no body is to be hurt. Pain can be eased, and help is there. Never quote it to someone in psychosis.
 
 ## 2.44
 

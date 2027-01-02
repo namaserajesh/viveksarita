@@ -58,7 +58,7 @@ EN (ours): (It) pervades all bodies and stays in them, as fire does in pieces of
 Status: witness-checked  
 Check: base: the 1920 Adyar print, printed p. 561, page image read twice independently on 2027-01-02 (leaf n572; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 131, page image read twice independently on 2027-01-02: differs in words, reading मृत्युमत्येति for न मृत्युमेति.
 
-**Do not use in groups:** private counsel only, and only the words "(It) pervades all bodies and stays in them, as fire does in pieces of wood, as oil does in sesame seeds". The rest says that one who knows it "does not go to death": never quote that to someone who is dying or bereaved, or who thinks of ending their life. Every person dies, and no knowledge prevents it.
+**Do not use in groups:** private counsel only, and only the words "(It) pervades all bodies and stays in them, as fire does in pieces of wood, as oil does in sesame seeds". The rest says that one who knows it "does not go to death": never quote that to someone who is dying or bereaved, or who thinks of ending their life. That is not true, and it is no reason to die. Help is there now.
 
 ## 6
 

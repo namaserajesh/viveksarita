@@ -311,7 +311,7 @@ covers that, so it is not listed as a reason here.
 | 30, 32 to 37 | Measures of the elements, and the length, number, places and colors of the breaths: not facts of the body. Never to explain an illness, to put off a doctor, or to someone who watches their breathing in fear. Never guidance |
 | 4, 25, 26, 38 | Going to a subtle place, the path of the breath, the doors of the head and of liberation, and no birth again wherever one dies: never to someone dying, bereaved or thinking of ending their life. We promise none of it, and it is no reason to die. Never an instruction to drive the breath upward. Never guidance |
 | 1 | The scriptures cast off like a firebrand: never to a student who wants to give up study, and never to belittle books or teachers. Never guidance |
-| 3 | Leaving the chariot and going on: the same danger as 4. In Index B for its first sentence only, as private counsel only |
+| 3 | Leaving the chariot and going on: never to someone dying, bereaved or thinking of ending their life. The chariot is the syllable Om. In Index B for its first sentence only, as private counsel only |
 | 27 | "Fear, anger and laziness" can sound like blame to someone anxious, depressed or abused, and the words on food and sleep can hurt a person with an eating disorder or one who cannot sleep. In Index B for the words on food and sleep only, as private counsel only |
 
 The rest of the text (2, 24) carries no caution.
@@ -348,6 +348,10 @@ row. No passage is a candidate for a group.
   person who thinks of ending their life too, so it no longer says what holding the breath does to the body; it says
   that it is not safe to try from a book. The caution of 14 names a person who harms or starves their body, so it now
   shows the label "Not for a time when you think of dying or of hurting yourself" too.
+- **2027-01-02, cautions reworded.** A caution that speaks to a person who thinks of dying or of hurting themselves,
+  is dying or is bereaved no longer says why the passage could draw them, nor what a practice does to the body. It
+  says what we do not promise, and that help is there. A fresh reviewer read the new lines. The introduction was
+  reworded in the same way.
 
 ## Not yet done
 
